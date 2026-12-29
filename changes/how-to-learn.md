@@ -1,0 +1,3 @@
+- Added: five new chapters in "How to learn a language", in English, Vietnamese and Chinese: listening and reading, sounds, talking and mistakes, how long it takes, and what an app can do.
+- Added: 20 new sources for this book. Each one was checked on the network.
+- Changed: the claim about the 53 studies in "What works" now says which three ways of practice the studies tested.
