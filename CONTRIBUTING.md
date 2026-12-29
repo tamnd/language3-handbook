@@ -15,7 +15,7 @@ Open an issue and choose a form. Give the place, the error and the correct text,
 5. For a change of a book, run `scripts/build.sh` and look at the files in `dist/`. This needs [uv](https://docs.astral.sh/uv/). The script `scripts/epubcheck.sh` needs Java.
 6. Open a pull request. Put the number of the issue in the first line. List the changes, and list the checks that you ran.
 
-By opening a pull request you confirm that the work is your own, and that it can go out under the licence of this repository.
+By opening a pull request you confirm that the work is your own, and that it can go out under the licence of this repository. For the Sindarin chapters, it is the licence in `languages/sjn/LICENSE`.
 
 ## Rules for text
 

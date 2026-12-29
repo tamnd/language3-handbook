@@ -1,0 +1,22 @@
+The licence of the Sindarin chapters of Language 3.0
+
+1. Our own text in this folder is under the Creative Commons Attribution-ShareAlike 4.0 International licence. This licence stands in place of the licence of the rest of the repository.
+
+SPDX name: CC-BY-SA-4.0
+Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+When you use the text, name "Language 3.0" and this licence, say what you changed, and share your version under the same licence.
+
+2. The licence covers our own work only. Many Sindarin words come from the works of J.R.R. Tolkien. We do not own these words, the language or the names of his works, and this licence gives you no rights in them. We copied no sentence, poem, map or event from his books.
+
+3. The chapters and the course are not official. The Tolkien Estate has not approved them and has no part in them.
+
+4. The sources that we used:
+
+- Eldamo, an Elvish lexicon, version 0.8.14, by Paul Strack. Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. Source: https://pfstrack.github.io/eldamo/. We took the forms of the words, their status and the rules of the sounds. We wrote the explanations again in our own words.
+
+- Wikipedia, for the sounds of Sindarin, English, Vietnamese and Chinese. Licence: Creative Commons Attribution-ShareAlike 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. Each chapter names the pages. We wrote the explanations again in our own words.
+
+- Other pages, such as those of Apple, are named in the chapters. We copied no text from them.
+
+5. The course books also contain data of https://github.com/tamnd/language3-courses. Its file languages/sjn/LICENSE gives the licence of our Sindarin sentences and explanations. The texts that all courses share, such as the meanings of the sentences, have no licence yet, so all rights in them are reserved for now.

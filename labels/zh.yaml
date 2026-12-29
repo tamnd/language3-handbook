@@ -34,3 +34,6 @@ key: 答案
 not: 不说
 say: 要说
 licence: 课程来自 github.com/tamnd/language3-courses。课程的许可还没有选定，所以目前保留所有权利。
+unread_deck: 还没有懂这种语言的人读过这套卡片的所有单元。卡片里可能有错误。
+licence_language: 我们自己写的{language}课文使用 {licence} 许可。
+no_licence: 课程的许可还没有选定，所以目前保留所有权利。
