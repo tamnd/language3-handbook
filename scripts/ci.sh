@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# All checks of this repository. The workflow ci.yml runs this script. Run it before you open a pull request.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+python3 scripts/changes.py check ${CHANGES_BASE:+--base "$CHANGES_BASE"}
+python3 scripts/style.py
+echo "ci: all checks passed"

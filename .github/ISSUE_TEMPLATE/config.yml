@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: The plan and the milestones
+    url: https://github.com/tamnd/language3/issues
+    about: The checklist of each milestone.
+  - name: Security problem
+    url: https://github.com/tamnd/language3-handbook/security/advisories/new
+    about: Report a security problem in private.

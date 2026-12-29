@@ -1,0 +1,23 @@
+name: Report an error
+description: Something is wrong, unclear or not natural.
+labels: [kind/bug]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The page, the unit, the sentence or the command.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error
+      description: What is wrong? Copy the text or the message.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: Correct text
+      description: What would you say or expect? Leave this empty if you do not know.
