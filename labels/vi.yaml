@@ -8,6 +8,7 @@ checked: Đã được chương trình kiểm tra. Chưa có người thạo ng�
 read: Một người thạo ngôn ngữ này đã đọc cuốn sách.
 heard: Một người thạo ngôn ngữ này đã đọc cuốn sách, và phần âm thanh đã được thu.
 tried: Một người thạo ngôn ngữ này đã đọc cuốn sách, và người học đã dùng thử.
+unread: Chưa có người thạo ngôn ngữ này đọc bài này.
 missing: "Số đoạn chưa viết: {n}. Dấu … đứng ở chỗ của chúng."
 edition: "Bản {edition}"
 about_language: Tiếng của bạn và ngôn ngữ này
