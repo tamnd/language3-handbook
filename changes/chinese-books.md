@@ -1,0 +1,2 @@
+- Added: Two books for learners of Chinese, for English speakers and for Vietnamese speakers.
+- Changed: The books use version 0.1.0 of the courses and of the program `lhb`. A small table stays on one page, and its columns use the full line.
