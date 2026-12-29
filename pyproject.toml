@@ -1,0 +1,10 @@
+# The tools that make the books. To take a new version of lhb, change the address and run `uv lock`. The file uv.lock keeps the sha256 of each package.
+[project]
+name = "language3-handbook"
+version = "0"
+description = "The books of Language 3.0"
+requires-python = ">=3.14"
+dependencies = ["lhb[book] @ https://github.com/tamnd/language3-agent/releases/download/v0.0.4/lhb-0.0.4-py3-none-any.whl"]
+
+[tool.uv]
+package = false

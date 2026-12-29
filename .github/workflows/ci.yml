@@ -30,3 +30,13 @@ jobs:
         env:
           CHANGES_BASE: ${{ github.event_name == 'pull_request' && !startsWith(github.head_ref, 'dependabot/') && 'HEAD^1' || '' }}
         run: scripts/ci.sh
+      - name: Make the books
+        run: scripts/build.sh
+      - name: Check the EPUB files
+        run: scripts/epubcheck.sh
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: books
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
