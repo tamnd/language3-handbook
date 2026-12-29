@@ -1,6 +1,6 @@
 name: Release
 
-# A tag vX.Y.Z makes a release. Its notes are the section X.Y.Z of CHANGELOG.md.
+# A tag vX.Y.Z makes a release with all books as EPUB and PDF. Its notes are the section X.Y.Z of CHANGELOG.md.
 
 on:
   push:
@@ -18,16 +18,27 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: write
+      id-token: write
+      attestations: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.14"
+          enable-cache: false
       - name: Take the notes from the changelog
         run: python3 scripts/changes.py notes "${GITHUB_REF_NAME#v}" >"${RUNNER_TEMP}/notes.md"
+      - name: Make the books
+        run: scripts/build.sh "${GITHUB_REF_NAME#v}"
+      - name: Check the EPUB files
+        run: scripts/epubcheck.sh
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: dist/*
       - name: Make the release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          shopt -s nullglob
-          files=(dist/*)
-          gh release create "${GITHUB_REF_NAME}" --title "${GITHUB_REF_NAME}" --notes-file "${RUNNER_TEMP}/notes.md" --verify-tag "${files[@]}"
+          gh release create "${GITHUB_REF_NAME}" --title "${GITHUB_REF_NAME}" --notes-file "${RUNNER_TEMP}/notes.md" --verify-tag dist/*

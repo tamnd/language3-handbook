@@ -6,13 +6,23 @@ Language 3.0 is a free and open way to learn a language. It has a path of small 
 
 ## The books
 
-| Book | Language of the text | State |
-| --- | --- | --- |
-| [How to learn a language](general/how-to-learn/en/01-start.md) | English | Draft, ten chapters |
-| [Cách học một ngôn ngữ](general/how-to-learn/vi/01-start.md) | Vietnamese | Draft, ten chapters |
-| [怎样学习一门语言](general/how-to-learn/zh/01-start.md) | Chinese | Draft, ten chapters |
+| Book | Language of the text | Newest release | State |
+| --- | --- | --- | --- |
+| [How to learn a language](general/how-to-learn/en/01-start.md) | English | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-en.pdf) | Draft, ten chapters |
+| [Cách học một ngôn ngữ](general/how-to-learn/vi/01-start.md) | Vietnamese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-vi.pdf) | Draft, ten chapters |
+| [怎样学习一门语言](general/how-to-learn/zh/01-start.md) | Chinese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-zh.pdf) | Draft, ten chapters |
 
-A book has one of three states. A `draft` is new text. A `checked` book has passed the checks of the programs. A `read` book has been read by a person who speaks the language, and it names that person. No book is `read` yet.
+There is a course book for each pair of languages that has a unit. Now each course book has one unit, as a draft.
+
+| Course | For English speakers | For Vietnamese speakers | For Chinese speakers |
+| --- | --- | --- | --- |
+| Vietnamese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/vi-from-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/vi-from-en.pdf) |  | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/vi-from-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/vi-from-zh.pdf) |
+| English |  | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/en-from-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/en-from-vi.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/en-from-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/en-from-zh.pdf) |
+| Japanese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/ja-from-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/ja-from-en.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/ja-from-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/ja-from-vi.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/ja-from-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/ja-from-zh.pdf) |
+| Esperanto | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/eo-from-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/eo-from-en.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/eo-from-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/eo-from-vi.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/eo-from-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/eo-from-zh.pdf) |
+| Latin | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/la-from-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/la-from-en.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/la-from-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/la-from-vi.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/la-from-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/la-from-zh.pdf) |
+
+A book has one of three states. A `draft` is new text. A `checked` book has passed the checks of the programs. A `read` book has been read by a person who speaks the language, and it names that person. No book is `read` yet. The first page of each book shows its state, its edition and its date.
 
 ## The folders
 
@@ -20,7 +30,15 @@ A book has one of three states. A `draft` is new text. A `checked` book has pass
 - `languages/<target>/<source>/` has the chapters about one language, in the language of the reader. For example, `languages/ja/vi/` is about Japanese and is written in Vietnamese. There are no such chapters yet.
 - `labels/<language>.yaml` has the words that a book itself needs, as "Contents" and "Key".
 
-The folder of a book has the file `book.yaml` with the title and the state, and one Markdown file for each chapter: `01-start.md`, `02-what-works.md`. To add a language of the reader, add a folder with its code. No program changes.
+The folder of a book has the file `book.yaml` with the title and the state, and one Markdown file for each chapter: `01-start.md`, `02-what-works.md`. To add a language of the reader, add a folder with its code and a file in `labels/`. No program changes.
+
+## How the books are made
+
+Each release of this repository has all books, as EPUB and as PDF. The addresses in the table always lead to the newest release. The books change with each release, so look at the edition on the first page.
+
+The script `scripts/build.sh` makes the books with the program `lhb` of [language3-agent](https://github.com/tamnd/language3-agent). A course book comes from the same data as the app: the script takes one commit of [language3-courses](https://github.com/tamnd/language3-courses) and makes one book for each pair that has a unit. A new language or a new pair needs no change of the script. The same commit and the same edition always give the same files.
+
+The CI makes all books for each pull request and keeps them as the artifact `books`. The script `scripts/epubcheck.sh` checks each EPUB with [EPUBCheck](https://github.com/w3c/epubcheck). The PDF program stops when a font does not have a letter.
 
 ## The repositories
 
@@ -41,4 +59,4 @@ You can help without code. A person who grew up with a language can read one uni
 
 ## Licence
 
-The text and the figures are under CC BY-NC-SA 4.0 ([LICENSE](LICENSE)). The programs are under the MIT licence ([LICENSE-CODE](LICENSE-CODE)).
+The text and the figures in this repository are under CC BY-NC-SA 4.0 ([LICENSE](LICENSE)). The course books contain data of language3-courses, and the licence of that data is not chosen yet. All rights in that data are reserved for now, and the first page of each course book says so. The programs are under the MIT licence ([LICENSE-CODE](LICENSE-CODE)).
