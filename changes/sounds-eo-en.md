@@ -1,0 +1,2 @@
+- Added: Drafts of two chapters about the sounds and the script of Esperanto (the letters and the stress, groups of consonants and typing), for people who speak English, Vietnamese or Chinese.
+- Added: Drafts of three chapters about the sounds and the script of English (final sounds, vowels, stress and spelling), for people who speak Vietnamese or Chinese.
