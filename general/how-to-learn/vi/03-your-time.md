@@ -1,6 +1,6 @@
 # Dùng thời gian thế nào
 
-Chương này là ý của chúng tôi. Nó dùng các ý tưởng của chương trước, nhưng chưa có nghiên cứu nào kiểm tra kế hoạch này.
+Chương này là ý của chúng tôi. Nó dùng các ý tưởng của chương "Những cách học có hiệu quả", nhưng chưa có nghiên cứu nào kiểm tra kế hoạch này.
 
 ## Mười lăm phút
 

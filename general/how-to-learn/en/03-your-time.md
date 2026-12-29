@@ -1,6 +1,6 @@
 # How to use your time
 
-This chapter is our view. It uses the ideas of the last chapter, but no study has tested this plan.
+This chapter is our view. It uses the ideas of the chapter "What works", but no study has tested this plan.
 
 ## Fifteen minutes
 

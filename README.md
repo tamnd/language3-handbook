@@ -8,9 +8,9 @@ Language 3.0 is a free and open way to learn a language. It has a path of small 
 
 | Book | Language of the text | State |
 | --- | --- | --- |
-| [How to learn a language](general/how-to-learn/en/01-start.md) | English | Draft of the first pages |
-| [Cách học một ngôn ngữ](general/how-to-learn/vi/01-start.md) | Vietnamese | Draft of the first pages |
-| [怎样学习一门语言](general/how-to-learn/zh/01-start.md) | Chinese | Draft of the first pages |
+| [How to learn a language](general/how-to-learn/en/01-start.md) | English | Draft, ten chapters |
+| [Cách học một ngôn ngữ](general/how-to-learn/vi/01-start.md) | Vietnamese | Draft, ten chapters |
+| [怎样学习一门语言](general/how-to-learn/zh/01-start.md) | Chinese | Draft, ten chapters |
 
 A book has one of three states. A `draft` is new text. A `checked` book has passed the checks of the programs. A `read` book has been read by a person who speaks the language, and it names that person. No book is `read` yet.
 
