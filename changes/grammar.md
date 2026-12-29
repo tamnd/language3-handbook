@@ -1,0 +1,1 @@
+- Added: Drafts of the first grammar chapter for Vietnamese, Chinese, Japanese, Esperanto, Latin and English, one for each group of learners. Each chapter has one section for each pattern of the unit about ordering food and drink, with exercises and answers.
