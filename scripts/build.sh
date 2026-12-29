@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 # The courses come from this commit of tamnd/language3-courses. Take a new commit to put new units into the books.
-courses=e6d734f073663b2bebc11fd03d3fc9b9c54dfeb4
+courses=1f8a8250687b0659f7e9b86826447242ab9cbc65
 
 edition=${1:-}
 date=$(git log -1 --format=%cs)
