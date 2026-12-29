@@ -47,18 +47,18 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "lhb", extras = ["book"], url = "https://github.com/tamnd/language3-agent/releases/download/v0.1.0/lhb-0.1.0-py3-none-any.whl" }]
+requires-dist = [{ name = "lhb", extras = ["book"], url = "https://github.com/tamnd/language3-agent/releases/download/v0.1.1/lhb-0.1.1-py3-none-any.whl" }]
 
 [[package]]
 name = "lhb"
-version = "0.1.0"
-source = { url = "https://github.com/tamnd/language3-agent/releases/download/v0.1.0/lhb-0.1.0-py3-none-any.whl" }
+version = "0.1.1"
+source = { url = "https://github.com/tamnd/language3-agent/releases/download/v0.1.1/lhb-0.1.1-py3-none-any.whl" }
 dependencies = [
     { name = "jsonschema" },
     { name = "pyyaml" },
 ]
 wheels = [
-    { url = "https://github.com/tamnd/language3-agent/releases/download/v0.1.0/lhb-0.1.0-py3-none-any.whl", hash = "sha256:f19ef5bc8637fc3923d6450ace52328f1102d4d938534c5a8407ddbdeeb16912" },
+    { url = "https://github.com/tamnd/language3-agent/releases/download/v0.1.1/lhb-0.1.1-py3-none-any.whl", hash = "sha256:76d8c9a1db6ca53e00382ca3a6b1527f6e46347c613475f279c76eeef5e933a8" },
 ]
 
 [package.optional-dependencies]

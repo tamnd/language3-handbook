@@ -34,3 +34,6 @@ key: Đáp án
 not: Không nói
 say: Hãy nói
 licence: Khoá học lấy từ github.com/tamnd/language3-courses. Giấy phép của khoá học chưa được chọn, nên hiện nay mọi quyền được bảo lưu.
+unread_deck: Chưa có người thạo ngôn ngữ này đọc hết các bài của bộ thẻ này. Bộ thẻ có thể có lỗi.
+licence_language: "Phần do chúng tôi tự viết bằng {language} theo giấy phép {licence}."
+no_licence: Giấy phép của khoá học chưa được chọn, nên hiện nay mọi quyền được bảo lưu.

@@ -2,7 +2,7 @@
 
 The books of Language 3.0: grammar, sounds, writing systems and culture, explained for people who learn alone.
 
-Language 3.0 is a free and open way to learn a language. It has a path of small units, a handbook that explains the grammar, stories with the same people in each unit, and data that other projects can use. The first languages are Vietnamese, English, Chinese, Japanese, Esperanto and Latin, for people who speak English, Vietnamese or Chinese.
+Language 3.0 is a free and open way to learn a language. It has a path of small units, a handbook that explains the grammar, stories with the same people in each unit, and data that other projects can use. The first languages are Vietnamese, English, Chinese, Japanese, Esperanto, Latin and Sindarin, for people who speak English, Vietnamese or Chinese.
 
 ## The books
 
@@ -22,13 +22,16 @@ There is a course book for each pair of languages that has a unit. Now each cour
 | Japanese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/ja-from-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/ja-from-en.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/ja-from-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/ja-from-vi.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/ja-from-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/ja-from-zh.pdf) |
 | Esperanto | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/eo-from-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/eo-from-en.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/eo-from-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/eo-from-vi.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/eo-from-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/eo-from-zh.pdf) |
 | Latin | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/la-from-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/la-from-en.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/la-from-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/la-from-vi.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/la-from-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/la-from-zh.pdf) |
+| Sindarin | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/sjn-from-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/sjn-from-en.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/sjn-from-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/sjn-from-vi.pdf) | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/sjn-from-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/sjn-from-zh.pdf) |
+
+The Sindarin books teach Neo-Sindarin, which people of today made from the Sindarin of J.R.R. Tolkien. They are not official, and the Tolkien Estate has not approved them. Experts do not agree on all forms.
 
 A book has one of three states. A `draft` is new text. A `checked` book has passed the checks of the programs. A `read` book has been read by a person who speaks the language, and it names that person. No book is `read` yet. The first page of each book shows its state, its edition and its date.
 
 ## The folders
 
 - `general/<book>/<language>/` has a book for all learners, in one language of the reader.
-- `languages/<target>/<source>/` has the chapters about one language, in the language of the reader. For example, `languages/ja/vi/` is about Japanese and is written in Vietnamese. Now each language has some draft chapters about its sounds and its writing. They stand at the start of the course book.
+- `languages/<target>/<source>/` has the chapters about one language, in the language of the reader. For example, `languages/ja/vi/` is about Japanese and is written in Vietnamese. Now each language has some draft chapters about its sounds and its writing. They stand at the start of the course book. The Sindarin chapters also explain how the first sound of a word changes.
 - `labels/<language>.yaml` has the words that a book itself needs, as "Contents" and "Key".
 
 The folder of a book has the file `book.yaml` with the title and the state, and one Markdown file for each chapter: `01-start.md`, `02-what-works.md`. To add a language of the reader, add a folder with its code and a file in `labels/`. No program changes.
@@ -61,3 +64,5 @@ You can help without code. A person who grew up with a language can read one uni
 ## Licence
 
 The text and the figures in this repository are under CC BY-NC-SA 4.0 ([LICENSE](LICENSE)). The course books contain data of language3-courses, and the licence of that data is not chosen yet. All rights in that data are reserved for now, and the first page of each course book says so. The programs are under the MIT licence ([LICENSE-CODE](LICENSE-CODE)).
+
+Sindarin has a licence of its own. The chapters in `languages/sjn/` are under CC BY-SA 4.0 ([languages/sjn/LICENSE](languages/sjn/LICENSE)), as our Sindarin sentences and explanations in language3-courses are. This licence does not cover the words and names from the works of J.R.R. Tolkien. The word data is from [Eldamo](https://pfstrack.github.io/eldamo/) by Paul Strack, under CC BY 4.0. The first page of each Sindarin book gives this licence and this credit. The other books keep the terms above.

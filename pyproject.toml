@@ -4,7 +4,7 @@ name = "language3-handbook"
 version = "0"
 description = "The books of Language 3.0"
 requires-python = ">=3.14"
-dependencies = ["lhb[book] @ https://github.com/tamnd/language3-agent/releases/download/v0.1.0/lhb-0.1.0-py3-none-any.whl"]
+dependencies = ["lhb[book] @ https://github.com/tamnd/language3-agent/releases/download/v0.1.1/lhb-0.1.1-py3-none-any.whl"]
 
 [tool.uv]
 package = false

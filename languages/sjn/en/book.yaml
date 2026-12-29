@@ -1,0 +1,5 @@
+language: en
+state: draft
+# This text stands in place of `licence` of labels/en.yaml, because the Sindarin text has a licence of its own.
+licence: >-
+  Our own Sindarin text in this book (the sentences, the story, the explanations and the chapters at the start) is under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. When you use it, name "Language 3.0" and this licence. The licence does not cover the Sindarin words and names from the works of J.R.R. Tolkien, which are not ours. The word data is from Eldamo 0.8.14 by Paul Strack, under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Source: https://pfstrack.github.io/eldamo/. The texts that this course shares with our other courses, such as the meanings of the sentences and the task, have no licence yet, so all rights in them are reserved for now. The course comes from github.com/tamnd/language3-courses.
