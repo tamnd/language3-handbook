@@ -1,3 +1,0 @@
-- Added: Each release has all books as EPUB and PDF, and the addresses of the newest books stay the same.
-- Added: `scripts/build.sh` makes all books, and `scripts/epubcheck.sh` checks each EPUB. The CI runs both for each pull request and keeps the books as an artifact.
-- Added: The first 13 course books: Vietnamese, English, Japanese, Esperanto and Latin for people who speak English, Vietnamese or Chinese. Each has one unit as a draft.
