@@ -1,0 +1,3 @@
+- Added: The first pages of "How to learn a language" in English, Vietnamese and Chinese, as a draft. Each claim has a source, or it says that it is our own view.
+- Added: The folders for general books, for chapters about one language, and for the words that a book itself needs.
+- Changed: The README has a table of the books with their states, and the new list of languages.

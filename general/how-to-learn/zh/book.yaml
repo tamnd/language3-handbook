@@ -1,0 +1,7 @@
+name: how-to-learn-zh
+title: 怎样学习一门语言
+language: zh
+scripts: {zh: Hans}
+state: draft
+about: "一本写给语言学习者的小书，自学或者跟老师学都可以用。每个说法都有来源，或者写明是我们自己的看法。"
+licence: "文字采用 CC BY-NC-SA 4.0 许可。源文件在 github.com/tamnd/language3-handbook。"

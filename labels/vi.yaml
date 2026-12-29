@@ -1,0 +1,33 @@
+# The words of the book itself, for people who read Vietnamese. The names are those of lhb/labels.json in language3-agent.
+colon: ": "
+unit: "{level}, Bài {n}"
+contents: Mục lục
+state: Tình trạng
+draft: Bản nháp. Chưa có người thạo ngôn ngữ này đọc cuốn sách. Sách có thể có lỗi.
+checked: Đã được chương trình kiểm tra. Chưa có người thạo ngôn ngữ này đọc cuốn sách. Sách có thể có lỗi.
+read: Một người thạo ngôn ngữ này đã đọc cuốn sách.
+heard: Một người thạo ngôn ngữ này đã đọc cuốn sách, và phần âm thanh đã được thu.
+tried: Một người thạo ngôn ngữ này đã đọc cuốn sách, và người học đã dùng thử.
+missing: "Số đoạn chưa viết: {n}. Dấu … đứng ở chỗ của chúng."
+edition: "Bản {edition}"
+about_language: Tiếng của bạn và ngôn ngữ này
+yours: Tiếng của bạn
+sounds: Những âm cần luyện
+dialogue: Hội thoại
+read_first: Hãy đọc hội thoại trước. Thử tự hiểu rồi mới đọc phần nghĩa.
+meaning: Nghĩa
+words: Từ mới
+word: Từ
+patterns: Cách dùng
+contrast: Dễ nhầm
+sound: Phát âm
+practice: Luyện tập
+write_answer: Hãy viết câu trả lời. Đáp án ở cuối sách.
+story: Truyện
+task: Nhiệm vụ
+partner: Cho người cùng tập
+example: Ví dụ
+culture: Bên lề câu chuyện
+key: Đáp án
+not: Không nói
+say: Hãy nói

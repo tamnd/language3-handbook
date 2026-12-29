@@ -1,0 +1,33 @@
+# The words of the book itself, for people who read Chinese. The names are those of lhb/labels.json in language3-agent.
+colon: ：
+unit: "{level} 第 {n} 单元"
+contents: 目录
+state: 状态
+draft: 草稿。还没有懂这种语言的人读过这本书。书里可能有错误。
+checked: 程序已经检查过。还没有懂这种语言的人读过这本书。书里可能有错误。
+read: 一位懂这种语言的人读过这本书。
+heard: 一位懂这种语言的人读过这本书，声音也录好了。
+tried: 一位懂这种语言的人读过这本书，也有学习者用过它。
+missing: "还没有写的文字：{n} 处。这些地方用 … 表示。"
+edition: "版本 {edition}"
+about_language: 你的语言和这门语言
+yours: 你的语言
+sounds: 要练习的发音
+dialogue: 对话
+read_first: 先读对话。自己试着理解，再看意思。
+meaning: 意思
+words: 生词
+word: 词
+patterns: 用法
+contrast: 注意
+sound: 发音
+practice: 练习
+write_answer: 写下你的回答。答案在书的最后。
+story: 故事
+task: 任务
+partner: 给你的搭档
+example: 例子
+culture: 场景之外
+key: 答案
+not: 不说
+say: 要说
