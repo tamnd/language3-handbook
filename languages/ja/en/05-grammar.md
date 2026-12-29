@@ -1,6 +1,6 @@
 # Grammar: order food and drink
 
-This chapter explains the four patterns of the unit in which Anna orders in a small café. English puts the verb in the middle: "I would like *a coffee*". Japanese puts the verb last. English shows the job of a word by its place, and Japanese shows it by a small word after it, a particle [1]. There is no "a" or "the" and no plural ending, and you leave out "I" and "you" when they are clear [1]. This chapter is a draft, and no teacher has read it yet.
+This chapter explains the four patterns of the unit in which Anna orders in a small café. English puts the verb in the middle: "I would like a coffee". Japanese puts the verb last. English shows the job of a word by its place, and Japanese shows it by a small word after it, a particle [1]. There is no "a" or "the" and no plural ending, and you leave out "I" and "you" when they are clear [1]. This chapter is a draft, and no teacher has read it yet.
 
 ## Asking for a thing: <span lang="ja">をください</span> *o kudasai*
 
