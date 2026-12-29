@@ -1,0 +1,1 @@
+- Added: Drafts of three chapters about the sounds and the script of Latin (letters, long vowels, syllables and stress), for people who speak English, Vietnamese and Chinese.
