@@ -1,1 +1,0 @@
-- Added: Drafts of four chapters about the sounds and the script of Vietnamese (tones, vowels, typing, final sounds), for people who speak English and for people who speak Chinese.

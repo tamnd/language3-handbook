@@ -1,3 +1,0 @@
-- Added: Each unit that no person has read says so under its title, in the language of the learner.
-- Fixed: Patterns and sounds show names such as `[thing]` in the language of the learner.
-- Fixed: Long words in the word tables no longer go into the next column.

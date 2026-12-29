@@ -1,1 +1,0 @@
-- Added: Drafts of four chapters about the sounds and the script of Japanese (the beat, hiragana, katakana, how characters are read), for people who speak English, Vietnamese and Chinese.

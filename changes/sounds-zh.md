@@ -1,1 +1,0 @@
-- Added: Four chapters about the sounds and the script of Chinese, for people who speak English and for people who speak Vietnamese: the tones, pinyin, tones in pairs, and how characters are built. They are drafts, and no teacher has read them.
