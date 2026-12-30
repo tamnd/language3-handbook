@@ -169,13 +169,13 @@ Day 6. Ten amphorae arrive from Hispania. Nine are full, and in the empty one si
 
 ### 8. *Quota hōra est?* Tell the hour and the day
 
-Day 7. Builders want their food at the fifth hour. Nobody agrees what hour it is.
+Day 7. Builders want their food at the fifth hour, and it is cloudy. Fēlīx, Rogāta and the raven give three hours. Tacita does not answer. Later Rogāta wants her money. Hilara says that Vērus took hers to Hispania, and Rogāta sees that Fēlīx is from there too.
 
 - **Pattern:** *hōra prīma*, *hōrā quīntā*; *hodiē, crās, herī*.
 - **Words:** hōra, prīma, tertia, sexta (the others on a sundial), hodiē, crās, herī, māne, vesperī, diēs, nunc, sērō.
 - **Sound:** *h* at the start: *hōra, hodiē, herī*.
-- **Real:** the hours of a Roman day in Martial 4.8 (*Prima salutantes atque altera conterit hora*), two or three lines, cut short.
-- **Surprise:** three people give three hours. Seneca knew it: philosophers agree sooner than clocks (Apocolocyntosis 2). The raven cries *Hōra quīnta!* all day, and he is right once.
+- **Real:** the hours of a Roman day in Martial 4.8 (*Prima salutantes atque altera conterit hora*), as a list of hours, cut short.
+- **Surprise:** three people give three hours. Seneca knew it: philosophers agree sooner than clocks (Apocolocyntosis 2). The raven cries *Hōra quīnta!* all day. He sits on the sundial and is the shadow himself, and he is right once.
 
 ### 9. *Tacita tacet* Talk about your day
 
