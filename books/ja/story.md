@@ -178,7 +178,7 @@ Each small thing is a person, and the key is the name. Never explain it before u
 - Words: *{起|お}きます, {食|た}べます, {飲|の}みます, {晩|ばん}ご{飯|はん}, {寝|ね}ます, {毎日|まいにち}, それから, {働|はたら}きます, {掃除|そうじ}します, {描|か}きます, {勉強|べんきょう}します, {英語|えいご}, うち, どこ*. (*{見|み}ます* and *{何|なに}をしますか* only with a gloss.)
 - Sound: the *u* that is only a breath: *すき, つき, くつ, です*. Real: note (Emma's list of suspects). Culture: *{大掃除|おおそうじ}* in old Edo.
 - Comes back: the hours and *から, まで, {夜|よる}, {今日|きょう}, {明日|あした}, {日曜日|にちようび}, {高|たか}い, {安|やす}い, {買|か}います, {誰|だれ}の*.
-- Surprise: Mrs Tanaka says *{絵|え}？{描|か}きませんよ。* On her sleeve is wet paint, blue. *あら……{空|そら}ですね。* But the sky is grey today. And Haru learns English every night until two. Why?
+- Surprise: Mrs Tanaka says *{絵|え}？{描|か}きませんよ。* On her sleeve is wet paint, blue. *あら……{空|そら}ですね。* But it is night, and the sky is black. And Haru learns English every night until two. Why?
 
 ### 10. {山|やま}の{下|した}に (review, written)
 
