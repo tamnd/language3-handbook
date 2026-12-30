@@ -19,3 +19,4 @@ people:
   argus: {name: Argus, age: 35, voice: m1, about: "He guards the clothes at the baths. He has the name of a giant with a hundred eyes. He has two, and both are closed."}
   clemens: {name: Clēmēns, age: 48, voice: m2, about: "He is a schoolmaster in Rome. His name means mild. You hear him in the next street."}
   prudens: {name: Prūdēns, age: 8, voice: m1, about: "He goes to school. His name means sensible. He answers first, and he thinks later."}
+  valens: {name: Valēns, age: 55, voice: m2, about: "He was a soldier for twenty-five years. His name means strong and well. He has had a cold for twenty of them."}
