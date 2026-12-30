@@ -14,7 +14,26 @@ Huw, the man with the tape, works there. Under the wallpaper he finds writing: t
 
 **The end.** Nobody saves the wall. It is white on Midsummer morning. In the evening they stand at the harbour and sing eleven lines, and Carys sings hers without the mistakes. For line twelve everybody has written one: Idris a correct one, Owen a funny one, Huw one word. They sing all of them. The book leaves the line empty for the reader.
 
-**What we promise.** The poem is ours, not Tolkien's: twelve short lines, each with a pattern of this book. One learner must check it line by line in Eldamo before unit 1 is written. From Tolkien's own texts the book shows short phrases with their place, and the reader opens his own copy beside it. For longer parts the owner of the project must decide first.
+**What we promise.** The poem is ours, not Tolkien's: twelve short lines, each with a pattern of this book. It stands below, and each form is checked in Eldamo. From Tolkien's own texts the book shows short phrases with their place, and the reader opens his own copy beside it. It never shows longer parts, because the poems are under copyright.
+
+## The poem
+
+What Alun and Carys wrote. The star marks a word that is only early or made by learners.
+
+1. *Echuir. Linnathon allen.* Early spring. I will sing to you.
+2. *Tirim in elin vi dhû.* We watch the stars at night. A crack ate one letter of *elin*.
+3. *Ennas fennas dholen vi daur.* There is a hidden doorway in the forest. In the mode of Beleriand.
+4. *Agarfant i hîr. Lastant i daur.* The river spoke. The forest listened.
+5. *Sen i beth i bent:* This is the word that it said:
+6. *Haer i aear, and i ven.* Far is the sea, and long the road.
+7. *Síla gil or i lond.* A star shines above the harbour. \* *or*
+8. *Telir cîr yneg na lond.* Twelve ships come to the harbour.
+9. *Linnar aew vi eryn.* Birds sing in the wood.
+10. *Gwanna i dhû. Tôl minuial.* The night goes. The dawn comes. \* *gwanna*
+11. *Im sell lín: linnathon allen.* I am your daughter: I will sing to you. In the hand of Carys, with *sel* and *alen*.
+12. The empty line.
+
+Where the forms are from: *echuir*, *minuial* (_The Lord of the Rings_, Appendix D); *linnathon* (the same, book II, chapter 1); *elin*, *gil* (_The Road Goes Ever On_); *fennas* (_The Lord of the Rings_, book II, chapter 4); *dolen*, "hidden", here with a soft d (_The War of the Jewels_, page 201); *agarfant* (_Parma Eldalamberon_ 17, page 126); *cîr* (the same, page 147, *i chîr*); *yneg* (_Vinyar Tengwar_ 48); *síla* (_The Lays of Beleriand_, page 354). *Tirim*, *lastant*, *linnar*, *telir* and *tôl* follow the forms of the lists.
 
 ## The units
 
@@ -22,8 +41,8 @@ The other words of each unit are free for the writer: four at least, and more wh
 
 | Unit | What happens | Pattern | Words | Covers |
 | --- | --- | --- | --- | --- |
-| 1 *Linnathon* Say what you will do | Huw comes with plaster in his hair and one line on a paper. | *-thon, -thol, -tha* | linn song, tirith watch, thurin secret, sarn small stone, glân white and clear, echuir early spring, anglenna- come near, meth end, ad- again, gond stone | f2-future, f2-tell-future |
-| 2 *Cerim!* Make a plan | Who copies, who reads, who brings cake? Four people, five plans. | *-m* we, *-r* they | carfa- talk, tir- watch, thel- intend, bo on, minui first, tadui second, nelui third, fair ready, pân all, laer summer | f2-verb-persons, f2-talk-plan |
+| 1 *Linnathon* Say what you will do | Huw comes with plaster in his hair and one line on a paper. At the end of the wall stands a name: Alun. Nobody says *athon* when Nora asks who tells Mair. | *-athon, -athol, -atha*, and *athon* alone for yes | echuir early spring, linn song, glân white and clear, gond stone, men road, laug* warm, methed end, athon, linnathol, teithathon*, tolathon*, carathon*, anglennatha will come near | f2-future, f2-tell-future |
+| 2 *Cerim!* Make a plan | Who reads, who bakes, who talks to Mair? All bake. Nora says *ram* on the phone, and Mair hears *cram*. A fifth cake comes, and its card shows that she heard very well. | *-m* we, *-r* they | cerim, cerir, tirim*, linnom*, pêd*, carfon*, dartho* stay, minui first, tadui second, nelui third, fair ready, phain all of them, laer summer | f2-verb-persons, f2-talk-plan |
 | 3 *I thiw* Read the first line | Huw's copy says "the orcs drink the door". It should say something else. | *i* before more than one | elleth, ellon, edhellen elvish, ered mountains, eryn wood, tawar woodland, ithryn wizards, gwath shadow, aew small bird, loth flower | f2-plural-i, f2-mutation-more |
 | 4 *Ab i vereth* Name the feast | Idris makes a calendar for the wall, and it has the wrong month. | small words and the letter after them: *ed, ab, dan, nef* | ab after, dan back, nef on this side, ed out of, Cerveth July, Narbeleth October, lasbelin autumn, minuial dawn, genediad reckoning | f2-mutation-more, f2-talk-plan |
 | 5 *Fennas* Read the gates | Line three does not fit the letters that they know. Nora finds the key in the picture of the gates. | the mode of Beleriand: a letter for each vowel | fennas doorway, annon great gate, ennyn gates, echant made, ithildin, hîr lord, golodh, pâd step, athrad crossing, sigil necklace | f2-read-tengwar, f2-read-tolkien |
