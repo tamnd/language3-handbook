@@ -7,7 +7,7 @@ A lesson is one Markdown file. The program in `press/` makes the PDF, the EPUB a
 - `books/<target>/<learner>/<level>/book.yaml`: the title, the level, the people and the voices of the book.
 - `books/<target>/<learner>/<level>/NN.md`: unit NN.
 - `pictures/<target>/<name>.yaml` or `pictures/all/<name>.yaml`: the record of a drawing, with the person who made it, the licence and the source.
-- `pictures/<target>/wanted.yaml`: the people of the book, and the icons for things that one can see. The books have no photos.
+- `pictures/<target>/wanted.yaml`: the people of the book, and the icons for things that one can see. The books have no photos. A person without a drawing has a quiet outline of a head.
 - `audio/<name of the book>/NN-NN.m4a`: the sound of a track. A program makes it. It is not in git.
 
 The versions of a unit for different learners have the same dialogues and the same story, and a check compares them. The new words are the same too. The exercises, the pairs of sounds and the explanation are for the learner of that version: a speaker of Vietnamese has other problems with English than a speaker of Chinese.
@@ -56,7 +56,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `words Title` | `word (reading) \| meaning \| example \| picture` | new words. The example has the target language between stars. The picture is the name of a record |
 | `big` | normal text | one idea in very large letters. The last line is small |
 | `note Title` | normal text | a warning or a piece of advice |
-| `pattern` | `part \| part \| part`, then the meanings of the parts, then lines `+ part \| part \| part` | the plan of a sentence with parts that you can change |
+| `pattern` | `part \| part \| part`, then the meanings of the parts, then lines `+ part \| part \| part` | the plan of a sentence with parts that you can change. A part can be empty, for example `+ \| part \| part` or `+ part \| \| part` |
 | `ladder` | `word \| meaning \| note` | words in an order, for example from polite to close |
 | `examples` | `sentence \| meaning` | sentences for a rule |
 | `mistake` | `no: ...`, `yes: ...`, `why: ...` | a mistake that this learner makes |
@@ -67,9 +67,10 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `try` | an exercise | one to four questions at once after new things |
 | `exercise Title` | an exercise | the practice part |
 | `story Title \| meaning` | `sentence \| word = gloss; word = gloss` | the story of the unit |
+| `song Title \| meaning of the title` | `line \| translation`, with an empty line between two verses, then `by: maker, licence` | a short song or poem that is free, with 2 to 16 lines. The translation stands beside each line, and the sound has a pause for breath after each line |
 | `culture Title` | normal text | the page about life |
 | `role` | the name of a card, then lines `- ` | two cards for two people who play the scene |
-| `real kind \| title` | `text \| second part` | a thing from life. The kind is `sign`, `menu`, `chat`, `ticket` or `note`. In a menu the second part is the price. In a chat a line with ` \| me` is from the reader |
+| `real kind \| title` | `text \| second part` | a thing from life. The kind is `sign`, `menu`, `chat`, `ticket` or `note`. In a menu the second part is the price. In a chat a line with ` \| me` is from the reader. A sign is one panel: the title stands small above the lines, and it goes away if the first line says the same |
 | `write Title` | normal text, `start: ...`, `lines: 4`, `= an example` | a text to write by hand. The example goes into the key |
 | `puzzle Title` | `word \| meaning` | a square of letters with 5 to 8 hidden words. The program makes the square. For Chinese and Japanese the words have two or more signs, or use kana |
 | `smile Title` | normal text | one funny true thing. At most one in a unit |
@@ -78,7 +79,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `next` | normal text | one or two sentences about the next unit |
 | `sources` | normal text | the sources of facts and forms |
 
-An exercise has an instruction, items `1. ...`, and answers `= 1. ...`. The program puts the answers in the key at the end of the book. `bank: a / b / c` gives words to choose from. `listen: a / b / c` gives the text that the voice says, one for each item. Each item has one answer that is right, or the key says that others are right too. Say why, if the reason is not clear.
+An exercise has an instruction, items `1. ...`, and answers `= 1. ...`. The program puts the answers in the key at the end of the book. `bank: a / b / c` gives words to choose from. `listen: a / b / c` gives the text that the voice says, one for each item. If the learner answers aloud, or draws or does something, leave the items out: then the page has no lines to write on, and the key has one answer for each text. If all answers are short, the lines are short too. Each item has one answer that is right, or the key says that others are right too. Say why, if the reason is not clear.
 
 ## The shape of a unit
 
@@ -93,6 +94,8 @@ A unit has six steps, always in this order. Each step trains one skill, takes 10
 7. `## write`: write what you hear, a `real chat` or note as a model, and `write` for a short own text. In Chinese and Japanese also the `signs` of the unit.
 8. `culture`: one page about life, with facts that are true, and `sources` after it if the facts need them.
 9. `task`, `can` and `next`. The last line of `next` makes the reader want to know what happens.
+
+The program chooses where each page ends. It keeps a short `talk`, a group of words and the lines of a story together, and it puts `task`, `can` and `next` in one band at the end, so write these three in this order and after everything else. If the last page still has much free space, it gets lines for the learner's own words. You do not need to write a unit for the page.
 
 Not each unit has to look the same. Change the kind of exercise, the kind of `real` thing and the place of `smile`. One time in three units, one step has a surprise: a letter, a map, a recipe, a song that is free, a riddle.
 
