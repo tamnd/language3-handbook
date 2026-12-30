@@ -554,13 +554,50 @@
 
 // ---- The front and the end of the book
 
-#let toc(units) = for x in units { link(label-of(x.unit, 1), context { let (c, on) = flat.get(); block(width: 100%, above: 0mm, below: 0mm, breakable: false, stroke: (bottom: 0.5pt + line-grey), {
-  let text-of = grid(columns: (1fr, 1.25fr), column-gutter: 6mm, align: horizon, { set par(leading: 0.35em); big-type(14.5pt, x.title); linebreak(); text(size: 9.4pt, fill: quiet, x.subtitle) }, { set par(leading: 0.4em); set text(size: 8.8pt); for g in x.goals { block(above: 0mm, below: 1.3mm, grid(columns: (4.4mm, 1fr), icon("check-fat", c, size: 2.8mm), g)) } })
-  let high = calc.max(20mm, measure(block(width: FULL - 20mm, text-of)).height + 6mm)
-    place(left + horizon, box(width: 12mm, height: 12mm, fill: c, align(center + horizon, big-type(17pt, fill: on, str(x.unit)))))
-  block(width: 100%, height: high, inset: (left: 18mm, right: 2mm), align(horizon, text-of))
-}) }) }
-#let cast(items: ()) = grid(columns: (1fr,) * 2, column-gutter: GUT, row-gutter: 6mm, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (24mm, 1fr), column-gutter: 4mm, box(width: 24mm, height: 24mm, clip: true, fill: if p.face != none { white } else { pale(c, 20%) }, stroke: 1pt + ink, radius: 50%, image(if p.face != none { p.face } else { "icons/person.svg" }, width: 24mm, height: 24mm, fit: "cover")), { set par(leading: 0.45em); big-type(15pt, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: 9.4pt, p.about) })) }))
+// A unit in the contents. `wide` is a line over the full page with the goals. The shorter forms stand in two columns, because the goals are also at the start of the unit.
+#let entry(x, form) = link(label-of(x.unit, 1), context {
+  let (c, on) = flat.get()
+  let f = (wide: (20mm, 12mm, 14.5pt, 9.4pt, 17pt), high: (22mm, 12mm, 14pt, 9.8pt, 16pt), pair: (18mm, 11mm, 13pt, 9.4pt, 15pt), tight: (12.8mm, 8.4mm, 12pt, 8.8pt, 12pt)).at(form)
+  let name = { set par(leading: 0.35em); big-type(f.at(2), x.title); linebreak(); text(size: f.at(3), fill: quiet, x.subtitle) }
+  let goals = { set par(leading: 0.4em); set text(size: 8.8pt); for g in x.goals { block(above: 0mm, below: 1.3mm, grid(columns: (4.4mm, 1fr), icon("check-fat", c, size: 2.8mm), g)) } }
+  let all = if form == "wide" { grid(columns: (1fr, 1.25fr), column-gutter: 6mm, align: horizon, name, goals) } else { name }
+  let (from, width) = (f.at(1) + if form == "tight" { 3.6mm } else { 5mm }, if form == "wide" { FULL } else { COL })
+  let high = calc.max(f.at(0), measure(block(width: width - from - 2mm, all)).height + f.at(0) * 0.25)
+  block(width: 100%, height: high, spacing: 0pt, stroke: (bottom: 0.5pt + line-grey), {
+    place(left + horizon, box(width: f.at(1), height: f.at(1), fill: c, align(center + horizon, big-type(f.at(4), fill: on, str(x.unit)))))
+    place(left + horizon, dx: from, block(width: width - from - 2mm, all))
+  })
+})
+#let toc(units, form) = if form == "wide" { for x in units { entry(x, form) } } else {
+  let k = calc.ceil(units.len() / 2)
+  grid(columns: (1fr, 1fr), column-gutter: GUT, ..range(units.len()).map(i => entry(units.at(if calc.even(i) { calc.quo(i, 2) } else { k + calc.quo(i, 2) }), form)))
+}
+// The people of the book. They are larger if they have a page of their own.
+#let cast(items, form: "small") = {
+  let (across, face, name, about, gap) = (one: (1, 48mm, 20pt, 12pt, 12mm), large: (2, 40mm, 16pt, 10.8pt, 20mm), middle: (2, 32mm, 16pt, 10.4pt, 10mm), small: (2, 24mm, 15pt, 9.4pt, 6mm)).at(form)
+  grid(columns: (1fr,) * across, column-gutter: GUT, row-gutter: gap, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (face, 1fr), column-gutter: 4mm, box(width: face, height: face, clip: true, fill: if p.face != none { white } else { pale(c, 20%) }, stroke: 1pt + ink, radius: 50%, image(if p.face != none { p.face } else { "icons/person.svg" }, width: face, height: face, fit: "cover")), { set par(leading: 0.45em); big-type(name, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: about, p.about) })) }))
+}
+// The contents and the people. They share one page if they have room there, and if not, the people have a page of their own. No list leaves a small rest for the next page.
+#let front(contents: [], people: [], units: (), items: ()) = context {
+  let part(title, body) = { block(spacing: 0pt, big-type(20pt, fill: accent.get(), title)); v(5mm, weak: false); block(spacing: 0pt, width: 100%, body) }
+  let fits(body) = measure(block(width: FULL, body)).height <= AREA - 1mm
+  let split(xs, k) = xs.chunks(calc.max(1, calc.ceil(xs.len() / k)))
+  // The first form that has room, on as few pages as possible.
+  let set-on-pages(title, xs, forms) = {
+    for k in range(1, xs.len() + 1) {
+      for form in forms {
+        let pages = split(xs, k).enumerate().map(((i, some)) => if i == 0 { part(title, form(some)) } else { form(some) })
+        if pages.all(fits) { return pages }
+      }
+    }
+    ()
+  }
+  for form in ("wide", "pair") {
+    let all = { part(contents, toc(units, form)); if items != () { v(10mm, weak: false); part(people, cast(items)) } }
+    if fits(all) { return all }
+  }
+  (set-on-pages(contents, units, ("wide", "high", "pair", "tight").map(form => some => toc(some, form))) + set-on-pages(people, items, (if items.len() < 5 { ("one",) } + ("large", "middle", "small")).map(form => some => cast(some, form: form)))).join(pagebreak())
+}
 #let part(body) = { show heading: it => context big-type(26pt, fill: accent.get(), it.body); block(below: 6mm, heading(level: 1, body)) }
 #let answers(title: [], items: ()) = block(breakable: false, above: 3.6mm, below: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
 #let wordlist(items: ()) = {

@@ -162,6 +162,27 @@ class Pages(unittest.TestCase):
             starts, last = query("<starts>"), query("<last>")
         return [b - a - 1 for a, b in zip(starts, [*starts[1:], last])]
 
+    def typst(self, code, name="<x>"):
+        """The metadata with this label in a page of Typst code."""
+        with tempfile.TemporaryDirectory() as t:
+            root = pathlib.Path(t)
+            shutil.copytree(ROOT / "press/icons", root / "icons")
+            shutil.copy(ROOT / "press/book.typ", root)
+            (root / "main.typ").write_text('#import "book.typ": *\n#set page(paper: "a4", margin: (left: L, right: R, top: TOP, bottom: BOT))\n' + code, encoding="utf-8")
+            return [x["value"] for x in json.loads(typst.query(root / "main.typ", name, ignore_system_fonts=True))]
+
+    def test_contents_and_people_have_two_pages_at_most(self):
+        """The people of a book stand together. In release 0.1.7 the last people of a list stood alone on a page."""
+        text = "She cooked for her sister, and now she has her own shop in the city. She asks nobody for help."
+        unit = "(unit: {}, title: [Where are you from?], subtitle: [Say where you are from, and what you are not], goals: ([say where you are from, and ask others],) * 4)"
+        person = f'(name: [Xiaomei], age: "28", about: [{text}], face: none)'
+        cases = [(n, k) for n in (3, 6, 10, 15, 20, 24, 32, 36) for k in (4, 6, 7, 10)]
+        code = "".join(f'#context [#metadata(here().page()) <x>]\n#front(contents: [Contents], people: [People], units: ({", ".join(unit.format(i + 1) for i in range(n))},), items: ({person},) * {k})\n#pagebreak()\n' for n, k in cases)
+        starts = self.typst(code + "#context [#metadata(here().page()) <x>]\n" + "".join(f"#[x#label-of({i}, 1)]" for i in range(1, 37)))
+        pages = {case: b - a for case, a, b in zip(cases, starts, starts[1:])}
+        self.assertEqual({k: v for k, v in pages.items() if v > 2}, {})
+        self.assertEqual([pages[x] for x in ((3, 4), (10, 6), (15, 4), (36, 10))], [1, 1, 1, 2])
+
     def test_a_unit_ends_at_the_end_of_the_page(self):
         self.assertEqual(self.pages("part(ROOM)", "part(ROOM + 5)", "part(ROOM) + part(ROOM)", "part(ROOM) + part(ROOM) + part(10)"), [1, 2, 1, 2])
 
