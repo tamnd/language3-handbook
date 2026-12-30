@@ -1,0 +1,23 @@
+id: es/word-jugo
+file: word-jugo.svg
+title: 'Phosphor: pint-glass'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a glass of water.'
+  vi: 'Biểu tượng: một ly nước.'
+  zh: 图标：一杯水。
+people: 'no'
+language: es
+role: icon
+sha256: ff2f571b9c9d6c861868c1f5495de5325ceb63426316577704cf78ef1286d285
+retrieved: '2026-12-30'
