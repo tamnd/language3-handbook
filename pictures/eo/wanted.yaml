@@ -77,3 +77,4 @@ word-okulvitroj: {show: "an icon: a pair of glasses", search: [icon]}
 word-kuiristo: {show: "an icon: the hat of a cook", search: [icon]}
 word-kajero: {show: "an icon: a notebook", search: [icon]}
 word-instruisto: {show: "an icon: a teacher at a board", search: [icon]}
+word-donaco: {show: "an icon: a present", search: [icon]}
