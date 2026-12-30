@@ -7,7 +7,7 @@ import re
 import uuid
 import zipfile
 
-from .lesson import blocks, changes, fields, glosses, inline, plain, task_parts, write_parts
+from .lesson import blocks, changes, fields, glosses, inline, plain, sounds, task_parts, write_parts
 from .puzzle import square
 from .tracks import SITE
 
@@ -50,7 +50,7 @@ class Epub:
         out = []
         for kind, v in parts:
             if kind == "text":
-                out.append(e(v, False))
+                out.append("".join(f'<span class="ipa">{e(x)}</span>' if is_ipa else e(x, False) for is_ipa, x in sounds(v)))
             elif kind == "target":
                 out.append(f'<span class="t" {self.lang}>{self.parts(v)}</span>')
             elif kind in ("strong", "em"):
@@ -359,6 +359,8 @@ class Epub:
         files["book.css"] = skill_lines(css).replace("ACCENT", b.colour).replace("TINT", mix(b.colour, .1)).encode()
         text = "".join(re.sub(r"<[^>]+>", "", p[2]) for p in pages) + "".join(p[1] for p in pages)
         files |= {f"fonts/{n}": data for n, data in fonts(text).items()} | self.files
+        if "fonts/ipa.ttf" not in files:
+            files["book.css"] = b"\n".join(x for x in files["book.css"].split(b"\n") if b"ipa.ttf" not in x)
         ids = {name: re.sub(r"[^a-z0-9]", "-", "f-" + name) for name in files}
         items = "".join(f'<item id="{ids[n]}" href="{n}" media-type="{MEDIA[n.rsplit(".", 1)[1]]}"' + (' properties="nav"' if n == "nav.xhtml" else ' properties="cover-image"' if n == "images/cover-page.jpg" else ' properties="svg"' if n.endswith("xhtml") and b"<svg" in files[n] else "") + "/>" for n in files)
         spine = "".join(f'<itemref idref="{ids[n + ".xhtml"]}"/>' for n, *_ in pages[:1]) + f'<itemref idref="{ids["nav.xhtml"]}"/>' + "".join(f'<itemref idref="{ids[n + ".xhtml"]}"/>' for n, *_ in pages[1:])

@@ -21,7 +21,7 @@ def plain_one(kind, v):
 def lines_of(block, book):
     """The lines that a voice says for this block: (speaker, text, gap after it in seconds)."""
     narrator = book.head.get("narrator", next(iter(book.people)))
-    rows = [x for x in block.lines if x.strip()]
+    rows = [x for x in block.lines if isinstance(x, str) and x.strip()]
     if block.kind == "talk":
         return [(who, fields(rest, 1)[0], 0.5) for who, _, rest in (x.partition(": ") for x in rows)]
     if block.kind == "words":

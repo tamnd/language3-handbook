@@ -13,8 +13,8 @@ from .epub import Epub
 from .typ import Writer
 
 HERE = pathlib.Path(__file__).parent
-# The file of the EPUB, the signs of the text, and the fonts of the PDF that it comes from. The second one is for the signs that the first one does not have.
-FACES = {"sans-400.ttf": "Commissioner-Regular.ttf", "sans-700.ttf": "Commissioner-Bold.ttf", "title.ttf": "CommissionerDisplay-Bold.ttf"}
+# The file of the EPUB, the signs of the text, and the fonts of the PDF that it comes from.
+FACES = {"sans-400.ttf": "SourceSans3-Regular.ttf", "sans-700.ttf": "SourceSans3-Bold.ttf", "title.ttf": "Baloo2-ExtraBold.ttf"}
 
 
 def small_fonts(folder):

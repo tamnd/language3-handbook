@@ -159,6 +159,9 @@ def curly(text, before=""):
     return re.sub("[\"']", one, text)
 
 
+IPA = re.compile(r"(/[^/\s](?:[^/]*[ˈˌːəɪʊŋθðʃʒɹɚɝæɑɔɛʌɡɾʔ][^/]*)/|\[[^\]]*[ˈˌːəɪʊŋθðʃʒɹɚɝæɑɔɛʌɡɾʔ][^\]]*\])")
+
+
 def inline(text, before=""):
     """The text as a list of (kind, value). `*x*` is the language that the book teaches, and `{x|y}` puts y above x."""
     out, at = [], 0
@@ -184,6 +187,11 @@ def inline(text, before=""):
     if at < len(text):
         out.append(("text", curly(text[at:], text[at - 1] if at else before)))
     return out
+
+
+def sounds(text):
+    """The text in parts (is it a sound script?, part). A script such as /ˈmɔːrnɪŋ/ needs one font for all its signs."""
+    return [(bool(i % 2), x) for i, x in enumerate(IPA.split(text)) if x]
 
 
 def plain(text):
