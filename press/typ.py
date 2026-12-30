@@ -16,7 +16,7 @@ def s(text):
 # The blocks that a sentence before them leads to.
 LEADS_TO = ("role", "real", "say", "tones", "pitch", "pattern", "ladder", "examples", "table", "signs", "strokes")
 # The blocks that give parts of a page and not one field.
-PARTS = ("step", "talk", "story", "exercise", "culture", "task")
+PARTS = ("step", "talk", "story", "exercise", "culture", "task", "signs")
 WIDE = ("role", "pictures", "strokes")
 
 
@@ -24,6 +24,7 @@ class Writer:
     def __init__(self, book):
         self.book, self.labels = book, book.labels
         self.key = []       # (unit, title, answers)
+        self.sources = []   # (unit, lines)
 
     # Text inside a block
 
@@ -115,7 +116,7 @@ class Writer:
             text = self.block(b, u)
             if not text.strip():
                 continue
-            if b.kind in PARTS:
+            if b.kind in PARTS or b.kind == "words" and not self.many_pictures(b):
                 out.append(text)
             else:
                 wide = b.kind in WIDE or b.kind == "words" and self.many_pictures(b)
@@ -202,8 +203,10 @@ class Writer:
                 pics.append(f"(word: {self.target(word)}, meaning: {self.x(meaning)}, photo: {self.photo(pic)})")
             else:
                 items.append(f"(word: {self.target(word)}, reading: {self.x(reading) if reading else '[]'}, meaning: {self.x(meaning)}, example: {self.x(example) if example else '[]'})")
-        out = f"#words(title: {self.x(b.title)}, qr: {self.qr(b)}, items: {self.list(items)})" if items else ""
-        return out + (f"\n#wordpics(items: {self.list(pics)})" if pics else "")
+        args = f"(title: {self.x(b.title)}, qr: {self.qr(b)}, items: {self.list(items)})"
+        if self.many_pictures(b):
+            return (f"#words{args}\n" if items else "") + f"#wordpics(items: {self.list(pics)})"
+        return " + ".join(([f"wordrows{args}"] if items else []) + ([f"n([#wordpics(items: {self.list(pics)})], gap: 3.4mm)"] if pics else []))
 
     def b_note(self, b, u):
         return f"#note(title: {self.x(b.title)})[{self.flow(b.lines, u)}]"
@@ -272,10 +275,11 @@ class Writer:
             if line.strip():
                 sign, reading, meaning, about, more = fields(line, 5)[:5]
                 out.append(f"(sign: {self.target(sign)}, reading: {self.x(reading)}, meaning: {self.x(meaning)}, about: {self.x(about) if about else '[]'}, more: {self.target(more) if more else '[]'})")
-        return f"#signs(title: {self.x(b.title) if b.title else '[]'}, items: {self.list(out)})"
+        return (f"n([#h3({self.x(b.title)})], gap: 7mm, glue: true) + " if b.title else "") + f"signs({self.list(out)}).flatten()"
 
     def b_sources(self, b, u):
-        return f"#sources(head: {self.x(self.labels['sources'])})[{self.flow(b.lines, u)}]"
+        self.sources.append((u, b.lines))       # they stand at the end of the book
+        return ""
 
     def b_story(self, b, u):
         translation, pic = (b.args + ["", ""])[:2]
@@ -335,6 +339,7 @@ class Writer:
             steps = self.list(f"(skill: {s(x.args[0])}, name: {self.x(l[x.args[0]])}, title: {self.x(x.title)})" for x in lesson.steps())
             first = next((self.block(x, u) for x in lesson.blocks if x.kind == "first"), "")
             here = list(dict.fromkeys(line.partition(": ")[0] for x in lesson.blocks if x.kind == "talk" for line in x.lines if line.strip()))
+            out.append(f"#paint(rgb({s(b.colour)}))")
             out.append(f"#opener(first: {f'[{first}]' if first else 'none'}, people: {self.crowd(here[:3]) if not self.book.picture(h.get('picture')) else '()'}, steps: {steps}, unit: {u}, name: {self.x(self.unit(u))}, title: {self.target(h['title'])}, subtitle: {self.x(h['subtitle'])}, goals: {self.list(self.x(g) for g in h['goals'])}, goals-label: {self.x(l['goals'])}, "
                        f"photo: {self.photo(h.get('picture'))}, running: {self.target(h['title'])})")
             out.append(f"#flow(unit: {s(str(u))}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind != 'first'], u)})")
@@ -352,6 +357,8 @@ class Writer:
         out.append(f"#conf.update(c => c + (running: {self.x(l['allwords'])}))\n#part({self.x(l['allwords'])})\n{self.parts(inline(l['wordlist_about']))}\n#wordlist(items: " +
                    self.list(f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.x(m)}, {s(str(u))})" for w, r, m, u in b.wordlist()) + ")\n#pagebreak(weak: true)")
         out.append(f"#conf.update(c => c + (running: {self.x(l['about'])}))\n#part({self.x(l['about'])})\n" + "\n\n".join(self.parts(inline(x)) for x in b.about()))
+        if self.sources:
+            out.append(f"\n#h3({self.x(l['sources'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(f"*{self.unit(u)}.* " + self.flow(lines, u) for u, lines in self.sources))
         if b.used:
             out.append(f"\n#h3({self.x(l['pictures'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(self.parts(inline(x)) for x in b.credits()))
         return "\n".join(out)

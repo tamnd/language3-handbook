@@ -70,7 +70,7 @@
 #let writeline = block(width: 100%, height: 4.6mm, stroke: (bottom: 0.7pt + quiet))
 #let rb(base, reading) = context {
   let r = text(font: sans, size: 0.58em, weight: 500, reading)
-  let w = calc.max(measure(r).width, measure(base).width)
+  let w = calc.max(measure(r).width + 0.28em.to-absolute(), measure(base).width)     // two readings do not touch
   box(width: w, inset: (top: 0.62em), { place(top + center, dy: -0.7em, r); align(center, base) })
 }
 #let ipa(body) = body
@@ -137,7 +137,7 @@
   // 2. The pages.
   let pages = (); let cur = (); let y = 0mm
   let total(gs) = { let s = 0mm; for (i, g) in gs.enumerate() { s += g.h + if i > 0 { g.gap } else { 0mm } }; s }
-  let column(gs, x, y, extra) = { let out = (); let at = y; for (i, g) in gs.enumerate() { if i > 0 { at += g.gap + extra }; out.push((x: x, y: at, w: COL, body: g.body)); at += g.h }; out }
+  let column(gs, x, y, extra) = { let out = (); let at = y; for (i, g) in gs.enumerate() { if i > 0 { at += g.gap + if g.gap > 0mm { extra } else { 0mm } }; out.push((x: x, y: at, w: COL, body: g.body)); at += g.h }; out }
   // The room that a part needs for a good start on a page.
   let least(i) = {
     if i >= segs.len() { return 0mm }
@@ -181,7 +181,7 @@
           if k == 0 or (room < 55mm and y > 0mm) { if y > 0mm { pages.push(cur); cur = (); y = 0mm; continue }; k = 1 }
           let m = k
           while m < gs.len() and total(gs.slice(k, m + 1)) <= room { m += 1 }
-          let loose(xs) = if xs.len() < 2 { 0mm } else { calc.min(2.4mm, calc.max(0mm, (room - total(xs)) / (xs.len() - 1))) }
+          let loose(xs) = { let k = xs.slice(1).filter(g => g.gap > 0mm).len(); if k == 0 { 0mm } else { calc.min(2.4mm, calc.max(0mm, (room - total(xs)) / k)) } }
           cur += column(gs.slice(0, k), 0mm, y + gap, loose(gs.slice(0, k))) + column(gs.slice(k, m), COL + GUT, y + gap, loose(gs.slice(k, m)))
           gs = gs.slice(m); pages.push(cur); cur = (); y = 0mm
         }
@@ -210,7 +210,9 @@
 // ---- Cover and opener
 
 // People who stand on a line.
-#let crowd(people, high) = stack(dir: ltr, spacing: 3mm, ..people.map(p => image(p, height: high)))
+// All drawings of people have the same scale, so a bird or a child stays small.
+#let tall(p) = float(read(p).match(regex("viewBox=\"\S+ \S+ \S+ ([\d.]+)\"")).captures.at(0))
+#let crowd(people, high) = { let most = calc.max(..people.map(tall)); box(height: high, stack(dir: ltr, spacing: 3mm, ..people.map(p => box(height: high, align(bottom, image(p, height: high * (tall(p) / most))))))) }
 
 #let cover(photo: none, focus: 50%, people: (), name: "", title: "", subtitle: "", level: "", state: "", color: black, size: 78pt) = page(margin: 0pt, footer: none, {
   let top-height = 196mm
@@ -264,7 +266,7 @@
           link(x.at("to", default: label-of(unit, i + 1)), block(above: 0mm, below: 1.2mm, width: 100%, height: 10.4mm, fill: pale(k.at(0), 14%), {
             place(top + left, polygon(fill: k.at(0), (0mm, 0mm), (14mm, 0mm), (11.5mm, 10.4mm), (0mm, 10.4mm)))
             place(top + left, dx: 2.6mm, dy: 1.9mm, icon(k.at(3), k.at(2), size: 6.6mm))
-            place(left + horizon, dx: 17mm, { set par(leading: 0.3em); text(size: 7.8pt, weight: 700, fill: k.at(1), x.name); h(2mm); text(size: 10.4pt, weight: 700, x.title) })
+            place(left + horizon, dx: 17mm, block(width: COL - 19mm, { set par(leading: 0.3em, spacing: 0pt); text(size: 7.8pt, weight: 700, fill: k.at(1), x.name); h(2mm); text(size: if measure(x.title).width > COL - 38mm { 9pt } else { 10.4pt }, weight: 700, x.title) }))
           }))
         })
       if first != none { v(5mm); first }
@@ -302,16 +304,14 @@
 
 // ---- Words
 
-#let words(title: [], qr: none, items: ()) = context {
-  let c = accent.get()
-  block(width: 100%, spacing: 0pt, fill: pale(flat.get().at(0), 24%), inset: (x: 3mm, y: 2.4mm), headline(qr, big-type(12pt, fill: c, title)))
-  layout(size => {
-    let row(x) = block(width: 100%, spacing: 0pt, inset: (x: 3mm, y: 1.75mm), stroke: (bottom: 0.6pt + pale(flat.get().at(0), 46%)), grid(columns: (29%, 1fr), column-gutter: 3mm,
-      { set par(leading: 0.35em); text(size: 11pt, weight: 700, x.word); if x.reading != [] { linebreak(); text(size: 8pt, fill: quiet, x.reading) } },
-      { set par(leading: 0.42em, spacing: 0.5em); x.meaning; if x.example != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.example) } }))
-    if size.width > 120mm and items.len() > 3 { let k = calc.ceil(items.len() / 2); grid(columns: (1fr, 1fr), column-gutter: GUT, items.slice(0, k).map(row).join(), items.slice(k).map(row).join()) } else { items.map(row).join() }
-  })
-}
+#let wordhead(title, qr) = context block(width: 100%, spacing: 0pt, fill: pale(flat.get().at(0), 24%), inset: (x: 3mm, y: 2.4mm), headline(qr, big-type(12pt, fill: accent.get(), title)))
+#let wordrow(x) = context block(width: 100%, spacing: 0pt, breakable: false, inset: (x: 3mm, y: 1.75mm), stroke: (bottom: 0.6pt + pale(flat.get().at(0), 46%)), grid(columns: (29%, 1fr), column-gutter: 3mm,
+  { set par(leading: 0.35em); text(size: 11pt, weight: 700, x.word); if x.reading != [] { linebreak(); text(size: 8pt, fill: quiet, x.reading) } },
+  { set par(leading: 0.42em, spacing: 0.5em); x.meaning; if x.example != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.example) } }))
+// A list over the full width has two columns.
+#let words(title: [], qr: none, items: ()) = { wordhead(title, qr); let k = calc.ceil(items.len() / 2); grid(columns: (1fr, 1fr), column-gutter: GUT, items.slice(0, k).map(wordrow).join(), items.slice(k).map(wordrow).join()) }
+// A list in a column has one part for each word, so it can go on in the next column.
+#let wordrows(title: [], qr: none, items: ()) = (narrow(wordhead(title, qr), glue: true), ..items.map(x => narrow(wordrow(x), gap: 0mm))).flatten()
 #let wordpics(items: ()) = layout(size => {
   let k = if size.width > 120mm { calc.min(6, items.len()) } else { calc.min(3, items.len()) }
   let h = if size.width > 120mm { 30mm } else { 24mm }
@@ -434,13 +434,9 @@
 }
 
 // Characters. The sign is large, and beside it the sound, the meaning, a help for the memory and words with it.
-#let signs(title: [], items: ()) = context {
-  let c = accent.get()
-  if title != [] { h3(title) }
-  layout(size => grid(columns: if size.width > 120mm { (1fr, 1fr) } else { (1fr,) }, column-gutter: GUT, row-gutter: 3.4mm, ..items.map(x => block(breakable: false, grid(columns: (19mm, 1fr), column-gutter: 3.4mm,
-    box(width: 19mm, height: 19mm, fill: pale(c, 10%), align(center + horizon, text(size: 38pt, fill: c, top-edge: "bounds", bottom-edge: "bounds", x.sign))),
-    { set par(leading: 0.42em, spacing: 0.55em); text(size: 11pt, weight: 700, x.reading); h(1.6mm); x.meaning; if x.about != [] { parbreak(); text(size: 8.8pt, fill: quiet, x.about) }; if x.more != [] { parbreak(); text(size: 9.6pt, weight: 600, x.more) } })))))
-}
+#let signs(items) = items.map(x => n(gap: 3.4mm, context { let c = accent.get(); grid(columns: (19mm, 1fr), column-gutter: 3.4mm,
+  box(width: 19mm, height: 19mm, fill: pale(c, 10%), align(center + horizon, text(size: 38pt, fill: c, top-edge: "bounds", bottom-edge: "bounds", x.sign))),
+  { set par(leading: 0.42em, spacing: 0.55em); text(size: 11pt, weight: 700, x.reading); h(1.6mm); x.meaning; if x.about != [] { parbreak(); text(size: 8.8pt, fill: quiet, x.about) }; if x.more != [] { parbreak(); text(size: 9.6pt, weight: 600, x.more) } }) }))
 #let sources(head: [], body) = { label(head); v(1.6mm, weak: false); set text(size: 7.9pt, fill: quiet); set par(leading: 0.45em, spacing: 0.6em); body }
 
 // Two cards for two people. Each one sees only one side.
