@@ -37,3 +37,7 @@ word-deureosseoyo: {show: "an icon: an ear", search: [icon]}
 word-sseosseoyo: {show: "an icon: a pencil", search: [icon]}
 word-gochu: {show: "an icon: a chili pepper", search: [icon]}
 word-baechu: {show: "an icon: a leaf", search: [icon]}
+word-norae: {show: "an icon: two notes of music", search: [icon]}
+word-yeonghwa: {show: "an icon: a television", search: [icon]}
+word-undong: {show: "an icon: a football", search: [icon]}
+word-joahaeyo: {show: "an icon: a heart", search: [icon]}
