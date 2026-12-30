@@ -1,1 +1,0 @@
-- Added: Units 16 to 20 of the Vietnamese course book for English speakers: weather and clothes, illness and medicine, a day at the sea, messages and signs, and a family dinner with a full self check of level A1. The first book is complete.
