@@ -1,2 +1,2 @@
-- Added: Units 1 to 5 of the second Sindarin course book for English speakers, level F2, with its own story of a poem on a wall.
+- Added: Units 1 to 6 of the second Sindarin course book for English speakers, level F2, with its own story of a poem on a wall.
 - Fixed: The first Sindarin book gives the right stress for adbedo and linnathon.
