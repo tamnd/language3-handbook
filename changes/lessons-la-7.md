@@ -1,2 +1,2 @@
 - Changed: Units 1, 2, 4, 5 and 6 of the second Latin course book for English speakers are shorter, and some sentences in units 1, 3 and 4 are more exact.
-- Added: Unit 7 of the second Latin course book (A2) for English speakers.
+- Added: Units 7 and 8 of the second Latin course book (A2) for English speakers.
