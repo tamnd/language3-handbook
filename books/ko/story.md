@@ -72,11 +72,11 @@ The answer: Imo is ㅁㅅ (*말순*), she takes the labels, and room 4 is her sc
 | --- | --- | --- |
 | 1 | *ㅏ ㅣ ㅗ ㅜ ㅛ ㅠ*, *ㅇ ㄴ ㅁ ㅂ* | *나나, 바나나, 우유, 오이, 마이, 노아, 이모* |
 | 2 | *ㅓ ㅡ ㅐ ㅔ ㅕ*, *ㄱ ㄷ ㄹ ㅅ ㅎ*, and at the end *ㄴ ㅁ ㅇ ㄱ* | *사람, 나라, 한국, 미국, 이름, 학생* |
-| 3 | *ㅈ ㅊ ㅋ ㅌ ㅍ ㅆ*, *ㅑ ㅖ ㅘ*, and at the end *ㄹ ㅂ ㅅ ㅆ ㅄ* | *물, 술, 밥, 김치, 화장실, 있어요, 없어요* |
-| 4 | *ㄲ ㄸ ㅃ ㅉ*, *ㅝ ㅟ*, and at the end *ㄷ ㅈ ㅊ ㅋ ㅌ ㅍ* | *뭐, 또, 꽃, 찌개* |
-| 5 | *ㅙ ㅚ ㅞ ㅢ ㅒ*, and the pairs at the end *ㄶ ㅀ ㄺ ㄵ* | *왜, 회, 의자, 많이* |
+| 3 | *ㅈ ㅊ ㅆ*, *ㅖ ㅘ*, and at the end *ㄹ ㅂ ㅅ ㅆ ㅄ* | *물, 술, 밥, 화장실, 있어요, 없어요* |
+| 4 | *ㅋ ㅌ ㅍ ㄲ ㄸ*, *ㅑ ㅝ ㅟ*, and at the end *ㄷ ㅈ ㅊ ㅋ ㅌ ㅍ* | *뭐, 핸드폰, 쓰레기, 책* |
+| 5 | *ㅃ ㅉ*, *ㅙ ㅚ ㅞ ㅢ ㅒ*, and the pairs at the end *ㄶ ㅀ ㄺ ㄵ* | *왜, 회, 의자, 많이* |
 
-A unit shows all its words in Hangul, also when a letter comes later. The table says what the learner writes by hand.
+A unit shows all its words in Hangul, also when a letter comes later. The table says what the learner writes by hand. The order of the strokes is not in the spelling rules. The guide of the National Institute of Korean Language gives only the general rule: left before right, top before bottom. The order of each letter in the books comes from two Korean pages for children, which agree.
 
 ## The units
 
@@ -105,8 +105,8 @@ A unit shows all its words in Hangul, also when a letter comes later. The table 
 - Goal: say what there is and where it is.
 - Happens: A bottle for water has the label *술*. Mai reads *물*. It is the plum liquor of Imo.
 - Pattern: *... 있어요, ... 없어요.* Second small thing: place + *에*.
-- Words: *있어요, 없어요, 에, 어디, 여기, 물, 술, 밥, 김치, 냉장고, 방, 화장실, 안경, 문*.
-- Sound: *ㅈ ㅊ*, *ㅂ ㅍ* and *ㅅ ㅆ*, and *없어요*. Real: a note on the fridge. Culture: the house without a 4.
+- Words: *있어요, 없어요, 에, 어디, 여기, 물, 술, 밥, 냉장고, 방, 화장실, 안경*. Only with a gloss: *김치, 문*.
+- Sound: *ㅈ ㅊ* and *ㅅ ㅆ*, and *없어요*. Real: a note on the fridge. Culture: the house without a 4.
 - Surprise: *안경이 없어요*, says Imo, with the glasses on her head, and gives Mai a letter to read. The letter says *201호*, the room where Mai has her class from unit 4. At night there is a sound behind the door without a number: *사각사각*.
 
 ### 4. 이거 누구 거예요?
