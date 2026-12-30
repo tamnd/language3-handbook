@@ -1,3 +1,0 @@
-- Fixed: units 11 to 15 of the Spanish course for English speakers, after a second reading: two unnatural sentences in exercises, a bus that "is" at eight, an age, a word that was never taught, the word for shower in Mexico and in Spain, and *le gustan*, which now has its rule.
-- Fixed: the same shared lines in units 11 to 15 of the first Spanish book for Vietnamese speakers.
-- Added: units 4 to 10 of the Spanish course for Chinese speakers: things, food, colours, prices, time, and what people do every day.
