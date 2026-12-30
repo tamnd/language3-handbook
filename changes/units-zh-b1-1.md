@@ -1,0 +1,2 @@
+- Added: Units 1 to 3 of the first B1 book of Chinese for English speakers.
+- Fixed: Corrections in units 2 and 19 to 24 of the second Chinese book (A2) after a second reading.
