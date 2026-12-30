@@ -91,7 +91,7 @@ In unit 1 Hà opens a box with the label *NO ABRIR* and finds a recorder with a 
 - There is no past in this book, and no future with *-ré*. What happened thirty years ago is told in the present, with a photo, a letter or the tape.
 - A form from a later unit is only allowed as a whole piece with a gloss. *¿Me da ...?*, *pase*, *espera* are such pieces.
 - Nouns stand in the lists with *el* or *la*, from unit 3 on. *El agua* and *la mano* get one line of warning.
-- In the lists of units 1 to 3 the word has its syllables in brackets, and the strong one is in capitals: *hola (O-la)*. After unit 3 only the accent rule helps.
+- In the lists of units 1 to 3 the word has its sound in brackets, in the spelling of the learner, and the strong syllable is in capitals. For Vietnamese readers: *hola (Ô-la)*, *adiós (a-ĐIÔX)*. After unit 3 only the accent rule helps.
 - For Vietnamese readers: the accent mark shows a strong syllable. It is not a tone. This is the first trap, and it comes back in units 1, 3, 8 and 14.
 - Many units have a riddle of three lines, *¿Quién soy?*, about a thing of the unit. The learner writes one in units 6, 12 and 20.
 - Units 6, 12 and 20 review. They have no large new pattern.
@@ -105,7 +105,7 @@ In unit 1 Hà opens a box with the label *NO ABRIR* and finds a recorder with a 
 - Happens: Hà brings a wet recorder to the shop. Fermín hears *Ja* and laughs politely. She has to wait. Under the counter stands a box: *NO ABRIR*. She thinks that Abril is the girl with the bicycle, and reads "not Abril". She is not Abril, so she may open it.
 - Pattern: *Soy ... Me llamo ...* Second small thing: *no* before *soy*.
 - Words: *hola, buenos días, adiós, mucho gusto, soy, me llamo, ¿cómo te llamas?, yo, sí, no, por favor, gracias, perdón*.
-- Sound: *h* is silent, *j* is not; the strong syllable. Real: the sign above the door. Culture: the greeting when one enters a small shop.
+- Sound: *h* is silent, *j* is not; the strong syllable. Real: the sign above the door. Culture: one stops a talk to greet a person who comes in.
 - In Spain: *gracias* with the *th* of English.
 - Surprise: the tape says *Hola. Soy yo.* But who is *yo*?
 - Covers: a1-greet, a1-name, a1-ser, a1-llamarse, a1-no.
@@ -116,7 +116,7 @@ In unit 1 Hà opens a box with the label *NO ABRIR* and finds a recorder with a 
 - Happens: Fermín asks if Hà can hear why the fan is ill. She can. So she gets work. He says that he has a team of six people. Hà brings six coffees, and the team are the machines.
 - Pattern: *Él es ... Ella es ...*, with *-o* and *-a*. Second small thing: *Soy de ...*
 - Words: *¿quién?, él, ella, de, ¿de dónde?, y, también, técnico/técnica, amigo/amiga, vecino/vecina, mexicano/mexicana, vietnamita, nuevo/nueva, viejo/vieja*.
-- Sound: the end *-o* and *-a*, never swallowed; *r* in *Ramón* and in *Mercedes*. Real: the labels on the machines. Culture: *don* and *doña*.
+- Sound: a statement and a question with the same words, *Es viejo. ¿Es viejo?* Real: the labels on the machines. Culture: *don* and *doña*.
 - In Spain: *¿Quiénes sois?* for *¿Quiénes son?*
 - Surprise: Hà cleans a little more of the tape: *Estoy en tu casa.*
 - Covers: a1-person, a1-origin-job, a1-gender-people, a1-question.
@@ -127,9 +127,9 @@ In unit 1 Hà opens a box with the label *NO ABRIR* and finds a recorder with a 
 - Happens: Abril took the fan to a customer. But it was the wrong fan: the shelf is empty where Ramón stood. They telephone from house to house. On the telephone he is always "in the kitchen, he is well, he says no".
 - Pattern: *está en ...* Second small thing: *estoy bien*, and *usted está*.
 - Words: *¿dónde?, está, en, aquí, la casa, la calle, el baño, la cocina, la puerta, la mesa, el ventilador, bien, mal, ahora*.
-- Sound: two vowels that meet, *está aquí*; the strong last syllable in *está*, *aquí*. Real: a chat of Abril. Culture: *¿Bueno?* on the telephone.
+- Sound: how to find the strong syllable of a new word; two vowels that meet, *está aquí*. Real: a chat of Abril. Culture: *¿Bueno?* on the telephone.
 - In Spain: one answers with *¿Sí?* or *¿Diga?*
-- Surprise: Ramón stands in the papelería. Ofelia has kept him for an hour, because at her place it is hot. And she whispers: "Who opened the box?"
+- Surprise: Ramón stands in the papelería. Ofelia has kept him for an hour, because at her place it is hot. And she whispers: "Is the box open now?"
 - Covers: a1-estar-place, a1-usted, a1-hear-place, a1-articles.
 
 ### 4. ¿Qué es esto?
