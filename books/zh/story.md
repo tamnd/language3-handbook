@@ -14,9 +14,9 @@ A small shop for rice noodles in Nanning, in the south of China. The sign says �
 
 **汤姆 (Tom, 30)** is English and teaches English at a school near the shop. He wants to belong to the place. Fault: when he does not understand, he says 好. Secret: he told his mother that he speaks Chinese well, and in unit 20 she comes to hear it.
 
-**王叔叔 (王大明, 68)** comes into the shop at the end of unit 3, and nobody knows him. In unit 6 he moves in next door. Fault: he corrects everything and says 不对. Secret: he and the father of the sisters opened the shop together, and the red chair was his.
+**王叔叔 (王大明, 68)** comes into the shop at the end of unit 3, and nobody knows him. In unit 6 he moves in next door. Fault: he corrects everything and says 不对. Secret: he and the father of the sisters opened the shop together, and the red chair was his. The sisters say 叔叔 and not 伯伯: 叔叔 is for a man of the age of the father or a little younger, 伯伯 is for a man who is older than the father ([Wiktionary, 叔叔](https://en.wiktionary.org/wiki/叔叔), [伯伯](https://en.wiktionary.org/wiki/伯伯)).
 
-**爸爸 (李爸爸, 67)** lives in 扬美 (Yángměi), an old town on the river, west of the city. He speaks little. We see him in a photo in unit 4, hear him in unit 19 and meet him in unit 20. **妈妈** is the mother of Tom: a voice on the phone in unit 2, and a guest in unit 20. Her name is Susan. The mother of the sisters is dead. Nobody says more about it than one line in unit 4.
+**爸爸 (李爸爸, 69)** lives in 扬美 (Yángměi), an old town on the river, west of the city. He speaks little. We see him in a photo in unit 4, hear him in unit 19 and meet him in unit 20. **妈妈** is the mother of Tom: a voice on the phone in unit 2, and a guest in unit 20. Her name is Susan. The mother of the sisters is dead. Nobody says more about it than one line in unit 4.
 
 **陈阿姨 (Auntie Chen, 60)** is a small person from unit 4 on. She eats at the shop every day, asks everybody everything and remembers each answer. She has a son and a daughter, and a red umbrella. **林美 (Lin Mei, 26)** is the American of unit 2. She is a student and lives at the school.
 
