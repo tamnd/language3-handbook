@@ -33,7 +33,7 @@ Each name lies at the start and is true at the end. *Nōmen atque ōmen*, "a nam
 
 **Vērus**, about 30, brother of Fēlīx, is not seen before unit 20. He left debts in the tavern, went home to Gades to buy oil, and passed Fēlīx on the sea. He does not know that Fēlīx cannot read, because Fēlīx has always hidden it.
 
-Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *coquus* (a cook). Only Rogāta, who sells fish (units 6, 8, 10, 12 and 15), and *medicus*, a doctor (unit 9), speak in a `talk`.
+Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *coquus* (a cook). Only Rogāta, who sells fish (units 6, 8, 10, 12 and 15), and *medicus*, a doctor (units 9 and 18), speak in a `talk`.
 
 Fēlīx and Tacita are friends. A love story is not said. Write honestly about slavery: jokes go up, at the owner or at bad luck, and never at a person because she is a slave.
 
@@ -274,16 +274,17 @@ Day 22. Hilara is at the market. The raven repeats what he has heard in the last
 - **Real:** *VENI : VIDI : VICI*, the board that Caesar carried in a triumph (Suetonius, Divus Iulius 37). On the culture page the raven of a shoemaker, who said *Opera et impensa periit* to Augustus (Macrobius, Saturnalia 2.4.30).
 - **Surprise:** *Cui dīxistī?* *Corvō.* *Et quid mihi dīxistī?* *Nihil.* Then she turns it round: *"Frātrem nōn habeō!" Cui hoc dīxistī?* *Tibi.* Both faults in the same words. He wants to read the letter himself, and she talks before she thinks: *Num legere potes?* He takes his bag and goes.
 
-### 18. *Ignōsce mihi* Ask for a favour, and say thank you
+### 18. *Ignōsce mihi* Ask for a favour, and say sorry
 
-Day 23 and 24. Fēlīx sleeps at the harbour. Tacita comes with bread and says sorry. He tells Hilara the truth about Vērus.
+Day 23 and 24. Fēlīx slept on a boat in the harbour and is ill. The doctor of unit 9 comes back and is wrong again. Tacita comes with bread. She says nothing: she holds up a board. He reads it. Then he tells Hilara the truth about Vērus.
 
-- **Pattern:** *dā, ignōsce, adiuvā mihi* or *mē* with *quaesō*; *grātiās tibi agō, grātiās eī agō*.
-- **Ill:** he slept outside. *Caput mihi dolet. Aeger sum.*
-- **Words:** ignōsce, aeger, dolet, adiuvā, accipe, crēde, redī, age, dōnum, manus, sōlus, lacrima, adhūc, amīcitia, tam.
-- **Sound:** *gn* and *ng*: *ignōsce, magnus, longus*.
-- **Real:** note: Tacita writes in large letters the first words that Fēlīx reads alone: *IGNOSCE. REDI.* (ours).
-- **Surprise:** he says to Hilara with a red face: *Vērus frāter meus est.* She goes on washing cups. *Sciō. Nāsum habēs.* And to Tacita: *Nōlī legere. Docē mē!*
+- **Pattern:** *dā corvō, Tacitae, frātrī, eī*; *ignōsce mihi, adiuvā mē* with *quaesō*; *grātiās tibi agō, grātiās Hilarae agō*.
+- **Ill:** *Caput mihi dolet. Aeger sum. Quid tibi dolet?*
+- **Words:** ignōsce, adiuvā, accipe, redī, dōnum, amīcitia, aeger, dolet, sōlus, frīgidus, mē, tam, adhūc.
+- **Sound:** long and short o: *dōnum, bonum*, *sōlus, bonus*.
+- **Real:** the board of Tacita in large letters: *IGNOSCE MIHI. ACCIPE PANEM. REDI.* (ours). On the culture page Cato and his cabbage (On farming 156 and 157).
+- **Surprise:** he reads *Ignōsce, redī*, his first words, and to Tacita he says *Nōlī legere. Docē mē!* To Hilara with a red face: *Vērus frāter meus est.* She goes on washing cups. *Sciō. Nāsum habēs.*
+- The last exercise is a short review with one item for each unit from 12 to 17.
 
 ### 19. *Vērus Fēlīcī s. d.* Read a wall and a letter
 
