@@ -6,6 +6,7 @@ This is the plan of the 20 units of English, level A1. Every book that teaches E
 
 - American English in spelling, words and voices: diner, store, neighbor, pants, two fifty.
 - The new words below are the only words of the `words` blocks. A word stands in one unit only. Any other word that is not in a unit before gets a gloss on its line, at most two or three in a line. A word with a gloss is not learned: gloss it again when it comes back, until it stands in a list.
+- These words had only a gloss in units 1 to 3: cup, for, or, too, job, friend, not, sure, man, woman, his, her, look at, smile, say, here, year, good, luck, kitchen, great, grandmother, pan, really, counter, next to, diner, I don't know, I have, minute, smell, help, table, today, very, eat, this, note, bread, butter, salt. The numbers 1 to 12 are taught in unit 3.
 - Grammar goes up to the pattern of the unit and no further. This book has no past, no future with *will* or *going to*, and no comparative. A form from a later unit is only allowed as a whole chunk with a gloss.
 - Only Linh, Ruth, Sam and Wei speak in `talk`, because only they have voices. All the other people speak in the `story`, which Ruth's voice reads.
 - An English line never needs the learner's mother tongue. A joke or a mistake that only works for one language goes into the explanation.
@@ -15,7 +16,7 @@ This is the plan of the 20 units of English, level A1. Every book that teaches E
 
 ## The place
 
-Cedar Bend is a small invented town in Ohio. Ruth's Diner stands next to the bus station on First Street, across from the bank. It opens at 5:30 in the morning and closes at 3:00 in the afternoon, so it never serves dinner. This is important in units 9, 12 and 15. Bus number 9 starts at the station. The Cedar Bend Bus Company has its office behind the station. The story goes from the end of August (unit 1) to June (unit 20).
+Cedar Bend is a small invented town in Ohio. Ruth's Diner stands next to the bus station on First Street, across from the bank. On the same side come the bus station, the diner, and then the store on the corner. On the other side come the park, the bank on its corner, the library and the school. The diner opens at 5:30 in the morning and closes at 3:00 in the afternoon, so it never serves dinner. This is important in units 9, 12 and 15. Bus number 9 starts at the station. The Cedar Bend Bus Company has its office behind the station. The story goes from the end of August to June. Units 1 to 3: August and September. Units 4 to 7: October and November. Units 8 to 11: December to February. Units 12 to 15: March and April. Units 16 to 19: May. Unit 20: June.
 
 ## The people
 
@@ -27,7 +28,7 @@ Cedar Bend is a small invented town in Ohio. Ruth's Diner stands next to the bus
 
 ## Jokes that come back
 
-Use each one a few times, never two in one scene: *the egg thing* (a word that you forgot plus *thing*), names on cups (LYNN, WAY), *No, I'm an accountant*, Wei's *four minutes*, and the soup that nobody orders.
+Use each one a few times, never two in one scene: *the egg thing* (a word that you forgot plus *thing*), names on cups (LYNN, WAY), *No, I'm an accountant*, Wei's *four minutes*, and the soup that nobody in the town orders. (Frank asks for it in unit 3, because he is not from the town.)
 
 ## The units
 
@@ -58,8 +59,8 @@ Use each one a few times, never two in one scene: *the egg thing* (a word that y
 - Patterns: Can I have ...? I'd like ...; a number and -s.
 - Words: coffee, tea, soup, egg, sandwich, milk, sugar, hot, iced, with, to go, anything else, how much, dollar. Also the numbers 1 to 12 and prices.
 - Sound: final *k*. Real: menu, note with the recipe.
-- Surprise: the polite man at table two leaves a note: he would like one more thing, the diner. His name is Frank Hill.
-- End: Ruth reads the note, says nothing and puts it into the lost-and-found box.
+- Surprise: the polite man at table two leaves a note: he would like one more thing, the diner. His name is Frank Hill. Linh reads the note, too.
+- End: Ruth holds the note far from her eyes, reads it, says nothing and puts it into the lost-and-found box.
 
 ### 4. Is this your phone?
 
@@ -69,7 +70,7 @@ Use each one a few times, never two in one scene: *the egg thing* (a word that y
 - Words: phone, key, glasses, bag, umbrella, shoe, book, photo, box, this, these, old, red, lost.
 - Sound: the extra syllable in boxes, glasses. Real: sign on the box (LOST AND FOUND, a list of things).
 - Surprise: the red glasses at the bottom are Ruth's own, lost for a year. She puts them on, reads the cups and asks: "S-A-N? Who's San?"
-- End: Ruth can read again. Frank's note is still in the box, and Linh has seen it.
+- End: Ruth can read again. Linh sees that Frank's note is still in the box, and that Ruth has not answered it.
 
 ### 5. Who's this?
 
@@ -85,10 +86,10 @@ Use each one a few times, never two in one scene: *the egg thing* (a word that y
 
 - Goal: meet somebody at a party. Review of units 1 to 5.
 - Events: the diner is 30 years old, and there is a party after three o'clock. Linh wants to stand next to the coffee and say nothing. Wei gives her a plan: three people, one question each. She talks with a neighbor, a teacher and the polite man from table two.
-- Words: party, birthday, cake, music, friend, neighbor, year, happy, everybody, food, beautiful, great, welcome, see you later. Also the numbers 13 to 30.
+- Words: party, birthday, cake, music, friend, neighbor, year, happy, everybody, food, beautiful, great, welcome, see you later. Also the numbers 13 to 20, and 30 and 40.
 - Sound: the voice goes up in *And you?* and down in *Where are you from?* Real: ticket (Frank's business card).
 - Surprise: Frank says "I'm a cook, too." His card says: "Frank Hill. Hill's Burgers. 40 restaurants."
-- End: everybody likes Frank. Linh keeps the card and does not tell Ruth.
+- End: everybody likes Frank. Linh now understands who wants the diner. She keeps the card and does not tell Ruth.
 
 ### 7. There's a bank on the corner.
 
@@ -103,11 +104,11 @@ Use each one a few times, never two in one scene: *the egg thing* (a word that y
 ### 8. The first bus
 
 - Goal: tell the time and talk about your day.
-- Events: Linh cannot sleep and takes the first number 9 at 5:40. Wei tells her about his day minute by minute. Linh tells about hers, and it has no friends in it after six o'clock.
+- Events: Linh cannot sleep, takes the first number 9 at 5:40 and rides the whole round, from the station back to the station. Wei tells her about his day minute by minute. Linh tells about hers, and it has no friends in it after six o'clock.
 - Patterns: I + verb (I get up, I start); at + time. *What time is it?*
 - Words: get up, breakfast, go to work, start, finish, lunch, go home, dinner, go to bed, early, late, evening, o'clock, sing. Also the numbers up to 59.
 - Sound: thirTEEN and THIRty. Real: ticket (timetable of bus 9).
-- Surprise: Linh falls asleep in the last row. Wei thinks that the bus is empty, and he sings, loud and very well.
+- Surprise: Linh falls asleep in the last row. Wei does not see her in the mirror, thinks that she is off the bus, and sings, loud and very well.
 - End: Linh keeps his secret. Wei now has dinner with her on Thursdays.
 
 ### 9. Where does Ruth go?
@@ -127,13 +128,13 @@ Use each one a few times, never two in one scene: *the egg thing* (a word that y
 - Patterns: Do you ...? Yes, I do. No, I don't. How often ...?
 - Words: always, often, sometimes, never, once, twice, week, eat, drink, buy, water, watch TV, question, answer.
 - Sound: *v* and *w*: vest and west, never, water. Real: note (the page with the questions and Linh's marks).
-- Surprise: thirty guests, one answer about the soup: never. Only one person writes "every day": Ruth.
+- Surprise: thirty guests from the town, one answer about the soup: never. Only one person writes "every day": Ruth.
 - End: the soup stays. Sam still does not say what is wrong with it.
 
 ### 11. I don't like cooking.
 
 - Goal: say what you like and do not like.
-- Events: Sam burns the third pan this week. He tells Linh the truth, in steps: he likes food, he loves his grandmother's kitchen, he does not know how to cook. Linh gives a truth back: she loves her old café, and she doesn't like talking about it.
+- Events: Sam burns the third pan this week. He tells Linh the truth, in steps: he likes food, he loves his grandmother's kitchen, but he does not like cooking, because he does not know how. Linh gives a truth back: she loves her old café, and she doesn't like talking about it.
 - Patterns: I like, I don't like, she doesn't like; like + -ing.
 - Words: like, love, hate, know, tell, cooking, dancing, swimming, cheese, chicken, fish, burger, favorite, bad.
 - Sound: final *ng* in cooking, long, thing. Real: chat (Sam writes to Ruth: "Can we talk?").
@@ -167,16 +168,16 @@ Use each one a few times, never two in one scene: *the egg thing* (a word that y
 - Words: jacket, shirt, pants, dress, size, blue, black, big, small, long, expensive, try on, meeting, for sale.
 - Sound: the voice at the end: bag and back, cab and cap. Real: ticket (price tag with $60 and $40 crossed out, and $18).
 - Surprise: the man of the store is Bob, the old cook. "The diner? There's a sign under Ruth's counter. FOR SALE."
-- End: Linh has a blue jacket and a new question. At the meeting she says three sentences, and the town decides: Ruth must say yes or no to Frank. Tell this in two lines at the start of unit 15.
+- End: Linh has a blue jacket and a new question. At the meeting she says three sentences, and the town decides to wait: Ruth has time until the summer to say yes or no to Frank. Tell this in two lines at the start of unit 15.
 
 ### 15. What are you doing?
 
 - Goal: say what is happening now.
-- Events: it is six in the evening, it is raining, and a bus with forty visitors stands in front of the closed diner. They have read about RUTH'S DINNER. Sam phones Linh: "They're standing outside. They're looking at me."
+- Events: it is six in the evening, it is raining, and a bus with forty visitors stands in front of the closed diner. They come because of the page with RUTH'S DINNER. Sam is alone there and bakes the pies for the next day. He phones Linh: "They're standing outside. They're looking at me."
 - Patterns: am, is, are + -ing. *What are you doing?*
 - Words: now, visitor, wait, stand, carry, wash, dishes, plate, clean, rain, run, laugh, busy, outside.
 - Sound: *What are you doing?* in one breath, with weak *are you*. Real: chat (Sam and Linh, minute by minute).
-- Surprise: Linh opens the kitchen door. A man in a good shirt is washing the dishes, and he is singing. It is Frank Hill. "Forty restaurants," he says, "and no dishes. I like dishes."
+- Surprise: Linh opens the kitchen door. A man in a good shirt is washing the dishes, and he is singing. It is Frank Hill. He came to ask Ruth for her answer, and saw the dishes. "Forty restaurants," he says, "and no dishes. I like dishes."
 - End: forty dinners, no soup left. Ruth is laughing and holding her back.
 
 ### 16. Turn left at the bridge.
