@@ -1,0 +1,24 @@
+name: vi-from-zh-a2
+target: vi
+learner: zh
+level: A2
+own_name: Tiếng Việt
+title: 写给中文读者的越南语
+subtitle: 一封寄给 Kim 的信
+state: draft
+cover: cover
+people:
+  anna: {name: Anna, age: 29, voice: f1, about: "英国人，在巷子里又住一年。如今她替别人翻译，每一句都翻得比原话好听。"}
+  minh: {name: Minh, age: 40, voice: m1, about: "终于在 45 巷有了自己的小咖啡馆。白送出去的咖啡还是太多。"}
+  lan: {name: Lan, age: 16, voice: f2, about: "Minh 的女儿。想画画，谁说错了都要纠正，店里的钱也归她数。"}
+  tu: {name: Cô Tư, age: 56, voice: f3, about: "在咖啡馆门口卖面包。什么都问，什么都往外说。现在有一件事，她偏偏不说。"}
+  ben: {name: Ben, age: 22, voice: m1, about: "几个星期前从加拿大来。什么都用越南语答应，答应完了，才知道是什么事。"}
+  hanh: {name: Chị Hạnh, age: 38, voice: f1}
+  hoa: {name: Hoa, age: 35, voice: f3}
+  nam: {name: Nam, age: 24, voice: m2}
+  bich: {name: Bích, voice: f2}
+  leo: {name: Leo, age: 6, voice: f2}
+  ut: {name: Cô Út, age: 46, voice: f3}
+  sue: {name: Sue, age: 55, voice: f1}
+  la: {name: Người lạ, voice: m2}
+  quay: {name: Nhân viên, voice: f2}

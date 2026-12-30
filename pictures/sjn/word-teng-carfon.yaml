@@ -1,0 +1,23 @@
+id: sjn/word-teng-carfon
+file: word-teng-carfon.svg
+title: 'Tengwar: carfon'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 382
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word carfon in tengwar.'
+  vi: 'Từ carfon viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 carfon。
+people: 'no'
+language: sjn
+role: icon
+sha256: 3a93b2dba6abde77f81c72062685e0e1f31111db736bf50f321e110bd2e4ef9c
+retrieved: '2026-12-31'

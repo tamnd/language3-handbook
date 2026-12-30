@@ -16,3 +16,5 @@ people:
   sam: {name: Sam, age: 24, voice: m1, about: "Cậu nấu ăn và là chủ quán cùng với Linh. Cậu muốn có một món của riêng mình. Cậu vẫn nói sure trước rồi mới nghĩ sau. Cậu gọi con mèo Max là em trai."}
   wei: {name: Wei, age: 37, voice: m2, about: "Anh lái xe buýt số 9 và đếm từng phút. Anh muốn giữ chuyến xe của mình, nhưng không chịu mở lời nhờ ai. Khi xe không có khách, anh vẫn hát."}
   ruth: {name: Ruth, age: 59, voice: f1, about: "Bà bán quán rồi về biển Maine ở với em gái là June. Bà nói ở đó cái gì cũng tốt, trừ cà phê."}
+  karen: {name: Karen, age: 45, voice: f3, about: "Chị là sếp của Linh, đến từ New York. Thứ Hai nào chị cũng hỏi thăm cuối tuần của mọi người. Chị giữ rất nhiều bí mật, và ngồi ở hàng ghế cuối."}
+  kofi: {name: Kofi, age: 34, voice: m3, about: "Anh là y tá ở bệnh viện, quê ở Ghana, và hát cùng ca đoàn với Wei. Anh biết đánh vần tên của mọi người. Đồ ăn để quá bốn tiếng, anh không cho ai đụng vào."}
