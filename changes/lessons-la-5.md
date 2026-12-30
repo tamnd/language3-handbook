@@ -1,3 +1,0 @@
-- Added: Units 16 to 20 of the Latin course book for English speakers.
-- Added: A plan for the A2 book of Latin, with its story, 24 units, words and patterns.
-- Changed: Unit 15 of the Latin course book for English speakers has one new word less, and unit 13 has no dates without a source.

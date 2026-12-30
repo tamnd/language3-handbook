@@ -1,2 +1,0 @@
-- Added: units 7 to 10 of the Esperanto course for Chinese speakers, with their own explanations, exercises and culture notes.
-- Fixed: An answer about the chess pieces in unit 7 of the Esperanto course for English speakers.
