@@ -1,1 +1,0 @@
-- Added: Korean as a target language: its levels A1 to C1 beside TOPIK, fonts for Hangul, the story of the first book, and units 1 to 3 of the course for Vietnamese speakers.

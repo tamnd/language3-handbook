@@ -1,0 +1,327 @@
+# The story of the first Spanish book: Soy yo
+
+This is the plan of the 20 units of Spanish, level A1. Every book that teaches Spanish uses it. The learner's language changes, but the Spanish lines, the people and the events stay the same. If you must change something, change this file too.
+
+## Which Spanish
+
+The book teaches the everyday Spanish of Mexico City, as educated people speak it with neighbours and guests: *tú*, *usted* and *ustedes*, and *z*, *ce* and *ci* with the sound of *s*. All voices speak like this. Of all countries with Spanish, Mexico has the most speakers, and many people in other countries know this accent from dubbed films.
+
+Each unit has one line with the name **In Spain** (Vietnamese: *Ở Tây Ban Nha*). It gives one sound, form or word that is different there. The reader speaks one kind of Spanish and understands two. *Vosotros* is in unit 2, and the *th* sound is in unit 1. *Vos* of Argentina and Central America waits for A2, but it has one joke in unit 17.
+
+Do not call one kind of Spanish more correct than the other.
+
+## The place
+
+A small repair shop in Santa María la Ribera, an old quarter of Mexico City. The quarter, its park (*la Alameda*) and the iron pavilion in the park (*el Kiosco Morisco*) are real. The *calle del Mango*, the shop, the people and the radio programme are invented. Say so in the book.
+
+Above the door stands *SE ARREGLA TODO*, "we repair everything". Somebody has written *casi*, "almost", between the two words with a red pencil. On the shelves stand machines that nobody collected. Each has a name. Next door is a *papelería*, a shop for paper and pencils. The two shops share one wall, and behind it one bathroom.
+
+The story starts in June, when it rains in the afternoon, and ends on a Sunday in October. Do not write the year. No feast day comes in, and no famous dish is explained as a wonder. The city is a place where people work.
+
+## The people
+
+| Person | Wants | Fault | Secret |
+| --- | --- | --- | --- |
+| **Hà**, 27, sound technician from Huế. She collects the sounds of the city. | to find the one sound that tells the whole city | She opens everything: boxes, drawers, doors. | She cuts her own voice out of each recording. Nobody has heard one with her in it. |
+| **Fermín**, 68, owner of the shop. | to finish one old job | He never says "I don't know" or "I can't". He says *casi*. | Thirty years ago he made the sounds for a radio programme for children. The rain spoiled its last tape in his shop, and he has told nobody. |
+| **Abril**, 22, brings the repaired things to the customers by bicycle. | a voice that people remember | She improves each message. "He is a little late" becomes "He is in hospital". | She goes to a school for dubbing and failed the test. |
+| **Ofelia**, 71, owner of the papelería. | that everything is written correctly | She corrects the signs of the whole street with a red pencil. | She was the Voice of the programme and wrote its riddles. Since then she whispers, because people know her voice. |
+
+They do not know what they have in common. Hà hides her voice, Ofelia whispers, Abril borrows the voices of others, and Fermín gives voices to machines. The answer of the riddle is "your voice".
+
+**The machines.** A thing with *el* gets the name of a man, and a thing with *la* gets the name of a woman. So the names teach the gender. *El ventilador* **Ramón**, a fan from Monterrey, turns his head slowly from left to right, and so he answers each question with "no". *La licuadora* **Lola** is loud. *La lámpara* **Luz** goes out when somebody lies, or so says Fermín. *El tostador* **Toño** throws the bread across the room.
+
+**The cat** of Ofelia has the name **Punto**, "full stop". She says *usted* to him too: *Punto, baje de ahí, por favor.*
+
+Small parts. If one of them must speak in a `talk`, add the person to `book.yaml`.
+
+- *Beto*, 41, has the taco stand at the corner.
+- *Señora Reyes*, 44, sells fruit at the market.
+- *Marisol*, 45, the mother of Abril.
+- *Nacho*, 52, a customer who is blind. He knows the whole quarter by ear.
+- *The man with the truck*, about 40, buys old iron.
+
+## The mystery
+
+Thirty years ago a small radio station had a programme of five minutes, each evening at eight: *¿Quién soy?* A thing spoke as a person and told a riddle. It began always with *Hola. Soy yo.* All the children at home shouted the answer to the radio: *¿Quién eres?* The last riddle was the hardest. Its answer should come the next evening, but the tape was wet, the station closed, and the answer never came.
+
+In unit 1 Hà opens a box with the label *NO ABRIR* and finds a recorder with a tape. She hears *Hola. Soy yo.* and then only noise. She cleans the tape bit by bit, so the reader hears more and more of the same text. Out of context it sounds like a thriller, and it is a riddle for children.
+
+| Line | The text on the tape | Heard first in unit |
+| --- | --- | --- |
+| 1 | *Hola. Soy yo.* | 1 |
+| 2 | *Estoy en tu casa.* | 2 |
+| 3 | *No tengo manos. No tengo cara.* | 4 |
+| 4 | *Vivo en un lugar oscuro.* | 7 |
+| 5 | *Abres la puerta, y salgo.* | 10 |
+| 6 | *Me gusta cantar en el baño.* | 13 |
+| 7 | *A veces estoy cansad...* The last sound is covered by noise. In unit 15 one hears it: *cansada*. | 14 |
+| 8 | *Cuando tú duermes, yo también duermo.* | 15 |
+| 9 | *Cuando estás enfermo, a veces me voy.* | 17 |
+| 10 | *¿Quién soy?* | 17 |
+
+**The answer is *Soy tu voz.*** Hà finds it in unit 17, when she has a cold and no voice. So she knows it and cannot say it.
+
+**The clues.** Do not explain them before the unit in brackets.
+
+- People over 36 answer *Hola. Soy yo.* with *¿Quién eres?* and do not know why at once: Beto in unit 5, a customer in 6, Marisol in 11, the man with the truck in 12. Younger people do not react. (16)
+- In the shop there is a small door that belongs to no wall, a box with rice, and two halves of a coconut. Fermín made the sounds of doors, rain and horses with them. (19)
+- *La voz* is a normal word of unit 9. The reader has the answer in the hand for eight units.
+- *Cansada* ends in *-a*, so the thing is a word with *la*. All the guesses of Fermín were words with *el*: *el miedo, el sueño, el silencio*. (17)
+- Ofelia whispers. At six in the morning somebody sings behind the bathroom wall with a voice like a radio. (16)
+
+**Why nobody solved it.** Ofelia knows the answer. She thinks that Fermín knows it too, because he was in the studio. Fermín does not know it: on that evening he was busy with the coconuts. He has never asked her. He said "I almost know it" for thirty years.
+
+## Who says what to whom
+
+- Hà and Abril say *tú* to each other. Both say *usted* and *don Fermín*, *doña Ofelia* to the older two. *Don* and *doña* stand before the first name.
+- Fermín says *tú* to the young ones and *usted* to Ofelia. Ofelia says *usted* to everybody.
+- *Usted* has the same verb form as *él* and *ella*. Unit 3 says it in one line, and the later units use it.
+- **Hà** speaks in short, exact sentences and listens before she answers. Voice f2.
+- **Fermín** says *casi* in each scene, but never two times in one dialogue. He talks to the machines in the middle of a sentence. Voice m1.
+- **Abril** uses big words: *enorme, terrible, un desastre*. Gloss them. Voice f1.
+- **Ofelia** speaks low, politely, and in complete sentences. Voice f3.
+- In Vietnamese: Hà and Abril are *chị* and *em*, Fermín is *bác Fermín*, Ofelia is *bà Ofelia*. Fermín calls Hà *cháu*.
+
+**The name Hà.** The *h* of Spanish is silent, so *Hà* on paper is read *A*. The sound of *Hà* is written *Ja* in Spanish, and *ja, ja* is laughter. Fermín writes *Ja* on her ticket in unit 1. This joke comes back in units 6 and 20 only.
+
+## Rules for the writer of a unit
+
+- The words of each unit below are the only words of its `words` blocks. Another word that is not in a unit before gets a gloss on its line.
+- There is no past in this book, and no future with *-ré*. What happened thirty years ago is told in the present, with a photo, a letter or the tape.
+- A form from a later unit is only allowed as a whole piece with a gloss. *¿Me da ...?*, *pase*, *espera* are such pieces.
+- Nouns stand in the lists with *el* or *la*, from unit 3 on. *El agua* and *la mano* get one line of warning.
+- In the lists of units 1 to 3 the word has its sound in brackets, in the spelling of the learner, and the strong syllable is in capitals. For Vietnamese readers: *hola (Ô-la)*, *adiós (a-ĐIÔX)*. After unit 3 only the accent rule helps.
+- For Vietnamese readers: the accent mark shows a strong syllable. It is not a tone. This is the first trap, and it comes back in units 1, 3, 8 and 14.
+- Many units have a riddle of three lines, *¿Quién soy?*, about a thing of the unit. The learner writes one in units 6, 12 and 20.
+- Units 6, 12 and 20 review. They have no large new pattern.
+- A unit starts where the unit before stops. Do not tell a surprise before its unit.
+
+## The units
+
+### 1. Soy Hà.
+
+- Goal: greet a person, say your name, ask for a name.
+- Happens: Hà brings a wet recorder to the shop. Fermín hears *Ja* and laughs politely. She has to wait. Under the counter stands a box: *NO ABRIR*. She thinks that Abril is the girl with the bicycle, and reads "not Abril". She is not Abril, so she may open it.
+- Pattern: *Soy ... Me llamo ...* Second small thing: *no* before *soy*.
+- Words: *hola, buenos días, adiós, mucho gusto, soy, me llamo, ¿cómo te llamas?, yo, sí, no, por favor, gracias, perdón*.
+- Sound: *h* is silent, *j* is not; the strong syllable. Real: the sign above the door. Culture: one stops a talk to greet a person who comes in.
+- In Spain: *gracias* with the *th* of English.
+- Surprise: the tape says *Hola. Soy yo.* But who is *yo*?
+- Covers: a1-greet, a1-name, a1-ser, a1-llamarse, a1-no.
+
+### 2. ¿Quién es él?
+
+- Goal: say where people are from and what they do.
+- Happens: Fermín asks if Hà can hear why the fan is ill. She can. So she gets work. He says that he has a team of six people. Hà brings six coffees, and the team are the machines.
+- Pattern: *Él es ... Ella es ...*, with *-o* and *-a*. Second small thing: *Soy de ...*
+- Words: *¿quién?, él, ella, de, ¿de dónde?, y, también, técnico/técnica, amigo/amiga, vecino/vecina, mexicano/mexicana, vietnamita, nuevo/nueva, viejo/vieja*.
+- Sound: a statement and a question with the same words, *Es viejo. ¿Es viejo?* Real: the labels on the machines. Culture: *don* and *doña*.
+- In Spain: *¿Quiénes sois?* for *¿Quiénes son?*
+- Surprise: Hà cleans a little more of the tape: *Estoy en tu casa.*
+- Covers: a1-person, a1-origin-job, a1-gender-people, a1-question.
+
+### 3. ¿Dónde está Ramón?
+
+- Goal: ask where somebody or something is.
+- Happens: Abril took the fan to a customer. But it was the wrong fan: the shelf is empty where Ramón stood. They telephone from house to house. On the telephone he is always "in the kitchen, he is well, he says no".
+- Pattern: *está en ...* Second small thing: *estoy bien*, and *usted está*.
+- Words: *¿dónde?, está, en, aquí, la casa, la calle, el baño, la cocina, la puerta, la mesa, el ventilador, bien, mal, ahora*.
+- Sound: how to find the strong syllable of a new word; two vowels that meet, *está aquí*. Real: a chat of Abril. Culture: *¿Bueno?* on the telephone.
+- In Spain: one answers with *¿Sí?* or *¿Diga?*
+- Surprise: Ramón stands in the papelería. Ofelia has kept him for an hour, because at her place it is hot. And she whispers: "Is the box open now?"
+- Covers: a1-estar-place, a1-usted, a1-hear-place, a1-articles.
+
+### 4. ¿Qué es esto?
+
+- Goal: ask what a thing is, and say what you have.
+- Happens: a customer describes her broken thing on the telephone and does not know its name. Hà opens all drawers to find the part. She finds a door without a wall, rice, and half a coconut.
+- Pattern: *un, una; tengo, tienes, tiene*. Second small thing: *mi, tu*.
+- Words: *¿qué?, esto, una cosa, tengo, la caja, la llave, el celular, el paraguas, la grabadora, el gato, la mano, la cara, para, pero*.
+- Sound: *ll* and *y*; *ñ* against *n*. Real: the list on the box of lost things. Culture: the *papelería*, where one buys one single sheet.
+- In Spain: *el móvil* for *el celular*.
+- Surprise: line 3 of the tape. Hà looks at the cat: he has no hands, but he has a face.
+- Covers: a1-tener, a1-tell-thing, a1-articles, a1-read-sign.
+
+### 5. ¿Con todo?
+
+- Goal: order food and drink, and pay.
+- Happens: at the stand of Beto the question is *¿Con todo?* Hà says yes before she knows what "everything" is. Then she learns *sin*.
+- Pattern: *Quiero ... ¿Me da ...?* Second small thing: numbers 1 to 10.
+- Words: *quiero, el taco, el agua, el café, el jugo, la salsa, el pan, con, sin, todo, más, tengo hambre, ¿cuánto es?* The numbers have their own table.
+- Sound: *c, qu, p, t* without breath: *café, taco*. Real: the menu on the wall. Culture: one tells the number of tacos at the end, and the seller trusts it.
+- In Spain: *el zumo* for *el jugo*.
+- Surprise: Hà calls Abril: *Hola. Soy yo.* Beto says without thinking: *¿Quién eres?* The knife stands still. "Why did I say that?"
+- Covers: a1-order, a1-want, a1-read-menu, a1-hear-numbers.
+
+### 6. La señora de la lámpara roja (review)
+
+- Goal: describe a thing, fill in a form.
+- Happens: "Collect your machine day". Abril wrote on the poster that everything is free. Thirty people come, and all say that the red lamp is theirs. Hà asks each one three questions.
+- Pattern: *una lámpara roja, dos relojes viejos*.
+- Words: *el señor, la señora, el niño, la niña, la lámpara, el reloj, la bici, rojo, azul, blanco, negro, grande, chico*. Numbers 11 to 20 in a table.
+- Sound: *-s* at the end, always said. Real: the ticket of the shop. Culture: a repair costs less than a new thing.
+- In Spain: *pequeño* for *chico*.
+- Surprise: the real owner does not describe the colour. She says: "It goes out when my husband speaks."
+- Covers: a1-agree, a1-plural, a1-repair, a1-write-form.
+
+### 7. ¿Cuánto cuesta?
+
+- Goal: buy at the market.
+- Happens: Fermín needs lemons for a machine. (The acid cleans a contact.) Hà comes back with four kilos, because she could not stop Señora Reyes with a "no".
+- Pattern: *este, esta, estos, estas; hay*. Second small thing: numbers to 100.
+- Words: *¿cuánto cuesta?, este, hay, el mercado, el peso, el kilo, medio, el limón, el jitomate, la manzana, el huevo, la bolsa, caro, barato*.
+- Sound: *r* and *rr*: *caro, carro*. Real: the price signs. Culture: *marchante*, the name that seller and buyer give each other.
+- In Spain: *el tomate* for *el jitomate*.
+- Surprise: line 4: *Vivo en un lugar oscuro.* Hà looks at the bag with the lemons, and then under her bed.
+- Covers: a1-buy, a1-hay, a1-this-that, a1-numbers.
+
+### 8. A las ocho
+
+- Goal: say the time and the day.
+- Happens: on the tape stands *viernes, 8:00*. Is it the morning or the evening? Hà listens to all radio stations of the city on Friday at eight, two times.
+- Pattern: *Es la una. Son las dos. A las ocho.*
+- Words: *¿qué hora es?, la mañana, la tarde, la noche, hoy, mañana, el lunes, el viernes, el domingo, la semana, la radio, la lluvia, temprano, y media*. The other days stand in a table.
+- Sound: the strong syllable: *sábado, domingo, radio, está*. Real: a table with programmes. Culture: *ahorita*, now or in an hour.
+- In Spain: *la radio* is also the machine. In Mexico the machine is *el radio*.
+- Surprise: at eight in the evening the radio brings news. But Fermín stops his work at eight, each day, and looks at the wall for five minutes.
+- Covers: a1-clock, a1-time, a1-read-sign.
+
+### 9. Escucho la ciudad
+
+- Goal: tell what you do at work.
+- Happens: a day with the ears. Hà records a broom, a gas seller, a bell, the rain. Abril hears the recordings and finds small holes in them.
+- Pattern: verbs in *-ar*: *hablo, hablas, habla, hablamos, hablan*.
+- Words: *trabajar, hablar, escuchar, grabar, llegar, comprar, preguntar, contestar, el trabajo, la voz, el ruido, la ciudad, siempre, nunca*.
+- Sound: *z, s, ce, ci* are one sound; *b* and *v* too. Real: the notebook of sounds. Culture: the sellers of the street, each with an own sound.
+- In Spain: *charlar* for *platicar*.
+- Surprise: "What is in the holes?" "Me." Hà cuts herself out. Abril tells this to nobody, for the first time.
+- Covers: a1-verbs-ar, a1-tell-day, a1-wh.
+
+### 10. No abrir
+
+- Goal: read a letter and speak about habits.
+- Happens: on a parcel in the papelería stands *ABRIR AQUÍ*. Hà learns the verb *abrir* and becomes red to the ears. She runs to Fermín to confess.
+- Pattern: verbs in *-er* and *-ir*: *abro, abres, abre; como, comes, come*.
+- Words: *abrir, vivir, escribir, leer, comer, vender, salir, entender, la carta, el lápiz, el error, oscuro, solo, porque*.
+- Sound: *g* and *gu*, *j* and *g* before *e*. Real: a letter of a customer. Culture: the red pencil, or how one corrects politely.
+- In Spain: *vosotros abrís*, to read.
+- Surprise: "The label is not for you", says Fermín. "It is for me." And line 5: *Abres la puerta, y salgo.*
+- Covers: a1-verbs-er-ir, a1-read-story, a1-join.
+
+### 11. La familia de Abril
+
+- Goal: speak about a family and ages.
+- Happens: Sunday at Abril's house, sixteen people at one table. The family thinks that Abril is already a voice in the cinema. She kicks Hà under the table.
+- Pattern: *su, sus; tiene ... años*. Second small thing: *también, tampoco*.
+- Words: *la mamá, el papá, el hermano, la hermana, el hijo, la hija, la abuela, el esposo, la esposa, la familia, la foto, el año, su, tampoco*.
+- Sound: *mama* and *mamá*, *papa* and *papá*: the potato and the father. Real: a family photo with names. Culture: two family names.
+- In Spain: *el marido* for *el esposo*.
+- Surprise: Hà says into the telephone: *Hola. Soy yo.* Marisol, 45, answers from the kitchen: *¿Quién eres?* She brings an old exercise book with drawings. On the last page stands only a question mark.
+- Covers: a1-possessive, a1-tell-people, a1-too.
+
+### 12. ¡Espera! (review)
+
+- Goal: ask for help, leave a message.
+- Happens: a truck that buys old iron drives through the street with its recorded voice. Abril tells the man: "Take everything at the door!" Only one thing stands at the door, the box. Hà and Abril follow the truck by bicycle. Hà finds the way with her ears.
+- Pattern: units 1 to 11. *Oigo, veo* as own forms.
+- Words: *el camión, buscar, correr, esperar, necesitar, ver, oír, rápido, despacio, otro, el dinero, juntos, otra vez*.
+- Sound: long words in one breath. Real: the paper on the door of the shop. Culture: the girl's voice of the *fierro viejo*, recorded by a father with his daughter.
+- In Spain: a *camión* is only a truck. In Mexico it is a bus too.
+- Surprise: the man has already played the tape. He gives the box back and wants no money. "Only tell me: who is it?"
+- Covers: a1-own-forms, a1-hear-slow, a1-write-message, a1-favour.
+
+### 13. Me gusta cantar en el baño
+
+- Goal: say what you like.
+- Happens: line 6. So the person of the tape sings in the bathroom. Hà and Abril ask the whole street who does that. Everybody does it. Nobody says so.
+- Pattern: *me gusta, me gustan*. Second small thing: *mucho*.
+- Words: *me gusta, cantar, bailar, cocinar, jugar, el cine, la película, la canción, la música, el futbol, el fin de semana, mucho, hacer, la fiesta*.
+- Sound: *gu* in *gusta*, *guitarra*. Real: a list with ticks. Culture: dubbing: famous film people have a Mexican voice.
+- In Spain: *el fútbol*, with the strong first syllable.
+- Surprise: at six in the morning Hà holds the recorder to the bathroom wall. Somebody sings, and it is a voice for a whole theatre. Next door there is only Ofelia, who whispers.
+- Covers: a1-gustar, a1-likes, a1-muy-mucho.
+
+### 14. ¿Cansado o cansada?
+
+- Goal: describe a person and say how somebody feels.
+- Happens: Abril announces a customer: "A giant, furious!" In comes a very small, friendly man. On an old photo stands a young woman beside a microphone. "Who is she?" "A... friend", says Fermín.
+- Pattern: *es alta, está cansada*.
+- Words: *alto, bajo, joven, el pelo, largo, corto, serio, amable, cansado, contento, triste, muy, hace calor, hace frío*.
+- Sound: the last vowel decides: *cansado, cansada*. Real: a poster for a lost cat. Culture: *moreno, güero, flaco*: names that are friendly here and not in Vietnam.
+- In Spain: *rubio* for *güero*.
+- Surprise: line 7 ends in noise: *cansad...* Is it a man or a woman?
+- Covers: a1-estar-state, a1-hear-request, a1-tell-people.
+
+### 15. Todos los días
+
+- Goal: tell your day from morning to night.
+- Happens: Hà wants the sound of each hour. She stays in the shop for one night. Fermín stands up at five and says good morning to nine machines. She falls asleep and records four hours of herself.
+- Pattern: *me levanto, te levantas, se levanta*. Second small thing: *duermo, puedo*.
+- Words: *levantarse, bañarse, vestirse, acostarse, dormir, desayunar, antes, después, cuando, todos los días, a veces, la ropa, el zapato, tarde*.
+- Sound: *ue* and *ie* in one syllable: *duermo, quiero*. Real: the table of the hours and sounds. Culture: the big meal is at two or three.
+- In Spain: *ducharse* for *bañarse*.
+- Surprise: with headphones in the quiet night she hears the end: *cansad-a*. "Yo" is a word with *la*. And line 8.
+- Covers: a1-reflexive, a1-often, a1-vowel-change.
+
+### 16. ¿Escuchas la fuente?
+
+- Goal: ask the way and explain it.
+- Happens: Hà carries the toaster to Nacho. He guides her on the telephone, and he has never seen the way: "Do you hear the fountain? Turn left. Do you smell bread? Go on."
+- Pattern: *da vuelta, sigue, cruza*. Second small thing: *al, del*.
+- Words: *a la derecha, a la izquierda, derecho, la esquina, la fuente, el parque, el metro, cerca, lejos, enfrente de, al lado de, sigue, da vuelta, caminar*.
+- Sound: *derecho* and *derecha*, two ways. Real: a map as a table. Culture: people give directions by things and not by names of streets.
+- In Spain: *recto* or *todo recto* for *derecho*.
+- Surprise: Nacho hears the tape. "The Voice! She lives in your street. She sells pencils. She whispers, but I hear it."
+- Covers: a1-way, a1-place, a1-imperative, a1-tell-place.
+
+### 17. No tengo voz
+
+- Goal: say what hurts, understand advice.
+- Happens: it rains, and Hà loses her voice. She works with cards: *Buenos días. Un momento.* All give advice, and each one another. In the evening she cleans the last piece: *Cuando estás enfermo, a veces me voy. ¿Quién soy?* She understands. And she cannot say it.
+- Pattern: *me duele ...* Second small thing: *tengo que, hay que*.
+- Words: *me duele, la garganta, la cabeza, la boca, el ojo, enfermo, la medicina, la farmacia, el té, descansar, tengo que, hay que, un momento, mejor*.
+- Sound: *voz* and *vos* sound the same here. Real: the cards. Culture: doctors in rooms beside a pharmacy.
+- In Spain: *la gripe* for *la gripa*, and *voz* sounds different from *vos*.
+- Surprise: she writes *VOZ*. Fermín has no glasses and reads aloud: "*¿Vos?* Are you from Argentina?" Then he sits down.
+- Covers: a1-ill, a1-me-duele, a1-tener-que, a1-read-message.
+
+### 18. El domingo a las ocho
+
+- Goal: make plans, invite, say no politely.
+- Happens: they want to give the answer to the city, thirty years late, on Sunday at eight in the kiosk. Ofelia must say it. She writes one word on paper: *No.* Abril has already told the whole quarter that she says yes.
+- Pattern: *voy a, vamos a*. Second small thing: *no puedo, lo siento*.
+- Words: *voy a, invitar, venir, preparar, llevar, el kiosco, el micrófono, el cartel, claro, tal vez, lo siento, próximo, nos vemos, decir*.
+- Sound: *voy a hablar* in one breath. Real: the poster, with corrections in red. Culture: a "no" that sounds like "perhaps".
+- In Spain: *¡Vale!* for *¡Sale!*
+- Surprise: Abril goes to Ofelia alone and says one sentence in which nothing is improved: "I lied. I am sorry."
+- Covers: a1-ir-a, a1-invite, a1-write-self.
+
+### 19. No sé
+
+- Goal: ask for help, say what you can and cannot do.
+- Happens: Fermín takes the red pencil and crosses out his *casi*. He goes to the papelería and says for the first time: *No sé.* What was the answer? Ofelia laughs, loud, with the voice of the radio. The whole street stands still.
+- Pattern: *puedo, puedes, puede* with a verb. Second small thing: *lo sé, no lo sé*.
+- Words: *puedo, ayudar, saber, la verdad, el miedo, la respuesta, la pregunta, fácil, difícil, el secreto, reír, guardar, todavía*.
+- Sound: *sé* and *se*; the voice of a real question. Real: three letters of children to the radio. Culture: *¿Mande?* and *¿Cómo?*
+- In Spain: *¿Perdona?* or *¿Cómo?* for *¿Mande?*
+- Surprise: a box with three hundred letters. "Are you the moon?" "Are you my dog?" One is from Beto, one is from Marisol. And Fermín gives Hà her own recorder back. On its first tape a girl of seven sings with her grandmother in Huế.
+- Covers: a1-can, a1-favour, a1-hear-request.
+
+### 20. Soy yo (review)
+
+- Goal: tell who you are, before people.
+- Happens: Sunday at eight, the kiosk is full. Fermín makes the rain with rice and the horse with the coconuts. Abril reads the lines without improving one word. Ofelia says: *¿Quién soy?* Four hundred people over forty shout. The answer must come from a new voice: Hà goes to the microphone.
+- Pattern: all units. The learner writes and reads the own riddle: *Hola. Soy yo. ... ¿Quién soy?*
+- Words: *por fin, empezar, terminar, el final, el silencio, recordar, nosotros, ustedes, el corazón, la gente, gritar, nadie, la vida*.
+- Sound: a pause before the last word. Real: the text of the whole tape. Culture: the riddle as a game between old and young.
+- In Spain: the same riddle works. *Voz* only sounds different.
+- Surprise: Hà keeps the recording and cuts nothing out. The sound that tells the whole city is a crowd that asks: *¿Quién eres?*
+- Covers: a1-tell-self, a1-write-self, a1-tell-place, a1-read-story.
+
+## Not checked
+
+- Nobody who grew up with Spanish has read this plan. Before a book is printed, a reader from Mexico City must read it. Look first at *mande*, *marchante*, *güero*, *sale* and at how a man of 68 speaks to a neighbour of 71.
+- The words for Spain come from general knowledge and dictionaries. A reader from Spain must check them.
+- The dictionaries of the Real Academia Española and of El Colegio de México did not open for our program. Check the words of each unit there by hand.
+- We have no Mexican voice with a clear licence for the sound.

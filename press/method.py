@@ -18,7 +18,7 @@ from .lesson import LessonError, fields, plain, task_parts, write_parts
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
 SIGNS = {"zh", "ja"}             # no spaces between the words
-ENDS = {"en", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
+ENDS = {"en", "es", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
 GLUED = {"ko"}                   # small words and endings stand at the end of a word without a space
 TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
@@ -66,7 +66,7 @@ def has_target(text, learner, target):
 
 def clean(word):
     """The word of a word list without the marks around it: `to be (is)`, `-kan`, `der ...`."""
-    return " ".join(re.sub(r"\(.*?\)|[.…!?,;。！？、～~]", " ", plain(word)).split()).strip(" -").lower()
+    return " ".join(re.sub(r"\(.*?\)|[.…!?¿¡,;。！？、～~]", " ", plain(word)).split()).strip(" -").lower()
 
 
 def finder(word, target):
