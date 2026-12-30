@@ -1,0 +1,1 @@
+- Changed: Units 1 to 3 of the Esperanto and the Latin course book are much shorter, start with questions about older units, and have more to say from memory.

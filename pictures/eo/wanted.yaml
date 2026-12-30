@@ -1,23 +1,9 @@
-# The pictures that the lessons of this language ask for. `show` says what one sees, and `search` has words to search with.
-cover: {show: the market square of Białystok in Poland with the town hall in summer, search: [Białystok Rynek Kościuszki, Białystok town hall summer, Białystok ratusz]}
-opener-1: {show: the railway station of Białystok or another old Polish station with people on the platform, search: [Białystok railway station, dworzec Białystok, Poland train station platform]}
-story-1: {show: an old handwritten postcard on a wooden kitchen table near a cup of tea, search: [old handwritten postcard table, vintage postcard letters wooden table]}
-culture-1: {show: the monument or the bust of Zamenhof in Białystok, search: [Zamenhof Białystok monument, pomnik Zamenhofa Białystok, Zamenhof bust]}
-word-kato: {show: one cat that sits on a kitchen table and looks at the camera, search: [cat on kitchen table, tabby cat sitting table]}
-opener-2: {show: a group of people of different ages around a café table in the evening who talk and laugh, search: [people talking café table evening, language meetup café, friends coffee shop evening]}
-story-2: {show: an empty coffee cup on a café table from above, search: [empty coffee cup table, empty espresso cup saucer]}
-culture-2: {show: a simple guest bed with a backpack next to it in a flat, search: [guest room backpack, sofa bed backpack, traveller backpack bedroom]}
-word-urbo: {show: the roofs and streets of a European city from above, search: [Białystok panorama, city rooftops Poland aerial]}
-word-dentisto: {show: a dentist at work with a patient, search: [dentist patient, dentist at work]}
-word-postisto: {show: a postman or postwoman with letters or a bicycle, search: [postman letters, Polish postman listonosz, mail carrier bicycle]}
-word-muzikisto: {show: a musician who plays a violin or an accordion in the street, search: [street musician accordion, busker violin]}
-opener-3: {show: a small café with a counter and cakes at noon, search: [small café counter cakes, cozy cafe interior cake display]}
-story-3: {show: an old black and white photo of a chess club or of chess players around a board in the 1970s, search: [chess club 1970s photograph, chess players 1979 black and white, turniej szachowy]}
-culture-3: {show: an owl or a teapot with candles in a dark room, search: [tea candles dark room, teapot candlelight, owl portrait]}
-word-kafo: {show: a cup of coffee with milk, search: [cup of coffee with milk, café au lait cup]}
-word-teo: {show: a glass or a cup of tea, search: [cup of tea, glass of tea]}
-word-kuko: {show: a piece of cake on a plate, search: [slice of cake plate, Polish cake sernik]}
-word-supo: {show: the pink cold beetroot soup of Poland in a bowl, search: [chłodnik, chłodnik litewski, cold beetroot soup pink]}
+# The pictures that the lessons of this language ask for. `show` says what one sees.
+word-kato: {show: "an icon: a cat", search: [icon]}
+word-kafo: {show: "an icon: a cup of coffee", search: [icon]}
+word-teo: {show: "an icon: a cup of tea with a tea bag", search: [icon]}
+word-kuko: {show: "an icon: a piece of cake", search: [icon]}
+word-supo: {show: "an icon: a bowl of soup", search: [icon]}
 face-petro: {show: a drawn man of 66 with a grey moustache and a friendly and strict look, search: [drawing]}
 face-kate: {show: a drawn woman of 29 with short hair and a quick smile, search: [drawing]}
 face-ana: {show: a drawn woman of 31 from Brazil with curly dark hair and an apron, search: [drawing]}
