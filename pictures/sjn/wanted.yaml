@@ -23,3 +23,7 @@ word-craban: {show: a bird, search: [icon]}
 word-cenin: {show: an eye, search: [icon]}
 word-teithon: {show: a pencil, search: [icon]}
 word-laston: {show: an ear, search: [icon]}
+word-iant: {show: a bridge, search: [icon]}
+word-galadh: {show: a tree, search: [icon]}
+word-gaear: {show: waves, search: [icon]}
+word-cair: {show: a sailing boat, search: [icon]}
