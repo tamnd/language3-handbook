@@ -18,3 +18,4 @@ people:
   seller: {name: 菜老板 cài lǎobǎn, voice: f3}
   linmei: {name: 林美 Lín Měi, voice: f2}
   passer: {name: 路人 lùrén, voice: f3}
+  doctor: {name: 医生 yīshēng, voice: f1}

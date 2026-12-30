@@ -183,12 +183,12 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Surprise: at night Wang sits in the water and repairs the red chair. 它等了我二十年。 Tom sits down beside him and does not say 没事. The father does not know yet that Wang is there.
 
 ### 18. 你哪里疼？ See a doctor
-- Story: Wang does not come for three days. He has a cold, sends the doctor away and corrects the words of the pharmacist. The sisters bring him a hot bowl with much chili.
-- Pattern: 我……疼. 要 for must. 别 + verb.
-- Words: 疼 (téng), 头 (tóu), 肚子 (dùzi), 医生 (yīshēng), 医院 (yīyuàn), 药 (yào), 感冒 (gǎnmào), 发烧 (fāshāo), 休息 (xiūxi), 舒服 (shūfu), 次 (cì), 别 (bié), 看病 (kàn bìng), 眼睛 (yǎnjing), 身体 (shēntǐ)
-- Sound: o, uo and ou: 我, 国, 头, 走. Real: the label of a medicine (note). Puzzle.
+- Story: Wang does not come for three days ("Wrong. Two and a half."). He has a cold and corrects the doctor. She says 别吃辣, but she is from Shanghai, and that explains it. The sisters bring him a hot bowl with much chili and no tomatoes.
+- Pattern: 我头疼. 别 + verb. 要 for must. 一天三次.
+- Words: 疼 (téng), 头 (tóu), 眼睛 (yǎnjing), 肚子 (dùzi), 感冒 (gǎnmào), 发烧 (fāshāo), 舒服 (shūfu), 医生 (yīshēng), 医院 (yīyuàn), 看病 (kàn bìng), 药 (yào), 次 (cì), 休息 (xiūxi), 别 (bié). To understand: 片, 床, 一口, 多喝热水. 身体 waits for A2.
+- Sound: uo and ou: 多 and 都, 左 and 走, 果 and 狗. Real: the label of a medicine (note), a chat with the school. Puzzle.
 - Signs: 头 医 药 休 息 次 别 心
-- Surprise: the same photo stands beside his bed. He empties the bowl and says for the first time: 对。 The culture page has the legend of the dish, in which an owner cooks for a friend with a cold.
+- Surprise: the same photo stands beside his bed. He empties the bowl and says for the first time: 对。 The culture box has the legend of the dish, in which an owner cooks for an old man with a cold.
 
 ### 19. 喂？ Make a call and leave a message
 - Story: Xiaolan calls her father. He does not answer. She starts the message three times and says that all is well. Then she says the true sentence.
