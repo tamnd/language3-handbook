@@ -267,12 +267,12 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 15. À six heures du matin
 
 - Goal: tell a normal day, say how often.
-- Happens: Wednesday. Hugo says that a voice from the shop wakes the street at six. All tell what they do in the morning, to show that it was somebody else.
+- Happens: Wednesday. Hugo says that a voice from the shop wakes the street at six. All tell what they do in the morning, to show that it was somebody else. Josette has a coffee at Hélène's *tous les jours*, and Hélène repeats only these words. Awa says that the voice never speaks: it goes *hhhhh*, as Vy's box did, and then there is music.
 - Pattern: *Je me lève à sept heures.* Second small thing: *toujours, souvent, parfois, jamais*.
 - Words: *se lever, se laver, se coucher, partir, je fais, je prends, je viens, toujours, souvent, parfois, jamais, tous les jours, tôt, après*.
-- Sound: the *e* that goes: *je m'lève*. Real: the plan of a day. Culture: when shops open and close.
+- Sound: the *e* that goes: *je m'lève*. Real: Hugo's plan of his day, in which he gets up two times. Culture: *Métro, boulot, dodo*.
 - Riri: *Toujours à cinq heures.* It is his answer to "When do you get up?", and nobody writes it down.
-- Surprise: Vy comes at six with her own key. Behind the door somebody plays the accordion, very softly. She does not open.
+- Surprise: On Thursday Vy comes at six with her own key. Behind the door somebody plays the accordion. She does not open. She hears five clicks, goes to Hélène and orders two coffees, one for herself and one *pour quelqu'un*.
 - Covers: a1-reflexive, a1-often, a1-tell-day, a1-own-forms.
 
 ### 16. À gauche, à droite
