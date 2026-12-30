@@ -157,12 +157,12 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 5. Cent portes
 
 - Goal: count, say what you have and what you do not have.
-- Happens: Friday. Hélène hears *cent portes* and tells the street *sans porte*. By noon eleven people look for a house without a door. Vy writes both words and laughs for the first time.
+- Happens: Friday. Hélène hears *cent portes* and tells the street *sans porte*. At noon eleven people look for a house without a door, and Hélène asks *Et combien de maisons ?* A child knows the house: it is the box of a cat. Vy spells both words and laughs for the first time.
 - Pattern: *J'ai une porte. Je n'ai pas de clé.* Second small thing: numbers to 20, in the small sets that the story needs.
-- Words: *j'ai, tu as, vous avez, sans, une maison, un, deux, trois, cinq, dix, douze, vingt, une commande, combien*.
-- Sound: *cent* and *sans* are the same. Three voices of the nose: *cent, cinq, onze*. Real: the order sheet. Culture: the game with words that sound the same.
+- Words: *j'ai, tu as, vous avez, sans, une maison, une commande, combien, deux, trois, cinq, dix, onze, vingt*.
+- Sound: *cent* and *sans* are the same. Three voices of the nose: *cent, cinq, onze*. Real: the order sheet. Culture: two lines of Marc Monnier that sound the same from end to end.
 - Riri: *Cent. Pas sans.* Nobody hears a difference, because there is none.
-- Surprise: the order is paid. The banknote is real, and the shop needs it more than Vy knows.
+- Surprise: Vy asks how many orders Josette has. *Avec les cent portes ? Une. Tout va bien, Vy !*
 - Covers: a1-avoir, a1-pas-de, a1-hear-numbers.
 
 ### 6. Zéro six (review)
