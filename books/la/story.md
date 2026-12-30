@@ -33,7 +33,7 @@ Each name lies at the start and is true at the end. *Nōmen atque ōmen*, "a nam
 
 **Vērus**, about 30, brother of Fēlīx, is not seen before unit 20. He left debts in the tavern, went home to Gades to buy oil, and passed Fēlīx on the sea. He does not know that Fēlīx cannot read, because Fēlīx has always hidden it.
 
-Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *medicus* (a doctor), *coquus* (a cook). Only Rogāta, who sells fish, speaks in a `talk` (unit 6).
+Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *coquus* (a cook). Only Rogāta, who sells fish (units 6, 8 and 10), and *medicus*, a doctor (unit 9), speak in a `talk`.
 
 Fēlīx and Tacita are friends. A love story is not said. Write honestly about slavery: jokes go up, at the owner or at bad luck, and never at a person because she is a slave.
 
@@ -47,7 +47,8 @@ Fēlīx and Tacita are friends. A love story is not said. Write honestly about s
 | 4 | Tacita gives him the letter back from the nest. He holds it upside down. She sees it. |
 | 5 | Fēlīx denies his brother to Hilara, and tells the truth to the raven. |
 | 7 | Tacita reads the letter aloud at night. The reader hears *Vērus Fēlīcī frātrī*, and then only that she stops talking. She knows now that they are brothers. |
-| 10 | The letter is in her chest. She blames the raven. |
+| 9 | Tacita asks Fēlīx if he has a brother. He says no. Now each of them hides something from the other. |
+| 10 | The letter is in her chest. She blames the raven. Hilara hears that a white raven is on it. |
 | 12 | The raven says *Nōlī venīre!* to the guests. Nobody knows where he has it from. |
 | 14 | Fēlīx says that he cannot read, and asks her to read the letter. She says that she cannot, and teaches him to read. |
 | 15 | Hilara sees that Fēlīx looks like Vērus. She says nothing. |
@@ -179,13 +180,14 @@ Day 7. Builders want their food at the fifth hour, and it is cloudy. Fēlīx, Ro
 
 ### 9. *Tacita tacet* Talk about your day
 
-Day 8. Tacita has not talked for two days. Hilara calls a doctor. He asks what she does from morning to night.
+Day 8. Tacita has not talked for two days. Fēlīx tries to make her angry. A doctor asks questions, and Fēlīx answers them. In the evening she asks him: *Habēsne frātrem?* He says no. She says *Bene*, laughs, and talks again. From now on she knows that he lies, and he does not know that she knows.
 
 - **Pattern:** *-ō* and *-s*: what I do, what you do. The third person waits for unit 10, and *-ōs, -ās* for unit 11.
-- **Words:** surgō, ambulō, portō, cēnō, dormiō, dīcō, faciō, audiō, videō, semper, saepe, numquam, medicus, tum.
+- **Words:** surgō, ambulō, portō, cēnō, dormiō, dīcō, faciō, audiō, videō, semper, saepe, numquam, medicus, tum. Only with a gloss: aeger, bene, nihil.
+- **New person:** *medicus*, a doctor of about 60, in one `talk`.
 - **Sound:** stress: *amīcus, medicus*; *habēre, legere*.
 - **Real:** note: the day of Tacita, scratched on a wall in short lines (ours).
-- **Surprise:** the doctor lets her say a long *ā*, looks wise, and says: *Mihi nōmen est... tibi nōmen est Tacita. Tacita tacet. Nōmen atque ōmen!* He takes four asses for it.
+- **Surprise:** the doctor hears her name, looks wise, and says: *Tacita tacet. Nōmen atque ōmen!* He takes four asses for it. In the story the voice at the well is not the raven. It is Tacita.
 
 ### 10. *Ubi est epistula?* Say where something is
 
