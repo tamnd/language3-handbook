@@ -1,0 +1,23 @@
+id: sjn/word-teng-hen
+file: word-teng-hen.svg
+title: 'Tengwar: hen'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 126
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word hen in tengwar.'
+  vi: 'Từ hen viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 hen。
+people: 'no'
+language: sjn
+role: icon
+sha256: aedb51b0560a3e551e97402d7a08bd9867bb6f097a5114d7bab7beade328638b
+retrieved: '2026-12-31'

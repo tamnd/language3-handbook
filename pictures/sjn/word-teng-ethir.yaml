@@ -1,0 +1,23 @@
+id: sjn/word-teng-ethir
+file: word-teng-ethir.svg
+title: 'Tengwar: ethir'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 131
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word ethir in tengwar.'
+  vi: 'Từ ethir viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 ethir。
+people: 'no'
+language: sjn
+role: icon
+sha256: 93dcc421465242a1b26437248030a961ef3ba891b8f6652391c8c1ea022e1b3f
+retrieved: '2026-12-31'

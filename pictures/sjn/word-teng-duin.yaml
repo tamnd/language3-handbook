@@ -1,0 +1,23 @@
+id: sjn/word-teng-duin
+file: word-teng-duin.svg
+title: 'Tengwar: duin'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 349
+height: 163
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word duin in tengwar.'
+  vi: 'Từ duin viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 duin。
+people: 'no'
+language: sjn
+role: icon
+sha256: 6ea50cc381f857cb3801b1e36a5fea68cd5d7f00ed5dbd569e22abeede3f631b
+retrieved: '2026-12-31'
