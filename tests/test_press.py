@@ -338,6 +338,22 @@ class Puzzle(unittest.TestCase):
         self.assertEqual(puzzle.square(["anh", "chị"]), puzzle.square(["anh", "chị"]))
 
 
+class Quotes(unittest.TestCase):
+    def test_a_word_that_starts_with_an_apostrophe(self):
+        """A cell of a pattern in the second English book is only 'm going to. It is not a quote, so the sign does not open."""
+        for text, good in (("'m going to", "’m going to"), ("*'ll*, *'s* and *'m*.", "’ll, ’s and ’m."), ("Tell 'em, 'cause it's late.", "Tell ’em, ’cause it’s late."), ("('Tis the '90s)", "(’Tis the ’90s)"),
+                           ("'Where's the bus?'", "‘Where’s the bus?’"), ("*'Some tea?'*", "‘Some tea?’"), ("The word 'cause' and the letter 's'.", "The word ‘cause’ and the letter ‘s’."), ("\"'Hola', he says.\"", "“‘Hola’, he says.”")):
+            self.assertEqual(lesson.plain(text), good)
+
+    def test_the_pdf_and_the_epub(self):
+        book = Book(ROOT / "books/en/vi/a2")
+        block = lesson.blocks(["::: pattern", "I | 'm going to | paint", "a | b | c", ":::"])[0]
+        for writer in (Writer(book), Epub(book)):
+            text = str(writer.b_pattern(block, 9))
+            self.assertIn("’m going to", text)
+            self.assertNotIn("‘", text)
+
+
 class Say(unittest.TestCase):
     def test_a_line_without_a_pair(self):
         """In Sindarin unit 17 a song stood in this block, and its lines became one paragraph."""

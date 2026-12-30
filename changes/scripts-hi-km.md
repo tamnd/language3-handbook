@@ -2,3 +2,4 @@
 - Added: `press.check` finds usual faults of typing in Hindi and Khmer, for example a vowel sign without a consonant or Khmer words without a break.
 - Added: `press.check` reports a line in a `say` block that is not a pair. Before, the line moved into the text above without a word.
 - Changed: `press.check` says which words of a puzzle are too short to hide.
+- Fixed: A cell or a word that starts with an apostrophe, for example *'m* or *'ll* in an English book, gets the sign ’ in the PDF and in the EPUB. Before, it got an opening quote. A quote at the start of another quote opens too.

@@ -203,11 +203,15 @@ def song_parts(lines):
 INLINE = re.compile(r"\*\*(?P<strong>.+?)\*\*|\*(?P<target>.+?)\*|`(?P<key>.+?)`|\[(?P<text>[^\]]+)\]\((?P<url>[^)]+)\)|\{(?P<base>[^|{}]+)\|(?P<ruby>[^{}]+)\}|(?P<blank>_{3,})|_(?P<em>[^_]+)_")
 
 
+# The English words that start with an apostrophe: the ends in "I'm" and "we'll" alone, the short words, and "the '90s". With a mark on both sides it is a quote: 'cause'.
+SHORT = re.compile(r"(?:s|m|d|t|ll|re|ve|em|n|[Cc]ause|[Tt]il|[Tt]is|[Tt]was|\d0s)(?![\w'’])")
+
+
 def curly(text, before=""):
-    """Straight quotes become curly ones. A quote opens at the start and after a space or a bracket."""
+    """Straight quotes become curly ones. A quote opens at the start and after a space or a bracket, but not in a word that starts with an apostrophe."""
     def one(m):
-        left = text[m.start() - 1] if m.start() else before
-        opens = not left or left in " \u3000([“‘"
+        left = (before + text[:m.start()]).rstrip("\"'")[-1:]      # a quote in a quote opens as the first one
+        opens = (not left or left in " \u3000([“‘") and not (m[0] == "'" and SHORT.match(text, m.end()))
         return {'"': "“" if opens else "”", "'": "‘" if opens else "’"}[m[0]]
     return re.sub("[\"']", one, text)
 
