@@ -175,12 +175,12 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Surprise: the letter lies in the flour. It is addressed to 李小梅: a new shop in August, and she is the boss.
 
 ### 17. 你在做什么？ Say what you are doing now
-- Story: Xiaolan visits her father, and the rain does not stop. She calls. Water comes in below the door, and Tom says on the phone 没事，我们在喝茶. He has learned it from her.
-- Pattern: 在 + verb. 正在……呢.
-- Words: 正在 (zhèngzài), 打电话 (dǎ diànhuà), 下雨 (xià yǔ), 外面 (wàimiàn), 笑 (xiào), 哭 (kū), 玩 (wán), 拿 (ná), 放 (fàng), 修 (xiū), 声音 (shēngyīn), 进来 (jìnlái), 出去 (chūqù), 房间 (fángjiān), 怎么了 (zěnme le)
-- Sound: r and l: 热 and 乐, 肉 and 楼. Real: a chat with voice messages in text.
+- Story: Xiaolan is with her father for two days, and the rain does not stop. She calls. Water comes in below the door, and Tom says on the phone 没事，我们在喝茶. He has learned it from her. The cat of Auntie Chen eats the beef on top of the fridge.
+- Pattern: 在 + verb. 正在……呢. 了 at the end for a thing that is new (下雨了, 我不喝了).
+- Words: 正在 (zhèngzài), 打电话 (dǎ diànhuà), 下雨 (xià yǔ), 笑 (xiào), 哭 (kū), 玩 (wán), 怎么了 (zěnme le), 拿 (ná), 放 (fàng), 修 (xiū), 进来 (jìnlái), 出去 (chūqù), 声音 (shēngyīn), 房间 (fángjiān). To understand: 它, 冰箱, 牛肉, 坏了, 腿, 小心.
+- Sound: r and l: 热 and 乐, 肉 and 漏, 入 and 路. Real: the sign 小心地滑, a chat with 小兰.
 - Signs: 正 打 话 外 笑 出 放 进
-- Surprise: in the middle of the water Wang sits on the floor. 他在修红椅子。
+- Surprise: at night Wang sits in the water and repairs the red chair. 它等了我二十年。 Tom sits down beside him and does not say 没事. The father does not know yet that Wang is there.
 
 ### 18. 你哪里疼？ See a doctor
 - Story: Wang does not come for three days. He has a cold, sends the doctor away and corrects the words of the pharmacist. The sisters bring him a hot bowl with much chili.
