@@ -1,0 +1,2 @@
+- Added: Units 1 to 6 of the second Esperanto book (level A2) for English speakers. A reader who starts with level A2 can begin here.
+- Changed: unit 19 of the first Esperanto book says that no fixed rule exists for the tune of a question.

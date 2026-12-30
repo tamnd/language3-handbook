@@ -1,0 +1,32 @@
+id: es/face-reyes-surprised
+file: face-reyes-surprised.svg
+title: 'Notionists: Señora Reyes'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Señora Reyes: a woman of about 44 with long black hair, a hair band, a blouse with flowers and an apron. The face is surprised.'
+  vi: 'Hình vẽ nét cô Reyes: người phụ nữ khoảng 44 tuổi, tóc đen dài, cài bờm, mặc áo có hoa, đeo tạp dề. Vẻ mặt ngạc nhiên.'
+  zh: Reyes 太太（线条画）：四十四岁左右的女人，黑色长发，戴发箍，穿花衬衫，围着围裙。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: 08
+  body: '15'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: a106ec37be790ba5add61a5041e93a4941f0b10fcbd11ef95584e9f7567000bd
+retrieved: '2026-12-31'

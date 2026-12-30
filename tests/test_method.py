@@ -92,8 +92,9 @@ def unit(n, **change):
 
 
 class Method(unittest.TestCase):
-    def book(self, *units, target="vi", learner="en"):
-        folder = pathlib.Path(self.enterContext(tempfile.TemporaryDirectory()))
+    def book(self, *units, target="vi", learner="en", folder=None):
+        folder = folder or pathlib.Path(self.enterContext(tempfile.TemporaryDirectory()))
+        folder.mkdir(exist_ok=True)
         (folder / "book.yaml").write_text(yaml.safe_dump({"name": "x", "target": target, "learner": learner, "title": "T", "subtitle": "S", "own_name": "V", "level": "A1", "people": {"an": {"name": "An", "voice": "f1"}}}))
         for n, text in enumerate(units, 1):
             (folder / f"{n:02}.md").write_text(text, encoding="utf-8")
@@ -107,6 +108,14 @@ class Method(unittest.TestCase):
         self.assertEqual(faults, [])
         self.assertEqual([x.partition("look: ")[2][:19] for x in look], ["not again in unit 2"])
         self.assertNotIn("trà", look[0])      # the recall of unit 2 uses it
+
+    def test_the_second_book_knows_the_words_of_the_first(self):
+        root = pathlib.Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.book(unit(1), folder=root / "a1")
+        again = unit(2).replace("unit: 2", "unit: 1").replace(RECALL, "first\nWho stands there?\n:::").replace("::: words Drinks\n", f"::: words Drinks\n{WORDS[1][0]} | thing | *Em muốn {WORDS[1][0]}.*\n")
+        look = method.report(self.book(again, folder=root / "a2"))[1]
+        self.has(look, f"{WORDS[1][0]} is not new; the book before has it")
+        self.assertEqual(sum("is not new" in x for x in look), 1)
 
     def test_the_start(self):
         self.has(method.report(self.book(unit(1, start=RECALL)))[0], "opens with first")
@@ -127,6 +136,13 @@ class Method(unittest.TestCase):
         faults = method.report(self.book(unit(1, words=many)))[0]
         self.has(faults, "8 new words; a unit")
         self.has(faults, "8 words in one group")
+
+    def test_a_higher_level_has_more_words(self):
+        fifteen = "\n".join(f"w{i} | thing | *Em muốn w{i}.*" for i in range(15))
+        book = self.book(unit(1, words=fifteen))
+        self.has(method.report(book)[0], "15 new words; a unit has 10 to 14")
+        book.level = "A2"
+        self.assertFalse([x for x in method.report(book)[0] if "a unit has" in x])
 
     def test_words_that_do_not_come_again(self):
         faults, look = method.report(self.book(unit(1, story="Minh có trà.", items="1. Ask.\n= 1. *Em muốn sữa.*").replace(" | *Em muốn ghế.*", "")))
@@ -165,6 +181,13 @@ class Method(unittest.TestCase):
         self.assertFalse(method.finder("이", "ko").search("아이"))
         self.assertTrue(method.finder("-은, -는", "ko").search("이름은 마이예요."))
         self.assertFalse(method.finder("-은, -는", "ko").search("은행이에요."))
+
+    def test_a_noun_is_found_with_another_article(self):
+        for word, target, text in (("el limón", "es", "Quiero un limón."), ("el limón", "es", "Aquí está mi limón."), ("el niño, la niña", "es", "Es una niña."), ("un momento", "es", "¿Tiene el momento?"), ("the apple", "en", "I have an apple."), ("la domo", "eo", "Mi havas domon.")):
+            self.assertTrue(method.finder(word, target).search(text), word)
+        self.assertFalse(method.finder("el limón", "es").search("Quiero el pan."))
+        self.assertFalse(method.finder("el, la", "es").search("un limón"))
+        self.assertFalse(method.finder("a / an", "en").search("the apple"))
 
     def test_the_command(self):
         out = io.StringIO()

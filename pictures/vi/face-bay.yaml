@@ -1,0 +1,32 @@
+id: vi/face-bay
+file: face-bay.svg
+title: 'Notionists: chú Bảy'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of chú Bảy: a bald man of about 61 with a shirt and a pen in the pocket.'
+  vi: 'Hình vẽ nét chú Bảy: người đàn ông hói khoảng 61 tuổi, áo sơ mi có bút trong túi.'
+  zh: chú Bảy（线条画）：六十一岁左右的秃头男人，衬衫口袋里有笔。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: bald
+  body: '25'
+  nose: '11'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: aa1432d9fbc8a1ea8d828d2bc6ed41e2a7ebb604efaf8bd6c40ac5387f81dfca
+retrieved: '2026-12-31'

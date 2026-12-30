@@ -1,0 +1,17 @@
+name: ko-from-en-a1
+target: ko
+learner: en
+level: A1
+own_name: 한국어
+title: Korean for English speakers
+subtitle: There is no room 4
+state: draft
+cover: cover
+narrator: nana
+people:
+  mai: {name: 마이, age: 23, voice: f1, about: "Mai came from Vietnam to Busan to learn Korean. She reads the first two letters and guesses the rest. She is always sure."}
+  noah: {name: 노아, age: 26, voice: m1, about: "Noah is American and teaches English to children. He reads every label, sign and letter aloud. The others find it strange."}
+  nana: {name: 나나, age: 25, voice: f2, about: "Nana came from China to study business. The house rules and the labels in the fridge are hers. Her first answer is always *아니요*, \"no\"."}
+  imo: {name: 이모, age: 74, voice: f3, about: "Everybody calls the owner of the house Imo, \"aunt\". She says things two times, and she looks for the glasses that sit on her head."}
+  seller: {name: 시장 이모, age: 58, voice: f3, about: "The seller at the market hears \"one\" and packs \"a lot\". Nobody packs faster."}
+  fixer: {name: 기사님, age: 55, voice: m2, about: "The repairman mends windows and says little. After one visit he knows the house better than the people in it."}

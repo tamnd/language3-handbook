@@ -1,0 +1,33 @@
+id: la/face-medicus
+file: face-medicus.svg
+title: 'Notionists: the doctor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the doctor: a man of about 60 with white hair, a full white beard and a tunic with two dark stripes.'
+  vi: 'Hình vẽ nét thầy thuốc: người đàn ông khoảng 60 tuổi, tóc bạc, râu bạc, mặc áo dài La Mã có hai sọc sẫm.'
+  zh: 医生（线条画）：六十岁左右的男人，白头发，白色大胡子，穿有两道深色条纹的古罗马长衣。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '13'
+  body: tunic-clavi
+  nose: '18'
+  brows: 08
+  eyes: '05'
+  lips: '22'
+  beard: '02'
+sha256: 575d4c3c7bd7f03bbc4b025118713082fa2611b996bc2670c8f5c24bf3520708
+retrieved: '2026-12-31'
