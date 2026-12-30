@@ -33,7 +33,7 @@ A book has one of three states. A `draft` is new text. A `checked` book has pass
 
 ## The folders
 
-- `books/<target>/<learner>/<level>/` has the new course books, one book for each level. For example, `books/vi/en/a1/` teaches Vietnamese to people who speak English, on level A1. Each unit is one Markdown file, and [docs/lesson-format.md](docs/lesson-format.md) shows how to write one.
+- `books/<target>/<learner>/<level>/` has the new course books, one book for each level. For example, `books/vi/en/a1/` teaches Vietnamese to people who speak English, on level A1. Each unit is one Markdown file, and [docs/lesson-format.md](docs/lesson-format.md) shows how to write one. [docs/add-a-language.md](docs/add-a-language.md) lists what a new language needs.
 - `press/` has the program that makes the PDF and the EPUB from these files.
 - `levels/` says what each level from A1 to C2 holds for each language, and which examinations stand beside it.
 - `pictures/<target>/` has the line drawings of the people of a book and the icons of its words, with a record of the maker and the licence.
@@ -77,7 +77,7 @@ Each part of a book keeps its own licence. The first page of each book names the
 | Part | Licence |
 | --- | --- |
 | The new course books in `books/` | CC BY-SA 4.0 ([books/LICENSE](books/LICENSE)) |
-| The icons in `press/icons/` | MIT, from [Phosphor](https://phosphoricons.com) ([press/icons/LICENSE](press/icons/LICENSE)) |
+| The icons in `press/icons/` | MIT, from [Phosphor](https://phosphoricons.com) ([press/icons/LICENSE](press/icons/LICENSE)). The outline `person.svg` is a part of the programs |
 | The books in `general/`, the chapters in `languages/` except `languages/sjn/`, and the figures | CC BY-NC-SA 4.0 ([LICENSE](LICENSE)) |
 | The chapters in `languages/sjn/` | CC BY-SA 4.0, with limits ([languages/sjn/LICENSE](languages/sjn/LICENSE)) |
 | The course in a course book: the units, the key and the other parts that come from [language3-courses](https://github.com/tamnd/language3-courses) | CC BY-SA 4.0 ([LICENSE of language3-courses](https://github.com/tamnd/language3-courses/blob/main/LICENSE)) |

@@ -5,7 +5,7 @@ import re
 
 import segno
 
-from .lesson import blocks, changes, fields, glosses, inline, plain, plain_parts, task_parts, write_parts
+from .lesson import blocks, changes, fields, glosses, inline, pattern_rows, plain, plain_parts, real_parts, short_answers, small, song_parts, task_parts, write_parts
 from .puzzle import square
 
 
@@ -112,7 +112,11 @@ class Writer:
     def items(self, bs, u):
         """The blocks as the parts that the function `flow` puts on the pages."""
         out, before = [], None
+        end = [b.kind for b in bs[-3:]] == ["task", "can", "next"] and not any(x.kind in PARTS for x in blocks(bs[-3].lines))
         for b, after in zip(bs, [*bs[1:], None]):
+            if end and b is bs[-3]:
+                out.append(self.ending(*bs[-3:], u))
+                break
             text = self.block(b, u)
             if not text.strip():
                 continue
@@ -121,10 +125,15 @@ class Writer:
             else:
                 wide = b.kind in WIDE
                 near = "7mm" if b.kind == "h3" else {"h3": "2.4mm", "p": "2.6mm"}.get(before, "5.6mm")
-                glue = b.kind in ("h2", "h3") or b.kind == "p" and after and after.kind in LEADS_TO
-                out.append(f"{'w' if wide else 'a' if b.kind == 'pattern' else 'n'}([{text}], gap: {near}, glue: {'true' if glue else 'false'})")
+                glue = b.kind in ("h2", "h3") or b.kind == "p" and after and after.kind in (*LEADS_TO, "talk", "song") or b.kind in ("ul", "tones", "pitch") and after and after.kind == "say"
+                out.append(f"{'w' if wide else 'a' if b.kind in ('pattern', 'song') else 'n'}([{text}], gap: {near}, glue: {'true' if glue else 'false'})")
             before = b.kind
         return " + ".join(out) or "()"
+
+    def ending(self, task, can, after, u):
+        """The task, the check and the next unit in one band."""
+        head = f"step(unit: {u}, n: 0, skill: \"task\", name: {self.x(self.labels['task'])}, title: {self.x(task.title)})"
+        return head + f" + w([#ending(task: [{self.flow(task.lines, u)}], can: [{self.block(can, u)}], next: [{self.block(after, u)}])])"
 
     def b_first(self, b, u):
         return f"#first(head: {self.x(self.labels['first'])})[{self.flow(b.lines, u)}]"
@@ -142,7 +151,7 @@ class Writer:
         """A person of the book with a colour and a face."""
         n = list(self.book.people).index(who)
         p = self.book.people[who]
-        return f"(n: {n}, name: {self.x(p['name'])}, initial: {s(plain(p['name'])[0])}, face: {self.drawing('face-' + who)})"
+        return f"(n: {n}, name: {self.x(p['name'])}, face: {self.drawing('face-' + who)})"
 
     def b_step(self, b, u):
         self.at += 1
@@ -173,8 +182,7 @@ class Writer:
         return "#role(items: " + self.list(f"({self.x(a)}, [{self.flow(rest, u)}])" for a, rest in cards) + ")"
 
     def b_real(self, b, u):
-        kind, title = (b.title, b.args[0]) if b.args else (b.title, "")
-        rows = [fields(x, 2)[:2] for x in b.lines if x.strip()]
+        kind, title, rows = real_parts(b)
         return f"#real(kind: {s(kind)}, title: {self.target(title) if title else '[]'}, rows: {self.list(f'({self.target(a)}, {self.target(c) if c else chr(91) + chr(93)})' for a, c in rows)})"
 
     def b_write(self, b, u):
@@ -188,7 +196,7 @@ class Writer:
         grid, places = square([plain(a) for a, _ in rows])
         self.key.append((u, b.title, [f"*{a}*: {self.labels['row']} {y}, {self.labels['column']} {x}, {self.labels[way]}" for (a, _), (y, x, way) in zip(rows, places)]))
         hint = " ".join(x for x in b.lines if x.strip() and " | " not in x)
-        return f"#puzzle(title: {self.x(b.title)}, hint: {self.x(hint)}, grid-rows: {self.list(self.list(s(c) for c in r) for r in grid)}, words: {self.list(self.x(m) for _, m in rows)})"
+        return f"#puzzle(title: {self.x(b.title)}, hint: {self.x(hint)}, grid-rows: {self.list(self.list(self.target(c) for c in r) for r in grid)}, words: {self.list(self.x(m) for _, m in rows)})"
 
     def b_smile(self, b, u):
         return f"#smile(title: {self.x(b.title)})[{self.flow(b.lines, u)}]"
@@ -226,12 +234,10 @@ class Writer:
     def b_exercise(self, b, u):
         self.count += 1
         text, items, bank = self.tasks(b, u, b.title)
-        return f"practice(n: {self.count}, heard: {'true' if task_parts(b.lines)[4] else 'false'}, title: {self.x(b.title)}, qr: {self.qr(b)}, before: {f'[{text}]' if text else 'none'}, xs: {self.list(items)}, bank: {self.list(bank)})"
+        return f"practice(n: {self.count}, heard: {'true' if task_parts(b.lines)[4] else 'false'}, short: {'true' if short_answers(b.lines) else 'false'}, title: {self.x(b.title)}, qr: {self.qr(b)}, before: {f'[{text}]' if text else 'none'}, xs: {self.list(items)}, bank: {self.list(bank)})"
 
     def b_pattern(self, b, u):
-        rows = [[x.strip() for x in line.lstrip("+ ").split(" | ")] for line in b.lines if line.strip()]
-        n = len(rows[0])
-        rows = [r + [""] * (n - len(r)) for r in rows]
+        rows = pattern_rows(b.lines)
         change = changes(rows)
         return (f"#pattern(target: {self.list(self.target(x) for x in rows[0])}, gloss: {self.list(self.x(x) for x in rows[1])}, "
                 f"more: {self.list(self.list(self.target(x) for x in r) for r in rows[2:])}, change: {self.list('true' if x else 'false' for x in change)})")
@@ -254,9 +260,7 @@ class Writer:
     def b_say(self, b, u):
         intro = " ".join(x for x in b.lines if x.strip() and " | " not in x)
         rows = [x for x in b.lines if " | " in x]
-        longest = max((len(plain(x)) for x in rows), default=0)
-        columns = 3 if longest < 15 else 2 if longest < 26 else 1
-        return f"#say(columns: {columns}, qr: {self.qr(b)}, intro: {self.x(intro) if intro else '[]'}, items: " + self.list("(" + ", ".join(self.target(x) for x in line.split(" | ")) + ",)" for line in rows) + ")"
+        return f"#say(qr: {self.qr(b)}, intro: {self.x(intro) if intro else '[]'}, items: " + self.list("(" + ", ".join(self.target(x) for x in line.split(" | ")) + ",)" for line in rows) + ")"
 
     def b_pitch(self, b, u):
         out = []
@@ -266,12 +270,17 @@ class Writer:
                 out.append(f"(word: {self.target(word)}, meaning: {self.x(meaning)}, morae: {self.list(s(x) for x in morae.split())}, high: {self.list('true' if x == 'H' else 'false' for x in heights)})")
         return f"#pitch(qr: {self.qr(b)}, items: {self.list(out)})"
 
+    def with_words(self, text):
+        """The words with a sign, `word = meaning`. The meaning is in the language of the learner, so it has the font of that language."""
+        word, _, meaning = text.partition(" = ")
+        return "[" + (f"#{self.target(word)}" if word else "") + (f" = #{self.x(meaning)}" if meaning else "") + "]"
+
     def b_signs(self, b, u):
         out = []
         for line in b.lines:
             if line.strip():
                 sign, reading, meaning, about, more = fields(line, 5)[:5]
-                out.append(f"(sign: {self.target(sign)}, reading: {self.x(reading)}, meaning: {self.x(meaning)}, about: {self.x(about) if about else '[]'}, more: {self.target(more) if more else '[]'})")
+                out.append(f"(sign: {self.target(sign)}, reading: {self.x(reading)}, meaning: {self.x(meaning)}, about: {self.x(about) if about else '[]'}, small: {'true' if small(sign) else 'false'}, more: {self.with_words(more)})")
         return (f"n([#h3({self.x(b.title)})], gap: 7mm, glue: true) + " if b.title else "") + f"signs({self.list(out)}).flatten()"
 
     def b_sources(self, b, u):
@@ -286,6 +295,11 @@ class Writer:
                 target, notes = fields(line, 2)[:2]
                 paras.append(f"(target: {self.target(target)}, notes: {self.notes(notes)})")
         return f"story(title: {self.target(b.title)}, translation: {self.x(translation)}, qr: {self.qr(b)}, paras: {self.list(paras)})"
+
+    def b_song(self, b, u):
+        verses, by = song_parts(b.lines)
+        return (f"#song(title: {self.target(b.title)}, translation: {self.x(b.args[0]) if b.args else '[]'}, qr: {self.qr(b)}, by: {self.x(by)}, "
+                f"verses: {self.list(self.list(f'({self.target(a)}, {self.x(m)})' for a, m in v) for v in verses)})")
 
     def b_culture(self, b, u):
         head = f"step(unit: {u}, n: 0, skill: \"culture\", name: {self.x(self.labels['culture'])}, title: {self.x(b.title)})"
@@ -320,7 +334,7 @@ class Writer:
         b, l = self.book, self.labels
         out = [self.cover()]
         out.append(f"#h2({self.x(l['contents'])})\n#toc({self.list(f'(unit: {x.head["unit"]}, title: {self.target(x.head["title"])}, subtitle: {self.x(x.head["subtitle"])}, goals: {self.list(self.x(g) for g in x.head["goals"])})' for x in b.lessons)})")
-        out.append(f"#h2({self.x(l['people'])})\n#cast(items: " + self.list(f"(name: {self.target(p['name'])}, age: {s(str(p.get('age', '')))}, about: {self.x(p['about'])}, initial: {s(plain(p['name'])[0])}, face: {self.drawing('face-' + k)})" for k, p in b.people.items() if p.get("about")) + ")")
+        out.append(f"#h2({self.x(l['people'])})\n#cast(items: " + self.list(f"(name: {self.target(p['name'])}, age: {s(str(p.get('age', '')))}, about: {self.x(p['about'])}, face: {self.drawing('face-' + k)})" for k, p in b.people.items() if p.get("about")) + ")")
         out.append("#pagebreak()")
         for lesson in b.lessons:
             h = lesson.head
@@ -332,7 +346,7 @@ class Writer:
             out.append(f"#paint(rgb({s(b.colour)}))")
             out.append(f"#opener(first: {f'[{first}]' if first else 'none'}, people: {self.crowd(here[:3])}, steps: {steps}, unit: {u}, name: {self.x(self.unit(u))}, title: {self.target(h['title'])}, subtitle: {self.x(h['subtitle'])}, goals: {self.list(self.x(g) for g in h['goals'])}, goals-label: {self.x(l['goals'])}, "
                        f"running: {self.target(h['title'])})")
-            out.append(f"#flow(unit: {s(str(u))}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in ('first', 'recall')], u)})")
+            out.append(f"#flow(unit: {s(str(u))}, own: {self.x(l['own'])}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in ('first', 'recall')], u)})")
             out.append("#pagebreak(weak: true)")
         out.append(f"#paint(rgb({s(b.colour)}))\n#conf.update(c => (:))")
         out.append("#conf.update(c => c + (running: " + self.x(l["key"]) + f"))\n#part({self.x(l['key'])})\n{self.parts(inline(l['key_about']))} {self.parts(inline(l['other']))}\n")
@@ -345,7 +359,7 @@ class Writer:
             out.append(f"#answers(title: {self.x(title)}, items: {self.list(self.x(re.sub(r'^[0-9]+[.] ', '', a)) for a in answers)})")
         out.append("]\n#pagebreak(weak: true)")
         out.append(f"#conf.update(c => c + (running: {self.x(l['allwords'])}))\n#part({self.x(l['allwords'])})\n{self.parts(inline(l['wordlist_about']))}\n#wordlist(items: " +
-                   self.list(f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.x(m)}, {s(str(u))})" for w, r, m, u in b.wordlist()) + ")\n#pagebreak(weak: true)")
+                   self.list(f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.list(f'({self.x(m)}, {s(str(u))})' for m, u in ms)})" for w, r, ms in b.wordlist()) + ")\n#pagebreak(weak: true)")
         out.append(f"#conf.update(c => c + (running: {self.x(l['about'])}))\n#part({self.x(l['about'])})\n" + "\n\n".join(self.parts(inline(x)) for x in b.about()))
         if self.sources:
             out.append(f"\n#h3({self.x(l['sources'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(f"*{self.unit(u)}.* " + self.flow(lines, u) for u, lines in self.sources))
