@@ -46,7 +46,7 @@ Fēlīx and Tacita are friends. A love story is not said. Write honestly about s
 | 3 | Fēlīx says *Nesciō* about Vērus. The raven repeats it. He asks what is on the wall, though it is written there. |
 | 4 | Tacita gives him the letter back from the nest. He holds it upside down. She sees it. |
 | 5 | Fēlīx denies his brother to Hilara, and tells the truth to the raven. |
-| 7 | Tacita reads the letter aloud at night. The reader hears only that she stops talking. |
+| 7 | Tacita reads the letter aloud at night. The reader hears *Vērus Fēlīcī frātrī*, and then only that she stops talking. She knows now that they are brothers. |
 | 10 | The letter is in her chest. She blames the raven. |
 | 12 | The raven says *Nōlī venīre!* to the guests. Nobody knows where he has it from. |
 | 14 | Fēlīx says that he cannot read, and asks her to read the letter. She says that she cannot, and teaches him to read. |
@@ -159,13 +159,13 @@ Day 5. Hilara sends Fēlīx for fish, eggs and figs with ten coins and the mule 
 
 ### 7. *Nox* Talk about more than one
 
-Day 6. Amphorae arrive, and they must be counted: how many are full? At night Tacita picks up the letter that the raven has stolen again, and reads it aloud by the lamp.
+Day 6. Ten amphorae arrive from Hispania. Nine are full, and in the empty one sits the raven. In the evening four eyes shine in the yard: a horse and Celer. At night Tacita picks up the letter that the raven has stolen again, and reads it aloud by the lamp.
 
 - **Pattern:** *amphora, amphorae*; *corvus, corvī*; *ōvum, ōva*; *sumus, estis, sunt*.
 - **Words:** sunt, multī, paucī, amphora, plēnus, vacuus, oculus, nox, equus, sed, octō, novem, decem. Only with a gloss: stēlla, aequus, vīcīnus. *Iterum* is known from unit 4.
 - **Sound:** *ae* and *e*: *aequus, equus*.
-- **Real:** painted text on an oil amphora from Hispania, from Monte Testaccio, with its CIL XV number. Open a source first. Explain only origin and weight.
-- **Surprise:** *Tacita epistulam legit. Iterum legit. Tum tacet.* The raven has listened. We do not say what she read.
+- **Real:** painted texts on two oil amphorae from Hispania, from Monte Testaccio: CIL XV 4392 (the weight) and 4350 (Astigi, Sorana).
+- **Surprise:** *Tacita epistulam legit. Iterum legit. Tum tacet.* The raven has listened. We say only the first three words of the letter.
 
 ### 8. *Quota hōra est?* Tell the hour and the day
 
