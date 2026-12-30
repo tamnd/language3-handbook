@@ -1,0 +1,16 @@
+name: sjn-from-vi-f1
+target: sjn
+learner: vi
+level: F1
+own_name: Sindarin
+title: Tiếng Sindarin cho người Việt
+subtitle: Quán trà sau cánh cửa khoá
+state: draft
+cover: cover
+cover_size: 72
+about: "Sindarin là thứ tiếng J. R. R. Tolkien đặt ra cho các truyện của ông. Sách này do người học viết cho người học, không liên quan đến Tolkien Estate và không phải sách chính thức. Không ai có Sindarin là tiếng mẹ đẻ, nên không ai dám nói câu nào nghe tự nhiên. Sách dùng những từ và dạng từ Tolkien để lại trong các bản viết đã in. Từ nào người đời sau đặt thêm, hoặc lấy từ giai đoạn cũ hơn trong các ngôn ngữ của ông, thì có dấu sao trước nghĩa. Của Tolkien, sách chỉ trích từ lẻ, tên riêng và những cụm rất ngắn, kèm nơi tìm thấy. Nhân vật, thị trấn và câu chuyện đều là mới."
+people:
+  nora: {name: Nora, age: 29, voice: f1, about: "Cô mới dọn đến thị trấn, tối tối không có ai chờ. Cô thèm một cái bàn có người đợi mình. Không hiểu thì cô cười và gật. Cô vào quán chỉ vì trời mưa, và chưa từng đọc mấy cuốn truyện ấy. Chuyện này cô không kể với ai."}
+  idris: {name: Idris, age: 36, voice: m1, about: "Anh lái xe buýt đêm. Mười một năm anh tự học Sindarin từ tạp chí và bảng từ, chỉ mong một lần được nói chuyện thật. Ai nói sai anh cũng sửa. Trước mùa đông này anh chưa từng nói to một từ nào, và anh sợ mình nói sai hết."}
+  mair: {name: Mair, age: 63, voice: f2, about: "Quán trà là của bà, còn tiếng mẹ đẻ của bà là tiếng Wales. Bà mong quán sống thêm được một mùa đông. Câu hỏi nào chạm đến chuyện riêng, bà trả lời bằng bánh ngọt. Trong ngăn kéo dưới máy tính tiền có một lá thư bà chưa cho ai xem."}
+  owen: {name: Owen, age: 11, voice: m2, about: "Cháu ngoại của Mair, tan học là đến quán. Cậu muốn giỏi nhất bàn, và đặt từ mới nhanh đến mức không ai kịp kiểm tra. Một từ của cậu đã nằm trong sổ của Idris. Cậu chưa thú nhận đó là từ bịa."}

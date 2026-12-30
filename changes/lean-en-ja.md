@@ -1,1 +1,0 @@
-- Changed: units 1 to 3 of the English book for Vietnamese speakers and of the Japanese book for English speakers have about a third fewer words. They start with recall, ask for the meaning first, show examples before the rule, and have no photos.

@@ -1,6 +1,6 @@
 # The plan of the first book: The tea house with the locked door
 
-This is the plan for the 20 units of `sjn-from-en`. Units 1 to 3 are written. The other units can be written at the same time, so each unit here says exactly what the reader knows at its end. Use a word of a later unit only with a gloss.
+This is the plan for the 20 units of `sjn-from-en`. Units 1 to 10 are written. The other units can be written at the same time, so each unit here says exactly what the reader knows at its end. Use a word of a later unit only with a gloss.
 
 ## The place and the time
 
@@ -28,8 +28,9 @@ The end: the house is sold. Nobody saves it. The table goes on in Nora's small f
 | 4 | The first note. The blue ink. |
 | 5 | The photo with Mair's brother. |
 | 6 | The walker measures the house. |
-| 8 | Idris corrects a note in red. |
-| 9 | Mair says *henion*, "I understand". She says that it was a joke. |
+| 7 | Note nine knows what Nora wrote on the slate the same evening, so the writer was in the room. |
+| 8 | Idris corrects a note in red. At the table, only Mair is not in the note about how everybody writes. |
+| 9 | Mair says *henion*, "I understand". She says that it was only a word of Idris. The next note ends with the same word. The reader knows *ú-chenion* from unit 4, and in unit 6 Mair said it at a moment when she understood everything. |
 | 10 | Owen finds the letter in the drawer and reads one line of it. He is silent for the first time. |
 | 12 | A note on a gate is dry, but the rain stopped only an hour ago. So the writer walked with them. |
 | 15 | The *g* in Mair's cake recipe looks like the *g* in the notes. |
@@ -63,7 +64,7 @@ Check each form in [Eldamo](https://eldamo.org) before you use it. The last word
 
 ## The bites of the first letter, one for each unit
 
-1: t to d by ear, *têw, i dêw*. 2: p to b by ear, *peth, i beth*. 3: b to v, c to g, s to h after *anno*, as four fixed orders. 4: the rule after *i*, with m to v. 5: d to dh by ear, and a name does not change. 6: review. 7: *têw, i thiw*. 8: describing words change. 9: the thing that you see, write or make changes. 10: after place words. 11: g goes away and c to g after *na*. 12: review. 13: s to h in *hen* "this". 14: after *ú-* and *avo*. 15: orders with things. 16: after the thing comes *vín*. 17: numbers after the thing do not change. 18 to 20: read with all of them.
+1: t to d by ear, *têw, i dêw*. 2: p to b by ear, *peth, i beth*. 3: b to v, c to g, s to h after *anno*, as four fixed orders. 4: the rule after *i*, with m to v. 5: d to dh by ear, and a name does not change. 6: review. 7: only new vowels, no new first letter. 8: describing words change. 9: the thing that you see, write or make changes. 10: after *mi*, and *mi* itself becomes *vi* inside a sentence. 11: g goes away and c to g after *na*. 12: review. 13: s to h in *hen* "this". 14: after *ú-* and *avo*. 15: orders with things. 16: after the thing comes *vín*. 17: numbers after the thing do not change. 18 to 20: read with all of them.
 
 ## The script: 3 to 5 signs in each unit
 
@@ -84,12 +85,12 @@ Each unit ends its write step with one small part of Tolkien's script, the tengw
 | 1 | malta (m), lambe (l, with a line inside for ll), númen (n), the marks for e and o | *mellon* |
 | 2 | telco, ára, the marks for a and i, rómen (r) | *im, le, lom, ma, man, a, nín, lín*, and *Im Nora* |
 | 3 | parma (p), ando (d), silme (s), the line above for nn | *pedo, minno*, so the whole card; *anno, annon, annin, allen, nen, linno, penin, sí* |
-| 4 | tinco (t), thúle (th), umbar (b), óre (last r), silme nuquerna | *tiro, peth, dolen, losta, ennas, bast*, and the whole first note: *Dolen i beth. Man im?* |
-| 5 | hyarmen (h), esse nuquerna (ss), yanta (i before a vowel), anna with the a mark (ai) | *bâr, adar, emel, hanar, nethel, ionn, iell, mam, dâd, bess*, and *bâr Mair* |
-| 6 | quesse (c), ungwe (g), formen (f), the mark for u | *nîn, salph, basgorn, loss, sûl, dû, daro, mado, sogo*; from before: *fen, calar, tegil, egor* |
-| 7 | hwesta (ch), anto (dh), vala (w), the mark for y | *mellyn, pith, tîw, edain, edhil, hîn, crebain, gelaidh, emyn, yrch, gil* |
-| 8 | ampa (v), anna with the u mark (ui), the line above for an n or m before another letter | *luin, calen, caran, morn, glân, mallen, mith, baran, beleg, pîn, and, thent, bain, cîw, vorn*; from before: *suilad, randir* |
-| 9 | anna with the e mark (ei), two dots for the stop, the sign for a question | all; *Man ceril?* |
+| 4 | tinco (t), thúle (th), umbar (b), óre (last r), silme nuquerna | *tiro, peth, dolen, lôr, ennas, bast*, and the whole first note: *Dolen i beth. Man im?* |
+| 5 | hyarmen (h), esse nuquerna (ss), yanta (i before a vowel), anna with the a mark (ai) | *bâr, adar, emel, hanar, nethel, ionn, sell, bess*, and *bâr Mair* |
+| 6 | quesse (c), ungwe (g), formen (f), the mark for u | *nîn, salph, basgorn, loss, sûl, dû, daro, mado*; from before: *fen, calar, tegil, egor* |
+| 7 | hwesta (ch), anto (dh), the mark for y | *mellyn, pith, edain, edhil, hîn, crebain, orch, yrch* |
+| 8 | vala (w), ampa (v), anna with the u mark (ui), the line above for an n or m before another letter | *têw, luin, calen, caran, morn, beleg, pîn, and, bain, cîw, vorn*; from before: *suilad, randir* |
+| 9 | anna with the e mark (ei), two dots for the stop, the sign for a question | all; *Man ceril?* The press has no drawing for the dots and the question sign yet |
 | 10 | yanta with the a mark (ae), ñwalme (ng at the end), one dot for the comma | all; from before: *ring, sael, saeb, laew, novaer* |
 | 11 | arda (rh), alda (lh), ungwe with the line above (ng inside a word) | all; on the map also the names *Rhûn* and *Lhûn* |
 | 12 | review: three pairs that the hand mixes up: tinco and parma, númen and malta, thúle and formen | all, and the note on the gate |
@@ -104,7 +105,18 @@ Each unit ends its write step with one small part of Tolkien's script, the tengw
 
 For the units 14 to 19 the writer must open a source for the shapes before writing: Amanye Tenceli has the double stems, the dots, the wave and the flowing hand. For the numbers we have only seen the tables of Tecendil and Wikipedia. The numbers can also be written in twelves. The book uses tens and says so.
 
-The blocks for units 1 to 3 are in `books/sjn/strokes-plan.md` until the press knows the block.
+The blocks for units 1 to 10 are in `books/sjn/strokes-plan.md` until the press knows the block.
+
+## Changes after the audit of December 2026
+
+- **More than one (unit 7):** teach three changes of the vowel, not ten pairs, and bring the numbers one to four with *mellyn*. (Done.) Five to seven come in unit 11, and the last three in unit 17.
+- **Colours (unit 8):** four colours and three sizes. Three more colours in unit 9, the rest in unit 16. Unit 8 also lets the reader put a star before a word.
+- **Tolkien's own lines (unit 12):** a short order as *noro lim* to read, with its place.
+- **Will and will not:** *athon* and *avon* wait for unit 19, because *avo* and *avon* look the same to a beginner.
+- **Fewer words:** unit 15 has twelve, unit 18 only two old forms. Unit 19 gives one line of help for each part. Unit 20 lets the reader write a name in the script.
+- **Two words, one form (unit 16):** *dîn* is "silence" since unit 3 and "his" now. Say so.
+- **The word *têw*** is a letter of the alphabet. For the long letter of unit 19 it is a doubtful word. Look for a better one before you write.
+- **Five sentences about oneself** in the middle of the book and at its end, and one form to fill in.
 
 ## The 20 units
 
@@ -119,26 +131,26 @@ A star here means: put a star before the meaning.
 ### 3. Anno vast annin! (written)
 - **Happens:** Nora wants to order for the first time without English. The card machine is broken, she has no money, and she must pay with a song. She knows no song. The dog does. **New:** *Anno* and a thing with a new first letter, then *annin*; *egor* for "or". **Words:** anno, annin, *annon allen as one phrase (four words of this sound at one time are too many), bast, nen, *cûr, *glî, egor, *listo, maer, celeb, *penin, *linno. **Sound:** c and ch. **Real:** the menu. **Surprise:** the dog earns the bread.
 
-### 4. I vellon
-- **Happens:** the dog sleeps by the fire. When somebody says his name, he gets up and opens the door, and the room gets cold. So they say *i vellon*, "the friend", and he does not wake up. A note falls out of a book: *Dolen i beth. Man im?* "The word is hidden. Who am I?" **New:** *i* and the change of the first letter (rule and table); *Tiro!* and a thing. **Words:** naur fire, calar lamp, hadhu seat, henneth window, *sardh table, ylf cup, *parf book, têw letter, peth word, tegil pen, ennas there, dolen hidden, *losta sleeps, tiro look. **Sound:** b and v, *bast, vast; mellon, i vellon*. **Real:** the note. **Surprise:** at the end the dog also learns *i vellon*, and the door flies open.
+### 4. I vellon (written)
+- **Happens:** the dog sleeps by the fire. When somebody says his name, he opens the door, and the rain comes in. So they say *i vellon*, "the friend". A note falls out of a book: *Dolen i beth. Man im?* "The word is hidden. Who am I?" Mair puts the book back, but not the paper. **New:** *i* and the change of the first letter; *Tiro!* and a thing; what to say when you are lost. **Words:** naur fire, calar lamp, henneth window, *sardh table, *parf book, tegil pen, peth word, tiro look, ennas there, dolen hidden, *lôr sleeps, *ú-chenion I do not understand, *adbedo say it again. (*Lôr* and not *losta*: Eldamo advises it. *Hadhu* seat, *ylf* cup and *têw* letter are free for later units.) **Sound:** b and v. **Real:** the note. **Surprise:** the dog also learns *i vellon*, and the door opens three times.
 
-### 5. Bâr Mair
-- **Happens:** Owen explains the photos on the wall and makes a family riddle: he is *ionn iell Mair*. Mair names each person in the big photo but one. **New:** two names one after the other for "of": *bâr Mair*, *adar Owen*; "the X of Y" needs no *i*. **Words:** bâr house and home, adar, emel, hanar, nethel, *ionn, *iell, *mam, *dâd, bess, *hervenn, gwinig baby, iaur old, gwain young. **Sound:** dh and th, *enedh, eneth*. **Real:** the back of a photo with names. **Surprise:** Owen says who the man is: *hanar Mair*, and half of the house is his.
+### 5. Bâr Mair (written)
+- **Happens:** Owen makes a museum of the photos on the wall, and a riddle: he is *ionn sell Mair*. Mair knows each face, but at the question about the baby she offers tea. **New:** two names one after the other for "of": *bâr Mair*, *adar Owen*. **Words:** bâr house and home, adar, emel, hanar, nethel, *ionn, sell, bess, gwinig baby, iaur old, gwain young. Only to read: *mam grandmother and *dâd grandfather (Welsh *mam* is "mother", so it is a false friend), *hervenn husband. (*Sell* is in Tolkien's Sindarin as *sellath*, so it replaces the older *iell*.) **Sound:** dh and th, *edhel, nethel*: Owen hears "my elf" for "my sister". **Real:** the labels under the photo. **Surprise:** Owen's mother says who the baby is: Emrys, *hanar Mair*, and half of the house is his. For the first time Mair has no tea.
 
-### 6. Randir (review)
-- **Happens:** a wet man stands outside and does not know the word. They let him guess, they feel bad, they feed him. He is very polite and looks at the walls more than at the soup. **New:** nothing; mix units 1 to 5. **Words:** randir wanderer, nîn wet, *salph soup, *basgorn loaf, laich sweet, *laug warm, *faug thirsty, loss snow, sûl wind, dû night, daro stop, *mado eat, *sogo drink, *dartho stay. **Sound:** nîn "wet" and nín "my" again. **Real:** the page in the guest book that he writes. **Surprise:** when he has gone, his measuring tape lies under the seat: 12 metres, and a drawing of the house.
+### 6. Randir (review, written)
+- **Happens:** snow. A wet man stands outside and does not know the word, and this time Nora is the one who asks for it. They let him guess, they feel bad, they feed him. He looks at the walls more than at the soup. **New:** *avo* and a softer first letter (*Avo vinno!*), and the four ways to say no side by side; the rest mixes units 1 to 5. **Words:** randir wanderer, nîn wet, loss snow, sûl wind, dû night, *salph soup, *basgorn loaf, laich sweet, *mado eat, nathal guest, daro stop, avo do not. (*Laug* warm, *faug* thirsty, *sogo* drink and *dartho* stay are free for later units.) **Sound:** nîn "wet" and nín "my". **Real:** the page in the guest book and a drawing with numbers. **Surprise:** his measuring tape lies under the seat: 12 metres, 6 and 6. Mair says *ú-chenion*.
 
-### 7. Mellyn
-- **Happens:** there are eight notes now, and the group lays them on the table and reads them. Nora writes *Im yrch* on the slate and tells everybody that she is several orcs. **New:** a new vowel for more than one (three pairs of vowels); *sui* "like". **Words, in pairs:** mellon mellyn, peth pith, têw tîw, adan edain, edhel edhil, hên hîn, craban crebain, galadh gelaidh, amon emyn, orch yrch; new single words: gil star, *laew many, sui, aew bird. **Sound:** y and i, *dŷr, dîr*. **Real:** three of the notes. **Surprise:** Owen sees that the lines of the notes begin with the letters of *MELLON*.
+### 7. Mellyn (written)
+- **Happens:** eight notes lie on the table. Nora fell in the mud and writes *Im yrch* on the slate: she is several orcs. Idris corrects her. So she draws an orc family and says *Im emel yrch*, "I am the mother of orcs", and now the word is right. **New:** a new vowel for more than one, in three kinds; the number after the thing; *sui* "like". **Words:** mellyn, edhil, edain, hîn, *pith, orch and yrch, craban and crebain, *laew many, sui, min, tâd, neledh, canad. From unit 5 come back: emel, ionn, sell, bess, gwain, gwinig. (*Tîw*, *gelaidh*, *emyn*, *gil* and *aew* are free for later units.) **Sound:** y and i. **Real:** note nine, under the slate. **Surprise:** the first letters of its lines are *MELLON*. Owen reads them aloud, the dog opens the door, and many crows come in.
 
-### 8. Têw luin
-- **Happens:** they want to find the writer by the colour of the ink. Owen looks into each bag and names colours. Idris finds a mistake in a note and corrects it in red. **New:** the describing word comes after the thing and changes its first letter: *parf galen, craban vorn*; *Man...?* about colours. **Words:** luin blue, calen green, caran red, morn black, glân white, mallen golden, mith grey, baran brown, beleg big, pîn little, and long, thent short, bain beautiful, cîw new. **Sound:** l and r, *calan, caran*. **Real:** the note with the red pen on it. **Surprise:** the answer in blue is one word: *Baw.* Then no notes come for a week. (It is also true that Idris was wrong: his "mistake" was a changed first letter.)
+### 8. Têw luin (written)
+- **Happens:** Owen looks into each bag for a blue pen. He finds a crow and a big cheese. Idris corrects a note in red, and he is wrong five times. **New:** the describing word behind the thing gets softer, *parf galen*; in front it makes a sentence, *Calen i barf*. The reader puts the star. **Words:** luin, calen, caran, morn, beleg, pîn, and, bain, cîw, têw (a letter as A or B). (*Glân* white and *thent* short are free for unit 16.) **Sound:** l and r. **Real:** the note with both pens. **Surprise:** the answer in blue is *Baw.* Then no notes come. At night Idris writes in red that the blue pen was right, asks the writer to come, and hides the paper in the green book. Nobody else knows that.
 
-### 9. Man ceril?
-- **Happens:** Owen must describe the work of four adults for school, so he asks each one *Man ceril?* "What do you do?" Idris answers with a speech. Mair says that she makes tea, and then she makes a mistake: she laughs at Idris's joke before he explains it. **New:** the verb with *-n* "I" and *-l* "you"; one line about *-g*. **Words:** *teithon I write, *laston I listen, *padron I walk, *tirin I watch, *cenin I see, cerin I do, *pedin I speak, *medin I eat, linnon I sing, *lalon I laugh, *darthon I wait, *henion I understand, *iston I know. **Sound:** short and long, *tolen, tôl*. **Real:** Owen's school sheet. **Surprise:** Mair: *"Henion."* Everybody looks at her. *"Suithlas?"* she says.
+### 9. Man ceril? (written)
+- **Happens:** Owen must ask four adults for school. Idris makes a speech. Nora listens: she sits at a telephone all day, and people tell her about their washing machines. Mair makes tea. The fourth adult is the dog. Then Idris tells a joke: an orc reads the card and says all of it, "friend and go in". **New:** *-n* for I and *-l* for you; the thing after the verb gets softer; one line about *-g*. **Words:** cerin and *ceril, *cenin I see, *teithon I write, *laston I listen, *pedin I speak, linnon I sing, *henion I understand, mallen golden, mith grey, baran brown. (*Padron, tirin, medin, lalon, darthon, iston* are free for unit 11 and later.) **Sound:** n and l at the end. **Real:** the school sheet, and a blue note. **Surprise:** Mair laughs before Idris explains the joke, and she says *Henion!* The blue note a week later says *Cenin dêw garan*, so only Idris gets red ears, and its last word is *Henion*. Mair writes her shopping list with a brown pen.
 
-### 10. Nu i hardh
-- **Happens:** the notebook of Idris is gone. They look on, under and behind everything, with directions like in a game. The dog has it. **New:** place word and thing; *sen* "this". **Words:** mi in, nu under, erin on the, *or over, *adel behind, talan floor, gond stone, ram wall, hûl secret, pant full, lost empty, cenedril mirror, mâb hand, sen this. **Sound:** short *i* and long *î*, *min, mîn*. **Real:** a hand-drawn map of the room. **Surprise:** Owen looks in the drawer, finds a letter instead, reads one line, closes the drawer, and says only *Ú... û.* **For the writer:** the change after *mi* and *nu* has few examples. Choose things that do not change (*fen, naur, ram*) for the exercises, and say so.
+### 10. Nu i hardh (review, written)
+- **Happens:** the grey notebook of Idris is gone. They look under, behind, on and in everything, also in the soup. It lies under the dog, and he sleeps. Idris must say *Mellon*, and the door opens to the snow. The book is wet: *Parf nín nîn!* **New:** place word and thing; *Man sen?* The rest mixes units 1 to 9: Nora answers the questions of units 1 and 2 again, and there is a test with ten points. **Words:** mi in, nu under, erin on the, *adel behind, sen this, ram wall, mâb hand, hûl secret, pant full, lost empty. (*Or* over, *talan* floor, *gond* stone and *cenedril* mirror are free for later units.) **Sound:** short *i* and long *î*. **Real:** Owen's map. **Surprise:** nobody looks at Owen. He finds the letter in the drawer and reads "Mair", "Emrys" and "bâr". He says only *Ú... û. Lost*, "empty", and then *Im lom*, the first true sentence of Nora in unit 2. This time it is not true. **For the writer:** he does not know yet that the house will be sold. The change after *mi* has only one example of Tolkien, *mi Velerian*. *Erin* is known only with days.
 
 ### 11. Na aear
 - **Happens:** Nora misses her stop in the evening and is alone on the night bus of Idris. He does not see her, and he calls out each stop in Sindarin. It is the first time that anybody hears him speak without fear. **New:** *na* and a place, *o* and a place; *tolen* and *glennon*. **Words:** na to, o from, men road, rath street, ost town, iant bridge, sîr river, aear sea, eryn wood, cair ship, tolen I am coming, *glennon I travel, minuial early light, aduial evening light. **Sound:** c and g, *cair, na gair*. **Real:** the bus timetable in his handwriting. **Surprise:** at the last stop he says goodbye to the empty bus, and she answers.
@@ -150,7 +162,7 @@ A star here means: put a star before the meaning.
 - **Happens:** Idris plays detective and asks everybody questions. Mair answers each question with a question. **New:** *man, mas, amman* and a verb; questions with the voice only. **Words:** dangweth answer, *mas where, *amman why, *lû time, sad place, pen somebody, *aníron I want, *nauth thought, ind heart, purpose, lam language, *iest wish, narn story. **Sound:** the tune of a question with *man* and without it. (We do not know how Tolkien heard it. Say so.) **Real:** a chat of the group. **Surprise:** Nora writes down only the questions of Mair. Together they make a line of the next note. **For the writer:** *lam* was "echo" in unit 12. Two words, one form: make a joke of it.
 
 ### 14. Ú-beth
-- **Happens:** Idris uses a word from his notebook in front of a guest from the conference of learners. Nobody finds it in a dictionary. Owen gets red ears. **New:** *ú-* and *law* for "not", *avo* for "do not". **Words:** ú- not, *law not, *naw yes, athon I will, avon I will not, avo do not, *hebin I keep, estel hope, *raithon I try, *mist mistake, *deleb horrible, ach but, peth and *ú-beth* "no word". **Sound:** b to v and p to b after *ú-*. **Real:** a page of the notebook with a star, a question mark and a crossed line. **Surprise:** Idris does not shout. He gives the word a star and the name of Owen: now it is honest. **The false word:** *belthas* "homework". It must not be in Eldamo. Check it again.
+- **Happens:** Idris uses a word from his notebook in front of a guest from the conference of learners. Nobody finds it in a dictionary. Owen gets red ears. **New:** *ú-* and *law* for "not"; *avo* comes back from unit 6. **Words:** ú- not (known in *ú-chenion*), *law not, *naw yes, avo do not (known), *hebin I keep, estel hope, *raithon I try, *mist mistake, *deleb horrible, ach but, peth and *ú-beth* "no word". **Sound:** b to v and p to b after *ú-*. **Real:** a page of the notebook with a star, a question mark and a crossed line. **Surprise:** Idris does not shout. He gives the word a star and the name of Owen: now it is honest. **The false word:** *belthas* "homework". It must not be in Eldamo. Check it again.
 
 ### 15. Caro gram!
 - **Happens:** Mair is ill, and the three others open the house without her. They bake from her recipe. The cakes are black. **New:** *-o* with a thing: *Togo nen! Mabo ylf!* **Words:** caro make, *togo bring, *mabo take, *echado shape, lim quick, *maul flour, *mang butter, *sing salt, *orf apple, *cram cake, *iûl embers, aglareb glorious, *aes cooked food. **Sound:** the strong part of a word, *aníra, aglareb*. **Real:** the recipe. **Surprise:** Nora knows the *g* in the recipe. She has seen it in blue. She says nothing. **For the writer:** star in the text that *cram* is an old word for the hard cake of travellers, so the joke is on them.

@@ -1,0 +1,23 @@
+id: vi/dien-thoai
+file: dien-thoai.svg
+title: 'Phosphor: device-mobile'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a mobile phone.'
+  vi: 'Biểu tượng: điện thoại di động.'
+  zh: 图标：一部手机。
+people: 'no'
+language: vi
+role: icon
+sha256: 545ca7166fbb7568ceda9f2d841c7063a8a953d72d6baa9caf2384350d67eac7
+retrieved: '2026-12-30'
