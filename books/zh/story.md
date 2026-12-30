@@ -1,6 +1,6 @@
 # The red chair in Nanning: the plan of book 1
 
-This file is the plan for the writers of the units 7 to 20. Units 1 to 6 are written. Each writer can start at once: the words, the pattern, the sound and the facts of the story are fixed here. A writer can change a scene, but not the words, the last line of a unit or a fact below.
+This file is the plan for the writers of the units 11 to 20. Units 1 to 10 are written. Each writer can start at once: the words, the pattern, the sound and the facts of the story are fixed here. A writer can change a scene, but not the words, the last line of a unit or a fact below.
 
 ## The place
 
@@ -24,7 +24,7 @@ A small shop for rice noodles in Nanning, in the south of China. The sign says �
 
 The two friends had one pot and one recipe. One day the father put tomatoes 西红柿 into the noodles. Wang said 不对. They had a quarrel, Wang went to another city, and each one waited for the other to call. The father kept the tomatoes and also the chair. Xiaolan was 14 and remembers it. Xiaomei was 7 and remembers only that a man with a loud voice gave her sweets.
 
-The clues, in order: the chair (1), a guest who tastes the noodles and says 不对 (3), the photo (4), a notebook with two handwritings (5), the name 王 (6), no tomatoes at the market (7), the sign 王 below the chair (10), the bowl without tomatoes (14), the story of the quarrel (16), he repairs the chair (17), the second photo (18), the call (19), the two friends at one table (20).
+The clues, in order: the chair (1), a guest who tastes the noodles and says 不对 (3), the photo (4), a notebook with two handwritings (5 and 7), the name 王 (6), no tomatoes at the market (7), the sign 王 below the chair (10), the bowl without tomatoes (14), the story of the quarrel (16), he repairs the chair (17), the second photo (18), the call (19), the two friends at one table (20).
 
 ## Rules for all units
 
@@ -114,13 +114,14 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Signs: 起 学 工 作 饭 回 每 忙
 - Surprise: the light in the shop is on at midnight. 小梅在学习。 Her book is called 我的第一个店. Tom gets a bowl of noodles for his silence, and in the morning he says to Xiaolan: 粉很好吃！
 
-### 10. 钥匙在哪里？ Say where something is
-- Story: the key of the shop is gone and forty people want breakfast. Everybody gives orders, and nobody searches in the right place.
-- Pattern: ……在哪里？ and ……在哪儿？ 在 + thing + 上面, 下面, 里面.
-- Words: 在 (zài), 哪里 (nǎlǐ), 哪儿 (nǎr), 这里 (zhèlǐ), 那里 (nàlǐ), 上面 (shàngmiàn), 下面 (xiàmiàn), 里面 (lǐmiàn), 旁边 (pángbiān), 门 (mén), 厨房 (chúfáng), 冰箱 (bīngxiāng), 锅 (guō), 找 (zhǎo), 绿 (lǜ)
-- Sound: ü: 绿 and 路, 女 and 努. Real: the plan of a shopping street or a floor (sign). Puzzle.
-- Signs: 在 哪 找 里 面 门 女 绿
-- Surprise: the key is in the pocket of Xiaolan. But below the red chair Tom has found one sign, cut into the wood: 王.
+### 10. 钥匙在哪里？ Say where something is (review)
+- Story: the key of the shop is gone and forty people want breakfast. Everybody gives orders, and nobody searches in the right place. In the fridge lies a key, and it belongs to Wang. The key of the shop is in the pocket of Xiaolan. After this day the shop has three keys, and one is for Tom.
+- Pattern: thing + 在 + place + 上面, 下面, 里面, 旁边. Place + 有 + thing.
+- Words: 在 (zài), 哪里 (nǎlǐ), 找 (zhǎo), 门 (mén), 厨房 (chúfáng), 上面 (shàngmiàn), 下面 (xiàmiàn), 里面 (lǐmiàn), 旁边 (pángbiān), 外面 (wàimiàn). To understand: 冰箱, 口袋, 哪儿, 福, 绿, 路. 锅 and 那里 wait for a later unit.
+- Sound: ü: 绿 and 路, 女 and 努. Real: a note on the fridge. Puzzle.
+- Review: two small tests for the units 1 to 9, one for the ear and one for the mouth. Then the learner plays the morning of unit 1 again and can say much more.
+- Signs: 在 哪 找 里 面 门 女
+- Surprise: below the red chair Tom finds one old sign: 王. He tells Xiaolan only about his phone.
 
 ### 11. 怎么走？ Go somewhere
 - Story: Tom brings a hot bowl to a guest on the other side of the city. He takes the metro in the wrong direction. The soup gets cold, and he asks five people for the way.
