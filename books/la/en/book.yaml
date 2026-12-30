@@ -3,12 +3,12 @@ target: la
 learner: en
 level: A1
 number: 1
-own_name: Latīna
+own_name: Lingua Latīna
 title: Latin for English speakers
 subtitle: Book 1. A tavern in Ostia
 state: draft
 cover: cover
-cover_size: 84
+cover_size: 60
 people:
   felix: {name: Fēlīx, age: 23, voice: m1, about: "He comes from Gades in Hispania with one bag and one letter. His name means lucky. He is not."}
   tacita: {name: Tacita, age: 20, voice: f1, about: "She works in the tavern as a slave, and she saves each coin to buy her freedom. Her name means silent. She talks all day."}
