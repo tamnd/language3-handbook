@@ -1,0 +1,1 @@
+- Added: Drawings of the people of the Korean and Spanish books.
