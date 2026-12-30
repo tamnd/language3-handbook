@@ -23,3 +23,5 @@ people:
   pulcher: {name: Pulcher, age: 41, voice: m1, about: "He sells clothes in the market of Neapolis. His name means handsome. He tells everybody that they are, and he starts with himself."}
   tranquillus: {name: Tranquillus, age: 63, voice: m2, about: "He is in the theatre every day. His name means calm. He knows each play, and he tells you the end."}
   firmus: {name: Firmus, age: 38, voice: m1, about: "He mends carts below Mount Vesuvius. His name means solid. Everything that he mends breaks again, and he is never sad about it."}
+  clarus: {name: Clārus, age: 44, voice: m2, about: "The crier of Neāpolis. His name means loud and clear, and he has lost his voice. He whispers, and the whole town comes, because he whispers about money."}
+  rufus: {name: Rūfus, age: 47, voice: m1, about: "A potter in Puteolī, and the father of Prūdēns. His name means red-haired, and he is bald. He likes the dead: they are quiet neighbours."}
