@@ -1,0 +1,23 @@
+id: ko/word-byeongwon
+file: word-byeongwon.svg
+title: 'Phosphor: hospital'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a hospital.'
+  vi: 'Biểu tượng: bệnh viện.'
+  zh: 图标：医院。
+people: 'no'
+language: ko
+role: icon
+sha256: 0d73ef1bbdc7aaac644d2a24693490d919a1faf3c8672f05e13437c5985ead14
+retrieved: '2026-12-30'
