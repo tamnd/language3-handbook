@@ -1,4 +1,4 @@
-"""Check the lessons of the course books: the form of each block, the answers, and that all versions of a unit have the same sound.
+"""Check the lessons of the course books: the form of each block, the answers, and that all versions of a unit have the same dialogues and story.
 
 usage: python3 -m press.check [FOLDER ...]
 """
@@ -103,7 +103,7 @@ def faults(book, lesson):
 
 def main(folders):
     count, sound, missing = 0, {}, set()
-    for folder in folders or sorted(x.parent for x in pathlib.Path("books").glob("*/*/book.yaml")):
+    for folder in folders or sorted(x.parent for x in pathlib.Path("books").glob("*/*/*/book.yaml")):
         try:
             book = Book(folder)
         except (LessonError, KeyError, ValueError) as e:
@@ -115,8 +115,8 @@ def main(folders):
                 print(f"{lesson.path}:{line}: {message}")
                 count += 1
             unit = lesson.head["unit"]
-            said = [(t["id"], x["speaker"], x["text"]) for t in book.tracks.values() if t["id"].startswith(f"{unit:02}-") for x in t["lines"]]
-            other, first = sound.setdefault((book.target, unit), (lesson.path, said))
+            said = [(t["kind"], x["speaker"], x["text"]) for t in book.tracks.values() if t["id"].startswith(f"{unit:02}-") and t["kind"] in ("talk", "story") for x in t["lines"]]
+            other, first = sound.setdefault((book.target, folder.name, unit), (lesson.path, said))
             if first != said:
                 a, b = next(((a, b) for a, b in zip(first, said) if a != b), (f"{len(first)} lines", f"{len(said)} lines"))
                 print(f"{lesson.path}: the voice says {b}, and in {other} it says {a}")

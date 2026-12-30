@@ -1,11 +1,10 @@
-name: en-from-vi
+name: en-from-vi-a1
 target: en
 learner: vi
 level: A1
-number: 1
 own_name: English
 title: Tiếng Anh cho người Việt
-subtitle: "Quyển 1. Ly cà phê ở một thị trấn Mỹ"
+subtitle: "Ly cà phê ở một thị trấn Mỹ"
 state: draft
 cover: cover
 # The voices speak American English (General American), also for Linh and Wei. The spelling is American too.

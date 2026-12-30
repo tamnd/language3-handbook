@@ -73,7 +73,7 @@ def main():
     p.add_argument("--no-epub", dest="epub", action="store_false")
     a = p.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
-    folders = a.folder or sorted(x.parent for x in pathlib.Path("books").glob("*/*/book.yaml"))
+    folders = a.folder or sorted(x.parent for x in pathlib.Path("books").glob("*/*/*/book.yaml"))
     for folder in folders:
         print(make(folder, a), flush=True)
 

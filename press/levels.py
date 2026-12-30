@@ -100,7 +100,7 @@ def compare(books, levels=None):
 
 def main(folders):
     books = pathlib.Path("books")
-    every = sorted(x.parent for x in (*books.glob("*/*/book.yaml"), *books.glob("*/*/*/book.yaml")))
+    every = sorted(x.parent for x in books.glob("*/*/*/book.yaml"))
     count = 0
     for group in dict.fromkeys(parts(x) for x in folders or every):
         try:

@@ -1,16 +1,16 @@
 # How to write a lesson
 
-A lesson is one Markdown file. The program in `press/` makes the PDF, the EPUB and the list of the sound tracks from it. The model for all lessons is [books/vi/en/01.md](../books/vi/en/01.md). Read it before you write.
+A lesson is one Markdown file. The program in `press/` makes the PDF, the EPUB and the list of the sound tracks from it. The model for all lessons is [books/vi/en/a1/01.md](../books/vi/en/a1/01.md). Read it before you write.
 
 ## The files
 
-- `books/<target>/<learner>/book.yaml`: the title, the people and the voices of the book.
-- `books/<target>/<learner>/NN.md`: unit NN.
-- `pictures/<target>/<name>.yaml` or `pictures/all/<name>.yaml`: the record of a picture, with the person who made it, the licence and the source.
+- `books/<target>/<learner>/<level>/book.yaml`: the title, the level, the people and the voices of the book.
+- `books/<target>/<learner>/<level>/NN.md`: unit NN.
+- `pictures/<target>/<name>.yaml` or `pictures/all/<name>.yaml`: the record of a drawing, with the person who made it, the licence and the source.
 - `pictures/<target>/wanted.yaml`: the people of the book, and the icons for things that one can see. The books have no photos.
-- `audio/<target>/NN-NN.m4a`: the sound of a track. A program makes it. It is not in git.
+- `audio/<name of the book>/NN-NN.m4a`: the sound of a track. A program makes it. It is not in git.
 
-The versions of a unit for different learners have the same lines in the target language, the same blocks and the same order. Then they share one sound. Only the explanation, the notes and the translation change, and the explanation is for the learner of that version: a speaker of Vietnamese has other problems with English than a speaker of Chinese.
+The versions of a unit for different learners have the same dialogues and the same story, and a check compares them. The new words are the same too. The exercises, the pairs of sounds and the explanation are for the learner of that version: a speaker of Vietnamese has other problems with English than a speaker of Chinese.
 
 ## The head
 
@@ -21,8 +21,11 @@ title: Chào em!
 subtitle: Say hello and say your name
 goals:
   - greet a person who is older or younger than you
+covers: [a1-greet, a1-name]
 ---
 ```
+
+`covers` names what the unit teaches, with the short names from [levels/](../levels/README.md). `python -m press.levels` looks at it.
 
 `title` is in the target language. `subtitle` and `goals` are in the language of the learner. A goal is a thing that the learner can do.
 

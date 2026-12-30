@@ -1,11 +1,10 @@
-name: ja-from-en
+name: ja-from-en-a1
 target: ja
 learner: en
 level: A1
-number: 1
 own_name: 日本語
 title: Japanese for English speakers
-subtitle: Book 1. The bathhouse next door
+subtitle: The bathhouse next door
 state: draft
 cover: cover
 people:

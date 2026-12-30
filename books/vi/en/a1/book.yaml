@@ -1,11 +1,10 @@
-name: vi-from-en
+name: vi-from-en-a1
 target: vi
 learner: en
 level: A1
-number: 1
 own_name: Tiếng Việt
 title: Vietnamese for English speakers
-subtitle: Book 1. Your first words in Saigon
+subtitle: Your first words in Saigon
 state: draft
 cover: cover
 people:
