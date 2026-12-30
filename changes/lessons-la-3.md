@@ -1,2 +1,0 @@
-- Added: Units 7 to 10 of the Latin course book for English speakers: more than one, the hours, what you and I do, and where things are. Unit 10 is a review with a small test.
-- Changed: Units 1 to 3 of the Latin course book have at most 14 new words each.
