@@ -28,6 +28,8 @@ Small parts. If one of them must speak in a `talk`, add the person to `book.yaml
 - *서지우*, 31, the teacher of both classes in room 201. She sees everything and says nothing, because she promised it.
 - *민수*, 45, brings the parcels. He has a moustache and is always out of breath after the stairs.
 - *문영*, 80, a gentleman in the class for old people. He wears a hat and brings sweets.
+- *시장 이모*, 58, sells apples and much more on the market (unit 5, voice f3). She and Imo never speak in the same scene.
+- *기사님*, 55, repairs the window (unit 6, voice m2).
 - The mother of Mai, in Vietnam. She wants to see the sea on the telephone.
 
 The name of the owner is *김말순*. It stands on her doorbell from unit 2. No person in the house has ever used it. Mai asks for it in unit 11.
@@ -109,7 +111,7 @@ A unit shows all its words in Hangul, also when a letter comes later. The table 
 - Sound: *ㅈ ㅊ* and *ㅅ ㅆ*, and *없어요*. Real: a note on the fridge. Culture: the house without a 4.
 - Surprise: *안경이 없어요*, says Imo, with the glasses on her head, and gives Mai a letter to read. The letter says *201호*, the room where Mai has her class from unit 4. At night there is a sound behind the door without a number: *사각사각*.
 
-### 4. 이거 누구 거예요?
+### 4. 이거 누구 거예요? (written)
 
 - Goal: ask what a thing is and whose it is.
 - Happens: In the morning all the labels are gone. Nana puts everything on the table and holds a court. Each thing gets an owner, also one old sock.
@@ -118,58 +120,58 @@ A unit shows all its words in Hangul, also when a letter comes later. The table 
 - Sound: *ㄱ ㅋ ㄲ* and *ㄷ ㅌ ㄸ*. Real: the new rules of Nana. Culture: shoes off, and rubbish in five bags.
 - Surprise: The first evening in room 201. In the drawer of the desk is a small paper: *안녕하세요?* Mai writes back: *네! 안녕하세요!*
 
-### 5. 하나 더 주세요
+### 5. 하나 더 주세요! (written)
 
 - Goal: order food and say how many.
-- Happens: On the market Mai calls *이모!*, and five women turn round. Each one gives her something to try. She came for one apple and goes home with three bags.
+- Happens: On the market Mai calls *이모!*, and five women turn round. Each one gives her something to try. She came for one apple and goes home with three bags. The seller asks *많이요?*, Mai hears her name and says *네!* At home she says sorry to Nana with an apple, because *사과* is both.
 - Pattern: *... 주세요. ... 하나, 둘, 셋.* Second small thing: *하고*.
 - Words: *주세요, 하나, 둘, 셋, 더, 하고, 많이, 시장, 커피, 사과, 김밥, 떡볶이, 맛있어요, 잠깐만요*.
 - Sound: *ㅂ ㅃ* and *떡볶이*. Real: a menu. Culture: small dishes that nobody ordered and nobody pays.
 - Surprise: The friend in the desk signs with ㅁㅅ. On the parcel at the door stands: *택배 기사 박민수*.
 
-### 6. 여기는 부엌이에요 (review)
+### 6. 여기는 부엌이에요 (review, written)
 
 - Goal: show a person round a house.
-- Happens: A man comes to repair a window, and only Mai is at home. She shows him each room and names everything. He knows the house better than she does: he built the shelves.
+- Happens: A man comes to repair a window, and only Mai is at home. She shows him the kitchen and names everything. He knows the house better than she does: he built the five shelves in the room without a number. Four people live in it, but there are only three chairs in the kitchen.
 - Pattern: units 1 to 5.
-- Words: *개, 명, 넷, 다섯, 책상, 의자, 창문, 부엌, 왜, 몰라요, 알아요, 이상해요, 그런데*.
+- Words: *개, 명, 넷, 다섯, 책상, 의자, 창문, 문, 부엌, 왜, 몰라요, 알아요, 이상해요, 그런데*.
 - Sound: the three kinds of stop once more. Real: the bill of the repair. Culture: the key with numbers at the door.
-- Surprise: They look through the keyhole of the door without a number. *책상이 있어요*, says the man. *의자도 있어요.* A very small desk, as in a school.
+- Surprise: They look through the keyhole of the door without a number. *책상이 있어요*, says the man. *의자도 있어요.* A very small desk, as in a school, and the fourth chair of the kitchen.
 
-### 7. 얼마예요?
+### 7. 얼마예요? (written)
 
 - Goal: ask a price and buy.
-- Happens: Imo sends Mai shopping with a list. The list has no words, only drawings. Is it an egg or a potato? Mai buys both, thirty of each.
+- Happens: Imo sends Mai shopping with a list. The list has no words, only drawings. Is it an egg or a potato? Mai buys both, thirty of each. The drawing was an apple.
 - Pattern: *얼마예요?* and the numbers from Chinese.
 - Words: *얼마예요, 원, 백, 천, 만, 일, 이, 삼, 사, 오, 계란, 감자, 비싸요, 싸요*.
 - Sound: *일, 이* and the *ㄹ* at the end. Real: a till receipt. Culture: 10,000 is one *만*.
-- Surprise: Noah sees the list and becomes quiet. Then he reads the receipt aloud, line by line, to nobody.
+- Surprise: Noah sees the list and becomes quiet. Then he reads the receipt aloud, line by line, to nobody. The sum on the receipt is higher than Mai says: it contains one *떡볶이*.
 
-### 8. 몇 시예요?
+### 8. 몇 시예요? (written)
 
 - Goal: tell the time and the day.
 - Happens: Nana makes a timetable for the bathroom, minute by minute. Imo nods and comes at the wrong hour each day.
-- Pattern: *... 시 ... 분이에요. ...요일에.* Korean numbers for the hours, Chinese numbers for the minutes.
+- Pattern: *... 시 ... 분이에요. ...요일에.* Korean numbers for the hours, Chinese numbers for the minutes. The hours *여섯* to *열두* stand in a table and are not in the word list, so units 9 and 10 use them again.
 - Words: *육, 칠, 팔, 구, 십, 시, 분, 지금, 오늘, 내일, 월요일, 토요일, 일요일, 수업*.
 - Sound: *육* after another number, and *십육*. Real: the timetable at room 201: *10시 문해교실, 19시 한국어교실*. Culture: *빨리빨리*.
 - Surprise: Mai does not know the word *문해*. She takes a photo of it and forgets it.
 
-### 9. 지금 뭐 해요?
+### 9. 지금 뭐 해요? (written)
 
 - Goal: tell what you do on a normal day.
-- Happens: Mai asks everybody what they do in the morning. Imo says *운동해요*, "sport", and goes out with a pencil case.
+- Happens: Mai asks everybody what they do in the morning. Imo says *운동해요*, "sport", and goes out with a pencil case. *김밥이에요*, she says about the pencil case.
 - Pattern: the verbs in *아요* and *어요*. *을/를, 에서.* Second small thing: *안*.
 - Words: *해요, 가요, 와요, 먹어요, 마셔요, 자요, 읽어요, 공부해요, 안, 집, 학교, 아침, 저녁, 시끄러워요*.
 - Sound: *ㅂ, ㄷ, ㄱ* before *ㄴ, ㅁ*. Real: a page of a diary. Culture: the first question is *밥 먹었어요?*
-- Surprise: The two friends on paper complain. ㅁㅅ: "The girl in the next room is loud at night." Mai: "The owner of my house is loud in the morning."
+- Surprise: The two friends on paper complain. ㅁㅅ: "The girl in the next room is loud at night." Mai: "The owner of my house is loud in the morning." That evening Mai herself shouts into her telephone.
 
-### 10. 침대 아래에 있어요
+### 10. 침대 아래에 있어요 (written)
 
 - Goal: say where something is.
-- Happens: At two at night all four hunt a mouse with a pan, an umbrella and a grammar book. *사각사각*, there it is again. The mouse is a paper bag.
+- Happens: At two at night all four hunt a mouse with a pan, an umbrella and a grammar book. *사각사각*, there it is again. Imo shouts *불!* and wants light, and Noah brings water. Nana looks up the word *쥐* in the grammar book. The mouse is a paper bag.
 - Pattern: *... 위에, 아래에, 옆에 있어요.*
 - Words: *위, 아래, 앞, 뒤, 옆, 침대, 불, 쥐, 종이, 소리, 밤, 무서워요, 찾아요, 빨리*.
-- Sound: *불, 풀, 뿔*. Real: a plan of the house. Culture: the floor is the warmest place.
+- Sound: *불, 풀, 뿔*. Real: the plan of Nana for the hunt. Culture: the floor is the warmest place.
 - Surprise: Under the door without a number a small paper sticks out: the label *마이*.
 
 ### 11. 생일 축하해요
