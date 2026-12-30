@@ -256,12 +256,12 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 14. J'ai dit oui
 
 - Goal: say what you can and must do, and tell a truth about yourself.
-- Happens: Tuesday. Hélène asks Vy what she will play. Play? The case is open: an accordion. The very long question of the interview by telephone was: can you play the accordion on 21 June? Vy tells the truth, and it takes her four sentences.
+- Happens: Tuesday. The fifth lock opens: an accordion. Josette tells everybody that Vy plays on Sunday, and says her very long question of the telephone again. She does not name the date, only *dimanche*. Hélène asks for the song. Later Vy tells Josette the truth in four sentences: *Au téléphone, je n'ai pas compris la question. J'ai dit oui. Je ne sais pas jouer. Et je ne peux pas apprendre en cinq jours !*
 - Pattern: *Je peux, je dois, il faut* with a verb. Second small thing: whole pieces of the past, *j'ai dit oui, je n'ai pas compris*.
 - Words: *je peux, vous pouvez, je dois, il faut, jouer, la musique, l'accordéon, apprendre, j'ai dit, j'ai compris, la question, vrai / vraie, une chanson*.
-- Sound: *je, jouer, question*. Real: a poster for a lesson. Culture: the accordion between Paris, Italy and the ports. Only with a source.
+- Sound: *je joue, je cherche*. Real: a poster for a lesson. Culture: the accordion got its patent in Vienna.
 - Riri: *Donne.* He takes the accordion and looks at it for a long time. Elsewhere: *je ne sais pas* in Belgium.
-- Surprise: Josette laughs until she must sit. *On se dit tu ?*, she says.
+- Surprise: Josette laughs until she must sit. *Et moi, je ne sais pas parler lentement !* *On se dit tu ?*, she says, and Vy has understood the question. From here Vy and Josette say *tu*. Who plays on Sunday? Nobody asks Riri.
 - Covers: a1-can, a1-past-pieces, a1-tell-self.
 
 ### 15. À six heures du matin
