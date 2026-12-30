@@ -1,0 +1,15 @@
+name: la-from-vi-a1
+target: la
+learner: vi
+level: A1
+own_name: Lingua Latīna
+title: Tiếng Latin cho người Việt
+subtitle: Quán rượu ở Ostia
+state: draft
+cover: cover
+cover_size: 60
+people:
+  felix: {name: Fēlīx, age: 23, voice: m1, about: "Anh từ Gades, xứ Hispania, đến đây với một cái túi và một lá thư. Tên anh nghĩa là may mắn. Người thì chẳng may chút nào."}
+  tacita: {name: Tacita, age: 20, voice: f1, about: "Cô là nô lệ làm việc trong quán, để dành từng xu để mua tự do. Tên cô nghĩa là im lặng. Cô nói suốt ngày."}
+  hilara: {name: Hilara, age: 45, voice: f2, about: "Bà là chủ quán. Ngày trước bà cũng là nô lệ. Tên bà nghĩa là vui vẻ. Chưa ai thấy bà cười."}
+  albus: {name: Albus, age: 9, voice: m1, about: "Nó là một con quạ, nghe gì nói nấy. Tên nó nghĩa là trắng. Bạn nhìn nó mà xem."}
