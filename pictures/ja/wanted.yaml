@@ -42,3 +42,8 @@ word-densha: {show: "an icon: a train", search: [icon]}
 word-mise: {show: "an icon: a shop", search: [icon]}
 word-yakusoku: {show: "an icon: a calendar", search: [icon]}
 word-tomodachi: {show: "an icon: two people", search: [icon]}
+word-suki: {show: "an icon: a heart", search: [icon]}
+word-fuyu: {show: "an icon: a snowflake", search: [icon]}
+word-uta: {show: "an icon: music notes", search: [icon]}
+word-ryouri: {show: "an icon: a pot", search: [icon]}
+word-inu: {show: "an icon: a dog", search: [icon]}

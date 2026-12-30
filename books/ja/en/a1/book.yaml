@@ -15,3 +15,4 @@ people:
   kameda: {name: Kameda, age: 78, voice: m3, about: "*{亀田|かめだ}さん*. He comes every evening with a small towel on his head. Emma does not know what he did all day."}
   tsuruta: {name: Tsuruta, age: 55, voice: f3, about: "*{鶴田|つるた}さん*. She sells fish across the street. She speaks loudly and quickly, and she is sure of everything."}
   ekiin: {name: Station man, age: 45, voice: m3, about: "He works at the station. He knows every train, and he answers only what you ask."}
+  kumada: {name: Kumada, age: 40, voice: m2, about: "*{熊田|くまだ}さん*. He is very large, and his dog *チビ* is very small. People are afraid of the wrong one."}
