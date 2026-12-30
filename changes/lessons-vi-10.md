@@ -1,0 +1,3 @@
+- Added: The first units of the third Vietnamese course book for English speakers, level B1: an alley of two metres that can become four, a paper on a pole, and nine people with ten opinions.
+- Changed: The plan for level B1 names the sources that we read. Nobody must give a metre: the paper asks for it.
+- Fixed: Corrections of the second reader for units 19 to 24 of the Vietnamese A2 book for English speakers: the letter to an elder starts with *kính mến*, the key of the last page is right, Sue has rain and no sea, and the key of the test names the unit to read again.
