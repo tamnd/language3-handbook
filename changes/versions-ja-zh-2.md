@@ -1,1 +1,1 @@
-- Added: Units 4 and 5 of the Japanese course book for speakers of Chinese: whose is it, saying no, and the first katakana with the character that each one comes from.
+- Added: Units 4 to 6 of the Japanese course book for speakers of Chinese: whose is it, saying no, a first night at work, and the first katakana with the character that each one comes from.
