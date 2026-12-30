@@ -1,1 +1,0 @@
-- Added: Units 7 to 12 of the second Vietnamese course book for English speakers: a hotel, a recipe, the story of a family, a house after the rain, an exam, and a letter that is read to the end. The plan of the book answers five questions of its second reader.

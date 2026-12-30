@@ -1,0 +1,23 @@
+id: sjn/word-teng-taur
+file: word-teng-taur.svg
+title: 'Tengwar: taur'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, mode of Beleriand'
+changes: None
+width: 306
+height: 125
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word taur in tengwar.'
+  vi: 'Từ taur viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 taur。
+people: 'no'
+language: sjn
+role: icon
+sha256: e3aef2ba6b961fb4ebaea4e3aaca3148d6efac1bb5e1202739567b50a0253b3a
+retrieved: '2026-12-31'

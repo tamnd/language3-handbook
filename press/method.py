@@ -13,7 +13,7 @@ import unicodedata
 
 from . import lesson
 from .book import Book
-from .lesson import LessonError, fields, plain, song_parts, task_parts, write_parts
+from .lesson import FIRST_LEVELS, LessonError, fields, plain, song_parts, task_parts, write_parts
 from .levels import earlier
 
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
@@ -167,9 +167,11 @@ def check(book, unit, before):
     start = "first" if n == 1 else "recall"
     if not blocks or blocks[0].kind != start:
         say(faults, 1, f"the unit opens with {start}")
-    for b in blocks:
+    for i, b in enumerate(blocks):
         if b.kind != "recall":
             continue
+        if n == 1 and (i != 1 or book.level in FIRST_LEVELS):
+            say(faults, b.line, "unit 1 has a recall only from level A2, directly after first")
         rows = [(b.line + i, *fields(x, 2)[:2]) for i, x in enumerate(b.lines, 1) if x.strip()]
         if len(rows) != 4 or not all(x[1] and x[2] for x in rows):
             say(faults, b.line, "recall has four lines, each with a situation and its answer")
