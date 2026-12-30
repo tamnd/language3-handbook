@@ -52,3 +52,7 @@ word-strumpo: {show: "an icon: a sock", search: [icon]}
 word-telefono: {show: "an icon: a telephone", search: [icon]}
 word-horlogo: {show: "an icon: a clock", search: [icon]}
 word-forno: {show: "an icon: an oven", search: [icon]}
+word-legomo: {show: "an icon: a carrot", search: [icon]}
+word-frukto: {show: "an icon: two cherries", search: [icon]}
+word-ovo: {show: "an icon: an egg", search: [icon]}
+word-poto: {show: "an icon: a cooking pot", search: [icon]}
