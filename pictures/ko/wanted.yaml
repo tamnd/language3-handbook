@@ -58,3 +58,14 @@ word-gongwon: {show: "an icon: a tree", search: [icon]}
 word-yeonpil: {show: "an icon: a pencil", search: [icon]}
 word-gongchaek: {show: "an icon: a notebook", search: [icon]}
 word-saranghaeyo: {show: "an icon: a heart", search: [icon]}
+word-goyangi: {show: "an icon: the face of a cat", search: [icon]}
+word-yeolsoe: {show: "an icon: a key", search: [icon]}
+word-sigan: {show: "an icon: a clock", search: [icon]}
+face-taeo: {show: "a drawn man of 29, Korean, short messy black hair, a railway jacket with a name badge, two umbrellas under his arm", search: [drawing]}
+face-sajang: {show: "a drawn man of 66, Korean, silver hair combed to the side, a white apron, a small dry smile", search: [drawing]}
+word-ppang: {show: "an icon: a loaf of bread", search: [icon]}
+word-don: {show: "an icon: a banknote", search: [icon]}
+word-son: {show: "an icon: a hand", search: [icon]}
+face-jeomwon: {show: "a drawn man of 38, Korean, neat black hair, a tape measure around his neck, a salesman's smile", search: [drawing]}
+face-eunju: {show: "a drawn woman of 55, Korean, short hair with some grey, reading glasses on a cord, a pencil behind her ear, looks a little like Imo", search: [drawing]}
+word-baji: {show: "an icon: trousers", search: [icon]}

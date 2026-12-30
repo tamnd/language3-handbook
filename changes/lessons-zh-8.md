@@ -1,2 +1,0 @@
-- Added: Units 13 to 18 of the A2 book of Chinese for English speakers: three windows and a form, a train to the wrong city, a false story, a salty note, a bad line and a football match.
-- Fixed: Units 7 to 12 of the same book after a second reading, among them the recipe, the notice of the school in a storm and the pinyin of 一样. The facts about typhoon warnings and emergency numbers now come from official pages.
