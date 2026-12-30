@@ -1,0 +1,2 @@
+- Fixed: Units 5, 6, 8, 9 and 10 of the first Spanish book for Vietnamese speakers, after a second reading: a question about a word that was never taught, an unnatural sentence, a missing meaning and two sources.
+- Fixed: Units 5 and 9 of the Spanish book for English speakers say why *agua* takes *el* and use only taught words in one exercise.

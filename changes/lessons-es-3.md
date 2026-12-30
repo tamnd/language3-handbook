@@ -1,0 +1,3 @@
+- Added: Units 11 to 15 of the first Spanish book for Vietnamese speakers.
+- Fixed: The check of the method finds a noun with another article too: `un limón` counts for `el limón`, and `an apple` for `the apple`.
+- Fixed: The first Spanish book for Vietnamese speakers names a source for each note about Spain, and says "mostly" for *vosotros* and the *th* sound. The sound of *j* is now that of Mexico City, near *kh*. Unit 3 shows the strong syllable of *Abril* correctly.

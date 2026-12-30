@@ -1,0 +1,23 @@
+id: vi/dot
+file: dot.svg
+title: 'Phosphor: fire'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a fire.'
+  vi: 'Biểu tượng: ngọn lửa.'
+  zh: 图标：火。
+people: 'no'
+language: vi
+role: icon
+sha256: 5def12ba7c9f697748d72f34bb27e6bb4312c85ccc1fc79ed6af02d4aea80756
+retrieved: '2026-12-30'

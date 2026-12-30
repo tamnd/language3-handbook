@@ -1,0 +1,2 @@
+- Added: Units 1 to 6 of the A2 book of Chinese for English speakers, "The note on the door": Xiaomei opens her own shop in Guangzhou, nobody comes, and a note with one sign hangs on her door.
+- Fixed: The last unit of the A1 book says 我第一次看电影 for a first film.
