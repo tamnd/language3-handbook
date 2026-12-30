@@ -1,6 +1,6 @@
 # The red chair in Nanning: the plan of book 1
 
-This file is the plan for the writers of the units 7 to 20. Units 1 to 6 are written. Each writer can start at once: the words, the pattern, the sound and the facts of the story are fixed here. A writer can change a scene, but not the words, the last line of a unit or a fact below.
+This file is the plan for the writers of the units 11 to 20. Units 1 to 10 are written. Each writer can start at once: the words, the pattern, the sound and the facts of the story are fixed here. A writer can change a scene, but not the words, the last line of a unit or a fact below.
 
 ## The place
 
@@ -14,9 +14,9 @@ A small shop for rice noodles in Nanning, in the south of China. The sign says �
 
 **汤姆 (Tom, 30)** is English and teaches English at a school near the shop. He wants to belong to the place. Fault: when he does not understand, he says 好. Secret: he told his mother that he speaks Chinese well, and in unit 20 she comes to hear it.
 
-**王叔叔 (王大明, 68)** comes into the shop at the end of unit 3, and nobody knows him. In unit 6 he moves in next door. Fault: he corrects everything and says 不对. Secret: he and the father of the sisters opened the shop together, and the red chair was his.
+**王叔叔 (王大明, 68)** comes into the shop at the end of unit 3, and nobody knows him. In unit 6 he moves in next door. Fault: he corrects everything and says 不对. Secret: he and the father of the sisters opened the shop together, and the red chair was his. The sisters say 叔叔 and not 伯伯: 叔叔 is for a man of the age of the father or a little younger, 伯伯 is for a man who is older than the father ([Wiktionary, 叔叔](https://en.wiktionary.org/wiki/叔叔), [伯伯](https://en.wiktionary.org/wiki/伯伯)).
 
-**爸爸 (李爸爸, 67)** lives in 扬美 (Yángměi), an old town on the river, west of the city. He speaks little. We see him in a photo in unit 4, hear him in unit 19 and meet him in unit 20. **妈妈** is the mother of Tom: a voice on the phone in unit 2, and a guest in unit 20. Her name is Susan. The mother of the sisters is dead. Nobody says more about it than one line in unit 4.
+**爸爸 (李爸爸, 69)** lives in 扬美 (Yángměi), an old town on the river, west of the city. He speaks little. We see him in a photo in unit 4, hear him in unit 19 and meet him in unit 20. **妈妈** is the mother of Tom: a voice on the phone in unit 2, and a guest in unit 20. Her name is Susan. The mother of the sisters is dead. Nobody says more about it than one line in unit 4.
 
 **陈阿姨 (Auntie Chen, 60)** is a small person from unit 4 on. She eats at the shop every day, asks everybody everything and remembers each answer. She has a son and a daughter, and a red umbrella. **林美 (Lin Mei, 26)** is the American of unit 2. She is a student and lives at the school.
 
@@ -24,7 +24,7 @@ A small shop for rice noodles in Nanning, in the south of China. The sign says �
 
 The two friends had one pot and one recipe. One day the father put tomatoes 西红柿 into the noodles. Wang said 不对. They had a quarrel, Wang went to another city, and each one waited for the other to call. The father kept the tomatoes and also the chair. Xiaolan was 14 and remembers it. Xiaomei was 7 and remembers only that a man with a loud voice gave her sweets.
 
-The clues, in order: the chair (1), a guest who tastes the noodles and says 不对 (3), the photo (4), a notebook with two handwritings (5), the name 王 (6), no tomatoes at the market (7), the sign 王 below the chair (10), the bowl without tomatoes (14), the story of the quarrel (16), he repairs the chair (17), the second photo (18), the call (19), the two friends at one table (20).
+The clues, in order: the chair (1), a guest who tastes the noodles and says 不对 (3), the photo (4), a notebook with two handwritings (5 and 7), the name 王 (6), no tomatoes at the market (7), the sign 王 below the chair (10), the bowl without tomatoes (14), the story of the quarrel (16), he repairs the chair (17), the second photo (18), the call (19), the two friends at one table (20).
 
 ## Rules for all units
 
@@ -90,36 +90,38 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Surprise: he sits on the red chair. Xiaolan says 这里有人, and he says 我知道. He says 我姓王, and a bowl falls from her hand. 没事，没事！
 
 ### 7. 太贵了！ Shop at a market
-- Story: Tom must buy sour bamboo shoots and tomatoes. He knows 便宜一点, but he uses it when the price is already good, and all the sellers laugh. Wang comes past and picks the things for him.
-- Pattern: number + 斤 + thing. 太……了. 便宜一点.
-- Words: 买 (mǎi), 卖 (mài), 斤 (jīn), 太 (tài), 贵 (guì), 便宜 (piányi), 一点 (yīdiǎn), 菜 (cài), 酸笋 (suānsǔn), 西红柿 (xīhóngshì), 辣椒 (làjiāo), 鸡蛋 (jīdàn), 水果 (shuǐguǒ), 市场 (shìchǎng), 半 (bàn)
-- Sound: j, q and x: 鸡, 七, 西. Real: the price signs of a stand (menu).
-- Signs: 买 卖 斤 太 贵 菜 西 红
-- Surprise: Wang takes the tomatoes out of the bag. 老友粉不要西红柿。 How does he know for whom they are?
+- Story: Tom must buy tomatoes. He knows 太贵了！便宜一点！ and says it also when the tomato is free. Then the eggs cost too much, and he says 好. Wang stands behind him and gets the price down to five yuan.
+- Pattern: 太……了. 多少钱一斤？ Number + 斤 or 个 + thing. 便宜一点.
+- Words: 买 (mǎi), 斤 (jīn), 太 (tài), 贵 (guì), 便宜 (piányi), 一点 (yīdiǎn), 菜 (cài), 西红柿 (xīhóngshì), 辣椒 (làjiāo), 鸡蛋 (jīdàn), 水果 (shuǐguǒ), 半 (bàn). To understand: 一百, 苹果, 酸笋, 不要钱, 十二块五, 太好了, 番茄. 卖 looks like 买 and waits for a later unit.
+- Sound: j, q and x: 鸡, 七, 西. Real: the price board of a stand (menu), a chat with Xiaomei.
+- Signs: 买 斤 半 菜 太 贵 西 红
+- Surprise: Wang takes the tomatoes out of the bag. 老友粉不要西红柿。 In the evening Xiaolan looks into the old notebook. The father wrote 三斤西红柿, and a second hand wrote 不要西红柿！！！ below it.
 
 ### 8. 现在几点？ Tell the time and the day
-- Story: Tom wants to be the first guest for once. He stands before a closed door at six and reads the sign again and again. Wang stands there too. They drink tea on the step.
+- Story: Tom wants to be the first guest for once. At six he stands before the closed door, and Wang stands there already: 你是第二个。 They drink tea on the step. It is Monday, 12 April, and it is the birthday of Wang. He says it only when Tom asks for the date.
 - Pattern: 现在……点. 今天星期……. The time stands before the verb.
-- Words: 现在 (xiànzài), 点 (diǎn), 分 (fēn), 今天 (jīntiān), 明天 (míngtiān), 昨天 (zuótiān), 星期 (xīngqī), 早上 (zǎoshang), 下午 (xiàwǔ), 晚上 (wǎnshang), 开门 (kāi mén), 上课 (shàng kè), 下课 (xià kè), 月 (yuè), 号 (hào)
-- Sound: 不 and 一 change before a falling tone: bú duì, yí kuài. Unit 2 said it of 不 and unit 3 of 一; here the ear and the mouth train it. Real: the opening hours (sign). Puzzle.
+- Words: 现在 (xiànzài), 点 (diǎn), 今天 (jīntiān), 明天 (míngtiān), 星期 (xīngqī), 月 (yuè), 号 (hào), 早上 (zǎoshang), 下午 (xiàwǔ), 晚上 (wǎnshang), 开门 (kāi mén), 来 (lái). To understand: 分, 中午, 商店, 生日, 生日快乐, 第一个, 第二个, 星期日 and 星期天, 每个……都.
+- Sound: 不 and 一 change before a falling tone: bú duì, yí kuài. In a date 一 does not change. Real: the opening hours (sign), a chat with Xiaomei. Puzzle.
 - Signs: 今 天 明 早 上 下 月 日
-- Surprise: the sign says 星期一不开门, and today is Monday. Wang knew it. 我每个星期一都来。 (每 and 都 with a gloss)
+- Facts: the birthday of Wang is 12 April, the birthday of Tom is 8 May. The shop is closed on Mondays.
+- Surprise: the sign says 星期一不开门, and today is Monday. Wang knew it. 我每个星期一都来。 In the evening Xiaolan says: 四月十二号，我知道。
 
 ### 9. 我的一天 Talk about your day
-- Story: the pupils of Tom must write about their day, and he asks the sisters for an example. Xiaolan gives a perfect day with no problem in it. Xiaomei gives the true one, but she stops at ten in the evening.
-- Pattern: 我六点起床. 先……，然后…….
-- Words: 起床 (qǐchuáng), 睡觉 (shuìjiào), 工作 (gōngzuò), 学习 (xuéxí), 早饭 (zǎofàn), 午饭 (wǔfàn), 晚饭 (wǎnfàn), 回家 (huí jiā), 洗澡 (xǐzǎo), 先 (xiān), 然后 (ránhòu), 每天 (měi tiān), 都 (dōu), 忙 (máng), 累 (lèi)
-- Sound: d and t: 大 and 他, 点 and 天. Real: a page of a calendar (note).
+- Story: the pupils of Tom must write about their day, and he asks the sisters for an example. Xiaolan gives a perfect day, and Xiaomei says what is wrong with it. The day of Xiaomei is true, but it has a hole after ten. Now she says 没事 too.
+- Pattern: who, when, where, what: 我每天六点起床. 我在学校工作. 都 before the verb.
+- Words: 起床 (qǐchuáng), 早饭 (zǎofàn), 工作 (gōngzuò), 学习 (xuéxí), 回家 (huí jiā), 睡觉 (shuìjiào), 每天 (měi tiān), 都 (dōu), 然后 (ránhòu), 在家 (zài jiā), 忙 (máng), 累 (lèi). To understand: 午饭, 晚饭, 吃饭, 上班, 下班, 上课, 小时, 很, 店, 灯.
+- Sound: d and t: 大 and 他, 东 and 通. Real: the homework of a pupil (note), a chat with 林美.
 - Signs: 起 学 工 作 饭 回 每 忙
-- Surprise: the light in the kitchen is on at midnight. 小梅在学习。 (with a gloss for 在)
+- Surprise: the light in the shop is on at midnight. 小梅在学习。 Her book is called 我的第一个店. Tom gets a bowl of noodles for his silence, and in the morning he says to Xiaolan: 粉很好吃！
 
-### 10. 钥匙在哪里？ Say where something is
-- Story: the key of the shop is gone and forty people want breakfast. Everybody gives orders, and nobody searches in the right place.
-- Pattern: ……在哪里？ and ……在哪儿？ 在 + thing + 上面, 下面, 里面.
-- Words: 在 (zài), 哪里 (nǎlǐ), 哪儿 (nǎr), 这里 (zhèlǐ), 那里 (nàlǐ), 上面 (shàngmiàn), 下面 (xiàmiàn), 里面 (lǐmiàn), 旁边 (pángbiān), 门 (mén), 厨房 (chúfáng), 冰箱 (bīngxiāng), 锅 (guō), 找 (zhǎo), 绿 (lǜ)
-- Sound: ü: 绿 and 路, 女 and 努. Real: the plan of a shopping street or a floor (sign). Puzzle.
-- Signs: 在 哪 找 里 面 门 女 绿
-- Surprise: the key is in the pocket of Xiaolan. But below the red chair Tom has found one sign, cut into the wood: 王.
+### 10. 钥匙在哪里？ Say where something is (review)
+- Story: the key of the shop is gone and forty people want breakfast. Everybody gives orders, and nobody searches in the right place. In the fridge lies a key, and it belongs to Wang. The key of the shop is in the pocket of Xiaolan. After this day the shop has three keys, and one is for Tom.
+- Pattern: thing + 在 + place + 上面, 下面, 里面, 旁边. Place + 有 + thing.
+- Words: 在 (zài), 哪里 (nǎlǐ), 找 (zhǎo), 门 (mén), 厨房 (chúfáng), 上面 (shàngmiàn), 下面 (xiàmiàn), 里面 (lǐmiàn), 旁边 (pángbiān), 外面 (wàimiàn). To understand: 冰箱, 口袋, 哪儿, 福, 绿, 路. 锅 and 那里 wait for a later unit.
+- Sound: ü: 绿 and 路, 女 and 努. Real: a note on the fridge. Puzzle.
+- Review: two small tests for the units 1 to 9, one for the ear and one for the mouth. Then the learner plays the morning of unit 1 again and can say much more.
+- Signs: 在 哪 找 里 面 门 女
+- Surprise: below the red chair Tom finds one old sign: 王. He tells Xiaolan only about his phone.
 
 ### 11. 怎么走？ Go somewhere
 - Story: Tom brings a hot bowl to a guest on the other side of the city. He takes the metro in the wrong direction. The soup gets cold, and he asks five people for the way.
