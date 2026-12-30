@@ -1,2 +1,0 @@
-- Added: Units 11 to 15 of the Esperanto course book for English speakers.
-- Changed: Unit 8 of the Esperanto course book has less in it. The date and the months move to unit 12.
