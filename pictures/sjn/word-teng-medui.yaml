@@ -1,0 +1,23 @@
+id: sjn/word-teng-medui
+file: word-teng-medui.svg
+title: 'Tengwar: medui'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 351
+height: 163
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word medui in tengwar.'
+  vi: 'Từ medui viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 medui。
+people: 'no'
+language: sjn
+role: icon
+sha256: 6859aa24b0b33b098793d90cd6f0245ee1ffd07fe7c20709d8dfeacdbadefcc7
+retrieved: '2026-12-31'

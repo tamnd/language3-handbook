@@ -1,0 +1,23 @@
+id: sjn/word-teng-haer
+file: word-teng-haer.svg
+title: 'Tengwar: haer'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 126
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word haer in tengwar.'
+  vi: 'Từ haer viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 haer。
+people: 'no'
+language: sjn
+role: icon
+sha256: ab70cda2699fd2f3a2d1b716ae364c9d4baee838ddcc422f47b556e2a62f507e
+retrieved: '2026-12-31'

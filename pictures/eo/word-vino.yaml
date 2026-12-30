@@ -1,0 +1,23 @@
+id: eo/word-vino
+file: word-vino.svg
+title: 'Phosphor: wine'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a glass of wine.'
+  vi: 'Biểu tượng: một ly rượu vang.'
+  zh: 图标：一杯葡萄酒。
+people: 'no'
+language: eo
+role: icon
+sha256: 8cf766a6b433bc62a72a3da6e9dfffc0981e0a6748e13589bbe8403acf106a99
+retrieved: '2026-12-30'

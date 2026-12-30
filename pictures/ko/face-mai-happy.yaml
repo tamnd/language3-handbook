@@ -1,0 +1,32 @@
+id: ko/face-mai-happy
+file: face-mai-happy.svg
+title: 'Notionists: Mai'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mai: a woman of about 23 with long black hair and a hooded jumper. The face is happy.'
+  vi: 'Hình vẽ nét Mai: cô gái khoảng 23 tuổi, tóc đen dài, mặc áo có mũ. Vẻ mặt vui.'
+  zh: Mai（线条画）：二十三岁左右的女人，黑色长发，穿连帽衫。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '28'
+  body: '23'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: f8fd1b4e2552afe357af87d7ebc3b8b7ad7572a4852bf6d8bf536ba2a08db4fc
+retrieved: '2026-12-31'
