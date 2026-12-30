@@ -72,7 +72,7 @@ So the pace is right, except in Japanese, which shows too few words to know. But
 6. **A review every sixth unit.** The Vietnamese and English plans have reviews in units 6, 12, 18 and 20, and the Sindarin plan in 6, 12 and 20. The others have only 6 and 20. There, let units 12 and 18 close with a short review of the units before. A review unit names in `covers` what it closes.
 7. **Units 1 to 3 are written.** Changes there must be small: one fixed piece, one list to read, one word fewer in a table.
 
-How to read the tables: names in the second column are in the plan now, without the `a1-` in front. Names after **Adds** come in with the change. All names together are the level. "Understood only" means: take the word out of the list and give it a gloss.
+How to read the tables: names in the second column are in the plan now, without the `a1-` in front. Names after **Adds** come in with the change. All names together are the level. "Add" with single words means words to understand, if the line does not say "teach". "Understood only" means: take the word out of the list and give it a gloss.
 
 ## Vietnamese
 
@@ -80,26 +80,26 @@ How to read the tables: names in the second column are in the plan now, without 
 
 | Unit | The plan covers | Add or change |
 | --- | --- | --- |
-| 1 | `greet`, `name`, `pronouns` | Teach the name of a letter only for the own name: *Em tên là Anna, a, nờ, nờ, a*. Add *Xin lỗi, chị nói lại được không?* as one piece, and *khoẻ không?* as a second greeting. **Adds** `repair`. |
-| 2 | `person`, `la`, `khong-phai-la`, `question-stay`, `ha-a`, `tell-self` | Countries: give six in the form to read, not only *Anh* and *Mỹ*, and let the learner say the own one. Say in one line that a form and an office use *tôi*. |
+| 1 | `greet`, `name`, `pronouns` | Teach the name of a letter only for the name of the learner: *Em tên là Anna, a, nờ, nờ, a*. Add *Xin lỗi, chị nói lại được không?* as one piece, and *khoẻ không?* as a second greeting. **Adds** `repair`. |
+| 2 | `person`, `la`, `khong-phai-la`, `question-stay`, `ha-a`, `tell-self` | Countries: give six in the form to read, not only *Anh* and *Mỹ*, and let the learner say the right one. Say in one line that a form and an office use *tôi*. |
 | 3 | `order`, `cho-em`, `describe-after`, `hay`, `read-menu` | Sixteen words. Let *mang về* and *ổ* be understood only. |
 | 4 | `tell-thing`, `nay-kia-do`, `cua`, `classifiers` | Use the counting words with a number too: *hai cái ghế, ba con chó*. Join two things with *và*. Let *phin, kia* and *ghế* be understood only, and take *bốn, năm, sáu* from unit 5 in their place. **Adds** `va-voi`. |
 | 5 | `buy`, `numbers`, `hear-numbers`, `qua-rat-lam` | Ten numbers and *mươi, mốt, lăm, trăm* stand in one unit. Move *bốn, năm, sáu* to unit 4, and *mốt, lăm* to unit 7 with the ages. Keep *bảy* to *mười*, *mươi* and *trăm* here. Say a phone number. |
-| 6 | review | Review. Let *cà rốt* and *cà tím* be understood only. Two items here ask for unit 1. |
+| 6 | review | Let *cà rốt* and *cà tím* be understood only. Two items here ask for unit 1. |
 | 7 | `tell-people`, `co` | Say *mấy tuổi* with a real answer and an age. Teach *các em* and *chúng tôi, tụi em* with the family photo. Let *hình* wait for unit 15. **Adds** `plural`. |
 | 8 | `clock`, `time` | The seven days come at once. Teach *thứ hai* and *chủ nhật*, and show that the others are numbers. Move *ngày mai* and *hôm nay* to unit 6. |
 | 9 | `tell-day`, `verb-row`, `roi` | Ask *Em ăn cơm chưa? Rồi. Chưa.* It is the most common question of the day, and the plan does not have it. **Adds** `chua-roi`. |
 | 10 | `way`, `command`, `place`, `hear-place`, `hear-request`, `read-sign`, `go-by-from-to` | Say how one goes: *đi bằng xe máy, đi bộ, đi xe buýt*. Do not teach *đường* as a new word here: it is known as sugar, so make the pair the joke. |
 | 11 | `likes`, `muon-thich-can`, `khong-verb`, `vi`, `yes-no-question` | Make *có thích không?* the full form, and the short form the second one. Let *thử* be understood only. |
-| 12 | `date`, `invite` | Review. The twelve months are numbers, so one line is enough. Write a birthday and a date in a form. Let *voi, khỉ, hoa* be understood only, and put *tháng, sinh nhật, trước, sau* in their place. **Adds** `write-form`. |
+| 12 | `date`, `invite` | The twelve months are numbers, so one line is enough. Write a birthday and a date in a form. Let *voi, khỉ, hoa* be understood only, and put *tháng, sinh nhật, trước, sau* in their place. **Adds** `write-form`. |
 | 13 | `duoc` | *Không có* closes *có*. Let *đậu phộng* and *nước mắm* be understood only. |
-| 14 | `tell-place` | Write five sentences about the own room. Leave *lầu* and *tủ lạnh* to be understood. **Adds** `write-self`. |
-| 15 | `adjective-no-la` | Sixteen words. Teach the pairs in two groups, *cao, thấp* and later *trẻ, già*. Add three colours here, with the clothes in the picture of words: *đỏ, xanh, trắng*. |
-| 16 | review | *Nếu ... thì* belongs to A2. Keep it as one heard line and make *đang* the pattern: *Trời đang mưa. Chị đang làm gì?* The chat of this unit fits it. **Adds** `dang`. |
+| 14 | `tell-place` | Write five sentences about the learner's own room. Leave *lầu* and *tủ lạnh* to be understood. **Adds** `write-self`. |
+| 15 | `adjective-no-la` | Sixteen words. Teach the pairs in two groups, *cao, thấp* and later *trẻ, già*. Let *mắt, kiếng, hiền* be understood only, and teach three colours in their place: *đỏ, xanh, trắng*. They come back with the clothes of unit 16. |
+| 16 | nothing at this level | *Nếu ... thì* belongs to A2. Keep it as one heard line and make *đang* the pattern: *Trời đang mưa. Chị đang làm gì?* The chat of this unit fits it. **Adds** `dang`. |
 | 17 | `ill`, `bi-dau` | *Nên* for advice belongs to A2. Keep it as one line to understand. Say *khoẻ* and *mệt* here. |
-| 18 | review | Review. Say an invitation and an answer with *đi ... không?*, then the plan with day, time and way. Let *cát, sóng, hải sản* be understood only. |
+| 18 | review | Say an invitation and an answer with *đi ... không?*, then the plan with day, time and way. Let *cát, sóng, hải sản* be understood only. |
 | 19 | `read-message`, `write-message`, `nha-nhe` | Ask for a favour in the message: *Giúp em nha!* Let *khai trương, miễn phí, giảm giá* be understood only: they are for signs. **Adds** `favour`. |
-| 20 | `read-story`, `hear-slow` | Review. The talk about oneself has eight sentences: name, country, work, age, family, day, likes, a plan. |
+| 20 | `read-story`, `hear-slow` | The talk about oneself has eight sentences: name, country, work, age, family, day, likes, a plan. |
 
 ## English
 
@@ -112,21 +112,21 @@ How to read the tables: names in the second column are in the plan now, without 
 | 3 | `order`, `would-like`, `read-menu`, `hear-numbers` | Numbers 1 to 12 come at once. Use 1 to 6 to order, and let the others be heard. |
 | 4 | `plural`, `this-that`, `tell-thing` | Teach *that* and *those* for the shelf behind Ruth. Give *men, women, children, people*, because no rule makes them. Add *black, blue* and *white* to *red*. |
 | 5 | `s-of-owner`, `tell-people` | Add *our* and *their* with the photos of June. Add *have* as a pattern: *I have two sisters. She has a son.* Now it comes only in unit 17. **Adds** `possessive`, `have`. |
-| 6 | review | Review. Say *How old are you?* only with children and with the diner: *It's thirty years old*. Give a phone number and read one. Let *cake* and *everybody* be understood only. |
+| 6 | review | Say an age: *The diner is thirty years old. How old are you?* Give a phone number and read one. Let *cake* and *everybody* be understood only. |
 | 7 | `there-is`, `place`, `tell-place`, `hear-place` | Use *a* for the first time that one names a house and *the* after it. The walk down the street is good for this. **Adds** `the`. |
 | 8 | `clock`, `present`, `time` | *At five, on Monday, in June.* The unit has only *at*. Take *from ... to ...* from the timetable of the bus. |
 | 9 | `present-s`, `do-does` | The days stand in one list. Teach three with the story, and let the learner find the others in the timetable of unit 8. |
 | 10 | `often`, `tell-day` | The word order is the point: *I often eat*, but *I'm often late*. |
 | 11 | `likes`, `like-ing` | Say *I like it, I don't like him*. The plan has no unit for *me, him, her, us, them*. **Adds** `object-pronouns`. |
-| 12 | `wh`, `want-to`, `and-but-because` | Review. Let the learner write the interview about a friend in five sentences. **Adds** `write-self`. |
+| 12 | `wh`, `want-to`, `and-but-because` | Let the learner write the interview about a friend in five sentences. **Adds** `write-self`. |
 | 13 | `can` | Use *can* for a favour also: *Can you help me?* Let *oven* and *onion* be understood only. **Adds** `favour`. |
 | 14 | `buy`, `adjectives` | Let *for sale* and *meeting* be understood only. |
 | 15 | `ing-now`, `read-message` | The chat between Sam and Linh is good. Let the learner answer it. |
 | 16 | `way`, `imperative`, `hear-request`, `read-sign` | Let *church* and *block* be understood only. |
 | 17 | `ill` | *Better* is one word here, not the pattern of comparing. |
-| 18 | `invite` | Review. Add *Is there any milk? We need some bread* to the plan for the picnic. Add the months, four of them with the story, and a date. **Adds** `some-any`, `numbers`. |
+| 18 | `invite` | Add *Is there any milk? We need some bread* to the plan for the picnic. Add the months, four of them with the story, and a date. **Adds** `some-any`, `numbers`. |
 | 19 | `write-message` | Add a form to fill in: name, address, phone, date of birth. The plan of unit 2 only lets the reader look at one. **Adds** `write-form`. |
-| 20 | `tell-self`, `read-story`, `hear-slow` | Review. No simple past in the book: *was* and *went* open A2. The retelling of the week stays in the present, or is heard only. |
+| 20 | `tell-self`, `read-story`, `hear-slow` | No simple past in the book: *was* and *went* open A2. The retelling of the week stays in the present, or is heard only. |
 
 ## Chinese
 
@@ -162,11 +162,11 @@ If these groups come in as words to understand, and words above level 3 leave th
 | Unit | The plan covers | Add or change |
 | --- | --- | --- |
 | 1 | `greet`, `name`, `ma`, `ne` | Teach 听不懂 and 请再说一次 as two fixed pieces. 再 comes now only in unit 19. **Adds** `repair`. |
-| 2 | `person`, `shi`, `bu` | Fill in the form of this unit for oneself. Let the learner find the own country in a list of six. **Adds** `write-form`. |
+| 2 | `person`, `shi`, `bu` | Fill in the form of this unit for oneself. Let the learner find their own country in a list of six. **Adds** `write-form`. |
 | 3 | `order`, `numbers`, `measure-words`, `money`, `read-menu` | The list 0 to 99 is long, but the parts are only eleven. Ask 1 to 10 here and the rest in unit 7. |
 | 4 | `tell-people`, `you` | Age: 几岁 for a child and 多大 for an adult. Add 儿子 and 女儿 to be understood. Say 我们 and 他们 with 们. **Adds** `pronouns`. |
 | 5 | `tell-thing`, `zhe-na`, `de`, `question-stay` | Use 这个, 那个 and 这些, 那些, not only 这 and 那. 把 is level 3 in HSK: teach 个 and 本, and let 把 be understood. Add 件 and 衣服 to the lost box. |
-| 6 | `polite`, `hear-slow`, `tell-self` | Review. Write four sentences about oneself for the new neighbour. Add 学生 and 学校. **Adds** `write-self`. |
+| 6 | `polite`, `hear-slow`, `tell-self` | Write four sentences about oneself for the new neighbour. Add 学生 and 学校. **Adds** `write-self`. |
 | 7 | `buy`, `hear-numbers`, `a-little` | Add 百, 商店, 超市 and 苹果, 面包, 牛奶 to be understood. Let 酸笋 and 市场 (level 4) be understood only. Put 一点儿 after the adjective: 便宜一点儿. |
 | 8 | `clock`, `time`, `read-sign` | Add 上午, 中午 and 小时 to be understood. Say a birthday: 五月八号. |
 | 9 | `tell-day`, `ye-dou`, `time-place-first` | 先 ... 然后 is level 3 in HSK. Keep it as one line. Add 上班, 下班, 吃饭 and 看书. |
@@ -180,7 +180,7 @@ If these groups come in as words to understand, and words above level 3 leave th
 | 17 | `now` | Use 下雨了 for the new thing: the rain begins in this story. Add 雪 to the weather. **Adds** `le-change`. |
 | 18 | `ill` | 别 is level 2. One line: 别喝酒. 感冒 and 发烧 are level 3, but this unit needs them. Let 身体 be understood only. |
 | 19 | `give`, `read-message`, `write-message` | 应该 is level 3. Take it out. Say 还要什么? and 还有, and compare with 再. **Adds** `again-still`. |
-| 20 | `read-story` | Review. 第一 comes here for the first time. Teach 第 in unit 8 with the days of a plan, and let it return here. **Adds** `age-order`. |
+| 20 | `read-story` | 第一 comes here for the first time. Teach 第 in unit 8 with the days of a plan, and let it return here. **Adds** `age-order`. |
 
 ## Japanese
 
@@ -189,25 +189,25 @@ If these groups come in as words to understand, and words above level 3 leave th
 | Unit | The plan covers | Add or change |
 | --- | --- | --- |
 | 1 | `greet`, `name`, `desu` | Teach もう一度お願いします here as one piece. The plan waits for it until unit 5. Fill in one line of the guest book. |
-| 2 | `person`, `wa`, `ka`, `tell-self` | Say a second thing with も: ハルさんもですか. Read a list of six countries, and say the own one. **Adds** `mo`. |
+| 2 | `person`, `wa`, `ka`, `tell-self` | Say a second thing with も: ハルさんもですか. Read a list of six countries, and let the learner say the right one. **Adds** `mo`. |
 | 3 | `order`, `kudasai`, `to-ya`, `read-menu` | Let ビール be understood only. Read the menu of the lobby. |
 | 4 | `tell-thing`, `kore-sore-are`, `no` | Add この, その, あの before a thing. Now only これ, それ, あれ are in the plan. |
 | 5 | `ja-arimasen`, `repair` | びょういん and びよういん are look-alikes, and they come in one unit. Teach びょういん in unit 19, and let the pair be a joke on the culture page here. 四 and 五 from unit 7 take their place. |
-| 6 | `hear-request` | Review. いち, に, さん and ひとり, ふたり are a set of five. That is enough of one kind, so 六 and 七 come as numbers for the lockers. Let シャンプー and 大人 be understood only. |
+| 6 | `hear-request` | いち, に, さん and ひとり, ふたり are a set of five. That is enough of one kind, so 六 and 七 come as numbers for the lockers. Let シャンプー and 大人 be understood only. |
 | 7 | `buy`, `counters`, `hear-numbers` | Seven numbers, two signs for counting and the prices come at once. Move 四, 五 to unit 5 and 六, 七 to unit 6. Keep 八, 九, 十 and 百, 千, 円 here. |
 | 8 | `clock`, `time`, `read-sign` | Six days come at once. Teach three with the story and find the rest on the sign. Move 日 for a date to unit 12. |
 | 9 | `tell-day`, `masu`, `wo-de` | Say from when to when: 九時から五時まで. **Adds** `kara-made`. |
-| 10 | `arimasu-imasu`, `position`, `tell-place`, `hear-place` | Write four sentences about the own room or street. Let 亀 and 鶴 be understood only. |
+| 10 | `arimasu-imasu`, `position`, `tell-place`, `hear-place` | Write four sentences about the learner's own room or street. Let 亀 and 鶴 be understood only. |
 | 11 | `way`, `e-ni` | Add ここ, そこ, あそこ for the way. ここ comes now in unit 17. |
 | 12 | `invite`, `masen-ka`, `question-words` | Add the months as numbers with 月, and the first ten days as a list to look at. A chat needs a date, and the question いつ. |
-| 13 | review | The plain form is N4 and A2. Keep うん, ううん and two plain verbs to be heard in the chat. Make たいです the pattern: 何が食べたいですか. The story about the wrong *yes* still works. Put ね and よ at the end of short sentences: they make the talk friendly. **Adds** `tai`, `ne-yo`. |
+| 13 | nothing at this level | The plain form is N4 and A2. Keep うん, ううん and two plain verbs to be heard in the chat. Make たいです the pattern: 何が食べたいですか. The story about the wrong *yes* still works. Put ね and よ at the end of short sentences: they make the talk friendly. **Adds** `tai`, `ne-yo`. |
 | 14 | `likes`, `ga-suki` | ことができます is N4. できます with が is enough. Give a reason: 絵が好きですから. **Adds** `kara-reason`. |
 | 15 | `i-adjectives`, `na-adjectives` | Compare two baths with より. Add あつい for the weather and さむい. **Adds** `yori`. |
 | 16 | `past` | Say もう and まだ: もうはいりましたか. まだです. The broken boiler asks for it. **Adds** `mou-mada`. |
 | 17 | `te-kudasai`, `te-form`, `favour` | てもいいですか is on the border. Keep it as one question. |
 | 18 | `te-imasu` | Say also what lasts: 東京に住んでいます. Let 塗ります and 電気 be understood only. The five colours need two groups. |
 | 19 | `ill`, `write-form` | たほうがいい is N4. Keep it as one line of the doctor to understand. |
-| 20 | `read-story`, `read-message`, `write-self`, `write-message`, `hear-slow` | Review. Teach four words for the family (父, 母, 兄, 姉) before this unit, in unit 9 or 12: the plan has only 母 and おばあちゃん. Say an age with さい. **Adds** `tell-people`. |
+| 20 | `read-story`, `read-message`, `write-self`, `write-message`, `hear-slow` | Teach four words for the family (父, 母, 兄, 姉) before this unit, in unit 9 or 12: the plan has only 母 and おばあちゃん. Say an age with さい. **Adds** `tell-people`. |
 
 ## Esperanto
 
@@ -215,16 +215,16 @@ If these groups come in as words to understand, and words above level 3 leave th
 
 | Unit | The plan covers | Add or change |
 | --- | --- | --- |
-| 1 | `greet`, `name`, `estas`, `chu`, `o-a-as`, `ne` | Say the letters of the own name. Add *Mi ne komprenas. Ĉu vi povas ripeti?* as fixed pieces. **Adds** `repair`. |
+| 1 | `greet`, `name`, `estas`, `chu`, `o-a-as`, `ne` | Say the letters of the learner's own name. Add *Mi ne komprenas. Ĉu vi povas ripeti?* as fixed pieces. **Adds** `repair`. |
 | 2 | `person`, `venas-el`, `in-ist-ej` | Countries: the reader builds the people from the country or the other way. Six are enough. Add a phone number and an age when the numbers are there (unit 5). |
 | 3 | `order`, `accusative`, `mal`, `read-menu` | Sixteen words. Let *supo* and *ŝatus* be understood, with *Mi ŝatus* as one piece. Write *Mi ne volas* to begin *ne*. |
 | 4 | `plural`, `tiu-tio`, `possessive` | Numbers 1 to 5 as a set of five. Good. |
 | 5 | `tell-people`, `ge`, `numbers` | Say an age: *Mi havas dudek jarojn*. Ask *Kiom da infanoj vi havas?* **Adds** `kiom`. |
-| 6 | `hear-slow`, `la` | Review. Say with a small table when *la* stands and that there is no word for *a*. Fill in a form for a guest: name, country, address, phone. **Adds** `write-form`. |
+| 6 | `hear-slow`, `la` | Say with a small table when *la* stands and that there is no word for *a*. Fill in a form for a guest: name, country, address, phone. **Adds** `write-form`. |
 | 7 | `agreement`, `tell-thing` | Add three colours to *blanka* and *nigra*: *ruĝa, blua, verda*. Let *kontraŭ* and *fermas* be understood only. |
 | 8 | `clock`, `time`, `hear-numbers`, `read-sign` | The seven days stand in one table. Teach two, and let the learner find the others on the board. Months and the date: *la dekkvina de julio*. **Adds** `date`. |
 | 9 | `tell-day`, `habit`, `adverb-e` | Let *letero* and *poŝtejo* be understood only. |
-| 10 | `place`, `tell-place`, `hear-place` | Let the learner write four sentences about the own room. |
+| 10 | `place`, `tell-place`, `hear-place` | Let the learner write four sentences about their own room. |
 | 11 | `way`, `direction` | *Dekstre* needs its opposite and *mal-* gives it. Add one exercise of doing what the voice says. **Adds** `hear-request`. |
 | 12 | `invite`, `u` | Let *programo* and *kontenta* be understood only. |
 | 13 | `likes`, `chati-char` | Weather and clothes are not in the plan. The picnic by the sea is a place for *pluvas, suno, varme, malvarme*. |
@@ -234,7 +234,7 @@ If these groups come in as words to understand, and words above level 3 leave th
 | 17 | `future` | The same. Do not add *se ... -os* as a pattern. |
 | 18 | `il-ul-et-eg`, `ill` | The unit uses *akceptas, necesa, vendas* for the parts. Take the body and health here instead: *malsana, malsanulo, malsanulejo, dolori, kapo*. No plan unit has them now. |
 | 19 | `write-message`, `read-message`, `ke` | *Ke* is good here. Let the question inside a sentence with *ĉu* be understood only. |
-| 20 | `read-story`, `tell-self` | Review. Write a card about oneself with six sentences. **Adds** `write-self`. |
+| 20 | `read-story`, `tell-self` | Write a card about oneself with six sentences. **Adds** `write-self`. |
 
 ## Latin
 
@@ -245,7 +245,7 @@ If these groups come in as words to understand, and words above level 3 leave th
 | 1 | `greet`, `name`, `nomen-est`, `vocative`, `read-sign` | Look-alikes *mālum, malum* are the joke, so teach *mālum* and only gloss the other. Add *Nōn intellegō. Iterum, quaesō!* as fixed pieces. **Adds** `repair`. |
 | 2 | `person`, `esse` | Say that *-us* and *-a* go with a man and a woman, and that a third group has *-um*. Teach *est* with a town in the learner's own life. |
 | 3 | `order`, `accusative`, `cum-sine-ex`, `read-menu` | Sixteen words. Let *as* and *olīva* be understood only. *Cum, sine* and the accusative are two patterns: make the accusative the first one. |
-| 4 | `hic`, `meus`, `tell-thing`, `gender` | Teach *hic* and *hunc* for things that the raven has, and leave *hoc* for later. Colours are not in the plan: add *albus, niger, ruber* here. |
+| 4 | `hic`, `meus`, `tell-thing`, `gender` | Teach *hic* and *haec* with the stolen things, and let *hoc* wait for the *ōvum* of unit 6. Colours are not in the plan: add *albus, niger, ruber* here. |
 | 5 | `tell-people`, `genitive` | Say an age: *Vīgintī annōs nātus sum* or *nāta sum*, as one piece. Let *venit* and *legit* be understood only, and take *quattuor, quīnque* in their place. |
 | 6 | `buy`, `hear-numbers` | Seven numbers at once. Teach *quattuor, quīnque* in unit 5, *sex, septem* here, and *octō, novem, decem* in unit 7 with the amphorae. Show I, V, X and L, and count to one hundred by reading. **Adds** `numbers`. |
 | 7 | `plural` | Let *aequus* be understood only: it stands beside *equus*. Let *stēlla* and *vīcīnus* be understood only too, and take *octō, novem, decem* in their place. *Sed* and *et* join two sentences, so let the learner say both. |
@@ -257,30 +257,30 @@ If these groups come in as words to understand, and words above level 3 leave th
 | 13 | `likes`, `placet` | *ōs* and *os*, *pōpulus* and *populus* are two pairs of look-alikes. Give the pairs to the page on sounds, and teach *ōs* with the body: *caput, manus, pēs, venter*. |
 | 14 | `possum` | *Ager* and *agger* are look-alikes. Take both out. Add *volō*, which the plan never teaches. |
 | 15 | `comparative`, `adjectives-is` | Keep *-ior quam*. Let *-issimus* be understood only. |
-| 16 | `imperfect`, `join` | This is A2 in our plans for other languages. Keep *eram, erat* to say, and let *-bam* be understood. |
+| 16 | `imperfect`, `join` | This is A2 in our plans for other languages. Keep *eram, erat*, and use *-bam* with four verbs, not as a full table. |
 | 17 | `perfect`, `questions` | Six verbs as fixed words are enough. The rule belongs to A2. |
 | 18 | `dative`, `favour` | Fēlīx sleeps outside and is cold. He can be ill here: *Caput mihi dolet. Aeger sum.* No plan unit has it, and the doctor of unit 9 only asks about the day. **Adds** `ill`. |
 | 19 | `write-message`, `read-message`, `write-wall` | The letter is long. Give it in three parts, each with one question. |
-| 20 | `read-story`, `tell-self`, `hear-slow` | Review. Eight sentences about oneself, spoken and written. **Adds** `write-self`. |
+| 20 | `read-story`, `tell-self`, `hear-slow` | Eight sentences about oneself, spoken and written. **Adds** `write-self`. |
 
 ## Sindarin
 
-This is our own first level (`f1`), not A1. **Missing:** lines of Tolkien to read, the own name in the tengwar, and an exercise with the star. **Not in the plan, and it can stay so:** prices, hours of the clock, a phone number. The words for them do not exist or are made by fans. **Above a first level:** the past in unit 18 is much, but the story needs it. **Look-alikes and sets:** fourteen colours and sizes (8), ten numbers (17), fourteen words for the family (5), *neledh* and *neder* (17), *avo* and *avon* (14). **Stars:** many words of the plan have a star. The learner must see which ones, in the table of words and not only at the end of the book.
+This is our own first level (`f1`), not A1. **Missing:** lines of Tolkien to read, the learner's own name in the tengwar, and an exercise with the star. **Not in the plan, and it can stay so:** prices, hours of the clock, a phone number. Many words for them would come from fans and not from Tolkien. **Above a first level:** the past in unit 18 is much, but the story needs it. **Look-alikes and sets:** fourteen colours and sizes (8), ten numbers (17), fourteen words for the family (5), *neledh* and *neder* (17), *avo* and *avon* (14). **Stars:** many words of the plan have a star. The learner must see which ones, in the table of words and not only at the end of the book.
 
 | Unit | The plan covers | Add or change |
 | --- | --- | --- |
-| 1 | `greet`, `no-is`, `order-o`, `order`, `hear-short` | Good. Write the own name in the tengwar as soon as its signs are known. |
+| 1 | `greet`, `no-is`, `order-o`, `order`, `hear-short` | Good. Write the learner's own name in the tengwar as soon as its signs are known. |
 | 2 | `ask-name`, `im-le`, `no`, `read-card` | Fourteen words. Five are starred, so say that in the table. |
 | 3 | `ask-give`, `anno`, `lenition` | Good. |
 | 4 | `i` | Two sets of things in the room, seven and seven. Good. |
 | 5 | `tell-family`, `of` | Fourteen words for the family stand together. Teach seven, and let the family tree show the others. |
-| 6 | review | Review. Let the learner answer with *baw* and *avo*. |
+| 6 | review | Let the learner answer with *baw* and *avo*. |
 | 7 | `plural` | Teach three ways to change the vowels, not all. Let the others be looked up. |
 | 8 | `describe`, `tell-thing` | Fourteen colours and sizes at once is the largest breach of the plan. Teach four colours and three sizes here, three colours in unit 9 and the rest in unit 16 with the coats. **Adds** `write-star`. |
 | 9 | `verb-n-l` | Thirteen verbs, all in the form for I. Teach seven, and give the others to unit 11. |
 | 10 | `place`, `read-tengwar` | Good. |
 | 11 | `tell-way`, `na-o` | Good. |
-| 12 | review | Review. The poem of the walk is a place for the lines of Tolkien. **Adds** `read-tolkien`. |
+| 12 | review | The unit has *noro*, so it is a place for a short line of Tolkien: the call to the horse, *noro lim*. **Adds** `read-tolkien`. |
 | 13 | `questions`, `question-words` | Good. |
 | 14 | `not`, `refuse` | *Avon, avo, athon* are look-alikes. Teach *avo* here, and *athon, avon* in unit 19. |
 | 15 | `order-thing` | Good. Twelve words are enough. |
@@ -288,7 +288,7 @@ This is our own first level (`f1`), not A1. **Missing:** lines of Tolkien to rea
 | 17 | `numbers` | Ten numbers at once. Teach one to four in unit 7 with *mellyn* and five to seven in unit 11, and keep three here. *Neledh* and *neder* are look-alikes, so keep them apart. |
 | 18 | `past`, `tell-past` | Good. Two of the old forms are enough. |
 | 19 | `join`, `wish`, `read-story` | The letter is long. Give a line of help for each part. |
-| 20 | `tell-self`, `write-note` | Review. The verse, the note and the names in the tengwar. **Adds** `write-name`. |
+| 20 | `tell-self`, `write-note` | The verse, the note and the names in the tengwar. **Adds** `write-name`. |
 
 ## What to do first
 
