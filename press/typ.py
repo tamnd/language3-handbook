@@ -132,6 +132,12 @@ class Writer:
     def b_first(self, b, u):
         return f"#first(head: {self.x(self.labels['first'])})[{self.flow(b.lines, u)}]"
 
+    def b_recall(self, b, u):
+        """Questions about older units. The answers are in the key."""
+        rows = [fields(x, 2)[:2] for x in b.lines if x.strip()]
+        self.key.append((u, self.labels["recall"], [f"*{a.strip('*')}*" for _, a in rows]))
+        return f"#recall(head: {self.x(self.labels['recall'])}, about: {self.x(self.labels['recall_about'])}, items: {self.list(self.x(q) for q, _ in rows)})"
+
     def b_next(self, b, u):
         return f"#nextup(head: {self.x(self.labels['next'])})[{self.flow(b.lines, u)}]"
 
@@ -299,7 +305,10 @@ class Writer:
         return f"step(unit: {u}, n: 0, skill: \"task\", name: {self.x(self.labels['task'])}, title: {self.x(b.title)}) + " + self.items(blocks(b.lines), u)
 
     def b_can(self, b, u):
-        return f"#can(head: {self.x(self.labels['can'])}, items: " + self.list(f"({self.x(a)}, {self.target(e) if e else '[]'})" for a, e in (fields(x, 2)[:2] for x in b.lines if x.strip())) + ")"
+        """The learner does each line without looking, today and two more times. The examples are in the key."""
+        rows = [fields(x, 2)[:2] for x in b.lines if x.strip()]
+        self.key.append((u, self.labels["can"], [f"*{e.strip('*')}*" for _, e in rows]))
+        return f"#can(head: {self.x(self.labels['can'])}, about: {self.x(self.labels['can_about'])}, times: {self.list(self.x(t) for t in self.labels['times'])}, items: {self.list(self.x(a) for a, _ in rows)})"
 
     def b_picture(self, b, u):
         if not self.book.picture(b.title):
@@ -323,8 +332,8 @@ class Writer:
     def cover(self):
         b = self.book
         return (f'#import "book.typ": *\n#show: book.with(lang: {s(b.learner)}, title: {s(b.title)}, author: "Language 3.0", color: rgb({s(b.colour)}))\n'
-                f"#cover(photo: {self.photo(b.head.get('cover'))}, name: {self.target(b.own_name)}, title: {self.x(b.title)}, subtitle: {self.x(b.subtitle)}, "
-                f"level: {s(b.level)}, people: {self.crowd(list(b.people)[:2]) if not b.picture(b.head.get("cover")) else "()"}, color: rgb({s(b.colour)}), size: {b.head.get('cover_size', 78)}pt)")
+                f"#cover(name: {self.target(b.own_name)}, title: {self.x(b.title)}, subtitle: {self.x(b.subtitle)}, "
+                f"level: {s(b.level)}, people: {self.crowd(list(b.people)[:3])}, color: rgb({s(b.colour)}), size: {b.head.get('cover_size', 78)}pt)")
 
     def write(self):
         b, l = self.book, self.labels
@@ -337,12 +346,12 @@ class Writer:
             u = h["unit"]
             self.at = self.count = 0
             steps = self.list(f"(skill: {s(x.args[0])}, name: {self.x(l[x.args[0]])}, title: {self.x(x.title)})" for x in lesson.steps())
-            first = next((self.block(x, u) for x in lesson.blocks if x.kind == "first"), "")
+            first = next((self.block(x, u) for x in lesson.blocks if x.kind in ("first", "recall")), "")
             here = list(dict.fromkeys(line.partition(": ")[0] for x in lesson.blocks if x.kind == "talk" for line in x.lines if line.strip()))
             out.append(f"#paint(rgb({s(b.colour)}))")
-            out.append(f"#opener(first: {f'[{first}]' if first else 'none'}, people: {self.crowd(here[:3]) if not self.book.picture(h.get('picture')) else '()'}, steps: {steps}, unit: {u}, name: {self.x(self.unit(u))}, title: {self.target(h['title'])}, subtitle: {self.x(h['subtitle'])}, goals: {self.list(self.x(g) for g in h['goals'])}, goals-label: {self.x(l['goals'])}, "
-                       f"photo: {self.photo(h.get('picture'))}, running: {self.target(h['title'])})")
-            out.append(f"#flow(unit: {s(str(u))}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind != 'first'], u)})")
+            out.append(f"#opener(first: {f'[{first}]' if first else 'none'}, people: {self.crowd(here[:3])}, steps: {steps}, unit: {u}, name: {self.x(self.unit(u))}, title: {self.target(h['title'])}, subtitle: {self.x(h['subtitle'])}, goals: {self.list(self.x(g) for g in h['goals'])}, goals-label: {self.x(l['goals'])}, "
+                       f"running: {self.target(h['title'])})")
+            out.append(f"#flow(unit: {s(str(u))}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in ('first', 'recall')], u)})")
             out.append("#pagebreak(weak: true)")
         out.append(f"#paint(rgb({s(b.colour)}))\n#conf.update(c => (:))")
         out.append("#conf.update(c => c + (running: " + self.x(l["key"]) + f"))\n#part({self.x(l['key'])})\n{self.parts(inline(l['key_about']))} {self.parts(inline(l['other']))}\n")

@@ -13,12 +13,12 @@ from .lesson import SKILLS, LessonError, fields, plain, task_parts, write_parts
 from .puzzle import square
 
 REAL = ("sign", "menu", "chat", "ticket", "note")
-EVERY = ("first", "talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
+EVERY = ("talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
 
 
 def faults(book, lesson):
     """The faults of one lesson as (line, message)."""
-    for name in ("unit", "title", "subtitle", "picture", "goals"):
+    for name in ("unit", "title", "subtitle", "goals"):
         if not lesson.head.get(name):
             yield 1, f"the head has no {name}"
     if lesson.path.stem != f"{lesson.head['unit']:02}":
@@ -27,6 +27,9 @@ def faults(book, lesson):
     for kind in EVERY:
         if not kinds[kind]:
             yield 1, f"the unit has no block {kind}"
+    start = "first" if lesson.head["unit"] == 1 else "recall"
+    if kinds[start] != 1:
+        yield 1, f"the unit starts with one block {start}"
     if [b.args[0] for b in lesson.steps()] != list(SKILLS):
         yield 1, "a unit has the steps " + ", ".join(SKILLS) + " in this order"
     new = sum(1 for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip())
@@ -46,6 +49,9 @@ def faults(book, lesson):
                     yield n, "this line has no meaning"
                 if len(parts) > 3:
                     yield n, "this line has more than three parts"
+        elif b.kind == "recall":
+            if len(rows) != 4 or any(len(x.split(" | ")) != 2 for _, x in rows):
+                yield b.line, "recall has four lines, each one with a situation and its answer"
         elif b.kind == "words":
             for n, x in rows:
                 if len(fields(x, 1)) > 4 or not fields(x, 2)[1]:

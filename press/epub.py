@@ -138,6 +138,11 @@ class Epub:
     def b_first(self, b, u):
         return self.lab(self.labels["first"]) + self.flow(b.lines, u)
 
+    def b_recall(self, b, u):
+        rows = [fields(x, 2)[:2] for x in b.lines if x.strip()]
+        return (self.lab(self.labels["recall"]) + f"<p>{self.x(self.labels['recall_about'])}</p><ol>"
+                + "".join(f"<li>{self.x(q)}</li>" for q, _ in rows) + "</ol>" + "<details><summary>" + self.x(self.labels["key"]) + "</summary><ol>" + "".join(f"<li>{self.x(a)}</li>" for _, a in rows) + "</ol></details>")
+
     def b_next(self, b, u):
         return self.lab(self.labels["next"]) + self.flow(b.lines, u)
 

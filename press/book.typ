@@ -44,6 +44,7 @@
 #let hand = ("Playpen Sans", cjk, "Klee One", "LXGW WenKai GB")
 #let kana(body) = text(font: "Klee One", body)   // Japanese in a book for people who read Chinese
 
+#let line-grey = rgb("#d5dade")
 #let pale(c, p) = color.mix((c, p), (white, 100% - p), space: rgb)
 #let big-type(size, fill: ink, body) = text(font: display, size: size, weight: 800, fill: fill, hyphenate: false, body)
 #let small(body) = text(size: 7.9pt, body)
@@ -80,7 +81,7 @@
 #let headline(qr, body) = if qr == none { body } else { grid(columns: (1fr, 11mm), column-gutter: 3mm, align: horizon, body, qr) }
 
 #let h2(body, qr: none) = block(sticky: true, above: 8mm, below: 4mm, context big-type(20pt, fill: accent.get(), body))
-#let h3(body) = block(sticky: true, above: 5mm, below: 2.4mm, { set par(leading: 0.3em); context big-type(13.5pt, fill: accent.get(), body) })
+#let h3(body) = block(sticky: true, above: 5mm, below: 3.4mm, { set par(leading: 0.3em); context big-type(13.5pt, fill: accent.get(), body) })
 
 // ---- The parts of a page
 
@@ -92,25 +93,23 @@
 #let label-of(unit, n) = std.label("u" + str(unit) + "-" + str(n))
 #let step(unit: 1, n: 0, skill: "listen", name: [], title: [], photo: none) = ((kind: "step", unit: unit, n: n, skill: skill, name: name, title: title, photo: photo),)
 
-// The head of a step: a field of colour over the full width, with a cut edge.
+// The head of a step: one tile of colour with the icon, and the title on white paper.
+#let band-high(s, top) = if top { if s.photo != none { 36mm } else { 31mm } } else if s.photo != none { 24mm } else { 15mm }
 #let band(s, high, top: false) = {
   let k = skills.at(s.skill)
   conf.update(c => c + (step: s.n)); accent.update(k.at(1)); flat.update((k.at(0), k.at(2)))
   [#metadata(none) #label-of(s.unit, if s.n > 0 { str(s.n) } else { s.skill })]
-  place(std.top + left, dx: -L, block(width: W, height: high, {
-    set text(fill: k.at(2)); set par(leading: 0.3em, spacing: 0pt)
-    let pic = if s.photo != none { 58mm } else { 0mm }
-    if s.photo != none { place(std.top + right, box(width: pic + 10mm, height: high, clip: true, image(s.photo, width: pic + 10mm, height: high, fit: "cover"))) }
-    place(std.top + left, polygon(fill: k.at(0), (0mm, 0mm), (W - pic, 0mm), (W - pic - if pic > 0mm { 9mm } else { 0mm }, high), (0mm, high)))
-    place(std.top + left, polygon(fill: pale(k.at(0), 78%), (0mm, 0mm), (36mm, 0mm), (29mm, high), (0mm, high)))
-    let mid = if top { (high + 4mm) / 2 } else { high / 2 }
-    place(std.top + left, dx: L - 1mm, dy: mid - 7mm, icon(k.at(3), k.at(2), size: 14mm))
-    place(std.top + left, dx: 41mm, block(width: W - 41mm - pic - 16mm, height: 2 * mid, align(horizon, {
-      text(size: 9pt, weight: 700, if s.n > 0 [#s.n #h(1mm) #s.name] else { s.name })
-      v(2.6mm)
-      big-type(19pt, fill: k.at(2), s.title)
+  block(width: FULL, height: high, {
+    set par(leading: 0.3em, spacing: 0pt)
+    let pic = if s.photo != none { 62mm } else { 0mm }
+    if s.photo != none { place(std.top + right, dx: R, box(width: pic, height: high - 2mm, clip: true, image(s.photo, width: pic, height: high - 2mm, fit: "cover"))) }
+    place(bottom + left, dy: -2mm, block(width: 12.6mm, height: 12.6mm, fill: k.at(0), align(center + horizon, icon(k.at(3), k.at(2), size: 9mm))))
+    place(bottom + left, dx: 17mm, dy: -2mm, block(width: FULL - 17mm - pic + if pic > 0mm { R - 6mm } else { 0mm }, height: 12.6mm, align(horizon, {
+      text(size: 8.6pt, weight: 700, fill: quiet, if s.n > 0 [#s.n #h(0.6mm) #s.name] else { s.name })
+      v(2mm)
+      big-type(19pt, fill: k.at(1), s.title)
     })))
-  }))
+  })
 }
 
 // Sets the parts of a unit on pages.
@@ -150,8 +149,9 @@
   for (i, s) in segs.enumerate() {
     if s.kind == "step" {
       if y > 0mm and y + 30mm + least(i + 1) > AREA { pages.push(cur); cur = (); y = 0mm }
-      if y == 0mm { cur.push((x: 0mm, y: -TOP, w: FULL, body: band(s, 31mm, top: true), head: true)); y = 31mm - TOP }
-      else { y += 8mm; cur.push((x: 0mm, y: y, w: FULL, body: band(s, 22mm))); y += 22mm }
+      let high = band-high(s, y == 0mm)
+      if y == 0mm { cur.push((x: 0mm, y: -TOP, w: FULL, body: band(s, high, top: true), head: true)); y = high - TOP }
+      else { y += 9mm; cur.push((x: 0mm, y: y, w: FULL, body: band(s, high))); y += high }
     } else if s.kind == "w" {
       let gap = if y == 0mm { 0mm } else { s.gap }
       if y > 0mm and y + gap + s.h + (if s.hold { least(i + 1) } else { 0mm }) > AREA { pages.push(cur); cur = (); y = 0mm; gap = 0mm }
@@ -195,11 +195,7 @@
       if not p.first().at("head", default: false) {
         // The head of a page that continues a step.
         context {
-          let (c, on) = flat.get()
-          place(top + left, dx: -L, dy: -TOP, polygon(fill: c, (0mm, 0mm), (L + 9mm, 0mm), (L + 6mm, 12mm), (0mm, 12mm)))
-          place(top + left, dx: -L, dy: -TOP, rect(width: W, height: 2.2mm, fill: c))
-          place(top + left, dx: 0mm, dy: -TOP + 4.6mm, big-type(13pt, fill: on, unit))
-          place(top + left, dx: 12mm, dy: -TOP + 6.2mm, text(size: 8.4pt, weight: 600, fill: quiet, running))
+          place(top + left, dy: -TOP + 7mm, { big-type(10pt, fill: accent.get(), unit); h(2.4mm); text(size: 8.4pt, fill: quiet, running) })
         }
       }
       for x in p { place(top + left, dx: x.x, dy: x.y, block(width: x.w, x.body)) }
@@ -214,48 +210,40 @@
 #let tall(p) = float(read(p).match(regex("viewBox=\"\S+ \S+ \S+ ([\d.]+)\"")).captures.at(0))
 #let crowd(people, high) = { let most = calc.max(..people.map(tall)); box(height: high, stack(dir: ltr, spacing: 3mm, ..people.map(p => box(height: high, align(bottom, image(p, height: high * (tall(p) / most))))))) }
 
-#let cover(photo: none, focus: 50%, people: (), name: "", title: "", subtitle: "", level: "", state: "", color: black, size: 78pt) = page(margin: 0pt, footer: none, {
-  let top-height = 196mm
+// The cover is the one page with a full colour. It has the name of the language and the people of the book.
+#let cover(people: (), name: "", title: "", subtitle: "", level: "", state: "", color: black, size: 78pt) = page(margin: 0pt, footer: none, {
   place(top + left, rect(width: W, height: H, fill: color))
-  if photo != none { place(top + left, box(width: W, height: top-height, clip: true, image(photo, width: W, height: top-height, fit: "cover"))) }
-  else { for (i, r) in (150mm, 115mm, 80mm).enumerate() { place(top + left, dx: W * 0.62 - r, dy: 92mm - r, circle(radius: r, fill: pale(color, 90% - i * 9%))) } }
-  if people != () { place(top + right, dx: -10mm, dy: top-height - 126mm, crowd(people, 126mm)) }
-  place(top + left, dy: top-height - 14mm, polygon(fill: color, (0mm, 14mm), (W, 0mm), (W, H - top-height + 14mm), (0mm, H - top-height + 14mm)))
-  place(top + left, dx: L, dy: L, block(fill: sun, inset: (x: 4mm, y: 3mm), big-type(17pt, fill: rgb("#2b1d00"), level + state)))
-  place(top + left, dx: L, dy: top-height + 17mm, block(width: FULL, {
+  place(top + left, dx: L, dy: 24mm, block(width: FULL, {
     set par(leading: 0.3em, spacing: 0pt); set text(fill: white)
+    grid(columns: (1fr, auto), text(size: 11pt, weight: 700)[Language 3.0], text(size: 11pt, weight: 700, level + state))
+    v(16mm)
     big-type(size, fill: white, name)
-    v(10mm)
-    text(size: 18pt, weight: 700, title)
-    v(3.4mm)
+    v(11mm)
+    text(size: 19pt, weight: 700, title)
+    v(3.6mm)
     text(size: 12.5pt, subtitle)
   }))
-  place(bottom + left, dx: L, dy: -10mm, text(size: 10pt, weight: 700, fill: white)[Language 3.0])
+  if people != () { place(bottom + center, layout(size => { let row = crowd(people, 132mm); let wide = measure(row).width; let room = W - 24mm; if wide > room { crowd(people, 132mm * (room / wide)) } else { row } })) }
 })
 
-#let opener(steps: (), unit: 1, name: [], title: [], subtitle: [], goals: (), goals-label: "", first: none, photo: none, people: (), running: "") = {
+#let opener(steps: (), unit: 1, name: [], title: [], subtitle: [], goals: (), goals-label: "", first: none, people: (), running: "") = {
   conf.update(c => c + (running: running, steps: steps.map(x => x.skill), step: 0))
   page(margin: 0pt, footer: none, context {
     let c = accent.get()
     let high = 158mm
-    if photo != none { place(top + left, box(width: W, height: high, clip: true, image(photo, width: W, height: high, fit: "cover"))) }
-    else {
-      place(top + left, box(width: W, height: high, fill: pale(c, 24%), clip: true, {
-        place(top + left, dx: 60mm, dy: -30mm, circle(radius: 95mm, fill: pale(c, 34%)))
-        place(top + left, dx: 95mm, dy: 5mm, circle(radius: 60mm, fill: pale(c, 46%)))
-      }))
-    }
-    if people != () { place(top + right, dx: -9mm, dy: high - 106mm, crowd(people, 104mm)) }
-    place(top + left, dy: high - 46mm, polygon(fill: c, (0mm, 0mm), (118mm, 9mm), (110mm, 58mm), (0mm, 52mm)))
-    place(top + left, dx: L, dy: high - 34mm, block(width: 92mm, {
+    place(top + left, dx: L, dy: 22mm, block(width: FULL, {
       set par(leading: 0.28em, spacing: 0pt)
-      show heading: it => big-type(32pt, fill: white, it.body)
+      text(size: 11pt, weight: 700, fill: c, name)
+      v(5mm)
+      show heading: it => big-type(44pt, fill: c, it.body)
       heading(level: 1, title)
-      v(4mm)
-      text(size: 12pt, weight: 600, fill: white, subtitle)
+      v(5mm)
+      text(size: 14pt, weight: 600, subtitle)
     }))
-    place(top + left, dx: L, dy: high - 53mm, block(fill: sun, inset: (x: 3.6mm, y: 2.6mm), big-type(14pt, fill: rgb("#2b1d00"), name)))
-    place(top + left, dx: L, dy: high + 17mm, block(width: FULL, {
+    // The people stand on a line over the full page.
+    if people != () { place(top + right, dx: -R, dy: high - 88mm, crowd(people, 88mm)) }
+    place(top + left, dy: high, line(length: W, stroke: 1.2pt + ink))
+    place(top + left, dx: L, dy: high + 12mm, block(width: FULL, {
       grid(columns: (COL, COL), column-gutter: GUT,
         {
           block(below: 3.4mm, big-type(14pt, fill: c, goals-label))
@@ -263,22 +251,26 @@
         },
         for (i, x) in steps.enumerate() {
           let k = skills.at(x.skill)
-          link(x.at("to", default: label-of(unit, i + 1)), block(above: 0mm, below: 1.2mm, width: 100%, height: 10.4mm, fill: pale(k.at(0), 14%), {
-            place(top + left, polygon(fill: k.at(0), (0mm, 0mm), (14mm, 0mm), (11.5mm, 10.4mm), (0mm, 10.4mm)))
-            place(top + left, dx: 2.6mm, dy: 1.9mm, icon(k.at(3), k.at(2), size: 6.6mm))
-            place(left + horizon, dx: 17mm, block(width: COL - 19mm, { set par(leading: 0.3em, spacing: 0pt); text(size: 7.8pt, weight: 700, fill: k.at(1), x.name); h(2mm); text(size: if measure(x.title).width > COL - 38mm { 9pt } else { 10.4pt }, weight: 700, x.title) }))
+          link(x.at("to", default: label-of(unit, i + 1)), block(above: 0mm, below: 2mm, width: 100%, height: 8.4mm, {
+            place(top + left, block(width: 8.4mm, height: 8.4mm, fill: k.at(0), align(center + horizon, icon(k.at(3), k.at(2), size: 6mm))))
+            place(left + horizon, dx: 11.6mm, block(width: COL - 12mm, { set par(leading: 0.3em, spacing: 0pt); text(size: 7.8pt, weight: 700, fill: k.at(1), x.name); h(2mm); text(size: if measure(x.title).width > COL - 32mm { 9pt } else { 10.4pt }, weight: 600, x.title) }))
           }))
         })
       if first != none { v(5mm); first }
     }))
   })
 }
-#let first(head: [], body) = block(width: 100%, fill: cream, inset: (x: 5mm, y: 4mm), context grid(columns: (13mm, 1fr), icon("lightbulb-filament", orange, size: 9mm), { block(below: 2mm, big-type(12pt, fill: orange, head)); body }))
-#let nextup(head: [], body) = context block(width: 100%, breakable: false, fill: accent.get(), inset: 5mm, { set text(fill: white, size: 10.5pt); show strong: it => it.body; block(below: 2.2mm, big-type(13pt, fill: sun, head)); body })
+#let first(head: [], body) = block(width: 100%, stroke: (top: 0.8pt + line-grey), inset: (top: 5mm), context grid(columns: (13mm, 1fr), icon("lightbulb-filament", orange, size: 9mm), { block(below: 2mm, big-type(12pt, fill: orange, head)); body }))
+#let recall(head: [], about: [], items: ()) = context block(width: 100%, stroke: (top: 0.8pt + line-grey), inset: (top: 5mm), {
+  let c = accent.get()
+  block(below: 3mm, { big-type(12pt, fill: c, head); h(3mm); text(size: 9pt, fill: quiet, about) })
+  grid(columns: (1fr, 1fr), column-gutter: GUT, row-gutter: 3mm, ..items.enumerate().map(((i, x)) => grid(columns: (5.4mm, 1fr), text(weight: 700, fill: c, str(i + 1)), x)))
+})
+#let nextup(head: [], body) = context block(width: 100%, breakable: false, stroke: (top: 1.6pt + accent.get()), inset: (top: 3.4mm), { set text(size: 10.5pt); show strong: it => it.body; block(below: 3mm, big-type(13pt, fill: accent.get(), head)); body })
 
 // ---- A dialogue. Each line is a part, so the talk can go on in the second column.
 
-#let tint(i, c) = (soft, pale(c, 15%), rgb("#FFF0BF"), pale(c, 28%)).at(calc.rem(i, 4))
+#let tint(i, c) = (soft, pale(c, 9%), rgb("#F8F6F1"), pale(c, 16%)).at(calc.rem(i, 4))
 #let face(p, i, c, size: 13mm, flip: false) = box(width: size, height: size, radius: 50%, clip: true, fill: tint(i, c), if p.face != none { scale(x: if flip { -100% } else { 100% }, image(p.face, width: size, height: size, fit: "cover")) } else { align(center + horizon, big-type(size * 0.56, fill: if i == 0 { quiet } else { c }, p.initial)) })
 #let glosses(xs) = { set text(size: 7.9pt); set par(leading: 0.45em); xs.map(x => box[#text(weight: 700, x.at(0)) #text(fill: quiet, x.at(1))]).join([#h(2.2mm) ]) }
 #let bubble(l, people, first) = context {
@@ -304,8 +296,8 @@
 
 // ---- Words
 
-#let wordhead(title, qr) = context block(width: 100%, spacing: 0pt, fill: pale(flat.get().at(0), 24%), inset: (x: 3mm, y: 2.4mm), headline(qr, big-type(12pt, fill: accent.get(), title)))
-#let wordrow(x) = context block(width: 100%, spacing: 0pt, breakable: false, inset: (x: 3mm, y: 1.75mm), stroke: (bottom: 0.6pt + pale(flat.get().at(0), 46%)), grid(columns: (29%, 1fr), column-gutter: 3mm,
+#let wordhead(title, qr) = context block(width: 100%, spacing: 0pt, stroke: (bottom: 1.4pt + flat.get().at(0)), inset: (bottom: 2mm), headline(qr, big-type(13pt, fill: accent.get(), title)))
+#let wordrow(x) = context block(width: 100%, spacing: 0pt, breakable: false, inset: (y: 1.75mm), stroke: (bottom: 0.5pt + line-grey), grid(columns: (29%, 1fr), column-gutter: 3mm,
   { set par(leading: 0.35em); text(size: 11pt, weight: 700, x.word); if x.reading != [] { linebreak(); text(size: 8pt, fill: quiet, x.reading) } },
   { set par(leading: 0.42em, spacing: 0.5em); x.meaning; if x.example != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.example) } }))
 // A list over the full width has two columns.
@@ -320,16 +312,13 @@
 
 // ---- Boxes
 
-#let panel(body, fill: cream) = block(width: 100%, breakable: false, spacing: 0pt, fill: fill, inset: (x: 4mm, y: 3.6mm), body)
+#let panel(body) = block(width: 100%, breakable: false, spacing: 0pt, body)
 // A note is orange, with the mark at the corner.
-#let note(title: [], body) = block(width: 100%, inset: (top: 3mm), breakable: false, {
-  block(width: 100%, stroke: 1pt + orange, inset: (x: 4mm, top: 4.8mm, bottom: 3.8mm), spacing: 0pt, { block(below: 2mm, big-type(11.5pt, fill: orange, title)); body })
-  place(top + left, dx: 4mm, dy: -3mm, rotate(-5deg, block(width: 6.4mm, height: 6.4mm, fill: orange, align(center + horizon, big-type(13pt, fill: white, [!])))))
-})
+#let note(title: [], body) = block(width: 100%, breakable: false, stroke: (left: 2pt + orange), inset: (left: 3.6mm, y: 0.6mm), { block(below: 1.8mm, big-type(11.5pt, fill: orange, title)); body })
 #let big(lines: ()) = {
   set par(leading: 0.55em, spacing: 0pt)
   for (i, l) in lines.enumerate() {
-    if i + 1 < lines.len() or lines.len() == 1 { block(above: 0mm, below: 3mm, box(fill: sun, outset: (x: 1.6mm, y: 1.4mm), big-type(21pt, l))) }
+    if i + 1 < lines.len() or lines.len() == 1 { block(above: 0mm, below: 3mm, context big-type(21pt, fill: accent.get(), l)) }
     else { block(above: 4mm, text(size: 11pt, weight: 600, l)) }
   }
 }
@@ -338,20 +327,20 @@
 // The parts that change have the strong colour, and the parts that stay are quiet. So the eye sees what to exchange.
 #let pattern(target: (), gloss: (), more: (), change: ()) = context {
   let c = accent.get(); let (f, on) = flat.get()
-  grid(columns: target.map(x => auto), column-gutter: 1mm,
-    ..target.enumerate().map(((i, x)) => grid.cell(fill: if change.at(i) { f } else { pale(f, 18%) }, inset: (x: 3mm, y: 2.6mm), text(size: 13pt, weight: 700, fill: if change.at(i) { on } else { ink }, x))),
-    ..gloss.enumerate().map(((i, x)) => grid.cell(inset: (x: 3mm, top: 1.6mm, bottom: 1mm), text(size: 7.9pt, fill: quiet, x))),
-    ..more.map(row => row.enumerate().map(((i, x)) => grid.cell(inset: (x: 3mm, top: 1.6mm, bottom: 0.3mm), text(size: 11pt, weight: if change.at(i) { 700 } else { 400 }, fill: if change.at(i) { c } else { ink }, x)))).flatten())
+  grid(columns: target.map(x => auto), column-gutter: 1.6mm,
+    ..target.enumerate().map(((i, x)) => grid.cell(stroke: (bottom: if change.at(i) { 2.4pt + f } else { 0.8pt + line-grey }), inset: (x: 1.6mm, top: 1mm, bottom: 2mm), text(size: 14pt, weight: 700, fill: if change.at(i) { c } else { ink }, x))),
+    ..gloss.enumerate().map(((i, x)) => grid.cell(inset: (x: 1.6mm, top: 1.6mm, bottom: 1mm), text(size: 7.9pt, fill: quiet, x))),
+    ..more.map(row => row.enumerate().map(((i, x)) => grid.cell(inset: (x: 1.6mm, top: 1.6mm, bottom: 0.3mm), text(size: 11pt, weight: if change.at(i) { 700 } else { 400 }, fill: if change.at(i) { c } else { ink }, x)))).flatten())
 }
 #let ladder(items: ()) = context {
   let c = accent.get()
-  grid(columns: (auto, 1fr), row-gutter: 1mm, ..items.map(x => (
-    grid.cell(fill: pale(c, 18%), inset: (x: 3mm, y: 2.2mm), align: horizon, text(size: 11.4pt, weight: 700, x.at(0))),
-    grid.cell(fill: pale(c, 6%), inset: (x: 3mm, y: 2.2mm), align: horizon, { set par(leading: 0.42em); x.at(1); if x.at(2) != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.at(2)) } }))).flatten())
+  grid(columns: (auto, 1fr), ..items.map(x => (
+    grid.cell(stroke: (bottom: 0.5pt + line-grey), inset: (right: 4mm, y: 2mm), align: horizon, text(size: 11.4pt, weight: 700, fill: c, x.at(0))),
+    grid.cell(stroke: (bottom: 0.5pt + line-grey), inset: (y: 2mm), align: horizon, { set par(leading: 0.42em); x.at(1); if x.at(2) != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.at(2)) } }))).flatten())
 }
 #let mistake(no: [], why: [], yes: []) = {
   let red = rgb("#C62828"); let green = rgb("#0B7A41")
-  panel(fill: rgb("#F6F6F4"), { set par(leading: 0.5em); grid(columns: (6mm, 1fr), row-gutter: 2.6mm,
+  panel({ set par(leading: 0.5em); grid(columns: (6mm, 1fr), row-gutter: 2.6mm,
     text(weight: 700, fill: red, size: 13pt, sym.times), text(font: hand, size: 10.6pt, fill: quiet, strike(stroke: 1pt + red, no)),
     text(weight: 700, fill: green, size: 11pt, sym.checkmark), text(font: hand, size: 10.6pt, fill: pen, yes), [], text(size: 8.9pt, why)) })
 }
@@ -366,7 +355,7 @@
   if qr != none { block(below: 2mm, align(right, qr)) }
   let tall = 21mm; let up = 16.4mm
   grid(columns: (1fr,) * cols, column-gutter: 2.4mm, row-gutter: 4mm, ..items.map(x => {
-    box(width: 100%, height: tall, fill: pale(c, 9%), layout(size => {
+    box(width: 100%, height: tall, layout(size => {
       let pts = x.points; let m = pts.len()
       let place-of(i) = (4mm + (size.width - 8mm) * i / calc.max(1, m - 1), tall - 2.3mm - (pts.at(i) - 1) / 4 * up)
       for g in range(5) { place(top + left, dy: tall - 2.3mm - g / 4 * up, line(length: size.width, stroke: 0.4pt + pale(c, 26%))) }
@@ -390,7 +379,7 @@
 
 #let numbered(from, xs) = context { let c = accent.get(); for (i, x) in xs.enumerate() { block(above: 0mm, below: 2.3mm, breakable: false, width: 100%, grid(columns: (5.4mm, 1fr), text(weight: 700, fill: c, str(from + i)), x)) } }
 #let items(..xs) = { let xs = xs.pos(); layout(size => if size.width > 120mm and xs.len() > 3 { let k = calc.ceil(xs.len() / 2); grid(columns: (1fr, 1fr), column-gutter: GUT, numbered(1, xs.slice(0, k)), numbered(k + 1, xs.slice(k))) } else { numbered(1, xs) }) }
-#let bankrow(..xs) = block(above: 3mm, below: 3mm, context { set text(size: 10pt, weight: 600); set par(leading: 1.15em); for x in xs.pos() { box(fill: pale(accent.get(), 15%), outset: (y: 1.4mm), inset: (x: 2.4mm), x); h(1.4mm, weak: false); sym.zws } })
+#let bankrow(..xs) = block(above: 3mm, below: 3mm, context { set text(size: 10pt, weight: 600); set par(leading: 1.15em); for x in xs.pos() { box(stroke: 0.7pt + pale(accent.get(), 55%), outset: (y: 1.4mm), inset: (x: 2.4mm), x); h(1.4mm, weak: false); sym.zws } })
 #let practice-head(n, heard, title, qr) = headline(qr, context { let c = accent.get(); grid(columns: (8.4mm, 1fr), align: horizon, block(width: 6.4mm, height: 6.4mm, fill: flat.get().at(0), align(center + horizon, big-type(12pt, fill: flat.get().at(1), str(n)))), { if heard { icon("speaker-high", c, size: 4.4mm); h(1.4mm) }; text(size: 11pt, weight: 700, title) }) })
 #let indent(body) = pad(left: 8.4mm, body)
 #let practice(n: 1, heard: false, title: [], qr: none, before: none, xs: (), bank: ()) = {
@@ -413,10 +402,16 @@
   n(glue: true, { if photo != none { box(width: 100%, height: 54mm, clip: true, image(photo, width: 100%, height: 54mm, fit: "cover")); v(1mm) }; headline(qr, context { set par(leading: 0.3em); big-type(18pt, fill: accent.get(), title); linebreak(); v(0.6mm); text(size: 9pt, fill: quiet, translation) }) })
   for (i, p) in paras.enumerate() { n(gap: if i == 0 { 3.4mm } else { 3.2mm }, stack(spacing: 1.7mm, text(size: 11.3pt, { set par(leading: 0.56em); p.target }), ..if p.notes.len() > 0 { (glosses(p.notes),) })) }
 }
-#let can(head: [], items: ()) = context { let c = skills.task.at(0); block(width: 100%, stroke: 1pt + c, inset: 4mm, { block(below: 3mm, big-type(13pt, fill: c, head)); for x in items { block(above: 0mm, below: 2.6mm, grid(columns: (6.6mm, 1fr), box(width: 3.8mm, height: 3.8mm, stroke: 1pt + c), { set par(leading: 0.42em); x.at(0); if x.at(1) != [] { linebreak(); text(weight: 600, fill: c, x.at(1)) } })) } }) }
+#let can(head: [], about: [], times: (), items: ()) = context {
+  let c = skills.task.at(0); let k = times.len()
+  block(below: 3mm, big-type(13pt, fill: c, head)); block(above: 0mm, below: 2mm, about)
+  grid(columns: (1fr,) + (13mm,) * k, align: (x, y) => if x == 0 { left + horizon } else { center + horizon }, inset: (y: 1.7mm), stroke: (x, y) => (bottom: 0.5pt + line-grey),
+    [], ..times.map(x => text(size: 7.6pt, fill: quiet, x)),
+    ..items.map(x => (x, ..range(k).map(i => box(width: 3.8mm, height: 3.8mm, stroke: 1pt + c)))).flatten())
+}
 #let photo(path, height: 54mm, caption: []) = { box(width: 100%, height: height, clip: true, image(path, width: 100%, height: height, fit: "cover")); if caption != [] { v(-1.6mm); text(size: 8.2pt, fill: quiet, caption) } }
 #let photos(items: (), height: 42mm) = grid(columns: (1fr,) * items.len(), column-gutter: 3mm, ..items.map(x => photo(x.photo, height: height, caption: x.caption)))
-#let plaintable(rows: ()) = context { set text(size: 9.2pt); set par(leading: 0.42em); let c = accent.get(); table(columns: rows.at(0).len(), stroke: none, inset: (x: 2.6mm, y: 1.8mm), fill: (x, y) => if y == 0 { c } else if calc.even(y) { pale(c, 9%) } else { none }, ..rows.enumerate().map(((i, r)) => r.map(x => if i == 0 { text(weight: 700, fill: white, x) } else { x })).flatten()) }
+#let plaintable(rows: ()) = context { set text(size: 9.2pt); set par(leading: 0.42em); let c = accent.get(); table(columns: rows.at(0).len(), stroke: (x, y) => (bottom: if y == 0 { 1.4pt + c } else { 0.5pt + line-grey }), inset: (left: 0mm, right: 4mm, y: 1.8mm), ..rows.enumerate().map(((i, r)) => r.map(x => if i == 0 { text(weight: 700, fill: c, x) } else { x })).flatten()) }
 
 // Japanese pitch: a line over the parts of the word that are high, and a step where the voice falls.
 #let pitch(qr: none, items: ()) = context {
@@ -435,12 +430,12 @@
 
 // Characters. The sign is large, and beside it the sound, the meaning, a help for the memory and words with it.
 #let signs(items) = items.map(x => n(gap: 3.4mm, context { let c = accent.get(); grid(columns: (19mm, 1fr), column-gutter: 3.4mm,
-  box(width: 19mm, height: 19mm, fill: pale(c, 10%), align(center + horizon, text(size: 38pt, fill: c, top-edge: "bounds", bottom-edge: "bounds", x.sign))),
+  box(width: 19mm, height: 19mm, stroke: 0.6pt + line-grey, align(center + horizon, text(size: 38pt, top-edge: "bounds", bottom-edge: "bounds", x.sign))),
   { set par(leading: 0.42em, spacing: 0.55em); text(size: 11pt, weight: 700, x.reading); h(1.6mm); x.meaning; if x.about != [] { parbreak(); text(size: 8.8pt, fill: quiet, x.about) }; if x.more != [] { parbreak(); text(size: 9.6pt, weight: 600, x.more) } }) }))
 #let sources(head: [], body) = { label(head); v(1.6mm, weak: false); set text(size: 7.9pt, fill: quiet); set par(leading: 0.45em, spacing: 0.6em); body }
 
 // Two cards for two people. Each one sees only one side.
-#let role(items: ()) = context grid(columns: (1fr,) * calc.min(2, items.len()), gutter: GUT, ..items.enumerate().map(((i, x)) => { let c = if calc.even(i) { accent.get() } else { orange }; block(width: 100%, fill: pale(c, 11%), { block(width: 100%, spacing: 0pt, fill: c, inset: (x: 4mm, y: 2.4mm), big-type(12pt, fill: white, x.at(0))); block(inset: 4mm, spacing: 0pt, x.at(1)) }) }))
+#let role(items: ()) = context grid(columns: (1fr,) * calc.min(2, items.len()), gutter: GUT, ..items.enumerate().map(((i, x)) => { let c = if calc.even(i) { accent.get() } else { orange }; block(width: 100%, stroke: (top: 1.6pt + c), inset: (top: 2.8mm), { block(below: 2.4mm, big-type(12pt, fill: c, x.at(0))); x.at(1) }) }))
 
 // Things from life: a sign, a menu, a ticket, a message on a phone.
 #let real(kind: "sign", title: [], rows: ()) = align(center, {
@@ -455,27 +450,26 @@
 
 // Lines to write on. The start of the text helps.
 #let writing(title: [], start: [], lines: 5, body) = {
-  context grid(columns: (8.4mm, 1fr), align: horizon, icon("pencil-line", accent.get(), size: 6.4mm), text(size: 11pt, weight: 700, title)); v(-0.6mm); body
-  context block(width: 100%, above: 3.6mm, below: 0mm, fill: pale(accent.get(), 7%), inset: (x: 4mm, top: 4mm, bottom: 5mm), { if start != [] { text(font: hand, size: 10.8pt, fill: pen, start) }; for i in range(lines) { block(above: 0mm, below: 0mm, width: 100%, height: 7.6mm, stroke: (bottom: 0.7pt + pale(accent.get(), 50%))) } })
+  context grid(columns: (8.4mm, 1fr), align: horizon, icon("pencil-line", accent.get(), size: 6.4mm), text(size: 11pt, weight: 700, title)); v(1mm); body
+  context block(width: 100%, above: 3.6mm, below: 0mm, { if start != [] { text(font: hand, size: 10.8pt, fill: pen, start) }; for i in range(lines) { block(above: 0mm, below: 0mm, width: 100%, height: 7.6mm, stroke: (bottom: 0.6pt + rgb("#b9c0c6"))) } })
 }
 #let puzzle(title: [], hint: [], grid-rows: (), words: ()) = context {
   let c = accent.get(); let n = grid-rows.at(0).len(); let cell = calc.min(6.2mm, 52mm / n)
-  grid(columns: (8.4mm, 1fr), align: horizon, icon("magnifying-glass", c, size: 6.2mm), text(size: 11pt, weight: 700, title)); v(-0.6mm)
+  grid(columns: (8.4mm, 1fr), align: horizon, icon("magnifying-glass", c, size: 6.2mm), text(size: 11pt, weight: 700, title)); v(1mm)
   if hint != [] { block(above: 0mm, below: 3mm, hint) }
   grid(columns: (auto, 1fr), column-gutter: 4mm,
-    block(fill: flat.get().at(0), inset: 1mm, grid(columns: (cell,) * n, rows: cell, align: center + horizon, fill: white, gutter: 0.4mm, ..grid-rows.flatten().map(x => text(size: 10pt, weight: 600, x)))),
+    block(grid(columns: (cell,) * n, rows: cell, align: center + horizon, stroke: 0.5pt + line-grey, ..grid-rows.flatten().map(x => text(size: 10pt, weight: 600, x)))),
     { set par(leading: 0.4em); for w in words { block(above: 0mm, below: 2mm, grid(columns: (4.8mm, 1fr), box(width: 2.8mm, height: 2.8mm, stroke: 0.9pt + c), text(size: 9.4pt, w))) } })
 }
 #let smile(title: [], body) = panel(grid(columns: (11mm, 1fr), icon("smiley-wink", orange, size: 8mm), { if title != [] { block(below: 2mm, big-type(11.5pt, fill: orange, title)) }; body }))
 
 // ---- The front and the end of the book
 
-#let toc(units) = for x in units { link(label-of(x.unit, 1), context { let (c, on) = flat.get(); block(width: 100%, above: 0mm, below: 2.6mm, breakable: false, fill: pale(c, 10%), {
+#let toc(units) = for x in units { link(label-of(x.unit, 1), context { let (c, on) = flat.get(); block(width: 100%, above: 0mm, below: 0mm, breakable: false, stroke: (bottom: 0.5pt + line-grey), {
   let text-of = grid(columns: (1fr, 1.25fr), column-gutter: 6mm, align: horizon, { set par(leading: 0.35em); big-type(14.5pt, x.title); linebreak(); text(size: 9.4pt, fill: quiet, x.subtitle) }, { set par(leading: 0.4em); set text(size: 8.8pt); for g in x.goals { block(above: 0mm, below: 1.3mm, grid(columns: (4.4mm, 1fr), icon("check-fat", c, size: 2.8mm), g)) } })
-  let high = calc.max(20mm, measure(block(width: FULL - 32mm, text-of)).height + 6mm)
-  place(top + left, polygon(fill: c, (0mm, 0mm), (20mm, 0mm), (15mm, high), (0mm, high)))
-  place(top + left, dx: 4.8mm, dy: high / 2 - 3.4mm, big-type(24pt, fill: on, str(x.unit)))
-  block(width: 100%, height: high, inset: (left: 25mm, right: 5mm), align(horizon, text-of))
+  let high = calc.max(20mm, measure(block(width: FULL - 20mm, text-of)).height + 6mm)
+    place(left + horizon, box(width: 12mm, height: 12mm, fill: c, align(center + horizon, big-type(17pt, fill: on, str(x.unit)))))
+  block(width: 100%, height: high, inset: (left: 18mm, right: 2mm), align(horizon, text-of))
 }) }) }
 #let cast(items: ()) = grid(columns: (1fr,) * 2, column-gutter: GUT, row-gutter: 6mm, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (24mm, 1fr), column-gutter: 4mm, box(width: 24mm, height: 24mm, clip: true, fill: pale(c, 20%), radius: 50%, if p.face != none { image(p.face, width: 24mm, height: 24mm, fit: "cover") } else { align(center + horizon, big-type(30pt, fill: c, p.initial)) }), { set par(leading: 0.45em); big-type(15pt, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: 9.4pt, p.about) })) }))
 #let part(body) = { show heading: it => context big-type(26pt, fill: accent.get(), it.body); block(below: 6mm, heading(level: 1, body)) }
