@@ -69,3 +69,5 @@ word-son: {show: "an icon: a hand", search: [icon]}
 face-jeomwon: {show: "a drawn man of 38, Korean, neat black hair, a tape measure around his neck, a salesman's smile", search: [drawing]}
 face-eunju: {show: "a drawn woman of 55, Korean, short hair with some grey, reading glasses on a cord, a pencil behind her ear, looks a little like Imo", search: [drawing]}
 word-baji: {show: "an icon: trousers", search: [icon]}
+face-seonsaeng: {show: "a drawn woman of 31, Korean, a ponytail, small earrings, a grey cardigan, a finger near her lips as for a secret", search: [drawing]}
+word-jigap: {show: "an icon: a wallet", search: [icon]}
