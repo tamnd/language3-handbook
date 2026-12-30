@@ -1,0 +1,8 @@
+- Added: Units 4 to 10 of the Korean course for Vietnamese speakers. From unit 5 the reader knows all letters, and the romanisation stops after unit 3.
+- Added: A short page about how to add a language, with the parts that still name each language.
+- Added: The Korean levels say what the TOPIK table of 2023 gives for A1 to C2, with its link.
+- Changed: Unit 3 of the Korean course has 12 new words, fewer letters, and an exercise for ㅆ.
+- Changed: The tests read the target languages from the level files, and a book without its own colour gets a colour by default.
+- Fixed: The voice reads the Hangul of a Korean word and not its romanisation.
+- Fixed: The word list of a Korean book stands in the order of Hangul.
+- Fixed: The stroke orders of the Korean letters name their sources.

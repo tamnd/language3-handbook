@@ -1,0 +1,23 @@
+id: es/word-reloj
+file: word-reloj.svg
+title: 'Phosphor: watch'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a watch.'
+  vi: 'Biểu tượng: đồng hồ đeo tay.'
+  zh: 图标：一块手表。
+people: 'no'
+language: es
+role: icon
+sha256: 11518fd5aa7b707f92e7eb380d9628909caff0848420b85c1ab4bf5064076b19
+retrieved: '2026-12-30'
