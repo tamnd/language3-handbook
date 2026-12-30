@@ -51,3 +51,4 @@ word-pantalono: {show: "an icon: trousers", search: [icon]}
 word-strumpo: {show: "an icon: a sock", search: [icon]}
 word-telefono: {show: "an icon: a telephone", search: [icon]}
 word-horlogo: {show: "an icon: a clock", search: [icon]}
+word-forno: {show: "an icon: an oven", search: [icon]}
