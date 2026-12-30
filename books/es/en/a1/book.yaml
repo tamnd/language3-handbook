@@ -15,3 +15,7 @@ people:
   fermin: {name: Fermín, age: 68, voice: m1, about: "The repair shop is his. He talks to the machines, and they all have names. He never says \"I don't know\". He says \"casi\", almost. Under his counter stands a box."}
   abril: {name: Abril, age: 22, voice: f1, about: "She brings the repaired things to the customers by bicycle, and she improves each message on the way. She wants a voice that people remember. There is one test that she does not talk about."}
   ofelia: {name: Ofelia, age: 71, voice: f3, about: "She sells paper and pencils next door, and corrects the signs of the whole street in red. She says usted to everybody, also to her cat. And she only whispers."}
+  reyes: {name: Señora Reyes, age: 44, voice: f1, about: "She sells fruit at the market. Everybody leaves her stall with a bag, also the people who only asked the way."}
+  beto: {name: Beto, age: 41, voice: m2, about: "He has the taco stall on the corner. He asks everybody the same question, and waits to see if they are sorry."}
+  senor: {name: Un señor, age: 50, voice: m2, about: "A customer. He is sure that the red lamp is his."}
+  nina: {name: Luz María, age: 7, voice: f1, about: "She speaks faster than her bike."}
