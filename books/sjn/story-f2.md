@@ -21,7 +21,7 @@ Huw, the man with the tape, works there. Under the wallpaper he finds writing: t
 What Alun and Carys wrote. The star marks a word that is only early or made by learners.
 
 1. *Echuir. Linnathon allen.* Early spring. I will sing to you.
-2. *Tirim in elin vi dhû.* We watch the stars at night. A crack ate one letter of *elin*.
+2. *Tirim in elin vi dhû.* We watch the stars at night. A crack ate *elin*, but for its last letter.
 3. *Ennas fennas dholen vi daur.* There is a hidden doorway in the forest. In the mode of Beleriand.
 4. *Agarfant i hîr. Lastant i daur.* The river spoke. The forest listened.
 5. *Sen i beth i bent:* This is the word that it said:
