@@ -11,3 +11,11 @@ face-nora: {show: a drawn woman of 29 with wet hair and a big scarf, search: [dr
 face-idris: {show: a drawn man of 36 with a beard and the jacket of a bus driver, search: [drawing]}
 face-mair: {show: a drawn woman of 63 with grey hair and an apron, search: [drawing]}
 face-owen: {show: a drawn boy of 11 with a school bag and a pencil behind his ear, search: [drawing]}
+opener-2: {show: hands around a hot cup of tea on a wooden table in winter, search: [hands holding hot tea mug winter, hands around cup wooden table]}
+story-2: {show: a small dark tea room or kitchen with a kettle and cups in the evening, search: [old tea room interior evening, kettle and cups shelf cottage kitchen]}
+culture-2: {show: old handwritten postcards on a table, search: [old handwritten postcards, vintage postcard back handwriting]}
+step-2-cups: {show: some different cups in a row on a shelf, search: [mugs on wooden shelf, different cups row]}
+word-lom: {show: a person who yawns or sleeps at a table, search: [tired person asleep at desk, man yawning]}
+word-ring: {show: a frozen window or a person in thick winter clothes in snow, search: [frost on window, person in snow winter coat]}
+word-gelir: {show: friends who laugh together at a table, search: [friends laughing at table]}
+word-hen: {show: a child of about ten years who reads or draws, search: [boy reading book table, child drawing]}
