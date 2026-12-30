@@ -1,0 +1,23 @@
+id: pt/word-show
+file: word-show.svg
+title: 'Phosphor: star'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a star.'
+  vi: 'Biểu tượng: một ngôi sao.'
+  zh: 图标：一颗星星。
+people: 'no'
+language: pt
+role: icon
+sha256: 5e2270bc9114d18bdde2ba8feadf62ad9e616618cf8608113e4e88d9653ac1c4
+retrieved: '2026-12-30'

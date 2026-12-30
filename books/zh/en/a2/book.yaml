@@ -16,6 +16,7 @@ people:
   wang: {name: 王叔叔 Wáng shūshu, age: 69, voice: m2, about: "He and the father of the sisters are old friends again. He still knows everything better."}
   chen: {name: 陈阿姨 Chén āyí, age: 61, voice: f3, about: "She eats at the shop in Nanning every day. If you want to know something about anybody, ask her."}
   aming: {name: 阿明 Āmíng, age: 29, voice: m1, about: "He brings food to people by bicycle. He is very fast, and he is always late."}
+  wu: {name: 吴奶奶 Wú nǎinai, age: 81, voice: f3, about: "She lives on the fourth floor. She cooked on a boat for forty years, and her nose is still very good."}
   susan: {name: 苏珊 Sūshān, voice: f1, about: "She is the mother of Tom. She started Chinese after her son, and that is a problem for him."}
   landlord: {name: 房东 fángdōng, voice: m2}
   seller: {name: 鞋店老板 xiédiàn lǎobǎn, voice: f3}
