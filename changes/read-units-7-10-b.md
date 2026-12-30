@@ -1,0 +1,3 @@
+- Fixed: the Latin course book, units 7 to 10. The stress of *amphora*, the reading of the two oil jars, one line of the story in unit 9 and one in unit 10, and "coins" in place of "asses" in the English lines.
+- Fixed: the Sindarin course book, units 7 to 9. One form that did not follow the rule of its own unit, and some unclear questions and answers.
+- Changed: the story of unit 6 in the Sindarin course book names the speakers, and it says that the stranger measured the house.
