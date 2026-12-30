@@ -17,3 +17,5 @@ people:
   lentulus: {name: Lentulus, age: 11, voice: m1, about: "He is a boy from the streets of Rome, and he knows them all. His name means rather slow. Nobody talks faster."}
   festus: {name: Fēstus, age: 52, voice: m2, about: "He keeps an inn in Rome. His name means merry. His rooms are full of mice, and he doesn't sleep at night."}
   argus: {name: Argus, age: 35, voice: m1, about: "He guards the clothes at the baths. He has the name of a giant with a hundred eyes. He has two, and both are closed."}
+  clemens: {name: Clēmēns, age: 48, voice: m2, about: "He is a schoolmaster in Rome. His name means mild. You hear him in the next street."}
+  prudens: {name: Prūdēns, age: 8, voice: m1, about: "He goes to school. His name means sensible. He answers first, and he thinks later."}
