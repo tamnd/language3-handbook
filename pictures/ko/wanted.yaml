@@ -28,3 +28,22 @@ word-jip: {show: "an icon: a house", search: [icon]}
 word-chimdae: {show: "an icon: a bed", search: [icon]}
 word-bul: {show: "an icon: a lamp", search: [icon]}
 word-bam: {show: "an icon: the moon", search: [icon]}
+word-saengil: {show: "an icon: a cake with a candle", search: [icon]}
+word-seonmul: {show: "an icon: a present", search: [icon]}
+word-gajok: {show: "an icon: three people", search: [icon]}
+word-sajin: {show: "an icon: a picture of mountains", search: [icon]}
+word-bwasseoyo: {show: "an icon: an eye", search: [icon]}
+word-deureosseoyo: {show: "an icon: an ear", search: [icon]}
+word-sseosseoyo: {show: "an icon: a pencil", search: [icon]}
+word-gochu: {show: "an icon: a chili pepper", search: [icon]}
+word-baechu: {show: "an icon: a leaf", search: [icon]}
+word-norae: {show: "an icon: two notes of music", search: [icon]}
+word-yeonghwa: {show: "an icon: a television", search: [icon]}
+word-undong: {show: "an icon: a football", search: [icon]}
+word-joahaeyo: {show: "an icon: a heart", search: [icon]}
+word-nun: {show: "an icon: a snowflake", search: [icon]}
+word-bi: {show: "an icon: a cloud with rain", search: [icon]}
+word-baram: {show: "an icon: wind", search: [icon]}
+word-bada: {show: "an icon: waves", search: [icon]}
+word-ot: {show: "an icon: a T-shirt", search: [icon]}
+word-deowoyo: {show: "an icon: the sun", search: [icon]}
