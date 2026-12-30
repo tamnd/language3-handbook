@@ -1,0 +1,33 @@
+id: la/body-verus
+file: body-verus.svg
+title: 'Notionists: Verus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 1346
+height: 1404
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Verus: a man of about 30 with short black curls, a black beard and a plain tunic.'
+  vi: 'Hình vẽ nét Verus: người đàn ông khoảng 30 tuổi, tóc đen xoăn ngắn, râu đen, mặc áo dài La Mã đơn giản.'
+  zh: Verus（线条画）：三十岁左右的男人，黑色短卷发，黑胡子，穿朴素的古罗马长衣。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '31'
+  body: tunic
+  nose: '04'
+  brows: '07'
+  eyes: '05'
+  lips: '23'
+  beard: '02'
+sha256: 396786b56b1602e5a018f1cc6bd230194d2e627a2fb7ea6fc5f2d89d244180b3
+retrieved: '2026-12-31'

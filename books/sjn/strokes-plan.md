@@ -1,4 +1,4 @@
-# The script blocks for units 1 to 15
+# The script blocks for units 1 to 20
 
 The press does not know the block `strokes` yet. When it does, put each part below at the end of the write step of its unit, before the culture page, and delete this file. The mode, the sources and the plan for all 20 units are in `story.md`, "The script". The order of the strokes follows the arrows of [Amanye Tenceli, Tengwar Calligraphy](https://at.boktypografen.se/teng_calligraphy.htm), formal book-hand.
 
@@ -296,6 +296,112 @@ word: aglareb | ungwe with a, lambe, rómen with a, umbar with e
 The *f* at the end of *orf* and *ylf* sounds like v, so it is ampa.
 
 For the press: the plan has the numbers 0 to 4 here. We have not opened a source for the order of their strokes, and the letter data has no drawing. Without them this block has no new sign, so it is a review.
+
+## Unit 16
+
+### Your label
+
+::: strokes Write coll nín
+word: coll | quesse, lambe with o and the line inside
+word: carab | quesse, rómen with a, umbar with a
+word: habad | hyarmen, umbar with a, ando with a
+word: cor | quesse, óre with o
+word: mîr | malta, ára with i, óre
+word: dîn | ando, ára with i, númen
+word: vín | ampa, ára with i, númen
+word: mell | malta, lambe with e and the line inside
+word: aran | rómen with a, númen with a
+word: sad | silme, ando with a
+:::
+
+For the press: the plan has a large first letter with a double stem here. The letter data has no drawing of it, so this block is a review.
+
+## Unit 17
+
+### The calendar
+
+::: strokes Write Orgaladhad
+word: aur | vala with a, óre
+word: în | ára with i, númen
+word: Ithil | thúle with i, lambe with i
+word: ethuil | thúle with e, anna with u, lambe
+word: iavas | yanta, ampa with a, silme nuquerna with a
+word: medui | malta, ando with e, anna with u
+word: Orgaladhad | rómen with o, ungwe, lambe with a, anto with a, ando with a
+word: tolodh | tinco, lambe with o, anto with o
+word: neder | númen, ando with e, óre with e
+word: pae | parma, yanta with a
+:::
+
+For the press: the plan has the numbers 5 to 9 here. We have no drawing and no source for the order of their strokes.
+
+## Unit 18
+
+### The first page
+
+::: strokes Write Im Alun teithant
+word: teithant | tinco, anna with e, thúle, tinco with a and the line above
+word: linnant | lambe, númen with i and the line above, tinco with a and the line above
+word: pent | parma, tinco with e and the line above
+word: agor | ungwe with a, óre with o
+word: i | telco with i
+word: thiw | thúle, vala with i
+word: hin | hyarmen, númen with i
+word: teithannen | tinco, anna with e, thúle, númen with a and the line above, númen with e
+word: teithannel | tinco, anna with e, thúle, númen with a and the line above, lambe with e
+word: lastannen | lambe, silme nuquerna with a, tinco, númen with a and the line above, númen with e
+word: darthannen | ando, rómen with a, thúle, númen with a and the line above, númen with e
+word: ónen | ára with o, númen, númen with e
+word: anann | númen with a, númen with a and the line above
+word: ir | óre with i
+:::
+
+The line above *tinco* is an n before it: *teithant*. The line above *númen* makes nn. For the press: the four dots and the wave at the end of a text have no drawing.
+
+## Unit 19
+
+### The first line of the letter
+
+::: strokes Write an Nora
+word: an | númen with a
+word: ammen | malta with a and the line above, númen with e
+word: hain | hyarmen, anna with a, númen
+word: ae | yanta with a
+word: ui | anna with u
+word: lond | lambe, ando with o and the line above
+word: haer | hyarmen, yanta with a, óre
+word: naeth | númen, yanta with a, thúle
+word: glass | ungwe, lambe, esse nuquerna with a
+:::
+
+Write each word in one pull, and lift the pen only for the marks. For the press: the flowing hand needs a drawing of its own.
+
+## Unit 20
+
+### The card for your door
+
+::: strokes Write Pedo mellon a minno
+word: mereth | malta, rómen with e, thúle with e
+word: lalaith | lambe, lambe with a, anna with a, thúle
+word: glam | ungwe, lambe, malta with a
+word: calad | quesse, lambe with a, ando with a
+word: gobel | ungwe, umbar with o, lambe with e
+word: aduial | ando with a, anna with u, lambe with a
+word: linnathon | lambe, númen with i and the line above, thúle with a, númen with o
+word: cuio | quesse, anna with u, telco with o
+word: aglar | ungwe with a, lambe, óre with a
+word: eglerio | ungwe with e, lambe, rómen with e, telco with i, telco with o
+word: Mair | malta, anna with a, óre
+word: Idris | ando with i, rómen, silme nuquerna with i
+word: Nora | númen, rómen with o, telco with a
+word: Owen | vala with o, númen with e
+word: Pedo | parma, ando with e, telco with o
+word: mellon | malta, lambe with e and the line inside, númen with o
+word: a | telco with a
+word: minno | malta, númen with i and the line above, telco with o
+:::
+
+The reader writes the whole card and one name.
 
 ## Sources for these blocks
 

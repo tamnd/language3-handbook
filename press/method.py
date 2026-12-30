@@ -205,8 +205,9 @@ def check(book, unit, before):
             run = 0
 
     # 4. little at a time
-    if not 10 <= len(new) <= 14:
-        say(faults, 1, f"{len(new)} new words; a unit has 10 to 14")
+    most = 14 if book.level == "A1" or book.level.startswith("F") else 16
+    if not 10 <= len(new) <= most:
+        say(faults, 1, f"{len(new)} new words; a unit has 10 to {most}")
     for b in blocks:
         if b.kind == "words" and sum(1 for x in b.lines if x.strip()) > 7:
             say(faults, b.line, f"{sum(1 for x in b.lines if x.strip())} words in one group; at most 7")

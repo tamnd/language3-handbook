@@ -128,6 +128,13 @@ class Method(unittest.TestCase):
         self.has(faults, "8 new words; a unit")
         self.has(faults, "8 words in one group")
 
+    def test_a_higher_level_has_more_words(self):
+        fifteen = "\n".join(f"w{i} | thing | *Em muốn w{i}.*" for i in range(15))
+        book = self.book(unit(1, words=fifteen))
+        self.has(method.report(book)[0], "15 new words; a unit has 10 to 14")
+        book.level = "A2"
+        self.assertFalse([x for x in method.report(book)[0] if "a unit has" in x])
+
     def test_words_that_do_not_come_again(self):
         faults, look = method.report(self.book(unit(1, story="Minh có trà.", items="1. Ask.\n= 1. *Em muốn sữa.*").replace(" | *Em muốn ghế.*", "")))
         self.has(faults, "ghế does not come again")

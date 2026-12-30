@@ -1,6 +1,6 @@
 # The plan of the first book: The tea house with the locked door
 
-This is the plan for the 20 units of `sjn-from-en`. Units 1 to 15 are written. The other units can be written at the same time, so each unit here says exactly what the reader knows at its end. Use a word of a later unit only with a gloss.
+This is the plan for the 20 units of `sjn-from-en`. All 20 are written. Each unit here says what the reader knows at its end. Use a word of a later unit only with a gloss. The plan of the second book is in [story-f2.md](story-f2.md).
 
 ## The place and the time
 
@@ -37,11 +37,11 @@ The end: the house is sold. Nobody saves it. The table goes on in Nora's small f
 | 13 | The note asks three questions that Mair asked the week before, in the same order. Nora wrote them down. |
 | 14 | *Hebo estel, Owen*, "keep hope". So the writer knows that Owen carries a secret. |
 | 15 | The *g* in Mair's cake recipe looks like the *g* in the notes. |
-| 16 | The blue pen falls out of a coat. |
-| 17 | Eight Tuesdays are left. |
-| 18 | Mair tells them. |
-| 19 | The long letter. |
-| 20 | The new door. |
+| 16 | The blue pen is in Mair's grey coat. Nora gives both back and says only *Henion*. |
+| 17 | The house is sold. Nine Tuesdays are left. Nora wants to ask Mair something, and does not. |
+| 18 | Nora asks, and Mair says it. The red pen was in the family before Idris. |
+| 19 | The long letter, with a name and one more hidden word. |
+| 20 | Nora has the blue pen now. The last note is for the reader. |
 
 ## Decisions about the language: all writers follow them
 
@@ -108,7 +108,7 @@ Each unit ends its write step with one small part of Tolkien's script, the tengw
 
 For the units 14 to 19 the writer must open a source for the shapes before writing: Amanye Tenceli has the double stems, the dots, the wave and the flowing hand. For the numbers we have only seen the tables of Tecendil and Wikipedia. The numbers can also be written in twelves. The book uses tens and says so.
 
-The blocks for units 1 to 15 are in `books/sjn/strokes-plan.md` until the press knows the block.
+In units 16 to 20 the word list shows each word in tengwar, but for *gwedh*. The letter data has no drawing for numbers, dots, the wave at the end of a text and double stems, so the units do not teach these signs yet. The blocks for all 20 units are in `books/sjn/strokes-plan.md` until the press knows the block.
 
 ## Changes after the audit of December 2026
 
@@ -170,20 +170,20 @@ A star here means: put a star before the meaning.
 ### 15. Caro gram! (written)
 - **Happens:** Mair is ill, and the three others bake from her recipe. Owen brings salt, Idris wants a big fire and then explains a word, and the cakes are black. Mair comes down and laughs: *Cram orch!* **New:** *-o* with a thing: *Togo nen! Mabo ylf! Caro gram!* **Words:** caro make, *togo bring, *mabo take, *maul flour, *sing salt, *orf apple, ylf cup, *cram cake, *flaew ill, aglareb glorious. (*Echado* shape, *mang* butter, *iûl* embers and *aes* cooked food are free for later units.) **Sound:** the strong part of a word. **Real:** the recipe. **Surprise:** Nora knows the *g* in *gram*: it is the *g* of *garan* in the blue note of unit 9. She says only *têw min*, "one letter", and keeps the recipe.
 
-### 16. Coll nín
-- **Happens:** the lights go out, everybody takes a coat in the dark, and everybody goes home in the wrong one. On the next Tuesday they give them back. **New:** *i goll nín, lín, dîn, vín*. **Words:** coll coat, *carab hat, *habad shoe, *hammad clothes, *corf ring, *padol key, gûr heart, nost family, în his or her own, dîn his or her, mín our (vín after a thing), mîr jewel, haer far. **Sound:** nín, dîn, vín in one breath. **Real:** four labels on coats. **Surprise:** Nora puts her hand into the coat that she took by mistake, and the blue pen is in it. It is Mair's coat. She gives the coat back with the pen in it, and Mair sees that she knows.
+### 16. Coll nín (written)
+- **Happens:** the light goes out, everybody takes a coat in the dark, and everybody goes home in the wrong one. A week later they give them back. **New:** *i goll nín, lín, dîn, vín*. From here on each word stands beside its tengwar. **Words:** coll coat, *carab hat, *habad shoe, cor ring, mîr jewel, dîn his or her, vín our, mell dear, aran king, sad place. (*Gûr* heart, *nost* family and *corf* are free for later units.) **Sound:** the thing and *nín* in one breath. **Real:** four labels on hangers. **Surprise:** Nora has the grey coat of Mair, and the blue pen is in it. She gives it back with the pen. *Heniol, Nora?* *Henion.*
 
-### 17. Orgaladhad
-- **Happens:** the man with the measuring tape comes again and puts a card with a date in the window. Mair has to say that the house will be sold. They count the Tuesdays. **New:** the number after the thing: *mellyn canad*; the names of the days. **Words:** min, tâd, neledh, canad, leben, eneg, odog, tolodh, neder, pae, aur day, în year, ethuil spring, Orgaladhad Tuesday. The other six days stand on the culture page. **Sound:** numbers in a counting song that is our own. **Real:** the calendar of the house. **Surprise:** eight, says everybody. Idris counts again, and says nine: they can come on the evening when it is already empty. **For the writer:** *în* is "his own" in unit 16 and "year" here. PE23, page 142, says that the number after the thing is usual, though not fixed.
+### 17. Orgaladhad (written)
+- **Happens:** in January the man with the tape puts a card in the window: SOLD. Owen hides under the table, because he knew it. They count the Tuesdays. **New:** the numbers eight to ten, days and seasons. **Words:** aur day, în year, Ithil moon, ethuil spring, iavas autumn, medui last, Orgaladhad Tuesday, tolodh, neder, pae. **Sound:** a counting song that is our own. **Real:** the calendar by the till. **Surprise:** eight, says everybody. Idris counts again and says nine: the evening when the house is already empty. For the first time they love a correction. **For the writer:** elves have six days in a week. The use of the names for our week is a custom of learners.
 
-### 18. Teithannen
-- **Happens:** Nora asks the question that nobody asked in all the years: *Teithannel?* "Did you write?" Mair tells it: her husband read the books to her in this room, and she learned with him. He is dead. **New:** yesterday with *-nt* for he and she and *-nnen* for I. **Words:** *teithannen I wrote, teithant wrote, *lastannen I listened, *linnant sang, ónen I gave, agor did, *agoren I did, ab after, anann long, ir when, gwannen departed, meth last or end, *padrannen I walked. **Sound:** double *nn*. **Real:** the first page of an old copy with two names and a year. **Surprise:** she wrote the notes not to play. She wanted that one time somebody looks for her. **For the writer:** *Teithannel* is built. A verb with *man* in the past, *man agorech*, is in VT50, page 5.
+### 18. Teithannen (written)
+- **Happens:** Nora comes an hour early and asks *Teithannel?* Mair offers tea, cake and honey, and then she says *Teithannen.* **New:** *-nt* for he and she, *-nnen* and *-nnel* for I and you. **Words:** teithant wrote, *linnant sang, pent said, agor did, hin these, *teithannen, *teithannel, *lastannen, *darthannen, ónen I gave, anann for a long time, ir when. **Sound:** a long *nn*. **Real:** the first page of an old book: *Alun a Mair, 1985*, and *Im Alun teithant i thiw hin.* **Surprise:** nobody ever said her name as a question. The dog knew it from the start. **For the writer:** Alun was Mair's husband. He is dead, and he corrected in red, as Idris does.
 
-### 19. I dêw and
-- **Happens:** the long letter of Mair lies on the table, open and with a name this time. The group reads it, and so does the reader. It is the longest text of the book, about 120 words, and the reader needs almost no help. **New:** words that join: *an, ach, ir, *ae, i* "who". **Words:** *ae if, an for, i who and that, naeth sorrow, *gwedh bond, *dorthon I live in a place, *bronadui lasting, *nûr deep, estel hope (again), *renia wanders. **Sound:** read a long text with pauses. **Real:** the letter. **Surprise:** the first letters of the lines make *TOLO SÍ*. She asks them to come one more time.
+### 19. Pith Mair (written)
+- **Happens:** four cups are ready and one chair is empty. A letter of a hundred words lies on the table. Idris puts the red pen away. **New:** *an* and *ammen*; *ae, ir, ach, i* between two thoughts. **Words:** an for, ammen for us, hain them, *ae if, ui always, lond harbour, haer far, naeth sorrow, *glass joy, *gwedh bond. **Sound:** a breath at each stop. **Real:** the outside of the letter: *Am Mellon: cram*. **Surprise:** the first letters of the six parts are *TOLO SÍ*. Mair sits on the stairs and hears it all. **For the writer:** the title is *Pith Mair*, "Mair's words", because *têw* is a letter of the alphabet. She moves to her daughter at the harbour.
 
-### 20. Edro! (review)
-- **Happens:** the last evening. The house is empty, they sit on the floor and drink from four cups that do not match. A week later it is raining, and there is a card on the door of Nora's flat. **New:** nothing; the reader tells the story of the winter in ten sentences. **Words:** mereth feast, *gell joy, ui ever, cuina is alive, glam noise, *trî through, *gwanno go away, gobel village, *linnathon I will sing (one look at book 2). **Sound:** the whole unit 1 again, read aloud. **Real:** the new card. **Surprise:** somebody outside reads one word aloud and does not know what it means. Mellon gets up. And Nora asks Mair *Le lom?*, and Mair answers for the first time: *Naw. Im lom. A gelir.*
+### 20. Edro! (review, written)
+- **Happens:** the last evening, four cups on the floor. Nora gets the blue pen. She asks *Le lom?*, and Mair answers with no tea: *Ma, Nora. Im lom. A gelir.* A week later Nora opens her own door. **New:** no rule; *linnathon* is one word of book 2. **Words:** mereth feast, lalaith laughter, glam noise, linnathon I will sing, aglar glory, eglerio praise, cuio live, calad light, aduial evening, gobel village. All ten are in later texts of Tolkien. **Real:** the card on the fourth floor, and the last blue note. **Surprise:** the man in the rain is Huw, the man with the tape. He says *Ma!* to everything, as Nora did in unit 1. He sings, and Idris finds no mistake. The last note asks the reader: *Man le?* **For the writer:** the first note asked *Man im?* The end has the task of level F1 and a check of all its lines, with the units.
 
 ## The culture pages
 
