@@ -7,6 +7,7 @@ Each course has one book for each level. This folder says what a level must hold
 | `levels/<target>.yaml` | for each level of a language: the size, the things that the learner can do, the grammar points in order, the topics, the sounds, the signs, and the examinations beside it |
 | `levels/audit-a1.md` | how far the plans of the first books reach their level, and what to change |
 | `press/levels.py` | the check: `python -m press.levels [FOLDER ...]` |
+| `press/method.py` | the check of each unit against the method: `python -m press.method [FOLDER ...]` |
 
 ## The names
 
