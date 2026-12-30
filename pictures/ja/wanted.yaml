@@ -34,3 +34,7 @@ word-souji: {show: "an icon: a broom", search: [icon]}
 word-kakimasu: {show: "an icon: a pencil", search: [icon]}
 word-benkyou: {show: "an icon: an open book", search: [icon]}
 word-uchi: {show: "an icon: a house", search: [icon]}
+word-yama: {show: "an icon: mountains", search: [icon]}
+word-ki: {show: "an icon: a tree", search: [icon]}
+word-hana: {show: "an icon: a flower", search: [icon]}
+word-sora: {show: "an icon: a cloud", search: [icon]}

@@ -77,7 +77,7 @@ Each small thing is a person, and the key is the name. Never explain it before u
 | 7 | *カ コ ラ ミ ク ハ ナ レ* |
 | 8 | *テ ア ウ サ ニ チ ホ メ ワ* |
 | 9 | *ケ ム セ ソ ノ ヌ ネ ヘ モ ユ ヨ ヲ*, small *ィ ェ* as in *パーティー* |
-| 10 | *{上|うえ} {下|した} {中|なか} {右|みぎ} {左|ひだり} {山|やま} {木|き} {森|もり}* |
+| 10 | *{山|やま} {上|うえ} {下|した} {中|なか} {木|き}*. The reader finds *{森|もり}*. *{右|みぎ}* and *{左|ひだり}* can come in unit 11 to read only. |
 | 11 | *{出|で} {入|い} {口|くち} {駅|えき} {行|い} {来|き} {電|でん} {車|くるま}* |
 | 12 | *{一|いち}* to *{十|じゅう}*, *{時|じ} {半|はん}*. They are known by sight from unit 7. |
 | 13 | *{日|ひ} {月|つき} {火|ひ} {水|みず} {金|かね} {土|つち} {曜|よう} {今|いま}* |
@@ -91,7 +91,7 @@ Each small thing is a person, and the key is the name. Never explain it before u
 
 ## The units
 
-"Comes back" names old words that must be in the scene or the story again. "Sound" goes into the step *speak*. Units 6 and 20 review and have no new rule. A `puzzle` stands in the units with an even number.
+"Comes back" names old words that must be in the scene or the story again. "Sound" goes into the step *speak*. Units 6 and 20 review and have no new rule. Unit 10 has a small test of the units 1 to 10. A `puzzle` stands in the units with an even number.
 
 ### 1. すみません！ (written)
 
@@ -180,15 +180,15 @@ Each small thing is a person, and the key is the name. Never explain it before u
 - Comes back: the hours and *から, まで, {夜|よる}, {今日|きょう}, {明日|あした}, {日曜日|にちようび}, {高|たか}い, {安|やす}い, {買|か}います, {誰|だれ}の*.
 - Surprise: Mrs Tanaka says *{絵|え}？{描|か}きませんよ。* On her sleeve is wet paint, blue. *あら……{空|そら}ですね。* But the sky is grey today. And Haru learns English every night until two. Why?
 
-### 10. {山|やま}の{下|した}に
+### 10. {山|やま}の{下|した}に (review, written)
 
-- Goal: say where something is.
-- Happens: Mr Mori asks Emma a whole question: *{山|やま}の{上|うえ}に、{何|なに}がありますか。* He asks for more and more, and exactly. She draws the wall for him, and the reader draws with her.
-- Pattern: *... の{上|うえ}に ... が あります / います.* *います* for people and animals.
-- Words: *います, {上|うえ}, {下|した}, {中|なか}, {前|まえ}, {後|うし}ろ, どこ, {山|やま}, {木|き}, {花|はな}, {空|そら}, {壁|かべ}, {亀|かめ}, {鶴|つる}*.
-- Sound: pitch: *{上|うえ}, {下|した}, {中|なか}, {前|まえ}* before *に*. Real: a map of the wall as a sign or a note with words to place. Culture: the painters of bathhouse walls.
-- Comes back: *{猫|ねこ}, {小|ちい}さい, {大|おお}きい, {右|みぎ}, {左|ひだり}, あります*.
-- Surprise: *{木|き}が{三本|さんぼん}ありますか、{左|ひだり}の{下|した}に。* Emma did not see them before. They are there. How does he know? He never was on the women's side. In the step *write* the reader learns *{木|き}* and *{森|もり}* and can solve it.
+- Goal: say where something is. The end of the first half: a long story and a small test, where item 1 is from unit 1, item 2 from unit 2 and so on.
+- Happens: Emma draws the wall from memory. Mr Mori asks a whole question: *{山|やま}の{上|うえ}に、{何|なに}がありますか。* Then he asks about three trees below on the left. Emma does not know them, and she says *わかりません*, not *はい*. Mrs Tsuruta comes in: *カメラが、いません！* It is not a camera, because she says *いません*: Camera is the turtle of her children (*{亀|かめ}*). Emma finds him: *{亀田|かめだ}さん！かばんの{中|なか}に、{亀|かめ}がいます！ はい、{亀田|かめだ}です。*
+- Pattern: *...の{上|うえ}に ... が あります / います.* *います* for people and animals.
+- Words: *います, {上|うえ}, {下|した}, {中|なか}, {前|まえ}, {後|うし}ろ, {山|やま}, {木|き}, {花|はな}, {空|そら}, {壁|かべ}, {部屋|へや}*. (*{亀|かめ}, {鶴|つる}* and *{左下|ひだりした}* only with a gloss. *どこ* is learned in unit 9.)
+- Sound: none new. Real: note (the children look for their turtle). Culture: the painters of bathhouse walls, and why Mount Fuji is mostly on the men's side.
+- Comes back: one thing from each unit in the test.
+- Surprise: The three trees are there, behind the stools. *でも、{森|もり}さん。あの{壁|かべ}は、{女湯|おんなゆ}です。* He drinks his milk, slowly. In the evening three trees stand in Emma's drawing, and she did not draw them. In the step *write* the reader puts three trees into one square and can solve it. The book does not say the name.
 
 ### 11. {浅草|あさくさ}と{赤坂|あかさか}
 
