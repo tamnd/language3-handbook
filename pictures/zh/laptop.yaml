@@ -1,0 +1,23 @@
+id: zh/laptop
+file: laptop.svg
+title: 'Phosphor: laptop'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a laptop.'
+  vi: 'Biểu tượng: máy tính xách tay.'
+  zh: 图标：一台笔记本电脑。
+people: 'no'
+language: zh
+role: icon
+sha256: 9faecbdd15dfbacbea58963367a3a8580d74584b21229a1b0ac8c95e4b04d76b
+retrieved: '2026-12-30'

@@ -11,3 +11,30 @@ face-emma: {show: "a drawn woman of 29, British, with a pencil behind her ear", 
 face-haru: {show: a drawn man of 22, Japanese, in a short work coat of a bathhouse, search: [drawing]}
 face-tanaka: {show: "a drawn woman of 71, Japanese, short grey hair and a firm smile", search: [drawing]}
 face-mori: {show: "a drawn man of 74, Japanese, thin, with a small towel on his shoulder", search: [drawing]}
+face-kameda: {show: "a drawn man of 78, Japanese, round and friendly, with a small folded towel on his head", search: [drawing]}
+face-tsuruta: {show: "a drawn woman of 55, Japanese, hair tied up, with the apron of a fish shop and a big laugh", search: [drawing]}
+word-kasa: {show: "an icon: an umbrella", search: [icon]}
+word-kagi: {show: "an icon: a key", search: [icon]}
+word-kutsu: {show: "an icon: a shoe", search: [icon]}
+word-megane: {show: "an icon: a pair of glasses", search: [icon]}
+word-kaban: {show: "an icon: a bag", search: [icon]}
+word-hon: {show: "an icon: a book", search: [icon]}
+word-neko: {show: "an icon: a cat", search: [icon]}
+word-en: {show: "an icon: coins", search: [icon]}
+word-kaimasu: {show: "an icon: a shopping bag", search: [icon]}
+word-sakana: {show: "an icon: a fish", search: [icon]}
+word-nanji: {show: "an icon: a clock", search: [icon]}
+word-yuzu: {show: "an icon: a round yellow fruit", search: [icon]}
+word-asa: {show: "an icon: the sun", search: [icon]}
+word-yoru: {show: "an icon: the moon", search: [icon]}
+word-tabemasu: {show: "an icon: a fork and a knife", search: [icon]}
+word-bangohan: {show: "an icon: a hot bowl", search: [icon]}
+word-nemasu: {show: "an icon: a bed", search: [icon]}
+word-souji: {show: "an icon: a broom", search: [icon]}
+word-kakimasu: {show: "an icon: a pencil", search: [icon]}
+word-benkyou: {show: "an icon: an open book", search: [icon]}
+word-uchi: {show: "an icon: a house", search: [icon]}
+word-yama: {show: "an icon: mountains", search: [icon]}
+word-ki: {show: "an icon: a tree", search: [icon]}
+word-hana: {show: "an icon: a flower", search: [icon]}
+word-sora: {show: "an icon: a cloud", search: [icon]}

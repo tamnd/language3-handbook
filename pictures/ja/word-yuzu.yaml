@@ -1,0 +1,23 @@
+id: ja/word-yuzu
+file: word-yuzu.svg
+title: 'Phosphor: orange'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an orange.'
+  vi: 'Biểu tượng: một quả cam.'
+  zh: 图标：一个橙子。
+people: 'no'
+language: ja
+role: icon
+sha256: bb609f775764f3a8897a87f098b018202dd4460cc71b3f5953e68665f5ed9874
+retrieved: '2026-12-30'
