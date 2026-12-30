@@ -44,3 +44,4 @@ word-trancas: {show: "an icon: a knife", search: [icon]}
 word-mesago: {show: "an icon: a mobile phone", search: [icon]}
 word-mano: {show: "an icon: a hand", search: [icon]}
 word-cevalo: {show: "an icon: a horse", search: [icon]}
+word-lampo: {show: "an icon: a lamp", search: [icon]}
