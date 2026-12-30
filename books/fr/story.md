@@ -234,12 +234,12 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 12. Midi chez Hélène (review)
 
 - Goal: choose from a menu, say what you like.
-- Happens: Saturday 13 June. All eat together. Everybody says what the others like, and everybody is wrong. All words of units 7 to 11 come back.
+- Happens: Saturday 13 June. All eat together. Everybody orders for somebody else, and everybody is wrong: Vy does not like wine, Hugo wants no salad, and Josette does not drink tea but a lot of coffee. The bill is 70 euros, and the coffee of Josette is not on it. Josette has two euros, Hugo five and a key, Vy twenty, and Riri puts down a note of 50. Words of units 7 to 11 come back.
 - Pattern: *J'aime le poisson. Je n'aime pas le vin.* Second small thing: *aussi, non plus*.
 - Words: *j'aime, tu aimes, manger, boire, le déjeuner, le plat, le dessert, une salade, le vin, bon / bonne, aussi, non plus, l'addition*.
-- Sound: *j'aime* and *je mange*. Real: the menu. Culture: the bill comes only when one asks for it.
-- Riri: *Moi non plus.* Nobody knows to which question. Elsewhere: *le dîner* at noon.
-- Surprise: Hélène forgets a notebook on the table. On the last page stands *Josette : 412 cafés*.
+- Sound: *dessert, désert*. Real: the menu, where a coffee with *bonjour* still costs 1,80 €. Culture: the bill comes only when one asks for it.
+- Riri: *Moi non plus.* Nobody knows to which question. He means the wine, and he says it five lines late. Elsewhere: *le dîner* at noon.
+- Surprise: Hélène forgets a notebook on the table. On the last page stands *Josette : 412 cafés*. Hélène talks, and says nothing. Josette drinks a coffee and finds it good.
 - Covers: a1-read-menu, a1-aimer, a1-likes, a1-too.
 
 ### 13. Le R cassé

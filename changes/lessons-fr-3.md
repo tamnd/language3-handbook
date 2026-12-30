@@ -1,1 +1,1 @@
-- Added: unit 11 of the first French book for English speakers.
+- Added: units 11 to 12 of the first French book for English speakers.
