@@ -10,3 +10,10 @@ face-felix: {show: "a drawn man of 23 with dark curls, a tunic and wet hair, a l
 face-tacita: {show: "a drawn woman of 20 with brown hair tied back and a simple tunic, her mouth open to speak", search: [drawing]}
 face-hilara: {show: "a drawn woman of 45 with grey in her dark hair and a serious face", search: [drawing]}
 face-albus: {show: a drawn black raven with his head to one side, search: [drawing]}
+opener-2: {show: ships or the ruins of the harbour at Ostia or Portus, or the river Tiber near Ostia, search: [Portus Romae ruins, Ostia Antica Tiber, Fiumicino Portus hexagonal basin]}
+story-2: {show: a cock with a red comb that crows, search: [crowing rooster, rooster crowing]}
+culture-2: {show: a mosaic floor of a shipping office on the Piazzale delle Corporazioni in Ostia, search: [Piazzale delle Corporazioni mosaic, Ostia Navicularii mosaic]}
+word-vir: {show: a painted mummy portrait of a man from Roman Egypt, search: [Fayum mummy portrait man]}
+word-femina: {show: a painted mummy portrait of a woman from Roman Egypt, search: [Fayum mummy portrait woman]}
+word-nauta: {show: a Roman mosaic or relief of sailors on a ship, search: [Ostia mosaic ship, Roman relief ship sailors]}
+word-gallus: {show: a whole cock from the side, search: [rooster, Gallus gallus domesticus male]}
