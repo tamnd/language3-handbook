@@ -32,7 +32,7 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - A word that is not in the lists up to this unit needs a gloss in the talk or in the story. At most five in one text.
 - Grammar that is not taught yet comes only as a fixed piece with a gloss: 有人 before unit 4, 太……了 before unit 7, 了 after a verb before unit 16.
 - People in Nanning say 哪里 and 这里. The forms 哪儿 and 这儿 belong to the north and to many course books. Unit 10 teaches both, and the sisters always say 哪里.
-- 没事 (it is nothing) is the sentence of Xiaolan. It comes with a gloss in unit 4 and in most units after it. In unit 17 Tom says it, and in unit 19 she stops saying it.
+- 没事 (it is nothing) is the sentence of Xiaolan. It comes from unit 2 on, each time with a gloss until unit 5. In unit 17 Tom says it, and in unit 19 she stops saying it.
 - The speaker says 你 to everybody. 您 comes in unit 6 for Wang.
 - Each unit uses at least five words from the unit before and three from the unit three back.
 - Each unit has 6 to 8 signs in the write step. They are named here. Give a true help for the memory, and say when a help is only a picture and not the history.
