@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Make all books as EPUB and PDF in the folder dist/. The same commit and the same edition give the same files.
+# Put all books as EPUB and PDF into the folder dist/. Only the books that changed since the last release are made.
 # usage: scripts/build.sh [EDITION]
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -10,8 +10,6 @@ courses=dee8e021130184214d11dd5e224591ff6a04100c
 edition=${1:-}
 date=$(git log -1 --format=%cs)
 data=build/courses-$courses
-# LHB can name another lhb, to try a version that has no release yet.
-read -ra lhb <<<"${LHB:-uv run -q --locked lhb}"
 
 if [ ! -d "$data" ]; then
   rm -rf "$data.part"
@@ -23,32 +21,8 @@ fi
 rm -rf dist build/pairs
 mkdir -p dist
 
-# book LEARNER ARGUMENT...: one book. The words of the book itself are in the language of the learner.
-jobs=()
-book() {
-  local learner=$1
-  shift
-  "${lhb[@]}" --root "$data" book "$@" --labels "labels/$learner.yaml" --edition "$edition" --date "$date" --out dist &
-  jobs+=($!)
-  if [ "${#jobs[@]}" -ge 4 ]; then finish; fi
-}
-finish() {
-  local job
-  for job in ${jobs[@]+"${jobs[@]}"}; do wait "$job"; done
-  jobs=()
-}
-
-for folder in general/*/*/; do
-  book "$(basename "$folder")" --text "$folder"
-done
-# One book for each pair that has a unit. The chapters of languages/<target>/<learner>/ come before the units.
-"${lhb[@]}" --root "$data" join --out build/pairs >/dev/null
-for file in build/pairs/*.json; do
-  pair=$(basename "$file" .json)
-  text=languages/${pair%-from-*}/${pair#*-from-}
-  if [ -d "$text" ]; then book "${pair#*-from-}" "$pair" --text "$text"; else book "${pair#*-from-}" "$pair"; fi
-done
-finish
+# ALL=1 makes each book. Without it, a book that did not change comes from the last release.
+uv run -q --locked python scripts/books.py --data "$data" --courses "$courses" --edition "$edition" --date "$date" ${ALL:+--all}
 # Each book that the README names must be here.
 missing=$(grep -o 'latest/download/[a-z0-9.-]*' README.md | sort -u | while read -r link; do [ -f "dist/${link##*/}" ] || echo "${link##*/}"; done)
 if [ -n "$missing" ]; then

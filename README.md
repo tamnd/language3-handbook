@@ -12,7 +12,9 @@ Language 3.0 is a free and open way to learn a language. It has a path of small 
 | [Cách học một ngôn ngữ](general/how-to-learn/vi/01-start.md) | Vietnamese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-vi.pdf) | Draft, ten chapters |
 | [怎样学习一门语言](general/how-to-learn/zh/01-start.md) | Chinese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-zh.pdf) | Draft, ten chapters |
 
-There is a course book for each pair of languages that has a unit. Now each course book has one unit, as a draft.
+There is a course book for each pair of languages that has a unit. All course books are drafts.
+
+We write new course books now. Each unit has six short steps: listen, words, build, speak, read and write. The people of the book are the same in all units, and their story goes on. A pair in the folder `books/` has the new book, and the other pairs still have the first form of the book.
 
 | Course | For English speakers | For Vietnamese speakers | For Chinese speakers |
 | --- | --- | --- | --- |
@@ -30,6 +32,9 @@ A book has one of three states. A `draft` is new text. A `checked` book has pass
 
 ## The folders
 
+- `books/<target>/<learner>/` has the new course books. For example, `books/vi/en/` teaches Vietnamese to people who speak English. Each unit is one Markdown file, and [docs/lesson-format.md](docs/lesson-format.md) shows how to write one.
+- `press/` has the program that makes the PDF and the EPUB from these files.
+- `pictures/<target>/` has the list of the pictures of a book.
 - `general/<book>/<language>/` has a book for all learners, in one language of the reader.
 - `languages/<target>/<source>/` has the chapters about one language, in the language of the reader. For example, `languages/ja/vi/` is about Japanese and is written in Vietnamese. Now each language has some draft chapters about its sounds and its writing, and each language except Sindarin has a first grammar chapter. They stand at the start of the course book. The Sindarin chapters also explain how the first sound of a word changes.
 - `labels/<language>.yaml` has the words that a book itself needs, as "Contents" and "Key".
@@ -40,9 +45,11 @@ The folder of a book has the file `book.yaml` with the title and the state, and 
 
 Each release of this repository has all books, as EPUB and as PDF. The addresses in the table always lead to the newest release. The books change with each release, so look at the edition on the first page.
 
-The script `scripts/build.sh` makes the books with the program `lhb` of [language3-agent](https://github.com/tamnd/language3-agent). A course book comes from the same data as the app: the script takes one commit of [language3-courses](https://github.com/tamnd/language3-courses) and makes one book for each pair that has a unit. A new language or a new pair needs no change of the script. The same commit and the same edition always give the same files.
+The script `scripts/build.sh` makes the books. The program in `press/` makes the new course books. The program `lhb` of [language3-agent](https://github.com/tamnd/language3-agent) makes the other books. A course book of the first form comes from the same data as the app: the script takes one commit of [language3-courses](https://github.com/tamnd/language3-courses) and makes one book for each pair that has a unit. A new language or a new pair needs no change of the script.
 
-The CI makes all books for each pull request and keeps them as the artifact `books`. The script `scripts/epubcheck.sh` checks each EPUB with [EPUBCheck](https://github.com/w3c/epubcheck). The PDF program stops when a font does not have a letter.
+The script makes only the books that changed. Each release has the file `books.json` with a hash of all the files that a book comes from. If the hash is the same as in the last release, the script takes the book from that release and checks its sha256. The command `ALL=1 scripts/build.sh` makes all books.
+
+The CI does the same for each pull request and keeps the books as the artifact `books`. The script `scripts/epubcheck.sh` checks each new EPUB with [EPUBCheck](https://github.com/w3c/epubcheck). The PDF program stops when a font does not have a letter.
 
 ## The repositories
 
@@ -67,11 +74,13 @@ Each part of a book keeps its own licence. The first page of each book names the
 
 | Part | Licence |
 | --- | --- |
+| The new course books in `books/` | CC BY-SA 4.0 ([books/LICENSE](books/LICENSE)) |
+| The icons in `press/icons/` | MIT, from [Phosphor](https://phosphoricons.com) ([press/icons/LICENSE](press/icons/LICENSE)) |
 | The books in `general/`, the chapters in `languages/` except `languages/sjn/`, and the figures | CC BY-NC-SA 4.0 ([LICENSE](LICENSE)) |
 | The chapters in `languages/sjn/` | CC BY-SA 4.0, with limits ([languages/sjn/LICENSE](languages/sjn/LICENSE)) |
 | The course in a course book: the units, the key and the other parts that come from [language3-courses](https://github.com/tamnd/language3-courses) | CC BY-SA 4.0 ([LICENSE of language3-courses](https://github.com/tamnd/language3-courses/blob/main/LICENSE)) |
 | The programs | MIT ([LICENSE-CODE](LICENSE-CODE)) |
 
-So you can use the data of a course for money, but not the chapters under CC BY-NC-SA 4.0. A course book has both, one after the other.
+So you can use the data of a course for money, but not the chapters under CC BY-NC-SA 4.0. A course book of the first form has both, one after the other. Each picture keeps the licence that the list at the end of the book gives.
 
 The licence of the Sindarin text does not cover the words and names from the works of J.R.R. Tolkien. The word data is from [Eldamo](https://pfstrack.github.io/eldamo/) by Paul Strack, under CC BY 4.0. The first page of each Sindarin book gives this licence and this credit.

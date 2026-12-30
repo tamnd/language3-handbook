@@ -1,0 +1,195 @@
+"""Read a lesson: Markdown with blocks. The same tree makes the PDF and the EPUB. docs/lesson-format.md describes the format."""
+
+import dataclasses
+import pathlib
+import re
+
+import yaml
+
+BLOCKS = {"first", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story",
+          "culture", "task", "can", "next", "picture", "pictures", "signs", "sources", "role", "real", "write", "puzzle", "smile"}
+SKILLS = ("listen", "words", "build", "speak", "read", "write")      # the steps of a unit
+QUOTES = {"en": "“”‘’", "vi": "“”‘’", "zh": "“”‘’"}
+
+
+class LessonError(ValueError):
+    pass
+
+
+@dataclasses.dataclass
+class Block:
+    kind: str                       # one of BLOCKS, or: h2, h3, p, ul, ol, table
+    title: str = ""
+    args: list = dataclasses.field(default_factory=list)
+    lines: list = dataclasses.field(default_factory=list)
+    line: int = 0
+    track: str = ""                 # the number of its sound, from tracks.py
+
+
+@dataclasses.dataclass
+class Lesson:
+    path: pathlib.Path
+    head: dict
+    blocks: list
+
+    def steps(self):
+        return [b for b in self.blocks if b.kind == "step"]
+
+
+def read(path):
+    text = path.read_text(encoding="utf-8")
+    m = re.match(r"---\n(.*?)\n---\n", text, re.S)
+    if not m:
+        raise LessonError(f"{path}: the head between two lines --- is missing")
+    start = text[:m.end()].count("\n")
+    return Lesson(path, yaml.safe_load(m[1]), blocks(text[m.end():].split("\n"), path, start))
+
+
+def blocks(lines, path="", start=0):
+    out, i = [], 0
+
+    def fail(text):
+        raise LessonError(f"{path}:{start + i + 1}: {text}")
+
+    while i < len(lines):
+        line = lines[i]
+        at = start + i + 1
+        if not line.strip():
+            i += 1
+        elif line.startswith("::: "):
+            kind, _, rest = line[4:].partition(" ")
+            if kind not in BLOCKS:
+                fail(f"no block has the name {kind}")
+            body, i = [], i + 1
+            while i < len(lines) and lines[i].strip() != ":::":
+                if lines[i].startswith("::: "):
+                    fail(f"the block {kind} has no end")
+                body.append(lines[i])
+                i += 1
+            if i == len(lines):
+                fail(f"the block {kind} has no end")
+            i += 1
+            title, *args = [x.strip() for x in rest.split(" | ")]
+            out.append(Block(kind, title, args, body, at))
+        elif m := re.match(r"(##|###) (.+)", line):
+            skill, _, rest = m[2].partition(": ")
+            if len(m[1]) == 2 and skill in SKILLS:
+                title, *args = [x.strip() for x in rest.split(" | ")]
+                out.append(Block("step", title, [skill, *args], line=at))
+            else:
+                out.append(Block("h2" if len(m[1]) == 2 else "h3", m[2], line=at))
+            i += 1
+        elif re.match(r"(- |\d+\. |\|)", line):
+            kind = "ul" if line[0] == "-" else "table" if line[0] == "|" else "ol"
+            body = []
+            while i < len(lines) and re.match({"ul": r"- ", "ol": r"\d+\. ", "table": r"\|"}[kind], lines[i]):
+                body.append(re.sub(r"^(- |\d+\. )", "", lines[i]))
+                i += 1
+            if kind == "table":
+                body = [[c.strip() for c in x.strip().strip("|").split("|")] for x in body if not re.fullmatch(r"[|\s:-]+", x)]
+            out.append(Block(kind, lines=body, line=at))
+        elif line.startswith("#") or line.startswith(":::"):
+            fail("this line is not a heading and not a block")
+        else:
+            out.append(Block("p", lines=[line], line=at))
+            i += 1
+    return out
+
+
+def fields(line, n):
+    """The parts of a line between ` | `, filled up to n."""
+    parts = [x.strip() for x in line.split(" | ")]
+    return parts + [""] * (n - len(parts))
+
+
+def changes(rows):
+    """For each part of a pattern, if one of the lines below it has another word there. With no line below, or with no change, each part counts."""
+    def same(x):
+        return re.sub(r"[^\w]", "", plain(x)).lower()
+    change = [any(same(r[i]) != same(rows[0][i]) for r in rows[2:] if any(r)) for i in range(len(rows[0]))]
+    return change if any(change) else [True] * len(change)
+
+
+def glosses(text):
+    """`chào = to greet; em = younger person` as pairs."""
+    return [tuple(x.strip() for x in part.split(" = ", 1)) if " = " in part else ("", part.strip()) for part in text.split(";") if part.strip()]
+
+
+def task_parts(lines):
+    """An exercise: the text before the items, the items, the answers, the bank and what the voice says."""
+    intro, items, answers, bank, heard = [], [], [], [], []
+    for line in lines:
+        if line.startswith("= "):
+            answers.append(line[2:])
+        elif line.startswith("bank: "):
+            bank = [x.strip() for x in line[6:].split(" / ")]
+        elif line.startswith("listen: "):
+            heard = [x.strip() for x in line[8:].split(" / ")]
+        elif m := re.match(r"\d+\. (.+)", line):
+            items.append(m[1])
+        elif line.strip():
+            (items if items else intro).append(line)
+    return intro, items, answers, bank, heard
+
+
+def write_parts(lines):
+    """A text to write: the instruction, the start of the text, an answer for the key, and the number of lines on the paper."""
+    text, start, answer, n = [], "", [], 5
+    for line in lines:
+        if line.startswith("start: "):
+            start = line[7:]
+        elif line.startswith("lines: "):
+            n = int(line[7:])
+        elif line.startswith("= "):
+            answer.append(line[2:])
+        else:
+            text.append(line)
+    return text, start, answer, n
+
+
+INLINE = re.compile(r"\*\*(?P<strong>.+?)\*\*|\*(?P<target>.+?)\*|`(?P<key>.+?)`|\[(?P<text>[^\]]+)\]\((?P<url>[^)]+)\)|\{(?P<base>[^|{}]+)\|(?P<ruby>[^{}]+)\}|(?P<blank>_{3,})|_(?P<em>[^_]+)_")
+
+
+def curly(text, before=""):
+    """Straight quotes become curly ones. A quote opens at the start and after a space or a bracket."""
+    def one(m):
+        left = text[m.start() - 1] if m.start() else before
+        opens = not left or left in " \u3000([“‘"
+        return {'"': "“" if opens else "”", "'": "‘" if opens else "’"}[m[0]]
+    return re.sub("[\"']", one, text)
+
+
+def inline(text, before=""):
+    """The text as a list of (kind, value). `*x*` is the language that the book teaches, and `{x|y}` puts y above x."""
+    out, at = [], 0
+    for m in INLINE.finditer(text):
+        if m.start() > at:
+            out.append(("text", curly(text[at:m.start()], text[at - 1] if at else before)))
+        left = text[m.start() - 1] if m.start() else before
+        if m["strong"]:
+            out.append(("strong", inline(m["strong"])))
+        elif m["target"]:
+            out.append(("target", inline(m["target"])))
+        elif m["em"]:
+            out.append(("em", inline(m["em"])))
+        elif m["key"]:
+            out.append(("key", m["key"]))
+        elif m["url"]:
+            out.append(("link", (m["text"], m["url"])))
+        elif m["base"]:
+            out.append(("ruby", (m["base"], m["ruby"])))
+        else:
+            out.append(("blank", len(m["blank"])))
+        at = m.end()
+    if at < len(text):
+        out.append(("text", curly(text[at:], text[at - 1] if at else before)))
+    return out
+
+
+def plain(text):
+    """The text without marks and without readings."""
+    return "".join(v if k in ("text", "key") else v[0] if k in ("link", "ruby") else " " if k == "blank" else plain_parts(v) for k, v in inline(text))
+
+
+def plain_parts(parts):
+    return "".join(v if k in ("text", "key") else v[0] if k in ("link", "ruby") else " " if k == "blank" else plain_parts(v) for k, v in parts)

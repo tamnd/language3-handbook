@@ -1,0 +1,8 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees, and `search` has words to search with.
+cover: {show: a street of Ho Chi Minh City in the morning with motorbikes and a street seller, search: [Ho Chi Minh City street morning, Saigon alley, Saigon street vendor]}
+opener-1: {show: a coffee cart or a small street coffee stand in Saigon in the early morning, search: [Vietnam street coffee, cà phê vỉa hè, coffee cart Saigon]}
+story-1: {show: a glass of iced Vietnamese coffee on a small table on the pavement, search: [cà phê sữa đá, Vietnamese iced coffee]}
+culture-1: {show: a narrow alley with people in Saigon, search: [hẻm Sài Gòn, Saigon alley, Ho Chi Minh City alley]}
+face-minh: {show: a drawn man of 40 with a kind face, search: [drawing]}
+face-anna: {show: a drawn woman of 29, search: [drawing]}
+face-lan: {show: a drawn girl of 16 in a school shirt, search: [drawing]}
