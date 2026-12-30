@@ -3,3 +3,7 @@ face-ha: {show: "a drawn woman of 27, Vietnamese, large headphones around her ne
 face-fermin: {show: "a drawn man of 68, Mexican, grey moustache, glasses pushed up on his forehead, work apron", search: [drawing]}
 face-abril: {show: "a drawn woman of 22, Mexican, curly dark hair under a bicycle helmet, a big smile", search: [drawing]}
 face-ofelia: {show: "a drawn woman of 71, Mexican, white hair in a knot with a red pencil in it", search: [drawing]}
+face-reyes: {show: "a drawn woman of 44, Mexican, long dark plait, apron with big pockets, a tomato in her hand", search: [drawing]}
+face-beto: {show: "a drawn man of 41, Mexican, round face, short beard, white paper cap, a cloth over his shoulder", search: [drawing]}
+face-senor: {show: "a drawn man of 50, Mexican, thin moustache, grey jacket, a smile that asks for something", search: [drawing]}
+face-nina: {show: "a drawn girl of 7, Mexican, two short plaits, one front tooth missing", search: [drawing]}

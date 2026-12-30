@@ -1,0 +1,33 @@
+id: vi/body-hanh
+file: body-hanh.svg
+title: 'Notionists: Hạnh'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 1575
+height: 1430
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hạnh: a woman of about 38 with black hair tied at the back and an apron.'
+  vi: 'Hình vẽ nét chị Hạnh: người phụ nữ khoảng 38 tuổi, tóc đen buộc sau gáy, đeo tạp dề.'
+  zh: Hạnh（线条画）：三十八岁左右的女人，黑发扎在脑后，围着围裙。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '39'
+  body: '21'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '03'
+  gesture: waveLongArm
+sha256: ea307561c71c28817ac8c63fe547740ae881cecaa86885eb32baa546baf91cfa
+retrieved: '2026-12-31'

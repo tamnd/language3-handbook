@@ -1,0 +1,23 @@
+id: sjn/word-teng-linnathon
+file: word-teng-linnathon.svg
+title: 'Tengwar: linnathon'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 440
+height: 157
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word linnathon in tengwar.'
+  vi: 'Từ linnathon viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 linnathon。
+people: 'no'
+language: sjn
+role: icon
+sha256: dc1918e04b888960c57ce7cca5d00291eba20d18f0bcd7ae2793686e5408c99f
+retrieved: '2026-12-31'

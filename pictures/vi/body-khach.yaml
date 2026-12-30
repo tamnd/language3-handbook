@@ -1,0 +1,33 @@
+id: vi/body-khach
+file: body-khach.svg
+title: 'Notionists: a tourist'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line
+width: 1360
+height: 1427
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a tourist: a man with light hair, a light beard and a backpack.'
+  vi: 'Hình vẽ nét du khách: người đàn ông tóc và râu sáng màu, đeo ba lô.'
+  zh: 游客（线条画）：浅色头发、浅色胡子的男人，背着背包。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '03'
+  body: '03'
+  nose: '19'
+  brows: '13'
+  eyes: '05'
+  lips: '24'
+  beard: '02'
+sha256: 9b5520e1f758d54d329f863d9020ba224e4a2f82870d894e7b1a40e990210041
+retrieved: '2026-12-31'

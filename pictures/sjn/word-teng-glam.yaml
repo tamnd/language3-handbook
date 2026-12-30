@@ -1,0 +1,23 @@
+id: sjn/word-teng-glam
+file: word-teng-glam.svg
+title: 'Tengwar: glam'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 375
+height: 162
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word glam in tengwar.'
+  vi: 'Từ glam viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 glam。
+people: 'no'
+language: sjn
+role: icon
+sha256: 52611e50d3b7c711eb81b9fc20030d482ccf6b35106ea84b18896a27c1a14cdf
+retrieved: '2026-12-31'

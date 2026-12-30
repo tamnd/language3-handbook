@@ -1,0 +1,33 @@
+id: zh/face-neighbour-surprised
+file: face-neighbour-surprised.svg
+title: 'Notionists: a neighbour'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a neighbour: a man with very short black hair, a moustache and a hooded jumper. The face is surprised.'
+  vi: 'Hình vẽ nét người hàng xóm: người đàn ông tóc đen cắt sát, có ria mép, mặc áo có mũ. Vẻ mặt ngạc nhiên.'
+  zh: 邻居（线条画）：黑发剪得很短的男人，留着小胡子，穿连帽衫。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '60'
+  body: '23'
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '05'
+sha256: ac875d981a76118958ae178e1750715e1f147891102f5c47b051eb95accb2b2d
+retrieved: '2026-12-31'

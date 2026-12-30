@@ -1,0 +1,32 @@
+id: vi/face-mai-surprised
+file: face-mai-surprised.svg
+title: 'Notionists: Mai'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mai: a woman of about 30 with a high black ponytail and an open jacket. The face is surprised.'
+  vi: 'Hình vẽ nét chị Mai: người phụ nữ khoảng 30 tuổi, tóc đen buộc cao, áo khoác mở. Vẻ mặt ngạc nhiên.'
+  zh: Mai（线条画）：三十岁左右的女人，黑发高高扎成马尾，外套敞开。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '47'
+  body: '10'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 691e289b5cea78f272940e7fd79f9a977054c6a6a4a6ec12ef1a37ce738f7978
+retrieved: '2026-12-31'
