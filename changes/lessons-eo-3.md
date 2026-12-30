@@ -1,0 +1,2 @@
+- Added: Units 7 to 10 of the Esperanto course book for English speakers.
+- Changed: The first three units of the Esperanto course books teach 14 new words each, not 16.
