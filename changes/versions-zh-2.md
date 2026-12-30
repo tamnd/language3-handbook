@@ -1,0 +1,1 @@
+- Added: The first three units of the Japanese course book for speakers of Chinese. It tells which Chinese character each kana comes from.
