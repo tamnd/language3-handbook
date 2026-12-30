@@ -1,1 +1,1 @@
-- Changed: The test of the letter unit (unit 12) in the second Esperanto book for English speakers ends with sentences to write, and the walk in the fog (unit 11) builds only words that people use.
+- Changed: Units 1 to 12 of the second Esperanto book for English speakers are corrected after a second reading: the old neighbour is one man in all units, a fridge stops and a lamp breaks, each gap in the recipe has one right answer, and two facts are exact. The test in unit 12 ends with sentences to write.
