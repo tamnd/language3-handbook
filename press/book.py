@@ -9,7 +9,7 @@ from . import lesson, order
 from .tracks import tracks
 
 HERE = pathlib.Path(__file__).parent
-COLOURS = {"vi": "#0A6C63", "en": "#1455C0", "es": "#8A6A00", "pt": "#8230A4", "zh": "#C3272B", "ja": "#2F3E8F", "ko": "#9A4A1C", "eo": "#23802A", "la": "#7A2250", "sjn": "#4C6272"}
+COLOURS = {"vi": "#0A6C63", "en": "#1455C0", "es": "#8A6A00", "fr": "#0F5E8C", "pt": "#8230A4", "it": "#4F6B00", "zh": "#C3272B", "ja": "#2F3E8F", "ko": "#9A4A1C", "eo": "#23802A", "la": "#7A2250", "sjn": "#4C6272"}
 TAGS = {"zh": "zh", "sjn": "en"}
 
 
@@ -36,6 +36,10 @@ class Book:
             if path.exists():
                 return folder, yaml.safe_load(path.read_text(encoding="utf-8"))
         return None
+
+    def wide(self, name):
+        """A picture of a whole line, with `role: line`, is too small beside a word: it stands below it."""
+        return bool(name) and (self.record(name) or ("", {}))[1].get("role") == "line"
 
     def picture(self, name):
         found = self.record(name) if name else None

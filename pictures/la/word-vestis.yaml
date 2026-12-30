@@ -1,0 +1,23 @@
+id: la/word-vestis
+file: word-vestis.svg
+title: 'Phosphor: dress'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a dress.'
+  vi: 'Biểu tượng: một cái váy liền.'
+  zh: 图标：一条连衣裙。
+people: 'no'
+language: la
+role: icon
+sha256: c5b2e06b77d2a0863a93ef95d58080f466d22407aaaa695b431fdddac410bace
+retrieved: '2026-12-30'

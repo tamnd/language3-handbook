@@ -1,0 +1,23 @@
+id: sjn/word-teng-tawar
+file: word-teng-tawar.svg
+title: 'Tengwar: tawar'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 162
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word tawar in tengwar.'
+  vi: 'Từ tawar viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 tawar。
+people: 'no'
+language: sjn
+role: icon
+sha256: a010d8fd9b863f0ecd0a2163c9a0a7572439f017d6357b135b220b2dd3961536
+retrieved: '2026-12-31'
