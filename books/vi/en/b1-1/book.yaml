@@ -1,0 +1,25 @@
+name: vi-from-en-b1-1
+target: vi
+learner: en
+level: B1
+own_name: Tiếng Việt
+title: Vietnamese for English speakers
+subtitle: One metre
+state: draft
+cover: cover
+people:
+  anna: {name: Anna, age: 29, voice: f1, about: "She came from England and stayed. Everybody trusts her and asks her. She says that anything is fine, and that is her problem."}
+  minh: {name: Minh, age: 40, voice: m1, about: "He pays for the coffee shop in Hẻm 45 and gives half of the coffee away. He does not want to lose a metre of it."}
+  lan: {name: Lan, age: 16, voice: f2, about: "The daughter of Minh and Hạnh. She draws in England this summer, and writes home about all that she sees."}
+  tu: {name: Cô Tư, age: 56, voice: f3, about: "She sells bread in front of the house where she was born. She asks everybody everything. She has a wall that she wants to keep."}
+  khoa: {name: Khoa, age: 36, voice: m2, about: "He measures the alley, and then he measures it again. He is slow and exact, and he comes from Đà Nẵng."}
+  thao: {name: Thảo, age: 27, voice: f2, about: "A reporter with a microphone and a voice from Huế. She came to ask questions."}
+  ben: {name: Ben, age: 22, voice: m1, about: "He came from Canada and forgot to go home. He believes each thing that he reads, and sends it on."}
+  hanh: {name: Chị Hạnh, age: 38, voice: f1}
+  hoa: {name: Hoa, age: 35, voice: f3}
+  nam: {name: Nam, age: 24, voice: m2}
+  bay: {name: Chú Bảy, voice: m1}
+  hai: {name: Bác Hai, age: 60, voice: m1}
+  ut: {name: Cô Út, age: 46, voice: f3}
+  sue: {name: Sue, age: 55, voice: f1}
+  loa: {name: Loa, voice: f2}

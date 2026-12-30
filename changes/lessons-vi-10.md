@@ -1,0 +1,2 @@
+- Added: The first units of the third Vietnamese course book for English speakers, level B1: an alley of two metres that can become four, a paper on a pole, and nine people with ten opinions.
+- Changed: The plan for level B1 names the sources that we read. Nobody must give a metre: the paper asks for it.
