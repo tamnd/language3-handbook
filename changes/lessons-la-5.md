@@ -1,2 +1,2 @@
-- Added: Units 16 to 19 of the Latin course book for English speakers.
+- Added: Units 16 to 20 of the Latin course book for English speakers.
 - Changed: Unit 15 of the Latin course book for English speakers has one new word less, and unit 13 has no dates without a source.

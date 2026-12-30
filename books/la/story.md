@@ -33,7 +33,7 @@ Each name lies at the start and is true at the end. *Nōmen atque ōmen*, "a nam
 
 **Vērus**, about 30, brother of Fēlīx, is not seen before unit 20. He left debts in the tavern, went home to Gades to buy oil, and passed Fēlīx on the sea. He does not know that Fēlīx cannot read, because Fēlīx has always hidden it.
 
-Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *coquus* (a cook). Only Rogāta, who sells fish (units 6, 8, 10, 12 and 15), and *medicus*, a doctor (units 9 and 18), speak in a `talk`.
+Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *coquus* (a cook). Only Rogāta, who sells fish (units 6, 8, 10, 12 and 15), *medicus*, a doctor (units 9 and 18), and Vērus (unit 20) speak in a `talk`.
 
 Fēlīx and Tacita are friends. A love story is not said. Write honestly about slavery: jokes go up, at the owner or at bad luck, and never at a person because she is a slave.
 
@@ -296,20 +296,21 @@ Day 26. First he reads the walls of the tavern, slowly and aloud: *Vērus*, 24, 
 - **Real:** the letter (ours, text above) in three parts, and two walls in Pompeii, CIL IV 6702 and 1904.
 - **Surprise:** *Nōlī venīre.* The brothers have passed each other on the sea. It is bad news, and he laughs, because he has read it. Then he reads on: *redeō*, "I am coming back". He runs home, and home is the tavern.
 
-### 20. *Corvus albus* Tell a friend about your week (review)
+### 20. *Corvus albus* Tell your whole story (review)
 
-Day 28. A ship from Gades is in the harbour. Fēlīx tells what has happened since Tacita emptied the jug. Vērus stands in the door with oil and pays. Tacita puts her pot of coins on the counter.
+Day 28. A ship from Gades is in the harbour, and Vērus gets off with oil. Fēlīx tells him the whole story, and that he could not read. In the tavern Vērus pays. Tacita puts her pot of coins on the counter. *Post cēnam, Tacita. Exspectā.*
 
-- **Pattern:** review of all: how it was, what happened, how it is now.
-- **Words:** farīna, cecidit, rīsit, reddidit, omnēs, tōtus, subitō, gaudium, vīta, post, ante, fīnis, fēlīciter, lībera estō.
-- **Write:** eight sentences about oneself, spoken and written.
-- **Sound:** review: the reader reads one page aloud and records it.
-- **Real:** the first text of unit 1 again, the sign AD CORVVM ALBVM. Now the reader sees why.
-- **Surprise:** the raven dives after a fig, falls into the flour and comes out white. *Ecce corvus albus!* Hilara laughs, and she cannot stop. When she says *Lībera estō* to Tacita, Tacita has no word. *Tacita tacet.*
+- **Pattern:** *Ōlim sōlus eram, nunc laetus sum*; *cecidit, rīsit, reddidit*; one and all in the present, *rīdet, omnēs rīdent*.
+- **Words:** quid agis, farīna, subitō, cecidit, rīsit, reddidit, fēlīciter, vīta, gaudium, omnēs, tōtus, ante, post, fīnis. Only with a gloss: lībera estō.
+- **Write:** eight sentences about oneself, spoken and written. The task is two minutes of Latin.
+- **Sound:** *mālum, malum*, the first pair of the book.
+- **Real:** the first text of unit 1 again, the sign AD CORVVM ALBVM. Now the reader sees why. On the culture page Juvenal 7.202, *felix ille tamen corvo quoque rarior albo*, "that lucky man is rarer than a white raven".
+- **Surprise:** the raven dives after a fig, falls into the flour and comes out white. Hilara laughs, and cannot stop. Then she gives the pot back to Tacita: *Lībera estō!* All look at Tacita, and she has no word. *Tacita tacet.* All five names have come true.
+- The self check has one line for each `can` name of level A1.
 
 ## Facts to check before you write
 
 - A ship could go from Gades to Ostia in seven days (Pliny, Natural History 19.4: *Gadis ab Herculis columnis septimo die Ostiam adferat*). I read it in the text. It is a best case.
-- Unit 20: a woman could free a slave. A person freed among friends under the age of 30 did not always become a full citizen (Gaius, Institutes 1). Open the text, and keep it to two sentences on the culture page.
+- Unit 20: the text is open and checked. A person freed before the age of 30 became a full citizen only in some cases, and else a "Latin" (Gaius, Institutes 1.17 to 1.29). A woman needed the yes of a guardian to give up a slave (Gaius 2.80). *Liber esto* to a living slave: Plautus, Menaechmi 1148.
 - Unit 12: Fors Fortuna, 24 June, with people on the Tiber (Ovid, Fasti 6.773 and after). Open the text first.
 - Units 1 to 3 have their sources on the page.
