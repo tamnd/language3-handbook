@@ -1,0 +1,23 @@
+id: sjn/word-teng-nef
+file: word-teng-nef.svg
+title: 'Tengwar: nef'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 131
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word nef in tengwar.'
+  vi: 'Từ nef viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 nef。
+people: 'no'
+language: sjn
+role: icon
+sha256: d6b6c4708a2f4b3f3cfff19a9c2df119e15a5240597e8db8fec7eeeaef122592
+retrieved: '2026-12-31'

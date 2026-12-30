@@ -1,0 +1,23 @@
+id: zh/toilet
+file: toilet.svg
+title: 'Phosphor: toilet'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a toilet.'
+  vi: 'Biểu tượng: bồn cầu.'
+  zh: 图标：马桶。
+people: 'no'
+language: zh
+role: icon
+sha256: 48e84b30c57562b13ad27d892b0b6bd5b3009f2cc50b7abff72dce51481cad61
+retrieved: '2026-12-30'

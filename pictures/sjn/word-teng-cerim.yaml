@@ -1,0 +1,23 @@
+id: sjn/word-teng-cerim
+file: word-teng-cerim.svg
+title: 'Tengwar: cerim'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 311
+height: 161
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word cerim in tengwar.'
+  vi: 'Từ cerim viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 cerim。
+people: 'no'
+language: sjn
+role: icon
+sha256: 9e0e051c7b500df87921f14feef24e6c1f2559d0eaf9a1ad88b12d91c2beab2b
+retrieved: '2026-12-31'
