@@ -28,3 +28,4 @@ word-sego: {show: "an icon: a chair", search: [icon]}
 word-buso: {show: "an icon: a bus", search: [icon]}
 word-biciklo: {show: "an icon: a bicycle", search: [icon]}
 word-bileto: {show: "an icon: a ticket", search: [icon]}
+word-vino: {show: "an icon: a glass of wine", search: [icon]}

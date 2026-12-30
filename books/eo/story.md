@@ -1,6 +1,6 @@
 # The first book of Esperanto: a card for Jack
 
-This is the plan of the whole book. Units 1 to 10 are written. Write each other unit from its part here, and use only words from the units before it, the new words of the unit, and glosses.
+This is the plan of the whole book. Units 1 to 15 are written. Write each other unit from its part here, and use only words from the units before it, the new words of the unit, and glosses.
 
 ## The story in short
 
@@ -135,43 +135,43 @@ New words are the words of the `words` blocks. Verbs stand in the form with *-as
 
 ### 11. Kien vi iras?
 
-- Happens: Petro leaves the house early, and Kate and Mei follow him through the city by bus, by bicycle and on foot. They are bad at it.
+- Happens: Petro leaves the house at six. Kate follows him on his own bicycle, with one shoe on, and Mei takes a bus that ends at the cows. Marek tells Kate the way on the telephone.
 - New: *al* and *per*. *-n* for a direction (*en la urbo* and *en la urbon*, *kien*).
-- Words: al, per, iras, veturas, buso, biciklo, strato, placo, stacidomo, bileto, dekstre, rekte, proksima, piede. *Maldekstre* is built from *dekstre*. One exercise asks the learner to do what the voice says.
-- Sound: j and ĵ (juro, ĵuro). Real: ticket, a bus ticket. Culture: the places of Zamenhof in Białystok, and how the city remembers him. Surprise step: a map in words.
-- Surprise: at the station Petro asks for the price of a ticket to Potsdam. He does not buy it. Then he says, without turning around: "Mei, vi estas malfrua."
+- Words: al, per, iras, veturas, buso, biciklo, strato, placo, stacidomo, bileto, dekstre, rekte, proksima, piede. *Maldekstre* is built from *dekstre*. Only to understand: kien, hejmen, staras, malantaŭ, prezo, mono, vidas, bovino. *-e* here only says where.
+- Sound: j and ĵ (juro, ĵuro). Real: ticket, a bus ticket. Culture: the street where Zamenhof was born, whose old name means "green". A small map in words, for the finger.
+- Surprise: at the station Petro asks for the price of a ticket to Potsdam. He does not buy it. Then he says, without turning around: "Mei, vi estas malfrua." And he has the second shoe of Kate in his bag.
 
 ### 12. Ni kantu!
 
-- Happens: they plan an evening for the club. Each person wants another thing, and Ana has already decided. Kate says "Jes!" and has to sing.
-- New: *-u*: *Venu!*, *Ni kantu!*, *Ĉu ni dancu?*
-- Words: kune, eble, bedaŭrinde, kantas, dancas, helpas, alportas, komencas, festo, koncerto, ideo, vino. Only to understand: programo, kontenta
-- Sound: the weak last vowel stays clear (kantu, kanto, kanti). Real: chat, a group chat that decides nothing. Surprise step: the recipe of the cold beetroot soup, with *-u*. Puzzle. Culture: music in Esperanto.
-- Surprise: Petro sings, and well. It is a song for two voices, and he stops where the second voice begins. A short review of units 7 to 12 stands at the end.
+- Happens: it is Thursday, 22 July. They plan a party for Saturday. Each person wants another thing, and Ana has already decided. Kate says "Jes!" and has to sing. Everybody brings wine, and Mei brings spoons.
+- New: *-u*: *Venu!*, *Ni kantu!*, *Ĉu ni dancu?* The date (*la dudek-dua de julio*) with an exercise. *-e* here only says how (*bone*, *laŭte*).
+- Words: kantas, dancas, helpas, alportas, komencas, kune, kiam, festo, ideo, vino, monato, eble, bedaŭrinde. Only to understand: ĉiuj, neniu, laŭte, voĉo
+- Sound: the last vowel stays clear (kanto, kantu). Real: note, the year of the club with the twelve months, and chat, a group chat that decides nothing. Surprise step: the recipe of the cold beetroot soup, with *-u*. One exercise asks the learner to stand up and do what the voice says. Puzzle. Culture: the singer JoMo and his 25 languages.
+- Surprise: Petro sings, and well. It is a song for two voices, and he stops where the second voice begins: "Tio estas la voĉo de mia fratino."
 
 ### 13. Ĉar mi timas
 
-- Happens: the morning after. They sit on a bench and say what they like and do not like, and why. Kate shows Petro the empty side of the game: "Kial Ĝek ne respondas?"
-- New: *ŝati* and *preferi* with *-n*. *Kial ...? Ĉar ...*
-- Words: ĉar, kial, preferas, amas, filmo, muziko, maro, somero, vintro, pluvas, suno, varme, malvarme, interesa. Only to understand: arbaro, trankvila, sama, koloro, and clothes
-- Sound: ĉ and ŝ (ĉi, ŝi). Real: note, a form for a club with "I like" and "I do not like". Culture: books that people wrote in Esperanto first.
+- Happens: Sunday morning after the party. It rains. Petro sits on a bench under his only umbrella, because Marek sleeps in his bed. They say what they like and do not like, and why. Kate tells the story of the cards as an idea for a film: "Kial Ĝek ne respondas?"
+- New: *ŝati*, *ami* and *preferi* with *-n*. *Kial ...? Ĉar ...* *-e* here says how the weather is and when (*Somere estas varme*), and *Pluvas* has no *ĝi*.
+- Words: ŝatas, amas, preferas, kial, ĉar, interesa, somero, vintro, suno, pluvas, maro, muziko, filmo. Only to understand: sidas, ombrelo, benko, aŭ, por, nur, tre, respondas
+- Sound: ĉ and ŝ (ĉi, ŝi). Real: note, the form of Mei for the club, with the word *kulerejo*. Culture: William Auld, who wrote his poems in Esperanto.
 - Surprise: Petro answers another question than the one that Kate asked: "Ĉar mi timas."
 
 ### 14. Mi devas diri
 
-- Happens: secrets on the table. Kate says that it was nine days. Petro knew. Mei says a half of the truth about the spoons. Petro gets up and fetches the box.
-- New: *povi, scii, devi, voli* with *-i*. The verb with *-i* as the name of the verb.
-- Words: povas, scias, devas, volas, diras, demandas, respondas, kredas, pardonas, vero, sekreto. Only to understand: neniu, nenio, io
+- Happens: the same Sunday evening, secrets on the table. Kate says that it was nine days. Petro knew. Mei says a half of the truth about the spoons. In the night Petro fetches the box.
+- New: *povi, scii, devi, voli* with *-i*. *Ĉu vi povas helpi min?* and *Pardonu!* to ask for a favour.
+- Words: povas, devas, volas, scias, diras, demandas, respondas, kredas, pardonas, vero, sekreto. Only to understand: jaro, ion, sia
 - Sound: *scii* and the vowels in a row (scii, tie, neniu). Real: chat between Kate and her mother, with one long silence. Puzzle. Culture: honest criticism of Esperanto (many words from Europe, the male roots) and what speakers answer.
-- Surprise: "Mi scias, kiu estas R." The unit ends when he opens the box.
+- Surprise: "Mi scias, kiu estas R." Kate knows it too. "Do vi scias unu sekreton. Mi havas du." The unit ends when he opens the box.
 
 ### 15. Kiu ludas plej bone?
 
-- Happens: they read the card of Jack, *Kxf7+*, and put the piece on the board. All say who plays best. Then they compare the ways to Potsdam: bus, train, plane.
-- New: *pli ... ol*, *la plej*, *tre*. Prices to 1,000. *Kiel*, and a small table of the words with *ki-*.
-- Words: pli, plej, ol, tre, kostas, peza, komforta, vojaĝo, mono, prezo, elektas, kilometro, saĝa. Only to understand: sufiĉe
+- Happens: Monday in the café. They read the card of Jack, *Kxf7+*, and put the piece on the board. All say who plays best. Then they compare the ways to Potsdam: bus, train, plane. Ana chooses the train for Petro.
+- New: *pli ... ol*, *la plej*, *tre*, also with *-e* (*pli bone*, *plej bone*). Prices to 1,000. *Kiel*, and a small table of the words with *ki-*.
+- Words: pli, plej, ol, tre, saĝa, peza, komforta, vojaĝo, mono, prezo, kostas, elektas, kilometro. Only to understand: laŭte, aviadilo, nur, cent, kuriero, fari, movo, taso, malplena
 - Sound: s and z (roso, rozo). Real: menu of prices for three ways to travel. Culture: the two large congresses, UK and IJK, with numbers. Surprise step: a table that the reader fills in from three talks.
-- Surprise: Kate looks at the board for one hour and sees that Jack wins in one more move. Black has only one answer.
+- Surprise: Kate looks at the board for one hour and sees that Jack wins in one more move. Black has only one answer. She does not tell Petro the move: "Mi volas diri ĝin al Rozo. Ne al vi." The reader does not see it before unit 20.
 
 ### 16. La karto
 
@@ -185,7 +185,7 @@ New words are the words of the `words` blocks. Verbs stand in the form with *-as
 
 - Happens: they plan the way to the congress, which is near the town where Rozo lives. Each one says what he or she will do there. Petro says that he will not come.
 - New: *-os*. *Kiam* also in the future. No pattern with *se ... -os*.
-- Words: kiam, se, baldaŭ, kongreso, partoprenas, aliĝas, renkontas, esperas, naĝas, lago, tendo, prelego, tuta, revenas
+- Words: se, baldaŭ, kongreso, partoprenas, aliĝas, renkontas, esperas, naĝas, lago, tendo, prelego, tuta, revenas
 - Sound: -as and -os (venas, venos). Real: note, the confirmation of the congress. Culture: the youth congress IJK, its place in 2027 and how one takes part.
 - Surprise: at the train, one seat is free. One minute before it leaves, Petro stands there with a small suitcase and with Fiŝo in a basket. For the first time Mei is not the last.
 
