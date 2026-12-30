@@ -247,23 +247,23 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 ### 11. Todo dia
 
 - Goal: tell what you do on a normal day.
-- Happens: Seu Raimundo tells the day of a pilot, from four in the morning, and corrects the pilot of this boat from his hammock. Hải tells his own day and forgets one thing: when he sleeps.
+- Happens: Seu Raimundo tells the day of a pilot, from four in the morning, and corrects the pilot of this boat from his hammock. He never sleeps, he says. "At eight. Every day", says Dona Socorro. Hải tells his own day: he never sleeps on a boat, and what goes *zzzz* in his hammock is the engine.
 - Pattern: *como, bebe, abre, durmo*. Second small thing: *sempre, às vezes, nunca*. *Me levanto* and *levanto* in one line.
 - Words: *acordar, dormir, comer, beber, abrir, tomar banho, trabalhar, de manhã, à tarde, à noite, sempre, às vezes, nunca, todo dia*.
 - Sound: *e* open and closed in one verb: *bebo, bebe*. Real: the rules of the boat on the wall. Culture: how a river pilot reads the water. Only with a source.
 - On the river: *o carapanã* for the mosquito.
-- Surprise: the third night. An old man sings of a fish that cannot live out of the water. In the morning Seu Raimundo has a large fish on his plate.
+- Surprise: the third night. An old man sings of a fish without water. A little later Seu Raimundo eats a large fish in the kitchen, against the rule that who sings at night gets no breakfast. The fish of Hải is small.
 - Covers: a1-tell-day, a1-verbs-er-ir, a1-often, a1-own-forms, a1-reflexive, a1-tell-self.
 
 ### 12. Queijo às cinco da manhã (review)
 
 - Goal: use all of units 7 to 11 in one morning.
-- Happens: Saturday, Almeirim, still dark. Dona Lúcia sells cheese of buffalo milk, and she has heard of the boat that sings. Hải and Bia compare: a high voice, a low voice, an old voice.
+- Happens: Saturday, Almeirim, still dark. Dona Lúcia sells cheese of buffalo milk, and she has heard of the boat that sings. Hải and Bia compare: a sad voice, the low voice of a woman, the old voice of a man. Then he lets all say *queijo*, and she sells all her cheese.
 - Pattern: units 7 to 11. Second small thing: *mas*.
 - Words: *o queijo, a vela, escuro / escura, alto / alta, baixo / baixa, jovem, velho / velha, a lista, o búfalo, vender, comprar, mas, quase*.
 - Sound: a short text with all nose vowels. Real: the notebook, page three. Culture: buffaloes on Marajó.
 - In Portugal: *Antônio* and *António*.
-- Surprise: Hải crosses out all names. "So it is a person who does not exist." Bia opens her mouth, and closes it with a piece of cheese.
+- Surprise: Hải crosses out all names. "So it is a person who does not exist." Bia opens her mouth, and closes it with a piece of cheese. Dona Lúcia looks at the list: "*Quase* everybody." One name is not on it.
 - Covers: a1-read-story, a1-write-message, a1-hear-numbers.
 
 ### 13. Está quebrado
@@ -274,18 +274,18 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - Words: *quebrado / quebrada, o motor, a chave, a luz, novo / nova, grande, pequeno / pequena, vermelho / vermelha, azul, preto / preta, esse / essa, isso, funcionar, sujo / suja*.
 - Sound: *l* at the end is _w_: *azul, Brasil*. Real: labels in the engine room. Culture: how far the next town is. Only with a source.
 - On the river: *Bora!* for "let's go".
-- Surprise: he repairs, and he hums. The whole boat stands still. He asks: "What is it?" "Nothing", say forty people.
+- Surprise: he repairs, and he hums. The whole boat stands still. He asks: "What is it?" "Nothing", say forty people. The captain fears that they arrive on Tuesday.
 - Covers: a1-tell-thing, a1-estar-state, a1-agree, a1-this-that.
 
 ### 14. Pode me ajudar?
 
 - Goal: ask for help, and say what you can and must do.
-- Happens: he needs a part, and there is none. He asks, and each person has a piece: a spoon, a rope, the ring of a curtain, a hairpin. The engine starts with *tum, tum, ploft, tum*.
+- Happens: he needs a part, and there is none. He asks, and each person has a piece: the spoon of Dona Socorro's grandmother, a rope, the hairpin of Nazaré. The engine starts with *tum, tum, ploft, tum*.
 - Pattern: *Posso ..., pode ...?* Second small thing: *preciso de ...*
 - Words: *posso, pode, preciso de, ajudar, a ajuda, a colher, a peça, segurar, espera, devagar, de novo, entender, claro, o problema*.
-- Sound: a request goes down at the end. Real: a note on the engine: do not touch. Culture: *jeito*, one line, without a theory about a nation.
+- Sound: *posso* with _s_, *preciso* with _z_. Real: a note on the engine: do not touch. Culture: *Dá um jeito!*, two lines, without a theory about a nation.
 - In Portugal: *diga-me* for *me diga*.
-- Surprise: the boat will be in Belém on Monday and not on Sunday. Monday is the day of the baby.
+- Surprise: the boat will be in Belém on Monday at six, as the timetable of unit 8 says, and not on Tuesday. Then Seu Raimundo wants to lift a very large box.
 - Covers: a1-favour, a1-can, a1-precisar, a1-repair.
 
 ### 15. Ai!
@@ -296,7 +296,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - Words: *doer, a dor, a cabeça, as costas, o pé, a mão, o olho, doente, o remédio, tomar, descansar, tenho que, melhor, a sopa*.
 - Sound: *mão, mãe, pão, põe*. Real: the paper in a box of medicine, shortened. Culture: the public health service, SUS, and boats as clinics. Only with a source.
 - On the river: *mana, mano* for friends.
-- Surprise: Seu Raimundo says it at last, but asleep and to the wrong person: "Sorry about the boat, Socorro." Jaqueline tells it to her.
+- Surprise: Seu Raimundo says it at last, but asleep and to the wrong person: "Sorry about the boat, Socorro." Jaqueline tells it to her. "Then he does not know it yet", says Dona Socorro. "A person sleeps and speaks?" says Hải. "I never do!" All look at the soup.
 - Covers: a1-ill, a1-doer, a1-imperative.
 
 ### 16. Está chovendo
