@@ -1,0 +1,1 @@
+- Added: units 7 to 10 of the first Sindarin book for English speakers. Nora is several orcs, a red pen makes a mistake, and the drawer opens for one second.
