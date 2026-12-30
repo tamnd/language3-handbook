@@ -43,7 +43,7 @@
 #let sans = ("Source Sans 3", hangul("Noto Sans KR"), cjk, "Klee One", "LXGW WenKai GB")
 #let display = ("Baloo 2", hangul("Noto Sans KR"), cjk, "Klee One", "LXGW WenKai GB")
 #let hand = ("Playpen Sans", hangul("Poor Story"), cjk, "Klee One", "LXGW WenKai GB")
-#let kana(body) = text(font: "Klee One", body)   // Japanese in a book for people who read Chinese
+#let kana(body) = text(font: ("Klee One", "LXGW WenKai GB"), body)   // Japanese in a book for people who read Chinese
 
 #let line-grey = rgb("#d5dade")
 #let pale(c, p) = color.mix((c, p), (white, 100% - p), space: rgb)
@@ -86,7 +86,8 @@
 
 // ---- The parts of a page
 
-#let n(body, glue: false, gap: 5.6mm, parts: none, alone: false) = ((kind: "n", body: body, glue: glue, gap: gap, parts: parts, alone: alone),)
+// `chain` is the kind of a block that has many items, so `flow` knows where a cut is bad. `tail` is a last item that can stand alone.
+#let n(body, glue: false, gap: 5.6mm, parts: none, alone: false, chain: none, tail: false) = ((kind: "n", body: body, glue: glue, gap: gap, parts: parts, alone: alone, chain: chain, tail: tail),)
 // `hold` keeps a wide part on the page of the columns after it.
 #let w(body, glue: false, gap: 5.6mm, hold: false) = ((kind: "w", body: body, glue: glue, gap: gap, parts: none, alone: false, hold: hold),)
 #let a(body, glue: false, gap: 5.6mm) = ((kind: "a", body: body, glue: glue, gap: gap, parts: none, alone: false),)
@@ -111,93 +112,158 @@
   })
 }
 
-// Sets the parts of a unit on pages.
-#let flow(unit: "", running: [], items) = context {
-  let high(body, width) = measure(block(width: width, body)).height
+// Lined space for the words of the learner, at the end of a unit that leaves much of its last page free.
+#let own-lines(title, high) = {
+  block(width: 100%, spacing: 0pt, stroke: (top: 1.6pt + line-grey), inset: (top: 3.4mm), big-type(13pt, fill: quiet, title))
+  grid(columns: (1fr, 1fr), column-gutter: GUT, ..range(2).map(_ => for i in range(calc.floor((high - 9mm) / 9mm)) { block(spacing: 0pt, width: 100%, height: 9mm, stroke: (bottom: 0.6pt + rgb("#c6ccd1"))) }))
+}
+
+// What it costs to cut a block: between the two columns of a page, between two pages, and more if fewer than two items stand alone.
+#let cuts = (talk: (3, 30, 12), words: (6, 160, 12), story: (1, 12, 6), signs: (1, 4, 14), parts: (0, 16, 0))
+
+// Sets the parts of a unit on pages. It tries all good places for the end of a page and takes the way with few pages, equal pages, and few cuts in a block. The numbers in it are in mm.
+#let flow(unit: "", running: [], own: none, items) = context {
+  let high(body, width) = measure(block(width: width, body)).height / 1mm
+  let area = AREA / 1mm
   // 1. A very long exercise becomes parts. Things that must stay together become one group.
   let list = ()
   for x in items {
-    if x.kind == "n" and x.parts != none and high(x.body, COL) > 105mm { list += x.parts } else { list.push(x) }
+    if x.kind == "n" and x.parts != none and high(x.body, COL) > 105 { list += x.parts } else { list.push(x) }
   }
-  let segs = ()       // step, wide, or a run of groups for two columns
+  let atoms = ()       // a step, a wide part, or a group for a column
   let pending = ()
   for (i, x) in list.enumerate() {
-    if x.kind == "step" { segs.push(x); continue }
+    if x.kind == "step" { atoms.push((kind: "step", step: x, h: 0, gap: 0, chain: none, hold: false)); continue }
     if x.kind == "a" { x.kind = if measure(x.body).width > COL { "w" } else { "n" } }
     pending.push(x)
     if x.glue and i + 1 < list.len() and list.at(i + 1).kind != "step" { continue }
     let wide = pending.any(p => p.kind == "w")
     let body = for (j, p) in pending.enumerate() { if j > 0 { v(p.gap, weak: false) }; block(spacing: 0pt, width: 100%, p.body) }
-    let g = (kind: if wide { "w" } else { "n" }, body: body, gap: pending.first().gap, alone: pending.last().alone, hold: pending.last().at("hold", default: false), h: high(body, if wide { FULL } else { COL }))
+    let (first, last) = (pending.first(), pending.last())
+    let g = (kind: if wide { "w" } else { "n" }, body: body, gap: first.gap / 1mm, alone: last.alone, hold: last.at("hold", default: false), chain: last.at("chain", default: none), tail: last.at("tail", default: false), at: 0, of: 1, h: high(body, if wide { FULL } else { COL }))
+    if g.alone { g.insert("wide", high(body, FULL)) }
+    // The place of the group in its block.
+    if g.chain != none and pending.len() == 1 and atoms.len() > 0 and atoms.last().chain == g.chain { g.at = atoms.last().at + 1 }
     pending = ()
-    if wide { segs.push(g) } else if segs.len() > 0 and segs.last().kind == "run" { let r = segs.pop(); r.groups.push(g); segs.push(r) } else { segs.push((kind: "run", groups: (g,))) }
+    atoms.push(g)
   }
-  // 2. The pages.
-  let pages = (); let cur = (); let y = 0mm
-  let total(gs) = { let s = 0mm; for (i, g) in gs.enumerate() { s += g.h + if i > 0 { g.gap } else { 0mm } }; s }
-  let column(gs, x, y, extra) = { let out = (); let at = y; for (i, g) in gs.enumerate() { if i > 0 { at += g.gap + if g.gap > 0mm { extra } else { 0mm } }; out.push((x: x, y: at, w: COL, body: g.body)); at += g.h }; out }
-  // The room that a part needs for a good start on a page.
-  let least(i) = {
-    if i >= segs.len() { return 0mm }
-    let s = segs.at(i)
-    if s.kind == "step" { return 0mm }
-    if s.kind == "w" { return s.gap + s.h + if s.hold { least(i + 1) } else { 0mm } }
-    let whole = calc.min(..range(1, s.groups.len() + 1).map(k => calc.max(total(s.groups.slice(0, k)), total(s.groups.slice(k)))))
-    5.6mm + calc.min(whole, calc.max(60mm, s.groups.first().h))
+  let many = atoms.len()
+  for i in range(many).rev() { let g = atoms.at(i); if g.chain != none { atoms.at(i).of = if i + 1 < many and atoms.at(i + 1).chain == g.chain and atoms.at(i + 1).at > 0 { atoms.at(i + 1).of } else { g.at + if g.tail { 0 } else { 1 } } } }
+  // The cost of a cut before a group. `way` is 0 for a column and 1 for a page.
+  let cut(i, way) = {
+    let g = atoms.at(i)
+    if g.kind == "step" { return 0 }
+    if i > 0 and (atoms.at(i - 1).kind == "step" or atoms.at(i - 1).hold) { return 200 }
+    if g.chain == none or g.at == 0 { return if way == 0 { 0 } else if g.h < 18 { 30 } else { 6 } }      // a short remark stays on the page of the thing that it is about
+    let c = cuts.at(g.chain)
+    if g.tail { return if way == 0 { 0 } else { 25 } }
+    c.at(way) + if calc.min(g.at, g.of - g.at) < 2 { c.at(2) * (1 + 2 * way) } else { 0 }
   }
-  for (i, s) in segs.enumerate() {
-    if s.kind == "step" {
-      if y > 0mm and y + 30mm + least(i + 1) > AREA { pages.push(cur); cur = (); y = 0mm }
-      let high = band-high(s, y == 0mm)
-      if y == 0mm { cur.push((x: 0mm, y: -TOP, w: FULL, body: band(s, high, top: true), head: true)); y = high - TOP }
-      else { y += 9mm; cur.push((x: 0mm, y: y, w: FULL, body: band(s, high))); y += high }
-    } else if s.kind == "w" {
-      let gap = if y == 0mm { 0mm } else { s.gap }
-      if y > 0mm and y + gap + s.h + (if s.hold { least(i + 1) } else { 0mm }) > AREA { pages.push(cur); cur = (); y = 0mm; gap = 0mm }
-      cur.push((x: 0mm, y: y + gap, w: FULL, body: s.body)); y += gap + s.h
-    } else {
-      let gs = s.groups
-      if gs.len() == 1 and gs.first().alone {
-        let g = gs.first(); let h = high(g.body, FULL); let gap = if y == 0mm { 0mm } else { g.gap }
-        if y > 0mm and y + gap + h > AREA { pages.push(cur); cur = (); y = 0mm; gap = 0mm }
-        cur.push((x: 0mm, y: y + gap, w: FULL, body: g.body)); y += gap + h
-        continue
+  let column-cut = range(many).map(i => cut(i, 0))
+  let page-cut = range(many).map(i => cut(i, 1))
+  // 2. The pages. `s` makes the gaps smaller for a unit that runs a little over.
+  let plan(s) = {
+    let gaps = atoms.map(g => g.gap * s)
+    let sum = (0,); for (i, g) in atoms.enumerate() { sum.push(sum.last() + g.h + gaps.at(i)) }
+    let total(a, b) = if b <= a { 0 } else { sum.at(b) - sum.at(a) - gaps.at(a) }
+    // The groups a to b in two columns: where the second column starts, and the height. The best cut is near the middle.
+    let columns-of(a, b, room) = {
+      if b == a + 1 { let g = atoms.at(a); let h = if g.alone { g.wide } else { g.h }; return if h <= room { (b, h) } }
+      let best = none
+      for k in range(a + 1, b + 1) {
+        let (left, right) = (total(a, k), total(k, b)); let m = calc.max(left, right)
+        if m <= room {
+          let score = m + (if k < b { column-cut.at(k) } else { 0 }) + calc.max(0, right - left) * 0.2
+          if best == none or score < best.at(2) { best = (k, m, score) }
+        }
+        if left > room { break }
       }
-      while gs.len() > 0 {
-        let gap = if y == 0mm { 0mm } else { calc.max(5.6mm, gs.first().gap) }
-        let room = AREA - y - gap
-        let best = none
-        for k in range(1, gs.len() + 1) {
-          let m = calc.max(total(gs.slice(0, k)), total(gs.slice(k)))
-          if m <= room and (best == none or m < best.at(1)) { best = (k, m) }
-        }
-        if best != none {
-          cur += column(gs.slice(0, best.at(0)), 0mm, y + gap, 0mm) + column(gs.slice(best.at(0)), COL + GUT, y + gap, 0mm)
-          y += gap + best.at(1); gs = ()
+      best
+    }
+    // All pages that start at i, as (end, height, segments).
+    let from(i) = {
+      let out = (); let y = 0; let run = none; let base = 0; let segs = (); let top-of-step = none
+      for j in range(i, many) {
+        let x = atoms.at(j); let here = segs; let end = y
+        if x.kind == "n" {
+          if run == none { run = j; base = y }
+          let gap = if base == 0 { 0 } else { calc.max(5.6 * s, gaps.at(run)) }
+          let found = columns-of(run, j + 1, if j == i { 10000 } else { area - base - gap })
+          if found == none { break }
+          end = base + gap + found.at(1)
+          here.push((kind: "run", y: base + gap, a: run, k: found.at(0), b: j + 1))
         } else {
-          let k = 0
-          while k < gs.len() and total(gs.slice(0, k + 1)) <= room { k += 1 }
-          if k == 0 or (room < 55mm and y > 0mm) { if y > 0mm { pages.push(cur); cur = (); y = 0mm; continue }; k = 1 }
-          let m = k
-          while m < gs.len() and total(gs.slice(k, m + 1)) <= room { m += 1 }
-          let loose(xs) = { let k = xs.slice(1).filter(g => g.gap > 0mm).len(); if k == 0 { 0mm } else { calc.min(2.4mm, calc.max(0mm, (room - total(xs)) / k)) } }
-          cur += column(gs.slice(0, k), 0mm, y + gap, loose(gs.slice(0, k))) + column(gs.slice(k, m), COL + GUT, y + gap, loose(gs.slice(k, m)))
-          gs = gs.slice(m); pages.push(cur); cur = (); y = 0mm
+          if run != none { segs = out.last().at(2); run = none; here = segs }
+          if x.kind == "step" { let gap = if y == 0 { -TOP / 1mm } else { 9 * s }; top-of-step = y; end = y + gap + band-high(x.step, y == 0mm or y == 0) / 1mm; here.push((kind: "step", y: y + gap, a: j)) }
+          else { let gap = if y == 0 { 0 } else { gaps.at(j) }; end = y + gap + x.h; here.push((kind: "w", y: y + gap, a: j)) }
+          if end > area and j > i { break }
+          segs = here
         }
+        y = end
+        out.push((j + 1, end, here, top-of-step))
+      }
+      out
+    }
+    let best = (none,) * (many + 1); best.at(0) = (0, none, none)
+    for i in range(many) {
+      if best.at(i) == none { continue }
+      let pages = from(i)
+      for (n, p) in pages.enumerate() {
+        let (j, y, segs, step) = p
+        if y < area * 0.4 and j < many and n + 1 < pages.len() { continue }
+        let free = calc.max(0, 1 - y / area)
+        let cost = best.at(i).at(0) + 25 + 100 * free * free
+        if j < many { cost += page-cut.at(j); if step != none and step > 0 and y - step < 70 { cost += 25 } }
+        if best.at(j) == none or cost < best.at(j).at(0) { best.at(j) = (cost, i, (y, segs)) }
       }
     }
+    let path = (); let j = many
+    while j > 0 { let (_, i, page) = best.at(j); path.push(page); j = i }
+    (best.last().at(0), path.rev())
   }
-  if cur.len() > 0 { pages.push(cur) }
-  for (i, p) in pages.enumerate() {
+  if many == 0 { return }
+  let (cost, path) = plan(1)
+  let (tight-cost, tight) = plan(0.8)
+  let s = 1
+  if tight-cost + 12 < cost { path = tight; s = 0.8 }
+  // 3. Put the parts on each page. A page with free space gets larger gaps, up to a limit.
+  let last = path.len() - 1
+  for (i, (y, segs)) in path.enumerate() {
+    let gaps(a, b) = range(a + 1, b).filter(k => atoms.at(k).gap > 0).len()
+    let units = segs.map(g => if g.kind == "run" { calc.max(gaps(g.a, g.k), gaps(g.k, g.b)) } else { 0 }).sum(default: 0) + 2.5 * (segs.len() - 1)
+    let more = if units == 0 { 0 } else { calc.min(1.6, 0.8 * calc.max(0, area - y) / units) }
+    let out = (); let down = 0
+    for (n, g) in segs.enumerate() {
+      if n > 0 { down += 2.5 * more }
+      let top = g.y + down
+      if g.kind == "step" { out.push((x: 0mm, y: top * 1mm, w: FULL, body: band(atoms.at(g.a).step, band-high(atoms.at(g.a).step, n == 0), top: n == 0))) }
+      else if g.kind == "w" { out.push((x: 0mm, y: top * 1mm, w: FULL, body: atoms.at(g.a).body)) }
+      else {
+        let grown = 0
+        for (x, a, b) in ((0mm, g.a, g.k), (COL + GUT, g.k, g.b)) {
+          let at = top
+          for k in range(a, b) {
+            let one = atoms.at(k)
+            if k > a { at += one.gap * s + if one.gap > 0 { more } else { 0 } }
+            out.push((x: x, y: at * 1mm, w: if g.b == g.a + 1 and one.alone { FULL } else { COL }, body: one.body))
+            at += one.h
+          }
+          grown = calc.max(grown, gaps(a, b) * more)
+        }
+        down += grown
+      }
+    }
     if i > 0 { pagebreak() }
     block(width: FULL, height: AREA - 0.2mm, spacing: 0pt, {
-      if not p.first().at("head", default: false) {
+      if segs.first().kind != "step" {
         // The head of a page that continues a step.
         context {
           place(top + left, dy: -TOP + 7mm, { big-type(10pt, fill: accent.get(), unit); h(2.4mm); text(size: 8.4pt, fill: quiet, running) })
         }
       }
-      for x in p { place(top + left, dx: x.x, dy: x.y, block(width: x.w, x.body)) }
+      for x in out { place(top + left, dx: x.x, dy: x.y, block(width: x.w, x.body)) }
+      let free = area - y - down - 12
+      if i == last and own != none and free > 40 { place(top + left, dy: (area - free) * 1mm, block(width: FULL, own-lines(own, free * 1mm))) }
     })
   }
 }
@@ -273,7 +339,8 @@
 // ---- A dialogue. Each line is a part, so the talk can go on in the second column.
 
 #let tint(i, c) = (soft, pale(c, 9%), rgb("#F8F6F1"), pale(c, 16%)).at(calc.rem(i, 4))
-#let face(p, i, c, size: 13mm, flip: false) = box(width: size, height: size, radius: 50%, clip: true, fill: if p.face != none { white } else { tint(i, c) }, stroke: 0.8pt + ink, if p.face != none { scale(x: if flip { -100% } else { 100% }, image(p.face, width: size, height: size, fit: "cover")) } else { align(center + horizon, big-type(size * 0.56, fill: if i == 0 { quiet } else { c }, p.initial)) })
+// A person without a drawing gets a quiet outline.
+#let face(p, i, c, size: 13mm, flip: false) = box(width: size, height: size, radius: 50%, clip: true, fill: if p.face != none { white } else { tint(i, c) }, stroke: 0.8pt + ink, scale(x: if flip { -100% } else { 100% }, image(if p.face != none { p.face } else { "icons/person.svg" }, width: size, height: size, fit: "cover")))
 #let glosses(xs) = { set text(size: 7.9pt); set par(leading: 0.45em); xs.map(x => box[#text(weight: 700, x.at(0)) #text(fill: quiet, x.at(1))]).join([#h(2.2mm) ]) }
 #let bubble(l, people, first) = context {
   let p = people.at(l.person); let i = l.person; let c = accent.get(); let left-side = i == first; let fill = tint(i, c)
@@ -292,8 +359,8 @@
 #let talk(title: [], qr: none, translation: [], lines: (), people: ()) = {
   let start = if lines.len() > 0 { lines.at(0).person } else { 0 }
   n(headline(qr, h3(title)), glue: true)
-  for (i, l) in lines.enumerate() { n(bubble(l, people, start), gap: 2.4mm, glue: i == 0) }
-  if translation != [] { n(block(width: 100%, stroke: (left: 2pt + sun), inset: (left: 3.4mm, y: 0.6mm), { set text(size: 8.3pt, fill: quiet); set par(leading: 0.5em); translation }), gap: 4mm) }
+  for (i, l) in lines.enumerate() { n(bubble(l, people, start), gap: 2.4mm, chain: "talk") }
+  if translation != [] { n(block(width: 100%, stroke: (left: 2pt + sun), inset: (left: 3.4mm, y: 0.6mm), { set text(size: 8.3pt, fill: quiet); set par(leading: 0.5em); translation }), gap: 4mm, chain: "talk", tail: true) }
 }
 
 // ---- Words
@@ -303,7 +370,7 @@
   { set par(leading: 0.35em); text(size: 11pt, weight: 700, x.word); if x.reading != [] { linebreak(); text(size: 8pt, fill: quiet, x.reading) } },
   { set par(leading: 0.42em, spacing: 0.5em); x.meaning; if x.example != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.example) } }, ..if x.icon != none { (align(horizon, image(x.icon, width: 8mm)),) }))
 // A list in a column has one part for each word, so it can go on in the next column.
-#let wordrows(title: [], qr: none, items: ()) = (narrow(wordhead(title, qr), glue: true), ..items.map(x => narrow(wordrow(x), gap: 0mm))).flatten()
+#let wordrows(title: [], qr: none, items: ()) = (narrow(wordhead(title, qr), glue: true), ..items.map(x => narrow(wordrow(x), gap: 0mm, chain: "words"))).flatten()
 // ---- Boxes
 
 #let panel(body) = block(width: 100%, breakable: false, spacing: 0pt, body)
@@ -367,7 +434,14 @@
     text(size: 13pt, weight: 700, x.word); h(1.4mm); text(size: 8pt, fill: quiet, x.name); linebreak(); text(size: 8.8pt, x.meaning)
   }))
 }
-#let say(columns: 3, qr: none, intro: [], items: ()) = { if intro != [] { block(below: 3mm, intro) }; headline(qr, context grid(columns: (1fr,) * columns, column-gutter: 3mm, row-gutter: 3mm, ..items.map(p => text(size: 11.6pt, weight: 600, p.join(text(fill: accent.get(), weight: 400)[#h(1.2mm)/#h(1.2mm)]))))) }
+// Words to say side by side. A word never breaks, and as many pairs stand in a row as have room.
+#let say(qr: none, intro: [], items: ()) = { if intro != [] { block(below: 3mm, intro) }; headline(qr, context layout(size => {
+  let whole(x) = if measure(text(size: 11.6pt, weight: 600, x)).width < size.width { box(x) } else { x }
+  let pairs = items.map(p => text(size: 11.6pt, weight: 600, p.map(whole).join(text(fill: accent.get(), weight: 400)[#h(1.2mm)/#h(1.2mm)])))
+  let widest = calc.max(0mm, ..pairs.map(p => measure(p).width))
+  let k = if widest * 3 + 8mm <= size.width { 3 } else if widest * 2 + 4mm <= size.width { 2 } else { 1 }
+  grid(columns: (1fr,) * k, column-gutter: 3mm, row-gutter: 3mm, ..pairs)
+})) }
 
 // ---- Exercises
 
@@ -376,15 +450,16 @@
 #let bankrow(..xs) = block(above: 3mm, below: 3mm, context { set text(size: 10pt, weight: 600); set par(leading: 1.15em); for x in xs.pos() { box(stroke: 0.7pt + pale(accent.get(), 55%), outset: (y: 1.4mm), inset: (x: 2.4mm), x); h(1.4mm, weak: false); sym.zws } })
 #let practice-head(n, heard, title, qr) = headline(qr, context { let c = accent.get(); grid(columns: (8.4mm, 1fr), align: horizon, block(width: 6.4mm, height: 6.4mm, fill: flat.get().at(0), align(center + horizon, big-type(12pt, fill: flat.get().at(1), str(n)))), { if heard { icon("speaker-high", c, size: 4.4mm); h(1.4mm) }; text(size: 11pt, weight: 700, title) }) })
 #let indent(body) = pad(left: 8.4mm, body)
-#let practice(n: 1, heard: false, title: [], qr: none, before: none, xs: (), bank: ()) = {
+#let practice(n: 1, heard: false, short: false, title: [], qr: none, before: none, xs: (), bank: ()) = {
   let head = practice-head(n, heard, title, qr)
   let lead = { if before != none { block(above: 0mm, below: 2.8mm, before) } }
   let bankr = if bank.len() > 0 { bankrow(..bank) } else { none }
-  let body = stack(spacing: 2.6mm, head, indent({ lead; bankr; if xs.len() > 0 { items(..xs) } }))
+  if short { xs = (context { let c = accent.get(); grid(columns: (5.4mm, 1fr) * 2, column-gutter: (0mm, 6mm, 0mm), row-gutter: 2.9mm, ..range(xs.len()).map(i => (text(weight: 700, fill: c, str(i + 1)), writeline)).flatten()) },) }
+  let body = stack(spacing: 2.6mm, head, indent({ lead; bankr; if short { xs.at(0) } else if xs.len() > 0 { items(..xs) } }))
   let k = calc.max(2, calc.ceil(xs.len() / 2))
   let parts = if xs.len() < 4 { none } else {
     let one = stack(spacing: 2.6mm, head, indent({ lead; bankr; numbered(1, xs.slice(0, k)) }))
-    (narrow(one, gap: 6.4mm) + narrow(indent(numbered(k + 1, xs.slice(k))), gap: 2.3mm))
+    (narrow(one, gap: 6.4mm, chain: "parts") + narrow(indent(numbered(k + 1, xs.slice(k))), gap: 2.3mm, chain: "parts"))
   }
   ((kind: "n", body: body, glue: false, gap: 6.4mm, parts: parts, alone: true),)
 }
@@ -394,15 +469,25 @@
 
 #let story(title: [], translation: [], qr: none, paras: ()) = {
   n(glue: true, headline(qr, context { set par(leading: 0.3em); big-type(18pt, fill: accent.get(), title); linebreak(); v(0.6mm); text(size: 9pt, fill: quiet, translation) }))
-  for (i, p) in paras.enumerate() { n(gap: if i == 0 { 3.4mm } else { 3.2mm }, stack(spacing: 1.7mm, text(size: 11.3pt, { set par(leading: 0.56em); p.target }), ..if p.notes.len() > 0 { (glosses(p.notes),) })) }
+  for (i, p) in paras.enumerate() { n(gap: if i == 0 { 3.4mm } else { 3.2mm }, chain: "story", stack(spacing: 1.7mm, text(size: 11.3pt, { set par(leading: 0.56em); p.target }), ..if p.notes.len() > 0 { (glosses(p.notes),) })) }
+}
+// A song or a poem. Each line has its translation beside it, and there is air between the lines and between the verses.
+#let song(title: [], translation: [], qr: none, by: [], verses: ()) = {
+  block(spacing: 0pt, headline(qr, context { set par(leading: 0.3em); big-type(18pt, fill: accent.get(), title); linebreak(); v(0.6mm); text(size: 9pt, fill: quiet, translation) }))
+  set par(leading: 0.42em)
+  grid(columns: 2, column-gutter: 7mm, inset: (x, y) => (top: if y == 0 { 4.6mm } else { 3mm }), align: bottom,
+    ..verses.enumerate().map(((i, v)) => (if i > 0 { (grid.cell(colspan: 2, inset: 0mm, box(height: 2.4mm)),) } else { () }) + v.map(l => (text(size: 11.3pt, weight: 600, l.at(0)), text(size: 9pt, fill: quiet, l.at(1))))).flatten())
+  if by != [] { block(above: 4.6mm, below: 0mm, text(size: 7.9pt, fill: quiet, by)) }
 }
 #let can(head: [], about: [], times: (), items: ()) = context {
   let c = skills.task.at(0); let k = times.len()
-  block(below: 3mm, big-type(13pt, fill: c, head)); block(above: 0mm, below: 2mm, about)
-  grid(columns: (1fr,) + (13mm,) * k, align: (x, y) => if x == 0 { left + horizon } else { center + horizon }, inset: (y: 1.7mm), stroke: (x, y) => (bottom: 0.5pt + line-grey),
+  block(spacing: 0pt, big-type(13pt, fill: c, head)); block(above: 2.4mm, below: 1mm, text(size: 8.8pt, fill: quiet, about))
+  grid(columns: (1fr,) + (13mm,) * k, align: (x, y) => if x == 0 { left + horizon } else { center + horizon }, inset: (y: 1.5mm), stroke: (x, y) => (bottom: 0.5pt + line-grey),
     [], ..times.map(x => text(size: 7.6pt, fill: quiet, x)),
     ..items.map(x => (x, ..range(k).map(i => box(width: 3.8mm, height: 3.8mm, stroke: 1pt + c)))).flatten())
 }
+// The end of a unit in one band: the task and the next unit at the left, and the check at the right.
+#let ending(task: [], can: [], next: []) = grid(columns: (1fr, 1fr), column-gutter: GUT, { task; v(5.6mm, weak: false); next }, can)
 #let plaintable(rows: ()) = context { set text(size: 9.2pt); set par(leading: 0.42em); let c = accent.get(); table(columns: rows.at(0).len(), stroke: (x, y) => (bottom: if y == 0 { 1.4pt + c } else { 0.5pt + line-grey }), inset: (left: 0mm, right: 4mm, y: 1.8mm), ..rows.enumerate().map(((i, r)) => r.map(x => if i == 0 { text(weight: 700, fill: c, x) } else { x })).flatten()) }
 
 // Japanese pitch: a line over the parts of the word that are high, and a step where the voice falls.
@@ -420,9 +505,16 @@
   })))
 }
 
+// A small kana stands low and on the left in its square. The two broken lines show the middle, so the eye sees that it is small.
+#let small-sign(x) = box(width: 19mm, height: 19mm, stroke: 0.6pt + line-grey, {
+  let thin = (paint: line-grey, thickness: 0.5pt, dash: "dashed")
+  place(top + left, dx: 9.5mm, line(length: 19mm, angle: 90deg, stroke: thin)); place(top + left, dy: 9.5mm, line(length: 19mm, stroke: thin))
+  place(bottom + left, dx: 3mm, dy: -3mm, text(size: 32pt, top-edge: "bounds", bottom-edge: "bounds", x))
+})
+
 // Characters. The sign is large, and beside it the sound, the meaning, a help for the memory and words with it.
-#let signs(items) = items.map(x => n(gap: 3.4mm, context { let c = accent.get(); grid(columns: (19mm, 1fr), column-gutter: 3.4mm,
-  box(width: 19mm, height: 19mm, stroke: 0.6pt + line-grey, align(center + horizon, text(size: 38pt, top-edge: "bounds", bottom-edge: "bounds", x.sign))),
+#let signs(items) = items.map(x => n(gap: 3.4mm, chain: "signs", context { let c = accent.get(); grid(columns: (19mm, 1fr), column-gutter: 3.4mm,
+  if x.small { small-sign(x.sign) } else { box(width: 19mm, height: 19mm, stroke: 0.6pt + line-grey, align(center + horizon, text(size: 38pt, top-edge: "bounds", bottom-edge: "bounds", x.sign))) },
   { set par(leading: 0.42em, spacing: 0.55em); text(size: 11pt, weight: 700, x.reading); h(1.6mm); x.meaning; if x.about != [] { parbreak(); text(size: 8.8pt, fill: quiet, x.about) }; if x.more != [] { parbreak(); text(size: 9.6pt, weight: 600, x.more) } }) }))
 #let sources(head: [], body) = { label(head); v(1.6mm, weak: false); set text(size: 7.9pt, fill: quiet); set par(leading: 0.45em, spacing: 0.6em); body }
 
@@ -433,7 +525,12 @@
 #let real(kind: "sign", title: [], rows: ()) = align(center, {
   set par(leading: 0.42em, spacing: 0.6em)
   let line-of(r, size, ..more) = grid(columns: (1fr, auto), column-gutter: 3mm, text(size: size, weight: 600, r.at(0)), text(size: size, weight: 600, ..more, r.at(1, default: [])))
-  if kind == "sign" { for r in rows { block(above: 0mm, below: 2mm, fill: rgb("#0B5CAD"), inset: 1mm, block(stroke: 1pt + white, inset: (x: 7mm, y: 4mm), { set text(fill: white); text(size: 16pt, weight: 700, r.at(0)); if r.at(1, default: []) != [] { linebreak(); text(size: 10pt, r.at(1)) } })) } }
+  if kind == "sign" { block(fill: rgb("#0B5CAD"), inset: 1.2mm, block(stroke: 1pt + white, inset: (x: 7mm, top: 4.6mm, bottom: 5mm), {
+    set text(fill: white)
+    if title != [] { block(above: 0mm, below: 4mm, text(size: 8.8pt, title)) }
+    if rows.any(r => r.at(1, default: []) != []) { grid(columns: 2, column-gutter: 8mm, row-gutter: 3mm, align: (left + bottom, right + bottom), ..rows.map(r => if r.at(1) != [] { (text(size: 13pt, weight: 700, r.at(0)), text(size: 11pt, r.at(1))) } else { (grid.cell(colspan: 2, text(size: 13pt, weight: 700, r.at(0))),) }).flatten()) }
+    else { for (i, r) in rows.enumerate() { block(above: 0mm, below: if i + 1 < rows.len() { 3mm } else { 0mm }, text(size: if i == 0 { 16pt } else { 13pt }, weight: 700, r.at(0))) } }
+  })) }
   else if kind == "menu" { block(width: 78mm, fill: rgb("#26352F"), inset: 1.6mm, block(width: 100%, stroke: 0.8pt + rgb("#C9B27A"), inset: 5mm, align(left, { set text(fill: rgb("#fff6e3")); block(below: 4mm, big-type(17pt, fill: sun, title)); for r in rows { block(above: 0mm, below: 2.6mm, line-of(r, 11.4pt, fill: sun)) } }))) }
   else if kind == "chat" { context block(width: 74mm, radius: 4mm, fill: rgb("#20242A"), inset: (x: 1.8mm, y: 4mm), block(width: 100%, fill: soft, align(left, { block(width: 100%, spacing: 0pt, fill: white, inset: (x: 3.4mm, y: 2.6mm), text(size: 9.6pt, weight: 700, title)); block(width: 100%, inset: 3.4mm, { for r in rows { let mine = r.at(1, default: []) != []; align(if mine { right } else { left }, block(above: 0mm, below: 1.8mm, radius: 1.6mm, fill: if mine { accent.get() } else { white }, inset: (x: 3mm, y: 2.1mm), text(size: 10.4pt, weight: 500, fill: if mine { white } else { ink }, align(left, r.at(0))))) } }) }))) }
   else if kind == "ticket" { block(width: 80mm, fill: soft, align(left, { block(width: 100%, spacing: 0pt, fill: ink, inset: (x: 5mm, y: 3mm), text(size: 11.4pt, weight: 700, fill: white, title)); block(width: 100%, inset: (x: 5mm, y: 4.4mm), { for r in rows { block(above: 0mm, below: 2.2mm, line-of(r, 11pt)) } }) })) }
@@ -463,12 +560,12 @@
     place(left + horizon, box(width: 12mm, height: 12mm, fill: c, align(center + horizon, big-type(17pt, fill: on, str(x.unit)))))
   block(width: 100%, height: high, inset: (left: 18mm, right: 2mm), align(horizon, text-of))
 }) }) }
-#let cast(items: ()) = grid(columns: (1fr,) * 2, column-gutter: GUT, row-gutter: 6mm, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (24mm, 1fr), column-gutter: 4mm, box(width: 24mm, height: 24mm, clip: true, fill: if p.face != none { white } else { pale(c, 20%) }, stroke: 1pt + ink, radius: 50%, if p.face != none { image(p.face, width: 24mm, height: 24mm, fit: "cover") } else { align(center + horizon, big-type(30pt, fill: c, p.initial)) }), { set par(leading: 0.45em); big-type(15pt, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: 9.4pt, p.about) })) }))
+#let cast(items: ()) = grid(columns: (1fr,) * 2, column-gutter: GUT, row-gutter: 6mm, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (24mm, 1fr), column-gutter: 4mm, box(width: 24mm, height: 24mm, clip: true, fill: if p.face != none { white } else { pale(c, 20%) }, stroke: 1pt + ink, radius: 50%, image(if p.face != none { p.face } else { "icons/person.svg" }, width: 24mm, height: 24mm, fit: "cover")), { set par(leading: 0.45em); big-type(15pt, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: 9.4pt, p.about) })) }))
 #let part(body) = { show heading: it => context big-type(26pt, fill: accent.get(), it.body); block(below: 6mm, heading(level: 1, body)) }
 #let answers(title: [], items: ()) = block(breakable: false, above: 3.6mm, below: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
 #let wordlist(items: ()) = {
   set text(size: 8.6pt); set par(leading: 0.42em)
   let k = calc.max(1, calc.ceil(items.len() / 4))
-  let entry(x) = block(above: 0mm, below: 1.9mm, breakable: false, { text(weight: 700, size: 9.4pt, x.at(0)); if x.at(1) != [] { h(1mm); text(fill: quiet, x.at(1)) }; h(1.4mm); x.at(2); h(1.4mm); context text(size: 7.4pt, weight: 700, fill: accent.get(), x.at(3)) })
+  let entry(x) = block(above: 0mm, below: 1.9mm, breakable: false, { text(weight: 700, size: 9.4pt, x.at(0)); if x.at(1) != [] { h(1mm); text(fill: quiet, x.at(1)) }; for (i, (m, u)) in x.at(2).enumerate() { if i > 0 [;]; h(1.4mm); m; h(1.4mm); context text(size: 7.4pt, weight: 700, fill: accent.get(), u) } })
   if items.len() < 200 { grid(columns: (1fr,) * 4, column-gutter: 5mm, ..items.chunks(k).map(c => c.map(entry).join())) } else { columns(4, gutter: 5mm, items.map(entry).join()) }
 }
