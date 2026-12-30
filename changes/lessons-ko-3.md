@@ -1,0 +1,1 @@
+- Fixed: Units 1 and 2 of the Korean course for Vietnamese speakers name a source that has the text: the book of 1446 for the ten days, and 우리말샘 for *이모* in a restaurant.
