@@ -43,11 +43,11 @@ The cinema has one hall with 120 seats, a bar with four tables, a cabin above th
 
 | Day | What | Units |
 | --- | --- | --- |
-| Tuesday 1 | first evening of Wen | 1 to 3 |
-| Wednesday 2 | the bar, and a man with a measure | 4 |
-| Thursday 3 | the form, and the telephone | 5, 6 |
-| Friday 4 | the cat, and the box of lost things | 7, 8 |
-| Saturday 5 | the day on the ticket | 9 |
+| Tuesday 1 | first evening of Wen | 1, 2 |
+| Wednesday 2 | a tourist in seat 7 | 3 |
+| Thursday 3 | the bar, and a man with a measure | 4 |
+| Friday 4 | the form, the telephone, and the cat | 5 to 7 |
+| Saturday 5 | the box of lost things, and the day on the ticket | 8, 9 |
 | Tuesday 8 to Friday 11 | free day, films, the day of Vito | 10, 11 |
 | Saturday 12, Sunday 13 | the mother writes, the mother comes | 12, 13 |
 | Monday 14 | closed. The way to the barber | 14 |
@@ -113,7 +113,7 @@ It is not lost. Rocco wanted to look at it first, alone, to be sure that he is r
 - *Tempo*: weather (unit 18), time (unit 9), and half of a film (unit 3, and 19).
 - *Giallo*: yellow (unit 8) and a crime film (unit 16).
 - *Pizza*: food (unit 14) and a reel (unit 17).
-- *Posto unico*: all seats at one price. Wen reads: the only seat (unit 3).
+- *Posto unico*: one kind of ticket, usually without a seat number. Ute reads: the only seat (unit 3).
 - *Bene*: well, and Wen (unit 1, 13, 20).
 - *Fine*: the end. In unit 20 it stays in the box.
 
@@ -142,13 +142,23 @@ It is not lost. Rocco wanted to look at it first, alone, to be sure that he is r
 - Units 6, 12 and 20 review. They have no large new pattern.
 - A unit starts where the unit before stops. Do not tell a surprise before its unit.
 
+## Lines that stay the same
+
+These Italian lines carry the story or a joke. Every version keeps them word for word, and explains them in its own language. The list grows with the units.
+
+| Unit | Lines |
+| --- | --- |
+| 1 | *Piacere, Bene!* *No, non Bene. Wen!* *Bene, bene!* The badge: *BENE*. *Ho già un biglietto.* *Cinque dicembre... 1987?!* *È Vito.* |
+| 2 | *Forse è un fantasma italiano.* *È una lunga storia.* *Chi è? Sono io. Io chi?* *Vito è qui.* *È un segreto... Come? Io? Io non sono qui. Ciao!* *Grazie. Non capisco. R.* |
+| 3 | *Ma... la sala è vuota!* *È occupato. Da chi? Dal mio cappello.* *Il Suo cappello ha un posto?!* *Buonasera, cappello!* *Ora il posto sette è libero, e anche il posto otto.* *Non c'è.* |
+
 ## The units
 
 ### 1. Un biglietto, per favore
 
 - Goal: greet a person, say your name, ask for a name, say who you are not.
 - Happens: Wen's first evening. The popcorn machine is louder than her name, so Nico hears *Bene*. He writes a badge for her: *BENE*. Then an old man comes and buys no ticket. He has one.
-- Pattern: *Sono Wen. Mi chiamo Wen. Non sono Nico.* Second small thing: *E tu?* with *tu*, *E Lei?* with *Lei*.
+- Pattern: *Sono Wen. Mi chiamo Wen. Non sono Nico.* Second small thing: *E tu?* with *tu*, and one line on *E Lei?* for a stranger.
 - Words: *ciao, buonasera, piacere, grazie, prego, sì, no; sono, non, mi chiamo, come ti chiami?, e tu?, un biglietto, per favore*.
 - Sound: *ci* and *chi*: *ciao*, *chiamo*. Real: the poster at the door. Culture: *ciao* was once "I am your slave".
 - Tonight: *Ladri di biciclette*.
@@ -168,7 +178,7 @@ It is not lost. Rocco wanted to look at it first, alone, to be sure that he is r
 ### 3. Il posto è mio
 
 - Goal: say what a thing is and whose it is, and excuse yourself.
-- Happens: Ute, a tourist, sits in seat 7. Her ticket says *posto unico*, and so she sits on "the only seat". Wen must decide. 120 seats are free. Vito wants one, and one for his hat.
+- Happens: the next evening. Ute, a tourist, sits in seat 7. Her ticket says *posto unico*, and so she sits on "the only seat". Wen must decide. The hall is empty, 120 seats. Vito wants one, and one for his hat.
 - Pattern: *il mio posto, la mia borsa. Il posto è mio.* Second small thing: *Scusi, Lei è...?*
 - Words: *il posto, la sala, il cappello, la borsa, il telefono; mio / mia, tuo / tua, Suo / Sua, scusi, dov'è?, ecco, qui, libero, occupato*.
 - Sound: a double letter is long: *cappello, tutto, nonno*. Real: the old ticket. Culture: what *posto unico* means.
@@ -360,7 +370,7 @@ It is not lost. Rocco wanted to look at it first, alone, to be sure that he is r
 - A reader who speaks Chinese must look at Wen and her mother: the name, the family name last, and the way in which they speak on the telephone.
 - We found no town *Acquasecca* and no *Cinema Futuro* in Puglia, and no film *Il gatto non beve il caffè*. We made one search for each. Look again before printing.
 - The price of 5.000 lire in 1987 is an estimate. We read that two cinemas in Rome asked 6.000 and 8.000 lire in November 1988. The average for 1987 was not found.
-- *Posto unico* stands on old tickets from Trieste, Modena and Bologna that people sell on the internet. That it means one price for all seats, we read only in a forum.
+- *Posto unico* stands on old tickets from Trieste, Modena and Bologna that people sell on the internet. What it means, we read in an article about concerts of today and in a forum, so the book says "usually no seat number".
 - The culture boxes of units 4 to 20 are ideas. Each one needs its source before it is written.
 
 ## Sources for the place
