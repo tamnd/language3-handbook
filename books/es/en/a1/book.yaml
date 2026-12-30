@@ -22,3 +22,4 @@ people:
   marisol: {name: Marisol, age: 45, voice: f3, about: "Abril's mother. In her kitchen nobody may be hungry, and nobody may go home early."}
   memo: {name: Memo, age: 42, voice: m2, about: "He drives the truck that buys old things. Its loudspeaker talks all day, so he says little."}
   grande: {name: Señor Grande, age: 55, voice: m2, about: "His name means big. He is not big. His voice is."}
+  nacho: {name: Nacho, age: 52, voice: m1, about: "He knows the whole quarter by ear. From your steps he can tell who you are, and if you are happy today."}
