@@ -15,7 +15,13 @@ Open an issue and choose a form. Give the place, the error and the correct text,
 5. For a change of a book, run `scripts/build.sh` and look at the files in `dist/`. This needs [uv](https://docs.astral.sh/uv/). The script `scripts/epubcheck.sh` needs Java.
 6. Open a pull request. Put the number of the issue in the first line. List the changes, and list the checks that you ran.
 
-By opening a pull request you confirm that the work is your own, and that it can go out under the licence of this repository. For the Sindarin chapters, it is the licence in `languages/sjn/LICENSE`.
+By opening a pull request you confirm that the work is your own, and you give it under the licence of its part:
+
+- The books in `general/` and all other chapters in `languages/`: CC BY-NC-SA 4.0 ([LICENSE](LICENSE)).
+- The chapters in `languages/sjn/`: CC BY-SA 4.0, with the limits in [languages/sjn/LICENSE](languages/sjn/LICENSE).
+- The programs: the MIT licence ([LICENSE-CODE](LICENSE-CODE)).
+
+The units in the course books are not in this repository. They come from [language3-courses](https://github.com/tamnd/language3-courses) and are under CC BY-SA 4.0. Correct them there.
 
 ## Rules for text
 

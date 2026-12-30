@@ -1,0 +1,3 @@
+- Changed: The course in each course book is under CC BY-SA 4.0, and the first page of the book says so. The books in `general/` and the chapters in `languages/` keep CC BY-NC-SA 4.0. The Sindarin chapters keep CC BY-SA 4.0 with their limits.
+- Changed: The books use the commit of language3-courses that has this licence.
+- Removed: The label `no_licence`. Each course has a licence now.
