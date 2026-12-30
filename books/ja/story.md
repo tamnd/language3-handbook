@@ -74,10 +74,10 @@ Each small thing is a person, and the key is the name. Never explain it before u
 | 4 | the full rows with two dots and with the circle, small *ゃ ゅ ょ* |
 | 5 | *エ マ イ キ リ ス ン ト*, and the long line *ー* |
 | 6 | *タ オ ル シ ヤ フ ロ ヒ ツ*, small *ャ ッ* |
-| 7 | *カ ク ケ コ ハ ミ ム レ ナ ラ* |
-| 8 | *テ ア ウ サ ニ チ ノ ホ ワ メ* |
-| 9 | *セ ソ ヌ ネ ヘ モ ユ ヨ ヲ*, small *ィ ェ* as in *パーティー* |
-| 10 | *{上|うえ} {下|した} {中|なか} {右|みぎ} {左|ひだり} {山|やま} {木|き} {森|もり}* |
+| 7 | *カ コ ラ ミ ク ハ ナ レ* |
+| 8 | *テ ア ウ サ ニ チ ホ メ ワ* |
+| 9 | *ケ ム セ ソ ノ ヌ ネ ヘ モ ユ ヨ ヲ*, small *ィ ェ* as in *パーティー* |
+| 10 | *{山|やま} {上|うえ} {下|した} {中|なか} {木|き}*. The reader finds *{森|もり}*. *{右|みぎ}* and *{左|ひだり}* can come in unit 11 to read only. |
 | 11 | *{出|で} {入|い} {口|くち} {駅|えき} {行|い} {来|き} {電|でん} {車|くるま}* |
 | 12 | *{一|いち}* to *{十|じゅう}*, *{時|じ} {半|はん}*. They are known by sight from unit 7. |
 | 13 | *{日|ひ} {月|つき} {火|ひ} {水|みず} {金|かね} {土|つち} {曜|よう} {今|いま}* |
@@ -91,7 +91,7 @@ Each small thing is a person, and the key is the name. Never explain it before u
 
 ## The units
 
-"Comes back" names old words that must be in the scene or the story again. "Sound" goes into the step *speak*. Units 6 and 20 review and have no new rule. A `puzzle` stands in the units with an even number.
+"Comes back" names old words that must be in the scene or the story again. "Sound" goes into the step *speak*. Units 6 and 20 review and have no new rule. Unit 10 has a small test of the units 1 to 10. A `puzzle` stands in the units with an even number.
 
 ### 1. すみません！ (written)
 
@@ -150,45 +150,45 @@ Each small thing is a person, and the key is the name. Never explain it before u
 - Comes back: all greetings, *{一|ひと}つ, {二|ふた}つ, ありません, {誰|だれ}の, もう{一度|いちど}*.
 - Surprise: Mr Mori saw the mountain for two seconds. He says *おやすみなさい*, two words more than on other days, and leaves without his umbrella with the cats. It rains. Do not explain why. The reader understands it in unit 11.
 
-### 7. いくらはいくらですか
+### 7. いくらはいくらですか (written)
 
 - Goal: ask a price and buy.
-- Happens: Mrs Tanaka sends Emma shopping with a list. At the fish shop Emma asks *いくらですか* and gets *いくら*, salmon roe. Then the right question: *いくらは いくらですか。*
-- Pattern: *いくらですか.* Counting: *...つ* for things, *...{枚|まい}* for flat things, *...{本|ほん}* for long things.
-- Words: *いくら, {八|はち}, {九|きゅう}, {十|じゅう}, {百|ひゃく}, {千|せん}, {円|えん}, {枚|まい}, {本|ほん}, {高|たか}い, {安|やす}い, {買|か}います*. (Prices only to 9,999. Give *{三百|さんびゃく}, {六百|ろっぴゃく}, {八百|はっぴゃく}, {三千|さんぜん}* as a list. *{一|いち}* to *{五|ご}* are learned in unit 5, where one counts beats, *{六|ろく}* and *{七|なな}* in unit 6, as numbers of lockers.)
-- Sound: *tsu* and *su*: *つき, すき*. Real: ticket (a till receipt). Culture: coins, and the small tray at the till.
-- Comes back: *タオル, {一|ひと}つ, ください, {青|あお}い* (gloss)*, {筆|ふで}, もう{一度|いちど}*.
-- Surprise: The last line of the list is *{青|あお}い{絵|え}の{具|ぐ} {二本|にほん}* (two tubes of blue paint). The man in the shop: *いつもの{青|あお}ですね。* The usual blue. On the wall is a turtle with something white on its head.
+- Happens: Mrs Tanaka sends Emma shopping with a list. At the fish shop Emma asks *いくらですか* and gets *いくら*, salmon roe. Then the right question: *いくらは、いくらですか。* Mrs Tsuruta gives her a lower price because of the crane, and Emma does not say no this time. In the evening she sells drinks to Mr Kameda, who has water in his ears and hears 290 as 920.
+- Pattern: *いくらですか. {二百|にひゃく}{五十|ごじゅう}{円|えん}です.* Counting: *...{本|ほん}* for long things. (*...{枚|まい}* is not taught.)
+- Words: *いくら, {円|えん}, {高|たか}い, {安|やす}い, {買|か}います, {全部|ぜんぶ}で, {本|ほん}, {八|はち}, {九|きゅう}, {十|じゅう}, {百|ひゃく}, {千|せん}, {魚|さかな}*. (Prices only to 9,999. *{三百|さんびゃく}, {六百|ろっぴゃく}, {八百|はっぴゃく}, {三千|さんぜん}* as a list.)
+- Sound: *tsu* and *su*: *つき, すき*. Real: ticket (a till receipt). Culture: coins, and where the word *いくら* comes from.
+- Comes back: *{誰|だれ}の, かさ, タオル, {小|ちい}さい, じゃありません, もう{一度|いちど}お{願|ねが}いします*.
+- Surprise: The last line of the list is *あおい えのぐ にほん*. Emma reads "Japan" and asks for Japanese paint; it is *{二本|にほん}*, two tubes. The man in the shop: *いつもの{青|あお}ですね。* The usual blue. On the wall is a turtle with something white on it.
 
-### 8. {一時|いちじ}と{七時|しちじ}
+### 8. {一時|いちじ}と{七時|しちじ} (written)
 
 - Goal: tell the time and the day.
-- Happens: On the shortest day of the year yellow *ゆず* swim in the bath. Mrs Tanaka says *しちじ*, Emma hears *いちじ* and stands before a closed door at one. This happens to Japanese people too, so many say *ななじ*.
-- Pattern: *{今|いま}、{何時|なんじ}ですか. ...{時|じ}に. ...{曜日|ようび}に.*
-- Words: *{時|じ}, {半|はん}, {何時|なんじ}, {今|いま}, {今日|きょう}, {明日|あした}, {月曜日|げつようび}, {火曜日|かようび}, {水曜日|すいようび}, {木曜日|もくようび}, {金曜日|きんようび}, {日曜日|にちようび}, {朝|あさ}, {夜|よる}, ゆず*.
-- Sound: *しち, いち, はち*: listen to the first beat. Real: sign (opening hours with *{定休日|ていきゅうび}*). Culture: the yuzu bath at *{冬至|とうじ}*.
-- Comes back: the numbers, *{土曜日|どようび}, {手伝|てつだ}います, すみません, {大丈夫|だいじょうぶ}*.
-- Surprise: Emma draws late. *{夜|よる}の{一時|いちじ}です。* In the closed bathhouse there is light.
+- Happens: On the shortest day of the year yellow *ゆず* swim in the bath. Mrs Tanaka says *しちじ*. Emma does all that she learned: she asks again and repeats what she hears, *いちじですね*. *はい、しちじです。* At one she stands before a closed door. Later Haru tells her that Monday is the great cleaning: only the guests have a day off.
+- Pattern: *{今|いま}、{何時|なんじ}ですか. ...から...までです. ...{時|じ}に, ...{曜日|ようび}に* (but not after *{今日|きょう}* and *{明日|あした}*).
+- Words: *{今|いま}, {何時|なんじ}, {時|じ}, {半|はん}, から, まで, ゆず, {朝|あさ}, {夜|よる}, {今日|きょう}, {明日|あした}, {日曜日|にちようび}, {月曜日|げつようび}, {金曜日|きんようび}*. (*{火曜日|かようび}, {水曜日|すいようび}, {木曜日|もくようび}* are found on the signs of four shops. *お{休|やす}み* and *{大掃除|おおそうじ}* only with a gloss.)
+- Sound: *しち, いち, はち*: listen to the first beat. Real: sign (four shops, opening hours and the day off). Culture: the puns of the yuzu bath, *{冬至|とうじ}* and *{湯治|とうじ}*, and *ななじ*.
+- Comes back: the numbers and prices, *{土曜日|どようび}, {手伝|てつだ}います, {大丈夫|だいじょうぶ}, もう{一度|いちど}お{願|ねが}いします, お{疲|つか}れさまでした, {美容院|びよういん}* and *{病院|びょういん}*.
+- Surprise: Emma draws late. *{夜|よる}の{一時|いちじ}です。* In the closed bathhouse there is light. When she comes, it goes out. Before the door lies one yuzu, still warm.
 
-### 9. {十一時|じゅういちじ}に{寝|ね}ます
+### 9. {十一時|じゅういちじ}に{寝|ね}ます (written)
 
 - Goal: talk about your day.
-- Happens: The last days of December, the great cleaning. Emma wants to know who was in the bath at one at night, so she asks each person about the day. Everybody has an answer.
-- Pattern: *...ます, ...ません. ... を. ... で* (place where one does it).
-- Words: *{起|お}きます, {寝|ね}ます, {食|た}べます, {飲|の}みます, {働|はたら}きます, {勉強|べんきょう}します, {掃除|そうじ}します, {描|か}きます, {朝|あさ}ご{飯|はん}, {晩|ばん}ご{飯|はん}, {毎日|まいにち}, うち, {英語|えいご}, それから*.
-- Sound: the lost *i* and *u*: *{掃除|そうじ}します, {描|か}きます, {好|す}き*. Real: note (page of a diary). Culture: *{大掃除|おおそうじ}* and the last bath of the year.
-- Comes back: the hours, *{夜|よる}, {今日|きょう}, {隣|となり}, {絵|え}, {仕事|しごと}*.
-- Surprise: Mrs Tanaka says *{十一時|じゅういちじ}に{寝|ね}ます。* On her sleeve is wet paint, blue. And Haru learns English every night until two. Why?
+- Happens: The last Monday of December, the great cleaning. Emma wants to know who was in the bath at one at night, so she asks each person about the day and writes it down. Two answers cannot be true: Mrs Tanaka goes to bed at eleven, but the bath closes at eleven, and Haru greets a guest on the day off. Mr Mori's day has three verbs. Mr Kameda sleeps in the bath.
+- Pattern: *...に ...で ...を ...ます, ...ません.*
+- Words: *{起|お}きます, {食|た}べます, {飲|の}みます, {晩|ばん}ご{飯|はん}, {寝|ね}ます, {毎日|まいにち}, それから, {働|はたら}きます, {掃除|そうじ}します, {描|か}きます, {勉強|べんきょう}します, {英語|えいご}, うち, どこ*. (*{見|み}ます* and *{何|なに}をしますか* only with a gloss.)
+- Sound: the *u* that is only a breath: *すき, つき, くつ, です*. Real: note (Emma's list of suspects). Culture: *{大掃除|おおそうじ}* in old Edo.
+- Comes back: the hours and *から, まで, {夜|よる}, {今日|きょう}, {明日|あした}, {日曜日|にちようび}, {高|たか}い, {安|やす}い, {買|か}います, {誰|だれ}の*.
+- Surprise: Mrs Tanaka says *{絵|え}？{描|か}きませんよ。* On her sleeve is wet paint, blue. *あら……{空|そら}ですね。* But the sky is grey today. And Haru learns English every night until two. Why?
 
-### 10. {山|やま}の{下|した}に
+### 10. {山|やま}の{下|した}に (review, written)
 
-- Goal: say where something is.
-- Happens: Mr Mori asks Emma a whole question: *{山|やま}の{上|うえ}に、{何|なに}がありますか。* He asks for more and more, and exactly. She draws the wall for him, and the reader draws with her.
-- Pattern: *... の{上|うえ}に ... が あります / います.* *います* for people and animals.
-- Words: *います, {上|うえ}, {下|した}, {中|なか}, {前|まえ}, {後|うし}ろ, どこ, {山|やま}, {木|き}, {花|はな}, {空|そら}, {壁|かべ}, {亀|かめ}, {鶴|つる}*.
-- Sound: pitch: *{上|うえ}, {下|した}, {中|なか}, {前|まえ}* before *に*. Real: a map of the wall as a sign or a note with words to place. Culture: the painters of bathhouse walls.
-- Comes back: *{猫|ねこ}, {小|ちい}さい, {大|おお}きい, {右|みぎ}, {左|ひだり}, あります*.
-- Surprise: *{木|き}が{三本|さんぼん}ありますか、{左|ひだり}の{下|した}に。* Emma did not see them before. They are there. How does he know? He never was on the women's side. In the step *write* the reader learns *{木|き}* and *{森|もり}* and can solve it.
+- Goal: say where something is. The end of the first half: a long story and a small test, where item 1 is from unit 1, item 2 from unit 2 and so on.
+- Happens: Emma draws the wall from memory. Mr Mori asks a whole question: *{山|やま}の{上|うえ}に、{何|なに}がありますか。* Then he asks about three trees below on the left. Emma does not know them, and she says *わかりません*, not *はい*. Mrs Tsuruta comes in: *カメラが、いません！* It is not a camera, because she says *いません*: Camera is the turtle of her children (*{亀|かめ}*). Emma finds him: *{亀田|かめだ}さん！かばんの{中|なか}に、{亀|かめ}がいます！ はい、{亀田|かめだ}です。*
+- Pattern: *...の{上|うえ}に ... が あります / います.* *います* for people and animals.
+- Words: *います, {上|うえ}, {下|した}, {中|なか}, {前|まえ}, {後|うし}ろ, {山|やま}, {木|き}, {花|はな}, {空|そら}, {壁|かべ}, {部屋|へや}*. (*{亀|かめ}, {鶴|つる}* and *{左下|ひだりした}* only with a gloss. *どこ* is learned in unit 9.)
+- Sound: none new. Real: note (the children look for their turtle). Culture: the painters of bathhouse walls, and why Mount Fuji is mostly on the men's side.
+- Comes back: one thing from each unit in the test.
+- Surprise: The three trees are there, behind the stools. *でも、{森|もり}さん。あの{壁|かべ}は、{女湯|おんなゆ}です。* He drinks his milk, slowly. In the evening three trees stand in Emma's drawing, and she did not draw them. In the step *write* the reader puts three trees into one square and can solve it. The book does not say the name.
 
 ### 11. {浅草|あさくさ}と{赤坂|あかさか}
 
