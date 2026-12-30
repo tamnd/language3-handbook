@@ -62,7 +62,7 @@ The answer: Imo is ㅁㅅ (*말순*), she takes the labels, and room 4 is her sc
 ## The language
 
 - The standard language of Seoul of today, with the spelling and the spaces of the rules. *예요* after a vowel, *이에요* after a consonant, and *아니에요*.
-- From unit 4 each sentence has *이* or *가* before *있어요* and *없어요*. Unit 4 says in one line that speech often drops it. Units 1 to 3 have the short form of speech, *물 있어요?*
+- From unit 4 each sentence has *이* or *가* (or *도, 은, 는*) before *있어요* and *없어요*. Unit 4 says in one line that speech often drops it. Units 1 to 3 and the recall of unit 4 have the short form of speech, *물 있어요?*, and *밥 더 있어요?* in unit 5 keeps it.
 - A form that follows the ear needs a source: *마눤* for *만 원* has the sound of *만원* (滿員) in the dictionary, and *마이* for *많이* stands in 우리말샘 as a word of 강원, 경상 and 충청.
 - The romanisation is the official one of South Korea. It stands in the word lists and sign tables of units 1 to 3 and nowhere after that. In unit 1 it also stands above both talks and the examples, in units 2 and 3 only above the new words of the first talk. A word that the reader can spell with his letters has no help in a story. It writes the sound and not the letters: *감사합니다* is *gamsahamnida*.
 - A line in Vietnamese uses *chị Nana, anh Noah, em Mai, dì*. In Chinese *이모* is *阿姨*, in English it stays *Imo*.
