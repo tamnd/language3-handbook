@@ -20,7 +20,7 @@ class Book:
         h = self.head
         self.name, self.target, self.learner = h["name"], h["target"], h["learner"]
         self.title, self.subtitle, self.own_name, self.level, self.people = h["title"], h["subtitle"], h["own_name"], h["level"], h["people"]
-        self.colour, self.tag = COLOURS[self.target], TAGS.get(self.target, self.target)
+        self.colour, self.tag = COLOURS.get(self.target, "#3F5566"), TAGS.get(self.target, self.target)
         labels = yaml.safe_load((HERE / "labels.yaml").read_text(encoding="utf-8"))
         self.labels = labels[self.learner] | {"own": labels["own"][self.learner]}
         self.lessons = [lesson.read(p) for p in sorted(self.folder.glob("[0-9][0-9].md"))]
