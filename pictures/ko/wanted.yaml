@@ -78,3 +78,7 @@ word-moja: {show: "an icon: a cap", search: [icon]}
 face-gwan: {show: "a drawn man of 34, Korean, a sun hat, a small backpack, a notebook and a pen in his hands, a lost look", search: [drawing]}
 word-eunhaeng: {show: "an icon: a bank", search: [icon]}
 word-jido: {show: "an icon: a map", search: [icon]}
+word-seom: {show: "an icon: an island with a palm tree", search: [icon]}
+word-san: {show: "an icon: mountains and the sun", search: [icon]}
+word-gicha: {show: "an icon: a train", search: [icon]}
+word-pyo: {show: "an icon: a ticket", search: [icon]}
