@@ -24,3 +24,4 @@ word-pano: {show: "an icon: a loaf of bread", search: [icon]}
 word-legas: {show: "an icon: an open book", search: [icon]}
 word-skribas: {show: "an icon: a pencil", search: [icon]}
 word-kuiras: {show: "an icon: a cooking pot", search: [icon]}
+word-sego: {show: "an icon: a chair", search: [icon]}
