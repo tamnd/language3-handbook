@@ -26,3 +26,5 @@ people:
   ba: {name: Bác Ba, age: 58, voice: m2}
   hai: {name: Bác Hai, age: 60, voice: m1}
   giamdoc: {name: Giám đốc, voice: f1}
+  congan: {name: Công an, voice: m1}
+  loa: {name: Loa, voice: f2}
