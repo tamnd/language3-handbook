@@ -1,0 +1,1 @@
+- Changed: Unit 6 of the second Korean course (A2) for Vietnamese speakers has two more exercises, and its story stands on one page.
