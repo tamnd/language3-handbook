@@ -230,6 +230,22 @@ class Pages(unittest.TestCase):
         chain = [f"part({a}) + part(60, chain: \"talk\") + part(60, chain: \"talk\") + part({b}, alone: true) + w(block(height: 40mm))" for a in range(20, 220, 60) for b in (60, 120)]
         self.assertLessEqual(max(self.pages(*chain)), 3)
 
+    def test_a_long_talk_goes_on_in_the_next_column_and_on_the_next_page(self):
+        """A talk of 16 to 34 lines is higher than one column, and it can start at each height of the page."""
+        text = "#let line(i) = (person: calc.rem(i, 2), target: [When I was twenty-four, I opened my own café. It was full every day.#context [#metadata((i, here().page(), here().position().x / 1mm, here().position().y / 1mm)) <x>]], notes: ())\n"
+        cases = [(before, n) for before in (0, 90, 170, 230) for n in (6, 16, 20, 34)]
+        talk = "talk(title: [The first café], people: ((n: 0, name: [Linh], face: none), (n: 1, name: [Sam], face: none)), lines: range({}).map(line), translation: [{}]).flatten()"
+        code = "".join(f"#flow(step(unit: {i}, n: 1, name: [Listen], title: [Rain]) + w(block(height: {before}mm, width: 100%)) + {talk.format(n, 'It was full every day. ' * 40)} + n(block(height: 30mm)))\n#pagebreak()\n" for i, (before, n) in enumerate(cases))
+        at = self.typst(text + code)
+        for before, n in cases:
+            lines, at = at[:n], at[n:]
+            self.assertEqual([x[0] for x in lines], list(range(n)))
+            place = [(page, x > 105, y) for _, page, x, y in lines]
+            self.assertEqual(place, sorted(place), (before, n))         # down the left column, down the right column, then the next page
+            self.assertLess(max(y for *_, y in lines), 280, (before, n))
+            self.assertLessEqual(lines[-1][1] - lines[0][1], 1 if n < 30 else 2, (before, n))
+        self.assertEqual(at, [])
+
     def test_the_last_step_leaves_the_second_column_empty(self):
         """The last units of a book end with a long check of oneself."""
         last = lambda *more: "part(60) + part(60) + step(unit: 0, n: 2, name: [Task], title: [Check]) + " + " + ".join(more)
