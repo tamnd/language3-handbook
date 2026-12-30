@@ -63,7 +63,7 @@ For the third book: at night there is light in the old house of *Radio Tres Call
 
 ## The units
 
-Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a unit. These 336 words and the 263 of the lists of the first book make 599. The tables of the first book with numbers, days and months bring them to about 660. The names in "Covers" are those of `levels/es.yaml` without the start `a2-`.
+Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a unit. These 336 words and the 262 of the lists of the first book make 598. The tables of the first book with numbers, days and months bring them to about 640. The names in "Covers" are those of `levels/es.yaml` without the start `a2-`.
 
 | Unit | Happens, and the last line | Pattern | Words | Covers |
 | --- | --- | --- | --- | --- |
