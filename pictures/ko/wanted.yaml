@@ -41,3 +41,9 @@ word-norae: {show: "an icon: two notes of music", search: [icon]}
 word-yeonghwa: {show: "an icon: a television", search: [icon]}
 word-undong: {show: "an icon: a football", search: [icon]}
 word-joahaeyo: {show: "an icon: a heart", search: [icon]}
+word-nun: {show: "an icon: a snowflake", search: [icon]}
+word-bi: {show: "an icon: a cloud with rain", search: [icon]}
+word-baram: {show: "an icon: wind", search: [icon]}
+word-bada: {show: "an icon: waves", search: [icon]}
+word-ot: {show: "an icon: a T-shirt", search: [icon]}
+word-deowoyo: {show: "an icon: the sun", search: [icon]}
