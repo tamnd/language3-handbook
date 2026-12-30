@@ -33,7 +33,7 @@ Each name lies at the start and is true at the end. *Nōmen atque ōmen*, "a nam
 
 **Vērus**, about 30, brother of Fēlīx, is not seen before unit 20. He left debts in the tavern, went home to Gades to buy oil, and passed Fēlīx on the sea. He does not know that Fēlīx cannot read, because Fēlīx has always hidden it.
 
-Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *coquus* (a cook). Only Rogāta, who sells fish (units 6, 8 and 10), and *medicus*, a doctor (unit 9), speak in a `talk`.
+Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *coquus* (a cook). Only Rogāta, who sells fish (units 6, 8, 10, 12 and 15), and *medicus*, a doctor (unit 9), speak in a `talk`.
 
 Fēlīx and Tacita are friends. A love story is not said. Write honestly about slavery: jokes go up, at the owner or at bad luck, and never at a person because she is a slave.
 
@@ -84,7 +84,7 @@ A unit uses the forms of the units before it. A form that comes later may stand 
 | 10 | *in, sub* with *-ō, -ā, -e* for "where"; the third person of the present | |
 | 11 | *eō, īs, it, īmus, ītis, eunt*; *ad, in, per* with *-m* for "where to"; *-ōs, -ās, -a* for things | |
 | 12 | *venī, venīte* and all other orders; *nōlī, nōlīte* with *-re* | |
-| 13 | *mihi placet, placent*; *amō* with a thing; both with *-re* | |
+| 13 | *mihi placet, placent*, also with *-re*; *amō* with a thing | |
 | 14 | *possum, potes, potest, possumus, potestis, possunt*; *dēbeō*, *volō* | |
 | 15 | *-ior, -ius*; *quam* | *quam* without the verb after it is enough |
 | 16 | *eram, erat*; *-bam* with four verbs | the full table |
@@ -204,51 +204,54 @@ Day 10. Fēlīx cannot find his letter. The house looks for it, and the reader l
 
 Day 12. Fēlīx and Tacita walk to Portus to ask for Vērus. She goes with him and hopes that they find nothing.
 
-- **Pattern:** *eō, īs, it, īmus, ītis, eunt*; *ad portum, in forum, per viam*.
-- **Words:** eō, quō, ad, per, portus, pharus, mare, nāvis, longē, prope, dextrā, sinistrā, bōs, bis.
+- **Pattern:** *eō, īs, it, īmus, ītis, eunt*; *ad portum, per viam, in tabernam*. Small: *multōs, multās nāvēs videō*.
+- **Words:** eō, quō, ad, per, via, longē, prope, portus, mare, nāvis, dextra, sinistra. *Herī, sexta, diēs* come back.
 - **Sound:** *v* and *b*: *vīs, bis*; *vōs, bōs*.
-- **Real:** a coin or a mosaic with the lighthouse of Portus. The joke of the fig seller: *Cauneās*, "figs from Caunus", sounded like *cavē nē eās*, "watch out, don't go" (Cicero, De divinatione 2.84). Open the text first.
-- **Surprise:** *Vērus?* says the sailor. *Quis Vērus? Decem Vērī in portū sunt!* On the way home a fig seller shouts *Cauneās!* and Tacita stops.
+- **The way:** a stone says AD PORTVM, to the right. Tacita reads it and says "left". Celer goes right. Now she has lied to Fēlīx a second time.
+- **Real:** Syrus sends an old man the wrong way: *ad sinistram hac recta platea; ubi ad Dianae veneris, ito ad dextram* (Terence, Adelphoe 582 to 584). The fig seller: *Cauneas* (Cicero, De divinatione 2.84), read in the text.
+- **Surprise:** *Quis Vērus?* says the sailor. *Decem Vērī in portū sunt!* On the way home a fig seller shouts *Cauneās!*, and Tacita hears *cavē nē eās*. Fēlīx laughs: *Nimis sērō est. Ecce, hīc sum!*
 
 ### 12. *Venī ad cēnam!* Invite somebody to dinner
 
-Day 14, the feast of Fors Fortuna. Hilara wants a full tavern. Everybody invites everybody. But the guests turn round at the door.
+Day 14, the feast of Fors Fortuna. Hilara wants a full tavern and has no money for a cook, so Fēlīx is the cook. The guests turn round at the door.
 
-- **Pattern:** *venī, venīte*; *nōlī, nōlīte* with *-re*.
-- **Words:** cēna, cibus, coquus, garum, piper, invītō, rogō, gustā, accumbe, nōlī, libenter, bene, male, fortūna.
-- **Sound:** stress in orders: *venīte, tacēte*, but *legite, dīcite*.
-- **Real:** the birthday invitation of Claudia Severa, Tab. Vindol. 291 (Britain, about the year 100), one or two lines.
-- **Surprise:** the raven sits over the door and calls *Nōlī venīre! Nōlī venīre!* Hilara asks: *Quis hoc docet?* Tacita looks into the soup.
+- **Pattern:** *venī, venīte*; *nōlī, nōlīte* with *-re*. *Male* and *libenter*.
+- **Words:** cēna, cibus, coquus, garum, piper, venī, gustā, bibe, invītā, nōlī, libenter, male.
+- **Sound:** stress in orders: *venīte, tacēte*, but *bibite, dīcite*.
+- **Real:** the birthday invitation of Claudia Severa, Tab. Vindol. 291 (Britain, about the year 100), cut short.
+- **Culture:** the feast on the Tiber (Ovid, Fasti 6.773 to 784) and the price of pepper (Pliny 12.28).
+- **Surprise:** the raven calls *Nōlī venīre!* in the street. Rogāta sees the sailors come, hear him and go. Hilara asks: *Quis corvum docet?* Tacita looks into the soup. Fēlīx gives the raven a fig, and he is silent. The cook used a whole jar of fish sauce, so the guests drink all the wine. The chest is full: *Crās quoque coquus es.*
 
 ### 13. *Mihi placet* Say what you like
 
-Day 15. Fēlīx makes a plan: today Hilara will laugh. He brings a flute player, a rose and a story from the theatre.
+Day 15. Fēlīx makes a plan: today Hilara will laugh. He brings a rose, a pipe and a story from the theatre.
 
-- **Pattern:** *mihi placet, mihi placent*; *amō* with a thing; *mihi placet cantāre*.
-- **Words:** placet, amō, cantō, saltō, lūdō, theātrum, fābula, tībia, rosa, dulcis, ōs, caput, manus, pēs, venter. The pairs *os, ōs* and *populus, pōpulus* stand only on the page of sounds.
-- **Sound:** long o: *os, ōs*; *populus, pōpulus*.
+- **Pattern:** *mihi placet, mihi placent*; *mihi placet cantāre*; *amō* with a thing.
+- **Words:** placet, amō, cantō, saltō, dulcis, rosa, tībia, fābula, caput, ōs, manus, pēs, venter. The pairs *os, ōs* and *populus, pōpulus* stand only under the sound.
 - **Real:** Martial 1.32, a poem of two lines: *Non amo te, Sabidi, nec possum dicere quare: hoc tantum possum dicere, non amo te.*
-- **Surprise:** nothing works. *Quid tibi placet, domina?* She thinks for a long time. *Mihi placet tacēre.*
+- **Culture:** the Hecyra of Terence lost its public to a rope walker, then to gladiators.
+- **Surprise:** nothing works, not even Celer with his head in a jar. *Quid tibi placet, domina?* *Mihi placet tacēre.* At night she stands alone in the kitchen with the rose in her hand.
 
 ### 14. *Legere nōn possum* Say what you can and what you must
 
-Day 17. Hilara gives Fēlīx a list and says *Lege!* He says that the light is bad. Then he says the true thing.
+Day 17. Hilara gives Fēlīx a board with a list and says *Lege!* He says that it is night, then that the letters are too small. He comes back with ten figs and honey. Then he says the true thing to Tacita.
 
-- **Pattern:** *possum, potes, potest*, *dēbeō* and *volō* with *-re*.
-- **Words:** possum, dēbeō, legere, scrībere, natāre, currere, littera, tabula, stilus, facilis, difficilis, discō, doceō, volō.
+- **Pattern:** *possum, potes, potest, possumus, potestis, possunt*, *dēbeō* and *volō* with *-re*.
+- **Words:** possum, dēbeō, volō, legere, scrībere, natāre, currere, discō, doceō, littera, tabula, stilus, facilis, difficilis.
 - **Sound:** double consonants: *anus, annus*.
-- **Real:** an alphabet scratched on a wall of Pompeii, with its CIL IV number. Open a source first. Say honestly how little we know about how many people could read.
-- **Surprise:** he gives her the letter: *Potesne hanc epistulam legere?* For the first time she has no quick answer. *Nōn possum. Sed tē docēre possum.*
+- **Real:** an alphabet on a wall in Herculaneum without the S: ABCDEFGHIKLMNOPQRTV (EDR151948, CIL IV 10496). S is also the letter that Fēlīx finds difficult.
+- **Culture:** ivory letters as toys (Quintilian 1.1.26); *lapidarias litteras scio* (Petronius 58). We say honestly how little we know about how many people could read.
+- **Surprise:** he writes and reads his own name. Then he gives her the letter: *Potesne hanc epistulam legere?* *Nōn possum.* He gives her his own excuse from the morning: *Litterae nimis parvae sunt?* She takes it, and adds: *Sed tē docēre possum.*
 
 ### 15. *Celer et equus* Compare two people
 
-Day 19. A race: Celer against the horse of a neighbour. While they wait, Hilara describes a man who owes her money.
+Day 19. A race: Celer against the new horse of Rogāta. While they wait, Hilara describes a man who owes her money.
 
-- **Pattern:** *altior, melior, tardior quam*. *Altissimus* only with a gloss.
-- **Words:** quam, maior, minor, melior, peior, altus, longus, fortis, iuvenis, senex, similis, nāsus, capillus, vincit.
-- **Sound:** the consonant *i*: *iuvenis, iam, maior*.
-- **Real:** names of mules on the floor of the Baths of the Coachmen in Ostia: *Pudes, Podagrosus, Potiscus, Barosus* ([ostia-antica.org](https://www.ostia-antica.org/regio2/2/2-3.htm)). Read the exact text on the page.
-- **Surprise:** the finish is the stable, and it is dinner time. *Celer celerior est quam equus!* The first name comes true. And Hilara looks at the nose of Fēlīx.
+- **Pattern:** *maior, minor, melior, peior, -ior, -ius* with *quam*. *Fortis, forte*.
+- **Words:** quam, maior, minor, melior, peior, celer, altus, longus, fortis, similis, iuvenis, senex, nāsus, capillus.
+- **Sound:** the consonant *i*: *iuvenis, maior, peior*.
+- **Real:** names of mules on the floor of the Baths of the Coachmen in Ostia: *Pudes, Podagrosus, Potiscus, Barosus* ([ostia-antica.org](https://www.ostia-antica.org/regio2/2/2-3.htm)).
+- **Surprise:** the finish is the tavern, and Tacita calls *Cēna!* *Celer celerior est quam equus!* The first name comes true. Hilara looks at the nose of Fēlīx, which is like the nose of Vērus: *Quid spectās, domina?* *Nihil.*
 
 ### 16. *Ōlim* Tell how life was
 
