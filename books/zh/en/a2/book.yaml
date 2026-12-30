@@ -22,4 +22,5 @@ people:
   rival: {name: 对面老板 duìmiàn lǎobǎn, voice: m2}
   student: {name: 学生 xuésheng, voice: m1}
   passer: {name: 路人 lùrén, voice: f3}
+  police: {name: 警察 jǐngchá, voice: m2}
   guest: {name: 客人 kèrén, voice: m2}
