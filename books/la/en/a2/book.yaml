@@ -15,3 +15,4 @@ people:
   albus: {name: Albus, age: 9, voice: m1, about: "He is a raven, and he repeats what he hears at the worst moment. His name means white. He is black."}
   verus: {name: Vērus, age: 30, voice: m2, about: "He is the brother of Fēlīx and sells oil. His name means true. He has paid his debts, and he likes to talk about the weather."}
   lentulus: {name: Lentulus, age: 11, voice: m1, about: "He is a boy from the streets of Rome, and he knows them all. His name means rather slow. Nobody talks faster."}
+  festus: {name: Fēstus, age: 52, voice: m2, about: "He keeps an inn in Rome. His name means merry. His rooms are full of mice, and he doesn't sleep at night."}
