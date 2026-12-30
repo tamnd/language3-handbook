@@ -20,7 +20,7 @@ The book teaches the French that people speak in France today, with friends and 
 Each new word has a line of sound in brackets. The strong part is the last one, in capitals. The line is for the ear of the learner's language and is only near.
 
 - **The silent end.** In units 1 to 4 each word with a silent letter shows it in the reading: *salut* (sa-LÜ), *vous* (VOO). Unit 1 gives the first rule: most consonants at the end sleep, and *Vidal* has one that does not.
-- **The join (liaison).** The silent letter wakes before a vowel: *vous êtes* (voo-ZET). It comes in unit 1 with one phrase, in unit 2 with *un un*, in unit 3 with *c'est un*, and after that in each unit with one phrase. Never teach a list of joins.
+- **The join (liaison).** The silent letter wakes before a vowel: *vous êtes* (voo-ZET). It comes in unit 1 with one phrase, in unit 2 with *un éclair*, in unit 3 with *c'est un*, and after that in each unit with one phrase. Never teach a list of joins.
 - **The nose.** *on, an, in, un*. The reading writes `õ`, `ã`, `ẽ`, `ũ`: the air goes through the nose, and there is no *n* at the end. One of the four in each of the first units.
 - **The u.** The reading writes `ü`: say *ee* with the lips of *oo*.
 - **The r** comes from the throat. A soft one is enough.
@@ -124,22 +124,22 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 2. Un café, une clé
 
 - Goal: order a drink, ask for a thing, say please and thank you.
-- Happens: Tuesday. Vy wants to open the shop and has no key. Josette is in the café, and the key is somewhere between cups. Hélène brings three things that nobody ordered.
+- Happens: Tuesday. The door of the shop is shut, and Vy has no key. In the café she asks for *une clé*, and Hélène hears *un café*, then *un thé*. Josette looks for the key in her bag. Vy asks Riri: he has a key, and the door was open the whole time. Nobody asked him.
 - Pattern: *Un café, s'il vous plaît.* Each thing is *un* or *une*. Second small thing: *tu* and *vous* in *s'il te plaît, s'il vous plaît*.
 - Words: *un café, un thé, un croissant, une clé, une porte, une table, s'il vous plaît, s'il te plaît, voilà, pour, et, avec*.
-- Sound: *un* and *une*. Real: the small menu on the wall. Culture: the coffee at the counter.
-- Riri: *Un café. Merci.* Elsewhere: *s'il vous plaît* to give a thing in Belgium.
-- Surprise: Josette gives Vy a key of her own. It opens the shop, and the letter has a drawing in it: a door.
+- Sound: *un* and *une*. Real: the menu of Hélène, where a polite coffee costs less. Culture: the café in Nice that did this in 2013.
+- Riri: *Bonjour. Oui. Ouverte.* Elsewhere: *s'il vous plaît* to give a thing in Belgium.
+- Surprise: Josette gives Vy a key of her own. The first thing that Vy opens with it is the letter: 50 euros, and a page with the drawing of a door.
 - Covers: a1-order, a1-favour, a1-un-une, a1-tu-vous.
 
 ### 3. C'est qui ?
 
 - Goal: ask who and what, say that it is not so.
-- Happens: Wednesday. They read the letter. Who wrote it? Vy asks everybody, and everybody says no. Josette says it too fast.
+- Happens: Wednesday. Vy reads the letter aloud. Hélène hears it and never sees the page, so in unit 5 she can hear *sans porte*. Vy asks everybody, and everybody says no. Nobody asks Riri. Vy writes a list with the names as she hears them: *Élène*.
 - Pattern: *C'est ... / Ce n'est pas ...* Second small thing: *je suis, tu es, vous êtes*.
 - Words: *c'est, ce n'est pas, qui, quoi, je suis, tu es, un nom, une page, un client / une cliente, ici, je ne sais pas, cent*.
-- Sound: *c'est un* with a join, and the silent *t* of *c'est*. Real: the letter itself. Culture: *C'est pas grave*, with and without *ne*.
-- Riri: *Bon papier.* He holds the letter against the light. In Marseille: *dégun*.
+- Sound: *c'est un* with a join, and the silent *t* of *c'est*. One sound for *non* and *nom*. Real: the letter itself. Culture: Le Panier, a quarter that probably has its name from the sign of an inn.
+- Riri: *Bon papier. Non.* He says *non* to Monsieur Ladiv, and Vy hears *nom* and thanks him. In Marseille: *dégun*.
 - Surprise: on the glass of the drawn door stands a word that is in no dictionary: LADIV.
 - Covers: a1-cest, a1-ne-pas, a1-question, a1-etre.
 
