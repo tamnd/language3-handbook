@@ -22,5 +22,5 @@ people:
   cartero: {name: El cartero, age: 48, voice: m2, about: "Người đưa thư. Ông đến đúng giờ. Lá thư thì không."}
   empleado: {name: El empleado, age: 35, voice: m1, about: "Nhân viên bưu điện. Anh thích dấu, chữ ký và chuyện kể."}
   vendedor: {name: El vendedor, age: 30, voice: m1, about: "Người bán áo khoác. Với anh, cái áo nào cũng vừa."}
-  bueno: {name: Raúl Bueno, age: 40, voice: m2, about: "Hồi nhỏ ông nghe Radio Tres Calles. Khổ nhất là lúc ông nghe điện thoại."}
+  bueno: {name: Raúl Bueno, age: 39, voice: m2, about: "Hồi nhỏ ông nghe Radio Tres Calles. Khổ nhất là lúc ông nghe điện thoại."}
   lucia: {name: Lucía Campos, age: 38, voice: f3, about: "Chị cũng từng viết cho Giọng nói. Số điện thoại của chị, chị đọc rất rõ."}
