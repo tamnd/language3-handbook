@@ -1,0 +1,32 @@
+id: vi/face-ben-happy
+file: face-ben-happy.svg
+title: 'Notionists: Ben'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ben: a man of about 22 with light curls, a black jumper and a backpack. The face is happy.'
+  vi: 'Hình vẽ nét Ben: chàng trai khoảng 22 tuổi, tóc xoăn sáng màu, mặc áo đen, đeo ba lô. Vẻ mặt vui.'
+  zh: Ben（线条画）：二十二岁左右的男人，浅色卷发，穿黑上衣，背着背包。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '33'
+  body: '02'
+  nose: '01'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: ffa5ae332e3dcd76ae92e401ab7e30d520b8b03749969f566e27e470038394b5
+retrieved: '2026-12-31'
