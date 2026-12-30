@@ -1,0 +1,1 @@
+- Added: Units 7 to 12 of the second English course book for Chinese speakers: a used fridge, a soup without numbers, a secret, three promises, sixty posters and a speech of two minutes. Tips on sounds and mistakes now name their source, also in units 1, 5 and 6.
