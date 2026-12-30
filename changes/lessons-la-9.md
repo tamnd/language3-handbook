@@ -1,1 +1,2 @@
 - Changed: Units 14 and 17 of the second Latin course book are shorter.
+- Changed: Units 13 to 18 of the second Latin course book: corrections from a second reading, with the rule for *-errimus*, the full text of a wall in Pompeii, and two long vowels.
