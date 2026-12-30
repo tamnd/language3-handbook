@@ -19,3 +19,11 @@ word-lom: {show: a person who yawns or sleeps at a table, search: [tired person 
 word-ring: {show: a frozen window or a person in thick winter clothes in snow, search: [frost on window, person in snow winter coat]}
 word-gelir: {show: friends who laugh together at a table, search: [friends laughing at table]}
 word-hen: {show: a child of about ten years who reads or draws, search: [boy reading book table, child drawing]}
+opener-3: {show: bread and honey on a wooden table in a small café, search: [bread and honey wooden table, rustic bread honey jar]}
+story-3: {show: a big dog that howls or lifts its nose, search: [dog howling indoors, dog howling portrait]}
+culture-3: {show: a stone wall on a green hill in Wales, search: [dry stone wall Wales, stone wall Snowdonia field]}
+step-3-card: {show: the counter of a small café with an old till, search: [old cash register café counter, tea room counter till]}
+word-bast: {show: a loaf of bread, search: [loaf of bread wooden board]}
+word-nen: {show: a glass of water, search: [glass of water table]}
+word-cur: {show: a piece of cheese on a board, search: [Caerphilly cheese, cheese on wooden board]}
+word-gli: {show: a jar of honey with a spoon, search: [honey jar wooden dipper]}
