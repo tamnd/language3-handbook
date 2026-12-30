@@ -1,0 +1,1 @@
+- Added: Units 7 to 12 of the A2 book of Chinese for English speakers: a rival across the street, a recipe on the door, a false photo, a famous bicycle, a typhoon and a lost purse.
