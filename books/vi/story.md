@@ -12,7 +12,7 @@ The story starts in early September and ends in December. Unit 12 is at the end 
 
 | Person | Wants | Fault | Secret |
 | --- | --- | --- | --- |
-| **Anna**, 29, English, from Leeds, an engineer for software (*kỹ sư*). She works in an office where all speak English. | to live in the street and not only in it | She says *dạ* when she does not understand. | Her contract ends in November. She has a ticket to England for 29 November and tells nobody. Lan finds it in unit 12. |
+| **Anna** Bell, 29, English, from Leeds, an engineer for software (*kỹ sư*). She works in an office where all speak English. | to live in the street and not only in it | She says *dạ* when she does not understand. | Her contract ends in November. She has a ticket to England for 29 November and tells nobody. Lan finds it in unit 12. |
 | **Minh**, 40, sells coffee from a cart | a small shop with a roof, so that his wife can come home and cook there | He gives too much away and counts badly. | He never drinks coffee. One glass, and he does not sleep. The reader sees it in unit 3, he says it in unit 11. |
 | **Lan**, 16, daughter of Minh, at school | to draw and to go to England one day | She corrects everybody. She sleeps in class. | She draws a comic about the alley each night. Anna is in the middle of it. It comes out in units 14 and 15. |
 | **Cô Tư**, 55, sells bánh mì. Her own name is Kim. | to speak with her grandson Leo, 6, who lives in Australia and speaks only English | She asks everything and tells everything. | She learns English in an evening class. So she understood Anna on the phone and knew about the ticket from the start. It comes out in unit 17. |

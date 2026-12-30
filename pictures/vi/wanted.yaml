@@ -6,3 +6,10 @@ culture-1: {show: a narrow alley with people in Saigon, search: [hẻm Sài Gòn
 face-minh: {show: a drawn man of 40 with a kind face, search: [drawing]}
 face-anna: {show: a drawn woman of 29, search: [drawing]}
 face-lan: {show: a drawn girl of 16 in a school shirt, search: [drawing]}
+face-tu: {show: "a drawn woman of 55 with short hair and a flowered shirt, who smiles", search: [drawing]}
+opener-2: {show: a woman who sells bánh mì from a glass stand on a street in Saigon, search: [bánh mì Sài Gòn vendor, xe bánh mì, Ho Chi Minh City banh mi cart]}
+story-2: {show: neighbours who talk in front of their houses in an alley in Saigon, search: [hẻm Sài Gòn neighbours, Ho Chi Minh City alley people talking]}
+culture-2: {show: "an old and a new name of the city together, or the central post office or main station with its sign", search: [Bưu điện Thành phố Hồ Chí Minh, Saigon post office sign, ga Sài Gòn]}
+giao-vien: {show: a Vietnamese teacher in front of a class, search: [giáo viên lớp học Việt Nam, Vietnam teacher classroom]}
+ky-su: {show: an engineer in Vietnam at a computer or on a building site, search: [kỹ sư Việt Nam, Vietnam engineer]}
+ban-banh-mi: {show: hands that give a filled bánh mì over the glass of a stand, search: [bán bánh mì, banh mi seller Vietnam]}
