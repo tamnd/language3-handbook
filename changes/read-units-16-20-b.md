@@ -1,2 +1,0 @@
-- Fixed: Latin units 16 to 20 for English speakers, after a second reading. The wall poem in unit 19 now has the words of CIL IV 1904, *Italiā* has its short first vowel, and six questions now fit their answers.
-- Fixed: the plural of *fīcus* in the self check of Latin unit 20 is *fīcūs*, as in the rest of the book.

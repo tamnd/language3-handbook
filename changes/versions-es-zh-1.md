@@ -1,1 +1,0 @@
-- Added: units 1 to 3 of the Spanish course book for Chinese speakers. The dialogues and the story are the same as in the book for Vietnamese speakers. The explanations, exercises and tips are new: *ser* and *estar* beside 是 and 在, *p*, *t* and *k* without breath beside pinyin, and the accent mark that is not the second tone.
