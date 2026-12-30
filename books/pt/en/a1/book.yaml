@@ -16,3 +16,4 @@ people:
   raimundo: {name: Raimundo, age: 70, voice: m1, about: "He was a river pilot, and he still tells the river where to go. This time he is a passenger. There is one boat that he does not talk about."}
   socorro: {name: Socorro, age: 63, voice: f3, about: "She cooks for the whole boat. She never says that she is angry. You see it in the size of your fish."}
   nazare: {name: Nazaré, age: 31, voice: f2, about: "She is the mother of Bia. She wears sunglasses, also at night, and she does not say why."}
+  vendedora: {name: A vendedora, age: 40, voice: f2, about: "Marlene sells lunch in Juruti, on a pole. She has seen many hungry men, but only one who wanted twelve."}

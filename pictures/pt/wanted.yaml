@@ -4,3 +4,4 @@ face-bia: {show: "a drawn girl of 9, Brazilian, brown skin, dark curly hair in t
 face-raimundo: {show: "a drawn man of 70, Brazilian, brown skin with deep lines, white beard of three days, the white cap of a captain", search: [drawing]}
 face-socorro: {show: "a drawn woman of 63, Brazilian, dark brown skin, grey hair under a flowered scarf, apron, a big spoon", search: [drawing]}
 face-nazare: {show: "a drawn woman of 31, Brazilian, brown skin, long black hair, large sunglasses, red lips, a hand that hides half a smile", search: [drawing]}
+face-vendedora: {show: "a drawn woman of 40, Brazilian, brown skin, black hair in a thick plait, a wide straw hat, a long pole over her shoulder, a dry smile", search: [drawing]}
