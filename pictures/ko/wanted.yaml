@@ -75,3 +75,6 @@ face-uisa: {show: "a drawn man of 52, Korean, short hair with grey sides, a whit
 word-uisa: {show: "an icon: a stethoscope", search: [icon]}
 word-bihaenggi: {show: "an icon: an airplane", search: [icon]}
 word-moja: {show: "an icon: a cap", search: [icon]}
+face-gwan: {show: "a drawn man of 34, Korean, a sun hat, a small backpack, a notebook and a pen in his hands, a lost look", search: [drawing]}
+word-eunhaeng: {show: "an icon: a bank", search: [icon]}
+word-jido: {show: "an icon: a map", search: [icon]}
