@@ -6,23 +6,29 @@ This is a short plan for level A2: 24 units, for a reader who has finished the f
 
 In unit 7 of the first book an old photo hangs at the bread stand: anh Hai, anh Ba, cô Tư and cô Út. We know cô Tư and cô Út. **Nobody has asked where Hai and Ba are.** This book asks.
 
-In January a letter comes to the alley for *Kim*. Nobody knows a Kim. Cô Tư, who tells everything, says nothing and puts it under the bread. More letters come. In the same weeks the rent of the new shop must go to an owner whom nobody has seen.
+In January a letter comes to the alley for *Kim*. Nobody knows a Kim. Cô Tư, who tells everything, says nothing and puts it under the bread. More letters come. In the same weeks the rent of the new shop must go to an owner whom nobody has seen. Chú Bảy, whose number stood on the sign *CHO THUÊ*, only keeps the key for a company and has never met the owner.
 
-The truth: the shop is the front room of the house where the four children grew up. Fifteen years ago, after the death of their father, cô Tư heard that Hai wanted to sell it. She was angry, never asked him, and put her stand where she can see the old door each day. Hai never sold it. He kept it empty and waited for one question from her. The first book was about a *dạ* that says yes and means nothing. This one is about a question that nobody asks.
+The truth: the shop is the front room of the house where the four children grew up. Fifteen years ago, after the death of their father, cô Tư heard that Hai wanted to sell it. She was angry, never asked him, and put her stand where she can see the old door each day. Hai never sold it. He kept it empty and waited for one question from her. At last he let the front room, because he wants to see the door open again. That is why his letters start now.
+
+Why does cô Út say nothing? She was thirty then. She knows who Kim is and that the two do not speak, but not why. Cô Tư made her promise: not one word about Hai. When Lan asks her, she sells vegetables. In unit 12 she is free to speak, and we learn that she calls Hai each Tết, and that he has the address from her. It is the only secret that Hẻm 45 has ever kept.
+
+The first book was about a *dạ* that says yes and means nothing. This one is about a question that nobody asks.
 
 ## The people
 
 - **Anna** stays one more year. Now she translates for others: for her mother, for Ben, and in the end for two people who speak the same language. Fault: she makes each sentence nicer than it was.
 - **Cô Tư**, 56, is *Kim*. **Anh Hai**, 60, went to Hanoi to study, married there and speaks like the north. **Anh Ba**, 58, lives in Huế and repairs clocks that are all late.
 - **Minh** and **Hạnh** have the shop. He still gives too much away. **Lan** wants to draw, and her parents want her to pass her exams. **Nam** looks for his first real job. **Hoa** is still in a hurry.
-- **Ben**, 22, from Canada, is what Anna was: he says *dạ* to everything. **Sue**, the mother of Anna, visits in April. **Leo**, 7, comes at last in November.
+- **Ben**, 22, from Canada, is what Anna was: he says *dạ* to everything. **Sue**, the mother of Anna, visits in April. **Leo**, 7, comes at last in December, in his long school holidays.
 
 The story starts three weeks before Tết and ends on the last day of the old year, before the next Tết. Do not write the year.
 
 ## What units 1 to 6 have fixed
 
 - Cô Tư is **Trần Thị Kim**. The clerk has said only "Trần Thị K...", and Anna and Minh have heard it. Anh Hai is **Trần Quang Vinh**. Minh is Trần Văn Minh and no relative.
-- The letters have a stamp of Hanoi and no sender. Cô Tư has two so far. She has read the address of the first one three times, and she has opened neither.
+- The letters have a stamp of Hanoi and no sender. Cô Tư has two so far. She has read the address of the first one three times, and she has opened neither. Cô Út has not answered the question of Lan.
+- Tết is on 6 February, in the dry season. It does not rain in the story before May. The dog is wet at Tết because Lan has just washed him.
+- *Phải* was "right" in the first book. Unit 4 brings the second use, "must". *Nên* is "should" in unit 4, and unit 11 brings the second use, "so". The second use gets one line and is not counted as a new word.
 - The contract of the shop names a company. From April the rent goes to the account of Hai: 15.000.000 a month. He has called twice, and cô Tư knows his voice.
 - Lan has heard cô Tư speak like the north and has asked why. She has no answer yet.
 - These words of later units are taught already: *tìm* (10), *nhiều* (14), *cũng* (20), *nhưng* (pattern of 22), *đầu tiên* (23). Give their places to words that are still missing.
@@ -31,7 +37,7 @@ The story starts three weeks before Tết and ends on the last day of the old ye
 
 ## The end
 
-The two brothers and the two sisters stand in front of the door, in the same places as in the photo. Ben takes the picture and counts: *Một, hai, ba!* All shout: *Không có Một!* Lan has a ticket to England: she will stay with Sue for six months and draw. On the last page of her new notebook Anna has written five words: *Em về Hẻm 45 hả?*
+The two brothers and the two sisters stand in front of the door, in the same places as in the photo. Ben takes the picture and counts: *Một, hai, ba!* All shout: *Không có Một!* Lan has a ticket to England for June: when the school year is over, she will stay with Sue for the summer holidays and draw. On the last page of her new notebook Anna has written five words: *Em về Hẻm 45 hả?*
 
 ## The units
 
@@ -48,8 +54,8 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 15 in a un
 | **7. Má của Anna** | Sue arrives. At the hotel Anna translates all, nicer than it was. Sue and cô Tư need no translator. | *phải không, à, nhỉ* | khách sạn, đặt, nhận phòng, thang máy, hộ chiếu, hành lý, máy lạnh, khăn, ồn, yên tĩnh, dịch, đúng, phải không, lầu, chìa | tag, service, hear-way |
 | **8. Một muỗng, hai muỗng** | Cô Tư shows Sue the bread filling of her father. One thing is missing in the recipe: Hai had that page. | *trước khi, sau khi* | công thức, nước mắm, muối, tiêu, tỏi, hành, chanh, cắt, trộn, chiên, luộc, nồi, chảo, muỗng, khi, phút | read-rules, when |
 | **9. Cái cửa trong hình** | Sue looks at the old photo longer than all others: "I know that door." It is the door of the shop. | *từng, bao giờ chưa* | hồi đó, từng, bao giờ, sinh, lớn lên, mất, cưới, anh trai, chị gái, ông, bà, cháu, cửa, gỗ, kể | tung, tell-life, experience |
-| **10. Hư hết rồi!** | The rain comes through the roof. Nam repairs the lamp, and the fridge stops. Behind the old paint there are four heights with names. | *thấy, được* after a verb | hư, bể, sửa, thợ, mái nhà, tường, đèn, điện, tủ lạnh, ống nước, khô, tìm, thấy, tắt, bật, ngay | problem, with-verb-result |
-| **11. Lan thi rớt** | Lan fails in mathematics and wins a prize for drawing on the same day. She tells her parents only one of the two. | *vì ... nên* | trường, lớp, bài, thi, đậu, rớt, giải, giận, buồn, lo, sợ, khóc, nên (so), hy vọng, thật | feelings, vi-nen, opinion |
+| **10. Hư hết rồi!** | May, and the first big rain of the year comes through the roof. Nam repairs the lamp, and the fridge stops. Behind the old paint there are four heights with names. | *thấy, được* after a verb | hư, bể, sửa, thợ, mái nhà, tường, đèn, điện, tủ lạnh, ống nước, khô, tìm, thấy, tắt, bật, ngay | problem, with-verb-result |
+| **11. Lan thi rớt** | Lan fails in mathematics and wins a prize for drawing on the same day. She tells her parents only one of the two. | *vì ... nên* | trường, lớp, bài, thi, đậu, rớt, giải, giận, buồn, lo, sợ, khóc, hy vọng, thật (*nên*, so: second use) | feelings, vi-nen, opinion |
 | **12. Kim là cô** (review) | Cô Tư puts seven letters on the table. Six are closed. Anna reads the first one aloud, all of it. | units 7 to 11 | anh em, bán nhà, im lặng, năm ngoái, từ, lỗi, tha, đốt, giữ, ngăn kéo, cuối cùng, chuyện, tự, bắt đầu | read-letter, read-story, tell-past |
 | **13. Nằm một tuần** | Cô Tư falls ill. The doctor says one week in bed. She counts the hours, and advises the other patients. | *bao lâu, một tuần hai lần* | bệnh viện, bác sĩ, khám, toa thuốc, chóng mặt, tim, lưng, chân, nằm, bao lâu, lần, tiếng đồng hồ, tập thể dục, kiêng, hết bệnh | duration, hear-announcement, read-rules |
 | **14. Bán giùm cô nha!** | The alley runs the bread stand. Everybody does one thing for her, and Ben sells the most, because he says *dạ* to each price. | *cho, giùm*; counting words | giùm, giao, mang, khoai tây, tờ, tấm, chiếc, quyển, tất cả, mọi, vài, những, ít, nhiều, phụ, thay | give, all-each, more-classifiers |
