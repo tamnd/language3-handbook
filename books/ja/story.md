@@ -170,15 +170,15 @@ Each small thing is a person, and the key is the name. Never explain it before u
 - Comes back: the numbers and prices, *{土曜日|どようび}, {手伝|てつだ}います, {大丈夫|だいじょうぶ}, もう{一度|いちど}お{願|ねが}いします, お{疲|つか}れさまでした, {美容院|びよういん}* and *{病院|びょういん}*.
 - Surprise: Emma draws late. *{夜|よる}の{一時|いちじ}です。* In the closed bathhouse there is light. When she comes, it goes out. Before the door lies one yuzu, still warm.
 
-### 9. {十一時|じゅういちじ}に{寝|ね}ます
+### 9. {十一時|じゅういちじ}に{寝|ね}ます (written)
 
 - Goal: talk about your day.
-- Happens: The last days of December, the great cleaning. Emma wants to know who was in the bath at one at night, so she asks each person about the day. Everybody has an answer.
-- Pattern: *...ます, ...ません. ... を. ... で* (place where one does it).
-- Words: *{起|お}きます, {寝|ね}ます, {食|た}べます, {飲|の}みます, {働|はたら}きます, {勉強|べんきょう}します, {掃除|そうじ}します, {描|か}きます, {朝|あさ}ご{飯|はん}, {晩|ばん}ご{飯|はん}, {毎日|まいにち}, うち, {英語|えいご}, それから*.
-- Sound: the lost *i* and *u*: *{掃除|そうじ}します, {描|か}きます, {好|す}き*. Real: note (page of a diary). Culture: *{大掃除|おおそうじ}* and the last bath of the year.
-- Comes back: the hours, *{夜|よる}, {今日|きょう}, {隣|となり}, {絵|え}, {仕事|しごと}*.
-- Surprise: Mrs Tanaka says *{十一時|じゅういちじ}に{寝|ね}ます。* On her sleeve is wet paint, blue. And Haru learns English every night until two. Why?
+- Happens: The last Monday of December, the great cleaning. Emma wants to know who was in the bath at one at night, so she asks each person about the day and writes it down. Two answers cannot be true: Mrs Tanaka goes to bed at eleven, but the bath closes at eleven, and Haru greets a guest on the day off. Mr Mori's day has three verbs. Mr Kameda sleeps in the bath.
+- Pattern: *...に ...で ...を ...ます, ...ません.*
+- Words: *{起|お}きます, {食|た}べます, {飲|の}みます, {晩|ばん}ご{飯|はん}, {寝|ね}ます, {毎日|まいにち}, それから, {働|はたら}きます, {掃除|そうじ}します, {描|か}きます, {勉強|べんきょう}します, {英語|えいご}, うち, どこ*. (*{見|み}ます* and *{何|なに}をしますか* only with a gloss.)
+- Sound: the *u* that is only a breath: *すき, つき, くつ, です*. Real: note (Emma's list of suspects). Culture: *{大掃除|おおそうじ}* in old Edo.
+- Comes back: the hours and *から, まで, {夜|よる}, {今日|きょう}, {明日|あした}, {日曜日|にちようび}, {高|たか}い, {安|やす}い, {買|か}います, {誰|だれ}の*.
+- Surprise: Mrs Tanaka says *{絵|え}？{描|か}きませんよ。* On her sleeve is wet paint, blue. *あら……{空|そら}ですね。* But the sky is grey today. And Haru learns English every night until two. Why?
 
 ### 10. {山|やま}の{下|した}に
 
