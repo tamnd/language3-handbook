@@ -65,7 +65,7 @@ def has_target(text, learner, target):
 
 def clean(word):
     """The word of a word list without the marks around it: `to be (is)`, `-kan`, `der ...`."""
-    return " ".join(re.sub(r"\(.*?\)|[.…!?,;。！？、～~]", " ", plain(word)).split()).strip(" -").lower()
+    return " ".join(re.sub(r"\(.*?\)|[.…!?¿¡,;。！？、～~]", " ", plain(word)).split()).strip(" -").lower()
 
 
 def finder(word, target):
