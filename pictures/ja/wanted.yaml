@@ -38,3 +38,7 @@ word-yama: {show: "an icon: mountains", search: [icon]}
 word-ki: {show: "an icon: a tree", search: [icon]}
 word-hana: {show: "an icon: a flower", search: [icon]}
 word-sora: {show: "an icon: a cloud", search: [icon]}
+word-densha: {show: "an icon: a train", search: [icon]}
+word-mise: {show: "an icon: a shop", search: [icon]}
+word-yakusoku: {show: "an icon: a calendar", search: [icon]}
+word-tomodachi: {show: "an icon: two people", search: [icon]}
