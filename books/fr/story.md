@@ -245,11 +245,11 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 13. Le R cassé
 
 - Goal: say what people do, and what we do together.
-- Happens: Monday 15 June. Vy sets a menu by hand. One R has no foot. She takes the letter, then the poster. The three are the same.
+- Happens: Monday 15 June. Vy sets Hélène's menu by hand. One R has no foot, *comme sur l'affiche du poisson*. *Le poisson a une affiche ?*, asks Hélène. Vy shows Hugo the letter, the poster and the R: the three are the same. They go through everybody. The cat has no hands, and Riri does not talk.
 - Pattern: *je cherche, tu cherches, il cherche, on cherche, ils cherchent*: one sound, five ways to write it. Second small thing: *on* for we.
-- Words: *chercher, trouver, travailler, regarder, parler, on, casser, finir, un mot, une machine, le même / la même, quelqu'un, ensemble*.
-- Sound: the end *-ent* is silent. Real: the page with two mistakes. Culture: a type case, and why capitals stand above.
-- Riri: *Bonne lettre.* He takes the R out of her hand and puts it back.
+- Words: *chercher, trouver, travailler, regarder, parler, on, cassé / cassée, finir, un mot, une machine, le même / la même, quelqu'un, ensemble*.
+- Sound: the end *-ent* is silent. Real: the first proof of the menu, with *poison* and *désert*. Culture: a type case, and why capitals stand above.
+- Riri: *Bonne lettre. Non.* He takes the R out of her hand and puts it back. Vy asks if he looks for an R on her page. *Non*, he says, and it is true: he looks for his own letter, and does not find it in *Josette, Ugo, Élène*.
 - Surprise: the letter was printed here. So it was one of them.
 - Covers: a1-verbs-er, a1-on, a1-verbs-ir, a1-write-self.
 
