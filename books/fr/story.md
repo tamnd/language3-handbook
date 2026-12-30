@@ -201,12 +201,12 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 9. Une boîte noire
 
 - Goal: say what a thing is like: size, colour, weight.
-- Happens: Wednesday. A black case arrives, as large as a child. The paper on it says: *Pour Vy*. Vy has ordered nothing.
+- Happens: Wednesday. Hugo brings a black case, as large as a child and as heavy as a press. The paper on it says: *Pour Vy*, *Elle n'est pas vide !* and *Ouvrez lentement*. Vy has ordered nothing. She believes what is written: the case has five locks, and she opens one each working day. So it is open on Tuesday, in unit 14.
 - Pattern: *une boîte noire, un papier vert*. The word that describes has the end of the thing. Second small thing: *ce, cette*.
-- Words: *noir / noire, blanc / blanche, vert / verte, rouge, lourd / lourde, vieux / vieille, beau / belle, ce / cette, une couleur, ouvrir, vide, comme*.
-- Sound: *vert, verte*: the *t* wakes up. Real: the note on the case. Culture: colours of doors in Le Panier. Only with a source.
+- Words: *une couleur, noir / noire, blanc / blanche, vert / verte, rouge, lourd / lourde, vide, ouvrez, comme, vieux / vieille, beau / belle, ce / cette*.
+- Sound: *vert, verte*: the *t* wakes up. Real: the note on the case. Culture: *carte blanche* and *film noir* in English.
 - Riri: *Belle boîte.*
-- Surprise: Josette says *C'est pour toi ! Tu es contente ?* Vy says *oui*. Again.
+- Surprise: Josette says *C'est pour vous ! Vous êtes contente ?* Vy says *oui*. Again. In the evening the case makes a sound, and Vy says *Pardon ?*
 - Covers: a1-agree, a1-tell-thing, a1-ce-cette.
 
 ### 10. C'est ma porte
