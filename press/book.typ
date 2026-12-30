@@ -38,9 +38,11 @@
 #let conf = state("conf", (:))
 // CJK is the font for Chinese and Japanese signs. The writer puts the font of the learner here, or the font of the target if the learner does not read signs.
 #let cjk = "CJK"
-#let sans = ("Source Sans 3", cjk, "Klee One", "LXGW WenKai GB")
-#let display = ("Baloo 2", cjk, "Klee One", "LXGW WenKai GB")
-#let hand = ("Playpen Sans", cjk, "Klee One", "LXGW WenKai GB")
+// Hangul has its own fonts: Noto Sans KR for the text, Poor Story for the hand. They draw Hangul only, so all other signs stay as they are.
+#let hangul(font) = (name: font, covers: regex("[\u{1100}-\u{11ff}\u{3130}-\u{318f}\u{ac00}-\u{d7a3}]"))
+#let sans = ("Source Sans 3", hangul("Noto Sans KR"), cjk, "Klee One", "LXGW WenKai GB")
+#let display = ("Baloo 2", hangul("Noto Sans KR"), cjk, "Klee One", "LXGW WenKai GB")
+#let hand = ("Playpen Sans", hangul("Poor Story"), cjk, "Klee One", "LXGW WenKai GB")
 #let kana(body) = text(font: "Klee One", body)   // Japanese in a book for people who read Chinese
 
 #let line-grey = rgb("#d5dade")
