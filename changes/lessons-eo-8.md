@@ -1,1 +1,2 @@
 - Changed: Units 1 to 12 of the second Esperanto book for English speakers are corrected after a second reading: the old neighbour is one man in all units, a fridge stops and a lamp breaks, each gap in the recipe has one right answer, and two facts are exact. The test in unit 12 ends with sentences to write.
+- Added: Units 13 to 18 of the second Esperanto book for English speakers: a fever of 41 degrees, an interview with two minutes of silence, the table of 45 words, a train that stops in a field, and a museum with a test.
