@@ -68,3 +68,7 @@ word-koverto: {show: "an icon: an envelope", search: [icon]}
 word-kuracisto: {show: "an icon: a stethoscope", search: [icon]}
 word-radio: {show: "an icon: a radio", search: [icon]}
 word-novajo: {show: "an icon: a newspaper", search: [icon]}
+word-bildo: {show: "an icon: a picture", search: [icon]}
+word-foto: {show: "an icon: a camera", search: [icon]}
+word-aero: {show: "an icon: wind", search: [icon]}
+word-saketo: {show: "an icon: a small bag", search: [icon]}
