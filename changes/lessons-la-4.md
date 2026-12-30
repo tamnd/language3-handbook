@@ -1,2 +1,0 @@
-- Added: Units 11 to 15 of the Latin course book for English speakers.
-- Changed: Unit 8 asks for the word for yesterday in an exercise.
