@@ -19,3 +19,5 @@ people:
   beto: {name: Beto, age: 41, voice: m2, about: "Anh có quầy taco ở góc phố. Anh hỏi mọi người cùng một câu, và chờ xem họ có hối hận không."}
   senor: {name: Un señor, age: 50, voice: m2, about: "Một ông khách. Ông chắc chắn cái đèn đỏ là của ông."}
   nina: {name: Luz María, age: 7, voice: f1, about: "Cô bé nói nhanh hơn chiếc xe đạp của mình."}
+  marisol: {name: Marisol, age: 45, voice: f3, about: "Mẹ của Abril. Trong bếp của cô, không ai được đói, và không ai được về sớm."}
+  memo: {name: Memo, age: 42, voice: m2, about: "Anh lái xe thu mua đồ cũ. Cái loa trên xe nói cả ngày, nên anh ít nói."}
