@@ -1,0 +1,1 @@
+- Fixed: A line after the words to say stays under them. In the Korean books it stood alone, over the cards to play.

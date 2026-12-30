@@ -13,6 +13,8 @@ def s(text):
     return json.dumps(text, ensure_ascii=False)
 
 
+# The blocks for the sounds.
+SOUNDS = ("say", "tones", "pitch")
 # The blocks that a sentence before them leads to.
 LEADS_TO = ("role", "real", "say", "tones", "pitch", "pattern", "ladder", "examples", "table", "signs", "strokes")
 # The blocks that give parts of a page and not one field.
@@ -127,7 +129,9 @@ class Writer:
             else:
                 wide = b.kind in WIDE
                 near = "7mm" if b.kind == "h3" else {"h3": "2.4mm", "p": "2.6mm"}.get(before, "5.6mm")
-                glue = b.kind in ("h2", "h3") or b.kind == "p" and after and after.kind in (*LEADS_TO, "talk", "song") or b.kind in ("ul", "tones", "pitch") and after and after.kind == "say"
+                follows = after.kind if after else None
+                glue = b.kind in ("h2", "h3") or b.kind == "p" and before not in SOUNDS and follows in (*LEADS_TO, "talk", "song") or b.kind in ("ul", "tones", "pitch") and follows == "say"
+                glue = glue or b.kind in SOUNDS and follows == "p"       # a line after the sounds is about them, and not about the next thing
                 out.append(f"{'w' if wide else 'a' if b.kind in ('pattern', 'song') else 'n'}([{text}], gap: {near}, glue: {'true' if glue else 'false'})")
             before = b.kind
         return " + ".join(out) or "()"

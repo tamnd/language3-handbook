@@ -2,6 +2,7 @@
 
 import json
 import pathlib
+import re
 import shutil
 import tempfile
 import unittest
@@ -48,6 +49,13 @@ class Lesson(unittest.TestCase):
         book = Book(ROOT / "books/vi/en/a1")
         table = lesson.blocks(["| a | b |", "| --- | --- |", "| c | d |"])[0]
         self.assertEqual((table.kind, tracks.lines_of(table, book)), ("table", []))
+
+    def test_a_line_after_the_sounds_stays_with_them(self):
+        """In Korean unit 6, the line about two sounds stood alone at the left, over the cards to play."""
+        book = Book(ROOT / "books/vi/en/a1")
+        parts = lambda *lines: [x.endswith("glue: true)") for x in re.split(r" \+ (?=[nwa]\()", Writer(book).items(lesson.blocks(lines), 1))]
+        self.assertEqual(parts("::: say", "a | b", ":::", "About a.", "::: role", "You", "- Ask.", ":::"), [True, False, False])
+        self.assertEqual(parts("Now play it.", "::: role", "You", "- Ask.", ":::"), [True, False])
 
 
 class Song(unittest.TestCase):
