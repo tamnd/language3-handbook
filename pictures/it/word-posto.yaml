@@ -1,0 +1,23 @@
+id: it/word-posto
+file: word-posto.svg
+title: 'Phosphor: armchair'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an armchair.'
+  vi: 'Biểu tượng: ghế bành.'
+  zh: 图标：一把扶手椅。
+people: 'no'
+language: it
+role: icon
+sha256: 324bb84045706ab99bdb8439b839d94625302fb9b8de1de4d6a5789e6642b3c7
+retrieved: '2026-12-30'

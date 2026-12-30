@@ -1,3 +1,0 @@
-- Added: Units 7 to 12 of the second Sindarin course book for English speakers: a letter low on the wall, a song in the night bus, a man behind a dust sheet, a birthday with twelve ships, a map without names, and a night at the harbour.
-- Fixed: Units 1 to 6 of the second Sindarin course book have better forms for "we", more correct letter changes, and clearer notes on words that are not certain.
-- Changed: A picture of a whole line stands below its word and uses the full width.

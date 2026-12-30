@@ -1,1 +1,0 @@
-- Added: The first six units of the A2 Vietnamese course book for Chinese speakers: a letter for a name that nobody knows, clothes for Tết, the first guest of the year, a full shop that loses money, a call from the north, and a visit to the bank.
