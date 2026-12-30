@@ -215,7 +215,8 @@ class Epub:
         items = []
         for line in filter(str.strip, b.lines):
             word, reading, meaning, example, pic = self.book.word(line)
-            items.append(f"<dt>{self.drawing(pic, 'pic', '')}{self.t(word)}" + (f' <span class="r">{self.x(reading)}</span>' if reading else "") + f"</dt><dd>{self.x(meaning)}" + (f'<br/><span class="x">{self.x(example)}</span>' if example else "") + "</dd>")
+            wide = self.book.wide(pic)
+            items.append(f"<dt>{'' if wide else self.drawing(pic, 'pic', '')}{self.t(word)}" + (f' <span class="r">{self.x(reading)}</span>' if reading else "") + f"</dt><dd>{self.x(meaning)}" + (f'<br/><span class="x">{self.x(example)}</span>' if example else "") + (f"<br/>{self.drawing(pic, 'longpic', '')}" if wide else "") + "</dd>")
         return self.lab(b.title) + self.sound(b) + f'<dl>{"".join(items)}</dl>'
 
     def b_note(self, b, u):

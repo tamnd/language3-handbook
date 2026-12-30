@@ -1,0 +1,23 @@
+id: sjn/word-teng-him
+file: word-teng-him.svg
+title: 'Tengwar: him'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 126
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word him in tengwar.'
+  vi: 'Từ him viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 him。
+people: 'no'
+language: sjn
+role: icon
+sha256: 091071949ec420906ad50090902cc397065e411bc90625826c369f8f4e46a0c0
+retrieved: '2026-12-31'

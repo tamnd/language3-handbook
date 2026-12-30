@@ -212,7 +212,7 @@ class Writer:
             if not line.strip():
                 continue
             word, reading, meaning, example, pic = self.book.word(line)
-            items.append(f"(word: {self.target(word)}, icon: {self.drawing(pic)}, reading: {self.x(reading) if reading else '[]'}, meaning: {self.x(meaning)}, example: {self.x(example) if example else '[]'})")
+            items.append(f"(word: {self.target(word)}, icon: {self.drawing(pic)}, wide: {str(self.book.wide(pic)).lower()}, reading: {self.x(reading) if reading else '[]'}, meaning: {self.x(meaning)}, example: {self.x(example) if example else '[]'})")
         return f"wordrows(title: {self.x(b.title)}, qr: {self.qr(b)}, items: {self.list(items)})"
 
     def b_note(self, b, u):

@@ -1,0 +1,23 @@
+id: sjn/word-teng-lavan
+file: word-teng-lavan.svg
+title: 'Tengwar: lavan'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 365
+height: 157
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word lavan in tengwar.'
+  vi: 'Từ lavan viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 lavan。
+people: 'no'
+language: sjn
+role: icon
+sha256: 6f09fa234cf475d4ebadef25767a98813a05c2f4f4e83d8e4860558cd777fd90
+retrieved: '2026-12-31'
