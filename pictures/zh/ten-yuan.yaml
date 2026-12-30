@@ -1,0 +1,23 @@
+id: zh/ten-yuan
+file: ten-yuan.svg
+title: 'Phosphor: currency-cny'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: the sign for yuan.'
+  vi: 'Biểu tượng: chữ 元, đơn vị tiền Trung Quốc.'
+  zh: 图标：“元”字。
+people: 'no'
+language: zh
+role: icon
+sha256: 004dfb930fab5a18803b4ac30dcfd5f0a7ad70039156258eb20110630ec746ef
+retrieved: '2026-12-30'

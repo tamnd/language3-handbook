@@ -1,0 +1,32 @@
+id: eo/body-kate
+file: body-kate.svg
+title: 'Notionists: Kate'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line
+width: 1340
+height: 1418
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Kate: a woman of about 30 with short light hair, a black jumper and an open jacket.'
+  vi: 'Hình vẽ nét Kate: người phụ nữ khoảng 30 tuổi, tóc ngắn sáng màu, áo len đen, áo khoác mở.'
+  zh: Kate（线条画）：三十岁左右的女人，浅色短发，黑毛衣，外套敞开。
+people: 'no'
+language: eo
+role: body
+mood: normal
+options:
+  hair: '43'
+  body: 09
+  nose: '06'
+  brows: '04'
+  eyes: '05'
+  lips: '22'
+sha256: dd6b142f24b79ac35215beb7b51637cdc10b4e89459c65aad4564e01282e8e0d
+retrieved: '2026-12-30'

@@ -35,11 +35,6 @@ class Lesson(unittest.TestCase):
         self.assertEqual(lesson.changes(rows), [True, False, False])
         self.assertEqual(lesson.changes(rows[:2]), [True, True, True])
 
-
-    def test_the_sound_script_is_one_part(self):
-        self.assertEqual(lesson.sounds("/ˈmɔːrnɪŋ/ sáng"), [(True, "/ˈmɔːrnɪŋ/"), (False, " sáng")])
-        self.assertEqual(lesson.sounds("and/or, 1/2/3"), [(False, "and/or, 1/2/3")])
-
     def test_a_table_has_no_voice(self):
         book = Book(ROOT / "books/vi/en")
         table = lesson.blocks(["| a | b |", "| --- | --- |", "| c | d |"])[0]

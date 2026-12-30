@@ -1,0 +1,13 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees.
+word-mizu: {show: "an icon: a glass of water", search: [icon]}
+word-ocha: {show: "an icon: a Japanese tea cup without a handle", search: [icon]}
+word-koohii: {show: "an icon: a cup of coffee", search: [icon]}
+word-gyuunyuu: {show: "an icon: a bottle of milk", search: [icon]}
+word-biiru: {show: "an icon: a glass of beer", search: [icon]}
+word-yu: {show: "an icon: a tub of hot water with steam", search: [icon]}
+word-onna: {show: "an icon: a woman, as on a door", search: [icon]}
+word-otoko: {show: "an icon: a man, as on a door", search: [icon]}
+face-emma: {show: "a drawn woman of 29, British, with a pencil behind her ear", search: [drawing]}
+face-haru: {show: a drawn man of 22, Japanese, in a short work coat of a bathhouse, search: [drawing]}
+face-tanaka: {show: "a drawn woman of 71, Japanese, short grey hair and a firm smile", search: [drawing]}
+face-mori: {show: "a drawn man of 74, Japanese, thin, with a small towel on his shoulder", search: [drawing]}

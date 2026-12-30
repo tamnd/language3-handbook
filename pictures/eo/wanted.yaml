@@ -1,0 +1,10 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees.
+word-kato: {show: "an icon: a cat", search: [icon]}
+word-kafo: {show: "an icon: a cup of coffee", search: [icon]}
+word-teo: {show: "an icon: a cup of tea with a tea bag", search: [icon]}
+word-kuko: {show: "an icon: a piece of cake", search: [icon]}
+word-supo: {show: "an icon: a bowl of soup", search: [icon]}
+face-petro: {show: a drawn man of 66 with a grey moustache and a friendly and strict look, search: [drawing]}
+face-kate: {show: a drawn woman of 29 with short hair and a quick smile, search: [drawing]}
+face-ana: {show: a drawn woman of 31 from Brazil with curly dark hair and an apron, search: [drawing]}
+face-mei: {show: a drawn woman of 26 from China with a travel bag, search: [drawing]}

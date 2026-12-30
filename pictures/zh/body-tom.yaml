@@ -1,0 +1,33 @@
+id: zh/body-tom
+file: body-tom.svg
+title: 'Notionists: Tom'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1581
+height: 1395
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Tom: a man of about 30 with light hair and a shirt with two pens in the pocket.'
+  vi: 'Hình vẽ nét Tom: người đàn ông khoảng 30 tuổi, tóc sáng màu, áo sơ mi có hai cây bút trong túi.'
+  zh: 汤姆（线条画）：三十岁左右的男人，浅色头发，衬衫口袋里有两支笔。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '42'
+  body: '25'
+  nose: '01'
+  brows: '04'
+  eyes: '05'
+  lips: '03'
+  gesture: waveLongArm
+sha256: b58c889bf836aa5fe4267a5233b961fd2118065d115d72683acdfbdda2eb4278
+retrieved: '2026-12-30'

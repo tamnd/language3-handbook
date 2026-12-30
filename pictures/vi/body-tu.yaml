@@ -1,0 +1,33 @@
+id: vi/body-tu
+file: body-tu.svg
+title: 'Notionists: cô Tư'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 1581
+height: 1453
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of cô Tư: a woman of about 55 with short black hair and a blouse with flowers.'
+  vi: 'Hình vẽ nét cô Tư: người phụ nữ khoảng 55 tuổi, tóc đen ngắn, mặc áo có hoa.'
+  zh: cô Tư（线条画）：五十五岁左右的女人，黑色短发，穿花衬衫。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '11'
+  body: '15'
+  nose: '02'
+  brows: '05'
+  eyes: '04'
+  lips: '14'
+  gesture: waveLongArm
+sha256: 14f400de828613f6bb20aa488016ffc92f21b7821809edc7f38d2472758f3f98
+retrieved: '2026-12-30'

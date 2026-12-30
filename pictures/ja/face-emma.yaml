@@ -1,0 +1,32 @@
+id: ja/face-emma
+file: face-emma.svg
+title: 'Notionists: Emma'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Emma: a woman of about 30 with light hair in a bun, held by a thin stick, and a hooded jumper.'
+  vi: 'Hình vẽ nét Emma: người phụ nữ khoảng 30 tuổi, tóc sáng màu búi cao cài một que nhỏ, mặc áo có mũ.'
+  zh: Emma（线条画）：三十岁左右的女人，浅色头发用细棍盘起，穿连帽衫。
+people: 'no'
+language: ja
+role: face
+mood: normal
+options:
+  hair: '57'
+  body: '23'
+  nose: '06'
+  brows: '04'
+  eyes: '05'
+  lips: '03'
+sha256: 4e8b6c4ea5dc66c3364c6654b2e17e4cfaa5cc6d7426f12b0ea49298cb3f81ad
+retrieved: '2026-12-30'

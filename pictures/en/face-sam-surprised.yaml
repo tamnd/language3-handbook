@@ -1,0 +1,32 @@
+id: en/face-sam-surprised
+file: face-sam-surprised.svg
+title: 'Notionists: Sam'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Sam: a young man with black hair, a cook''s hat of paper and an apron. The face is surprised.'
+  vi: 'Hình vẽ nét Sam: chàng trai tóc đen, đội mũ giấy của đầu bếp, đeo tạp dề. Vẻ mặt ngạc nhiên.'
+  zh: Sam（线条画）：黑头发的年轻男人，戴厨师纸帽，围着围裙。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '14'
+  body: '14'
+  nose: 08
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 93bec3250757823855e452f952dda9cc6baac3dca79e7d205e4a75b034620935
+retrieved: '2026-12-30'

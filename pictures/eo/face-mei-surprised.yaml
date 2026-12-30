@@ -1,0 +1,32 @@
+id: eo/face-mei-surprised
+file: face-mei-surprised.svg
+title: 'Notionists: Mei'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mei: a young woman with a black ponytail and a backpack. The face is surprised.'
+  vi: 'Hình vẽ nét Mei: cô gái trẻ tóc đen buộc đuôi ngựa, đeo ba lô. Vẻ mặt ngạc nhiên.'
+  zh: Mei（线条画）：扎黑色马尾的年轻女人，背着背包。表情惊讶。
+people: 'no'
+language: eo
+role: face
+mood: surprised
+options:
+  hair: '45'
+  body: '01'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 3d9b6871beefa93258c3bb2adbc2a17e1f14948a14b448f08a3a9b3cbd4d4477
+retrieved: '2026-12-30'

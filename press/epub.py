@@ -8,7 +8,7 @@ import uuid
 import zipfile
 
 from . import strokes
-from .lesson import blocks, changes, fields, glosses, inline, plain, sounds, task_parts, write_parts
+from .lesson import blocks, changes, fields, glosses, inline, plain, task_parts, write_parts
 from .puzzle import square
 from .tracks import SITE
 
@@ -51,7 +51,7 @@ class Epub:
         out = []
         for kind, v in parts:
             if kind == "text":
-                out.append("".join(f'<span class="ipa">{e(x)}</span>' if is_ipa else e(x, False) for is_ipa, x in sounds(v)))
+                out.append(e(v, False))
             elif kind == "target":
                 out.append(f'<span class="t" {self.lang}>{self.parts(v)}</span>')
             elif kind in ("strong", "em"):
@@ -90,21 +90,15 @@ class Epub:
         url = self.book.tracks[block.track]["url"]
         return f'<audio controls="controls" src="{name}"><p><a href="{url}">{e(self.labels["listen"])}</a></p></audio>'
 
-    def image(self, name, alt=""):
-        """A picture for the EPUB: at most 1400 pixels wide, as JPEG."""
+    def drawing(self, name, kind, alt=None):
+        """A line drawing as SVG. Without `alt`, the text beside it says the same."""
         path = self.book.picture(name) if name else None
         if not path:
             return ""
-        out = f"images/{name}.jpg"
-        if out not in self.files:
-            from PIL import Image
-            img = Image.open(self.book.pictures / path.removeprefix("pictures/")).convert("RGB")
-            img.thumbnail((1400, 1400))
-            buf = io.BytesIO()
-            img.save(buf, "JPEG", quality=80, optimize=True, progressive=True)
-            self.files[out] = buf.getvalue()
-        alt = alt or self.book.record(name)[1].get("alt", "")
-        return f'<img src="{out}" alt="{e(alt)}"/>'
+        out = f"images/{pathlib.Path(path).name}"
+        self.files[out] = (self.book.pictures / path.removeprefix("pictures/")).read_bytes()
+        alt = self.book.record(name)[1].get("alt", {}).get(self.book.learner, "") if alt is None else alt
+        return f'<img class="{kind}" src="{out}" alt="{e(alt)}"/>'
 
     # Blocks
 
@@ -137,12 +131,12 @@ class Epub:
         return f'<p class="lab">{self.x(text)}</p>'
 
     def b_first(self, b, u):
-        return self.lab(self.labels["first"]) + self.flow(b.lines, u)
+        return f'<div class="recall"><h4>{self.x(self.labels["first"])}</h4>{self.flow(b.lines, u)}</div>'
 
     def b_recall(self, b, u):
         rows = [fields(x, 2)[:2] for x in b.lines if x.strip()]
-        return (self.lab(self.labels["recall"]) + f"<p>{self.x(self.labels['recall_about'])}</p><ol>"
-                + "".join(f"<li>{self.x(q)}</li>" for q, _ in rows) + "</ol>" + "<details><summary>" + self.x(self.labels["key"]) + "</summary><ol>" + "".join(f"<li>{self.x(a)}</li>" for _, a in rows) + "</ol></details>")
+        head = self.labels["recall"]
+        return f'<div class="recall"><h4>{self.x(head)}</h4><p class="m">{self.x(self.labels["recall_about"])}</p><ol>' + "".join(f"<li>{self.x(q)}</li>" for q, _ in rows) + "</ol>" + self.answers(u, head, [f"*{a.strip('*')}*" for _, a in rows]) + "</div>"
 
     def b_next(self, b, u):
         return self.lab(self.labels["next"]) + self.flow(b.lines, u)
@@ -152,10 +146,9 @@ class Epub:
 
     def b_step(self, b, u):
         self.at += 1
-        skill, *pic = b.args
+        skill = b.args[0]
         svg = (HERE / "icons" / f"{ICONS[skill]}.svg").read_text(encoding="utf-8").replace("<svg ", '<svg aria-hidden="true" class="icon" ').replace("<path", '<path fill="currentColor"')
-        image = self.image(pic[0]) if pic else ""
-        return f'</div><div class="{skill}"><div class="step" id="s{self.at}">{svg}<p>{self.at} {e(self.labels[skill])}</p><h2>{self.x(b.title)}</h2></div>' + (f'<div class="full">{image}</div>' if image else "")
+        return f'</div><div class="{skill}"><div class="step" id="s{self.at}"><div class="tile">{svg}</div><p>{self.at} {e(self.labels[skill])}</p><h2>{self.x(b.title)}</h2></div>'
 
     def b_talk(self, b, u):
         out, meaning = [], []
@@ -166,7 +159,7 @@ class Epub:
             target, mean, notes = fields(rest, 3)[:3]
             name = self.x(self.book.people[who]["name"])
             side = "" if who == first else " other"
-            out.append(f'<div class="line p{people.index(who) % 6}{side}"><div class="says"><p class="who">{name}</p><p class="say3">{self.t(target)}</p></div>{self.notes(notes)}</div>')
+            out.append(f'<div class="line p{people.index(who) % 6}{side}">{self.drawing("face-" + who, "face", "")}<div class="says"><p class="who">{name}</p><p class="say3">{self.t(target)}</p></div>{self.notes(notes)}</div>')
             meaning.append(f"<p><strong>{name}</strong> {self.x(mean)}</p>")
         title = self.t(b.title) if b.args and b.args[0] == "target" else self.x(b.title)
         return f'<h3>{title}</h3>{self.sound(b)}{"".join(out)}<div class="meaning">{self.lab(self.labels["translation"])}{"".join(meaning)}</div>'
@@ -213,14 +206,11 @@ class Epub:
         return '<div class="splash">' + "".join(f'<p class="big">{self.x(x)}</p>' for x in lines) + (f'<p class="after">{self.x(last)}</p>' if last else "") + "</div>"
 
     def b_words(self, b, u):
-        items, pics = [], []
+        items = []
         for line in filter(str.strip, b.lines):
             word, reading, meaning, example, pic = self.book.word(line)
-            if image := self.image(pic, plain(meaning)):
-                pics.append(f'<div>{image}{self.t(word)}<br/><span class="m">{self.x(meaning)}</span></div>')
-            else:
-                items.append(f"<dt>{self.t(word)}" + (f' <span class="r">{self.x(reading)}</span>' if reading else "") + f"</dt><dd>{self.x(meaning)}" + (f'<br/><span class="x">{self.x(example)}</span>' if example else "") + "</dd>")
-        return self.lab(b.title) + self.sound(b) + (f'<dl>{"".join(items)}</dl>' if items else "") + (f'<div class="pics">{"".join(pics)}</div>' if pics else "")
+            items.append(f"<dt>{self.drawing(pic, 'pic', '')}{self.t(word)}" + (f' <span class="r">{self.x(reading)}</span>' if reading else "") + f"</dt><dd>{self.x(meaning)}" + (f'<br/><span class="x">{self.x(example)}</span>' if example else "") + "</dd>")
+        return self.lab(b.title) + self.sound(b) + f'<dl>{"".join(items)}</dl>'
 
     def b_note(self, b, u):
         return f'<div class="note"><h4>{self.x(b.title)}</h4>{self.flow(b.lines, u)}</div>'
@@ -318,28 +308,21 @@ class Epub:
         return (f"<p>{self.x(intro)}</p>" if intro else "") + self.sound(b) + '<ul class="pairs">' + "".join("<li>" + " / ".join(self.t(x) for x in line.split(" | ")) + "</li>" for line in b.lines if " | " in line) + "</ul>"
 
     def b_story(self, b, u):
-        translation, pic = (b.args + ["", ""])[:2]
+        translation = b.args[0] if b.args else ""
         paras = "".join(f'<div class="line"><p class="say3">{self.t(a)}</p>{self.notes(n)}</div>' for a, n in (fields(x, 2)[:2] for x in b.lines if x.strip()))
-        image = self.image(pic)
-        return (f'<div class="full">{image}</div>' if image else "") + f'<h2 {self.lang}>{self.x(b.title)}</h2><p class="m">{self.x(translation)}</p>{self.sound(b)}<div class="story">{paras}</div>'
+        return f'<h2 {self.lang}>{self.x(b.title)}</h2><p class="m">{self.x(translation)}</p>{self.sound(b)}<div class="story">{paras}</div>'
 
     def b_culture(self, b, u):
-        image = self.image(b.args[0] if b.args else "")
-        return '</div><div class="life">' + (f'<div class="full">{image}</div>' if image else "") + self.lab(self.labels["culture"]) + f"<h2>{self.x(b.title)}</h2>{self.flow(b.lines, u)}"
+        return f"</div><div class=\"life\">{self.lab(self.labels['culture'])}<h2>{self.x(b.title)}</h2>{self.flow(b.lines, u)}"
 
     def b_task(self, b, u):
         return f'<div class="turn">{self.lab(self.labels["task"])}<h2>{self.x(b.title)}</h2>{self.flow(b.lines, u)}</div>'
 
     def b_can(self, b, u):
-        return self.lab(self.labels["can"]) + '<ul class="can">' + "".join(f"<li>{self.x(a)}" + (f"<br/>{self.t(m)}" if m else "") + "</li>" for a, m in (fields(x, 2)[:2] for x in b.lines if x.strip())) + "</ul>"
-
-    def b_picture(self, b, u):
-        image = self.image(b.title)
-        return f"<figure>{image}" + (f"<figcaption>{self.x(b.args[0])}</figcaption>" if b.args else "") + "</figure>" if image else ""
-
-    def b_pictures(self, b, u):
-        items = [(self.image(p, plain(c)), c) for p, c in (fields(x, 2)[:2] for x in b.lines if x.strip())]
-        return '<div class="pics">' + "".join(f'<div>{i}<span class="m">{self.x(c)}</span></div>' for i, c in items if i) + "</div>" if any(i for i, _ in items) else ""
+        rows = [fields(x, 2)[:2] for x in b.lines if x.strip()]
+        head, times = self.labels["can"], self.labels["times"]
+        table = "<tr><th></th>" + "".join(f"<th>{self.x(x)}</th>" for x in times) + "</tr>" + "".join(f"<tr><td>{self.x(a)}</td>" + "<td>\u2610</td>" * len(times) + "</tr>" for a, _ in rows)
+        return self.lab(head) + f'<p>{self.x(self.labels["can_about"])}</p><table class="can"><tbody>{table}</tbody></table>' + self.answers(u, head, [f"*{m.strip('*')}*" for _, m in rows if m])
 
     # The book
 
@@ -348,14 +331,13 @@ class Epub:
         b, l = self.book, self.labels
         pages = [("cover", b.title, '<div class="cover"><img src="images/cover-page.jpg" alt="' + e(f"{b.own_name}. {b.title}") + '"/></div>', ' class="cover"')]
         self.files["images/cover-page.jpg"] = cover
-        people = "".join(f'<h3>{self.t(p["name"])} <span class="r">{p.get("age", "")}</span></h3><p>{self.x(p["about"])}</p>' for p in b.people.values() if p.get("about"))
+        people = "".join(f'<div class="who2">{self.drawing("face-" + k, "face big2")}<h3>{self.t(p["name"])} <span class="r">{p.get("age", "")}</span></h3><p>{self.x(p["about"])}</p></div>' for k, p in b.people.items() if p.get("about"))
         pages.append(("people", l["people"], f'<h1>{e(l["people"])}</h1>{people}', ""))
         for x in b.lessons:
             h = x.head
             self.at = self.count = 0
-            image = self.image(h.get("picture"))
             unit = f'{l["unit"]} {h["unit"]}{l.get("unit_end", "")}'
-            text = (f'<div class="full">{image}</div>' if image else "") + f'<p class="unit">{unit}</p><h1 {self.lang}>{self.x(h["title"])}</h1><p class="sub">{self.x(h["subtitle"])}</p>'
+            text = f'<p class="unit">{unit}</p><h1 {self.lang}>{self.x(h["title"])}</h1><p class="sub">{self.x(h["subtitle"])}</p>'
             text += self.lab(l["goals"]) + '<ul class="goals">' + "".join(f"<li>{self.x(g)}</li>" for g in h["goals"]) + "</ul>"
             text += '<div class="map">' + "".join(f'<p class="{y.args[0]}"><a href="#s{i}"><strong>{i} {e(l[y.args[0]])}</strong> {self.x(y.title)}</a></p>' for i, y in enumerate(x.steps(), 1)) + "</div>"
             pages.append((f'unit-{h["unit"]:02}', f'{h["unit"]}. {plain(h["title"])}', text + "<div>" + "".join(self.block(y, h["unit"]) for y in x.blocks) + "</div>", ""))
@@ -378,8 +360,6 @@ class Epub:
         files["book.css"] = skill_lines(css).replace("ACCENT", b.colour).replace("TINT", mix(b.colour, .1)).encode()
         text = "".join(re.sub(r"<[^>]+>", "", p[2]) for p in pages) + "".join(p[1] for p in pages)
         files |= {f"fonts/{n}": data for n, data in fonts(text).items()} | self.files
-        if "fonts/ipa.ttf" not in files:
-            files["book.css"] = b"\n".join(x for x in files["book.css"].split(b"\n") if b"ipa.ttf" not in x)
         ids = {name: re.sub(r"[^a-z0-9]", "-", "f-" + name) for name in files}
         items = "".join(f'<item id="{ids[n]}" href="{n}" media-type="{MEDIA[n.rsplit(".", 1)[1]]}"' + (' properties="nav"' if n == "nav.xhtml" else ' properties="cover-image"' if n == "images/cover-page.jpg" else ' properties="svg"' if n.endswith("xhtml") and b"<svg" in files[n] else "") + "/>" for n in files)
         spine = "".join(f'<itemref idref="{ids[n + ".xhtml"]}"/>' for n, *_ in pages[:1]) + f'<itemref idref="{ids["nav.xhtml"]}"/>' + "".join(f'<itemref idref="{ids[n + ".xhtml"]}"/>' for n, *_ in pages[1:])

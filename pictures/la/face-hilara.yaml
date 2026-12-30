@@ -1,0 +1,32 @@
+id: la/face-hilara
+file: face-hilara.svg
+title: 'Notionists: Hilara'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hilara: a woman of about 45 with black hair in a bun and a cloth around her shoulders.'
+  vi: 'Hình vẽ nét Hilara: người phụ nữ khoảng 45 tuổi, tóc đen búi sau đầu, quấn khăn quanh vai.'
+  zh: Hilara（线条画）：四十五岁左右的女人，黑发盘在脑后，肩上围着布巾。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '30'
+  body: '12'
+  nose: '05'
+  brows: 09
+  eyes: '02'
+  lips: '19'
+sha256: 6ccb7e2307f39c8f8847ee4e9339e72b7fde63b65a0a255985b2afb8e3ee64a7
+retrieved: '2026-12-30'

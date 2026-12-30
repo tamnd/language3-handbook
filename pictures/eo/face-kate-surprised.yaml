@@ -1,0 +1,32 @@
+id: eo/face-kate-surprised
+file: face-kate-surprised.svg
+title: 'Notionists: Kate'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Kate: a woman of about 30 with short light hair, a black jumper and an open jacket. The face is surprised.'
+  vi: 'Hình vẽ nét Kate: người phụ nữ khoảng 30 tuổi, tóc ngắn sáng màu, áo len đen, áo khoác mở. Vẻ mặt ngạc nhiên.'
+  zh: Kate（线条画）：三十岁左右的女人，浅色短发，黑毛衣，外套敞开。表情惊讶。
+people: 'no'
+language: eo
+role: face
+mood: surprised
+options:
+  hair: '43'
+  body: 09
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: f5ea4be73c849800e9cb22557a93aaab9bb1f820f9797cdb1ce28a064eb51531
+retrieved: '2026-12-30'

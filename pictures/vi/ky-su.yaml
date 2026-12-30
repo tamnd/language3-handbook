@@ -1,0 +1,23 @@
+id: vi/ky-su
+file: ky-su.svg
+title: 'Phosphor: hard-hat'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a hard hat.'
+  vi: 'Biểu tượng: mũ bảo hộ.'
+  zh: 图标：安全帽。
+people: 'no'
+language: vi
+role: icon
+sha256: 470be9cb46fb498107379fcac1093ae8d5ddd41c482ea80376abc205f8a69aa0
+retrieved: '2026-12-30'

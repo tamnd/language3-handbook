@@ -1,0 +1,10 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees. The place is a small town in Ohio, in the United States.
+coffee: {show: "an icon: a cup of coffee", search: [icon]}
+tea: {show: "an icon: a cup of tea with a tea bag", search: [icon]}
+soup: {show: "an icon: a bowl of soup", search: [icon]}
+egg: {show: "an icon: a fried egg", search: [icon]}
+sandwich: {show: "an icon: a sandwich", search: [icon]}
+face-linh: {show: a drawn Vietnamese woman of about 30 with a shy smile, search: [drawing]}
+face-ruth: {show: a drawn American woman of almost 60 with short grey hair and an apron, search: [drawing]}
+face-sam: {show: a drawn young American man of 23 with messy hair and an apron, search: [drawing]}
+face-wei: {show: a drawn Chinese man of 36 in the shirt of a bus driver, search: [drawing]}

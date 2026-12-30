@@ -1,0 +1,15 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees.
+word-aqua: {show: "an icon: a drop of water or a jug of water", search: [icon]}
+word-malum: {show: "an icon: one apple", search: [icon]}
+word-corvus: {show: "an icon: a black raven from the side", search: [icon]}
+word-gallus: {show: "an icon: a cock from the side", search: [icon]}
+word-panis: {show: "an icon: a round loaf cut into eight parts", search: [icon]}
+word-caseus: {show: "an icon: a small round cheese", search: [icon]}
+word-oliva: {show: "an icon: an olive", search: [icon]}
+word-mel: {show: "an icon: a jar of honey", search: [icon]}
+word-vinum: {show: "an icon: a simple cup of red wine", search: [icon]}
+word-as: {show: "an icon: one bronze coin", search: [icon]}
+face-felix: {show: "a drawn man of 23 with dark curls, a tunic and wet hair, a little worried", search: [drawing]}
+face-tacita: {show: "a drawn woman of 20 with brown hair tied back and a simple tunic, her mouth open to speak", search: [drawing]}
+face-hilara: {show: "a drawn woman of 45 with grey in her dark hair and a serious face", search: [drawing]}
+face-albus: {show: a drawn black raven with his head to one side, search: [drawing]}

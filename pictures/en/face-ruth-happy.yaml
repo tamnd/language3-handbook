@@ -1,0 +1,33 @@
+id: en/face-ruth-happy
+file: face-ruth-happy.svg
+title: 'Notionists: Ruth'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ruth: a woman of about 60 with short white hair, glasses and a shirt with two pens in the pocket. The face is happy.'
+  vi: 'Hình vẽ nét Ruth: người phụ nữ khoảng 60 tuổi, tóc bạc ngắn, đeo kính, áo sơ mi có hai cây bút trong túi. Vẻ mặt vui.'
+  zh: Ruth（线条画）：六十岁左右的女人，白色短发，戴眼镜，衬衫口袋里有两支笔。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '11'
+  body: '25'
+  nose: '02'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  glasses: 08
+sha256: 9cb75bc6d925debfabfdcf7236b69dd3cc3b0da6a47e9e3e5e704659a0a0de96
+retrieved: '2026-12-30'

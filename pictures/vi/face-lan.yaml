@@ -1,0 +1,32 @@
+id: vi/face-lan
+file: face-lan.svg
+title: 'Notionists: Lan'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lan: a girl of 16 with long straight black hair and a white blouse.'
+  vi: 'Hình vẽ nét Lan: cô gái 16 tuổi, tóc đen dài và thẳng, mặc áo trắng.'
+  zh: Lan（线条画）：十六岁的女孩，黑色长直发，穿白衬衫。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '41'
+  body: '21'
+  nose: '14'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 58e4e71704137751e888ef5a131d1b353e6598d14a2f1dd464d1fdd7cf4ad7d7
+retrieved: '2026-12-30'

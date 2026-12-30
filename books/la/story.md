@@ -1,0 +1,304 @@
+# The story of the first Latin book
+
+This is the plan for the people who write the units. The reader does not see it. Units 1 to 3 are the model for the tone. Keep the people, the secrets, the new words and the order of the forms as they stand here, because other units depend on them.
+
+## The place
+
+Ostia, the harbour town of Rome, in June and July of about the year 130. Hadrian is emperor, and half of the town is a building site. Portus, with the lighthouse, is a walk away.
+
+The tavern *Ad Corvum Album*, "At the White Raven", is invented, and so are its people. The street, the counter, the harbour, the baths and the laws are as archaeology and the texts show them. If a thing in the story is later than 130, the page says so. Say in the book which texts we made. Give a source and a number for each real one.
+
+## The idea
+
+Each name lies at the start and is true at the end. *Nōmen atque ōmen*, "a name and an omen too" (Plautus, Persa 625).
+
+| Name | It means | At the start | True in unit |
+| --- | --- | --- | --- |
+| *Celer* | fast | the slowest mule in Ostia | 15 |
+| *Tacita* | silent | she never stops talking | 9 as a joke, 20 in earnest |
+| *Vērus* | true | he owes money and tells stories | 20 |
+| *Fēlīx* | lucky | everything goes wrong for him | 20 |
+| *Hilara* | cheerful | nobody has seen her laugh | 20 |
+| *Albus* | white | a black raven | 20 |
+
+## The people
+
+**Fēlīx**, 23, free, from Gades in Hispania. He wants to find his brother Vērus. His fault: he is ashamed, and then he tells a small lie. His secret: he cannot read. He carries a letter from Vērus. He could not read it at home and told nobody. He understood only the white raven that is drawn on it, asked sailors about the raven, and took a ship. He says *Ei mihi!* when things go wrong.
+
+**Tacita**, about 20, a slave of Hilara, brought up in the tavern. She does not know where she was born. She wants to buy her freedom, and she keeps her coins in a pot. Her fault: she talks before she thinks. Her secret, from unit 7 on: she has read the letter aloud at night and knows that Fēlīx should not be here. She tells him nothing, because then he would leave. She is the only one who can read well.
+
+**Hilara**, about 45, landlady, once a slave and now free. She wants order, and the 24 denarii that Vērus owes her. Her fault: she is hard on people when she is worried. Her secret comes in unit 16: her owner gave her the name for his own fun, and since then she has kept her laugh for herself. *Rīsus meus est.* "My laugh is mine."
+
+**Albus**, a raven, 9. He says only what he has heard: *Salvē!* and *Tacē!* from unit 1, then one new line in most units. He steals small things that shine and all food. He is the one who gives each secret away.
+
+**Vērus**, about 30, brother of Fēlīx, is not seen before unit 20. He left debts in the tavern, went home to Gades to buy oil, and passed Fēlīx on the sea. He does not know that Fēlīx cannot read, because Fēlīx has always hidden it.
+
+Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *medicus* (a doctor), *coquus* (a cook), a carter with the mule Celer.
+
+Fēlīx and Tacita are friends. A love story is not said. Write honestly about slavery: jokes go up, at the owner or at bad luck, and never at a person because she is a slave.
+
+## Who knows what
+
+| Unit | What happens to the secret |
+| --- | --- |
+| 1 | The reader learns that there is a letter with a white raven on it. |
+| 2 | Tacita says that Vērus is from Hispania too. Fēlīx goes pale and asks who that is. |
+| 3 | Fēlīx says *Nesciō* about Vērus. The raven repeats it. He asks what is on the wall, though it is written there. |
+| 4 | Tacita gives him the letter back from the nest. He holds it upside down. She sees it. |
+| 5 | Fēlīx denies his brother to Hilara, and tells the truth to the raven. |
+| 7 | Tacita reads the letter aloud at night. The reader hears only that she stops talking. |
+| 10 | The letter is in her chest. She blames the raven. |
+| 12 | The raven says *Nōlī venīre!* to the guests. Nobody knows where he has it from. |
+| 14 | Fēlīx says that he cannot read, and asks her to read the letter. She says that she cannot, and teaches him to read. |
+| 15 | Hilara sees that Fēlīx looks like Vērus. She says nothing. |
+| 17 | The raven says *Nōlī venīre! Vērus!* in front of Fēlīx. Tacita tells the truth. |
+| 18 | They make peace. He does not want to hear the letter. He wants to read it. |
+| 19 | He reads it alone. |
+| 20 | Vērus comes back. |
+
+## The letter
+
+It is read in full in unit 19. Before that, use only the parts that the plan names.
+
+> *Vērus Fēlīcī frātrī suō s. d.*
+> *Nōlī venīre! Ego domum veniō. Hīc pecūniam nōn habeō, et Hilarae vīgintī quattuor dēnāriōs dēbeō. Sed oleum Hispānum Rōmānī amant. Oleum emō et ad Hilaram redeō.*
+> *Tū cum mātre manē et mē exspectā. Corvum album vidēs? Haec est taberna Hilarae.*
+> *Nōlī hoc Hilarae dīcere. Valē.*
+
+## The forms, in order
+
+A unit uses the forms of the units before it. A form that comes later may stand in a `talk` or a `story` only with a gloss, at most two in one text.
+
+| Unit | New form | Not yet |
+| --- | --- | --- |
+| 1 | *mihi*, *tibi* with *nōmen est*; *-ē*, *-ēte* to one and to many | |
+| 2 | *sum, es, est*; *ex* with *-ā*; *-us, -a* | plurals |
+| 3 | *-am, -um, -em* for the thing you want; *cum, sine* with *-ā, -ō, -e* | |
+| 4 | *hic, haec, hoc* and *hunc, hanc, hoc*; *meus, tuus* | |
+| 5 | *habeō, habēs, habet*; *-ī* and *-ae* for "of" | other words for "of", as *mātris* |
+| 6 | review; the numbers to ten | |
+| 7 | *-ī, -ae, -a* for more than one; *sumus, estis, sunt* | |
+| 8 | *hōrā prīmā* and the like for "when" | |
+| 9 | all six persons of the present; *-ōs, -ās, -a* for things | |
+| 10 | *in, sub* with *-ō, -ā, -e* for "where" | |
+| 11 | *eō, īs, it, īmus, ītis, eunt*; *ad, in, per* with *-m* for "where to" | |
+| 12 | *venī, venīte* and all other orders; *nōlī, nōlīte* with *-re* | |
+| 13 | *mihi placet, placent*; *amō* with a thing; both with *-re* | |
+| 14 | *possum, potes, potest, possumus, potestis, possunt*; *dēbeō* | |
+| 15 | *-ior, -ius*; *-issimus*; *quam* | *quam* without the verb after it is enough |
+| 16 | *eram, erās, erat*; *-bam, -bās, -bat* and the plural | |
+| 17 | *-ī, -istī, -it*; *quis*, *cui* | the passive |
+| 18 | dative *mihi, tibi, eī, -ō, -ae* with *dā, ignōsce, grātiās agō* | |
+| 19 | the frame of a letter; the short forms on walls | |
+| 20 | review: how it was, what happened, what is now | the future |
+
+## The units
+
+Time: one day in the story is not one unit. The day stands at the start of each entry. Day 1 is about 11 June, so that day 14 is 24 June, the feast of Fors Fortuna.
+
+### 1. *Salvē!* Say hello, and say your name
+
+Day 1, morning. Tacita pours water from a window on Fēlīx. She gives him an apple, and he hears "a bad thing". Hilara comes and does not laugh.
+
+- **Pattern:** *Mihi nōmen est...*, *Quid tibi nōmen est?*, *salvē, salvēte*.
+- **Words:** salvē, salvēte, valē, grātiās tibi agō, cavē, tacē, nōmen, quid, mihi, tibi, est, nōn, ecce, aqua, mālum, corvus.
+- **Sound:** long a: *malum, mālum*.
+- **Real:** sign of the tavern (ours).
+- **Surprise:** the voice in the empty tavern is a raven. The apple is gone.
+
+### 2. *Unde es?* Say who you are and where you are from
+
+Day 1, evening. Hilara asks Fēlīx who he is. Guests come from Syria, Africa and Gaul. In the kitchen he asks Tacita the same question. She does not know the answer, and shows him her pot of coins.
+
+- **Pattern:** *sum, es, est*; *ex Hispāniā*; *Hispānus, Hispāna*.
+- **Words:** sum, es, ego, tū, quis, unde, ex, ita, nesciō, quoque, vir, fēmina, nauta, serva, līber, gallus.
+- **Sound:** long i: *liber, līber*.
+- **Real:** the floor signs of the shippers' offices behind the theatre, CIL XIV 4549 (later than our story).
+- **Surprise:** at night a voice says *Gallus sum!*, "I am a Gaul" or "I am a cock". It is the raven.
+
+### 3. *Dā mihi pānem!* Order food and drink, and pay
+
+Day 2, noon. Fēlīx orders bread and cheese. The raven takes his last coin, so he must work in the tavern.
+
+- **Pattern:** *Dā mihi aquam*; *Vīsne vīnum an aquam?*; *cum, sine*; *Quantī cōnstat?*
+- **Words:** dā, vīsne, an, cum, sine, quantī cōnstat, vīnum, pānis, cāseus, olīva, mel, calidus, bonus, as, pecūnia, labōrā.
+- **Sound:** *-m* at the end: *vīnum, vīnō*.
+- **Real:** price list of the tavern (ours); on the culture page Hedone's list, CIL IV 1679.
+- **Surprise:** on the wall stands VERVS XXIIII. Fēlīx says *Nesciō*, and the raven repeats it all evening.
+
+### 4. *Hic nīdus est* Say what is mine and what is yours
+
+Day 3. A ring, a key and a sandal are gone. Hilara calls Fēlīx a thief: *Fūr!* Tacita climbs to the roof and finds a nest full of things. One by one they go back: *Hic ānulus meus est. Haec clāvis tua est.*
+
+- **Pattern:** *hic, haec, hoc*; *meus, mea, meum*; *tuus, tua, tuum*.
+- **Words:** hic, meus, tuus, cuius, fūr, nīdus, ānulus, clāvis, epistula, saccus, pōculum, lucerna, solea, novus.
+- **Sound:** *c* and *g* stay hard before *e* and *i*: *cāseus, Celer, gemma, fugit*.
+- **Real:** note about a lost pot, CIL IV 64 (*Urna aenea periit de taberna*). Open a source and read the text there first.
+- **Surprise:** the last thing in the nest is a letter with a white raven. Fēlīx says *Mea est!* and holds it upside down. The raven learns *Meum!*
+
+### 5. *Frātrem nōn habeō* Say who is in your family
+
+Day 4, the hot hours after noon. Hilara asks him: *Habēsne frātrem?* He says no. Tacita has no family that she knows, and says that the raven is her brother.
+
+- **Pattern:** *habeō, habēs, habet*; *frāter Vērī, domina Tacitae*.
+- **Words:** habeō, pater, māter, frāter, soror, fīlius, fīlia, puer, puella, parvus, magnus, amīcus, venit, legit.
+- **Sound:** long e: *venit, vēnit*; *legit, lēgit*.
+- **Real:** a gravestone from the Isola Sacra near Ostia, for example the tomb of the midwife Scribonia Attice. Open the record and give its number.
+- **Surprise:** alone with the raven he says it: *Vērus frāter meus est.* Next morning the raven calls *Frāter! Frāter!* and Hilara looks up.
+
+### 6. *Quot ōva?* Buy three things at the market (review)
+
+Day 5. Hilara sends Fēlīx for fish, eggs and figs with ten coins and the mule Celer. He bargains, counts and is proud.
+
+- **Pattern:** review of units 1 to 5; the numbers to ten.
+- **Words:** quattuor, quīnque, sex, septem, octō, novem, decem, quot, emō, macellum, piscis, ōvum, fīcus, mūlus, tardus, nimis.
+- **Sound:** review of the long vowels: say pairs from units 1, 2 and 5.
+- **Real:** shopping list, CIL IV 5380 (food for some days with prices). Open a source first. Or make one and say so.
+- **Surprise:** he has bought all three things, and comes home with two. *Ubi est fīcus?* Celer is slow, but he eats fast.
+
+### 7. *Nox* Talk about more than one
+
+Day 6. Amphorae arrive, and they must be counted: how many are full? At night Tacita picks up the letter that the raven has stolen again, and reads it aloud by the lamp.
+
+- **Pattern:** *amphora, amphorae*; *corvus, corvī*; *ōvum, ōva*; *sumus, estis, sunt*.
+- **Words:** sunt, multī, paucī, amphora, plēnus, vacuus, oculus, stēlla, nox, equus, aequus, iterum, vīcīnus, sed.
+- **Sound:** *ae* and *e*: *aequus, equus*.
+- **Real:** painted text on an oil amphora from Hispania, from Monte Testaccio, with its CIL XV number. Open a source first. Explain only origin and weight.
+- **Surprise:** *Tacita epistulam legit. Iterum legit. Tum tacet.* The raven has listened. We do not say what she read.
+
+### 8. *Quota hōra est?* Tell the hour and the day
+
+Day 7. Builders want their food at the fifth hour. Nobody agrees what hour it is.
+
+- **Pattern:** *hōra prīma*, *hōrā quīntā*; *hodiē, crās, herī*.
+- **Words:** hōra, prīmus, secundus, tertius, quārtus, quīntus, sextus, hodiē, crās, herī, māne, vesperī, diēs, nunc, sērō.
+- **Sound:** *h* at the start: *hōra, hodiē, herī*.
+- **Real:** the hours of a Roman day in Martial 4.8 (*Prima salutantes atque altera conterit hora*), two or three lines, cut short.
+- **Surprise:** three people give three hours. Seneca knew it: philosophers agree sooner than clocks (Apocolocyntosis 2). The raven cries *Hōra quīnta!* all day, and he is right once.
+
+### 9. *Tacita tacet* Talk about your day
+
+Day 8. Tacita has not talked for two days. Hilara calls a doctor. He asks what she does from morning to night.
+
+- **Pattern:** *-ō, -s, -t, -mus, -tis, -nt*; more than one thing: *-ōs, -ās, -a*.
+- **Words:** surgō, ambulō, portō, cēnō, dormiō, dīcō, faciō, audiō, videō, semper, saepe, numquam, medicus, tum.
+- **Sound:** stress: *amīcus, medicus*; *habēre, legere*.
+- **Real:** note: the day of Tacita, scratched on a wall in short lines (ours).
+- **Surprise:** the doctor lets her say a long *ā*, looks wise, and says: *Mihi nōmen est... tibi nōmen est Tacita. Tacita tacet. Nōmen atque ōmen!* He takes four asses for it.
+
+### 10. *Ubi est epistula?* Say where something is
+
+Day 10. Fēlīx cannot find his letter. He looks in the whole house, and the reader looks with a plan of the tavern.
+
+- **Pattern:** *in saccō, in arcā, sub lectō*; *Ubi est?*
+- **Words:** ubi, in, sub, hīc, ibi, culīna, cubiculum, lectus, arca, angulus, thermae, templum, forum, via.
+- **Sound:** short a and long ā at the end: *taberna, in tabernā*.
+- **Real:** a map: the plan of the tavern with labels (ours). For the culture page the Baths of Neptune and the barracks of the *vigilēs*, both new in these years.
+- **Surprise:** it is in the chest of Tacita. *Fūr est Albus!* she says. The raven says *Nesciō!* Now both of them have lied.
+
+### 11. *Ad portum* Go somewhere
+
+Day 12. Fēlīx and Tacita walk to Portus to ask for Vērus. She goes with him and hopes that they find nothing.
+
+- **Pattern:** *eō, īs, it, īmus, ītis, eunt*; *ad portum, in forum, per viam*.
+- **Words:** eō, quō, ad, per, portus, pharus, mare, nāvis, longē, prope, dextrā, sinistrā, bōs, bis.
+- **Sound:** *v* and *b*: *vīs, bis*; *vōs, bōs*.
+- **Real:** a coin or a mosaic with the lighthouse of Portus. The joke of the fig seller: *Cauneās*, "figs from Caunus", sounded like *cavē nē eās*, "watch out, don't go" (Cicero, De divinatione 2.84). Open the text first.
+- **Surprise:** *Vērus?* says the sailor. *Quis Vērus? Decem Vērī in portū sunt!* On the way home a fig seller shouts *Cauneās!* and Tacita stops.
+
+### 12. *Venī ad cēnam!* Invite somebody to dinner
+
+Day 14, the feast of Fors Fortuna. Hilara wants a full tavern. Everybody invites everybody. But the guests turn round at the door.
+
+- **Pattern:** *venī, venīte*; *nōlī, nōlīte* with *-re*.
+- **Words:** cēna, cibus, coquus, garum, piper, invītō, rogō, gustā, accumbe, nōlī, libenter, bene, male, fortūna.
+- **Sound:** stress in orders: *venīte, tacēte*, but *legite, dīcite*.
+- **Real:** the birthday invitation of Claudia Severa, Tab. Vindol. 291 (Britain, about the year 100), one or two lines.
+- **Surprise:** the raven sits over the door and calls *Nōlī venīre! Nōlī venīre!* Hilara asks: *Quis hoc docet?* Tacita looks into the soup.
+
+### 13. *Mihi placet* Say what you like
+
+Day 15. Fēlīx makes a plan: today Hilara will laugh. He brings a flute player, a rose and a story from the theatre.
+
+- **Pattern:** *mihi placet, mihi placent*; *amō* with a thing; *mihi placet cantāre*.
+- **Words:** placet, amō, cantō, saltō, lūdō, theātrum, fābula, tībia, rosa, dulcis, os, ōs, populus, pōpulus.
+- **Sound:** long o: *os, ōs*; *populus, pōpulus*.
+- **Real:** Martial 1.32, a poem of two lines: *Non amo te, Sabidi, nec possum dicere quare: hoc tantum possum dicere, non amo te.*
+- **Surprise:** nothing works. *Quid tibi placet, domina?* She thinks for a long time. *Mihi placet tacēre.*
+
+### 14. *Legere nōn possum* Say what you can and what you must
+
+Day 17. Hilara gives Fēlīx a list and says *Lege!* He says that the light is bad. Then he says the true thing.
+
+- **Pattern:** *possum, potes, potest* and *dēbeō* with *-re*.
+- **Words:** possum, dēbeō, legere, scrībere, natāre, currere, littera, tabula, stilus, facilis, difficilis, discō, doceō, ager, agger.
+- **Sound:** double consonants: *ager, agger*; also *anus, annus*.
+- **Real:** an alphabet scratched on a wall of Pompeii, with its CIL IV number. Open a source first. Say honestly how little we know about how many people could read.
+- **Surprise:** he gives her the letter: *Potesne hanc epistulam legere?* For the first time she has no quick answer. *Nōn possum. Sed tē docēre possum.*
+
+### 15. *Celer et equus* Compare two people
+
+Day 19. A race: Celer against the horse of a neighbour. While they wait, Hilara describes a man who owes her money.
+
+- **Pattern:** *altior, melior, tardior quam*; *altissimus*.
+- **Words:** quam, maior, minor, melior, peior, altus, longus, fortis, iuvenis, senex, similis, nāsus, capillus, vincit.
+- **Sound:** the consonant *i*: *iuvenis, iam, maior*.
+- **Real:** names of mules on the floor of the Baths of the Coachmen in Ostia: *Pudes, Podagrosus, Potiscus, Barosus* ([ostia-antica.org](https://www.ostia-antica.org/regio2/2/2-3.htm)). Read the exact text on the page.
+- **Surprise:** the finish is the stable, and it is dinner time. *Celer celerior est quam equus!* The first name comes true. And Hilara looks at the nose of Fēlīx.
+
+### 16. *Ōlim* Tell how life was
+
+Day 21, a quiet evening, no guests. Hilara talks about the years when she was a slave. This unit has no gag before the last page.
+
+- **Pattern:** *eram, erās, erat*; *labōrābam, habēbat*.
+- **Words:** ōlim, tunc, annus, dominus, lībertās, līberta, pretium, tristis, laetus, cūr, quod, cotīdiē, iam, rīsus.
+- **Sound:** *-m, -s, -t* at the end: *eram, erās, erat*.
+- **Real:** a gravestone from Ostia that a freedwoman or a freedman put up, with its CIL XIV or EDR number. Open the record first.
+- **Surprise:** *Ōlim rīdēbam.* Her owner called her Hilara and wanted to hear her laugh. *Rīsus meus est.* "My laugh is mine." Then the raven says *Tacē!*, and she gives him a fig.
+
+### 17. *Epistulam lēgī* Say what you did
+
+Day 22. The raven says two things together: *Nōlī venīre! Vērus!* Fēlīx asks from whom he has that.
+
+- **Pattern:** *lēgī, lēgistī, lēgit*; *vēnī, vīdī, dīxī, fēcī, audīvī*.
+- **Words:** lēgī, vēnī, vīdī, dīxī, fēcī, audīvī, quī, cui, verbum, vērum, nihil, quandō, clāmō, īrātus.
+- **Sound:** *qu* and *c*: *quī, cui*.
+- **Real:** *Veni, vidi, vici*, the board that Caesar carried in a triumph (Suetonius, Divus Iulius 37). Check the text there.
+- **Surprise:** *Tacita, cui dīxistī?* *Corvō.* *Et quid mihi dīxistī?* *Nihil.* The same lines show both faults: he lied about his brother, she kept silent about the letter.
+
+### 18. *Ignōsce mihi* Ask for a favour, and say thank you
+
+Day 23 and 24. Fēlīx sleeps at the harbour. Tacita comes with bread and says sorry. He tells Hilara the truth about Vērus.
+
+- **Pattern:** *dā, ignōsce, adiuvā mihi* or *mē* with *quaesō*; *grātiās tibi agō, grātiās eī agō*.
+- **Words:** quaesō, ignōsce, adiuvā, accipe, crēde, redī, age, dōnum, manus, sōlus, lacrima, adhūc, amīcitia, tam.
+- **Sound:** *gn* and *ng*: *ignōsce, magnus, longus*.
+- **Real:** note: Tacita writes in large letters the first words that Fēlīx reads alone: *IGNOSCE. REDI.* (ours).
+- **Surprise:** he says to Hilara with a red face: *Vērus frāter meus est.* She goes on washing cups. *Sciō. Nāsum habēs.* And to Tacita: *Nōlī legere. Docē mē!*
+
+### 19. *Vērus Fēlīcī s. d.* Read a wall and a letter
+
+Day 26. First he reads walls, slowly and aloud, and is happy about each letter. Then he sits down on the steps and opens the letter.
+
+- **Pattern:** *Vērus Fēlīcī s. d.*, *Valē*; the short forms on walls.
+- **Words:** salūtem dīcit, suus, cārus, pariēs, scrīpsit, mittō, domum, maneō, oleum, exspectō, tandem, intellegō, fortasse, habitō.
+- **Sound:** none new. Read the letter aloud with all long vowels, though none is written.
+- **Real:** the letter (ours, text above), and two real wall texts with CIL numbers. Also Juvenal 7.202: *felix ille tamen corvo quoque rarior albo*, "but that lucky man is rarer than a white raven".
+- **Surprise:** *Nōlī venīre.* The brothers have passed each other on the sea. He has read it alone, and it is bad news, and he laughs, because he has read it. Then he reads on: *redeō*, "I am coming back".
+
+### 20. *Corvus albus* Tell a friend about your week (review)
+
+Day 28. A ship from Gades is in the harbour. Fēlīx tells what has happened since Tacita emptied the jug. Vērus stands in the door with oil and pays. Tacita puts her pot of coins on the counter.
+
+- **Pattern:** review of all: how it was, what happened, how it is now.
+- **Words:** farīna, cecidit, rīsit, reddidit, omnēs, tōtus, subitō, gaudium, vīta, post, ante, fīnis, fēlīciter, lībera estō.
+- **Sound:** review: the reader reads one page aloud and records it.
+- **Real:** the first text of unit 1 again, the sign AD CORVVM ALBVM. Now the reader sees why.
+- **Surprise:** the raven dives after a fig, falls into the flour and comes out white. *Ecce corvus albus!* Hilara laughs, and she cannot stop. When she says *Lībera estō* to Tacita, Tacita has no word. *Tacita tacet.*
+
+## Facts to check before you write
+
+- A ship could go from Gades to Ostia in seven days (Pliny, Natural History 19.4: *Gadis ab Herculis columnis septimo die Ostiam adferat*). I read it in the text. It is a best case.
+- Unit 20: a woman could free a slave. A person freed among friends under the age of 30 did not always become a full citizen (Gaius, Institutes 1). Open the text, and keep it to two sentences on the culture page.
+- Unit 12: Fors Fortuna, 24 June, with people on the Tiber (Ovid, Fasti 6.773 and after). Open the text first.
+- Units 1 to 3 have their sources on the page.
