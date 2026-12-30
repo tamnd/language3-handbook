@@ -13,3 +13,12 @@ culture-2: {show: "an old and a new name of the city together, or the central po
 giao-vien: {show: a Vietnamese teacher in front of a class, search: [giáo viên lớp học Việt Nam, Vietnam teacher classroom]}
 ky-su: {show: an engineer in Vietnam at a computer or on a building site, search: [kỹ sư Việt Nam, Vietnam engineer]}
 ban-banh-mi: {show: hands that give a filled bánh mì over the glass of a stand, search: [bán bánh mì, banh mi seller Vietnam]}
+opener-3: {show: "a table of a street café in Saigon with several drinks, coffee and iced tea", search: [cà phê vỉa hè Sài Gòn, Vietnam street cafe drinks, trà đá cà phê]}
+story-3: {show: three or four glasses of coffee with and without milk that stand side by side, search: [Vietnamese coffee glasses, cà phê đá cà phê sữa đá]}
+culture-3: {show: Vietnamese notes of 20.000 and 500.000 đồng side by side (check the rules for pictures of money), search: [Vietnamese dong banknotes, 500000 dong, 20000 dong polymer]}
+tra: {show: a glass of Vietnamese iced tea, search: [trà đá, Vietnam iced tea glass]}
+sua-dac: {show: thick sweet milk that runs from a can or a spoon, search: [sữa đặc, sweetened condensed milk]}
+da: {show: ice cubes or crushed ice in a glass, search: [ice cubes glass, nước đá]}
+duong: {show: white or brown sugar in a bowl, search: [sugar bowl, đường]}
+banh-mi: {show: one filled bánh mì, search: [bánh mì Sài Gòn, bánh mì thịt]}
+ly: {show: an empty glass as street cafés in Vietnam use it, search: [ly thuỷ tinh, drinking glass Vietnam]}
