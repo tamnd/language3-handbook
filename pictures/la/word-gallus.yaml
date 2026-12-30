@@ -1,0 +1,22 @@
+id: la/word-gallus
+file: word-gallus.svg
+title: 'Drawing: cock'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a cock from the side.'
+  vi: 'Biểu tượng: một con gà trống nhìn từ bên cạnh.'
+  zh: 图标：一只公鸡的侧面。
+people: 'no'
+language: la
+role: icon
+sha256: 6a45bab28467d6f28ed4d9f5143c5c0e58273a6545904eb77e1745223eaf38d5
+retrieved: '2026-12-31'
