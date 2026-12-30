@@ -1,0 +1,23 @@
+id: sjn/word-teng-narbeleth
+file: word-teng-narbeleth.svg
+title: 'Tengwar: Narbeleth'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 537
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word Narbeleth in tengwar.'
+  vi: 'Từ Narbeleth viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 Narbeleth。
+people: 'no'
+language: sjn
+role: icon
+sha256: 223210f065456f93e1ec2cffe5f19d766f62381365c4b25319b487b67264bf80
+retrieved: '2026-12-31'

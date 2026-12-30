@@ -92,10 +92,10 @@ def unit(n, **change):
 
 
 class Method(unittest.TestCase):
-    def book(self, *units, target="vi", learner="en", folder=None):
+    def book(self, *units, target="vi", learner="en", level="A1", folder=None):
         folder = folder or pathlib.Path(self.enterContext(tempfile.TemporaryDirectory()))
         folder.mkdir(exist_ok=True)
-        (folder / "book.yaml").write_text(yaml.safe_dump({"name": "x", "target": target, "learner": learner, "title": "T", "subtitle": "S", "own_name": "V", "level": "A1", "people": {"an": {"name": "An", "voice": "f1"}}}))
+        (folder / "book.yaml").write_text(yaml.safe_dump({"name": "x", "target": target, "learner": learner, "title": "T", "subtitle": "S", "own_name": "V", "level": level, "people": {"an": {"name": "An", "voice": "f1"}}}))
         for n, text in enumerate(units, 1):
             (folder / f"{n:02}.md").write_text(text, encoding="utf-8")
         return Book(folder)
@@ -119,6 +119,11 @@ class Method(unittest.TestCase):
 
     def test_the_start(self):
         self.has(method.report(self.book(unit(1, start=RECALL)))[0], "opens with first")
+        both = "first\nWho stands there?\n:::\n\n::: " + RECALL
+        self.has(method.report(self.book(unit(1, start=both)))[0], "only from level A2")
+        faults = method.report(self.book(unit(1, start=both), level="A2"))[0]
+        self.assertNotIn("recall", str(faults))
+        self.assertNotIn("opens with", str(faults))
         long = RECALL.replace("Ask again.", "You stand at the stall in the rain and you want to ask one more time.")
         faults = method.report(self.book(unit(1), unit(2, start=long.replace("Ask for tea. | *Em muốn sữa.*\n", ""))))[0]
         self.has(faults, "four lines")
@@ -175,7 +180,7 @@ class Method(unittest.TestCase):
         self.has(look, "speaks of a picture")
 
     def test_the_word_is_found_with_another_end(self):
-        for word, target, text in (("caseus", "la", "Da mihi caseum."), ("līber, lībera", "la", "Hilara lībera est."), ("a / an", "en", "It is an egg."), ("nuevo", "es", "Soy nueva."), ("¿cómo te llamas?", "es", "¿Cómo te llamas?"), ("飲む", "ja", "お茶を飲みます。"), ("和", "zh", "茶和水"), ("학생", "ko", "저는 학생이에요.")):
+        for word, target, text in (("caseus", "la", "Da mihi caseum."), ("līber, lībera", "la", "Hilara lībera est."), ("a / an", "en", "It is an egg."), ("nuevo", "es", "Soy nueva."), ("novo", "pt", "Ela é nova."), ("o pão", "pt", "Eu quero pão."), ("a rede", "pt", "Estou na rede."), ("¿cómo te llamas?", "es", "¿Cómo te llamas?"), ("飲む", "ja", "お茶を飲みます。"), ("和", "zh", "茶和水"), ("학생", "ko", "저는 학생이에요.")):
             self.assertTrue(method.finder(word, target).search(text), word)
         self.assertFalse(method.finder("an", "vi").search("Anh ăn bánh."))
         self.assertFalse(method.finder("이", "ko").search("아이"))

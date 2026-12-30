@@ -1,0 +1,23 @@
+id: sjn/word-teng-bragol
+file: word-teng-bragol.svg
+title: 'Tengwar: bragol'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 453
+height: 169
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word bragol in tengwar.'
+  vi: 'Từ bragol viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 bragol。
+people: 'no'
+language: sjn
+role: icon
+sha256: 752888abee0d3e650bfbd6fd8cba1b1d808d72565c079fb71e47846082e9421a
+retrieved: '2026-12-31'

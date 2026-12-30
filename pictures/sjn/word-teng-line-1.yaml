@@ -1,0 +1,23 @@
+id: sjn/word-teng-line-1
+file: word-teng-line-1.svg
+title: 'Tengwar: Echuir. Linnathon allen.'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 440
+height: 459
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word Echuir. Linnathon allen. in tengwar.'
+  vi: 'Từ Echuir. Linnathon allen. viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 Echuir. Linnathon allen.。
+people: 'no'
+language: sjn
+role: icon
+sha256: b725b429c16847e26c6c3e26715b34885351fcb6636cdc405bf5d037746c271a
+retrieved: '2026-12-31'

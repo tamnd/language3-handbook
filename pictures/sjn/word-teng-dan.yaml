@@ -1,0 +1,23 @@
+id: sjn/word-teng-dan
+file: word-teng-dan.svg
+title: 'Tengwar: dan'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 162
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word dan in tengwar.'
+  vi: 'Từ dan viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 dan。
+people: 'no'
+language: sjn
+role: icon
+sha256: a985a9fb7961f51fb09787b054238ee558f7316236dcfc7f48bf851ba3c18052
+retrieved: '2026-12-31'

@@ -1,0 +1,23 @@
+id: sjn/word-teng-onnen
+file: word-teng-onnen.svg
+title: 'Tengwar: onnen'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 128
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word onnen in tengwar.'
+  vi: 'Từ onnen viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 onnen。
+people: 'no'
+language: sjn
+role: icon
+sha256: 37b7d7452083d569aa7935313831195c7ef2cce6974749f9149f0b9ea236ec7d
+retrieved: '2026-12-31'
