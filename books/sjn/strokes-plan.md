@@ -1,4 +1,4 @@
-# The script blocks for units 1 to 6
+# The script blocks for units 1 to 10
 
 The press does not know the block `strokes` yet. When it does, put each part below at the end of the write step of its unit, before the culture page, and delete this file. The mode, the sources and the plan for all 20 units are in `story.md`, "The script". The order of the strokes follows the arrows of [Amanye Tenceli, Tengwar Calligraphy](https://at.boktypografen.se/teng_calligraphy.htm), formal book-hand.
 
@@ -112,6 +112,82 @@ word: calar | quesse, lambe with a, óre with a
 :::
 
 *Nîn* "wet" and *nín* "my" look the same in this script. Only the sentence helps.
+
+## Unit 7
+
+### More than one, in tengwar
+
+The mark for *y* is two dots. So *mellon* and *mellyn* differ only over the last letter.
+
+::: strokes Write mellyn
+hwesta | ch | breeze | First the bow, then a stem that goes up high, then a roof: a d with a hat.
+anto | dh | mouth | A tall stem and two bows. No floor.
+the mark for y | y | two dots | Two dots side by side.
+word: mellyn | malta, lambe with e and the line inside, númen with y
+word: edhil | anto with e, lambe with i
+word: orch | rómen with o, hwesta
+word: yrch | rómen with y, hwesta
+word: pith | parma, thúle with i
+word: edain | ando with e, anna with a, númen
+:::
+
+Write *mellon* and *mellyn* side by side. How much must you change?
+
+## Unit 8
+
+### A blue letter
+
+::: strokes Write Têw luin
+vala | w | angelic power | A short stem, one bow, and a floor: parma that stops at the line.
+ampa | v | hook | A tall stem, two bows, and a floor: anto with a floor.
+anna with u | ui | gift | You know anna. Now the hook for u goes over it.
+the line above | n or m before another letter | one more sound | Draw it over the letter that comes after the n. The vowel mark goes above the line.
+word: têw | tinco, ára with e, vala
+word: luin | lambe, anna with u, númen
+word: and | ando with a and the line above
+word: vorn | ampa, rómen with o, númen
+word: calen | quesse, lambe with a, númen with e
+word: bain | umbar, anna with a, númen
+:::
+
+## Unit 9
+
+### What do you do?
+
+::: strokes Write Man ceril
+anna with e | ei | gift | Anna again. The short stroke for e goes over it.
+word: man | malta, númen with a
+word: ceril | quesse, rómen with e, lambe with i
+word: cerin | quesse, rómen with e, númen with i
+word: teithon | tinco, anna with e, thúle, númen with o
+word: laston | lambe, silme nuquerna with a, tinco, númen with o
+word: henion | hyarmen, númen with e, yanta, númen with o
+:::
+
+One new sign only. *Cerin* and *ceril* differ in the last letter, as in our letters. Now write the blue note of this unit.
+
+For the press: the plan also has two dots for the stop and the sign for a question here. The letter data has no drawing for them yet. Add them only with a source for the shapes.
+
+## Unit 10
+
+### Under the table
+
+::: strokes Write Nu i hardh
+yanta with a | ae | bridge | You know yanta. Now the three dots go over it.
+ñwalme | ng at the end | torment | Two bows, a short stem on the right, and a roof: ungwe that stops at the line.
+word: nu | númen, telco with u
+word: hardh | hyarmen, rómen with a, anto
+word: ring | rómen, ñwalme with i
+word: saeb | silme, yanta with a, umbar
+word: laew | lambe, yanta with a, vala
+word: novaer | númen, ampa with o, yanta with a, óre
+word: lost | lambe, silme nuquerna with o, tinco
+word: pant | parma, tinco with a and the line above
+:::
+
+The table of this way of writing has a hole at *ng*, and at *w* too. Learners filled *ñwalme* and *vala* in from the pattern of the table.
+
+For the press: the plan also has one dot for the comma here. The letter data has no drawing for it yet.
 
 ## Sources for these blocks
 
