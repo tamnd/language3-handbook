@@ -1,0 +1,23 @@
+id: vi/gio
+file: gio.svg
+title: 'Phosphor: basket'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a basket.'
+  vi: 'Biểu tượng: một cái giỏ.'
+  zh: 图标：一个篮子。
+people: 'no'
+language: vi
+role: icon
+sha256: 72a67275c6f57e903f997943a544034afbc1ded9d476b0c76b66e5f6e2811312
+retrieved: '2026-12-30'
