@@ -11,3 +11,8 @@ word-seonsaengnim: {show: "an icon: a teacher at a blackboard", search: [icon]}
 word-hwajangsil: {show: "an icon: a toilet", search: [icon]}
 word-angyeong: {show: "an icon: a pair of glasses", search: [icon]}
 word-mun: {show: "an icon: a door", search: [icon]}
+word-chaek: {show: "an icon: a book", search: [icon]}
+word-gabang: {show: "an icon: a backpack", search: [icon]}
+word-usan: {show: "an icon: an umbrella", search: [icon]}
+word-sinbal: {show: "an icon: a sports shoe", search: [icon]}
+word-haendeupon: {show: "an icon: a mobile phone", search: [icon]}
