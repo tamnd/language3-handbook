@@ -23,3 +23,4 @@ face-seller: {show: "a drawn woman of 58, Korean, short curly hair, an apron and
 word-uija: {show: "an icon: a chair", search: [icon]}
 face-fixer: {show: "a drawn man of 55, Korean, a cap and a tape measure", search: [drawing]}
 word-gyeran: {show: "an icon: an egg", search: [icon]}
+word-jigeum: {show: "an icon: a clock", search: [icon]}
