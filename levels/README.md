@@ -25,6 +25,7 @@ The base for all is the [CEFR](https://www.coe.int/en/web/common-european-framew
 | English | A2 Key, B1 Preliminary, B2 First, C1 Advanced, C2 Proficiency (Cambridge), and IELTS | word list of A2 Key, August 2025 | IELTS says that its scores and the CEFR do not match exactly |
 | Spanish | DELE A1 to C2 (Instituto Cervantes), and SIELE | calendar of DELE for 2027; pages read in December 2026 | DELE has one examination for each level. SIELE is one examination with points and stops at C1. The Plan curricular gives the forms of Spain first and marks the others. We teach the forms of Mexico first and mark those of Spain |
 | Portuguese | CAPLE (Universidade de Lisboa): ACESSO, CIPLE, DEPLE, DIPLE, DAPLE and DUPLE, A1 to C2; and Celpe-Bras (Inep, Brazil) | list of CAPLE, read in December 2026; edital of Celpe-Bras for 2026/2, July 2026 | CAPLE has one examination for each level, for the Portuguese of Portugal. Celpe-Bras is one examination with four results. Its first result, *Intermediário*, lies near B1, so Brazil has no examination for A1 and A2. We teach the forms of Brazil first and mark those of Portugal |
+| French | DELF A1 to B2 and DALF C1 and C2 (France Éducation international) | pages read in December 2026 | One examination for each level. The learner needs 50 of 100 points, and some points in each part. We teach the French of France first and mark the forms of Belgium, Switzerland, Québec and West Africa |
 | Italian | the *Profilo della lingua italiana* (Spinelli and Parizzi, 2010); CILS (Università per Stranieri di Siena), CELI (Università per Stranieri di Perugia) and PLIDA (Società Dante Alighieri), A1 to C2 | tables of grammar of the Profilo; profile of CILS A1 and leaflet of CELI, read in December 2026; syllabus of PLIDA 2021/22 | Each of the three has one examination for each level. The Profilo stops at B2. CILS A1 asks for the *passato prossimo*. The Profilo has it in A2, and so do we |
 | Chinese | HSK, levels 1 to 9 | syllabus of November 2025, in use from July 2026 | The syllabus names no CEFR level. The match below is an estimate of others |
 | Japanese | JLPT, and the JF Standard | report of results with CEFR levels, from December 2025 | The JLPT tests no speaking and no writing. The CEFR level in its report is for listening and reading |
@@ -44,7 +45,7 @@ How they lie beside each other:
 | C1 | bậc 5 | C1 Advanced, IELTS from about 7 | HSK 6 | N1 from 142 | TOPIK 5 | KER C1 | Advanced High to Superior |
 | C2 | bậc 6 | C2 Proficiency, IELTS from 8.5 | HSK 7 to 9 | none | TOPIK 6 | KER C2 | Distinguished |
 
-Spanish needs no column: each DELE examination has the name of its CEFR level. Portuguese needs none either: CAPLE has one examination for each level from A1 to C2. The four results of Celpe-Bras are *Intermediário*, *Intermediário Superior*, *Avançado* and *Avançado Superior*. Schools and a course plan of the foreign ministry of Brazil put them beside B1, B2, C1 and C2. This is an estimate: the edital of Inep names no CEFR level. Italian needs no column: CILS, CELI and PLIDA have one examination for each level, and CELI counts from CELI Impatto (A1) and CELI 1 (A2) to CELI 5 (C2).
+Spanish needs no column: each DELE examination has the name of its CEFR level. Portuguese needs none either: CAPLE has one examination for each level from A1 to C2. French needs none: the names of DELF and DALF have the CEFR level in them. The four results of Celpe-Bras are *Intermediário*, *Intermediário Superior*, *Avançado* and *Avançado Superior*. Schools and a course plan of the foreign ministry of Brazil put them beside B1, B2, C1 and C2. This is an estimate: the edital of Inep names no CEFR level. Italian needs no column: CILS, CELI and PLIDA have one examination for each level, and CELI counts from CELI Impatto (A1) and CELI 1 (A2) to CELI 5 (C2).
 
 This table helps to find a level. It does not say that a person who has read our book passes the examination. No examination body has read or approved our books. Do not write "HSK 1 book" or "passes N5" on a cover.
 
@@ -53,6 +54,7 @@ This table helps to find a level. It does not say that a person who has read our
 | Language | Highest | Why |
 | --- | --- | --- |
 | English, Spanish, Chinese, Vietnamese | C2 | An official frame or an examination describes this level |
+| French | C2 | DALF C2 is an examination at this level. The writers of our C2 book need people who write in French as editors, and we have none yet |
 | Japanese | C2 | The CEFR describes it. But the last level with a report is C1, so nobody can check our C2 against an examination |
 | Esperanto | C2 | UEA examines it. Texts for it are fewer than for a large language |
 | Portuguese | C1 for now | DUPLE of CAPLE and *Avançado Superior* of Celpe-Bras lie at C2. But a C2 workshop needs two groups of people who write in Portuguese as editors, one in Brazil and one in Portugal, and we have none |
@@ -74,13 +76,14 @@ All numbers count from zero, so A2 includes A1. "Use" means words from the word 
 | C1 | 2 | 32 | 25 |
 | C2 | 1 | 12 longer workshops with real texts | no number |
 
-Vietnamese, English, Spanish, Chinese, Japanese and Esperanto have this shape. Portuguese, Italian, Korean and Latin have it up to C1. Sindarin has two books with 20 units.
+Vietnamese, English, Spanish, French, Chinese, Japanese and Esperanto have this shape. Portuguese, Italian, Korean and Latin have it up to C1. Sindarin has two books with 20 units.
 
 | Language | Words to use, A1 / A2 / B1 / B2 / C1 | Words to know, A1 / A2 / B1 / B2 / C1 / C2 | Signs |
 | --- | --- | --- | --- |
 | Vietnamese | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,100 / 2,500 / 4,500 / 7,000 / open | the 29 letters and 5 marks of tone, in A1 |
 | English | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,500 / 4,500 / 7,000 / open | the alphabet, and for Chinese readers the hand, in A1 |
 | Spanish | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,500 / 4,500 / 7,000 / open | the 27 letters and the accent mark, in A1 |
+| French | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,500 / 4,500 / 7,000 / open | the 26 letters, the marks, *ç* and *œ*, in A1 |
 | Portuguese | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,500 / 4,500 / 7,000 | the 26 letters, the marks and *ç*, in A1 |
 | Italian | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,500 / 4,500 / 7,000 | the 21 letters, the five letters of guests (j, k, w, x, y) and the marks on the last letter, in A1 |
 | Chinese | 280 / 620 / 1,250 / 2,000 / 2,800 | 500 / 1,000 / 2,200 / 4,000 / 6,500 / 11,000 | to write 160 / 320 / 550 / 800 / 1,000 / 1,200, to read 300 / 500 / 1,000 / 1,900 / 2,600 / 3,100 |
@@ -153,6 +156,8 @@ Read in December 2026, if nothing else is written.
 - Japan Foundation, [news about the CEFR level in the JLPT report](https://www.jpf.go.jp/e/project/japanese/teach/tsushin/news/202601.html).
 - Instituto Cervantes, [Plan curricular](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm), 2006: grammar, sounds, functions and notions of A1 to C2. We compared our order with it and copied no list.
 - Instituto Cervantes, [DELE](https://cervantes.org/es/examenes/dele), calendar of 2027, and the [page about DELE in the Spanish Wikipedia](https://es.wikipedia.org/wiki/Diplomas_de_Espa%C3%B1ol_como_Lengua_Extranjera) for the parts of each examination. [SIELE](https://siele.org/en/web/guest/examenes), with the points for each level.
+- France Éducation international, the pages of [DELF A1](https://www.france-education-international.fr/en/diplome/delf-tout-public/niveau-a1), [A2](https://www.france-education-international.fr/en/diplome/delf-tout-public/niveau-a2), [B1](https://www.france-education-international.fr/en/diplome/delf-tout-public/niveau-b1) and [B2](https://www.france-education-international.fr/en/diplome/delf-tout-public/niveau-b2), and of [DALF C1](https://www.france-education-international.fr/en/article/dalf-c1) and [C2](https://www.france-education-international.fr/en/article/dalf-c2), for the parts, the times and the points.
+- Eaquals and CIEP, [Inventaire linguistique des contenus clés des niveaux du CECRL](https://www.eaquals.org/wp-content/uploads/Inventaire_ONLINE_full-1.pdf), 2015: contents for French by level, A1 to C1. We compared our order with it and copied no list.
 - Universidade de Lisboa, [examinations of CAPLE](https://caple.letras.ulisboa.pt/exames), and the [page about CAPLE in the English Wikipedia](https://en.wikipedia.org/wiki/CAPLE) for the CEFR level and the parts of each one.
 - Inep, [edital 92 of 8 July 2026](https://abmes.org.br/arquivos/legislacoes/Edital-inep-092-2026-07-08.pdf) for Celpe-Bras 2026/2, in the copy of ABMES: the parts of the examination (3.2 and 3.3) and its four results (15.3). FUNAG, [course plan for Portuguese](http://funag.gov.br/loja/download/Cartilha%201-DIGITAL.pdf): it puts the results beside the CEFR and says that this is only near.
 - Instituto Camões, the *Referencial* for Portuguese as a foreign language. Its licence allows no changed copy, so we name it and take nothing from it. We have not compared our order with it yet.
@@ -169,4 +174,4 @@ Read in December 2026, if nothing else is written.
 - Cambridge English, [vocabulary list of A2 Key](https://www.cambridgeenglish.org/images/506886-a2-key-2020-vocabulary-list.pdf), August 2025, and the [IELTS page about the CEFR](https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr).
 - [Eldamo](https://eldamo.org) by Paul Strack: 1,396 Sindarin words, 944 names and 119 phrases in the lists of Tolkien's later years.
 
-**Not opened.** The JF Standard: its site is closed until 4 January 2027. The JLPT site is closed too, so the levels of the JLPT come from the news page above. The hours of Goethe and Cambridge on their own pages, and the pages of the FSI, did not open. The guidelines of CILS (*Linee guida CILS*, 2009) did not open, so we read only its profile of A1.
+**Not opened.** The JF Standard: its site is closed until 4 January 2027. The JLPT site is closed too, so the levels of the JLPT come from the news page above. The hours of Goethe and Cambridge on their own pages, and the pages of the FSI, did not open. The guidelines of CILS (*Linee guida CILS*, 2009) did not open, so we read only its profile of A1. For French we did not read the reference level descriptions of Beacco and Porquier (Didier, A1 in 2007), which are books.
