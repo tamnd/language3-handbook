@@ -15,3 +15,4 @@ people:
   albus: {name: Albus, age: 9, voice: m1, about: "He is a raven, and he says what he hears. His name means white. Look at him."}
   rogata: {name: Rogāta, age: 50, voice: f2, about: "She sells fish at the market and has four daughters. Her name is common in Africa and means asked for. Nobody asks her for a lower price twice."}
   medicus: {name: Medicus, age: 60, voice: m2, about: "He is a doctor, and he comes when you call. He sees everything, except what is wrong."}
+  verus: {name: Vērus, age: 30, voice: m2, about: "He is the brother of Fēlīx, with the same nose. His name means true. He owes Hilara twenty-four denarii."}
