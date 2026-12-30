@@ -70,7 +70,7 @@ Small parts. If one of them must speak in a `talk`, add the person to `book.yaml
 
 **The three Esperanças.** *Esperança* is "hope", and also a name for a woman. *Esperança II* is the boat. *Esperança I* lies in the river (unit 2). *Esperança III* is the baby (unit 20). Nobody says this name before unit 20: Hạnh only says "the baby".
 
-**The name Hải.** The *h* of Portuguese is silent, so *Hải* on paper is read *Ai*, and *ai!* is "ouch!". The sound _h_ is written *r* at the start of a word, so his name becomes *Raí*, as the footballer. The joke is in units 1 and 2, and comes back only in 15 and 20.
+**The name Hải.** The *h* of Portuguese is silent, so *Hải* on paper is read *Ai*, and *ai!* is "ouch!". The joke needs the paper: Bia reads the name in her notebook, and Seu Raimundo reads it on the ticket. Who only hears the name says *Raí* at once. The sound _h_ is written *r* at the start of a word, so his name becomes *Raí*, as the footballer. The joke is in units 1 and 2, and comes back only in 15 and 20.
 
 **The name Socorro** is short for *Maria do Socorro*, and *socorro!* is also "help!". Unit 4 uses it, and then it rests.
 
@@ -137,9 +137,9 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 ### 1. Meu nome é...
 
 - Goal: greet a person, say your name, ask for a name.
-- Happens: the port of Manaus, Wednesday morning. Bia writes the names of all passengers. Hải writes his name for her, and she reads *Ai*: ouch. With an *r* it works. A man with the cap of a captain gives orders at the door. He is a passenger.
+- Happens: the port of Manaus, Wednesday morning. Bia writes the names of all passengers. Hải writes his name for her, and she reads *Ai*: ouch. With an *r* it works. A man with the cap of a captain reads the tickets at the door, and reads *Ai* too. He is a passenger.
 - Pattern: *Meu nome é ... Eu sou ...* Second small thing: *não* before the verb.
-- Words: *oi, bom dia, tchau, prazer, obrigado / obrigada, sim, não, eu, você, sou, é, meu nome é, como é seu nome?*
+- Words: *oi, tudo bem?, bom dia, tchau, prazer, obrigado / obrigada, sim, não, eu, você, sou, é, meu nome é, como é seu nome?*
 - Sound: the first vowel through the nose, *não*. *R* at the start is _h_, and *h* is nothing. Real: the board at the boat. Culture: Raí and his brothers.
 - In Portugal: *Chamo-me ...*
 - Surprise: the boat is *Esperança II*. Where is *Esperança I*? Seu Raimundo looks at the river.
@@ -151,7 +151,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - Happens: Hải looks for his bed. On this boat one has a hammock, and his hammock is in Vietnam. He buys one at the last minute, without a rope. Seu Raimundo gives him one. He makes a perfect knot and falls: *Ai!* "Yes", says Bia, "that is your name."
 - Pattern: *está no ..., está na ...* Second small thing: *estou*.
 - Words: *onde?, estou, está, no / na, aqui, ali, desculpa, o barco, o rio, a rede, a corda, o banheiro, a cozinha, a porta*.
-- Sound: *de* and *te* at the end are "jee" and "chee"; the weak *o* is "oo". Real: the signs of the decks. Culture: how one hangs a hammock on this boat.
+- Sound: *de* and *te* at the end are "jee" and "chee"; the weak *o* is "oo". One line says that *está* is often *tá* in quick talk; the book writes *está*. Real: the signs of the decks. Culture: how one hangs a hammock on this boat.
 - In Portugal: *a casa de banho*.
 - Surprise: *Esperança I* is *no rio*. *No* is "on" and also "in". And the pilot is here: Seu Raimundo.
 - Covers: a1-estar-place, a1-em-no, a1-hear-place, a1-read-sign.
@@ -229,7 +229,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - Pattern: *Gosto de ..., gosto do ..., gosto da ...* Second small thing: *a gente gosta*.
 - Words: *gostar de, a gente, dançar, ouvir, ler, jogar dominó, o jogo, muito, pouco, triste, alegre, porque, também não, a voz*.
 - Sound: *o* and *a* melt with *de*. Real: a list of songs, invented. Culture: *carimbó* and *brega* of Pará.
-- On the river: *Égua!* for surprise, in Pará.
+- On the river: *Égua!* for surprise, in Pará. The note says that it is a word of the region: in other places it can be a strong word. The reader from Belém must agree.
 - Surprise: "What a sad song on Wednesday", says one. "Sad? It was funny", says another. Hải writes: one of the two lies.
 - Covers: a1-likes, a1-gostar, a1-too, a1-a-gente.
 
