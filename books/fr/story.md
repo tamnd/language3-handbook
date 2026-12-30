@@ -190,12 +190,12 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 8. Vingt et une heures
 
 - Goal: say and ask the time, make an appointment.
-- Happens: Tuesday. The letter says 21 h. So they wait at nine in the evening in front of the shop, with four chairs that Riri has brought.
+- Happens: Tuesday. Hélène reads the page for the first time: 21 h is tonight. Hugo thinks of nine in the morning. So they wait at nine in the evening in front of the shop, with four chairs that Riri has brought.
 - Pattern: *Il est neuf heures. À vingt et une heures.* Second small thing: *de ... à ...*
-- Words: *l'heure, il est, à, midi, le matin, le soir, ce soir, demain, maintenant, en retard, attendre, un chat, et demie*.
-- Sound: *neuf heures* with a _v_. Real: the chat of the street. Culture: 21 h on paper and *neuf heures* in the mouth.
-- Riri: *Personne. Pas ce soir.*
-- Surprise: at nine exactly the door opens. It is the cat.
+- Words: *une heure, neuf, midi, et demie, le matin, ce soir, demain, maintenant, j'attends, en retard, une chaise, un chat*.
+- Sound: *neuf heures* with a _v_. Real: the chat of the street. Culture: the noon cannon of Nice.
+- Riri: *Pas ce soir.* Hélène thinks that he speaks of coffee.
+- Surprise: at nine exactly the door opens. It is the cat, and it is not late. One after the other they go home. Vy waits with the cat on the fourth chair and says *Pas ce soir* too. Riri does not wait: he sleeps.
 - Covers: a1-time, a1-clock, a1-read-message.
 
 ### 9. Une boîte noire
