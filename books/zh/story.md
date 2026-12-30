@@ -1,6 +1,6 @@
 # The red chair in Nanning: the plan of book 1
 
-This file is the plan for the writers of the units 11 to 20. Units 1 to 10 are written. Each writer can start at once: the words, the pattern, the sound and the facts of the story are fixed here. A writer can change a scene, but not the words, the last line of a unit or a fact below.
+This file is the plan for the writers of the units 16 to 20. Units 1 to 15 are written. Each writer can start at once: the words, the pattern, the sound and the facts of the story are fixed here. A writer can change a scene, but not the words, the last line of a unit or a fact below.
 
 ## The place
 
@@ -124,44 +124,47 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Surprise: below the red chair Tom finds one old sign: 王. He tells Xiaolan only about his phone.
 
 ### 11. 怎么走？ Go somewhere
-- Story: Tom brings a hot bowl to a guest on the other side of the city. He takes the metro in the wrong direction. The soup gets cold, and he asks five people for the way.
-- Pattern: 去 + place. 坐地铁去. ……怎么走？
-- Words: 去 (qù), 来 (lái), 走 (zǒu), 怎么 (zěnme), 路 (lù), 地铁 (dìtiě), 站 (zhàn), 公交车 (gōngjiāochē), 到 (dào), 左边 (zuǒbian), 右边 (yòubian), 前面 (qiánmiàn), 远 (yuǎn), 近 (jìn), 请问 (qǐngwèn)
-- Sound: sh and s: 是 and 四, 十 and 四. Real: a metro sign with the name in Chinese and in Zhuang.
+- Story: a guest works at home today and wants a hot bowl. He lives beside the zoo, five metro stops away. Tom goes right where the way goes left, takes the first train and lands at 火车东站, eighteen stops from the zoo. He asks five people, and the noodles get cold.
+- Pattern: how + 去 + place: 我坐地铁去动物园. 去 + place + verb. ……怎么走？ 从……到…….
+- Words: 去 (qù), 走 (zǒu), 怎么 (zěnme), 路 (lù), 地铁 (dìtiě), 站 (zhàn), 从 (cóng), 到 (dào), 左边 (zuǒbian), 右边 (yòubian), 前面 (qiánmiàn), 远 (yuǎn), 近 (jìn), 请问 (qǐngwèn). To understand: 动物园, 公交车, 火车, 出租车, 走路, 条, 送, 东, 西. 来 comes in the signs.
+- Sound: sh and s: 是 and 四, 十 and 四. Real: a metro sign with the name in Chinese and in Zhuang, a chat with Xiaomei.
 - Signs: 去 来 走 路 地 车 左 右
-- Surprise: at the station he sees Xiaomei in a dark suit. She says 我不是小梅 and gets on the train.
+- Surprise: in the metro station he sees Xiaomei in new black clothes with a black bag. She says 我不是小梅 and leaves. In the evening Xiaolan says that her sister slept at home. Tom says nothing and gets two bowls for it.
+- Facts: line 1 has 25 stations. From 朝阳广场 to 动物园 it is five stops, from 火车东站 it is eighteen. The shop is near 朝阳广场, but the book does not say it.
 
 ### 12. 一起去吧！ Plan an evening
-- Story: Tom has two tickets for a film and one brave sentence for Xiaolan. She says 好吧 and invites her sister and the neighbour.
-- Pattern: 吧 for a proposal. 还是 for a choice: 今天还是明天？
-- Words: 一起 (yīqǐ), 看 (kàn), 电影 (diànyǐng), 周末 (zhōumò), 有空 (yǒu kòng), 票 (piào), 吧 (ba), 还是 (háishi), 等 (děng), 见 (jiàn), 可是 (kěshì), 行 (xíng), 请客 (qǐngkè), 事 (shì), 张 (zhāng)
-- Sound: g, k and h: 歌, 科 and 喝. Real: a ticket for the cinema and a chat. Puzzle.
+- Story: Tom has two tickets for a film and one brave sentence for Xiaolan. She says 好吧 and invites her sister and the neighbour. It is 8 May, his birthday, and only Wang remembers it: Tom told him in unit 8, and he brings two tickets more.
+- Pattern: 一起 + verb + 吧 for a proposal. 跟 + person + verb. 还是 for a choice: 今天还是明天？
+- Words: 电影 (diànyǐng), 票 (piào), 张 (zhāng), 看 (kàn), 周末 (zhōumò), 有空 (yǒu kòng), 一起 (yīqǐ), 跟 (gēn), 吧 (ba), 还是 (háishi), 等 (děng), 见 (jiàn), 可是 (kěshì). To understand: 请客, 电影院, 电脑, 可乐, 儿子, 排, 座. 行 waits.
+- Sound: g, k and h: 歌, 科 and 喝. Real: a ticket for the film 明天见 and a chat. Puzzle.
 - Signs: 看 电 影 见 等 可 事 票
-- Surprise: Wang bought tickets too. The four sit in one row, and he says 不对 at each love scene.
+- Surprise: in the film a man says 我等你十年. Wang says 不对, 二十年. Xiaolan looks at Wang and not at the film. In the chat she says "twenty years" too, and Tom sees that she did not look at the film.
 
 ### 13. 你喜欢什么？ Say what you like
-- Story: karaoke for the birthday of Xiaomei. Wang sings best. Between two songs Xiaomei says her wish into the microphone, and it is on.
-- Pattern: 喜欢 + thing or verb. 我想……. 我觉得…….
-- Words: 喜欢 (xǐhuan), 想 (xiǎng), 觉得 (juéde), 唱歌 (chàng gē), 跳舞 (tiàowǔ), 音乐 (yīnyuè), 听 (tīng), 歌 (gē), 运动 (yùndòng), 有意思 (yǒu yìsi), 为什么 (wèishénme), 因为 (yīnwèi), 狗 (gǒu), 猫 (māo), 生日 (shēngrì)
-- Sound: n and ng at the end: 三 and 桑, 音 and 英. Real: the song list or a chat of the group.
+- Story: karaoke for the birthday of Xiaomei, Saturday 22 May. She is twenty-eight, and Wang still says seven. Wang does not like to sing, he says, and then he does not give the microphone back. Between two songs Xiaomei tells Tom her wish, and the microphone is on.
+- Pattern: 喜欢 + thing or verb. 我想 + verb. 我觉得……. 为什么？ 因为…….
+- Words: 喜欢 (xǐhuan), 想 (xiǎng), 觉得 (juéde), 唱 (chàng), 跳舞 (tiào wǔ), 音乐 (yīnyuè), 听 (tīng), 歌 (gē), 运动 (yùndòng), 有意思 (yǒu yìsi), 为什么 (wèi shénme), 因为 (yīnwèi), 狗 (gǒu), 猫 (māo). To understand: 只, 给, 下一首, 话筒, 广州, 麦霸, 三月三.
+- Sound: n and ng at the end: 三 and 桑, 音 and 英, 饭 and 放. Real: the song list and a chat with Auntie Chen, who has five new cats.
 - Signs: 喜 欢 想 听 歌 音 因 为
-- Surprise: 我想去广州。 Nobody speaks. Xiaolan says: 下一首！
+- Surprise: 我想去广州。 Nobody speaks. Xiaolan says: 下一首！ Her present is a new notebook, "because you like to study". So she knows about the nights. On the way home she asks Tom the way from Nanning to Guangzhou. He says that it is not far. She says 远.
+- Facts: Tom and Xiaolan know now that Xiaomei wants to go. The two sisters do not speak about it before unit 16. The letter with the offer comes then.
 
 ### 14. 你会做吗？ Say what you can do
-- Story: Xiaomei is away for a day and says that she is ill. Tom says 我会做粉. He cannot. The guests eat politely.
-- Pattern: 会 for a thing that you learned, 能 for a thing that is possible today, 可以 for a thing that is allowed.
-- Words: 会 (huì), 能 (néng), 可以 (kěyǐ), 做 (zuò), 做饭 (zuò fàn), 说 (shuō), 中文 (Zhōngwén), 英文 (Yīngwén), 开车 (kāi chē), 游泳 (yóuyǒng), 帮 (bāng), 一下 (yīxià), 难 (nán), 教 (jiāo), 病 (bìng)
-- Sound: c and ch: 菜 and 茶, 次 and 吃. Real: signs with 不可以 (sign). Puzzle.
+- Story: Xiaomei is away for a day, a Wednesday, and says that she is ill. Tom says 我会做粉, and his first question is where the water is. The guests are very polite: 碗很新！
+- Pattern: 会 for a thing that you learned, 能 for a thing that is possible today, 可以 for a thing that is allowed. 请帮我一下. 你能帮我……吗？
+- Words: 会 (huì), 能 (néng), 可以 (kěyǐ), 做 (zuò), 说 (shuō), 中文 (Zhōngwén), 英文 (Yīngwén), 开车 (kāi chē), 帮 (bāng), 一下 (yīxià), 难 (nán), 病 (bìng). To understand: 游泳, 说话, 分钟, 做饭, 请勿. 教 waits.
+- Sound: c and ch: 次 and 吃, 从 and 虫, 粗 and 出. Real: a sign on the kitchen door with 不可以, a chat with Xiaomei. Puzzle.
 - Signs: 会 能 以 做 说 文 帮 难
-- Surprise: Wang goes into the kitchen without a word and cooks one bowl, with no tomatoes. Xiaolan eats it and must go outside for a minute.
+- Surprise: Wang asks if he may go into the kitchen, and Xiaolan lets him. He cooks one bowl with no tomatoes. Xiaolan eats it, goes outside for a minute and says 没事，太辣了. There is no chili in the bowl.
+- Facts: nobody is in the home of Xiaomei on that day, and Tom knows it. She does not say where she was. The new sign on the door is by Xiaolan: Xiaomei and Wang may go in, Tom may not.
 
 ### 15. 最好的粉 Say how something is
-- Story: somebody has written a bad review of the shop: 粉很辣，椅子很旧，老板很忙. The sisters and Tom read all the others to feel better.
-- Pattern: 很 before the adjective and no 是. 最.
-- Words: 很 (hěn), 最 (zuì), 真 (zhēn), 大 (dà), 小 (xiǎo), 多 (duō), 少 (shǎo), 快 (kuài), 慢 (màn), 旧 (jiù), 漂亮 (piàoliang), 干净 (gānjìng), 冷 (lěng), 天气 (tiānqì), 酸 (suān)
-- Sound: tone 3 before tone 2 (很忙, 很难) and tone 2 before tone 3 (没有, 苹果). Real: the reviews (note).
+- Story: somebody has written a bad review of the shop: 粉非常辣，椅子很旧，老板很忙. One star. It is about the Wednesday of unit 14, and Tom speaks about the weather. They read all the others to feel better. One says that the English boss is good-looking, and Auntie Chen wrote it.
+- Pattern: 很 before the adjective and no 是. From a bit to too much: 有点, 很, 非常, 太……了. 最 only in 最好.
+- Words: 很 (hěn), 真 (zhēn), 非常 (fēicháng), 有点 (yǒudiǎn), 多 (duō), 少 (shǎo), 天气 (tiānqì), 大 (dà), 快 (kuài), 慢 (màn), 旧 (jiù), 干净 (gānjìng), 冷 (lěng), 好看 (hǎokàn). To understand: 最好, 小, 好听, 颗, 星, 有点儿, 北京, 上海, 回南天. 漂亮 and 酸 wait.
+- Sound: tone 3 before tone 2 (很忙, 很难) and tone 2 before tone 3 (没有, 苹果). Real: the reviews (note), a chat with 林美.
 - Signs: 很 最 真 大 小 多 少 快
-- Surprise: the longest review says 我找了二十年 ("I searched for twenty years"). It is by 老友王.
+- Surprise: the longest review says 我找了二十年 ("I searched for twenty years"). It is by 老友王 and has four stars. "Why not five?" "Because of the tomatoes," says Xiaolan. She knows who he is, and Tom looks at the red chair.
 
 ### 16. 你昨天做了什么？ Say what you did
 - Story: the big pot is black and the soup is burnt. Who forgot the fire? Each one tells what he or she did yesterday, and each story has a hole. At the end Xiaolan tells the story of the two friends and the tomatoes.
