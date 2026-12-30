@@ -97,3 +97,4 @@ th { font-size: .85em; opacity: .72; }
 .turn { margin: 2.4em 0 1.6em; page-break-before: always; break-before: page; } .turn h2, .turn .lab { color: #0f7c78; } .turn h2, .life h2 { margin-top: 0; }
 .credits, .tokey { font-size: .85em; }
 audio { width: 100%; margin: .2em 0 1em; }
+:lang(ko) { word-break: keep-all; }

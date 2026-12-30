@@ -1,0 +1,23 @@
+id: ja/word-tabemasu
+file: word-tabemasu.svg
+title: 'Phosphor: fork-knife'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a fork and a knife.'
+  vi: 'Biểu tượng: nĩa và dao.'
+  zh: 图标：刀叉。
+people: 'no'
+language: ja
+role: icon
+sha256: 2c6c19e7d94ac6436d33449eff847af1529cc30c8e1e3d9e4a667637aad2f7be
+retrieved: '2026-12-30'

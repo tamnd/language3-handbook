@@ -1,0 +1,13 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees.
+face-mai: {show: "a drawn woman of 23, Vietnamese, long black hair, already smiling", search: [drawing]}
+face-noah: {show: "a drawn man of 26, American, brown curly hair, reading a small label", search: [drawing]}
+face-nana: {show: "a drawn woman of 25, Chinese, short straight hair, a pen in her hand", search: [drawing]}
+face-imo: {show: "a drawn woman of 74, Korean, short grey curls, with her glasses on top of her head", search: [drawing]}
+word-uyu: {show: "an icon: a bottle of milk", search: [icon]}
+word-banana: {show: "an icon: a banana", search: [icon]}
+word-oi: {show: "an icon: a cucumber", search: [icon]}
+word-haksaeng: {show: "an icon: a student with a cap", search: [icon]}
+word-seonsaengnim: {show: "an icon: a teacher at a blackboard", search: [icon]}
+word-hwajangsil: {show: "an icon: a toilet", search: [icon]}
+word-angyeong: {show: "an icon: a pair of glasses", search: [icon]}
+word-mun: {show: "an icon: a door", search: [icon]}

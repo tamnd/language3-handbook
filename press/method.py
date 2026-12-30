@@ -19,6 +19,7 @@ lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
 SIGNS = {"zh", "ja"}             # no spaces between the words
 ENDS = {"en", "es", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
+GLUED = {"ko"}                   # small words and endings stand at the end of a word without a space
 TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
 FASTER = {"en": r"fast|quick|minute|seconds|without (the|a) (page|book|text)|without looking|by heart|close the book", "vi": r"nhanh|một phút|không nhìn|không xem|gấp sách|giây|thuộc lòng",
@@ -71,11 +72,17 @@ def clean(word):
 def finder(word, target):
     """A pattern that finds the word in a text. A word list can give two forms: `a / an`."""
     out = []
-    for form in filter(None, (clean(x) for x in re.split(r"[/／,、]", re.sub(r"\(.*?\)", " ", plain(word))))):
+    for raw in re.split(r"[/／,、]", re.sub(r"\(.*?\)", " ", plain(word))):
+        form = clean(raw)
+        if not form:
+            continue
         parts = re.split(r"[ -]", form) if target not in SIGNS else [re.sub(r"\s", "", form)]
         if target in SIGNS:
             stem = parts[0][:-1] if target == "ja" and len(parts[0]) > 1 and re.search(r"[うくぐすつぬぶむるい]$", parts[0]) else parts[0]
             out.append(re.escape(stem))
+        elif target in GLUED:
+            tail = raw.strip().startswith("-")      # `-은` is found only at the end of a word
+            out.append((r"\B" if tail else r"\b") + r"\W*".join(map(re.escape, parts)) + (r"\b" if tail else ""))
         elif target in ENDS:
             cut = [x if len(x) < 4 else x[:-1] if len(x) < 6 else x[:-2] for x in parts]
             out.append(r"\b" + r"\w*\W+".join(re.escape(x) + ("" if x != y else r"\b") for x, y in zip(cut, parts)) + (r"\w*" if len(parts[-1]) > 3 else ""))

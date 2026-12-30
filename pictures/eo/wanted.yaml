@@ -16,3 +16,12 @@ word-lito: {show: "an icon: a bed", search: [icon]}
 word-slosilo: {show: "an icon: a key", search: [icon]}
 word-dusejo: {show: "an icon: a shower", search: [icon]}
 face-marek: {show: a drawn man of 45 with a round face and a big open smile, search: [drawing]}
+word-horo: {show: "an icon: a clock", search: [icon]}
+word-trajno: {show: "an icon: a train", search: [icon]}
+word-semajno: {show: "an icon: a calendar", search: [icon]}
+word-tago: {show: "an icon: a sun", search: [icon]}
+word-pano: {show: "an icon: a loaf of bread", search: [icon]}
+word-legas: {show: "an icon: an open book", search: [icon]}
+word-skribas: {show: "an icon: a pencil", search: [icon]}
+word-kuiras: {show: "an icon: a cooking pot", search: [icon]}
+word-sego: {show: "an icon: a chair", search: [icon]}

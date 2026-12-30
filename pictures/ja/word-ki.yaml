@@ -1,0 +1,23 @@
+id: ja/word-ki
+file: word-ki.svg
+title: 'Phosphor: tree'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a tree.'
+  vi: 'Biểu tượng: một cái cây.'
+  zh: 图标：一棵树。
+people: 'no'
+language: ja
+role: icon
+sha256: 9a341f9d137b0cb19b4c767517c717c749293f2a3e8bd50bd101e9170c39efa4
+retrieved: '2026-12-30'
