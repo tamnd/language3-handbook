@@ -1,0 +1,23 @@
+id: ko/word-saranghaeyo
+file: word-saranghaeyo.svg
+title: 'Phosphor: heart'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a heart.'
+  vi: 'Biểu tượng: trái tim.'
+  zh: 图标：一颗心。
+people: 'no'
+language: ko
+role: icon
+sha256: 28e3a9cbf615f506d784ec401652768bf74d0be86f1b3a3a70703b880898e77f
+retrieved: '2026-12-30'
