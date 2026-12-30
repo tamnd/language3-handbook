@@ -1,0 +1,23 @@
+id: sjn/word-teng-minui
+file: word-teng-minui.svg
+title: 'Tengwar: minui'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 351
+height: 115
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word minui in tengwar.'
+  vi: 'Từ minui viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 minui。
+people: 'no'
+language: sjn
+role: icon
+sha256: 33231072fc6ff03c6948dbf4022f0345ddb5de5f9972b6d1d125266387e77ce0
+retrieved: '2026-12-31'
