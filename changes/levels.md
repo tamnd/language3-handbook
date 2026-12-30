@@ -1,4 +1,0 @@
-- Added: `levels/` says what each level from A1 to C2 contains for the seven languages, with the sources and the size of each book.
-- Added: `levels/audit-a1.md` compares the seven story plans with the level A1.
-- Added: The command `python -m press.levels` compares a book with its level. A unit names its points in `covers`.
-- Added: The command `python -m press.method` checks the units against the method: recall, meaning before form, few new words, and each word many times.
