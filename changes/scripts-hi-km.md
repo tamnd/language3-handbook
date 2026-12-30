@@ -1,0 +1,4 @@
+- Added: The course books can teach Hindi and Khmer. The PDF and the EPUB have free fonts for the two scripts, the lines have room for the signs above and below, and a puzzle has one whole written sign in each square. The word list has the order of a dictionary. How to write such a book is in `docs/hindi-and-khmer.md`.
+- Added: `press.check` finds usual faults of typing in Hindi and Khmer, for example a vowel sign without a consonant or Khmer words without a break.
+- Added: `press.check` reports a line in a `say` block that is not a pair. Before, the line moved into the text above without a word.
+- Changed: `press.check` says which words of a puzzle are too short to hide.
