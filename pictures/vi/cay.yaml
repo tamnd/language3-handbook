@@ -1,0 +1,23 @@
+id: vi/cay
+file: cay.svg
+title: 'Phosphor: pepper'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a chili pepper.'
+  vi: 'Biểu tượng: một quả ớt.'
+  zh: 图标：一个辣椒。
+people: 'no'
+language: vi
+role: icon
+sha256: 79faddd45b022f0e3abd0099c1d380cf58a3a56e3d57e37e12fd32e8c6d00cf1
+retrieved: '2026-12-30'
