@@ -1,0 +1,409 @@
+# Portuguese of Brazil first, with the forms of Portugal beside it. The first book is on a boat in the north, so tu comes early, to understand it
+# How to read this file: levels/README.md. The lines are ours. They copy no list of an examination.
+# The order of the points is our own plan. The Referencial of the Instituto Camões for Portuguese as a foreign language may not be changed, so we name it here and copy nothing. We have not compared our order with it yet.
+# In Brazil estar with -ndo, a gente and the verb as an answer are speech of every day, so they stand in A1. All past times stay in A2.
+target: pt
+highest: c1
+levels:
+  a1:
+    size: {books: 1, units: 20, words: {use: 280, know: 600}, hours: {near: [100, 120], far: [150, 200]}}
+    beside:
+      - {name: "ACESSO of CAPLE", version: "pages read in December 2026", how: "Reading, writing, listening and speaking. The examination is for the Portuguese of Portugal. The book aims at the same level, with the forms of Brazil. It does not train the examination."}
+      - {name: "no examination of Brazil", version: "edital of July 2026", how: "Celpe-Bras has no result below Intermediário, which lies near B1."}
+    can:
+      listen:
+        a1-hear-slow: "Follow a slow, clear voice that speaks about you, your family and the things around you, and that makes pauses."
+        a1-hear-numbers: "Catch a price, a time, a day or a phone number."
+        a1-hear-request: "Do what a short request or a simple direction asks."
+        a1-hear-place: "Hear where a thing or a place near you is."
+      read:
+        a1-read-sign: "Find the word that you need on a sign, a door or a timetable."
+        a1-read-menu: "Choose food from a menu, and see what it costs."
+        a1-read-message: "Understand a short message from a friend: who, when and where."
+        a1-read-story: "Follow a very short story with words that you know and a little help."
+      talk:
+        a1-greet: "Say hello and goodbye, ask how a person is, and answer."
+        a1-name: "Say your name, ask for a name, and help the other person to write it."
+        a1-person: "Ask and answer about country, home, work, age and phone number."
+        a1-order: "Order food and drink, and say how many."
+        a1-buy: "Ask for a price, understand it, and pay."
+        a1-clock: "Ask and say the time, the day and the date, and make an appointment."
+        a1-way: "Ask where a place is and how to get there, and follow a short answer."
+        a1-likes: "Say what you like and do not like, and ask the other person."
+        a1-invite: "Invite somebody, propose something, and say yes or no to it."
+        a1-favour: "Ask for a thing or for help, say thank you, and say sorry."
+        a1-repair: "Say that you do not understand, and ask for it again or more slowly."
+        a1-ill: "Say that you are ill or what hurts, and ask for help."
+      tell:
+        a1-tell-self: "Say in a few sentences who you are, where you live and what you do."
+        a1-tell-people: "Name the people in your family or in a photo, and say one thing about each."
+        a1-tell-day: "Tell what you do on a normal day."
+        a1-tell-thing: "Say what a thing is, what it is like, and what colour or size it has."
+        a1-tell-place: "Say what there is in your room, your house or your street."
+      write:
+        a1-write-form: "Fill in a form with name, country, address, phone number and date."
+        a1-write-message: "Write a short message: a greeting, a thank you, a time and a place."
+        a1-write-self: "Write a few simple sentences about yourself or a person that you know."
+    points:
+      a1-ser: "Sou, é, somos, são: say who a person is and what a thing is."
+      a1-nome: "Meu nome é and Como é seu nome?, first as fixed pieces, and Me chamo to understand it."
+      a1-no: "Não stands before the verb: Não sou Raí."
+      a1-question: "A question has the same order as an answer, and only the voice goes up."
+      a1-estar-place: "Estou, está: where a person or a thing is now."
+      a1-articles: "O and a, um and uma: each thing is o or a."
+      a1-em-no: "Small words that melt together: no, na, do, da, ao, pelo."
+      a1-want: "Quero, quer and queria with a thing, and quero with a verb."
+      a1-verb-answer: "Yes is the verb again: Quer café? Quero."
+      a1-verbs-ar: "Canto, canta, cantamos, cantam."
+      a1-origin-job: "Sou do Vietnã. Moro em Cần Thơ. Sou mecânico. No article before the name of a job."
+      a1-tem: "Tem for there is and there are, with the question and the no."
+      a1-ter: "Tenho, tem, temos, têm: things, age and family."
+      a1-numbers: "Numbers to 100 with um, uma and dois, duas, prices, telephone numbers and dates."
+      a1-plural: "More than one: -s and -es, and pão, pães; canção, canções; hotel, hotéis."
+      a1-senhor: "O senhor and a senhora for a person who is older or a stranger, with the verb of você."
+      a1-tu: "Tu with the verb of tu, as many people in Manaus and Belém say it: tu queres, tu és. To understand it. Você and vocês to say it."
+      a1-ficar: "Onde fica? for a place that does not move."
+      a1-place: "Em cima de, embaixo de, ao lado de, entre, em frente a, perto de."
+      a1-time: "É uma hora, são duas horas, ao meio-dia, na sexta, em junho, das nove às seis."
+      a1-wh: "Quem, o que, onde, quando, como, quanto, qual, por que."
+      a1-gostar: "Gosto de with a thing or a verb: gosto do rio, gosto de cantar."
+      a1-too: "Também and também não."
+      a1-possessive: "Meu, minha, seu, sua, nosso, nossa, and dele, dela for his and her."
+      a1-verbs-er-ir: "Como, come, comem, and abro, abre, abrem."
+      a1-often: "Sempre, às vezes, nunca, and todo dia."
+      a1-reflexive: "Me levanto and se chama, and the many people who say levanto without me."
+      a1-own-forms: "Common verbs with a form of their own: vou, faço, digo, vejo, sei, durmo, ponho, saio."
+      a1-estar-state: "Está quebrado, estou cansada, estou com fome: how a person or a thing is now."
+      a1-agree: "The word that describes stands after the thing and has the same end: uma rede vermelha, dois barcos velhos."
+      a1-this-that: "Esse and isso for near and for far from the hand, aquele for far away."
+      a1-can: "Posso, pode: what one is able or allowed to do, and a request: Pode me ajudar?"
+      a1-precisar: "Preciso de with a thing, preciso with a verb, and tenho que."
+      a1-imperative: "Tell a person what to do: espera, vem cá, and espere, venha on signs."
+      a1-doer: "Minha cabeça dói, estou com dor de cabeça."
+      a1-muito: "Muito before a word that describes, and muito, muita, muitos, muitas with a thing."
+      a1-now-ndo: "Está chovendo, estou cantando: what goes on now."
+      a1-ir-a: "Vou and vamos with a verb: a plan."
+      a1-a-gente: "A gente vai for we go: the verb is that of one person."
+      a1-join: "Join with e, ou, mas, porque and então."
+    topics:
+      - "names and greetings"
+      - "places on a boat and in a house"
+      - "food and drink"
+      - "countries, languages and jobs"
+      - "numbers, prices and the market"
+      - "the way in a small town"
+      - "time, days and dates"
+      - "free time, music and likes"
+      - "family and friends"
+      - "a normal day"
+      - "tools, colours and repairs"
+      - "the body and the pharmacy"
+      - "weather"
+      - "plans and invitations"
+      - "messages and signs"
+    sound:
+      - "the vowels that go through the nose: não, bom, sim, um, mãe"
+      - "pão and pau: with the nose and without it"
+      - "r at the start and rr are a breath, r between vowels is one tap: rede, carro, caro"
+      - "ti and di sound as chee and jee in most of Brazil: tia, dia"
+      - "o and e at the end without stress are weak: barco, leite"
+      - "l at the end of a syllable is as w: Brasil, azul"
+      - "lh and nh: filha, minha"
+      - "open and closed e and o: é and ê, avó and avô"
+      - "s at the end is s or sh. In Manaus and Belém many say sh"
+      - "one syllable is stronger. It is the last but one, if no mark says another thing"
+    script:
+      - "the 26 letters, and their names for spelling"
+      - "the marks: á, à, â, ã, ç"
+      - "the tilde shows the nose: ã, õ"
+      - "c, ç, qu, g, gu, j: how one sound is written before a, o, u and before e, i"
+      - "small letters for days, months, languages and nationalities"
+  a2:
+    size: {books: 1, units: 24, words: {use: 620, know: 1200}, hours: {near: [200, 260], far: [350, 450]}}
+    beside:
+      - {name: "CIPLE of CAPLE", version: "pages read in December 2026", how: "Reading, writing, listening and speaking. The examination is for the Portuguese of Portugal. The book aims at the same level, with the forms of Brazil. It does not train the examination."}
+      - {name: "no examination of Brazil", version: "edital of July 2026", how: "Celpe-Bras has no result below Intermediário, which lies near B1."}
+    can:
+      listen:
+        a2-hear-topic: "Know what people near you talk about, when they speak slowly and clearly."
+        a2-hear-announcement: "Take the main point from a short announcement or a voice message."
+        a2-hear-way: "Follow directions with two or three steps, on foot or by bus and train."
+        a2-hear-video: "Follow the main event of a short video when the pictures help."
+      read:
+        a2-read-letter: "Understand a simple letter or email about daily things."
+        a2-read-find: "Find a fact in a timetable, an advertisement or a page on the internet."
+        a2-read-rules: "Understand simple instructions, rules and labels, for example of a medicine or a recipe."
+        a2-read-story: "Read a story of about one page in simple language and say what happened."
+      talk:
+        a2-small-talk: "Keep a short friendly talk going: the weekend, the weather, the family."
+        a2-plan: "Decide with others what to do, where to go and when to meet."
+        a2-service: "Do simple business at a hotel, a post office, a bank or a ticket desk."
+        a2-shop: "Compare things in a shop, ask for another size or colour, and change something."
+        a2-opinion: "Say what you think about a simple thing, and agree or disagree in a polite way."
+        a2-feelings: "Say how you feel and why, and answer the feelings of the other person."
+        a2-phone: "Make a short phone call, and check what you heard."
+        a2-problem: "Report a simple problem: something is lost, broken or late."
+        a2-experience: "Ask and answer about a trip, the last days or things that you have done."
+      tell:
+        a2-tell-past: "Tell what happened, in order."
+        a2-tell-life: "Describe your family, your home, your school or your job in linked sentences."
+        a2-tell-plan: "Tell a plan, and give a short reason."
+        a2-tell-compare: "Compare two people, places or things."
+        a2-tell-talk: "Give a very short talk that you prepared, and answer simple questions about it."
+      write:
+        a2-write-letter: "Write a simple letter or email to say thank you, to say sorry or to ask for something."
+        a2-write-past: "Write in simple linked sentences about a day, a trip or a meeting."
+        a2-write-note: "Write down a short piece of information for another person, for example from a phone call."
+        a2-write-describe: "Describe a person or a place that you know."
+    points:
+      a2-past-point: "The past for what happened at one moment: cantei, comi, abri."
+      a2-past-point-own: "The common past forms of their own: fui, fiz, tive, estive, disse, vi, vim, about 20 verbs."
+      a2-past-picture: "The past for how things were and what was usual: era, tinha, cantava."
+      a2-two-pasts: "Both pasts in one story: Eu dormia quando o barco parou."
+      a2-ja-ainda: "Já, ainda não and nunca with the simple past, where English says have done."
+      a2-was-ndo: "Estava chovendo."
+      a2-obj-speech: "Eu vi ele: what people say, and that a school marks it as wrong."
+      a2-obj-o-a: "O, a, os, as for a thing that both know, to read it, and with a verb: vou comprá-lo."
+      a2-obj-drop: "The thing that both know can go: Você viu o filme? Vi."
+      a2-me-te-lhe: "Me, te, lhe and pra mim, pra você for the person who gets something."
+      a2-pronoun-place: "Brazil puts the small word first: Me diga. Portugal and formal texts put it behind: Diga-me."
+      a2-prep-pronoun: "Comigo, com você, para mim, dele, nela."
+      a2-compare: "Mais ... do que, menos ... do que, tão ... quanto, melhor, pior, o mais."
+      a2-since: "Há dois anos, faz dois anos, desde."
+      a2-por-para: "Por, pelo and para, and pra in speech, in the common uses."
+      a2-perifrasis: "Acabei de, começo a, volto a, parei de, with a verb."
+      a2-nobody: "Alguém, ninguém, algo, nada, algum, nenhum, with the double no."
+      a2-que-relative: "A mulher que vende o queijo."
+      a2-command: "Commands to one and to many: fale, falem, não fale, and the fala of daily speech."
+      a2-wish-que: "The first subjunctive: Quero que você venha."
+      a2-se-vende: "Signs and rules with se: vende-se, não se pode."
+      a2-adverb: "-mente, and bem and mal."
+      a2-diminutive: "-inho and -zinho, small or dear: cafezinho, pertinho."
+      a2-tu-verb: "The verb of tu in the past too, and tu with the verb of você: tu vai. To understand it."
+      a2-portugal: "Estou a fazer, chamo-me, comboio, pequeno-almoço: the speech of Portugal, to understand it."
+      a2-join: "Quando, se, porque, por isso, primeiro, depois, no fim."
+    topics:
+      - "last weekend and trips"
+      - "childhood and memories"
+      - "shopping and changing"
+      - "hotel, bank and post"
+      - "transport"
+      - "food and recipes"
+      - "health and advice"
+      - "school and work"
+      - "the home and problems in it"
+      - "films, music and football"
+      - "feasts and invitations"
+      - "phone calls and voice messages"
+      - "nature and weather"
+      - "people and character"
+      - "rules in public places"
+    sound:
+      - "the weight shows the time: cantara and cantará, falo and falou"
+      - "the short speech of every day: tô, tá, pra, cê"
+      - "join words: a gente, está aí"
+      - "the voices of Lisbon: weak vowels nearly go away, to understand it"
+    script:
+      - "the mark that shows the tense or the number: pôde and pode, têm and tem"
+      - "the mark à, and when it is a and a together"
+      - "write linked sentences in a paragraph"
+    texts:
+      - "email"
+      - "advertisement"
+      - "timetable"
+      - "recipe"
+      - "label"
+      - "story of one page"
+  b1:
+    size: {books: 2, units: 36, words: {use: 1250, know: 2500}, hours: {near: [400, 490], far: [700, 900]}}
+    beside:
+      - {name: "DEPLE of CAPLE", version: "pages read in December 2026", how: "Reading, writing, listening and speaking. The examination is for the Portuguese of Portugal. The book aims at the same level, with the forms of Brazil. It does not train the examination."}
+      - {name: "Celpe-Bras, result Intermediário", version: "edital of July 2026", how: "One examination of Brazil for all who take it: four writing tasks in three hours, which start from a text, a sound or a video, and a talk of 20 minutes. The points give one of four results. This one lies near B1, by an estimate of others."}
+    can:
+      listen:
+        b1-hear-talk: "Follow the main points of a clear talk about work, school or free time."
+        b1-hear-media: "Follow the main points of news, interviews and series about things that you know, when they are not too fast."
+      read:
+        b1-read-facts: "Read clear texts about a thing that interests you, and find what you need in a longer text."
+        b1-read-view: "See what the writer of a simple article thinks, and why."
+        b1-read-story: "Read an easy book or a long story, and follow the people and their feelings."
+      talk:
+        b1-travel: "Get through most things that happen on a journey."
+        b1-discuss: "Join a talk about daily life, hobbies, work and news without preparing it."
+        b1-solve: "Complain, explain a problem and find an answer together."
+        b1-interview: "Take part in an interview or a visit to an office, and give more than short answers."
+      tell:
+        b1-tell-story: "Tell a story, a film or an experience, and what you felt."
+        b1-tell-reasons: "Give short reasons for a view, a plan or a wish."
+        b1-tell-talk: "Give a prepared talk about something that you know, and answer questions."
+      write:
+        b1-write-text: "Write a clear linked text about something that you know or have lived through."
+        b1-write-mail: "Write personal and simple formal emails with news, questions and reasons."
+      mediate:
+        b1-pass-on: "Tell another person the main points of a short text or talk in simple words."
+        b1-between: "Help two people who have no common language in a daily situation."
+        b1-group: "Help a group to work: ask for views, and say again what was decided."
+    points:
+      b1-subj-present: "The present subjunctive with its common own forms."
+      b1-subj-wish: "Wishes and feelings: tomara que, espero que, que bom que."
+      b1-subj-doubt: "Não acho que, talvez, é possível que."
+      b1-subj-value: "É importante que, é melhor que."
+      b1-subj-links: "Para que, antes que, embora, caso."
+      b1-inf-person: "The infinitive with a person: É melhor a gente ir, para eles entrarem."
+      b1-fut-subj-quando: "Quando você chegar, se eu puder: the future subjunctive in fixed pieces."
+      b1-future: "Falarei to read it, and vou falar to say it. Será que for a guess."
+      b1-conditional: "Eu gostaria, poderia, deveria, and the past picture for the same: eu queria."
+      b1-perfect-ter: "Tenho cantado: again and again up to now. It is not I have sung."
+      b1-past-before: "Tinha saído, and the short participle: pago, aberto, feito."
+      b1-pasts-together: "All the past times in one story."
+      b1-reported: "Disse que, perguntou se, and pediu para with a verb."
+      b1-relative: "Que, quem, onde, o que."
+      b1-passive-se: "Construiu-se, foi construído, vendem-se."
+      b1-verb-prep: "Verbs with a small word: pensar em, sonhar com, precisar de, assistir a."
+      b1-become: "Ficar, virar, tornar-se."
+      b1-ser-estar-ficar: "Words that change with ser, estar and ficar: é triste, está triste, ficou triste."
+      b1-linkers: "No entanto, além disso, apesar de, então, por outro lado."
+    topics:
+      - "work and applications"
+      - "travel"
+      - "media"
+      - "environment"
+      - "health"
+      - "money"
+      - "education"
+      - "moving to another country"
+      - "technology"
+      - "relationships"
+      - "words of different countries"
+    sound:
+      - "groups of words at normal speed"
+      - "voice for surprise, doubt and politeness"
+      - "open and closed o in one family of words: novo, nova, novos"
+    texts:
+      - "article"
+      - "story"
+      - "interview"
+      - "formal email"
+      - "report of an event"
+      - "opinion text"
+      - "song"
+  b2:
+    size: {books: 2, units: 36, words: {use: 2000, know: 4500}, hours: {near: [600, 650], far: [1100, 1400]}}
+    beside:
+      - {name: "DIPLE of CAPLE", version: "pages read in December 2026", how: "Reading, writing, listening, speaking, and a part for grammar and words. The examination is for the Portuguese of Portugal."}
+      - {name: "Celpe-Bras, result Intermediário Superior", version: "edital of July 2026", how: "One examination of Brazil for all who take it: four writing tasks in three hours, which start from a text, a sound or a video, and a talk of 20 minutes. The points give one of four results. This one lies near B2, by an estimate of others."}
+    can:
+      listen:
+        b2-hear-argument: "Follow a longer talk and a line of argument about a subject that you know."
+        b2-hear-media: "Understand most news, reports and films in the standard language of Brazil and of Portugal."
+      read:
+        b2-read-views: "Read articles and reports about questions of today, and see the position of the writer."
+        b2-read-fast: "Go through long texts quickly to find what matters, and change the way of reading for the aim."
+        b2-read-prose: "Read stories and novels of today."
+      talk:
+        b2-talk-free: "Talk so freely that a person who grew up with the language does not need to help you."
+        b2-debate: "Hold a view in a discussion, answer the other side, and weigh pros and cons."
+        b2-negotiate: "Work out an agreement, for example after damage or in a team."
+      tell:
+        b2-tell-clear: "Describe and explain many subjects clearly and with detail."
+        b2-tell-talk: "Give a talk with a clear plan, and leave the plan when a question needs it."
+      write:
+        b2-write-essay: "Write an essay or a report that gives reasons for and against."
+        b2-write-letter: "Write letters and emails in the right tone for the person who reads them."
+      mediate:
+        b2-sum-up: "Sum up several texts or a discussion, and keep the views apart."
+        b2-explain: "Explain a difficult text or idea with simpler words and examples."
+        b2-bridge: "Notice a misunderstanding between people from different places, and help to clear it up."
+    points:
+      b2-fut-subj: "The whole future subjunctive: quando, se, quem, onde, enquanto, assim que: quem quiser, venha."
+      b2-fut-subj-inf: "The future subjunctive and the infinitive with a person look alike: se eu falar, para eu falar; se eu fizer, para eu fazer."
+      b2-subj-past: "Falasse, fizesse, and when the main verb is in the past."
+      b2-if-unreal: "Se eu tivesse tempo, iria."
+      b2-if-past: "Se eu tivesse sabido, teria vindo."
+      b2-subj-perfect: "Que bom que ele tenha vindo."
+      b2-subj-relative: "Procuro alguém que saiba japonês."
+      b2-inf-person-more: "The infinitive with a person after a noun, after ao and in long sentences: ao chegarmos."
+      b2-concession: "Mesmo que, ainda que, por mais que."
+      b2-reported-past: "Reported speech with the change of times."
+      b2-future-perfect: "Terá saído, teria saído."
+      b2-passive: "Ser, estar and ficar with a participle: foi aberta, está aberta, ficou aberta."
+      b2-obj-formal: "Lho is rare in Brazil, and fá-lo-ei is for very formal texts: the small words in formal writing."
+      b2-gerund: "The gerund for manner and time, and where Portugal says a and a verb."
+      b2-relative-more: "Cujo, o qual, com quem, em que."
+      b2-diminutive: "-inho, -ão, -aço, and what they do to the tone."
+      b2-word-order: "What stands first and what gets the weight: É que, é ele que canta."
+      b2-collocations: "Words that go together: tomar uma decisão, dar um jeito, prestar atenção."
+    topics:
+      - "science"
+      - "politics and law"
+      - "business"
+      - "art and film"
+      - "migration"
+      - "ethics"
+      - "cities"
+      - "psychology"
+      - "history of the last hundred years"
+      - "the press of Brazil, Portugal, Angola and Mozambique"
+    sound:
+      - "follow speakers from the north, the northeast, Rio, the south and Lisbon, and from Luanda and Maputo"
+      - "weight and pauses in a talk"
+    texts:
+      - "essay"
+      - "report"
+      - "review"
+      - "long article"
+      - "short stories"
+      - "debate"
+      - "lecture"
+  c1:
+    size: {books: 2, units: 32, words: {use: 2800, know: 7000}, hours: {near: [800, 950], far: [1700, 2200]}}
+    beside:
+      - {name: "DAPLE of CAPLE", version: "pages read in December 2026", how: "Reading, writing, listening, speaking, and a part for grammar and words. The examination is for the Portuguese of Portugal."}
+      - {name: "Celpe-Bras, result Avançado", version: "edital of July 2026", how: "One examination of Brazil for all who take it: four writing tasks in three hours, which start from a text, a sound or a video, and a talk of 20 minutes. The points give one of four results. This one lies near C1, by an estimate of others."}
+    can:
+      listen:
+        c1-hear-long: "Follow long talks also when the plan is not clear and things are only meant and not said."
+        c1-hear-voices: "Understand films, jokes and fast talk between people with some ways of speaking from other regions."
+      read:
+        c1-read-long: "Understand long and difficult texts of facts and of literature, and see differences of style."
+        c1-read-special: "Read special texts outside your own field, with a dictionary at times."
+      talk:
+        c1-talk-easy: "Speak without looking much for words, with friends and at work."
+        c1-argue: "Lead or join a difficult discussion, and answer a counter argument at once."
+      tell:
+        c1-tell-complex: "Present a difficult subject with details, a clear line and a good end."
+      write:
+        c1-write-long: "Write a clear, well built text about a difficult subject, and show what is important."
+        c1-write-style: "Choose the style for the reader: a report, a letter, an essay, a story."
+      mediate:
+        c1-pass-long: "Pass on a long and difficult text in clear and short form, with what it means and not only what it says."
+        c1-lead-talk: "Help people with different views to find common ground."
+    points:
+      c1-mood-fine: "Fine choices between indicative and subjunctive, also with o fato de and não é que."
+      c1-times-fine: "Times that say something else: queria pedir, amanhã saía o meu trem, the past perfect in one word: cantara."
+      c1-inf-choice: "With a person or without: when both forms of the infinitive are right, and what each one says."
+      c1-noun-style: "Dense nouns in formal texts, and how to undo them."
+      c1-hedge: "Say it with care: cabe, convém, ao que parece, segundo."
+      c1-order-weight: "Quem canta é ela, o que eu quero é, and a part first for weight."
+      c1-discourse: "Markers of a conversation and of an essay: pois, ou seja, aliás, ora, em suma."
+      c1-derivation: "Families of words: from prefix and suffix, and learned pairs: noite, noturno."
+      c1-register: "Formal, neutral, familiar and rude, by country."
+      c1-idiom: "Set phrases with their picture and their place of use."
+      c1-verb-prep-fine: "The small word after a verb that changes the sense: assistir, visar, aspirar."
+      c1-two-norms: "One text for Brazil and one for Portugal: the pronoun, tu and você, the words, and the spelling after the agreement of 1990."
+      c1-creole-contact: "Words and ways of speaking that Portuguese has from the languages beside it, with their sources."
+    topics:
+      - "own field"
+      - "public debate"
+      - "literature of four continents"
+      - "language and identity"
+      - "the languages beside Portuguese"
+      - "economy and power"
+    texts:
+      - "academic article"
+      - "editorial"
+      - "literary prose"
+      - "lecture"
+      - "proposal"
+      - "satire"
+      - "chronicle"

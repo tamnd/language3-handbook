@@ -19,8 +19,8 @@ from .levels import earlier
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
 SIGNS = {"zh", "ja"}             # no spaces between the words
-ENDS = {"en", "es", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
-ARTICLES = {"en": {"a", "an", "the"}, "es": {"el", "la", "los", "las", "un", "una", "unos", "unas"}, "eo": {"la"}}     # `el limón` in a word list is also `un limón` in a text
+ENDS = {"en", "es", "pt", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
+ARTICLES = {"en": {"a", "an", "the"}, "es": {"el", "la", "los", "las", "un", "una", "unos", "unas"}, "pt": {"o", "a", "os", "as", "um", "uma", "uns", "umas"}, "eo": {"la"}}     # `el limón` in a word list is also `un limón` in a text
 GLUED = {"ko"}                   # small words and endings stand at the end of a word without a space
 TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
@@ -78,6 +78,8 @@ def finder(word, target):
         form = clean(raw)
         if not form:
             continue
+        if target == "pt":      # "a rede" is also in "na rede", and "o pão" in "quero pão"
+            form = re.sub(r"^[oa]s? (?=\w)", "", form)
         parts = re.split(r"[ -]", form) if target not in SIGNS else [re.sub(r"\s", "", form)]
         if target in SIGNS:
             stem = parts[0][:-1] if target == "ja" and len(parts[0]) > 1 and re.search(r"[うくぐすつぬぶむるい]$", parts[0]) else parts[0]
