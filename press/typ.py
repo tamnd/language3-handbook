@@ -108,7 +108,8 @@ class Writer:
         return "#items(" + ", ".join(self.x(x) for x in b.lines) + ")\n"
 
     def b_table(self, b, u):
-        return f"#plaintable(rows: {self.list(self.list(self.x(c) for c in r) for r in b.lines)})"
+        rows = b.lines if any(b.lines[0]) else b.lines[1:] or b.lines       # a table without a head
+        return f"#plaintable(head: {'true' if rows is b.lines else 'false'}, rows: {self.list(self.list(self.x(c) for c in r) for r in rows)})"
 
     def flow(self, lines, u):
         return "\n".join(self.block(x, u) for x in blocks(lines))

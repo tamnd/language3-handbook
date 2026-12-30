@@ -499,7 +499,7 @@
 }
 // The end of a unit in one band: the task and the next unit at the left, and the check at the right.
 #let ending(task: [], can: [], next: []) = grid(columns: (1fr, 1fr), column-gutter: GUT, { task; v(5.6mm, weak: false); next }, can)
-#let plaintable(rows: ()) = context { set text(size: 9.2pt); set par(leading: 0.42em); let c = accent.get(); table(columns: rows.at(0).len(), stroke: (x, y) => (bottom: if y == 0 { 1.4pt + c } else { 0.5pt + line-grey }), inset: (left: 0mm, right: 4mm, y: 1.8mm), ..rows.enumerate().map(((i, r)) => r.map(x => if i == 0 { text(weight: 700, fill: c, x) } else { x })).flatten()) }
+#let plaintable(head: true, rows: ()) = context { set text(size: 9.2pt); set par(leading: 0.42em); let c = accent.get(); table(columns: rows.at(0).len(), stroke: (x, y) => (bottom: if head and y == 0 { 1.4pt + c } else { 0.5pt + line-grey }), inset: (left: 0mm, right: 4mm, y: 1.8mm), ..rows.enumerate().map(((i, r)) => r.map(x => if head and i == 0 { text(weight: 700, fill: c, x) } else { x })).flatten()) }
 
 // Japanese pitch: a line over the parts of the word that are high, and a step where the voice falls.
 #let pitch(qr: none, items: ()) = context {

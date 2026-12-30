@@ -1,1 +1,2 @@
 - Fixed: A line after the words to say stays under them. In the Korean books it stood alone, over the cards to play.
+- Fixed: A table with an empty corner keeps its columns, a short row does not move the rows below it, and a table without a head does not show its first row as the head.

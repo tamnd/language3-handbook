@@ -50,6 +50,17 @@ class Lesson(unittest.TestCase):
         table = lesson.blocks(["| a | b |", "| --- | --- |", "| c | d |"])[0]
         self.assertEqual((table.kind, tracks.lines_of(table, book)), ("table", []))
 
+    def test_a_table_can_have_empty_cells(self):
+        """An empty cell in the corner keeps its column, and a head with only empty cells is no head."""
+        rows = lambda *lines: lesson.blocks([lines[0], "| --- | --- | --- |", *lines[1:]])[0].lines
+        self.assertEqual(rows("| | he | she |", "| near | hic | haec |"), [["", "he", "she"], ["near", "hic", "haec"]])
+        self.assertEqual(rows("|| he | she |", "| near | hic ||", "| far |"), [["", "he", "she"], ["near", "hic", ""], ["far", "", ""]])
+        self.assertEqual(rows("| | | |", "| 1 | 2 | 3 |"), [["", "", ""], ["1", "2", "3"]])
+        book = Book(ROOT / "books/vi/en/a1")
+        plain, headed = (lesson.blocks([x, "| --- | --- |", "| 1 | 2 |"])[0] for x in ("| | |", "| | b |"))
+        self.assertEqual([Writer(book).b_table(x, 1).startswith("#plaintable(head: true") for x in (plain, headed)], [False, True])
+        self.assertEqual(["<thead>" in Epub(book).b_table(x, 1) for x in (plain, headed)], [False, True])
+
     def test_a_line_after_the_sounds_stays_with_them(self):
         """In Korean unit 6, the line about two sounds stood alone at the left, over the cards to play."""
         book = Book(ROOT / "books/vi/en/a1")
