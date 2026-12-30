@@ -77,7 +77,7 @@ Small parts. If one of them must speak in a `talk`, add the person to `book.yaml
 - **Awa**, 34, from Dakar, brings the post. She knows every door of the quarter. *Cette porte n'existe pas*, she says, and she is nearly right.
 - A client from Brussels (unit 11) and the voice of the pharmacy (unit 17) have one page each.
 
-**Riri never lies.** All clues lie open. When somebody asks him, he answers with the truth, and nobody hears it. "Vy? Who comes tonight?" "Personne." Nobody asks how he knows.
+**Riri never lies.** All clues lie open. When somebody asks him, he answers with the truth, and nobody hears it. In unit 8 he says *Pas ce soir*, and Hélène answers: no coffee tonight, then. Nobody asks how he knows.
 
 **The name Vy** sounds exactly as *vie*, "life". The joke is in unit 1, and comes back only in unit 20.
 
@@ -179,12 +179,12 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 7. Où est la porte ?
 
 - Goal: ask and say where a thing is, say where you are from and what you do.
-- Happens: Monday 8 June. Vy and Hugo look for the door in the quarter. Awa knows them all. *Cette porte n'existe pas.*
+- Happens: Monday 8 June. Vy and Hugo show the drawing to Awa, who knows all doors. *Quelle porte ? Il y a cent portes ici !* and then *Cette porte n'existe pas.* Vy: *Mais c'est écrit !* Awa: *Non. C'est dessiné.* Awa and Vy say *vous*. Both have letters: *J'ai les lettres aussi !*
 - Pattern: *La porte est à côté de la fenêtre.* Second small thing: *Je suis de Hué. Je suis typographe.*
-- Words: *où, sur, sous, devant, derrière, à côté de, entre, la poste, un facteur / une factrice, j'habite, le pays, quel / quelle, une ville*.
-- Sound: *sous* and *sur*. Real: house numbers. Culture: Awa and her city, in her own words.
+- Words: *où, sur, sous, devant, derrière, à côté de, entre, un facteur / une factrice, j'habite, le pays, quel / quelle, une ville*.
+- Sound: *sous* and *sur*. Real: the house numbers of Awa. The shop is at 5, the café at 6, the pharmacy at 8, Vy at 20, and the box of the cat is 5 ter. Culture: *bis* and *ter*.
 - Riri: *Je suis ici.* Awa asks where the door is, and he sits in front of it.
-- Surprise: Awa has never seen the door. "From where do you look at a door?" she asks. "From outside", says Vy.
+- Surprise: Awa asks from where Vy looks at a door. *Dehors. Devant la porte.* "Always?" Behind the door sits Riri, and Vy looks at the street.
 - Covers: a1-place, a1-hear-place, a1-origin-job, a1-wh.
 
 ### 8. Vingt et une heures
