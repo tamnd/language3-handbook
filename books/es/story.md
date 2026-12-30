@@ -272,61 +272,62 @@ In unit 1 Hà opens a box with the label *NO ABRIR* and finds a recorder with a 
 ### 16. ¿Escuchas la fuente?
 
 - Goal: ask the way and explain it.
-- Happens: Hà carries the toaster to Nacho. He guides her on the telephone, and he has never seen the way: "Do you hear the fountain? Turn left. Do you smell bread? Go on."
-- Pattern: *da vuelta, sigue, cruza*. Second small thing: *al, del*.
-- Words: *a la derecha, a la izquierda, derecho, la esquina, la fuente, el parque, el metro, cerca, lejos, enfrente de, al lado de, sigue, da vuelta, caminar*.
-- Sound: *derecho* and *derecha*, two ways. Real: a map as a table. Culture: people give directions by things and not by names of streets.
+- Happens: Hà carries the toaster to Nacho, 52, who does not see. He guides her on the telephone by sounds and smells: the fountain, the metro, the hot bread. A man with two good eyes sends her to the right, three times. At the end Nacho opens his door, so that she hears it.
+- Pattern: *sigue, da vuelta*, as whole pieces. Second small thing: *al, del*.
+- Words: *a la derecha, a la izquierda, derecho, sigue, da vuelta, cerca, lejos, la esquina, la fuente, el parque, el metro, al lado de, enfrente de*. *Camina* and *caliente* have only a gloss.
+- Sound: *derecho* and *derecha*, two ways. Real: the way that Nacho wrote, by sounds. Culture: each metro station has a picture, so that also a person who does not read finds the way (Lance Wyman).
 - In Spain: *recto* or *todo recto* for *derecho*.
-- Surprise: Nacho hears the tape. "The Voice! She lives in your street. She sells pencils. She whispers, but I hear it."
+- Surprise: Nacho hears the tape. "The Voice of Radio Tres Calles. She sells pencils, and she speaks very low." *Es la radio*, doña Ofelia always says. And it is true.
 - Covers: a1-way, a1-place, a1-imperative, a1-tell-place.
 
 ### 17. No tengo voz
 
 - Goal: say what hurts, understand advice.
-- Happens: it rains, and Hà loses her voice. She works with cards: *Buenos días. Un momento.* All give advice, and each one another. In the evening she cleans the last piece: *Cuando estás enfermo, a veces me voy. ¿Quién soy?* She understands. And she cannot say it.
+- Happens: Hà stood in the rain for one night to record it, and now she has no voice. *Un mo...* "A monkey?" All give advice, and each one another. Ofelia forgets herself and says "Thirty years" when she means three days. In the evening Hà cleans the last piece: *Cuando estás enfermo, a veces me voy. ¿Quién soy?* She understands. And she cannot say it.
 - Pattern: *me duele ...* Second small thing: *tengo que, hay que*.
-- Words: *me duele, la garganta, la cabeza, la boca, el ojo, enfermo, la medicina, la farmacia, el té, descansar, tengo que, hay que, un momento, mejor*.
-- Sound: *voz* and *vos* sound the same here. Real: the cards. Culture: doctors in rooms beside a pharmacy.
+- Words: *me duele, la garganta, la cabeza, la boca, el ojo, enfermo, descansar, tengo que, hay que, mejor, un momento, la medicina, la farmacia, el té*.
+- Sound: *voz* and *vos* sound the same here. Real: a chat with Abril. Culture: the doctor beside the cheap pharmacy, and its fat doll, which people throw on the stage at concerts.
 - In Spain: *la gripe* for *la gripa*, and *voz* sounds different from *vos*.
-- Surprise: she writes *VOZ*. Fermín has no glasses and reads aloud: "*¿Vos?* Are you from Argentina?" Then he sits down.
+- Surprise: she writes *VOZ*. Fermín reads aloud: "*¿Vos?* Are you from Argentina?" She writes *TU VOZ*. Then he orders with cheese, sits down, and says "Thirty years" without *casi*.
 - Covers: a1-ill, a1-me-duele, a1-tener-que, a1-read-message.
 
 ### 18. El domingo a las ocho
 
 - Goal: make plans, invite, say no politely.
-- Happens: they want to give the answer to the city, thirty years late, on Sunday at eight in the kiosk. Ofelia must say it. She writes one word on paper: *No.* Abril has already told the whole quarter that she says yes.
-- Pattern: *voy a, vamos a*. Second small thing: *no puedo, lo siento*.
-- Words: *voy a, invitar, venir, preparar, llevar, el kiosco, el micrófono, el cartel, claro, tal vez, lo siento, próximo, nos vemos, decir*.
-- Sound: *voy a hablar* in one breath. Real: the poster, with corrections in red. Culture: a "no" that sounds like "perhaps".
+- Happens: they want to give the answer to the city, thirty years late, on Sunday at eight in the kiosk. Ofelia must say it. She says no. Abril has already told the whole street that she says yes, and with each house the programme gets more horses.
+- Pattern: *voy a, vamos a*. Second small thing: a polite no with *lo siento*.
+- Words: *voy a, invitar, venir, preparar, llevar, decir, la gente, el kiosco, el micrófono, el cartel, claro, tal vez, lo siento, nos vemos*.
+- Sound: *voy a hablar* in one breath. Real: the poster, with corrections in red pencil: *No. O.* Culture: the Kiosco Morisco, which stood at a world fair in 1884 and which its quarter asked for.
 - In Spain: *¡Vale!* for *¡Sale!*
-- Surprise: Abril goes to Ofelia alone and says one sentence in which nothing is improved: "I lied. I am sorry."
-- Covers: a1-ir-a, a1-invite, a1-write-self.
+- Surprise: Abril goes to Ofelia alone and says six words in which nothing is improved: *No es verdad. Lo siento mucho.* Ofelia asks whether Fermín knows the answer. *¿Casi?*
+- Covers: a1-ir-a, a1-invite.
 
 ### 19. No sé
 
 - Goal: ask for help, say what you can and cannot do.
-- Happens: Fermín takes the red pencil and crosses out his *casi*. He goes to the papelería and says for the first time: *No sé.* What was the answer? Ofelia laughs, loud, with the voice of the radio. The whole street stands still.
-- Pattern: *puedo, puedes, puede* with a verb. Second small thing: *lo sé, no lo sé*.
-- Words: *puedo, ayudar, saber, la verdad, el miedo, la respuesta, la pregunta, fácil, difícil, el secreto, reír, guardar, todavía*.
-- Sound: *sé* and *se*; the voice of a real question. Real: three letters of children to the radio. Culture: *¿Mande?* and *¿Cómo?*
-- In Spain: *¿Perdona?* or *¿Cómo?* for *¿Mande?*
-- Surprise: a box with three hundred letters. "Are you the moon?" "Are you my dog?" One is from Beto, one is from Marisol. And Fermín gives Hà her own recorder back. On its first tape a girl of seven sings with her grandmother in Huế.
-- Covers: a1-can, a1-favour, a1-hear-request.
+- Happens: Fermín crosses out his *casi* with the red pencil. He goes to the house of Ofelia and says for the first time: *No sé.* Why did he not ask? He was afraid. Ofelia laughs, loud, with the voice of the radio, and the whole street hears it. The door without a wall, the rice and the coconuts are explained. "But the horse does not speak."
+- Pattern: *puedo, puedes, puede* with a verb. Second small thing: *sé, sabe*.
+- Words: *saber (sé), ayudar, guardar, se ríe, todavía, entonces, la pregunta, la respuesta, la verdad, el secreto, el miedo, fácil, difícil*.
+- Sound: *sé* and *se*; the voice of a real question. Real: letters of children to the radio: Memo, 12, "a dog", Marisol, 15, "the moon", Beto, 11, "a taco". Culture: Cri-Cri, the singing cricket of the radio XEW (1934).
+- In Spain: *¿Cómo?* for *¿Mande?*
+- Surprise: a box with three hundred letters. Then the clock: the programme went from 8:00 to 8:05, and Fermín stopped the clock at its end. He has the key in his hand. *Son las ocho y seis.* The learner writes "letter 301", and the second book begins with the real one.
+- Covers: a1-can, a1-favour, a1-hear-request, a1-read-message.
 
 ### 20. Soy yo (review)
 
 - Goal: tell who you are, before people.
-- Happens: Sunday at eight, the kiosk is full. Fermín makes the rain with rice and the horse with the coconuts. Abril reads the lines without improving one word. Ofelia says: *¿Quién soy?* Four hundred people over forty shout. The answer must come from a new voice: Hà goes to the microphone.
+- Happens: a short test in two parts, for the mouth and for the ear. Then Sunday at eight: four hundred people in the park. Fermín makes the rain with rice, and Abril is the horse and does not speak. Ofelia asks *¿Quién soy?* Nobody answers. She gives the microphone to Hà: *Soy tu voz.*
 - Pattern: all units. The learner writes and reads the own riddle: *Hola. Soy yo. ... ¿Quién soy?*
-- Words: *por fin, empezar, terminar, el final, el silencio, recordar, nosotros, ustedes, el corazón, la gente, gritar, nadie, la vida*.
-- Sound: a pause before the last word. Real: the text of the whole tape. Culture: the riddle as a game between old and young.
+- Words: *por fin, empezar, terminar, recuerdo, gritar, nadie, el silencio, el corazón, la vida, el final, nosotros, ustedes*.
+- Sound: a pause before the last word. Real: the text of the whole tape. Culture: a riddle that hides its answer: *espera, es pera*.
 - In Spain: the same riddle works. *Voz* only sounds different.
-- Surprise: Hà keeps the recording and cuts nothing out. The sound that tells the whole city is a crowd that asks: *¿Quién eres?*
-- Covers: a1-tell-self, a1-write-self, a1-tell-place, a1-read-story.
+- Surprise: Hà gets her recorder back with a ticket: "All is repaired. Name: Ja." On it a girl sings with her grandmother in Huế. Hà cuts nothing out of the recording of the evening. The sound that tells the whole city is a crowd that asks: *¿Quién eres?* On Monday the post brings an old envelope for *Radio Tres Calles*: see `story-a2.md`.
+- The end has three lists of what the learner can do now. They cover all points of A1.
+- Covers: a1-tell-self, a1-write-self, a1-read-story, a1-hear-slow.
 
 ## Not checked
 
 - Nobody who grew up with Spanish has read this plan. Before a book is printed, a reader from Mexico City must read it. Look first at *mande*, *güero*, *sale* and at how a man of 68 speaks to a neighbour of 71.
-- The words for Spain in units 1 to 15 have a source in their unit: Wikcionario, Wikipedia or the Plan curricular of the Instituto Cervantes. Those of units 16 to 20 come from general knowledge and dictionaries and still need one. A reader from Spain must check them.
+- The words for Spain have a source in their unit: Wikcionario, Wikipedia or the Plan curricular of the Instituto Cervantes. The source for *recto* (16) names no country. A reader from Spain must check them all.
 - The dictionaries of the Real Academia Española and of El Colegio de México did not open for our program. Check the words of each unit there by hand.
 - We have no Mexican voice with a clear licence for the sound.
