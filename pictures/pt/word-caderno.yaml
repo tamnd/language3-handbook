@@ -1,0 +1,23 @@
+id: pt/word-caderno
+file: word-caderno.svg
+title: 'Phosphor: notebook'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a notebook.'
+  vi: 'Biểu tượng: một quyển vở.'
+  zh: 图标：一个本子。
+people: 'no'
+language: pt
+role: icon
+sha256: 137d91b4d0a18a57e70abc4b609b8c2c8b6915e062571af2130d1e71894f7169
+retrieved: '2026-12-30'

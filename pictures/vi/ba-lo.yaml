@@ -1,0 +1,23 @@
+id: vi/ba-lo
+file: ba-lo.svg
+title: 'Phosphor: backpack'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a backpack.'
+  vi: 'Biểu tượng: một cái ba lô.'
+  zh: 图标：一个背包。
+people: 'no'
+language: vi
+role: icon
+sha256: 1fc1adabebf9c36486e9638fb970707df5f55e35829f8e954a3bbaab64d6126c
+retrieved: '2026-12-30'

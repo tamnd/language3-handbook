@@ -1,0 +1,23 @@
+id: sjn/word-teng-suilannad
+file: word-teng-suilannad.svg
+title: 'Tengwar: suilannad'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 513
+height: 175
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word suilannad in tengwar.'
+  vi: 'Từ suilannad viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 suilannad。
+people: 'no'
+language: sjn
+role: icon
+sha256: c02751f18973c1023826459125f88c2bd393fd3114839e185b058d99038eb5f8
+retrieved: '2026-12-31'

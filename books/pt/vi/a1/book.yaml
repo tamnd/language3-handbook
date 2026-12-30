@@ -1,0 +1,22 @@
+name: pt-from-vi-a1
+target: pt
+learner: vi
+level: A1
+own_name: Português
+title: Tiếng Bồ Đào Nha cho người Việt
+subtitle: Ai hát trên tàu?
+state: draft
+cover: cover
+# The voices speak the Portuguese of Brazil, as in Manaus and Belém. Hải speaks it too. The notes "Ở Bồ Đào Nha" and "Trên sông" say what is different.
+narrator: nazare
+about: "Sách này dạy tiếng Bồ Đào Nha của Brazil, như người miền bắc nước này nói. Có những dòng ghi điều khác ở Bồ Đào Nha, và những từ của riêng vùng sông nước. Sông Amazon, các thành phố và đường tàu từ Manaus đến Belém là có thật. Con tàu Esperança II, giờ tàu, bếp trên tàu và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  hai: {name: Hải, age: 28, voice: m2, about: "Anh là thợ máy tàu, quê ở Cần Thơ. Sông nước thì anh biết hết, theo lời anh. Đi tàu anh không bao giờ ngủ, cũng theo lời anh. Thứ Hai anh phải có mặt ở Belém."}
+  bia: {name: Bia, age: 9, voice: f1, about: "Em đi cùng mẹ và ghi cả con tàu vào sổ. Em chưa giữ kín được chuyện gì quá một tiếng đồng hồ."}
+  raimundo: {name: Raimundo, age: 70, voice: m1, about: "Ngày trước ông lái tàu trên sông, và đến giờ ông vẫn bảo con sông phải chảy đi đâu. Chuyến này ông là hành khách. Có một con tàu ông không nhắc tới."}
+  socorro: {name: Socorro, age: 63, voice: f3, about: "Bà nấu ăn cho cả tàu. Bà không bao giờ nói là bà giận. Cứ nhìn con cá trong đĩa của bạn thì biết."}
+  nazare: {name: Nazaré, age: 31, voice: f2, about: "Chị là mẹ của Bia. Chị đeo kính râm cả ban đêm, và không nói vì sao."}
+  rosa: {name: Dona Rosa, age: 60, voice: f3, about: "Bà bán bánh mì ở bến cảng Santarém. Với bà, trên đời này cái gì cũng gần sông."}
+  zeca: {name: Zeca, age: 45, voice: m2, about: "Anh chơi đàn ghi ta ở Santarém. Anh không hát, và hàng xóm rất biết ơn anh vì điều đó."}
+  jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "Cô học làm y tá ở Santarém. Điện thoại của cô có hai trăm bài hát, và gần như bài nào cũng có người khóc."}
+  vendedora: {name: A vendedora, age: 40, voice: f2, about: "Chị Marlene bán cơm trưa ở Juruti bằng cây sào. Chị gặp nhiều người đói, nhưng chỉ có một người đòi mười hai hộp."}

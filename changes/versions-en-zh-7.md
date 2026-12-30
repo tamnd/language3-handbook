@@ -1,0 +1,1 @@
+- Added: Units 1 to 6 of the second English course book for Chinese speakers: the past, a letter, a lost cat, a phone call, a night without lights and the story of Linh's first café.
