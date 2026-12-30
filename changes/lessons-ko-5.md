@@ -1,0 +1,1 @@
+- Added: Units 1 to 6 of the second Korean course (A2) for Vietnamese speakers: a letter from Seoul, the close style of friends, the rules of the house, the first day in a bakery, a dress, and a telephone call.
