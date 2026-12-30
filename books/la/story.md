@@ -33,7 +33,7 @@ Each name lies at the start and is true at the end. *Nōmen atque ōmen*, "a nam
 
 **Vērus**, about 30, brother of Fēlīx, is not seen before unit 20. He left debts in the tavern, went home to Gades to buy oil, and passed Fēlīx on the sea. He does not know that Fēlīx cannot read, because Fēlīx has always hidden it.
 
-Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *coquus* (a cook). Only Rogāta, who sells fish (units 6, 8, 10 and 12), and *medicus*, a doctor (unit 9), speak in a `talk`.
+Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *coquus* (a cook). Only Rogāta, who sells fish (units 6, 8, 10, 12 and 15), and *medicus*, a doctor (unit 9), speak in a `talk`.
 
 Fēlīx and Tacita are friends. A love story is not said. Write honestly about slavery: jokes go up, at the owner or at bad luck, and never at a person because she is a slave.
 
@@ -234,23 +234,24 @@ Day 15. Fēlīx makes a plan: today Hilara will laugh. He brings a rose, a pipe 
 
 ### 14. *Legere nōn possum* Say what you can and what you must
 
-Day 17. Hilara gives Fēlīx a list and says *Lege!* He says that the light is bad. Then he says the true thing.
+Day 17. Hilara gives Fēlīx a board with a list and says *Lege!* He says that it is night, then that the letters are too small. He comes back with ten figs and honey. Then he says the true thing to Tacita.
 
-- **Pattern:** *possum, potes, potest*, *dēbeō* and *volō* with *-re*.
-- **Words:** possum, dēbeō, legere, scrībere, natāre, currere, littera, tabula, stilus, facilis, difficilis, discō, doceō, volō.
+- **Pattern:** *possum, potes, potest, possumus, potestis, possunt*, *dēbeō* and *volō* with *-re*.
+- **Words:** possum, dēbeō, volō, legere, scrībere, natāre, currere, discō, doceō, littera, tabula, stilus, facilis, difficilis.
 - **Sound:** double consonants: *anus, annus*.
-- **Real:** an alphabet scratched on a wall of Pompeii, with its CIL IV number. Open a source first. Say honestly how little we know about how many people could read.
-- **Surprise:** he gives her the letter: *Potesne hanc epistulam legere?* For the first time she has no quick answer. *Nōn possum. Sed tē docēre possum.*
+- **Real:** an alphabet on a wall in Herculaneum without the S: ABCDEFGHIKLMNOPQRTV (EDR151948, CIL IV 10496). S is also the letter that Fēlīx finds difficult.
+- **Culture:** ivory letters as toys (Quintilian 1.1.26); *lapidarias litteras scio* (Petronius 58). We say honestly how little we know about how many people could read.
+- **Surprise:** he writes and reads his own name. Then he gives her the letter: *Potesne hanc epistulam legere?* *Nōn possum.* He gives her his own excuse from the morning: *Litterae nimis parvae sunt?* She takes it, and adds: *Sed tē docēre possum.*
 
 ### 15. *Celer et equus* Compare two people
 
-Day 19. A race: Celer against the horse of a neighbour. While they wait, Hilara describes a man who owes her money.
+Day 19. A race: Celer against the new horse of Rogāta. While they wait, Hilara describes a man who owes her money.
 
-- **Pattern:** *altior, melior, tardior quam*. *Altissimus* only with a gloss.
-- **Words:** quam, maior, minor, melior, peior, altus, longus, fortis, iuvenis, senex, similis, nāsus, capillus, vincit.
-- **Sound:** the consonant *i*: *iuvenis, iam, maior*.
-- **Real:** names of mules on the floor of the Baths of the Coachmen in Ostia: *Pudes, Podagrosus, Potiscus, Barosus* ([ostia-antica.org](https://www.ostia-antica.org/regio2/2/2-3.htm)). Read the exact text on the page.
-- **Surprise:** the finish is the stable, and it is dinner time. *Celer celerior est quam equus!* The first name comes true. And Hilara looks at the nose of Fēlīx.
+- **Pattern:** *maior, minor, melior, peior, -ior, -ius* with *quam*. *Fortis, forte*.
+- **Words:** quam, maior, minor, melior, peior, celer, altus, longus, fortis, similis, iuvenis, senex, nāsus, capillus.
+- **Sound:** the consonant *i*: *iuvenis, maior, peior*.
+- **Real:** names of mules on the floor of the Baths of the Coachmen in Ostia: *Pudes, Podagrosus, Potiscus, Barosus* ([ostia-antica.org](https://www.ostia-antica.org/regio2/2/2-3.htm)).
+- **Surprise:** the finish is the tavern, and Tacita calls *Cēna!* *Celer celerior est quam equus!* The first name comes true. Hilara looks at the nose of Fēlīx, which is like the nose of Vērus: *Quid spectās, domina?* *Nihil.*
 
 ### 16. *Ōlim* Tell how life was
 
