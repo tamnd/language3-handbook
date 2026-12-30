@@ -13,4 +13,5 @@ people:
   xiaomei: {name: 小梅 Xiǎoméi, age: 27, voice: f2, about: "She is the younger sister and the cook. She puts more chili into the pot than anybody asks for, and she has a plan that she tells to nobody."}
   tom: {name: 汤姆 Tāngmǔ, age: 30, voice: m1, about: "He came to Nanning to teach English. When he does not understand, he says yes. At home he told his mother that he speaks Chinese."}
   wang: {name: 王叔叔 Wáng shūshu, age: 68, voice: m2, about: "He is not here yet."}
+  chen: {name: 陈阿姨 Chén āyí, age: 60, voice: f3, about: "She eats at the shop every day. She asks everybody everything, and she remembers each answer."}
   guest: {name: 客人 kèrén, voice: m2}

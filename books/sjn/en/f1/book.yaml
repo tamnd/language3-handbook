@@ -14,3 +14,4 @@ people:
   idris: {name: Idris, age: 36, voice: m1, about: "He drives the night bus. He learned Sindarin alone for eleven years, from journals and lists, and he wants one real conversation in his life. He corrects everybody. Before this winter he never said a word of it aloud, and he is afraid that he says it all wrong."}
   mair: {name: Mair, age: 63, voice: f2, about: "The tea house is hers, and Welsh is her first language. She wants the house to live one more winter. When a question is too close, she answers with cake. In the drawer under the till is a letter that she has shown to nobody."}
   owen: {name: Owen, age: 11, voice: m2, about: "He is the grandson of Mair and comes after school. He wants to be the best at the table, and he makes new words so fast that nobody can check them. One of his words is already in the notebook of Idris, and Owen has not said that it is false."}
+  randir: {name: Randir, voice: m1}
