@@ -22,3 +22,4 @@ people:
   marisol: {name: Marisol, age: 45, voice: f3, about: "Mẹ của Abril. Trong bếp của cô, không ai được đói, và không ai được về sớm."}
   memo: {name: Memo, age: 42, voice: m2, about: "Anh lái xe thu mua đồ cũ. Cái loa trên xe nói cả ngày, nên anh ít nói."}
   grande: {name: Señor Grande, age: 55, voice: m2, about: "Ông họ Grande, nghĩa là to lớn. Ông không to. Giọng ông thì có."}
+  nacho: {name: Nacho, age: 52, voice: m1, about: "Chú biết cả khu phố bằng tai. Nghe tiếng chân, chú đoán được ai đến, và hôm nay người ấy có vui không."}
