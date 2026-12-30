@@ -33,7 +33,7 @@ The story starts three weeks before Tết and ends on the last day of the old ye
 - Lan has heard cô Tư speak like the north and has asked why. She has no answer yet.
 - These words of later units are taught already: *tìm* (10), *nhiều* (14), *cũng* (20), *nhưng* (pattern of 22), *đầu tiên* (23). Give their places to words that are still missing.
 - These words of the first plan had no place in units 1 to 6: lạ, bộ, vàng, lời, giảm, khách quen, chờ, đọc lại, đầy đủ, hợp đồng, máy, sổ. Some of them have a gloss there.
-- These words of level A1 are still not taught: xấu, xanh, nhìn, cười, lấy, để, tay, mắt, ghế, trang, sách, bếp, túi, thấp, đi bộ, đêm, một mình, dạy, thôi.
+- These words of level A1 had no place in units 1 to 6: xấu, xanh, nhìn, cười, lấy, để, tay, mắt, ghế, trang, sách, bếp, túi, thấp, đi bộ, đêm, một mình, dạy, thôi.
 
 ## What units 7 to 12 have fixed
 
@@ -44,7 +44,7 @@ The story starts three weeks before Tết and ends on the last day of the old ye
 - After the death of the father, "somebody" said that Hai would sell the house. Nobody knows yet who it was, or why. Unit 18 can answer.
 - The alley knows now that Kim is cô Tư and that the owner is her brother. She has written no answer to him. The reader writes one, but she does not send it.
 - Lan has 3 points in mathematics and the first prize for drawing. Her parents know it.
-- These words of level A1 are still not taught: tay, mắt, ghế, sách, túi, thấp, đi bộ, đêm, một mình, dạy, thôi. Some of them have a gloss.
+- These words of level A1 are still not taught: xanh, tay, mắt, ghế, sách, túi, thấp, đi bộ, đêm, một mình, dạy, thôi. Some of them have a gloss.
 
 ## The end
 
