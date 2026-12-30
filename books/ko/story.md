@@ -21,7 +21,7 @@ The story starts at the beginning of September and ends in February with a gradu
 | **Mai**, *마이*, 23, from Vietnam. She learns Korean in the evening. | to speak like the people in her favourite series, and to have a friend in the city | She reads the first two letters and guesses the rest. She is always sure. | She told her mother that her room has a view of the sea. It has a view of a wall. |
 | **Noah**, *노아*, 26, from Ohio. He teaches English to children. He lives in the house for a year already. | that nobody notices how kind he is | He reads each label, sign and letter aloud. Everybody finds it strange. He eats what has no label. | He reads aloud for the owner. He knows that she cannot read, and he promised to tell nobody. |
 | **Nana**, *리나나*, 25, from Qingdao. She studies business. | order, silence at ten, and one stage | She makes rules. The labels were her idea. | She sings. She practises in the bathroom with the water on, and thinks that nobody hears it. |
-| **Imo**, *이모*, 74, the owner. *이모* is the sister of a mother, and everybody calls her so. | to write one letter with her own hand | Her glasses sit on her head, and she says *안경이 없어요*, "I have no glasses", and gives the paper to another person. | She cannot read. Each morning she goes to the class for old people. In the room without a number she practises with labels from the fridge. |
+| **Imo**, *이모*, 74, the owner. *이모* is the sister of a mother, and everybody calls her so. | to write one letter with her own hand, to her daughter in Seoul | Her glasses sit on her head, and she says *안경이 없어요*, "I have no glasses", and gives the paper to another person. | She cannot read. Each morning she goes to the class for old people. In the room without a number she practises with labels from the fridge. |
 
 Small parts. If one of them must speak in a `talk`, add the person to `book.yaml` with a voice that nobody else has in this scene.
 
@@ -176,50 +176,50 @@ A unit shows all its words in Hangul, also when a letter comes later. The table 
 - Sound: *불, 풀, 뿔*. Real: the plan of Nana for the hunt. Culture: the floor is the warmest place.
 - Surprise: Under the door without a number a small paper sticks out: the label *마이*.
 
-### 11. 생일 축하해요
+### 11. 생일 축하해요 (written)
 
 - Goal: speak about your family, ages and dates.
-- Happens: It is the birthday of Imo, by the moon calendar, so it moves and nobody can calculate it. They cook seaweed soup. A handful of dry seaweed becomes a bath full.
+- Happens: It is the birthday of Imo, the 20th of the ninth month of the moon calendar, so it moves. This year it is the 3rd of November, today. They cook seaweed soup, and the dry seaweed grows until it fills the house. A photo shows the parents of Imo, her husband, who is dead, and her daughter, who lives in Seoul.
 - Pattern: *몇 월 며칠이에요?* Second small thing: the respect in *계세요*.
-- Words: *생일, 몇, 월, 가족, 어머니, 아버지, 남편, 딸, 사진, 선물, 미역국, 축하해요, 계세요, 살*.
+- Words: *생일, 월, 언제, 살, 축하해요, 선물, 미역국, 가족, 어머니, 아버지, 딸, 사진, 계세요*.
 - Sound: *축하* and other words with *ㅎ*. Real: a birthday card. Culture: *미역국*, and why nobody eats it before an examination.
 - Surprise: Mai asks her name, the first person in years. *김말순이에요.* Then she gives her a card. Imo looks at it for a long time and says: *안경이 없어요.* This time it is true, the glasses are in the soup.
 
-### 12. 어제 뭐 했어요?
+### 12. 어제 뭐 했어요? (written)
 
 - Goal: tell what happened.
 - Happens: Nana plays the detective. Who took the labels? She asks each person about last night and writes it down. The only person who tells the truth is the one she does not believe.
 - Pattern: the past, *았어요, 었어요, 했어요*.
-- Words: *어제, 언제, 봤어요, 들었어요, 썼어요, 만났어요, 말, 사투리, 정말, 다, 혼자, 먼저, 그래서, 거짓말*.
-- Sound: *ㅆ* at the end before a vowel. Real: the report of Nana. Culture: the speech of Busan.
-- Surprise: The word for "a lot" is *마이* in Busan. So for three months nobody called Mai to the table. They said: eat a lot.
+- Words: *어제, 봤어요, 들었어요, 썼어요, 만났어요, 말, 정말, 거짓말, 사투리, 다, 혼자, 먼저, 그래서*.
+- Sound: *ㅆ* at the end before a vowel. Real: the report of Nana. She does not write what she did herself. Culture: the speech of Busan.
+- Surprise: The word for "a lot" is *마이* in Busan. So for three months nobody called Mai to the table. Imo said: eat a lot. The word stands in a note of ㅁㅅ, so the reader can see that ㅁㅅ comes from Busan too. Mai does not see it.
 
-### 13. 같이 할까요?
+### 13. 같이 할까요? (written)
 
 - Goal: invite people, say yes and no.
 - Happens: *김장*: sixty heads of cabbage for the winter. Mai says *네!* to "a little cabbage". At the fortieth head they all sing, and Nana sings best.
 - Pattern: *(으)ㄹ까요?* Second small thing: *고 싶어요*.
-- Words: *같이, 할까요, 하고 싶어요, 좋아요, 괜찮아요, 만들어요, 도와주세요, 배추, 소금, 고추, 매워요, 짜요, 오후, 주말*.
+- Words: *배추, 소금, 고추, 매워요, 짜요, 만들어요, 같이, 좋아요, 괜찮아요, 도와주세요, 오후, 주말*.
 - Sound: *같이* is *가치*. Real: a chat for the day. Culture: *김장* and who gets a box.
-- Surprise: On the lid of each box Imo draws a small picture and writes no name. Only one box has letters on it, and they shake: *마이*.
+- Surprise: On the lid of each box Imo draws a small picture and writes no name. Only one box has letters on it, and they do not stand straight: *마이*. Is it the name, or "a lot"? Nobody finds out.
 
-### 14. 노래를 잘해요
+### 14. 노래를 잘해요 (written)
 
 - Goal: say what you like and what you can do.
-- Happens: Mai puts the name of Nana on the list for a singing contest. Nana does not speak for a day. Then she asks which song.
+- Happens: Mai puts the name of Nana on the list for a singing contest. Nana does not speak for a day. Then she asks which song. The contest is on Saturday, the 16th of December. The third prize is *김치*, and Nana wins it.
 - Pattern: *을/를 좋아해요. 잘해요, 못해요.* Second small thing: *(으)ㄹ 수 있어요*.
-- Words: *노래, 좋아해요, 잘해요, 못, 할 수 있어요, 춤, 영화, 음악, 운동, 그림, 목소리, 비밀, 제일, 연습해요*.
-- Sound: *못해요, 못 읽어요*. Real: the poster of the contest. Culture: a room for singing.
+- Words: *노래, 춤, 영화, 음악, 운동, 목소리, 좋아해요, 잘해요, 못해요, 연습해요, 제일, 비밀*.
+- Sound: *못해요, 못 읽어요*. Real: the poster of the contest, and a form that the learner fills in. Culture: a room for singing.
 - Surprise: ㅁㅅ asks in a note: "I can not do one thing. I am old. Is it too late?" Mai thinks that 45 is not old, and answers: "It is never too late."
 
-### 15. 추워요!
+### 15. 추워요! (written)
 
 - Goal: speak about the weather and describe things.
-- Happens: The coldest week. The heating of the house is broken in all rooms but one: the warm floor is behind the door without a number. A cat already knows it.
+- Happens: The coldest week. The heating of the house is broken in all rooms but one: the warm floor is behind the door without a number. A cat already knows it. The fridge is warmer than the kitchen.
 - Pattern: words that describe are verbs: *추워요, 커요, 예뻐요*. Second small thing: *네요*.
-- Words: *추워요, 더워요, 따뜻해요, 시원해요, 커요, 작아요, 예뻐요, 날씨, 눈, 비, 바람, 겨울, 바다, 옷*.
-- Sound: *ㅂ* that becomes *우*. Real: a weather warning. Culture: *시원해요* over a soup that boils.
-- Surprise: The mother of Mai wants to see the sea on the telephone. Imo hears it, and hangs a photo of the sea on the wall opposite the window.
+- Words: *날씨, 겨울, 눈, 비, 바람, 바다, 옷, 추워요, 더워요, 따뜻해요, 시원해요, 커요, 작아요, 예뻐요*.
+- Sound: *ㅂ* that becomes *우*. Real: a weather warning. Culture: *시원해요* over a soup that boils. Snow is rare in Busan, about four days a year, and the cold stays above 10 below zero.
+- Surprise: The mother of Mai wants to see the sea on the telephone. Imo hears it, and hangs a photo of the sea on the wall opposite the window. It is the poster of a *김밥* shop.
 
 ### 16. 어떻게 가요?
 
