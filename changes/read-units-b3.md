@@ -1,0 +1,3 @@
+- Fixed: The Latin book now gives the right source for the old alphabet on a wall in Herculaneum (unit 14).
+- Changed: Latin units 11 to 15 have two short rules more and two clearer headings. In unit 3 the prices are in coins.
+- Fixed: Esperanto unit 7 explains the names of all the chess pieces and uses no word from the next unit. Unit 9 gives the right year for the first number of *Monato*.
