@@ -41,11 +41,24 @@ The story starts three weeks before Tết and ends on the last day of the old ye
 - Hai has page two of the recipe of the father. The bread of cô Tư has missed something for fifteen years.
 - Sue has gone home at the end of April.
 - There are seven letters. Cô Tư has opened only the first. In it Hai says that he never sold the house, that he let the front room last year, and that the silence is his fault. He asks: *Em còn giận anh không?* Six letters are still closed.
-- After the death of the father, "somebody" said that Hai would sell the house. Nobody knows yet who it was, or why. Unit 18 can answer.
+- After the death of the father, "somebody" said that Hai would sell the house. Units 16 and 18 answer who it was, and why.
 - The alley knows now that Kim is cô Tư and that the owner is her brother. She has written no answer to him. The reader writes one, but she does not send it.
 - Cô Tư has sold bread in front of the alley for fifteen years, not longer. A roof that lets rain in is *dột*. Lan is in class 11.
 - Lan has 3 points in mathematics and the first prize for drawing. Her parents know it.
 - These words of level A1 are still not taught: xanh, tay, mắt, ghế, sách, túi, thấp, đi bộ, đêm, một mình, dạy, thôi. Some of them have a gloss.
+
+## What units 13 to 18 have fixed
+
+- October: cô Tư faints and lies in hospital for a week. The alley runs the stand, and Ben sends the six closed letters out in his bread bags. All come back. From then on she does not hide them.
+- November: cô Tư, cô Út, Anna, Ben and Lan take the train. Lan has six points in mathematics now. Minh, Hạnh, Hoa and Nam stay at home. December: Huế, then Hanoi.
+- The "somebody" was Ba. Hai told him on the phone "I must sell the house". Ba did not ask which house, and told it to cô Tư.
+- The father owed money to the bank. Hai sold **his own house in Hanoi** to pay it and to keep the house of the parents. For fifteen years he has rented a home at the end of a lane, because the lane has the number 45.
+- The clock of the father has the small fish on its back. Ba kept it for fifteen years, because he was afraid of a question about Kim. Cô Tư has given it to Hai.
+- Page two of the recipe has no secret ingredient. The father writes: take four bowls, call all four children, eat together.
+- All seven letters are read. The grandchild of Hai is **Bống**, 6. Hai says *ba má* when he speaks with cô Tư. In all else he speaks like the north.
+- Hanoi has a woman with a bread stand who asks everything, as cô Tư does. Hai buys bread from her each day.
+- The five are still in Hanoi at the end of unit 18, and the journey home is open. Hai has not yet been in the alley.
+- *Cuốn* is taught for books, and *quyển* has one line in unit 14. *Khoai tây* and *im* had no place. These words of level A1 are still not taught: xanh, ghế, thấp, đi bộ, đêm, một mình, dạy, thôi. Some of them have a gloss.
 
 ## The end
 
@@ -74,7 +87,7 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 15 in a un
 | **15. Nếu có vé thì đi** (written) | November. A plan for five: cô Tư, cô Út, Anna, Ben and Lan go by train to Huế and Hanoi. Hoa makes the timetable, in minutes. Cô Tư: "I only want to look at the train." Her suitcase is on it already. | *nếu ... thì* | ga, xe lửa, chuyến, giường nằm, khứ hồi, kế hoạch, nếu, thì, chắc, có lẽ, quyết định, đồng ý, hẹn, nghỉ phép, va li | neu-thi, plan, tell-plan, read-find |
 | **16. Đồng hồ của anh Ba** (written) | December, Huế. All clocks of Ba are late, because he likes guests to stay, and his words are new: *mô, tê, răng, rứa*. The "somebody" was he: Hai said on the phone "I must sell the house", and Ba did not ask which one. The only clock that is right belonged to their father. Cô Tư carries it to Hanoi. | *người bán ...*, *món em thích* | đồng hồ, sông, cầu, núi, chùa, qua, dọc theo, bên cạnh, đối diện, góc, miền, mưa phùn, nón lá, bún, kể lại | relative, hear-way, experience |
 | **17. Ngõ 45** (written) | Hanoi, eleven degrees: *rẽ, nghìn, quả, bát*. Cô Tư wears all her clothes, and is sure that Ba wrote the wrong address: Hẻm 45 is their own alley. The lane is real. A woman sells bread in front of it and asks everybody everything. Ben knocks: *Cốc! Cốc! Cốc!* The door speaks like the north too. | *gọi là*; pairs of south and north | phố, ngõ, rẽ, nghìn, quả, bát, cốc, thìa, đắt, vào, bố, mẹ, áo khoác, hồ, mùa đông, mùa | south-north, hear-way, tell-compare |
-| **18. Sao em không hỏi?** (review) | Hai opens the door. Two people talk about the weather for ten minutes. Then one asks. Dinner: he invites each person in order, and she says one sentence for all. | units 13 to 17 | im, ôm, tay, mắt, thương, tin, hiểu lầm, ngày xưa, chung, mãi, gõ cửa, chờ đợi | feelings, tell-past, read-story |
+| **18. Sao em không hỏi?** (review) (written) | Hai opens the door. Two people talk about the weather for ten minutes. Then she asks: he sold his own house, to pay the debt of their father. Dinner: his grandchild invites each person in order, and cô Tư says one sentence for all. Five of the six letters are about the weather. The last one says: the door is open, come in. This time she does not say *À không*. | units 13 to 17 | gõ cửa, chờ đợi, tay, mắt, ôm, thương, tin, hiểu lầm, nợ, nhau, ngày xưa, chung, mãi | feelings, tell-past, read-story |
 | **19. Kính gửi công ty** | Nam writes for a job. Everybody corrects the letter, until it says that he is 40 and sells bread. He sends the first version by mistake, and gets the job. | a letter, start to end | công ty, công việc, kinh nghiệm, đơn, kính gửi, thân mến, phỏng vấn, giám đốc, đồng nghiệp, giỏi, lịch, cuộc họp, nghề nghiệp, tốt nghiệp, bằng cấp | write-letter, tell-life |
 | **20. Vô! Vô rồi!** | The final on the screen of the shop. The picture stops one second before the goal. The next alley shouts, so they know. | *cũng, chỉ, vẫn, đều* | đá banh, đội, trận, thắng, thua, coi, phim, bài hát, hát, nhạc, ca sĩ, cũng, chỉ, vẫn, đều, hồi hộp | hear-video, only-also-still, opinion |
 | **21. Leo đâu rồi?** | Leo is here, and after one hour he is lost at the market. Each person describes another boy. He sits with chú Sáu and sells fish. | describe and find | lạc, công an, tả, ốm, thấp, ba lô, sọc, tròn, mặt, chạy, trốn, loa, thông báo, bình tĩnh, may quá | problem, write-describe, hear-announcement |
@@ -88,4 +101,4 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 15 in a un
 - **Texts**: letter 1, 12 and 19, timetable 15, label 13, advertisement 22, recipe 8, story of one page 12, 18 and 24.
 - **Sound**: tones in a whole sentence 1 to 6, *iê, uô, ươ, oa, uy* 7 to 12, a voice from the north beside a voice from the south 5, 17 and 18, the melody of *nha, à, nhỉ* 7 and 14.
 - **Script**: a dictation of known words in each review, and messages without marks in 5, 10 and 15.
-- **Before you write**: read a source for the first visitor at Tết, for the words of Huế, for the trains, and for each pair of south and north. Units 1 to 6 name their sources. The words of Huế, the trains, and the pairs *rẽ, quả, bát, cốc, thìa* of unit 17 have no source yet.
+- **Before you write**: read a source for the first visitor at Tết, for the words of Huế, for the trains, and for each pair of south and north. Units 1 to 6 name their sources. Units 7 to 18 name theirs too.

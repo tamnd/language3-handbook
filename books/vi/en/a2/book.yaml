@@ -24,3 +24,4 @@ people:
   quay: {name: Nhân viên, voice: f2}
   bacsi: {name: Bác sĩ, voice: f2}
   ba: {name: Bác Ba, age: 58, voice: m2}
+  hai: {name: Bác Hai, age: 60, voice: m1}
