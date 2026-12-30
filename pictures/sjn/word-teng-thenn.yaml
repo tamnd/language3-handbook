@@ -1,0 +1,23 @@
+id: sjn/word-teng-thenn
+file: word-teng-thenn.svg
+title: 'Tengwar: thenn'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 131
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word thenn in tengwar.'
+  vi: 'Từ thenn viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 thenn。'
+people: 'no'
+language: sjn
+role: icon
+sha256: 334742a43127e7c91e34bbc3c7be9ebd79cd501db8bb5f1b1930ffdc7a0209ad
+retrieved: '2026-12-31'

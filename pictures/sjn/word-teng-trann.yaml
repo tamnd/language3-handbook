@@ -1,0 +1,23 @@
+id: sjn/word-teng-trann
+file: word-teng-trann.svg
+title: 'Tengwar: trann'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 175
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word trann in tengwar.'
+  vi: 'Từ trann viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 trann。
+people: 'no'
+language: sjn
+role: icon
+sha256: 0683ab4fb9ba222276de262c39a162027d2d544b3d979b1c05ec1f7d9b448d32
+retrieved: '2026-12-31'

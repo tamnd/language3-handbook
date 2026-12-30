@@ -19,8 +19,8 @@ from .levels import earlier
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
 SIGNS = {"zh", "ja"}             # no spaces between the words
-ENDS = {"en", "es", "pt", "it", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
-ARTICLES = {"en": {"a", "an", "the"}, "es": {"el", "la", "los", "las", "un", "una", "unos", "unas"}, "pt": {"o", "a", "os", "as", "um", "uma", "uns", "umas"}, "it": {"il", "lo", "la", "i", "gli", "le", "un", "uno", "una"}, "eo": {"la"}}     # `el limón` in a word list is also `un limón` in a text
+ENDS = {"en", "es", "fr", "pt", "it", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
+ARTICLES = {"en": {"a", "an", "the"}, "es": {"el", "la", "los", "las", "un", "una", "unos", "unas"}, "fr": {"le", "la", "les", "un", "une", "des", "du"}, "pt": {"o", "a", "os", "as", "um", "uma", "uns", "umas"}, "it": {"il", "lo", "la", "i", "gli", "le", "un", "uno", "una"}, "eo": {"la"}}     # `el limón` in a word list is also `un limón` in a text
 GLUED = {"ko"}                   # small words and endings stand at the end of a word without a space
 TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
@@ -80,6 +80,8 @@ def finder(word, target):
             continue
         if target == "pt":      # "a rede" is also in "na rede", and "o pão" in "quero pão"
             form = re.sub(r"^[oa]s? (?=\w)", "", form)
+        if target == "fr":      # "l'eau" is also in "un verre d'eau"
+            form = re.sub(r"^l['’](?=\w)", "", form)
         if target == "it":      # "l'amico" is also in "un amico" and "gli amici"
             form = re.sub(r"^(?:l|un)['’](?=\w)", "", form)
         parts = re.split(r"[ -]", form) if target not in SIGNS else [re.sub(r"\s", "", form)]
