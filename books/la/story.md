@@ -204,11 +204,12 @@ Day 10. Fēlīx cannot find his letter. The house looks for it, and the reader l
 
 Day 12. Fēlīx and Tacita walk to Portus to ask for Vērus. She goes with him and hopes that they find nothing.
 
-- **Pattern:** *eō, īs, it, īmus, ītis, eunt*; *ad portum, in forum, per viam*.
-- **Words:** eō, quō, ad, per, portus, pharus, mare, nāvis, longē, prope, dextrā, sinistrā, bōs, bis.
+- **Pattern:** *eō, īs, it, īmus, ītis, eunt*; *ad portum, per viam, in tabernam*. Small: *multōs, multās nāvēs videō*.
+- **Words:** eō, quō, ad, per, via, longē, prope, portus, mare, nāvis, dextra, sinistra. *Herī, sexta, diēs* come back.
 - **Sound:** *v* and *b*: *vīs, bis*; *vōs, bōs*.
-- **Real:** a coin or a mosaic with the lighthouse of Portus. The joke of the fig seller: *Cauneās*, "figs from Caunus", sounded like *cavē nē eās*, "watch out, don't go" (Cicero, De divinatione 2.84). Open the text first.
-- **Surprise:** *Vērus?* says the sailor. *Quis Vērus? Decem Vērī in portū sunt!* On the way home a fig seller shouts *Cauneās!* and Tacita stops.
+- **The way:** a stone says AD PORTVM, to the right. Tacita reads it and says "left". Celer goes right. Now she has lied to Fēlīx a second time.
+- **Real:** Syrus sends an old man the wrong way: *ad sinistram hac recta platea; ubi ad Dianae veneris, ito ad dextram* (Terence, Adelphoe 582 to 584). The fig seller: *Cauneas* (Cicero, De divinatione 2.84), read in the text.
+- **Surprise:** *Quis Vērus?* says the sailor. *Decem Vērī in portū sunt!* On the way home a fig seller shouts *Cauneās!*, and Tacita hears *cavē nē eās*. Fēlīx laughs: *Nimis sērō est. Ecce, hīc sum!*
 
 ### 12. *Venī ad cēnam!* Invite somebody to dinner
 
