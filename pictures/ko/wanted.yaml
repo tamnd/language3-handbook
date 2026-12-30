@@ -25,3 +25,6 @@ face-fixer: {show: "a drawn man of 55, Korean, a cap and a tape measure", search
 word-gyeran: {show: "an icon: an egg", search: [icon]}
 word-jigeum: {show: "an icon: a clock", search: [icon]}
 word-jip: {show: "an icon: a house", search: [icon]}
+word-chimdae: {show: "an icon: a bed", search: [icon]}
+word-bul: {show: "an icon: a lamp", search: [icon]}
+word-bam: {show: "an icon: the moon", search: [icon]}
