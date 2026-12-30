@@ -212,12 +212,12 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 10. C'est ma porte
 
 - Goal: speak about the family and about what belongs to whom.
-- Happens: Thursday. It rains, and Vy eats inside for the first time, with Hugo and an old photo. In the photo, forty years old, are Josette, her husband and a young man. Nobody has written his name on the back.
-- Pattern: *mon, ma, mes*. Second small thing: more than one, *les enfants*.
-- Words: *mon / ma, ton / ta, son / sa, la famille, la mère, le père, la grand-mère, le fils / la fille, un frère, une sœur, un mari / une femme, un ami / une amie, jeune*.
-- Sound: *mon ami* and *les amis* with a join, and *sœur*. Real: the back of the photo. Culture: how a family in France speaks of an ex, a half brother, two mothers.
-- Riri: *Moi. Trente ans.* He puts a finger on the photo and goes back to work. In Marseille: the voice of *un, bon*.
-- Surprise: the sun comes. Vy looks up from her bread to the glass of the door, from inside: LADIV.
+- Happens: Thursday. It rains, and Vy eats inside for the first time, with Hugo and an old photo. In the photo, 41 years old, are Josette (22), her husband Paul (26) and a young man. On the back he is only *un ami*. Vy has two sisters and a father who brings the post in Huế and always says *C'est écrit !* Hugo has a little sister, a father and two mothers.
+- Pattern: *mon, ma, mes*. Second small thing: more than one, *mes sœurs, les amis*.
+- Words: *mon / ma, ton / ta, son / sa, la mère, le père, la grand-mère, le fils / la fille, un frère, une sœur, un mari / une femme, un ami / une amie, jeune*.
+- Sound: *mon ami* and *les amis* with a join, and *sœur*. Real: the back of the photo. Culture: *belle-mère*, the "beautiful mother".
+- Riri: *Moi. Trente ans.* Hugo only sees the black moustache. In Marseille: the voice of *un, bon*.
+- Surprise: the sun comes. Vy looks up from her croissant to the glass of the door, from inside: LADIV. *C'est ma porte !*
 - Covers: a1-possessive, a1-tell-people, a1-plural.
 
 ### 11. Combien ?
@@ -336,7 +336,7 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 - A person from Huế must check the name and the job of Vy, and a person from Dakar the lines of Awa. We say nothing about greetings in Senegal before that.
 - We did not check that no *rue de la Virgule* exists in Marseille.
 - A handle on the left inside is on the right outside. The drawing must show it so.
-- The accordion, the colours of the doors, the market and the stairs need a source in the unit that uses them.
+- The accordion, the market and the stairs need a source in the unit that uses them.
 - The forms of Belgium, Switzerland and Québec come from the French Wiktionary. A reader from each place must check them.
 - *Vidal* and the other family names are common names. We have not looked for a real print shop with this name. This must be done before the book is printed.
 
