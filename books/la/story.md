@@ -33,7 +33,7 @@ Each name lies at the start and is true at the end. *Nōmen atque ōmen*, "a nam
 
 **Vērus**, about 30, brother of Fēlīx, is not seen before unit 20. He left debts in the tavern, went home to Gades to buy oil, and passed Fēlīx on the sea. He does not know that Fēlīx cannot read, because Fēlīx has always hidden it.
 
-Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *medicus* (a doctor), *coquus* (a cook). Only Rogāta, who sells fish, speaks in a `talk` (unit 6).
+Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *coquus* (a cook). Only Rogāta, who sells fish (units 6, 8 and 10), and *medicus*, a doctor (unit 9), speak in a `talk`.
 
 Fēlīx and Tacita are friends. A love story is not said. Write honestly about slavery: jokes go up, at the owner or at bad luck, and never at a person because she is a slave.
 
@@ -46,8 +46,9 @@ Fēlīx and Tacita are friends. A love story is not said. Write honestly about s
 | 3 | Fēlīx says *Nesciō* about Vērus. The raven repeats it. He asks what is on the wall, though it is written there. |
 | 4 | Tacita gives him the letter back from the nest. He holds it upside down. She sees it. |
 | 5 | Fēlīx denies his brother to Hilara, and tells the truth to the raven. |
-| 7 | Tacita reads the letter aloud at night. The reader hears only that she stops talking. |
-| 10 | The letter is in her chest. She blames the raven. |
+| 7 | Tacita reads the letter aloud at night. The reader hears *Vērus Fēlīcī frātrī*, and then only that she stops talking. She knows now that they are brothers. |
+| 9 | Tacita asks Fēlīx if he has a brother. He says no. Now each of them hides something from the other. |
+| 10 | The letter is in her chest. She blames the raven. Hilara hears that a white raven is on it. |
 | 12 | The raven says *Nōlī venīre!* to the guests. Nobody knows where he has it from. |
 | 14 | Fēlīx says that he cannot read, and asks her to read the letter. She says that she cannot, and teaches him to read. |
 | 15 | Hilara sees that Fēlīx looks like Vērus. She says nothing. |
@@ -101,7 +102,7 @@ Time: one day in the story is not one unit. The day stands at the start of each 
 Day 1, morning. Tacita pours water from a window on Fēlīx. She gives him an apple, and he hears "a bad thing". Hilara comes and does not laugh.
 
 - **Pattern:** *Mihi nōmen est...*, *Quid tibi nōmen est?*, *salvē, salvēte*.
-- **Words:** salvē, salvēte, valē, grātiās tibi agō, cavē, tacē, nōmen, quid, mihi, tibi, est, nōn, ecce, aqua, mālum, corvus.
+- **Words:** salvē, salvēte, valē, grātiās tibi agō, cavē, tacē, nōmen, quid, mihi, tibi, ecce, aqua, mālum, corvus. Only with a gloss: est, nōn.
 - **Sound:** long a: *malum, mālum*.
 - **Real:** sign of the tavern (ours).
 - **Surprise:** the voice in the empty tavern is a raven. The apple is gone.
@@ -111,7 +112,7 @@ Day 1, morning. Tacita pours water from a window on Fēlīx. She gives him an ap
 Day 1, evening. Hilara asks Fēlīx who he is. Guests come from Syria, Africa and Gaul. In the kitchen he asks Tacita the same question. She does not know the answer, and shows him her pot of coins.
 
 - **Pattern:** *sum, es, est*; *ex Hispāniā*; *Hispānus, Hispāna*.
-- **Words:** sum, es, ego, tū, quis, unde, ex, ita, nesciō, quoque, vir, fēmina, nauta, serva, līber, gallus.
+- **Words:** sum, es, ego, tū, quis, unde, ex, ita, nesciō, quoque, vir, fēmina, nauta, līber. Only with a gloss: serva, gallus.
 - **Sound:** long i: *liber, līber*.
 - **Real:** the floor signs of the shippers' offices behind the theatre, CIL XIV 4549 (later than our story).
 - **Surprise:** at night a voice says *Gallus sum!*, "I am a Gaul" or "I am a cock". It is the raven.
@@ -121,7 +122,7 @@ Day 1, evening. Hilara asks Fēlīx who he is. Guests come from Syria, Africa an
 Day 2, noon. Fēlīx orders bread and cheese. The raven takes his last coin, so he must work in the tavern.
 
 - **Pattern:** *Dā mihi aquam*; *Vīsne vīnum an aquam?*; *cum, sine*; *Quantī cōnstat?*
-- **Words:** dā, vīsne, an, cum, sine, quantī cōnstat, vīnum, pānis, cāseus, olīva, mel, calidus, bonus, as, pecūnia, labōrā.
+- **Words:** dā, vīsne, an, cum, sine, quantī cōnstat, vīnum, pānis, cāseus, mel, calidus, bonus, pecūnia, labōrā. Only with a gloss: olīva, as.
 - **Sound:** *-m* at the end: *vīnum, vīnō*.
 - **Real:** price list of the tavern (ours); on the culture page Hedone's list, CIL IV 1679.
 - **Surprise:** on the wall stands VERVS XXIIII. Fēlīx says *Nesciō*, and the raven repeats it all evening.
@@ -159,43 +160,45 @@ Day 5. Hilara sends Fēlīx for fish, eggs and figs with ten coins and the mule 
 
 ### 7. *Nox* Talk about more than one
 
-Day 6. Amphorae arrive, and they must be counted: how many are full? At night Tacita picks up the letter that the raven has stolen again, and reads it aloud by the lamp.
+Day 6. Ten amphorae arrive from Hispania. Nine are full, and in the empty one sits the raven. In the evening four eyes shine in the yard: a horse and Celer. At night Tacita picks up the letter that the raven has stolen again, and reads it aloud by the lamp.
 
 - **Pattern:** *amphora, amphorae*; *corvus, corvī*; *ōvum, ōva*; *sumus, estis, sunt*.
 - **Words:** sunt, multī, paucī, amphora, plēnus, vacuus, oculus, nox, equus, sed, octō, novem, decem. Only with a gloss: stēlla, aequus, vīcīnus. *Iterum* is known from unit 4.
 - **Sound:** *ae* and *e*: *aequus, equus*.
-- **Real:** painted text on an oil amphora from Hispania, from Monte Testaccio, with its CIL XV number. Open a source first. Explain only origin and weight.
-- **Surprise:** *Tacita epistulam legit. Iterum legit. Tum tacet.* The raven has listened. We do not say what she read.
+- **Real:** painted texts on two oil amphorae from Hispania, from Monte Testaccio: CIL XV 4392 (the weight) and 4350 (Astigi, Sorana).
+- **Surprise:** *Tacita epistulam legit. Iterum legit. Tum tacet.* The raven has listened. We say only the first three words of the letter.
 
 ### 8. *Quota hōra est?* Tell the hour and the day
 
-Day 7. Builders want their food at the fifth hour. Nobody agrees what hour it is.
+Day 7. Builders want their food at the fifth hour, and it is cloudy. Fēlīx, Rogāta and the raven give three hours. Tacita does not answer. Later Rogāta wants her money. Hilara says that Vērus took hers to Hispania, and Rogāta sees that Fēlīx is from there too.
 
 - **Pattern:** *hōra prīma*, *hōrā quīntā*; *hodiē, crās, herī*.
 - **Words:** hōra, prīma, tertia, sexta (the others on a sundial), hodiē, crās, herī, māne, vesperī, diēs, nunc, sērō.
 - **Sound:** *h* at the start: *hōra, hodiē, herī*.
-- **Real:** the hours of a Roman day in Martial 4.8 (*Prima salutantes atque altera conterit hora*), two or three lines, cut short.
-- **Surprise:** three people give three hours. Seneca knew it: philosophers agree sooner than clocks (Apocolocyntosis 2). The raven cries *Hōra quīnta!* all day, and he is right once.
+- **Real:** the hours of a Roman day in Martial 4.8 (*Prima salutantes atque altera conterit hora*), as a list of hours, cut short.
+- **Surprise:** three people give three hours. Seneca knew it: philosophers agree sooner than clocks (Apocolocyntosis 2). The raven cries *Hōra quīnta!* all day. He sits on the sundial and is the shadow himself, and he is right once.
 
 ### 9. *Tacita tacet* Talk about your day
 
-Day 8. Tacita has not talked for two days. Hilara calls a doctor. He asks what she does from morning to night.
+Day 8. Tacita has not talked for two days. Fēlīx tries to make her angry. A doctor asks questions, and Fēlīx answers them. In the evening she asks him: *Habēsne frātrem?* He says no. She says *Bene*, laughs, and talks again. From now on she knows that he lies, and he does not know that she knows.
 
 - **Pattern:** *-ō* and *-s*: what I do, what you do. The third person waits for unit 10, and *-ōs, -ās* for unit 11.
-- **Words:** surgō, ambulō, portō, cēnō, dormiō, dīcō, faciō, audiō, videō, semper, saepe, numquam, medicus, tum.
+- **Words:** surgō, ambulō, portō, cēnō, dormiō, dīcō, faciō, audiō, videō, semper, saepe, numquam, medicus, tum. Only with a gloss: aeger, bene, nihil.
+- **New person:** *medicus*, a doctor of about 60, in one `talk`.
 - **Sound:** stress: *amīcus, medicus*; *habēre, legere*.
 - **Real:** note: the day of Tacita, scratched on a wall in short lines (ours).
-- **Surprise:** the doctor lets her say a long *ā*, looks wise, and says: *Mihi nōmen est... tibi nōmen est Tacita. Tacita tacet. Nōmen atque ōmen!* He takes four asses for it.
+- **Surprise:** the doctor hears her name, looks wise, and says: *Tacita tacet. Nōmen atque ōmen!* He takes four asses for it. In the story the voice at the well is not the raven. It is Tacita.
 
 ### 10. *Ubi est epistula?* Say where something is
 
-Day 10. Fēlīx cannot find his letter. He looks in the whole house, and the reader looks with a plan of the tavern.
+Day 10. Fēlīx cannot find his letter. The house looks for it, and the reader looks on a plan. In the evening Hilara puts the raven before the judge. A review unit: each word of the raven comes from an earlier unit, the story has no gloss, and two small tests ask for units 1 to 9.
 
-- **Pattern:** *in saccō, in arcā, sub lectō*; *Ubi est?*
-- **Words:** ubi, in, sub, hīc, ibi, culīna, cubiculum, lectus, arca, angulus, thermae, templum, forum, via.
+- **Pattern:** *in saccō, in arcā, sub lectō*; *Ubi est?* The third person in *-t*.
+- **Words:** ubi, in, sub, hīc, ibi, culīna, cubiculum, lectus, arca, angulus, templum, forum.
 - **Sound:** short a and long ā at the end: *taberna, in tabernā*.
-- **Real:** a map: the plan of the tavern with labels (ours). For the culture page the Baths of Neptune and the barracks of the *vigilēs*, both new in these years.
-- **Surprise:** it is in the chest of Tacita. *Fūr est Albus!* she says. The raven says *Nesciō!* Now both of them have lied.
+- **Real:** CIL IV 813, a street corner in Pompeii: *Otiosis locus hic non est, discede, morator*. For the culture page the shrine of Fortuna in the latrine of the *vigilēs*.
+- **Map:** a plan of the house, as a table (ours).
+- **Surprise:** the letter is in the chest of Tacita. *Fūr est Albus!* she says. The raven says *Nesciō!* Now both of them have lied. At night Tacita reads the letter again, and Albus listens: this prepares his new words in unit 12.
 
 ### 11. *Ad portum* Go somewhere
 
