@@ -1,0 +1,3 @@
+- Added: Units 16 to 20 of the first Spanish book for Vietnamese speakers. The book is complete.
+- Added: The plan of the second Spanish book, `books/es/story-a2.md`.
+- Changed: `books/es/story.md` tells units 16 to 20 as they are in the lessons.
