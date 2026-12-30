@@ -13,3 +13,5 @@ people:
   noah: {name: 노아, age: 26, voice: m1, about: "Noah là người Mỹ, dạy tiếng Anh cho trẻ em. Thấy nhãn, biển hay thư gì anh cũng đọc to. Cả nhà thấy anh hơi lạ."}
   nana: {name: 나나, age: 25, voice: f2, about: "Nana từ Trung Quốc sang học kinh doanh. Chị đặt ra nội quy của nhà và dán nhãn tủ lạnh. Câu trả lời đầu tiên của chị luôn là “không”."}
   imo: {name: 이모, age: 74, voice: f3, about: "Cả nhà gọi bà chủ là “dì”. Dì nói gì cũng nói hai lần, và lúc nào cũng tìm cặp kính đang nằm trên đầu."}
+  seller: {name: 시장 이모, age: 58, voice: f3, about: "Cô bán hàng ở chợ. Cô nghe “một” thành “nhiều”, và gói rất nhanh."}
+  fixer: {name: 기사님, age: 55, voice: m2, about: "Chú thợ sửa cửa sổ. Chú nói ít, và biết căn nhà này rõ hơn người đang ở trong đó."}
