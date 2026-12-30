@@ -34,3 +34,10 @@ word-pluvas: {show: "an icon: a cloud with rain", search: [icon]}
 word-maro: {show: "an icon: waves", search: [icon]}
 word-vojago: {show: "an icon: a plane", search: [icon]}
 word-mono: {show: "an icon: coins", search: [icon]}
+word-sendas: {show: "an icon: an envelope", search: [icon]}
+word-tendo: {show: "an icon: a tent", search: [icon]}
+word-domo: {show: "an icon: a house", search: [icon]}
+word-pordo: {show: "an icon: a door", search: [icon]}
+word-boato: {show: "an icon: a sailing boat", search: [icon]}
+word-stelo: {show: "an icon: a star", search: [icon]}
+word-trancas: {show: "an icon: a knife", search: [icon]}
