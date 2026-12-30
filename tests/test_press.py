@@ -1,11 +1,15 @@
 """Tests of the parser, the tracks and the puzzle."""
 
+import json
 import pathlib
 import shutil
 import tempfile
 import unittest
 
+import typst
+
 from press import check, lesson, order, puzzle, tracks
+from press.__main__ import cause_first
 from press.book import Book
 from press.epub import Epub
 from press.typ import Writer
@@ -142,6 +146,35 @@ class Pages(unittest.TestCase):
             text = Writer(Book(folder, ROOT / "pictures")).write()
             for name in ("wordrows", "talk", "story", "step", "exercise", "ending"):
                 self.assertNotIn(f"[{name}(", text, folder)
+
+    def pages(self, *units):
+        """The number of pages of each unit. A unit is Typst code for the parts after its first step. Typst stops if a unit has a fault or no label."""
+        code = "".join(f'#flow(own: [My own words], step(unit: {i}, n: 1, name: [Listen], title: [Rain]) + {x})\n#pagebreak()\n#link(label-of({i}, 1))[back]\n#pagebreak()\n' for i, x in enumerate(units))
+        with tempfile.TemporaryDirectory() as t:
+            root = pathlib.Path(t)
+            for name in ("book.typ", "icons"):
+                (shutil.copytree if name == "icons" else shutil.copy)(ROOT / "press" / name, root / name)
+            (root / "main.typ").write_text('#import "book.typ": *\n#set page(paper: "a4", margin: (left: L, right: R, top: TOP, bottom: BOT))\n#let part(h, ..more) = n(block(height: h * 1mm, width: 100%), ..more)\n'
+                '#let ROOM = (AREA - band-high((:), true) + TOP) / 1mm - 5.6\n' + code + f'#context [#metadata(range({len(units)}).map(i => locate(label-of(i, 1)).page())) <starts>]\n'
+                + '#context [#metadata(counter(page).final().first()) <last>]\n', encoding="utf-8")
+            query = lambda x: json.loads(typst.query(root / "main.typ", x, field="value", one=True, ignore_system_fonts=True))
+            starts, last = query("<starts>"), query("<last>")
+        return [b - a - 1 for a, b in zip(starts, [*starts[1:], last])]
+
+    def test_a_unit_ends_at_the_end_of_the_page(self):
+        self.assertEqual(self.pages("part(ROOM)", "part(ROOM + 5)", "part(ROOM) + part(ROOM)", "part(ROOM) + part(ROOM) + part(10)"), [1, 2, 1, 2])
+
+    def test_a_large_part_at_each_place_of_the_page(self):
+        """In Esperanto unit 10, a part with 8 lines was too high for the second column, and the unit stopped."""
+        some = [f"w(block(height: {a}mm)) + part(20) + part({b}) + part(10)" for a in range(10, 200, 30) for b in (60, 140)]
+        self.assertLessEqual(max(self.pages(*some)), 3)
+        chain = [f"part({a}) + part(60, chain: \"talk\") + part(60, chain: \"talk\") + part({b}, alone: true) + w(block(height: 40mm))" for a in range(20, 220, 60) for b in (60, 120)]
+        self.assertLessEqual(max(self.pages(*chain)), 3)
+
+    def test_the_cause_of_a_fault_comes_first(self):
+        text = "error: label `<u10-1>` does not exist in the document\n  a\n\nerror: array index out of bounds\n  b\n\n"
+        self.assertTrue(cause_first(text).startswith("error: array"))
+        self.assertIn("<u10-1>", cause_first(text))
 
 
 class Puzzle(unittest.TestCase):
