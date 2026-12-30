@@ -78,8 +78,8 @@ Each small thing is a person, and the key is the name. Never explain it before u
 | 8 | *テ ア ウ サ ニ チ ホ メ ワ* |
 | 9 | *ケ ム セ ソ ノ ヌ ネ ヘ モ ユ ヨ ヲ*, small *ィ ェ* as in *パーティー* |
 | 10 | *{山|やま} {上|うえ} {下|した} {中|なか} {木|き}*. The reader finds *{森|もり}*. *{右|みぎ}* and *{左|ひだり}* can come in unit 11 to read only. |
-| 11 | *{出|で} {入|い} {口|くち} {駅|えき} {行|い} {来|き} {電|でん} {車|くるま}* |
-| 12 | *{一|いち}* to *{十|じゅう}*, *{時|じ} {半|はん}*. They are known by sight from unit 7. |
+| 11 | *{出|で} {入|いり} {口|くち}* to write, *{駅|えき} {車|しゃ} {行|い}* to read |
+| 12 | *{一|いち} {三|さん} {十|じゅう}* to write, *{月|がつ} {日|にち} {時|じ} {半|はん}* to read. The other numbers are known by sight from unit 7. |
 | 13 | *{日|ひ} {月|つき} {火|ひ} {水|みず} {金|かね} {土|つち} {曜|よう} {今|いま}* |
 | 14 | *{好|す} {手|て} {花|はな} {春|はる} {絵|え} {書|か} {読|よ} {人|ひと}* |
 | 15 | *{大|おお} {小|ちい} {新|あたら} {古|ふる} {高|たか} {安|やす} {元|げん} {気|き}* |
@@ -190,25 +190,25 @@ Each small thing is a person, and the key is the name. Never explain it before u
 - Comes back: one thing from each unit in the test.
 - Surprise: The three trees are there, behind the stools. *でも、{森|もり}さん。あの{壁|かべ}は、{女湯|おんなゆ}です。* He drinks his milk, slowly. In the evening three trees stand in Emma's drawing, and she did not draw them. In the step *write* the reader puts three trees into one square and can solve it. The book does not say the name.
 
-### 11. {浅草|あさくさ}と{赤坂|あかさか}
+### 11. {浅草|あさくさ}と{赤坂|あかさか} (written)
 
 - Goal: go somewhere.
-- Happens: Mrs Tanaka sends Emma to a paint shop in *{浅草|あさくさ}*. Emma asks a man in the station for the way and he sends her to *{赤坂|あかさか}*. Both are real parts of Tokyo, and the names sound nearly the same to a new ear.
-- Pattern: *... へ{行|い}きます. ... で{行|い}きます. どうやって.*
-- Words: *{行|い}きます, {来|き}ます, {帰|かえ}ります, {乗|の}ります, {降|お}ります, {駅|えき}, {電車|でんしゃ}, バス, {歩|ある}いて, どうやって, {次|つぎ}, {出口|でぐち}, {写真|しゃしん}, {店|みせ}*.
-- Sound: *r* and *d*: *らく, だく*, and one tap of the tongue. Real: sign (exits of a station). Culture: the first visit to a shrine in January, and a real *{絵馬|えま}*.
-- Comes back: *{何時|なんじ}, もう{一度|いちど}, ゆっくり, どこ, いくら*.
-- Surprise: In the paint shop hangs an old photo: a young man on a ladder in front of a mountain. Under it three small trees. *{森|もり}さん！* At home she tells it to Haru, out of breath. *え？みんな、{知|し}っていますよ。* Everybody knows. Nobody told her, because she did not ask.
+- Happens: The usual blue is sold out, and Mrs Tanaka sends Emma to a paint shop in *{浅草|あさくさ}*. In the station Emma says *{赤坂|あかさか}*: it is her own mistake, and the station man only answers. Both are real parts of Tokyo, and the names sound nearly the same to a new ear. *{次|つぎ}の{電車|でんしゃ}は、{何時|なんじ}ですか。 {今|いま}です！* An hour later she stands in front of the same man.
+- Pattern: *... で ... へ{行|い}きます. どうやって.*
+- Words: *{行|い}きます, {来|き}ます, {帰|かえ}ります, {乗|の}ります, {降|お}ります, {歩|ある}いて, どうやって, {駅|えき}, {電車|でんしゃ}, {店|みせ}, {出口|でぐち}, {次|つぎ}, ここ, あそこ*. (*{写真|しゃしん}, {知|し}っています* only with a gloss.)
+- Sound: five verbs that differ only at the front: *いきます, きます, おきます, かきます, はたらきます*. (*r* and *d* are in unit 14.) Real: sign (in a station). Culture: *{絵馬|えま}*, the picture instead of a horse.
+- Comes back: *{何時|なんじ}, もう{一度|いちど}, ゆっくり, どこ, いくら, {起|お}きます, {描|か}きます, {働|はたら}きます*.
+- Surprise: In the paint shop hangs an old photo: a young man in front of a mountain. Under it three small trees. *{森|もり}さん！* At home she tells it to Haru, out of breath. *え？みんな、{知|し}っていますよ。* Everybody knows. Nobody told her, because she did not ask. Then she looks at the photo again: no cat, no turtle, no crane.
 
-### 12. {土曜日|どようび}はちょっと……
+### 12. {土曜日|どようび}はちょっと…… (written)
 
 - Goal: invite somebody, and understand a no.
-- Happens: Emma invites Haru to eat on Saturday. *{土曜日|どようび}は、ちょっと……。* She knows that *ちょっと* is "a little": *ちょっと{食|た}べますか。いいですね！* He cannot say no a second time.
+- Happens: Emma invites Haru to lunch on Saturday. *{土曜日|どようび}は、ちょっと……。* She knows that *ちょっと* is "a little": *ちょっと{食|た}べましょう！* He cannot say no a second time. On Saturday he comes at half past one, and he has an exam at two. Now she understands *ちょっと*, and at the end of the unit she uses it herself.
 - Pattern: *...ませんか. ...ましょう.*
-- Words: *{一緒|いっしょ}に, ちょっと, {見|み}ます, {会|あ}います, {来週|らいしゅう}, {時間|じかん}, {約束|やくそく}, {試験|しけん}, {肉|にく}, {野菜|やさい}, いいですね, {楽|たの}しみ, {母|はは}, {三月|さんがつ}*.
-- Sound: how *ちょっと……* falls and stops. The melody says no. Real: chat (three people look for a day). Culture: how people say no without *いいえ*.
-- Comes back: all days and hours, *{食|た}べます, {行|い}きます, へ, {英語|えいご}*.
-- Surprise: His Saturday is an examination in English. And Emma has a message from York: *{母|はは}が{三月|さんがつ}に{来|き}ます。* Her mother is happy that she will at last hear her speak.
+- Words: *いつ, {来週|らいしゅう}, {時間|じかん}, {約束|やくそく}, {試験|しけん}, {三月|さんがつ}, {楽|たの}しみ, {一緒|いっしょ}に, ちょっと, {会|あ}います, {見|み}ます, {肉|にく}, {母|はは}, {父|ちち}*. Months are numbers. The first ten days of the month are a calendar, only to look at.
+- Sound: how *ちょっと……* falls and stops. The melody says no. Real: chat (four people look for a day; the woman from the fish shop does not want fish). Culture: how people say no without *いいえ*.
+- Comes back: all days and hours, *{食|た}べます, {行|い}きます, {英語|えいご}*.
+- Surprise: His exam is in English, and he does not want to speak about it. And Emma has a message from York: her mother comes on 28 March, and looks forward to the Japanese of her daughter. On the wall there is a large bear with a very small dog.
 
 ### 13. うん、ううん
 
