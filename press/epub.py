@@ -19,6 +19,7 @@ OWN = {"hi": {"own-400.ttf": "NotoSansDevanagari-Regular.ttf", "own-700.ttf": "N
 OWN_CSS = """@font-face { font-family: "Own3"; src: url(fonts/own-400.ttf); font-weight: 400; }
 @font-face { font-family: "Own3"; src: url(fonts/own-700.ttf); font-weight: 700; }
 :lang(hi) { line-height: 1.6; } :lang(km) { line-height: 1.8; }
+ruby .base { display: inline-block; line-height: 1.6; } :lang(km) ruby .base { line-height: 1.7; } ruby rt { padding: 0 .3em; } .line .who:has(+ p ruby) { padding-bottom: 1em; }
 """
 ICONS = {"listen": "ear", "words": "cards-three", "build": "puzzle-piece", "speak": "chats-circle", "read": "book-open-text", "write": "pencil-line"}
 e = html.escape
@@ -66,7 +67,8 @@ class Epub:
             elif kind == "link":
                 out.append(f'<a href="{e(v[1])}">{e(v[0], False)}</a>')
             elif kind == "ruby":
-                out.append(f"<ruby>{e(v[0])}<rt>{e(v[1])}</rt></ruby>")
+                base = f'<span class="base">{e(v[0])}</span>' if self.book.target in OWN else e(v[0])      # one box: a reader does not pull a mark off its letter
+                out.append(f"<ruby>{base}<rt>{e(v[1])}</rt></ruby>")
             elif kind == "blank":
                 out.append("_" * max(6, v))
         return "".join(out)

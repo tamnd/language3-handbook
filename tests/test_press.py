@@ -222,6 +222,7 @@ class Script(unittest.TestCase):
                 Epub(book).write(root / "x.epub", b"", lambda text: {})
                 with zipfile.ZipFile(root / "x.epub") as z:
                     self.assertIn("Own3", z.read("book/book.css").decode())
+                    self.assertIn('<ruby><span class="base">', z.read("book/unit-01.xhtml").decode())
             self.assertIn(font, OWN[target].values())
 
 
