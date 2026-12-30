@@ -21,3 +21,5 @@ people:
   doctor: {name: 医生 yīshēng, voice: f1}
   neighbour: {name: 邻居 línjū, voice: m1}
   father: {name: 爸爸 bàba, voice: m2}
+  susan: {name: 苏珊 Sūshān, voice: f1}
+  you: {name: 你 nǐ, voice: m1}

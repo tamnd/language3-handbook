@@ -1,6 +1,6 @@
 # The red chair in Nanning: the plan of book 1
 
-This file is the plan for the writers of the units 16 to 20. Units 1 to 15 are written. Each writer can start at once: the words, the pattern, the sound and the facts of the story are fixed here. A writer can change a scene, but not the words, the last line of a unit or a fact below.
+All 20 units are written. This file says what is in them: the words, the pattern, the sound and the facts of the story. Whoever changes a unit changes it here, too. The plan of book 2 is in story-a2.md.
 
 ## The place
 
@@ -16,7 +16,7 @@ A small shop for rice noodles in Nanning, in the south of China. The sign says �
 
 **王叔叔 (王大明, 68)** comes into the shop at the end of unit 3, and nobody knows him. In unit 6 he moves in next door. Fault: he corrects everything and says 不对. Secret: he and the father of the sisters opened the shop together, and the red chair was his. The sisters say 叔叔 and not 伯伯: 叔叔 is for a man of the age of the father or a little younger, 伯伯 is for a man who is older than the father ([Wiktionary, 叔叔](https://en.wiktionary.org/wiki/叔叔), [伯伯](https://en.wiktionary.org/wiki/伯伯)).
 
-**爸爸 (李爸爸, 69)** lives in 扬美 (Yángměi), an old town on the river, west of the city. He speaks little. We see him in a photo in unit 4, hear him in unit 19 and meet him in unit 20. **妈妈** is the mother of Tom: a voice on the phone in unit 2, and a guest in unit 20. Her name is Susan. The mother of the sisters is dead. Nobody says more about it than one line in unit 4.
+**爸爸 (李爸爸, 69)** lives in 扬美 (Yángměi), an old town on the river, west of the city. He speaks little. We see him in a photo in unit 4, hear him in unit 19 and meet him in unit 20. **妈妈** is the mother of Tom: a voice on the phone in unit 2, and a guest in unit 20. Her name is Susan (苏珊). The mother of the sisters is dead. Nobody says more about it than one line in unit 4.
 
 **陈阿姨 (Auntie Chen, 60)** is a small person from unit 4 on. She eats at the shop every day, asks everybody everything and remembers each answer. She has a son and a daughter, and a red umbrella. **林美 (Lin Mei, 26)** is the American of unit 2. She is a student and lives at the school.
 
@@ -198,10 +198,11 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Signs: 给 再 接 爱 懂 留 言 码
 - Surprise: the answer comes at night: 他还在吗？ 他还说“不对”吗？ Then two signs: 我来。
 
-### 20. 老友 Tell a friend about your week (review)
-- Story: the mother of Tom arrives with a notebook full of words. She has learned Chinese for four months, because her son spoke it so well. The father comes with a bag of bamboo shoots. At one table sit two people who cannot stop, and two who do not start.
-- Pattern: review of 7 to 19: last week with 了, times, places, wishes.
-- Words: 上个星期 (shàng ge xīngqī), 以后 (yǐhòu), 开心 (kāixīn), 难过 (nánguò), 故事 (gùshi), 带 (dài), 礼物 (lǐwù), 飞机 (fēijī), 机场 (jīchǎng), 最后 (zuìhòu), 第一 (dì yī), 干杯 (gānbēi), 老友 (lǎoyǒu), 开 (kāi), 祝 (zhù)
-- Sound: one long sentence with all four tones and a natural rhythm. Real: the menu of a new shop in Guangzhou: 李记老友粉. Puzzle.
+### 20. 老友 Tell your story (review)
+- Story: a Friday. The mother of Tom arrives. She has learned Chinese for four months, because her son spoke it so well. He praises her, she says 哪里，哪里！, and he asks 在哪里？ Then he does not say 好. He says 没听懂. At six the father comes with a bag of bamboo shoots. "Sixty-nine." "Wrong! Last Saturday was your birthday." "You didn't forget." "No."
+- Pattern: 第一, 第二, 最后一 with a measure word. 几岁 for a child, 多大 for a grown-up. Review of 7 to 19: last week with 了.
+- Words: 上个星期 (shàng ge xīngqī), 第一 (dì yī), 最后 (zuìhòu), 以后 (yǐhòu), 故事 (gùshi), 老友 (lǎoyǒu), 难过 (nánguò), 飞机 (fēijī), 机场 (jīchǎng), 带 (dài), 礼物 (lǐwù), 开心 (kāixīn), 祝 (zhù), 干杯 (gānbēi). To understand: 哪里，哪里, 酸笋.
+- Sound: lines with the tones 1, 2, 3, 4 in order (中国很大, 开门请进), and one long sentence. Real: the menu of the new shop in Guangzhou, 李记老友粉, with and without tomatoes. A chat: Xiaolan has two tickets, and Tom understands. Puzzle.
 - Signs: 老 友 后 开 第 飞 过 带
-- Surprise: the father serves a bowl without tomatoes. Wang looks into it and says: 不对。西红柿呢？ The last lines: a guest points at the red chair. 这里有人吗？ Xiaolan: 没有。请坐！
+- Surprise: the father serves a bowl without tomatoes. Wang tastes it and says: 不对。西红柿呢？ Xiaolan cries and does not say 没事. She says 我很开心.
+- The end: the last guest is the reader. 这里有人吗？ 没有。请坐！ Then all six ask the reader a question. The last one is 要西红柿吗？, and both answers are right. After it come the task (five minutes with a Chinese speaker) and the check of all 28 things of level A1, with an example and the unit in the key.
