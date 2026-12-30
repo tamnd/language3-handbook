@@ -25,3 +25,6 @@ word-legas: {show: "an icon: an open book", search: [icon]}
 word-skribas: {show: "an icon: a pencil", search: [icon]}
 word-kuiras: {show: "an icon: a cooking pot", search: [icon]}
 word-sego: {show: "an icon: a chair", search: [icon]}
+word-buso: {show: "an icon: a bus", search: [icon]}
+word-biciklo: {show: "an icon: a bicycle", search: [icon]}
+word-bileto: {show: "an icon: a ticket", search: [icon]}
