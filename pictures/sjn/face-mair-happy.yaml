@@ -1,0 +1,33 @@
+id: sjn/face-mair-happy
+file: face-mair-happy.svg
+title: 'Notionists: Mair'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mair: an old woman with white hair in a bun, round glasses and a blouse with a pattern. The face is happy.'
+  vi: 'Hình vẽ nét Mair: bà cụ tóc bạc búi sau đầu, đeo kính tròn, mặc áo có hoa văn. Vẻ mặt vui.'
+  zh: Mair（线条画）：白发盘在脑后的老太太，戴圆眼镜，穿有花纹的衬衫。表情高兴。
+people: 'no'
+language: sjn
+role: face
+mood: happy
+options:
+  hair: '30'
+  body: '22'
+  nose: '02'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  glasses: '11'
+sha256: 11fcf7388598156db310dcad49633c7bce455b3ee0074a6c72daca45e9bff497
+retrieved: '2026-12-30'

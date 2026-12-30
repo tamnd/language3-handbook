@@ -1,0 +1,33 @@
+id: sjn/body-owen
+file: body-owen.svg
+title: 'Notionists: Owen'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line
+width: 1581
+height: 1500
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Owen: a young man with light curls and a backpack.'
+  vi: 'Hình vẽ nét Owen: chàng trai tóc xoăn sáng màu, đeo ba lô.'
+  zh: Owen（线条画）：浅色卷发的年轻男人，背着背包。
+people: 'no'
+language: sjn
+role: body
+mood: normal
+options:
+  hair: 09
+  body: '03'
+  nose: 08
+  brows: '04'
+  eyes: '05'
+  lips: '14'
+  gesture: waveLongArm
+sha256: bcc5be6f48f77a972a455e4d8cbae1dd567255c61e3bffd0738d2d165e16c244
+retrieved: '2026-12-30'

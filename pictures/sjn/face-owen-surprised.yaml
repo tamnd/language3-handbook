@@ -1,0 +1,32 @@
+id: sjn/face-owen-surprised
+file: face-owen-surprised.svg
+title: 'Notionists: Owen'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Owen: a young man with light curls and a backpack. The face is surprised.'
+  vi: 'Hình vẽ nét Owen: chàng trai tóc xoăn sáng màu, đeo ba lô. Vẻ mặt ngạc nhiên.'
+  zh: Owen（线条画）：浅色卷发的年轻男人，背着背包。表情惊讶。
+people: 'no'
+language: sjn
+role: face
+mood: surprised
+options:
+  hair: 09
+  body: '03'
+  nose: 08
+  brows: '04'
+  eyes: '05'
+  lips: '29'
+sha256: 7007599d2fb4d43651023206240d6e508dca324cb4a6e592837819f5cecf7ee3
+retrieved: '2026-12-30'

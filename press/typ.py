@@ -16,7 +16,7 @@ def s(text):
 # The blocks that a sentence before them leads to.
 LEADS_TO = ("role", "real", "say", "tones", "pitch", "pattern", "ladder", "examples", "table", "signs", "strokes")
 # The blocks that give parts of a page and not one field.
-PARTS = ("step", "talk", "story", "exercise", "culture", "task", "signs")
+PARTS = ("words", "step", "talk", "story", "exercise", "culture", "task", "signs")
 WIDE = ("role", "strokes")
 
 
