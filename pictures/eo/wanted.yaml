@@ -29,3 +29,8 @@ word-buso: {show: "an icon: a bus", search: [icon]}
 word-biciklo: {show: "an icon: a bicycle", search: [icon]}
 word-bileto: {show: "an icon: a ticket", search: [icon]}
 word-vino: {show: "an icon: a glass of wine", search: [icon]}
+word-vintro: {show: "an icon: a snowflake", search: [icon]}
+word-pluvas: {show: "an icon: a cloud with rain", search: [icon]}
+word-maro: {show: "an icon: waves", search: [icon]}
+word-vojago: {show: "an icon: a plane", search: [icon]}
+word-mono: {show: "an icon: coins", search: [icon]}
