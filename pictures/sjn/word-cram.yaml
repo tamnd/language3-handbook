@@ -1,0 +1,23 @@
+id: sjn/word-cram
+file: word-cram.svg
+title: 'Phosphor: cookie'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a biscuit.'
+  vi: 'Biểu tượng: một cái bánh quy.'
+  zh: 图标：一块饼干。
+people: 'no'
+language: sjn
+role: icon
+sha256: fc4c5f5d8946f465a048b84ae390facabb2bc7afb6b236052eb1beefe850ba8f
+retrieved: '2026-12-30'

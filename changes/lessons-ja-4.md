@@ -1,0 +1,1 @@
+- Added: units 11 to 15 of the Japanese course for English speakers. Unit 9 now names its sources for *karaoke* and *pasokon*.

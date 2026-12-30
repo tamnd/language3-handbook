@@ -1,0 +1,2 @@
+- Fixed: Units 7 to 10 of the Vietnamese, English, Chinese and Japanese course books had a second reader. Cô Tư now hands her phone to Anna, and the sky in Japanese unit 9 is black, because it is night. Some questions, keys and explanations are now correct or clearer.
+- Changed: The same units of the English and Vietnamese books say less. Each one stays inside the limit of words for a unit.
