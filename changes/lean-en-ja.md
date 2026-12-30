@@ -1,1 +1,1 @@
-- Changed: units 1 to 3 of the English book for Vietnamese speakers and of the Japanese book for English speakers have about 1,100 words of explanation in place of 1,900, and they follow one method: recall, meaning, rule, practice.
+- Changed: units 1 to 3 of the English book for Vietnamese speakers and of the Japanese book for English speakers say the same with about 40 percent fewer words. They start with recall, ask for the meaning first, show examples before the rule, and have no photos.
