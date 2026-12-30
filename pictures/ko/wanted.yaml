@@ -47,3 +47,7 @@ word-baram: {show: "an icon: wind", search: [icon]}
 word-bada: {show: "an icon: waves", search: [icon]}
 word-ot: {show: "an icon: a T-shirt", search: [icon]}
 word-deowoyo: {show: "an icon: the sun", search: [icon]}
+word-beoseu: {show: "an icon: a bus", search: [icon]}
+word-jihacheol: {show: "an icon: a train", search: [icon]}
+word-jeongnyujang: {show: "an icon: a sign for the way", search: [icon]}
+word-yeoboseyo: {show: "an icon: a telephone", search: [icon]}
