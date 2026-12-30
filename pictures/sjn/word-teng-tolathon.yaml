@@ -1,0 +1,23 @@
+id: sjn/word-teng-tolathon
+file: word-teng-tolathon.svg
+title: 'Tengwar: tolathon'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 394
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word tolathon in tengwar.'
+  vi: 'Từ tolathon viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 tolathon。
+people: 'no'
+language: sjn
+role: icon
+sha256: a561d3cfa77338c81ec104f2b35ba267b6b373efcd6f1dea8e13218c69ad4d4b
+retrieved: '2026-12-31'
