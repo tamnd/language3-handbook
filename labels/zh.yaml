@@ -35,4 +35,4 @@ not: 不说
 say: 要说
 licence: 课程来自 github.com/tamnd/language3-courses。课程里我们自己写的内容使用 CC BY-SA 4.0 许可，https://creativecommons.org/licenses/by-sa/4.0/ 。如果书里课程的前面有关于发音、文字或语法的章节，这些章节来自 github.com/tamnd/language3-handbook，使用 CC BY-NC-SA 4.0 许可，https://creativecommons.org/licenses/by-nc-sa/4.0/ 。
 unread_deck: 还没有懂这种语言的人读过这套卡片的所有单元。卡片里可能有错误。
-licence_language: 我们自己写的{language}课文使用 {licence} 许可。
+licence_language: 课程里我们自己写的{language}课文使用 {licence} 许可。
