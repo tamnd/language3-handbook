@@ -67,4 +67,5 @@ word-ppang: {show: "an icon: a loaf of bread", search: [icon]}
 word-don: {show: "an icon: a banknote", search: [icon]}
 word-son: {show: "an icon: a hand", search: [icon]}
 face-jeomwon: {show: "a drawn man of 38, Korean, neat black hair, a tape measure around his neck, a salesman's smile", search: [drawing]}
+face-eunju: {show: "a drawn woman of 55, Korean, short hair with some grey, reading glasses on a cord, a pencil behind her ear, looks a little like Imo", search: [drawing]}
 word-baji: {show: "an icon: trousers", search: [icon]}
