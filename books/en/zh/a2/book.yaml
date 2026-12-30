@@ -1,0 +1,20 @@
+name: en-from-zh-a2
+target: en
+learner: zh
+level: A2
+own_name: English
+title: 写给中文读者的英语
+subtitle: 两百位乘客在 Cedar Bend
+state: draft
+cover: cover
+# The voices speak American English (General American), also for Linh and Wei. The spelling is American too.
+english: en-US
+narrator: ruth
+about: "本书教美国英语：拼写、音标和所有人物的录音都是美国的。Cedar Bend 小镇和书里的人物都是虚构的。这是第二册，故事发生在第一册的一年以后。"
+people:
+  linh: {name: Linh, age: 32, voice: f2, about: "公交公司的会计，也是餐馆的老板，和 Sam 合伙。她想对谁都说实话，又不想让谁难过。以前那家咖啡馆的事，她还没讲过。"}
+  sam: {name: Sam, age: 24, voice: m1, about: "厨师，也是餐馆的老板，和 Linh 合伙。他想有一道自己的拿手菜。他还是先说 sure，再动脑子。他管猫叫弟弟，猫叫 Max。"}
+  wei: {name: Wei, age: 37, voice: m2, about: "九路公交车司机，成都人。每一分钟他都数着。他想保住自己的线路，可是不肯开口求人。车上没人的时候，他还是会唱歌。"}
+  ruth: {name: Ruth, age: 59, voice: f1, about: "她卖掉餐馆，去了 Maine 的海边，和妹妹 June 住。她说那儿样样都好，就是咖啡不行。"}
+  karen: {name: Karen, age: 45, voice: f3, about: "Linh 的上司，从纽约来。每个星期一，她都问大家周末过得怎么样。她知道很多秘密，总坐最后一排。"}
+  kofi: {name: Kofi, age: 34, voice: m3, about: "医院的护士，加纳人，和 Wei 在同一个合唱团。谁的名字他都会拼。放了四个小时的饭菜，他谁也不让碰。"}
