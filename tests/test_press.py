@@ -115,6 +115,17 @@ class Meanings(unittest.TestCase):
             self.assertEqual(found["xoa"], [("one", 1), ("two", 2)])
 
 
+class LinePicture(unittest.TestCase):
+    def test_a_whole_line_stands_below_its_word(self):
+        with tempfile.TemporaryDirectory() as t:
+            folder = pathlib.Path(t) / "sjn/en/f2"
+            shutil.copytree(ROOT / "books/sjn/en/f2", folder)
+            book = Book(folder, ROOT / "pictures")
+            self.assertEqual([book.wide(x) for x in ("word-teng-line-4", "word-teng-daer", "", None)], [True, False, False, False])
+            block = next(b for x in book.lessons for b in x.blocks if b.kind == "words" and "word-teng-line-4" in "".join(b.lines))
+            self.assertIn("wide: true", Writer(book).b_words(block, 6))
+
+
 class Order(unittest.TestCase):
     """The list of all words has the order of a dictionary of its language."""
 
