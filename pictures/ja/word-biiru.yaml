@@ -1,0 +1,23 @@
+id: ja/word-biiru
+file: word-biiru.svg
+title: 'Phosphor: beer-stein'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a mug of beer.'
+  vi: 'Biểu tượng: một cốc bia.'
+  zh: 图标：一杯啤酒。
+people: 'no'
+language: ja
+role: icon
+sha256: af959248009902590788f39acd8ce080abfa95052bba76efb6e628ded5412a1a
+retrieved: '2026-12-30'

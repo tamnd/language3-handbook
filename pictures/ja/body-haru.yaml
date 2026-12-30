@@ -1,0 +1,32 @@
+id: ja/body-haru
+file: body-haru.svg
+title: 'Notionists: Haru'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1360
+height: 1456
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Haru: a young man with short black hair and a jacket with short sleeves.'
+  vi: 'Hình vẽ nét Haru: chàng trai tóc đen ngắn, mặc áo khoác ngắn tay.'
+  zh: Haru（线条画）：黑色短发的年轻男人，穿短袖外套。
+people: 'no'
+language: ja
+role: body
+mood: normal
+options:
+  hair: '56'
+  body: '13'
+  nose: '12'
+  brows: '06'
+  eyes: '05'
+  lips: '23'
+sha256: 02a03306fc73da6ef27953f0851587c83146c242a46b1bb448af45cefb6d0a90
+retrieved: '2026-12-30'

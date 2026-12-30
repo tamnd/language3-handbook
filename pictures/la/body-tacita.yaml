@@ -1,0 +1,33 @@
+id: la/body-tacita
+file: body-tacita.svg
+title: 'Notionists: Tacita'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 1575
+height: 1430
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Tacita: a young woman with a black ponytail and a plain tunic.'
+  vi: 'Hình vẽ nét Tacita: cô gái trẻ tóc đen buộc sau đầu, mặc áo dài La Mã đơn giản.'
+  zh: Tacita（线条画）：黑发扎在脑后的年轻女人，穿朴素的古罗马长衣。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '39'
+  body: tunic
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+  gesture: pointLongArm
+sha256: 35084f78310eef05e7e8b32a6315b5d09c70a2744dd4d1870fba6dbf39bd79f1
+retrieved: '2026-12-30'

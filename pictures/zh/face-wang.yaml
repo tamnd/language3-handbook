@@ -1,0 +1,33 @@
+id: zh/face-wang
+file: face-wang.svg
+title: 'Notionists: Uncle Wang'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Uncle Wang: a man of about 70 with white hair, round glasses and a jacket.'
+  vi: 'Hình vẽ nét chú Vương: người đàn ông khoảng 70 tuổi, tóc bạc, đeo kính tròn, mặc áo khoác.'
+  zh: 王叔叔（线条画）：七十岁左右的男人，白头发，戴圆眼镜，穿外套。
+people: 'no'
+language: zh
+role: face
+mood: normal
+options:
+  hair: '13'
+  body: '16'
+  nose: '18'
+  brows: 09
+  eyes: '04'
+  lips: '24'
+  glasses: '11'
+sha256: 8927956c5128877ec83cb3641b3983dda8fa81e80262ea60528f392ee556a6a7
+retrieved: '2026-12-30'

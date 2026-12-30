@@ -1,0 +1,23 @@
+id: la/face-albus-surprised
+file: face-albus-surprised.svg
+title: 'Drawing: Albus'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Albus: a black raven. The face is surprised.'
+  vi: 'Hình vẽ nét Albus: con quạ đen. Vẻ mặt ngạc nhiên.'
+  zh: Albus（线条画）：一只黑色的渡鸦。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+sha256: 387dc18a5613b69b8d187d6c4d2c9569f67bdad4f22c5b38d5a59aa250f6876b
+retrieved: '2026-12-30'

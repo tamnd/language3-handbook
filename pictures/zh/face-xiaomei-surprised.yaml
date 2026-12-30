@@ -1,0 +1,32 @@
+id: zh/face-xiaomei-surprised
+file: face-xiaomei-surprised.svg
+title: 'Notionists: Xiaomei'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Xiaomei: a woman of about 27 with short black hair and an apron. The face is surprised.'
+  vi: 'Hình vẽ nét Tiểu Mai: người phụ nữ khoảng 27 tuổi, tóc đen ngắn, đeo tạp dề. Vẻ mặt ngạc nhiên.'
+  zh: 小梅（线条画）：二十七岁左右的女人，黑色短发，围着围裙。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '43'
+  body: '14'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 464b8c5af29f73d0ca0f6b36bd1dde808855ea44f03bfd717c8ec676e4484ab5
+retrieved: '2026-12-30'

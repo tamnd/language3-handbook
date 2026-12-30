@@ -1,0 +1,32 @@
+id: ja/face-emma-happy
+file: face-emma-happy.svg
+title: 'Notionists: Emma'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Emma: a woman of about 30 with light hair in a bun, held by a thin stick, and a hooded jumper. The face is happy.'
+  vi: 'Hình vẽ nét Emma: người phụ nữ khoảng 30 tuổi, tóc sáng màu búi cao cài một que nhỏ, mặc áo có mũ. Vẻ mặt vui.'
+  zh: Emma（线条画）：三十岁左右的女人，浅色头发用细棍盘起，穿连帽衫。表情高兴。
+people: 'no'
+language: ja
+role: face
+mood: happy
+options:
+  hair: '57'
+  body: '23'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: d55f48b03f999d228e04e48601915207947617d492ad0702bd66c290390918ed
+retrieved: '2026-12-30'

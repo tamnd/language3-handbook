@@ -17,7 +17,7 @@ def s(text):
 LEADS_TO = ("role", "real", "say", "tones", "pitch", "pattern", "ladder", "examples", "table", "signs", "strokes")
 # The blocks that give parts of a page and not one field.
 PARTS = ("step", "talk", "story", "exercise", "culture", "task", "signs")
-WIDE = ("role", "pictures", "strokes")
+WIDE = ("role", "strokes")
 
 
 class Writer:
@@ -68,7 +68,7 @@ class Writer:
     def notes(self, text):
         return self.list(f"({self.target(a) if a else '[]'}, {self.x(b)})" for a, b in glosses(text))
 
-    def photo(self, name):
+    def drawing(self, name):
         found = self.book.picture(name) if name else None
         return s(found) if found else "none"
 
@@ -116,18 +116,15 @@ class Writer:
             text = self.block(b, u)
             if not text.strip():
                 continue
-            if b.kind in PARTS or b.kind == "words" and not self.many_pictures(b):
+            if b.kind in PARTS:
                 out.append(text)
             else:
-                wide = b.kind in WIDE or b.kind == "words" and self.many_pictures(b)
+                wide = b.kind in WIDE
                 near = "7mm" if b.kind == "h3" else {"h3": "2.4mm", "p": "2.6mm"}.get(before, "5.6mm")
                 glue = b.kind in ("h2", "h3") or b.kind == "p" and after and after.kind in LEADS_TO
                 out.append(f"{'w' if wide else 'a' if b.kind == 'pattern' else 'n'}([{text}], gap: {near}, glue: {'true' if glue else 'false'})")
             before = b.kind
         return " + ".join(out) or "()"
-
-    def many_pictures(self, b):
-        return sum(bool(self.book.picture(self.book.word(x)[4])) for x in b.lines if x.strip()) > 4
 
     def b_first(self, b, u):
         return f"#first(head: {self.x(self.labels['first'])})[{self.flow(b.lines, u)}]"
@@ -145,12 +142,12 @@ class Writer:
         """A person of the book with a colour and a face."""
         n = list(self.book.people).index(who)
         p = self.book.people[who]
-        return f"(n: {n}, name: {self.x(p['name'])}, initial: {s(plain(p['name'])[0])}, face: {self.photo('face-' + who)})"
+        return f"(n: {n}, name: {self.x(p['name'])}, initial: {s(plain(p['name'])[0])}, face: {self.drawing('face-' + who)})"
 
     def b_step(self, b, u):
         self.at += 1
-        skill, *pic = b.args
-        return f"step(unit: {u}, n: {self.at}, skill: {s(skill)}, name: {self.x(self.labels[skill])}, title: {self.x(b.title)}, photo: {self.photo(pic[0]) if pic else 'none'})"
+        skill = b.args[0]
+        return f"step(unit: {u}, n: {self.at}, skill: {s(skill)}, name: {self.x(self.labels[skill])}, title: {self.x(b.title)})"
 
     def b_talk(self, b, u):
         lines, meaning = [], []
@@ -200,19 +197,13 @@ class Writer:
         return f"#big(lines: {self.list(self.x(x) for x in b.lines if x.strip())})"
 
     def b_words(self, b, u):
-        items, pics = [], []
+        items = []
         for line in b.lines:
             if not line.strip():
                 continue
             word, reading, meaning, example, pic = self.book.word(line)
-            if pic and self.book.picture(pic):
-                pics.append(f"(word: {self.target(word)}, meaning: {self.x(meaning)}, photo: {self.photo(pic)})")
-            else:
-                items.append(f"(word: {self.target(word)}, reading: {self.x(reading) if reading else '[]'}, meaning: {self.x(meaning)}, example: {self.x(example) if example else '[]'})")
-        args = f"(title: {self.x(b.title)}, qr: {self.qr(b)}, items: {self.list(items)})"
-        if self.many_pictures(b):
-            return (f"#words{args}\n" if items else "") + f"#wordpics(items: {self.list(pics)})"
-        return " + ".join(([f"wordrows{args}"] if items else []) + ([f"n([#wordpics(items: {self.list(pics)})], gap: 3.4mm)"] if pics else []))
+            items.append(f"(word: {self.target(word)}, icon: {self.drawing(pic)}, reading: {self.x(reading) if reading else '[]'}, meaning: {self.x(meaning)}, example: {self.x(example) if example else '[]'})")
+        return f"wordrows(title: {self.x(b.title)}, qr: {self.qr(b)}, items: {self.list(items)})"
 
     def b_note(self, b, u):
         return f"#note(title: {self.x(b.title)})[{self.flow(b.lines, u)}]"
@@ -288,18 +279,17 @@ class Writer:
         return ""
 
     def b_story(self, b, u):
-        translation, pic = (b.args + ["", ""])[:2]
+        translation = b.args[0] if b.args else ""
         paras = []
         for line in b.lines:
             if line.strip():
                 target, notes = fields(line, 2)[:2]
                 paras.append(f"(target: {self.target(target)}, notes: {self.notes(notes)})")
-        return f"story(title: {self.target(b.title)}, translation: {self.x(translation)}, qr: {self.qr(b)}, photo: {self.photo(pic)}, paras: {self.list(paras)})"
+        return f"story(title: {self.target(b.title)}, translation: {self.x(translation)}, qr: {self.qr(b)}, paras: {self.list(paras)})"
 
     def b_culture(self, b, u):
-        pic = self.photo(b.args[0] if b.args else "")
         head = f"step(unit: {u}, n: 0, skill: \"culture\", name: {self.x(self.labels['culture'])}, title: {self.x(b.title)})"
-        return head + (f" + w(photo({pic}, height: 62mm), hold: true)" if pic != "none" else "") + " + " + self.items(blocks(b.lines), u)
+        return head + " + " + self.items(blocks(b.lines), u)
 
     def b_task(self, b, u):
         return f"step(unit: {u}, n: 0, skill: \"task\", name: {self.x(self.labels['task'])}, title: {self.x(b.title)}) + " + self.items(blocks(b.lines), u)
@@ -310,15 +300,6 @@ class Writer:
         self.key.append((u, self.labels["can"], [f"*{e.strip('*')}*" for _, e in rows]))
         return f"#can(head: {self.x(self.labels['can'])}, about: {self.x(self.labels['can_about'])}, times: {self.list(self.x(t) for t in self.labels['times'])}, items: {self.list(self.x(a) for a, _ in rows)})"
 
-    def b_picture(self, b, u):
-        if not self.book.picture(b.title):
-            return ""
-        return f"#photo({self.photo(b.title)}, caption: {self.x(b.args[0]) if b.args else '[]'})"
-
-    def b_pictures(self, b, u):
-        items = [(p, c) for p, c in (fields(x, 2)[:2] for x in b.lines if x.strip()) if self.book.picture(p)]
-        return "#photos(items: " + self.list(f"(photo: {self.photo(p)}, caption: {self.x(c)})" for p, c in items) + ")" if items else ""
-
     # The book
 
     def unit(self, n):
@@ -327,7 +308,7 @@ class Writer:
 
     def crowd(self, who):
         """The drawings of people who stand on a page."""
-        return self.list(self.photo("body-" + x) for x in who if self.book.picture("body-" + x))
+        return self.list(self.drawing("body-" + x) for x in who if self.book.picture("body-" + x))
 
     def cover(self):
         b = self.book
@@ -339,7 +320,7 @@ class Writer:
         b, l = self.book, self.labels
         out = [self.cover()]
         out.append(f"#h2({self.x(l['contents'])})\n#toc({self.list(f'(unit: {x.head["unit"]}, title: {self.target(x.head["title"])}, subtitle: {self.x(x.head["subtitle"])}, goals: {self.list(self.x(g) for g in x.head["goals"])})' for x in b.lessons)})")
-        out.append(f"#h2({self.x(l['people'])})\n#cast(items: " + self.list(f"(name: {self.target(p['name'])}, age: {s(str(p.get('age', '')))}, about: {self.x(p['about'])}, initial: {s(plain(p['name'])[0])}, face: {self.photo('face-' + k)})" for k, p in b.people.items() if p.get("about")) + ")")
+        out.append(f"#h2({self.x(l['people'])})\n#cast(items: " + self.list(f"(name: {self.target(p['name'])}, age: {s(str(p.get('age', '')))}, about: {self.x(p['about'])}, initial: {s(plain(p['name'])[0])}, face: {self.drawing('face-' + k)})" for k, p in b.people.items() if p.get("about")) + ")")
         out.append("#pagebreak()")
         for lesson in b.lessons:
             h = lesson.head

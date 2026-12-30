@@ -21,6 +21,8 @@ def faults(book, lesson):
     for name in ("unit", "title", "subtitle", "goals"):
         if not lesson.head.get(name):
             yield 1, f"the head has no {name}"
+    if lesson.head.get("picture") or any(len(b.args) > 1 for b in lesson.steps()):
+        yield 1, "the books have no photos; take the name of the picture away"
     if lesson.path.stem != f"{lesson.head['unit']:02}":
         yield 1, "the name of the file is not the number of the unit"
     kinds = collections.Counter(b.kind for b in lesson.blocks)
@@ -55,7 +57,7 @@ def faults(book, lesson):
         elif b.kind == "words":
             for n, x in rows:
                 if len(fields(x, 1)) > 4 or not fields(x, 2)[1]:
-                    yield n, "a word has a meaning, and at most an example and a picture after it"
+                    yield n, "a word has a meaning, and at most an example and an icon after it"
         elif b.kind == "pattern":
             sizes = {len(x.split(" | ")) for _, x in rows[:2]}
             if len(rows) < 2 or len(sizes) != 1 or any(len(x.split(" | ")) > max(sizes) for _, x in rows):
@@ -115,12 +117,11 @@ def main(folders):
                 a, b = next(((a, b) for a, b in zip(first, said) if a != b), (f"{len(first)} lines", f"{len(said)} lines"))
                 print(f"{lesson.path}: the voice says {b}, and in {other} it says {a}")
                 count += 1
-            names = [lesson.head.get("picture")] + [b.args[-1] for b in lesson.blocks if b.kind in ("story", "culture", "step") and len(b.args) > (b.kind == "step")]
-            names += [book.word(x)[4] for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip()]
-            names += [b.title for b in lesson.blocks if b.kind == "picture"] + [fields(x, 1)[0] for b in lesson.blocks if b.kind == "pictures" for x in b.lines if x.strip()]
+            names = [book.word(x)[4] for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip()]
+            names += [f"face-{x.partition(': ')[0]}" for b in lesson.blocks if b.kind == "talk" for x in b.lines if x.strip()]
             missing |= {f"{book.target}/{n}" for n in names if n and not book.record(n)}
     if missing:
-        print("check: no picture yet for", ", ".join(sorted(missing)))
+        print("check: no drawing yet for", ", ".join(sorted(missing)))
     print(f"check: {count} faults")
     return 1 if count else 0
 

@@ -1,0 +1,32 @@
+id: la/body-felix
+file: body-felix.svg
+title: 'Notionists: Felix'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 1346
+height: 1494
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Felix: a young man with short black curls, a plain tunic and the strap of a bag over his shoulder.'
+  vi: 'Hình vẽ nét Felix: chàng trai tóc đen xoăn ngắn, mặc áo dài La Mã đơn giản, đeo dây túi qua vai.'
+  zh: Felix（线条画）：黑色短卷发的年轻男人，穿朴素的古罗马长衣，肩上斜挎包带。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '22'
+  body: tunic-strap
+  nose: '04'
+  brows: '13'
+  eyes: '05'
+  lips: '24'
+sha256: c42fdb1af0c4a5f7128f6fa4351cea04f1f9745a4574544864a10dc426c7f48b
+retrieved: '2026-12-30'

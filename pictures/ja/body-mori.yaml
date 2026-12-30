@@ -1,0 +1,32 @@
+id: ja/body-mori
+file: body-mori.svg
+title: 'Notionists: Mr Mori'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age
+width: 1360
+height: 1418
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr Mori: a bald man of about 75 with a towel around his neck.'
+  vi: 'Hình vẽ nét ông Mori: người đàn ông hói khoảng 75 tuổi, quấn khăn quanh cổ.'
+  zh: 森（线条画）：七十五岁左右的秃头男人，脖子上围着毛巾。
+people: 'no'
+language: ja
+role: body
+mood: normal
+options:
+  hair: bald
+  body: '12'
+  nose: '18'
+  brows: '02'
+  eyes: '04'
+  lips: '21'
+sha256: 69f96e43971d3808e1f6b40badd7667d30410b8f14e5fefd92c4d5e28fca18c9
+retrieved: '2026-12-30'

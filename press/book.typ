@@ -17,7 +17,6 @@
 #let ink = rgb("#1d1d1f")
 #let quiet = rgb("#66686d")
 #let sun = rgb("#FFD02E")
-#let cream = rgb("#FFF6D8")
 #let orange = rgb("#E8590C")
 #let pen = rgb("#1F3FA6")
 #let soft = rgb("#EDF1F4")
@@ -74,7 +73,6 @@
   let w = calc.max(measure(r).width + 0.28em.to-absolute(), measure(base).width)     // two readings do not touch
   box(width: w, inset: (top: 0.62em), { place(top + center, dy: -0.7em, r); align(center, base) })
 }
-#let ipa(body) = body
 #let label(body, fill: none) = context text(size: 8.2pt, weight: 700, fill: if fill == none { accent.get() } else { fill }, body)
 #let qrcode(svg, url, body) = link(url, box(width: 11mm, image(bytes(svg), format: "svg", width: 11mm)))
 // A title with the code for the sound at its right side.
@@ -91,20 +89,18 @@
 #let a(body, glue: false, gap: 5.6mm) = ((kind: "a", body: body, glue: glue, gap: gap, parts: none, alone: false),)
 #let narrow = n   // for functions that have their own n
 #let label-of(unit, n) = std.label("u" + str(unit) + "-" + str(n))
-#let step(unit: 1, n: 0, skill: "listen", name: [], title: [], photo: none) = ((kind: "step", unit: unit, n: n, skill: skill, name: name, title: title, photo: photo),)
+#let step(unit: 1, n: 0, skill: "listen", name: [], title: []) = ((kind: "step", unit: unit, n: n, skill: skill, name: name, title: title),)
 
 // The head of a step: one tile of colour with the icon, and the title on white paper.
-#let band-high(s, top) = if top { if s.photo != none { 36mm } else { 31mm } } else if s.photo != none { 24mm } else { 15mm }
+#let band-high(s, top) = if top { 31mm } else { 15mm }
 #let band(s, high, top: false) = {
   let k = skills.at(s.skill)
   conf.update(c => c + (step: s.n)); accent.update(k.at(1)); flat.update((k.at(0), k.at(2)))
   [#metadata(none) #label-of(s.unit, if s.n > 0 { str(s.n) } else { s.skill })]
   block(width: FULL, height: high, {
     set par(leading: 0.3em, spacing: 0pt)
-    let pic = if s.photo != none { 62mm } else { 0mm }
-    if s.photo != none { place(std.top + right, dx: R, box(width: pic, height: high - 2mm, clip: true, image(s.photo, width: pic, height: high - 2mm, fit: "cover"))) }
     place(bottom + left, dy: -2mm, block(width: 12.6mm, height: 12.6mm, fill: k.at(0), align(center + horizon, icon(k.at(3), k.at(2), size: 9mm))))
-    place(bottom + left, dx: 17mm, dy: -2mm, block(width: FULL - 17mm - pic + if pic > 0mm { R - 6mm } else { 0mm }, height: 12.6mm, align(horizon, {
+    place(bottom + left, dx: 17mm, dy: -2mm, block(width: FULL - 17mm, height: 12.6mm, align(horizon, {
       text(size: 8.6pt, weight: 700, fill: quiet, if s.n > 0 [#s.n #h(0.6mm) #s.name] else { s.name })
       v(2mm)
       big-type(19pt, fill: k.at(1), s.title)
@@ -300,19 +296,11 @@
 // ---- Words
 
 #let wordhead(title, qr) = context block(width: 100%, spacing: 0pt, stroke: (bottom: 1.4pt + flat.get().at(0)), inset: (bottom: 2mm), headline(qr, big-type(13pt, fill: accent.get(), title)))
-#let wordrow(x) = context block(width: 100%, spacing: 0pt, breakable: false, inset: (y: 1.75mm), stroke: (bottom: 0.5pt + line-grey), grid(columns: (29%, 1fr), column-gutter: 3mm,
+#let wordrow(x) = context block(width: 100%, spacing: 0pt, breakable: false, inset: (y: 1.75mm), stroke: (bottom: 0.5pt + line-grey), grid(columns: (29%, 1fr) + if x.icon != none { (8mm,) }, column-gutter: 3mm,
   { set par(leading: 0.35em); text(size: 11pt, weight: 700, x.word); if x.reading != [] { linebreak(); text(size: 8pt, fill: quiet, x.reading) } },
-  { set par(leading: 0.42em, spacing: 0.5em); x.meaning; if x.example != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.example) } }))
-// A list over the full width has two columns.
-#let words(title: [], qr: none, items: ()) = { wordhead(title, qr); let k = calc.ceil(items.len() / 2); grid(columns: (1fr, 1fr), column-gutter: GUT, items.slice(0, k).map(wordrow).join(), items.slice(k).map(wordrow).join()) }
+  { set par(leading: 0.42em, spacing: 0.5em); x.meaning; if x.example != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.example) } }, ..if x.icon != none { (align(horizon, image(x.icon, width: 8mm)),) }))
 // A list in a column has one part for each word, so it can go on in the next column.
 #let wordrows(title: [], qr: none, items: ()) = (narrow(wordhead(title, qr), glue: true), ..items.map(x => narrow(wordrow(x), gap: 0mm))).flatten()
-#let wordpics(items: ()) = layout(size => {
-  let k = if size.width > 120mm { calc.min(6, items.len()) } else { calc.min(3, items.len()) }
-  let h = if size.width > 120mm { 30mm } else { 24mm }
-  grid(columns: (1fr,) * k, column-gutter: 2.4mm, row-gutter: 3.4mm, ..items.map(x => { box(width: 100%, height: h, clip: true, image(x.photo, width: 100%, height: h, fit: "cover")); v(-1.6mm); set par(leading: 0.35em); text(size: 11pt, weight: 700, x.word); linebreak(); text(size: 8.4pt, fill: quiet, x.meaning) }))
-})
-
 // ---- Boxes
 
 #let panel(body) = block(width: 100%, breakable: false, spacing: 0pt, body)
@@ -401,8 +389,8 @@
 
 // ---- Reading
 
-#let story(title: [], translation: [], qr: none, photo: none, paras: ()) = {
-  n(glue: true, { if photo != none { box(width: 100%, height: 54mm, clip: true, image(photo, width: 100%, height: 54mm, fit: "cover")); v(1mm) }; headline(qr, context { set par(leading: 0.3em); big-type(18pt, fill: accent.get(), title); linebreak(); v(0.6mm); text(size: 9pt, fill: quiet, translation) }) })
+#let story(title: [], translation: [], qr: none, paras: ()) = {
+  n(glue: true, headline(qr, context { set par(leading: 0.3em); big-type(18pt, fill: accent.get(), title); linebreak(); v(0.6mm); text(size: 9pt, fill: quiet, translation) }))
   for (i, p) in paras.enumerate() { n(gap: if i == 0 { 3.4mm } else { 3.2mm }, stack(spacing: 1.7mm, text(size: 11.3pt, { set par(leading: 0.56em); p.target }), ..if p.notes.len() > 0 { (glosses(p.notes),) })) }
 }
 #let can(head: [], about: [], times: (), items: ()) = context {
@@ -412,8 +400,6 @@
     [], ..times.map(x => text(size: 7.6pt, fill: quiet, x)),
     ..items.map(x => (x, ..range(k).map(i => box(width: 3.8mm, height: 3.8mm, stroke: 1pt + c)))).flatten())
 }
-#let photo(path, height: 54mm, caption: []) = { box(width: 100%, height: height, clip: true, image(path, width: 100%, height: height, fit: "cover")); if caption != [] { v(-1.6mm); text(size: 8.2pt, fill: quiet, caption) } }
-#let photos(items: (), height: 42mm) = grid(columns: (1fr,) * items.len(), column-gutter: 3mm, ..items.map(x => photo(x.photo, height: height, caption: x.caption)))
 #let plaintable(rows: ()) = context { set text(size: 9.2pt); set par(leading: 0.42em); let c = accent.get(); table(columns: rows.at(0).len(), stroke: (x, y) => (bottom: if y == 0 { 1.4pt + c } else { 0.5pt + line-grey }), inset: (left: 0mm, right: 4mm, y: 1.8mm), ..rows.enumerate().map(((i, r)) => r.map(x => if i == 0 { text(weight: 700, fill: c, x) } else { x })).flatten()) }
 
 // Japanese pitch: a line over the parts of the word that are high, and a step where the voice falls.

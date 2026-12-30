@@ -1,0 +1,32 @@
+id: ja/face-tanaka-happy
+file: face-tanaka-happy.svg
+title: 'Notionists: Mrs Tanaka'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mrs Tanaka: a woman of about 70 with white hair in a bun and a blouse. The face is happy.'
+  vi: 'Hình vẽ nét bà Tanaka: người phụ nữ khoảng 70 tuổi, tóc bạc búi sau đầu, mặc áo có cổ tròn. Vẻ mặt vui.'
+  zh: 田中（线条画）：七十岁左右的女人，白发盘在脑后，穿圆领衬衫。表情高兴。
+people: 'no'
+language: ja
+role: face
+mood: happy
+options:
+  hair: '30'
+  body: '21'
+  nose: '07'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: 01213fab8d7ad9c12309d77df40512ecfa0ff60a514e0bc9caeca51050d21e42
+retrieved: '2026-12-30'

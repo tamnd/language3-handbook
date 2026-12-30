@@ -1,0 +1,23 @@
+id: la/face-albus-happy
+file: face-albus-happy.svg
+title: 'Drawing: Albus'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Albus: a black raven. The face is happy.'
+  vi: 'Hình vẽ nét Albus: con quạ đen. Vẻ mặt vui.'
+  zh: Albus（线条画）：一只黑色的渡鸦。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+sha256: a6cc83801fbd9930f66e41b7ecc728edb5c245f82cb63b88c6e56ff67196b5ff
+retrieved: '2026-12-30'
