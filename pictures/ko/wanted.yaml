@@ -35,3 +35,5 @@ word-sajin: {show: "an icon: a picture of mountains", search: [icon]}
 word-bwasseoyo: {show: "an icon: an eye", search: [icon]}
 word-deureosseoyo: {show: "an icon: an ear", search: [icon]}
 word-sseosseoyo: {show: "an icon: a pencil", search: [icon]}
+word-gochu: {show: "an icon: a chili pepper", search: [icon]}
+word-baechu: {show: "an icon: a leaf", search: [icon]}
