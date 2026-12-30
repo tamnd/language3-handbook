@@ -97,19 +97,19 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a un
 - **Topics**: last weekend and trips 1 and 8 to 12, childhood 7, shopping 4, hotel 10, bank 19, post 3, transport 8 and 9, recipes 14, health 15, school and work 2, 17 and 20, the home and its problems 19, films, music and sport 2, 16 and 21, feasts 18, phone calls 6 and 13, weather 10, people and character 11 and 16, rules in public places 8 and 15.
 - **Texts**: email 2, 12 and 20, advertisement 8 and 19, timetable 8, recipe 14, label of a medicine 15, story of one page 6, 12, 18 and 24.
 - **Sound**: *hablo* and *habló* 1 and 3, small words that lean on the verb 4, 5 and 23, the lost *-s* of the coast 7 and 10, *y* and *ll* in Buenos Aires 13, *z* and *s* in Seville and in Madrid 16.
-- **Script**: *tu, tú, el, él, si, sí, se, sé* 5 and 23, accents of the past 1 and 3, a paragraph with *primero, luego, al final* 12, a dictation of known words in each review.
+- **Script**: *tu, tú, el, él, si, sí, se, sé* 10 and 23, accents of the past 1 and 3, a paragraph with *primero, luego, al final* 12, a dictation of known words in each review.
 - **In Spain**: each unit keeps its one line. Take what the unit uses, for example *el sello* for *el timbre* (1), *el billete* for *el boleto* (8), *la habitación* and *el cuarto* (10), *¿has comido ya?* for *¿ya comiste?* (16).
 - **The other kinds of Spanish** are for the ear only. The reader hears Chayo, Lautaro and Rocío and answers in the Spanish of the book. Nobody laughs at an accent. They laugh at the bread.
 - **The past**: tell the events of the first book again in units 1, 3 and 7, now in the past. The reader knows them, so only the form is new.
 - Words with a second meaning get a gloss at the first place: *el timbre* (a stamp, and also the bell of a door), *el papel*, *el cuarto*, *la letra*, *el sueño*, *la receta*.
-- The date and the telephone number are known from units 17, 18 and 20 of the first book. Use them in units 3, 6 and 8.
+- The date and the telephone number are known from units 17, 18 and 20 of the first book. Use them in units 3, 6 and 8. A telephone number in this book has eight digits and not ten, so nobody can have it. Unit 6 says so.
 - *Vos* had its joke in unit 17 of the first book. In unit 13 Fermín asks Lautaro the same question again, and this time the answer is yes.
 
 ## Before you write
 
 Read a source for each of these, and name it in the unit. The units 1 to 6 have their sources. The rest has none yet.
 
-- The words *renta, boleto, plomero* and their pairs in Spain. For *recado* in unit 6 there are only dictionaries and a forum, no better source.
+- The words *renta, boleto, plomero* and their pairs in Spain.
 - How long the bus from Mexico City to Veracruz takes, and what the north wind there is called.
 - The Spanish of Buenos Aires and of Seville. (The lost *s* of Veracruz has its source in unit 6.) Seville says *vosotros* less than Madrid does, and it has its own *s*. If the source says that Rocío would say *ustedes*, let her come from Madrid.
 - The age that a parrot can reach, and which birds one may keep in Mexico.
