@@ -32,3 +32,6 @@ word-saengil: {show: "an icon: a cake with a candle", search: [icon]}
 word-seonmul: {show: "an icon: a present", search: [icon]}
 word-gajok: {show: "an icon: three people", search: [icon]}
 word-sajin: {show: "an icon: a picture of mountains", search: [icon]}
+word-bwasseoyo: {show: "an icon: an eye", search: [icon]}
+word-deureosseoyo: {show: "an icon: an ear", search: [icon]}
+word-sseosseoyo: {show: "an icon: a pencil", search: [icon]}
