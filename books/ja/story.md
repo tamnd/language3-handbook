@@ -160,15 +160,15 @@ Each small thing is a person, and the key is the name. Never explain it before u
 - Comes back: *{誰|だれ}の, かさ, タオル, {小|ちい}さい, じゃありません, もう{一度|いちど}お{願|ねが}いします*.
 - Surprise: The last line of the list is *あおい えのぐ にほん*. Emma reads "Japan" and asks for Japanese paint; it is *{二本|にほん}*, two tubes. The man in the shop: *いつもの{青|あお}ですね。* The usual blue. On the wall is a turtle with something white on it.
 
-### 8. {一時|いちじ}と{七時|しちじ}
+### 8. {一時|いちじ}と{七時|しちじ} (written)
 
 - Goal: tell the time and the day.
-- Happens: On the shortest day of the year yellow *ゆず* swim in the bath. Mrs Tanaka says *しちじ*, Emma hears *いちじ* and stands before a closed door at one. This happens to Japanese people too, so many say *ななじ*.
-- Pattern: *{今|いま}、{何時|なんじ}ですか. ...{時|じ}に. ...{曜日|ようび}に.*
-- Words: *{時|じ}, {半|はん}, {何時|なんじ}, {今|いま}, {今日|きょう}, {明日|あした}, {月曜日|げつようび}, {火曜日|かようび}, {水曜日|すいようび}, {木曜日|もくようび}, {金曜日|きんようび}, {日曜日|にちようび}, {朝|あさ}, {夜|よる}, ゆず*.
-- Sound: *しち, いち, はち*: listen to the first beat. Real: sign (opening hours with *{定休日|ていきゅうび}*). Culture: the yuzu bath at *{冬至|とうじ}*.
-- Comes back: the numbers, *{土曜日|どようび}, {手伝|てつだ}います, すみません, {大丈夫|だいじょうぶ}*.
-- Surprise: Emma draws late. *{夜|よる}の{一時|いちじ}です。* In the closed bathhouse there is light.
+- Happens: On the shortest day of the year yellow *ゆず* swim in the bath. Mrs Tanaka says *しちじ*. Emma does all that she learned: she asks again and repeats what she hears, *いちじですね*. *はい、しちじです。* At one she stands before a closed door. Later Haru tells her that Monday is the great cleaning: only the guests have a day off.
+- Pattern: *{今|いま}、{何時|なんじ}ですか. ...から...までです. ...{時|じ}に, ...{曜日|ようび}に* (but not after *{今日|きょう}* and *{明日|あした}*).
+- Words: *{今|いま}, {何時|なんじ}, {時|じ}, {半|はん}, から, まで, ゆず, {朝|あさ}, {夜|よる}, {今日|きょう}, {明日|あした}, {日曜日|にちようび}, {月曜日|げつようび}, {金曜日|きんようび}*. (*{火曜日|かようび}, {水曜日|すいようび}, {木曜日|もくようび}* are found on the signs of four shops. *お{休|やす}み* and *{大掃除|おおそうじ}* only with a gloss.)
+- Sound: *しち, いち, はち*: listen to the first beat. Real: sign (four shops, opening hours and the day off). Culture: the puns of the yuzu bath, *{冬至|とうじ}* and *{湯治|とうじ}*, and *ななじ*.
+- Comes back: the numbers and prices, *{土曜日|どようび}, {手伝|てつだ}います, {大丈夫|だいじょうぶ}, もう{一度|いちど}お{願|ねが}いします, お{疲|つか}れさまでした, {美容院|びよういん}* and *{病院|びょういん}*.
+- Surprise: Emma draws late. *{夜|よる}の{一時|いちじ}です。* In the closed bathhouse there is light. When she comes, it goes out. Before the door lies one yuzu, still warm.
 
 ### 9. {十一時|じゅういちじ}に{寝|ね}ます
 
