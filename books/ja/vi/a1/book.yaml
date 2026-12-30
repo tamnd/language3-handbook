@@ -1,0 +1,14 @@
+name: ja-from-vi-a1
+target: ja
+learner: vi
+level: A1
+own_name: 日本語
+title: Tiếng Nhật cho người Việt
+subtitle: Nhà tắm công cộng kế bên
+state: draft
+cover: cover
+people:
+  emma: {name: Emma, age: 29, voice: f1, about: "*エマ*. Chị vẽ tranh cho sách thiếu nhi và thuê nhà ngay cạnh một nhà tắm công cộng ở Tokyo. Phòng tắm nhà chị hỏng rồi. Không hiểu thì chị cũng cứ *はい*, “vâng”. Chị đã khoe với mẹ là mình nói được tiếng Nhật."}
+  haru: {name: Haru, age: 22, voice: m1, about: "*はる*. Ban ngày đi học, buổi tối phụ việc ở nhà tắm. Cậu muốn đi thật xa một năm mà chưa dám nói với bà."}
+  tanaka: {name: Tanaka, age: 71, voice: f2, about: "*{田中|たなか}さん*. Bà của Haru, chủ nhà tắm. Hỏi gì bà cũng bảo là ổn cả. Đóng cửa rồi, bà còn ở lại trong đó một mình."}
+  mori: {name: Mori, age: 74, voice: m2, about: "*{森|もり}さん*. Chiều nào ông cũng là khách đầu tiên. Cả buổi tối ông nói hai từ, rồi ngồi nhìn bức tường rất lâu."}
