@@ -7,6 +7,8 @@ import unicodedata
 
 import yaml
 
+from .script import BREAK, sounds
+
 BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story", "song",
           "culture", "task", "can", "next", "signs", "sources", "role", "real", "write", "puzzle", "smile"}
 FIRST_LEVELS = ("A1", "F1")      # no book of the same language comes before a book of these levels
@@ -121,7 +123,7 @@ def pattern_rows(lines):
 def changes(rows):
     """For each part of a pattern, if one of the lines below it has another word there. With no line below, or with no change, each part counts."""
     def same(x):
-        return re.sub(r"[^\w]", "", plain(x)).lower()
+        return sounds(plain(x)).lower()
     change = [any(same(r[i]) != same(rows[0][i]) for r in rows[2:] if any(r)) for i in range(len(rows[0]))]
     return change if any(change) else [True] * len(change)
 
@@ -172,7 +174,7 @@ def short_answers(lines):
     """If each item of an exercise for the ear is an empty line and has a short answer. Then a short line is enough."""
     _, items, answers, _, heard = task_parts(lines)
     def wide(x):
-        return sum(2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in plain(re.sub(r"^\d+[.] ", "", x)))
+        return sum(0 if unicodedata.category(c) == "Mn" else 2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in plain(re.sub(r"^\d+[.] ", "", x)))
     return bool(heard and answers and items) and all(re.fullmatch(r"\**_{3,}\**", x) for x in items) and all(wide(x) <= 14 for x in answers)
 
 
@@ -237,9 +239,10 @@ def inline(text, before=""):
     return out
 
 
-def plain(text):
-    """The text without marks and without readings."""
-    return "".join(v if k in ("text", "key") else v[0] if k in ("link", "ruby") else " " if k == "blank" else plain_parts(v) for k, v in inline(text))
+def plain(text, breaks=False):
+    """The text without marks, without readings, and without the breaks between Khmer words."""
+    text = plain_parts(inline(text))
+    return text if breaks else text.replace(BREAK, "")
 
 
 def plain_parts(parts):

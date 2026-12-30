@@ -11,9 +11,9 @@ import re
 import sys
 import unicodedata
 
-from . import lesson
+from . import lesson, script
 from .book import Book
-from .lesson import FIRST_LEVELS, LessonError, fields, plain, song_parts, task_parts, write_parts
+from .lesson import FIRST_LEVELS, LessonError, fields, song_parts, task_parts, write_parts
 from .levels import earlier
 
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
@@ -22,6 +22,8 @@ SIGNS = {"zh", "ja"}             # no spaces between the words
 ENDS = {"en", "es", "fr", "pt", "it", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
 ARTICLES = {"en": {"a", "an", "the"}, "es": {"el", "la", "los", "las", "un", "una", "unos", "unas"}, "fr": {"le", "la", "les", "un", "une", "des", "du"}, "pt": {"o", "a", "os", "as", "um", "uma", "uns", "umas"}, "it": {"il", "lo", "la", "i", "gli", "le", "un", "uno", "una"}, "eo": {"la"}}     # `el limón` in a word list is also `un limón` in a text
 GLUED = {"ko"}                   # small words and endings stand at the end of a word without a space
+HI_VERB = "(?:न(?:[ाीे]|ों)|त[ाीे]ं?|य[ाीे]ं?|[ाीआई]ं?|[ूऊ][ँं](?:ग[ाी])?|[ोओेए][ँं]?(?:ग[ाीे])?|[िइ][एय]े?(?:गा)?|कर|के|ंगे|ंगी|ग[ाीे])?"      # करना: कर, करता, करूँगा, करें
+HI_ODD = {"करना": "कि(?:या|ए|ये)|कीजि(?:ए|ये)(?:गा)?", "जाना": "ग(?:या|यी|ये|[ईए])ं?", "देना": "दि(?:या|ए|ये)|दीं?|दीजि(?:ए|ये)(?:गा)?|दू[ँं](?:ग[ाी])?", "लेना": "लि(?:या|ए|ये)|लीं?|लीजि(?:ए|ये)(?:गा)?|लू[ँं](?:ग[ाी])?", "होना": "हू[ँं]|हैं?|था|थे|थीं?|हु(?:आ|ए|ई)ं?", "पीना": "पि(?:या|ए|ये)"}
 TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
 FASTER = {"en": r"fast|quick|minute|seconds|without (the|a) (page|book|text)|without looking|by heart|close the book", "vi": r"nhanh|một phút|không nhìn|không xem|gấp sách|giây|thuộc lòng",
@@ -33,6 +35,11 @@ CHOOSE = {"en": r"\b(true|false|yes or no|choose|match|which one|tick|circle|put
 SETS = {"numbers": "one two three four five six seven eight nine ten / một hai ba bốn năm sáu bảy tám chín mười / 一 二 三 四 五 六 七 八 九 十",
         "colours": "red blue green yellow black white brown grey orange pink / đỏ xanh vàng đen trắng nâu xám cam hồng / 红色 蓝色 绿色 黄色 黑色 白色 棕色 灰色",
         "days": "monday tuesday wednesday thursday friday saturday sunday / 星期一 星期二 星期三 星期四 星期五 星期六 星期日"}
+
+
+def plain(text):
+    """The text with the breaks between Khmer words, because they show where a word ends."""
+    return unicodedata.normalize("NFC", lesson.plain(text, breaks=True))
 
 
 def bare(text):
@@ -68,7 +75,21 @@ def has_target(text, learner, target):
 
 def clean(word):
     """The word of a word list without the marks around it: `to be (is)`, `-kan`, `der ...`."""
-    return " ".join(re.sub(r"\(.*?\)|[.…!?¿¡,;。！？、～~]", " ", plain(word)).split()).strip(" -").lower()
+    return " ".join(re.sub(r"\(.*?\)|[.…!?¿¡,;。！？、～~।॥។៕]", " ", lesson.plain(word)).split()).strip(" -").lower()
+
+
+def hindi(word):
+    """The forms of a Hindi word: लड़का is also लड़के and लड़कों, अच्छा is अच्छी, and करना is करता and किया."""
+    if len(script.clusters(word)) < 2:
+        return re.escape(word)
+    stem = re.escape(word[:-1])
+    if word.endswith("ना"):
+        return f"{re.escape(word[:-2])}{HI_VERB}" + (f"|{HI_ODD[word]}" if word in HI_ODD else "")
+    if word.endswith("ा"):
+        return f"{stem}(?:[ाीे]ं?|ों|ाए[ँं]|ाओं)" + (f"|{re.escape(word[:-2])}[एई]" if word.endswith("या") else "")
+    if word.endswith("ी"):
+        return f"{stem}(?:ी|ि(?:या|यो)[ँं])"
+    return f"{stem}(?:ू|ु(?:ओं|ए[ँं]))" if word.endswith("ू") else f"{re.escape(word)}(?:ें|ों|ए[ँं]|ओं)?"
 
 
 def finder(word, target):
@@ -88,6 +109,10 @@ def finder(word, target):
         if target in SIGNS:
             stem = parts[0][:-1] if target == "ja" and len(parts[0]) > 1 and re.search(r"[うくぐすつぬぶむるい]$", parts[0]) else parts[0]
             out.append(re.escape(stem))
+        elif target == "hi":      # \b and \w do not know the vowel signs
+            out.append("(?<![ऀ-ॣ])" + "[ -]+".join(f"(?:{hindi(x)})" for x in parts) + "(?![ऀ-ॣ])")
+        elif target == "km":      # a word stands between breaks or spaces, and it can have a break inside
+            out.append("(?<![ក-៓])" + f"[ {script.BREAK}]*".join(re.escape(x) for x in "".join(parts)) + "(?![ក-៓])")
         elif target in GLUED:
             tail = raw.strip().startswith("-")      # `-은` is found only at the end of a word
             out.append((r"\B" if tail else r"\b") + r"\W*".join(map(re.escape, parts)) + (r"\b" if tail else ""))

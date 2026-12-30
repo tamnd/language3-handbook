@@ -11,6 +11,7 @@ import sys
 from .book import Book
 from .lesson import FIRST_LEVELS, SKILLS, LessonError, fields, plain, song_parts, task_parts, write_parts
 from .puzzle import square
+from .script import TALL, faults as typing
 
 REAL = ("sign", "menu", "chat", "ticket", "note")
 EVERY = ("talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
@@ -41,6 +42,9 @@ def faults(book, lesson):
         yield 1, f"{new} new words; a unit has 12 to 16"
     if not 4 <= kinds["exercise"] <= 8:
         yield 1, f"{kinds['exercise']} exercises; a unit has five to seven"
+    if book.target in TALL:
+        lines = [(1, str(lesson.head.get("title", "")))] + [(b.line + i, y) for b in lesson.blocks for i, x in enumerate([" ".join([b.title, *b.args]), *b.lines]) for y in (x if isinstance(x, list) else [x])]
+        yield from ((n, message) for n, x in lines for message in typing(x, book.target))
     for b in lesson.blocks:
         rows = [(b.line + i, x) for i, x in enumerate(b.lines, 1) if isinstance(x, str) and x.strip()]
         if b.kind == "talk":
