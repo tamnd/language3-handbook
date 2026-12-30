@@ -16,6 +16,8 @@ SOURCES = {
     "SourceSans3-Italic.ttf": (GOOGLE + "sourcesans3/SourceSans3-Italic%5Bwght%5D.ttf", "39e3ab05ccd7cb94907c31005bb5bec1d5432f0b096a2b782976e217a540eb6c"),
     "Baloo2.ttf": (GOOGLE + "baloo2/Baloo2%5Bwght%5D.ttf", "d47a6852548059b1db49a1319d06d499d546c3fa2237cf9eee9c43c8abb025c2"),
     "PlaypenSans.ttf": (GOOGLE + "playpensans/PlaypenSans%5Bwght%5D.ttf", "e083f9da8be210e08ea982ab510894641aab37590e70620d6db73f8de881ec4a"),
+    "NotoSansKR.ttf": (GOOGLE + "notosanskr/NotoSansKR%5Bwght%5D.ttf", "194018e6b2b293a7964f037b25c0249ce1418bc9ab3c971060a03aa57861e252"),
+    "PoorStory-Regular.ttf": (GOOGLE + "poorstory/PoorStory-Regular.ttf", "831ab87f7b5463f9cd83ac249bf386816f3a478f1d226427c88cac907adb7ee2"),
     "KleeOne-Regular.ttf": (GOOGLE + "kleeone/KleeOne-Regular.ttf", "bf4063f030cc2ae6adf0a11424a1888e5c0eb4438f1f6d02f52294af868e9b3a"),
     "KleeOne-SemiBold.ttf": (GOOGLE + "kleeone/KleeOne-SemiBold.ttf", "b031ec426c23ca1143ef1f7d58bee7a79efe119ed654152f121c922202b303fd"),
     "LXGWWenKaiGB-Regular.ttf": (WENKAI + "LXGWWenKaiGB-Regular.ttf", "5561d48097d92e5ab99fe7b1459d381bbcdff533bfc479207b089c6860c3990e"),
@@ -25,6 +27,7 @@ STYLES = (
     ("Source Sans 3", "SourceSans3", ((400, "Regular"), (500, "Medium"), (600, "SemiBold"), (700, "Bold"), (400, "Italic"), (700, "Bold Italic"))),
     ("Baloo 2", "Baloo2", ((800, "ExtraBold"),)),
     ("Playpen Sans", "PlaypenSans", ((400, "Regular"), (500, "Medium"), (700, "Bold"))),
+    ("Noto Sans KR", "NotoSansKR", ((400, "Regular"), (700, "Bold"), (800, "ExtraBold"))),
 )
 AXES = ("STAT", "fvar", "avar")
 
@@ -73,7 +76,7 @@ def main(folder):
     with concurrent.futures.ThreadPoolExecutor() as pool:
         paths = dict(zip(SOURCES, pool.map(fetch, SOURCES, [source] * len(SOURCES))))
     for name, path in paths.items():
-        if name.startswith(("KleeOne", "LXGW")):
+        if name.startswith(("KleeOne", "LXGW", "PoorStory")):
             (folder / name).write_bytes(path.read_bytes())
     with concurrent.futures.ProcessPoolExecutor(3) as pool:
         jobs = []

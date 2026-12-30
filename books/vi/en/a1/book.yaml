@@ -16,3 +16,7 @@ people:
   bich: {name: Bích, voice: f2}
   ut: {name: Cô Út, voice: f3}
   sau: {name: Chú Sáu, voice: m2}
+  xe: {name: Tài xế, voice: m2}
+  bay: {name: Chú Bảy, voice: m1}
+  nam: {name: Nam, age: 24, voice: m2}
+  mai: {name: Chị Mai, voice: f2}
