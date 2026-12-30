@@ -6,7 +6,7 @@ This is the plan of the 20 units of Spanish, level A1. Every book that teaches S
 
 The book teaches the everyday Spanish of Mexico City, as educated people speak it with neighbours and guests: *tú*, *usted* and *ustedes*, and *z*, *ce* and *ci* with the sound of *s*. All voices speak like this. Of all countries with Spanish, Mexico has the most speakers, and many people in other countries know this accent from dubbed films.
 
-Each unit has one line with the name **In Spain** (Vietnamese: *Ở Tây Ban Nha*). It gives one sound, form or word that is different there. The reader speaks one kind of Spanish and understands two. *Vosotros* is in unit 2, and the *th* sound is in unit 1. *Vos* of Argentina and Central America waits for A2, but it has one joke in unit 17.
+Each unit has one line with the name **In Spain** (Vietnamese: *Ở Tây Ban Nha*). It gives one sound, form or word that is different there. The reader speaks one kind of Spanish and understands two. *Vosotros* is in unit 2, and the *th* sound is in unit 1. Most of Spain has them, but parts of the south do not, and the Canaries do not have *vosotros*. So the notes say "mostly". The *j* of Mexico City is the rough sound of the inner country, near *kh* in Vietnamese. On the coasts it is a soft *h*. *Vos* of Argentina and Central America waits for A2, but it has one joke in unit 17.
 
 Do not call one kind of Spanish more correct than the other.
 
@@ -129,7 +129,7 @@ In unit 1 Hà opens a box with the label *NO ABRIR* and finds a recorder with a 
 - Pattern: *está en ...* Second small thing: *estoy bien*, and *usted está*.
 - Words: *¿dónde?, está, en, aquí, la casa, la calle, el baño, la cocina, la puerta, la mesa, el ventilador, bien, mal, ahora*.
 - Sound: how to find the strong syllable of a new word; two vowels that meet, *está aquí*. Real: a chat of Abril. Culture: *¿Bueno?* on the telephone.
-- In Spain: one answers with *¿Sí?* or *¿Diga?*
+- In Spain: one answers with *¿Diga?* or *¿Dígame?*
 - Surprise: Ramón stands in the papelería. Ofelia has kept him for an hour, because at her place it is hot. And she whispers: "Is the box open now?"
 - Covers: a1-estar-place, a1-usted, a1-hear-place, a1-articles.
 
@@ -323,6 +323,6 @@ In unit 1 Hà opens a box with the label *NO ABRIR* and finds a recorder with a 
 ## Not checked
 
 - Nobody who grew up with Spanish has read this plan. Before a book is printed, a reader from Mexico City must read it. Look first at *mande*, *güero*, *sale* and at how a man of 68 speaks to a neighbour of 71.
-- The words for Spain come from general knowledge and dictionaries. A reader from Spain must check them.
+- The words for Spain in units 1 to 15 have a source in their unit: Wikcionario, Wikipedia or the Plan curricular of the Instituto Cervantes. Those of units 16 to 20 come from general knowledge and dictionaries and still need one. A reader from Spain must check them.
 - The dictionaries of the Real Academia Española and of El Colegio de México did not open for our program. Check the words of each unit there by hand.
 - We have no Mexican voice with a clear licence for the sound.
