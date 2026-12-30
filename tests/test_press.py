@@ -125,6 +125,7 @@ class Order(unittest.TestCase):
             "la": "amīcus an ānulus aqua fīcus fūr salvē salvēte",
             "sjn": "adan ionn sardh sell sûl û ú-chenion",
             "es": "año árbol nada niño noche ñu ojo",
+            "fr": "un_ami la_baguette ça le_café c'est_ça la_clé l'eau l'école une_lettre le_livre un_nœud non l'œuf l'ordre où une_page du_pain",
             "pt": "a_água amigo a_avó o_avô cá o_café a_irmã_mais_velha o_irmão a_mãe não o_nariz o_pão o_pau a_rede tu",
             "ko": "가 가나 각 까 나 물 사과 우유",
             "en": "bus_driver bye my Sunday to_go",
