@@ -1,0 +1,23 @@
+id: sjn/word-teng-or
+file: word-teng-or.svg
+title: 'Tengwar: or'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 115
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word or in tengwar.'
+  vi: 'Từ or viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 or。
+people: 'no'
+language: sjn
+role: icon
+sha256: 77d6e121452224413d0f9f1c1d47015b37fd4d44e9d62fcdf169afa84a778b7c
+retrieved: '2026-12-31'
