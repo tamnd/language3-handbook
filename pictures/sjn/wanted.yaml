@@ -27,3 +27,6 @@ word-iant: {show: a bridge, search: [icon]}
 word-galadh: {show: a tree, search: [icon]}
 word-gaear: {show: waves, search: [icon]}
 word-cair: {show: a sailing boat, search: [icon]}
+word-amon: {show: hills, search: [icon]}
+word-anor: {show: the sun, search: [icon]}
+word-thon: {show: a pine tree, search: [icon]}
