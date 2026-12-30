@@ -1,0 +1,23 @@
+id: sjn/word-teng-melui
+file: word-teng-melui.svg
+title: 'Tengwar: melui'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 312
+height: 145
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word melui in tengwar.'
+  vi: 'Từ melui viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 melui。
+people: 'no'
+language: sjn
+role: icon
+sha256: a38f0e62798e7c1fe99a8996bc5ece974f5b6fdc0f5ae80105db149543f899c1
+retrieved: '2026-12-31'

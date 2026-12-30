@@ -1,0 +1,23 @@
+id: sjn/word-teng-estathar
+file: word-teng-estathar.svg
+title: 'Tengwar: estathar'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 313
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word estathar in tengwar.'
+  vi: 'Từ estathar viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 estathar。
+people: 'no'
+language: sjn
+role: icon
+sha256: d19d73b006e9d489f35565804b483146db6fd775b824f1d16bb43f33a884e75d
+retrieved: '2026-12-31'

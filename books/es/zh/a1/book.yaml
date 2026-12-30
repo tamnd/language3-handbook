@@ -19,3 +19,7 @@ people:
   beto: {name: Beto, age: 41, voice: m2, about: "街角塔可摊的老板。他对谁都问同一句话，然后等着看人家后不后悔。"}
   senor: {name: Un señor, age: 50, voice: m2, about: "一位顾客。他一口咬定，那盏红灯是他的。"}
   nina: {name: Luz María, age: 7, voice: f1, about: "她说话比她的自行车还快。"}
+  marisol: {name: Marisol, age: 45, voice: f3, about: "Abril 的妈妈。在她的厨房里，谁都不许饿着，谁都不许早走。"}
+  memo: {name: Memo, age: 42, voice: m2, about: "开卡车收旧货。车上的喇叭说了一整天，所以他话很少。"}
+  grande: {name: Señor Grande, age: 55, voice: m2, about: "他姓 Grande，“大”的意思。他个子不大，声音大。"}
+  nacho: {name: Nacho, age: 52, voice: m1, about: "整个街区，他全凭耳朵认得。听脚步声，他就知道谁来了，今天高不高兴。"}

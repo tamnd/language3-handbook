@@ -16,5 +16,6 @@ people:
   mei: {name: Mei, age: 26, voice: f3, about: "She comes from China and works in Kraków now. She was always late. Now she is always too early."}
   marek: {name: Marek, age: 45, voice: m2, about: "He has a small hotel with one bathroom in Białystok. He wants to sing on a real stage."}
   ana: {name: Ana, age: 31, voice: f2, about: "She comes from Brazil and has a café in Białystok. She decides for others, mostly well."}
-  dev: {name: Dev, voice: m1}
+  dev: {name: Dev, voice: m3}
   paciento: {name: Paciento, voice: m2}
+  zofia: {name: Zofia, voice: f4}

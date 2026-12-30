@@ -13,6 +13,8 @@ def s(text):
     return json.dumps(text, ensure_ascii=False)
 
 
+# The blocks for the sounds.
+SOUNDS = ("say", "tones", "pitch")
 # The blocks that a sentence before them leads to.
 LEADS_TO = ("role", "real", "say", "tones", "pitch", "pattern", "ladder", "examples", "table", "signs", "strokes")
 # The blocks that give parts of a page and not one field.
@@ -106,7 +108,8 @@ class Writer:
         return "#items(" + ", ".join(self.x(x) for x in b.lines) + ")\n"
 
     def b_table(self, b, u):
-        return f"#plaintable(rows: {self.list(self.list(self.x(c) for c in r) for r in b.lines)})"
+        rows = b.lines if any(b.lines[0]) else b.lines[1:] or b.lines       # a table without a head
+        return f"#plaintable(head: {'true' if rows is b.lines else 'false'}, rows: {self.list(self.list(self.x(c) for c in r) for r in rows)})"
 
     def flow(self, lines, u):
         return "\n".join(self.block(x, u) for x in blocks(lines))
@@ -127,7 +130,9 @@ class Writer:
             else:
                 wide = b.kind in WIDE
                 near = "7mm" if b.kind == "h3" else {"h3": "2.4mm", "p": "2.6mm"}.get(before, "5.6mm")
-                glue = b.kind in ("h2", "h3") or b.kind == "p" and after and after.kind in (*LEADS_TO, "talk", "song") or b.kind in ("ul", "tones", "pitch") and after and after.kind == "say"
+                follows = after.kind if after else None
+                glue = b.kind in ("h2", "h3") or b.kind == "p" and before not in SOUNDS and follows in (*LEADS_TO, "talk", "song") or b.kind in ("ul", "tones", "pitch") and follows == "say"
+                glue = glue or b.kind in SOUNDS and follows == "p"       # a line after the sounds is about them, and not about the next thing
                 out.append(f"{'w' if wide else 'a' if b.kind in ('pattern', 'song') else 'n'}([{text}], gap: {near}, glue: {'true' if glue else 'false'})")
             before = b.kind
         return " + ".join(out) or "()"
@@ -212,7 +217,7 @@ class Writer:
             if not line.strip():
                 continue
             word, reading, meaning, example, pic = self.book.word(line)
-            items.append(f"(word: {self.target(word)}, icon: {self.drawing(pic)}, reading: {self.x(reading) if reading else '[]'}, meaning: {self.x(meaning)}, example: {self.x(example) if example else '[]'})")
+            items.append(f"(word: {self.target(word)}, icon: {self.drawing(pic)}, wide: {str(self.book.wide(pic)).lower()}, reading: {self.x(reading) if reading else '[]'}, meaning: {self.x(meaning)}, example: {self.x(example) if example else '[]'})")
         return f"wordrows(title: {self.x(b.title)}, qr: {self.qr(b)}, items: {self.list(items)})"
 
     def b_note(self, b, u):

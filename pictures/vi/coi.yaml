@@ -1,0 +1,23 @@
+id: vi/coi
+file: coi.svg
+title: 'Phosphor: television'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a television.'
+  vi: 'Biểu tượng: một cái ti vi.'
+  zh: 图标：一台电视机。
+people: 'no'
+language: vi
+role: icon
+sha256: 06c18910ae5faf2c1afe92b9767640d1c30667f5872ec96e6759e432af624e0c
+retrieved: '2026-12-30'
