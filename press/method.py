@@ -20,6 +20,7 @@ lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
 SIGNS = {"zh", "ja"}             # no spaces between the words
 ENDS = {"en", "es", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
+ARTICLES = {"en": {"a", "an", "the"}, "es": {"el", "la", "los", "las", "un", "una", "unos", "unas"}, "eo": {"la"}}     # `el limón` in a word list is also `un limón` in a text
 GLUED = {"ko"}                   # small words and endings stand at the end of a word without a space
 TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
@@ -85,6 +86,8 @@ def finder(word, target):
             tail = raw.strip().startswith("-")      # `-은` is found only at the end of a word
             out.append((r"\B" if tail else r"\b") + r"\W*".join(map(re.escape, parts)) + (r"\b" if tail else ""))
         elif target in ENDS:
+            if len(parts) > 1 and parts[0] in ARTICLES.get(target, ()):
+                parts = parts[1:]
             cut = [x if len(x) < 4 else x[:-1] if len(x) < 6 else x[:-2] for x in parts]
             out.append(r"\b" + r"\w*\W+".join(re.escape(x) + ("" if x != y else r"\b") for x, y in zip(cut, parts)) + (r"\w*" if len(parts[-1]) > 3 else ""))
         else:
