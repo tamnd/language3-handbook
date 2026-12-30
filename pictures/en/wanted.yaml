@@ -12,3 +12,15 @@ nurse: {show: a nurse at work, search: [nurse hospital portrait]}
 teacher: {show: a teacher in front of a class, search: [teacher classroom whiteboard]}
 student: {show: a student with books or a laptop, search: [student library books]}
 office: {show: a plain small office with desks, search: [small office desk interior]}
+opener-3: {show: breakfast on the counter of an American diner with eggs and coffee, search: [diner breakfast counter eggs coffee, American diner breakfast]}
+story-3: {show: an empty plate and paper money on the table of a diner, search: [tip on diner table, dollar bills restaurant table]}
+culture-3: {show: a glass jar for tips on a counter with dollar bills in it, search: [tip jar counter, tip jar dollars cafe]}
+coffee: {show: a white cup of black coffee on a diner table, search: [diner coffee mug, cup of coffee]}
+tea: {show: a cup of hot tea with a tea bag, search: [cup of tea, tea bag mug]}
+soup: {show: a bowl of soup, search: [bowl of soup diner, chicken noodle soup bowl]}
+egg: {show: two fried eggs on a plate, search: [fried eggs plate, sunny side up eggs]}
+sandwich: {show: an egg sandwich on a plate, search: [fried egg sandwich, breakfast sandwich egg]}
+face-linh: {show: a drawn Vietnamese woman of about 30 with a shy smile, search: [drawing]}
+face-ruth: {show: a drawn American woman of almost 60 with short grey hair and an apron, search: [drawing]}
+face-sam: {show: a drawn young American man of 23 with messy hair and an apron, search: [drawing]}
+face-wei: {show: a drawn Chinese man of 36 in the shirt of a bus driver, search: [drawing]}
