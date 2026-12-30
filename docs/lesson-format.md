@@ -60,6 +60,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `tones` | `word \| meaning \| name \| heights` | tones. The heights are 1 to 5 in time, such as `3 1 4` |
 | `pitch` | `word \| meaning \| parts with spaces \| H and L` | the pitch of a Japanese word, such as `はし \| bridge \| は し が \| LHL` |
 | `signs Title` | `sign \| reading \| meaning \| help for the memory \| words with it` | Chinese characters and kanji |
+| `strokes Title` | `sign \| sound \| meaning \| help`, then `word: word \| reading \| meaning` or `hand: sentence \| reading \| meaning` | how to write 2 to 6 signs, stroke by stroke. Only for Chinese, Japanese and Sindarin |
 | `say` | `word \| word` | pairs to say. A line without ` \| ` is the instruction |
 | `try` | an exercise | one to four questions at once after new things |
 | `exercise Title` | an exercise | the practice part |
@@ -77,6 +78,32 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 
 An exercise has an instruction, items `1. ...`, and answers `= 1. ...`. The program puts the answers in the key at the end of the book. `bank: a / b / c` gives words to choose from. `listen: a / b / c` gives the text that the voice says, one for each item. Each item has one answer that is right, or the key says that others are right too. Say why, if the reason is not clear.
 
+### How to write signs
+
+```markdown
+::: strokes Write the first signs
+口 | kǒu | mouth | Three strokes, not four.
+好 | hǎo | good | A woman 女 and a child 子.
+word: 你好 | nǐ hǎo | hello
+hand: 我叫小兰。 | Wǒ jiào Xiǎolán. | I am Xiaolan.
+:::
+```
+
+The program draws each sign large with a number at the start of each stroke, one small picture for each stroke, and a line of practice squares. The sound is necessary. The meaning can be empty, for example for kana. The help has at most eight words. A `word` line gives a word to trace, so each sign in it needs data. A `hand` line shows a word or a short sentence as a person writes it, and a line to copy it.
+
+In Sindarin the first field is the name of the letter or of the vowel mark, and the last field of a `word` or a `hand` line gives the letters in their order. ` / ` stands between two words.
+
+```markdown
+::: strokes Write mellon
+malta | m | gold | A short stem, two bows, and a floor.
+the mark for e | e | | One short stroke. Pull it up.
+word: mellon | a friend | malta, lambe with e and the line inside, númen with o
+hand: mellon nín | my friend | malta, lambe with e and the line inside, númen with o / númen, ára with i, númen
+:::
+```
+
+[strokes.md](strokes.md) has the names of the letters, the form of the data, and the way to add a sign.
+
 ## The shape of a unit
 
 A unit has six steps, always in this order. Each step trains one skill, takes 10 to 20 minutes and is one or two pages. The learner can stop after each step. The map at the start of the unit shows the six titles, so a title says what happens and not what the grammar is.
@@ -87,7 +114,7 @@ A unit has six steps, always in this order. Each step trains one skill, takes 10
 4. `## build`: one rule, and at most one small second rule. The examples come first (`pattern`, `ladder`, `examples`), then the rule in one line. One `mistake` that this learner makes. One exercise.
 5. `## speak`: the second scene, with something new that goes a little further. Then one or two sounds with `tones`, `pitch` or `say`, and `role` cards to play.
 6. `## read`: one `real` thing from life with two or three questions, and the `story` of 50 to 120 words with a small surprise at the end, and a `try`. One line asks the learner to read or say a known text again, faster.
-7. `## write`: write what you hear, a `real chat` or note as a model, and `write` for a short own text. In Chinese and Japanese also the `signs` of the unit.
+7. `## write`: write what you hear, a `real chat` or note as a model, and `write` for a short own text. In Chinese and Japanese also the `signs` of the unit. In Chinese, Japanese and Sindarin also `strokes` for 2 to 6 signs that the learner meets in this unit.
 8. `culture`: one page about life, with facts that are true, and `sources` after it if the facts need them.
 9. `task`, `can` and `next`. The last line of `next` makes the reader want to know what happens.
 

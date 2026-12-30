@@ -7,6 +7,7 @@ import re
 import uuid
 import zipfile
 
+from . import strokes
 from .lesson import blocks, changes, fields, glosses, inline, plain, sounds, task_parts, write_parts
 from .puzzle import square
 from .tracks import SITE
@@ -298,6 +299,19 @@ class Epub:
             sign, reading, meaning, about, more = fields(line, 5)[:5]
             out.append(f'<div class="line"><p class="sign" {self.lang}>{self.x(sign)}</p><p><strong>{self.x(reading)}</strong> {self.x(meaning)}</p>' + (f'<p class="m">{self.x(about)}</p>' if about else "") + (f"<p>{self.t(more)}</p>" if more else "") + "</div>")
         return (self.lab(b.title) if b.title else "") + "".join(out)
+
+    def b_strokes(self, b, u):
+        target, sjn = self.book.target, self.book.target == "sjn"
+        signs, words = strokes.block(b.lines, target)
+        out = [self.lab(b.title) if b.title else ""]
+        for name, sound, meaning, about in signs:
+            d = strokes.sign(name, target)
+            steps = "".join(strokes.svg_step(d, n, self.book.colour, f"{e(name)} {n}") for n in range(1, len(d["strokes"]) + 1))
+            out.append(f'<div class="line strokes">{strokes.svg_model(d, e(name))}<p>' + (f"<strong>{self.t(name)}</strong> " if sjn else "") + f'<strong>{self.x(sound)}</strong> {self.x(meaning)}</p>' + (f'<p class="m">{self.x(about)}</p>' if about else "") + f'<p class="steps">{steps}</p></div>')
+        for _, text, reading, meaning, letters in words:
+            shown = strokes.svg_word(strokes.word(text, letters, target), e(plain(text))) + f"<p><strong>{self.t(text)}</strong> " if sjn else f'<p class="hand" {self.lang}>{self.x(text)}</p><p>'
+            out.append(f'<div class="line strokes">{shown}' + (f"<strong>{self.x(reading)}</strong> " if reading else "") + f"{self.x(meaning)}</p></div>")
+        return "".join(out)
 
     def b_say(self, b, u):
         intro = " ".join(x for x in b.lines if x.strip() and " | " not in x)

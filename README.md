@@ -75,6 +75,8 @@ Each part of a book keeps its own licence. The first page of each book names the
 | Part | Licence |
 | --- | --- |
 | The new course books in `books/` | CC BY-SA 4.0 ([books/LICENSE](books/LICENSE)) |
+| The drawings of the Chinese and Japanese signs, `press/signs/zh.json` and `press/signs/ja.json`, and the same drawings in the books | [Arphic Public License](press/signs/ARPHICPL.TXT), from [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) and [AnimCJK](https://github.com/parsimonhi/animCJK) |
+| The drawings of the Tengwar letters, `press/signs/tengwar.json` | CC BY-SA 4.0 ([books/LICENSE](books/LICENSE)) |
 | The icons in `press/icons/` | MIT, from [Phosphor](https://phosphoricons.com) ([press/icons/LICENSE](press/icons/LICENSE)) |
 | The books in `general/`, the chapters in `languages/` except `languages/sjn/`, and the figures | CC BY-NC-SA 4.0 ([LICENSE](LICENSE)) |
 | The chapters in `languages/sjn/` | CC BY-SA 4.0, with limits ([languages/sjn/LICENSE](languages/sjn/LICENSE)) |

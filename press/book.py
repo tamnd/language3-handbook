@@ -10,6 +10,9 @@ from .tracks import tracks
 
 HERE = pathlib.Path(__file__).parent
 COLOURS = {"vi": "#0A6C63", "en": "#1455C0", "zh": "#C3272B", "ja": "#2F3E8F", "eo": "#23802A", "la": "#7A2250", "sjn": "#4C6272"}
+# The sources of the drawings that show how to write a sign, with their licence.
+ARPHIC = "[Arphic Public License](https://github.com/tamnd/language3-handbook/blob/main/press/signs/ARPHICPL.TXT), © 1999 Arphic Technology Co., Ltd."
+STROKES = {"zh": f"[Make Me a Hanzi](https://github.com/skishore/makemeahanzi), {ARPHIC}", "ja": f"[AnimCJK](https://github.com/parsimonhi/animCJK), {ARPHIC}", "sjn": "Language 3.0, CC BY-SA 4.0."}
 TAGS = {"zh": "zh", "sjn": "en"}
 
 
@@ -70,7 +73,8 @@ class Book:
     def about(self):
         l = self.labels
         out = [f"**{l['draft']}**" if self.head.get("state") == "draft" else "", f"{l['edition']} {self.edition or '0'}, {self.date}" if self.date else "", self.head.get("about", ""),
-               f"Language 3.0, [github.com/tamnd/language3-handbook](https://github.com/tamnd/language3-handbook). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).", l["voices"] if any(self.sound(x) for x in self.tracks) else ""]
+               f"Language 3.0, [github.com/tamnd/language3-handbook](https://github.com/tamnd/language3-handbook). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).", l["voices"] if any(self.sound(x) for x in self.tracks) else "",
+               l["strokes"].format(STROKES.get(self.target, "")) if any(b.kind == "strokes" for x in self.lessons for b in x.blocks) else ""]
         return [x for x in out if x]
 
     def credits(self):

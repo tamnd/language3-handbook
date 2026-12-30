@@ -8,6 +8,7 @@ import pathlib
 import re
 import sys
 
+from . import strokes
 from .book import Book
 from .lesson import SKILLS, LessonError, fields, plain, task_parts, write_parts
 from .puzzle import square
@@ -88,6 +89,9 @@ def faults(book, lesson):
             yield b.line, "a text to write has an example for the key"
         elif b.kind == "role" and sum(not x.startswith("- ") for _, x in rows) != 2:
             yield b.line, "a role play has two cards"
+        elif b.kind == "strokes":
+            for message in strokes.faults(b.lines, book.target):
+                yield b.line, message
         elif b.kind == "puzzle":
             try:
                 square([plain(x.split(" | ")[0]) for _, x in rows if " | " in x])

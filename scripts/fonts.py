@@ -18,6 +18,8 @@ SOURCES = {
     "PlaypenSans.ttf": (GOOGLE + "playpensans/PlaypenSans%5Bwght%5D.ttf", "e083f9da8be210e08ea982ab510894641aab37590e70620d6db73f8de881ec4a"),
     "KleeOne-Regular.ttf": (GOOGLE + "kleeone/KleeOne-Regular.ttf", "bf4063f030cc2ae6adf0a11424a1888e5c0eb4438f1f6d02f52294af868e9b3a"),
     "KleeOne-SemiBold.ttf": (GOOGLE + "kleeone/KleeOne-SemiBold.ttf", "b031ec426c23ca1143ef1f7d58bee7a79efe119ed654152f121c922202b303fd"),
+    "LongCang-Regular.ttf": (GOOGLE + "longcang/LongCang-Regular.ttf", "e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc"),
+    "ZenKurenaido-Regular.ttf": (GOOGLE + "zenkurenaido/ZenKurenaido-Regular.ttf", "58b8d930d9fc10c8a5810c085bae378dacb98d0779073ee6d53d919f19ee6a4f"),
     "LXGWWenKaiGB-Regular.ttf": (WENKAI + "LXGWWenKaiGB-Regular.ttf", "5561d48097d92e5ab99fe7b1459d381bbcdff533bfc479207b089c6860c3990e"),
     "LXGWWenKaiGB-Medium.ttf": (WENKAI + "LXGWWenKaiGB-Medium.ttf", "6d30174e433f33c582f6dc2e221aea0d53ca70f2f6ee12929bb60577bb24cc73"),
 }
@@ -73,7 +75,7 @@ def main(folder):
     with concurrent.futures.ThreadPoolExecutor() as pool:
         paths = dict(zip(SOURCES, pool.map(fetch, SOURCES, [source] * len(SOURCES))))
     for name, path in paths.items():
-        if name.startswith(("KleeOne", "LXGW")):
+        if name.startswith(("KleeOne", "LXGW", "LongCang", "ZenKurenaido")):
             (folder / name).write_bytes(path.read_bytes())
     with concurrent.futures.ProcessPoolExecutor(3) as pool:
         jobs = []

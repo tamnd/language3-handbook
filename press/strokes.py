@@ -11,7 +11,7 @@ import pathlib
 import re
 import unicodedata
 
-from .lesson import fields, plain
+from .lesson import plain
 
 HERE = pathlib.Path(__file__).parent / "signs"
 SIGN = re.compile(r"[\u3041-\u3096\u30a1-\u30fa\u30fc\u3005\u3400-\u9fff]")
@@ -148,15 +148,18 @@ def spaced(signs):
 
 def block(lines, target):
     """The lines of a strokes block: the signs [(name, sound, meaning, help)] and the words [(kind, word, reading, meaning, letters)]. The kind is "word" for a word to trace and "hand" for a text as a hand writes it. For Tengwar the letters are the last field, and the reading and the meaning may be missing."""
+    def parts(line):        # an empty part can be ` | | `
+        return [x.strip() for x in re.split(r" \|(?= |$)", line)]
+
     signs, words = [], []
     for line in lines:
         if m := re.match(r"(word|hand): (.+)", line):
-            text, *rest = [x.strip() for x in m[2].split(" | ")]
+            text, *rest = parts(m[2])
             letters = rest.pop() if target == "sjn" and rest else ""
             reading, meaning = rest if len(rest) == 2 else ("", *rest, "")[:2]
             words.append((m[1], text, reading, meaning, letters))
         elif line.strip():
-            signs.append(tuple(fields(line, 4)[:4]))
+            signs.append(tuple([*parts(line), "", "", ""][:4]))
     return signs, words
 
 
@@ -210,7 +213,7 @@ def view(sign, edge):
     return f"{x0 - edge} {y0 - edge} {x1 - x0 + 2 * edge} {y1 - y0 + 2 * edge}"
 
 
-def head(line, size):
+def head(line, size, tip=0.6):
     """The point of an arrow at the end of a line, as an SVG path."""
     x, y = line[-1]
     left, back = size * 0.8, line[0]
@@ -222,7 +225,7 @@ def head(line, size):
         left -= d
     d = math.dist(back, line[-1]) or 1
     p, q = (x - back[0]) / d * size, (y - back[1]) / d * size
-    return "M" + "L".join(f"{x + p * f - q * g:.0f} {y + q * f + p * g:.0f}" for f, g in ((0.6, 0), (-0.5, 0.55), (-0.5, -0.55))) + "Z"
+    return "M" + "L".join(f"{x + p * f - q * g:.0f} {y + q * f + p * g:.0f}" for f, g in ((tip, 0), (-0.5, 0.55), (-0.5, -0.55))) + "Z"
 
 
 def svg(sign, body, edge, name, label):
@@ -245,7 +248,8 @@ def svg_step(sign, n, color, label):
     x, y = new["line"][0]
     point = head(new["line"], 100 * small)
     body = "".join(f'<path d="{s["shape"]}" fill="{c}"/>' for s, c in [*back, (new, color)])
-    body += f'<path d="{point}" fill="#fff" stroke="#fff" stroke-width="40" stroke-linejoin="round"/><path d="{point}" fill="{color}"/><circle cx="{x}" cy="{y}" r="{33 * small:.0f}" fill="#fff" stroke="{color}" stroke-width="22"/>'
+    edge = head(new["line"], 100 * small, 1.3) if sign["kind"] == "tengwar" else point      # hides the thin end of the pen stroke
+    body += f'<path d="{edge}" fill="#fff" stroke="#fff" stroke-width="40" stroke-linejoin="round"/><path d="{point}" fill="{color}"/><circle cx="{x}" cy="{y}" r="{33 * small:.0f}" fill="#fff" stroke="{color}" stroke-width="22"/>'
     return svg(sign, body, 60, "stroke", label)
 
 

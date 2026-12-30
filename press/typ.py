@@ -5,6 +5,7 @@ import re
 
 import segno
 
+from . import strokes
 from .lesson import blocks, changes, fields, glosses, inline, plain, plain_parts, task_parts, write_parts
 from .puzzle import square
 
@@ -16,8 +17,8 @@ def s(text):
 # The blocks that a sentence before them leads to.
 LEADS_TO = ("role", "real", "say", "tones", "pitch", "pattern", "ladder", "examples", "table", "signs", "strokes")
 # The blocks that give parts of a page and not one field.
-PARTS = ("step", "talk", "story", "exercise", "culture", "task", "signs")
-WIDE = ("role", "pictures", "strokes")
+PARTS = ("step", "talk", "story", "exercise", "culture", "task", "signs", "strokes")
+WIDE = ("role", "pictures")
 
 
 class Writer:
@@ -283,6 +284,16 @@ class Writer:
                 out.append(f"(sign: {self.target(sign)}, reading: {self.x(reading)}, meaning: {self.x(meaning)}, about: {self.x(about) if about else '[]'}, more: {self.target(more) if more else '[]'})")
         return (f"n([#h3({self.x(b.title)})], gap: 7mm, glue: true) + " if b.title else "") + f"signs({self.list(out)}).flatten()"
 
+    def b_strokes(self, b, u):
+        """One part for each sign and for each word, so that the block can go over a page."""
+        target, sjn = self.book.target, self.book.target == "sjn"
+        signs, words = strokes.block(b.lines, target)
+        items = self.list(f"(data: json(bytes({s(json.dumps(strokes.sign(a, target)))})), name: {self.target(a) if sjn else '[]'}, sound: {self.x(r)}, meaning: {self.x(m)}, help: {self.x(h)})" for a, r, m, h in signs)
+        rows = self.list(f"(kind: {s(kind)}, text: {self.target(a)}, reading: {self.x(r)}, meaning: {self.x(m)}, "
+                         f"data: {'json(bytes(' + s(json.dumps(strokes.word(a, letters, target))) + '))' if sjn or kind == 'word' else '()'})" for kind, a, r, m, letters in words)
+        fonts = "(sans: (\"Source Sans 3\", cjk), hand: (" + s({"zh": "Long Cang", "ja": "Zen Kurenaido"}.get(target, "Source Sans 3")) + ", cjk))"
+        return (f"n([#h3({self.x(b.title)})], gap: 7mm, glue: true) + " if b.title else "") + f"stroke-parts(items: {items}, words: {rows}, fonts: {fonts}).map(x => n(x, gap: 6.5mm)).flatten()"
+
     def b_sources(self, b, u):
         self.sources.append((u, b.lines))       # they stand at the end of the book
         return ""
@@ -331,7 +342,7 @@ class Writer:
 
     def cover(self):
         b = self.book
-        return (f'#import "book.typ": *\n#show: book.with(lang: {s(b.learner)}, title: {s(b.title)}, author: "Language 3.0", color: rgb({s(b.colour)}))\n'
+        return (f'#import "book.typ": *\n#import "strokes.typ": stroke-parts\n#show: book.with(lang: {s(b.learner)}, title: {s(b.title)}, author: "Language 3.0", color: rgb({s(b.colour)}))\n'
                 f"#cover(name: {self.target(b.own_name)}, title: {self.x(b.title)}, subtitle: {self.x(b.subtitle)}, "
                 f"level: {s(b.level)}, people: {self.crowd(list(b.people)[:3])}, color: rgb({s(b.colour)}), size: {b.head.get('cover_size', 78)}pt)")
 

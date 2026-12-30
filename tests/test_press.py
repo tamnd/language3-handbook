@@ -3,7 +3,7 @@
 import pathlib
 import unittest
 
-from press import lesson, puzzle, tracks
+from press import lesson, puzzle, strokes, tracks
 from press.book import Book
 
 ROOT = pathlib.Path(__file__).parent.parent
@@ -57,6 +57,53 @@ class Puzzle(unittest.TestCase):
 
     def test_same_words_same_square(self):
         self.assertEqual(puzzle.square(["anh", "chị"]), puzzle.square(["anh", "chị"]))
+
+
+class Strokes(unittest.TestCase):
+    CHINESE = ["好 | hǎo | good | A woman and a child.", "口 | kǒu | mouth", "word: 你好 | nǐ hǎo | hello", "hand: 我叫小兰。 | Wǒ jiào Xiǎolán. | I am Xiaolan."]
+    SINDARIN = ["malta | m | gold", "the mark for e | e | | One short stroke.", "word: mellon | a friend | malta, lambe with e and the line inside, númen with o"]
+
+    def test_block(self):
+        signs, words = strokes.block(self.CHINESE, "zh")
+        self.assertEqual(signs, [("好", "hǎo", "good", "A woman and a child."), ("口", "kǒu", "mouth", "")])
+        self.assertEqual(words[0], ("word", "你好", "nǐ hǎo", "hello", ""))
+        signs, words = strokes.block(self.SINDARIN, "sjn")
+        self.assertEqual(signs[1], ("the mark for e", "e", "", "One short stroke."))
+        self.assertEqual(words[0][:4], ("word", "mellon", "", "a friend"))
+
+    def test_good_blocks(self):
+        self.assertEqual(list(strokes.faults(self.CHINESE, "zh")), [])
+        self.assertEqual(list(strokes.faults(self.SINDARIN, "sjn")), [])
+
+    def test_faults(self):
+        found = "\n".join(strokes.faults(["龘 | dá | | one two three four five six seven eight nine"], "zh"))
+        for text in ("2 to 6 signs", "more than 8 words", "龘 has no stroke data"):
+            self.assertIn(text, found)
+        self.assertTrue(list(strokes.faults(["a | a", "b | b"], "vi")))
+        self.assertTrue(list(strokes.faults([*self.SINDARIN[:2], "word: mellon"], "sjn")))
+
+    def test_the_number_of_strokes(self):
+        for target, counts in {"zh": {"口": 3, "好": 6, "我": 7, "国": 8}, "ja": {"す": 2, "ほ": 4, "日": 4, "水": 4}, "sjn": {"tinco": 2, "malta": 4, "númen": 3}}.items():
+            for name, n in counts.items():
+                self.assertEqual(len(strokes.sign(name, target)["strokes"]), n, name)
+
+    def test_the_data_are_complete(self):
+        for kind in ("zh", "ja"):
+            for name, made in strokes.data(kind).items():
+                self.assertTrue(made and all(s["shape"].startswith("M") and len(s["line"]) > 1 and len(s["number"]) == 2 for s in made), name)
+        for name in strokes.data("tengwar")["letters"]:
+            strokes.sign(name + "+a", "sjn")
+
+    def test_tengwar_letters_do_not_touch(self):
+        one, two = strokes.word("", "malta, lambe with e", "sjn")
+        a, b = strokes.edges(one), strokes.edges(two)
+        move = one["width"] - two["left"] + one["left"]
+        self.assertGreater(min(b[k][0] + move - a[k][1] for k in a if k in b), 30)
+
+    def test_svg(self):
+        d = strokes.sign("好", "zh")
+        self.assertEqual(strokes.svg_model(d, "好").count("<text"), 6)
+        self.assertIn("#c42169", strokes.svg_step(d, 2, "#c42169", "好 2"))
 
 
 class Tracks(unittest.TestCase):
