@@ -171,6 +171,13 @@ class Pages(unittest.TestCase):
         chain = [f"part({a}) + part(60, chain: \"talk\") + part(60, chain: \"talk\") + part({b}, alone: true) + w(block(height: 40mm))" for a in range(20, 220, 60) for b in (60, 120)]
         self.assertLessEqual(max(self.pages(*chain)), 3)
 
+    def test_the_last_step_leaves_the_second_column_empty(self):
+        """The last units of a book end with a long check of oneself."""
+        last = lambda *more: "part(60) + part(60) + step(unit: 0, n: 2, name: [Task], title: [Check]) + " + " + ".join(more)
+        units = [last("part(150)"), last("part(ROOM)"), last("part(20)", "part(180)"), last("part(150)", "part(20, glue: true)"), last("part(100, chain: \"parts\")", "part(140, chain: \"parts\", tail: true)")]
+        units = [x.replace("unit: 0", f"unit: {i + 100}") for i, x in enumerate(units)]
+        self.assertEqual(self.pages(*units), [1, 2, 2, 1, 1])
+
     def test_the_cause_of_a_fault_comes_first(self):
         text = "error: label `<u10-1>` does not exist in the document\n  a\n\nerror: array index out of bounds\n  b\n\n"
         self.assertTrue(cause_first(text).startswith("error: array"))
