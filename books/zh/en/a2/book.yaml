@@ -1,0 +1,24 @@
+name: zh-from-en-a2
+target: zh
+learner: en
+level: A2
+own_name: 中文
+title: Chinese for English speakers
+subtitle: The note on the door
+state: draft
+cover: cover
+narrator: xiaolan
+about: "Pinyin stands above a word only in the first two units that use it. The units of book 1 and book 2 count together. After that you read the signs alone, also in the exercises and in the key. Signs, menus, tickets, chats and notes never have pinyin, because real ones have none. If you forgot how a word sounds, the word list at the end has each new word of this book with pinyin. The house, the shops and the people are our invention."
+people:
+  xiaomei: {name: 小梅 Xiǎoméi, age: 28, voice: f2, about: "She cooked for her sister, and now she has her own shop in Guangzhou. She has forty bowls, and she asks nobody for help."}
+  xiaolan: {name: 小兰 Xiǎolán, age: 35, voice: f1, about: "She runs the noodle shop of the family in Nanning. She calls her little sister three times a day."}
+  tom: {name: 汤姆 Tāngmǔ, age: 31, voice: m1, about: "He teaches English in Nanning. When he does not understand, he asks. Now he asks about everything."}
+  wang: {name: 王叔叔 Wáng shūshu, age: 69, voice: m2, about: "He and the father of the sisters are old friends again. He still knows everything better."}
+  chen: {name: 陈阿姨 Chén āyí, age: 61, voice: f3, about: "She eats at the shop in Nanning every day. If you want to know something about anybody, ask her."}
+  aming: {name: 阿明 Āmíng, age: 29, voice: m1, about: "He brings food to people by bicycle. He is very fast, and he is always late."}
+  susan: {name: 苏珊 Sūshān, voice: f1, about: "She is the mother of Tom. She started Chinese after her son, and that is a problem for him."}
+  landlord: {name: 房东 fángdōng, voice: m2}
+  seller: {name: 鞋店老板 xiédiàn lǎobǎn, voice: f3}
+  student: {name: 学生 xuésheng, voice: m1}
+  passer: {name: 路人 lùrén, voice: f3}
+  guest: {name: 客人 kèrén, voice: m2}
