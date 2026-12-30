@@ -61,7 +61,7 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Words: 要 (yào), 喝 (hē), 粉 (fěn), 牛肉 (niúròu), 茶 (chá), 豆浆 (dòujiāng), 冰 (bīng), 热 (rè), 碗 (wǎn), 杯 (bēi), 两 (liǎng), 多少钱 (duōshao qián), 块 (kuài), 和 (hé). The numbers 0 to 99 stand in a list.
 - Sound: b and p, 饱 and 跑, and yì bēi, yì wǎn. Real: the menu.
 - Signs: 一 二 三 十 茶 要 杯 牛
-- Surprise: an old man sits down on the red chair. Tom says 这里有人. The man says 有人，对, eats, says 不对 and goes.
+- Surprise: an old man sits down on the red chair. Tom says 这里有人. The man says 对，有人, eats, says 不对 and goes.
 
 ### 4. 我有一个姐姐 Say who is in your family
 - Story: Xiaomei looks at the photos on the phone of Tom, and he must explain who is who. Then he asks about the old photo on the wall. It shows the father with a young man. Xiaolan says 没有人 and wipes the glass.
@@ -99,7 +99,7 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Story: Tom wants to be the first guest for once. He stands before a closed door at six and reads the sign again and again. Wang stands there too. They drink tea on the step.
 - Pattern: 现在……点. 今天星期……. The time stands before the verb.
 - Words: 现在 (xiànzài), 点 (diǎn), 分 (fēn), 今天 (jīntiān), 明天 (míngtiān), 昨天 (zuótiān), 星期 (xīngqī), 早上 (zǎoshang), 下午 (xiàwǔ), 晚上 (wǎnshang), 开门 (kāi mén), 上课 (shàng kè), 下课 (xià kè), 月 (yuè), 号 (hào)
-- Sound: 不 and 一 change before a falling tone: bú duì, yí kuài. Real: the opening hours (sign). Puzzle.
+- Sound: 不 and 一 change before a falling tone: bú duì, yí kuài. Unit 2 said it of 不 and unit 3 of 一; here the ear and the mouth train it. Real: the opening hours (sign). Puzzle.
 - Signs: 今 天 明 早 上 下 月 日
 - Surprise: the sign says 星期一不开门, and today is Monday. Wang knew it. 我每个星期一都来。 (每 and 都 with a gloss)
 
@@ -141,7 +141,7 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Words: 喜欢 (xǐhuan), 想 (xiǎng), 觉得 (juéde), 唱歌 (chàng gē), 跳舞 (tiàowǔ), 音乐 (yīnyuè), 听 (tīng), 歌 (gē), 运动 (yùndòng), 有意思 (yǒu yìsi), 为什么 (wèishénme), 因为 (yīnwèi), 狗 (gǒu), 猫 (māo), 生日 (shēngrì)
 - Sound: n and ng at the end: 三 and 桑, 音 and 英. Real: the song list or a chat of the group.
 - Signs: 喜 欢 想 听 歌 音 因 为
-- Surprise: 我想去广州。 Nobody speaks. Xiaolan says: 下一个歌！
+- Surprise: 我想去广州。 Nobody speaks. Xiaolan says: 下一首！
 
 ### 14. 你会做吗？ Say what you can do
 - Story: Xiaomei is away for a day and says that she is ill. Tom says 我会做粉. He cannot. The guests eat politely.
