@@ -101,7 +101,7 @@ Time: one day in the story is not one unit. The day stands at the start of each 
 Day 1, morning. Tacita pours water from a window on Fēlīx. She gives him an apple, and he hears "a bad thing". Hilara comes and does not laugh.
 
 - **Pattern:** *Mihi nōmen est...*, *Quid tibi nōmen est?*, *salvē, salvēte*.
-- **Words:** salvē, salvēte, valē, grātiās tibi agō, cavē, tacē, nōmen, quid, mihi, tibi, est, nōn, ecce, aqua, mālum, corvus.
+- **Words:** salvē, salvēte, valē, grātiās tibi agō, cavē, tacē, nōmen, quid, mihi, tibi, ecce, aqua, mālum, corvus. Only with a gloss: est, nōn.
 - **Sound:** long a: *malum, mālum*.
 - **Real:** sign of the tavern (ours).
 - **Surprise:** the voice in the empty tavern is a raven. The apple is gone.
@@ -111,7 +111,7 @@ Day 1, morning. Tacita pours water from a window on Fēlīx. She gives him an ap
 Day 1, evening. Hilara asks Fēlīx who he is. Guests come from Syria, Africa and Gaul. In the kitchen he asks Tacita the same question. She does not know the answer, and shows him her pot of coins.
 
 - **Pattern:** *sum, es, est*; *ex Hispāniā*; *Hispānus, Hispāna*.
-- **Words:** sum, es, ego, tū, quis, unde, ex, ita, nesciō, quoque, vir, fēmina, nauta, serva, līber, gallus.
+- **Words:** sum, es, ego, tū, quis, unde, ex, ita, nesciō, quoque, vir, fēmina, nauta, līber. Only with a gloss: serva, gallus.
 - **Sound:** long i: *liber, līber*.
 - **Real:** the floor signs of the shippers' offices behind the theatre, CIL XIV 4549 (later than our story).
 - **Surprise:** at night a voice says *Gallus sum!*, "I am a Gaul" or "I am a cock". It is the raven.
@@ -121,7 +121,7 @@ Day 1, evening. Hilara asks Fēlīx who he is. Guests come from Syria, Africa an
 Day 2, noon. Fēlīx orders bread and cheese. The raven takes his last coin, so he must work in the tavern.
 
 - **Pattern:** *Dā mihi aquam*; *Vīsne vīnum an aquam?*; *cum, sine*; *Quantī cōnstat?*
-- **Words:** dā, vīsne, an, cum, sine, quantī cōnstat, vīnum, pānis, cāseus, olīva, mel, calidus, bonus, as, pecūnia, labōrā.
+- **Words:** dā, vīsne, an, cum, sine, quantī cōnstat, vīnum, pānis, cāseus, mel, calidus, bonus, pecūnia, labōrā. Only with a gloss: olīva, as.
 - **Sound:** *-m* at the end: *vīnum, vīnō*.
 - **Real:** price list of the tavern (ours); on the culture page Hedone's list, CIL IV 1679.
 - **Surprise:** on the wall stands VERVS XXIIII. Fēlīx says *Nesciō*, and the raven repeats it all evening.
