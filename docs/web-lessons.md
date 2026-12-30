@@ -36,7 +36,7 @@ Lines of a talk or a story, new words and parts of a pattern are always in the t
 | `people` | for each person of the book the `name`, and `about` and `age` when the book has them |
 | `blocks` | the blocks of the unit in their order |
 | `tracks` | for each track the lines with `speaker`, `text` and `reading`, and `sound` |
-| `pictures` | for each name in the unit the file and the record, or `null` when nobody has made the picture yet. `face-minh` and `body-minh` are the drawings of a person who speaks |
+| `pictures` | for each name in the unit the file and the record, or `null` when nobody has made the picture yet. `face-minh` and `body-minh` are the drawings of a person who speaks. `face-minh-happy` and `face-minh-surprised` are there only when the drawings exist |
 
 `sound` is `null` when there is no sound, or when the sound is of an older text. Else it has the `file`, the `times` of each line in seconds, and the `credit` of the voices. `slow` and `slow_times` are the same for the slow version.
 

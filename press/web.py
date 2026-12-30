@@ -17,6 +17,8 @@ from .tracks import tracks
 FORM = 1
 # The words of the key that lead to one more answer that is right, for each language of a learner.
 MORE = {"en": r"also right:?|also:|or", "vi": r"cũng đúng:?|hoặc", "zh": r"也对[:：]?|也可以[:：]?|或者?"}
+# A person can have a face for these feelings too. A book needs none of them, so `pictures` names only the ones that exist.
+MOODS = ("happy", "surprised")
 TARGET = r"\*(?!\*)(.+?)\*"
 
 
@@ -210,6 +212,11 @@ def record(book, name):
     return {"file": f"{folder}/{r['file']}", "alt": (r.get("alt") or {}).get(book.learner, "")} | {k: r[k] for k in keep if r.get(k)}
 
 
+def said(text):
+    """The text without its quotation marks: nobody says them, so the file with the times leaves them out."""
+    return re.sub(r'["“”„«»「」『』]', "", text).strip()
+
+
 def sound(book, track):
     """The sound of a track and the time of each line. l3audio writes the times into a file next to the sound."""
     path = book.audio / f"{track['id']}.m4a"
@@ -217,7 +224,7 @@ def sound(book, track):
     if not path.exists() or not times.exists():
         return None
     data = json.loads(times.read_text(encoding="utf-8"))
-    if [x["text"] for x in data["cues"]] != [x["text"] for x in track["lines"]]:
+    if [said(x["text"]) for x in data["cues"]] != [said(x["text"]) for x in track["lines"]]:
         return None     # the sound is of an older text
     slow = path.with_suffix(".slow.m4a")
     slow_times = path.with_suffix(".slow.json")
@@ -243,7 +250,8 @@ def unit(book, lesson):
     out["tracks"] = {t["id"]: {"lines": [{k: x[k] for k in ("speaker", "text", "reading") if k in x} for x in t["lines"]], "sound": sound(book, t)} for t in found}
     here = {x["who"] for b in out["blocks"] if b["kind"] == "talk" for x in b["rows"]}
     wanted = [*names(out), *(f"{kind}-{who}" for who in book.people if who in here for kind in ("face", "body"))]
-    out["pictures"] = {n: record(book, n) for n in dict.fromkeys(wanted)}
+    moods = [f"face-{who}-{mood}" for who in book.people if who in here for mood in MOODS]
+    out["pictures"] = {n: record(book, n) for n in dict.fromkeys(wanted)} | {n: r for n in moods if (r := record(book, n))}
     return out
 
 
