@@ -8,7 +8,7 @@ It is June again. Linh, 32, and Sam, 24, are the owners of Lynn & Sam's Diner, a
 
 **What is new.** In A1 the friends lived only in the present. Now they get a past, and the past asks questions. Why did Linh's café close? Nobody has asked since unit 5 of A1.
 
-**The problem.** The number 9 loses money. Linh is the accountant, so she sees it first, and Karen asks her to say nothing. Wei is her friend. The town gets one chance: two hundred passengers in one week of May.
+**The problem.** The buses belong to the city next door, so in this book "the city" is never Cedar Bend, which is a town. The number 9 loses money. Linh is the accountant, so she sees it first, and Karen asks her to say nothing. Wei is her friend. The town gets one chance: two hundred passengers in one week of May.
 
 **What they want, and what stops them.** Linh wants to be honest with everybody and wants nobody to be sad. Sam wants to cook something that is his, but he uses his grandmother's recipes. Wei wants to keep his bus and is too proud to ask. Ruth wants to come home, and says only that the coffee in Maine is bad. Frank wants to learn to cook, and hides it behind the dishes.
 
