@@ -1,22 +1,6 @@
 # The pictures that the lessons of this language ask for. `show` says what one sees, and `search` has words to search with.
-cover: {show: a small street in the old town of Nanning in the evening with lights and food stalls, search: [Nanning Zhongshan Road night market, 南宁 中山路 夜市, Nanning street food]}
-opener-1: {show: a small noodle shop in the south of China in the morning with an open front and low tables, search: [Guangxi noodle shop, 广西 米粉店, China noodle shop morning]}
-opener-2: {show: two or three friends who talk and laugh at a table of a simple Chinese restaurant, search: [friends eating noodles China, Chinese small restaurant friends, 朋友 吃粉]}
-opener-3: {show: a cook at a hot pan with high flames in a small Chinese kitchen, search: [Chinese cook wok flames, 炒锅 火 厨师, street food wok China]}
-story-1: {show: an empty old red wooden chair at a window, search: [old red chair window, red wooden chair, empty red chair]}
-story-2: {show: a bowl of rice noodles with very much red chili oil, search: [spicy rice noodles bowl, 辣 米粉, chili oil noodle soup]}
-story-3: {show: an old man alone at a table with a bowl of noodles, face not in the front, search: [old man eating noodles China, elderly man noodle shop, 老人 吃面]}
-culture-1: {show: people greet each other or talk at the door of a small shop in China, search: [Chinese shop owner customer, small shop China people talking, Nanning street people]}
-culture-2: {show: a sign of the Nanning metro with the name in Chinese signs and in Zhuang, search: [Nanning Metro station sign, 南宁地铁 站, Nanning Rail Transit Zhuang]}
-culture-3: {show: a bowl of old friend noodles from Nanning with sour bamboo and black beans, search: [老友粉, laoyou noodles Nanning, 南宁 老友粉]}
-noodle-bowl: {show: a bowl of rice noodle soup from above with chopsticks, search: [rice noodle soup bowl, 米粉, Guangxi rice noodles]}
-ten-yuan: {show: a hand that holds money or a purse at a market in China, search: [paying cash market China, Chinese market money hand, renminbi market]}
-order: {show: a guest at the counter of a small Chinese food shop, search: [ordering food China counter, Chinese snack shop customer, 点餐 小吃店]}
-tables: {show: full low tables of a noodle shop with guests and bowls, search: [Chinese noodle shop customers, 米粉店 客人, busy noodle restaurant China]}
 chili: {show: fresh red chili, search: [red chili peppers, 辣椒]}
 water: {show: one glass of water on a table, search: [glass of water]}
-teacher: {show: a teacher in front of a board in a classroom, search: [teacher classroom whiteboard, teacher China classroom, 老师 教室]}
-friends: {show: two friends who laugh together, search: [two friends laughing, 朋友]}
 tea: {show: one glass or cup of hot Chinese tea, search: [Chinese tea cup, 茶]}
 soy-milk: {show: one glass of white soy milk, search: [soy milk glass, 豆浆]}
 bowl: {show: one empty Chinese bowl, search: [Chinese porcelain bowl, empty rice bowl, 碗]}
