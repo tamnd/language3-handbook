@@ -31,3 +31,4 @@ word-amon: {show: hills, search: [icon]}
 word-anor: {show: the sun, search: [icon]}
 word-thon: {show: a pine tree, search: [icon]}
 word-ind: {show: a heart, search: [icon]}
+word-cram: {show: a round flat cake, search: [icon]}
