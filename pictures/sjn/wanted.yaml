@@ -12,3 +12,5 @@ word-naur: {show: a small fire, search: [icon]}
 word-calar: {show: a lamp, search: [icon]}
 word-parf: {show: a closed book, search: [icon]}
 word-tegil: {show: a pen, search: [icon]}
+word-bar: {show: a house, search: [icon]}
+word-gwinig: {show: the face of a baby, search: [icon]}
