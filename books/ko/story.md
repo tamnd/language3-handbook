@@ -60,7 +60,7 @@ The answer: Imo is ㅁㅅ (*말순*), she takes the labels, and room 4 is her sc
 ## The language
 
 - The standard language of Seoul of today, with the spelling and the spaces of the rules. *예요* after a vowel, *이에요* after a consonant, and *아니에요*.
-- The romanisation is the official one of South Korea. It stands in the word lists and sign tables of units 1 to 3 and nowhere after that. It writes the sound and not the letters: *감사합니다* is *gamsahamnida*.
+- The romanisation is the official one of South Korea. It stands in the word lists and sign tables of units 1 to 3 and nowhere after that. In unit 1 it also stands above both talks and the examples, in units 2 and 3 only above the new words of the first talk. A word that the reader can spell with his letters has no help in a story. It writes the sound and not the letters: *감사합니다* is *gamsahamnida*.
 - A line in Vietnamese uses *chị Nana, anh Noah, em Mai, dì*. In Chinese *이모* is *阿姨*, in English it stays *Imo*.
 - Gloss a word from a later unit. Glossed words are not learned. The lists below are the learned words.
 - Look up each Hán Việt pair and each pair with Chinese in a dictionary, with the sense. If the sense is different, it is a trap and not a gift.
@@ -88,7 +88,7 @@ A unit shows all its words in Hangul, also when a letter comes later. The table 
 - Happens: Mai arrives at night and is hungry. A bottle in the fridge has the label *나나 우유*. She reads *바나나 우유* and drinks it.
 - Pattern: name + *예요* or *이에요*.
 - Words: *안녕하세요, 반가워요, 네, 아니요, 감사합니다, 죄송합니다, 예요/이에요, 씨, 제, 이모, 우유, 바나나, 오이*.
-- Sound: no tones, and the voice goes up in a question. Real: chat. Culture: the man who made the letters.
+- Sound: no tones, and the voice goes up in a question. Real: the labels. Culture: the man who made the letters.
 - Surprise: Mai puts *마이* on her own milk. In the morning the bottle is empty, the label is gone, and Imo has a white moustache.
 
 ### 2. 사람? 사랑? (written)
@@ -107,7 +107,7 @@ A unit shows all its words in Hangul, also when a letter comes later. The table 
 - Pattern: *... 있어요, ... 없어요.* Second small thing: place + *에*.
 - Words: *있어요, 없어요, 에, 어디, 여기, 물, 술, 밥, 김치, 냉장고, 방, 화장실, 안경, 문*.
 - Sound: *ㅈ ㅊ*, *ㅂ ㅍ* and *ㅅ ㅆ*, and *없어요*. Real: a note on the fridge. Culture: the house without a 4.
-- Surprise: *안경이 없어요*, says Imo, with the glasses on her head, and gives Mai a letter to read. At night there is a sound behind the door without a number: *사각사각*.
+- Surprise: *안경이 없어요*, says Imo, with the glasses on her head, and gives Mai a letter to read. The letter says *201호*, the room where Mai has her class from unit 4. At night there is a sound behind the door without a number: *사각사각*.
 
 ### 4. 이거 누구 거예요?
 
