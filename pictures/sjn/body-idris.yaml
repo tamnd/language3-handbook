@@ -1,0 +1,33 @@
+id: sjn/body-idris
+file: body-idris.svg
+title: 'Notionists: Idris'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1418
+height: 1474
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Idris: a man with black hair, a full beard and a jacket.'
+  vi: 'Hình vẽ nét Idris: người đàn ông tóc đen, râu quai nón, mặc áo khoác.'
+  zh: Idris（线条画）：黑头发的男人，留着大胡子，穿外套。
+people: 'no'
+language: sjn
+role: body
+mood: normal
+options:
+  hair: '13'
+  body: '17'
+  nose: '20'
+  brows: 08
+  eyes: '05'
+  lips: '21'
+  beard: '02'
+sha256: afc701c3b15b4dbf665294afd71db1e1c7af61da4736e32d1bf7912fa3e07329
+retrieved: '2026-12-30'

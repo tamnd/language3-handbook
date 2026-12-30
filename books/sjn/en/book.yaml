@@ -1,0 +1,17 @@
+name: sjn-from-en
+target: sjn
+learner: en
+level: F1
+number: 1
+own_name: Sindarin
+title: Sindarin for English speakers
+subtitle: Book 1. The tea house with the locked door
+state: draft
+cover: cover
+cover_size: 72
+about: "Sindarin is a language that J. R. R. Tolkien made for his stories. This is a book for learners by learners. It has no connection to the Tolkien Estate, and it is not an official book. No one speaks Sindarin as a first language, so no one can say what sounds natural. The book uses the words and forms that Tolkien left in his published writings, and it puts a star before the meaning of each word that later people made or brought from an older stage of his languages. It gives only single words, names and very short phrases of Tolkien, with the place where you find them. The people, the town and the story are new."
+people:
+  nora: {name: Nora, age: 29, voice: f1, about: "She is new in the town, and nobody waits for her in the evening. She wants a table where somebody does. When she does not understand, she smiles and says yes. She came in only because it rained, and she has never read the books. She tells nobody."}
+  idris: {name: Idris, age: 36, voice: m1, about: "He drives the night bus. He learned Sindarin alone for eleven years, from journals and lists, and he wants one real conversation in his life. He corrects everybody. Before this winter he never said a word of it aloud, and he is afraid that he says it all wrong."}
+  mair: {name: Mair, age: 63, voice: f2, about: "The tea house is hers, and Welsh is her first language. She wants the house to live one more winter. When a question is too close, she answers with cake. In the drawer under the till is a letter that she has shown to nobody."}
+  owen: {name: Owen, age: 11, voice: m2, about: "He is the grandson of Mair and comes after school. He wants to be the best at the table, and he makes new words so fast that nobody can check them. One of his words is already in the notebook of Idris, and Owen has not said that it is false."}

@@ -1,0 +1,33 @@
+id: sjn/face-mair
+file: face-mair.svg
+title: 'Notionists: Mair'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mair: an old woman with white hair in a bun, round glasses and a blouse with a pattern.'
+  vi: 'Hình vẽ nét Mair: bà cụ tóc bạc búi sau đầu, đeo kính tròn, mặc áo có hoa văn.'
+  zh: Mair（线条画）：白发盘在脑后的老太太，戴圆眼镜，穿有花纹的衬衫。
+people: 'no'
+language: sjn
+role: face
+mood: normal
+options:
+  hair: '30'
+  body: '22'
+  nose: '02'
+  brows: '12'
+  eyes: '04'
+  lips: '03'
+  glasses: '11'
+sha256: 94777a86a10ad5c84916e1c4a5839a96c211aa28a3d3ad62b61f61d45c7f0f13
+retrieved: '2026-12-30'

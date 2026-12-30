@@ -5,6 +5,7 @@ import unittest
 
 from press import lesson, puzzle, strokes, tracks
 from press.book import Book
+from press.typ import Writer
 
 ROOT = pathlib.Path(__file__).parent.parent
 
@@ -39,6 +40,15 @@ class Lesson(unittest.TestCase):
         book = Book(ROOT / "books/vi/en")
         table = lesson.blocks(["| a | b |", "| --- | --- |", "| c | d |"])[0]
         self.assertEqual((table.kind, tracks.lines_of(table, book)), ("table", []))
+
+
+class Pages(unittest.TestCase):
+    def test_no_code_goes_into_the_text(self):
+        """A block that is a part of the pages must not stand inside a text, because then the reader sees its code."""
+        for folder in sorted(x.parent for x in (ROOT / "books").glob("*/*/book.yaml")):
+            text = Writer(Book(folder, ROOT / "pictures")).write()
+            for name in ("wordrows", "talk", "story", "step", "exercise"):
+                self.assertNotIn(f"[{name}(", text, folder)
 
 
 class Puzzle(unittest.TestCase):
