@@ -288,13 +288,13 @@ Day 23 and 24. Fēlīx slept on a boat in the harbour and is ill. The doctor of 
 
 ### 19. *Vērus Fēlīcī s. d.* Read a wall and a letter
 
-Day 26. First he reads walls, slowly and aloud, and is happy about each letter. Then he sits down on the steps and opens the letter.
+Day 26. First he reads the walls of the tavern, slowly and aloud: *Vērus*, 24, and *Fēlīx fīcūs amat*, which Tacita wrote. Then he sits down on the steps of the temple and wants to read the letter alone. Tacita goes home, and she is quiet.
 
-- **Pattern:** *Vērus Fēlīcī s. d.*, *Valē*; the short forms on walls.
-- **Words:** salūtem dīcit, suus, cārus, pariēs, scrīpsit, mittō, domum, maneō, oleum, exspectō, tandem, fortasse, habitō.
-- **Sound:** none new. Read the letter aloud with all long vowels, though none is written.
-- **Real:** the letter (ours, text above) in three parts, each with one question, and two real wall texts with CIL numbers. Also Juvenal 7.202: *felix ille tamen corvo quoque rarior albo*, "but that lucky man is rarer than a white raven".
-- **Surprise:** *Nōlī venīre.* The brothers have passed each other on the sea. He has read it alone, and it is bad news, and he laughs, because he has read it. Then he reads on: *redeō*, "I am coming back".
+- **Pattern:** *Domum eō*; *noster, vester*; *Vērus Fēlīcī s. d.*, *Valē*; the short forms on walls.
+- **Words:** pariēs, scrīpsit, salūtem dīcit, suus, cārus, sī, domum, manē, exspectā, habitō, noster, oleum, tandem.
+- **Sound:** *hic, hīc* and *legit, lēgit*. Read the letter aloud with all long vowels, though none is written.
+- **Real:** the letter (ours, text above) in three parts, and two walls in Pompeii, CIL IV 6702 and 1904.
+- **Surprise:** *Nōlī venīre.* The brothers have passed each other on the sea. It is bad news, and he laughs, because he has read it. Then he reads on: *redeō*, "I am coming back". He runs home, and home is the tavern.
 
 ### 20. *Corvus albus* Tell a friend about your week (review)
 
