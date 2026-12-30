@@ -1,0 +1,1 @@
+- Changed: Units 14 and 17 of the second Latin course book are shorter.
