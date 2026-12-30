@@ -76,7 +76,7 @@ New words are the words of the `words` blocks. Verbs stand in the form with *-as
 
 ### 4. Kies valizo?
 
-- Happens: Kate opens her red suitcase at home, and eleven spoons are in it. It is not hers. At the door stands Mei with the same suitcase. She took the wrong one in the café.
+- Happens: it is the same day as unit 3. Kate runs home, Petro is out, and in the red suitcase are eleven spoons. It is not hers. Mei is the second guest of Petro. She came at noon, one day late, put her suitcase next to the one of Kate, and went to the café with the wrong one. The card is in it. In the evening she stands at the door, and Kate gets her things back. Kate says the name *Rozo*, and Petro turns around and starts to cook.
 - New: *-j* for more than one, and *-jn*. *Tiu* for a thing that you choose, *tio* for "that" alone.
 - Words: valizo, kulero, libro, ŝuo, ĉambro, tablo, tiu, tio, kies, unu, du, tri, kvar, kvin
 - Sound: the last *-j* (floro, floroj). Real: note, the list of things in a suitcase. Culture: the green star, and who wears it today.

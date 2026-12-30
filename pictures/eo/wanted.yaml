@@ -11,6 +11,13 @@ word-urbo: {show: the roofs and streets of a European city from above, search: [
 word-dentisto: {show: a dentist at work with a patient, search: [dentist patient, dentist at work]}
 word-postisto: {show: a postman or postwoman with letters or a bicycle, search: [postman letters, Polish postman listonosz, mail carrier bicycle]}
 word-muzikisto: {show: a musician who plays a violin or an accordion in the street, search: [street musician accordion, busker violin]}
+opener-3: {show: a small café with a counter and cakes at noon, search: [small café counter cakes, cozy cafe interior cake display]}
+story-3: {show: an old black and white photo of a chess club or of chess players around a board in the 1970s, search: [chess club 1970s photograph, chess players 1979 black and white, turniej szachowy]}
+culture-3: {show: an owl or a teapot with candles in a dark room, search: [tea candles dark room, teapot candlelight, owl portrait]}
+word-kafo: {show: a cup of coffee with milk, search: [cup of coffee with milk, café au lait cup]}
+word-teo: {show: a glass or a cup of tea, search: [cup of tea, glass of tea]}
+word-kuko: {show: a piece of cake on a plate, search: [slice of cake plate, Polish cake sernik]}
+word-supo: {show: the pink cold beetroot soup of Poland in a bowl, search: [chłodnik, chłodnik litewski, cold beetroot soup pink]}
 face-petro: {show: a drawn man of 66 with a grey moustache and a friendly and strict look, search: [drawing]}
 face-kate: {show: a drawn woman of 29 with short hair and a quick smile, search: [drawing]}
 face-ana: {show: a drawn woman of 31 from Brazil with curly dark hair and an apron, search: [drawing]}
