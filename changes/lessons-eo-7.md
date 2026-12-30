@@ -1,0 +1,1 @@
+- Changed: Units 1 to 6 of the second Esperanto book for English speakers are shorter, and the test in unit 6 also asks older words. Dev has a voice of his own.
