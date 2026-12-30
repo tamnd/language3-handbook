@@ -1,0 +1,23 @@
+id: sjn/word-teng-alph
+file: word-teng-alph.svg
+title: 'Tengwar: alph'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 157
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word alph in tengwar.'
+  vi: 'Từ alph viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 alph。
+people: 'no'
+language: sjn
+role: icon
+sha256: b017b5ce769020a6847ddf7c78889253f74f51f610c53299f293c429070e1bd9
+retrieved: '2026-12-31'
