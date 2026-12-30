@@ -1,6 +1,6 @@
 # The note on the door: the plan of book 2
 
-Units 1 to 6 are written, and the table says what is in them. Units 7 to 24 are a plan. The rules of [story.md](story.md) stay, and so do the people.
+Units 1 to 12 are written, and the table says what is in them. Units 13 to 24 are a plan. The rules of [story.md](story.md) stay, and so do the people.
 
 ## The story
 
@@ -40,6 +40,16 @@ Units 1 to 6 have 14 new words and 7 signs to write in each, and units 7 to 24 h
 - **Susan:** began in March 2027 and has her examination on 16 October 2027, a Saturday. She has a cat, and notes hang on all her walls.
 - **Tom:** bought a bicycle in September. He practises five minutes a day.
 
+## Facts of units 7 to 12
+
+- **对面老板:** he has the noodle shop across the street, with wheat noodles (面) and three dishes on the menu. He knew Xiaomei from the first moment. Each of them has now looked at the shop of the other in dark glasses. He stands in the photo of unit 9, because he likes free tea.
+- **The second note:** 先等，再放. It means the garlic: the oil must cool for one minute. 阿明 thinks that it means him. The soup is good from now on, and seven people eat and pay on one day.
+- **The bowl for a friend:** 阿明 buys it for the first time in unit 8. His bicycle stays at the door. In the storm of unit 11 he carries one too, and in the morning the clean, empty bowl stands at the door of the shop.
+- **The photo:** twenty students with empty bowls and free tea. Xiaolan sees that it is false, and she does not say it. Auntie Chen knew of the free tea before her.
+- **The video:** a million people watched it, and it made the bicycle famous. Two of the first five views came from the two phones of 阿明's mother, and he says 我妈妈, not her name. One comment asks who is at the window on the fourth floor. 阿明 does not answer it.
+- **The storm:** October 2027. Xiaolan wanted to fly to Guangzhou, and the flight was cancelled. She wants to come later. Xiaomei saw the light on the fourth floor. The lift is still broken.
+- **The purse:** forty yuan, a key and a photo of Xiaolan. It came back with the third note, 别走, which smells of tea like the first one. Only 阿明 knew that Xiaomei wanted to go. He does not say who found the purse. The fridge in her room is broken since the storm.
+
 **Pinyin:** a word has pinyin only in the first two units that use it, with book 1 and book 2 counted together. Signs, menus, tickets, chats and notes have none.
 
 ## The units
@@ -52,12 +62,12 @@ Units 1 to 6 have 14 new words and 7 signs to write in each, and units 7 to 24 h
 | 4. 少 | The first note hangs on the door. Less of what? It is the oil. | verb + 着; 少 and 多 + verb | 字条 贴 挂 墙 笔 纸 闻 盐 油 糖 酸 香 淡 味道 | 字 条 纸 墙 香 油 糖 | a2-zhe, a2-write-note |
 | 5. 他骑得很快 | 阿明 rides very fast, to a bridge far away. The customer is the shoe shop next door. | verb + 得; 往, 离, 从, 对 | 骑 自行车 送 外卖 迟到 清楚 得 路口 红绿灯 转 往 离 桥 附近 | 骑 送 往 离 桥 近 远 | a2-de-state, a2-small-words, a2-hear-way |
 | 6. 苏珊的邮件 | Susan writes. She has an examination, and she believes that Tom sold his bicycle: he wrote 卖 for 买. Review. | 学了六个月; 看了三次 | 邮件 收到 考试 复习 练习 努力 进步 汉字 句子 词典 回答 分钟 小时 以前 | 邮 件 收 考 练 习 时 | a2-how-long, a2-read-letter |
-| 7. 哪个更好？ | Two shops in one street. The other one is full. Xiaomei goes in as a guest, with dark glasses. | 比, 没有, 跟……一样 | 比 一样 高 矮 瘦 年轻 聪明 认真 热闹 城市 南方 北方 差 简单 方便 | 比 样 高 城 市 方 便 | a2-bi, a2-tell-compare |
-| 8. 先等，再放 | The second note is a recipe in four signs. She tries it, and one guest asks for a second bowl. 阿明 buys one more bowl, "for a friend". | 先……再; ……的时候; 以前 | 先 切 洗 煮 加 肉 葱 蒜 刀 筷子 勺子 盘子 时候 半 斤 | 切 肉 刀 加 盘 候 煮 | a2-first-then, a2-read-rules |
-| 9. 满满的店 | The photo for home: twenty guests, and all are students with free tea. | 因为……所以 | 所以 生意 生气 担心 着急 心情 无聊 相信 秘密 骗 照片 假 学生 免费 想家 | 所 意 急 担 相 照 片 | a2-because-so, a2-feelings |
-| 10. 越来越有名 | 阿明 makes a video. A million people see it. They all ask about his bicycle. | 最, 更, 越来越 | 最 更 越来越 视频 拍 网红 有名 评论 同意 流行 新闻 节目 讨厌 其实 可能 | 更 越 视 拍 名 新 同 | a2-zui-geng, a2-hear-video, a2-opinion |
-| 11. 台风要来了 | A storm comes. The city stands still. One light is on, on the fourth floor. | 快要……了, 就要……了 | 台风 刮风 停 通知 快要 夏天 秋天 阴天 晴 航班 取消 安全 关门 注意 海 | 风 停 夏 秋 晴 海 通 | a2-soon, a2-hear-announcement |
-| 12. 丢了 | Her purse is gone, and she wants to go home. In the morning it lies at the door, with a note: 别走. Review. | 找到, 看完, 写错, 听懂 | 丢 找到 看见 完 坏 钱包 护照 警察 捡 发现 记得 错 赶快 到处 放心 | 丢 完 坏 错 记 得 到 | a2-result, a2-problem |
+| 7. 哪个好？ | Two shops in one street. The other one is full. Xiaomei goes in as a guest, with dark glasses, and the boss knows her at once. | 比, 没有, 跟……一样 | 比 一样 差 高 年轻 聪明 认真 热闹 方便 简单 城市 南方 北方 对面 菜单 | 比 样 高 城 市 方 便 | a2-bi, a2-tell-compare |
+| 8. 先等，再放 | The second note is a recipe in four signs. She tries it, and one guest asks for a second bowl. 阿明 buys one more bowl, "for a friend". | 先……再; ……的时候; 以前, 以后 | 先 洗 切 煮 加 肉 葱 蒜 酱油 时候 用 刀 筷子 勺子 盘子 | 切 肉 刀 加 盘 候 煮 | a2-first-then, a2-read-rules |
+| 9. 满满的店 | The photo for home: twenty guests, and all are students with free tea and empty bowls. | 因为……所以; 相信 and 担心 + sentence | 生意 满 免费 发 所以 担心 着急 生气 无聊 想家 心情 相信 骗 假 秘密 | 所 意 急 担 相 照 片 | a2-because-so, a2-feelings |
+| 10. 越来越有名 | 阿明 makes a video. A million people see it. They all ask about his bicycle. | 最, 更, 越来越; 我不同意 | 最 更 越来越 其实 可能 视频 拍 评论 新闻 节目 有名 流行 网红 同意 讨厌 | 更 越 视 拍 名 新 同 | a2-zui-geng, a2-hear-video, a2-opinion |
+| 11. 台风要来了 | A storm comes. The city stands still. One light is on, on the fourth floor. | 快要……了, 要……了 | 台风 刮风 停 阴天 晴 快要 夏天 秋天 海 通知 关门 注意 安全 航班 取消 | 风 停 夏 秋 晴 海 通 | a2-soon, a2-hear-announcement |
+| 12. 丢了 | Her purse is gone, and she wants to go home. In the morning it hangs at the door, with a note: 别走. Review. | 找到, 看完, 写错, 听懂 | 丢 找到 看见 捡 发现 完 坏 错 记得 到处 钱包 护照 警察 赶快 放心 | 丢 完 坏 错 记 得 到 | a2-result, a2-problem |
 | 13. 三个窗口 | Bank, post office, bank again. Each window sends her to the next one. | 教, 问, 告诉, 借 + person + thing | 银行 邮局 寄 包裹 取 借 教 填 表 身份证 排队 窗口 卡 服务 | 银 行 寄 借 教 填 告 | a2-two-things, a2-service |
 | 14. 两个老人坐火车 | The father and Wang travel. One planned the trip, and one is sure that the train is the wrong one. He is right. | 是……的 | 火车 高铁 座位 行李 时刻表 出发 到达 旅行 酒店 风景 司机 检查 地图 拍照 古老 | 座 位 李 旅 店 图 司 | a2-shi-de, a2-read-find |
 | 15. 你吃过吗？ | Everybody tells what he has eaten, seen and never dared. One story is not true. Whose? | verb + 过; 从来没 | 过 尝 从来 敢 游泳 爬山 山 河 船 鱼 熊猫 动物 树 特别 有趣 | 尝 山 河 船 鱼 树 动 | a2-guo, a2-experience |
