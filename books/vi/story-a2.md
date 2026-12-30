@@ -19,6 +19,16 @@ The truth: the shop is the front room of the house where the four children grew 
 
 The story starts three weeks before Tết and ends on the last day of the old year, before the next Tết. Do not write the year.
 
+## What units 1 to 6 have fixed
+
+- Cô Tư is **Trần Thị Kim**. The clerk has said only "Trần Thị K...", and Anna and Minh have heard it. Anh Hai is **Trần Quang Vinh**. Minh is Trần Văn Minh and no relative.
+- The letters have a stamp of Hanoi and no sender. Cô Tư has two so far. She has read the address of the first one three times, and she has opened neither.
+- The contract of the shop names a company. From April the rent goes to the account of Hai: 15.000.000 a month. He has called twice, and cô Tư knows his voice.
+- Lan has heard cô Tư speak like the north and has asked why. She has no answer yet.
+- These words of later units are taught already: *tìm* (10), *nhiều* (14), *cũng* (20), *nhưng* (pattern of 22), *đầu tiên* (23). Give their places to words that are still missing.
+- These words of the first plan had no place in units 1 to 6: lạ, bộ, vàng, lời, giảm, khách quen, chờ, đọc lại, đầy đủ, hợp đồng, máy, sổ. Some of them have a gloss there.
+- These words of level A1 are still not taught: xấu, xanh, nhìn, cười, lấy, để, tay, mắt, ghế, trang, sách, bếp, túi, thấp, đi bộ, đêm, một mình, dạy, thôi.
+
 ## The end
 
 The two brothers and the two sisters stand in front of the door, in the same places as in the photo. Ben takes the picture and counts: *Một, hai, ba!* All shout: *Không có Một!* Lan has a ticket to England: she will stay with Sue for six months and draw. On the last page of her new notebook Anna has written five words: *Em về Hẻm 45 hả?*
@@ -29,12 +39,12 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 15 in a un
 
 | Unit | Happens, and the last line | Pattern | Words | Covers |
 | --- | --- | --- | --- | --- |
-| **1. Ai là Kim?** | A letter for *Kim*. The whole alley guesses. Cô Tư guesses loudest, and hides it. | *đã, sẽ, vừa, sắp* | thư, địa chỉ, nhận, viết, chữ, đã, sẽ, vừa, sắp, tuần, hôm qua, hàng xóm, lạ, đoán, giấu | da-se, hear-topic, small-talk |
-| **2. Cái này chật quá!** | Clothes for Tết. Ben buys an áo dài for a woman and likes it. In the changing room cô Tư reads a second letter. | *hơn, nhất, bằng* | áo dài, giày, đôi, bộ, cỡ, chật, thử, đổi, màu, trắng, đen, vàng, hơn, nhất, bằng, giống | shop, hon-nhat-bang, tell-compare |
-| **3. Người khách đầu tiên** | The first visitor of the new year brings luck or bad luck. It is Ben, with a wet black dog. | *vô, ra, lên, xuống* | Tết, chúc, may mắn, sức khoẻ, bánh tét, lì xì, hoa, dọn, sạch, cũ, vô, ra, lên, xuống, đầu tiên | move-words, small-talk, write-past |
-| **4. Đông mà lỗ** | The shop is full and has no money. Lan counts, Minh explains, each glass was "for a friend". | *phải, nên, có thể* | chủ, lương, trả, lời, lỗ, giá, giảm, đông, vắng, đếm, sai, phải (must), nên (should), có thể, khách quen | phai-nen-co-the, opinion |
-| **5. A lô, ai vậy?** | A voice from the north asks for the rent, and for Kim. Ben takes the note, and writes *Kem*: ice cream. | *nói là, hỏi* | a lô, nghe, giọng, nhắn, chủ nhà, hợp đồng, nói là, nghĩ, lộn, chờ, chút xíu, chậm, rõ, đọc lại, đầy đủ | phone, write-note, say-that, hear-announcement |
-| **6. Ngân hàng** (review) | Minh pays the owner at the bank. Cô Tư reads the name on the slip. For the first time she has no answer. | units 1 to 5 | ngân hàng, tài khoản, chuyển, ký tên, giấy tờ, quầy, phí, họ, bưu điện, xếp hàng, tiền mặt, thẻ, máy, sổ | service, read-find |
+| **1. Ai là Kim?** (written) | A letter from Hanoi for *Kim*, with no number and no sender. The whole alley guesses. Cô Tư hides it under the bread, and asks loudest: *Biết Kim là ai chưa?* | *đã, sẽ, vừa, sắp* | thư, địa chỉ, nhận, viết, chữ, đẹp, hàng xóm, đoán, giấu, hôm qua, tuần, đã, vừa, sắp, sẽ | da-se, hear-topic, small-talk |
+| **2. Cái này chật quá!** (written) | Clothes for Tết at the stand of Bích. Ben likes a red áo dài for women, and his shoes of size 46 are boats. In the changing room cô Tư looks at a second letter. She does not open it. Her last word is *Dạ!* | *hơn, nhất, bằng* | áo dài, giày, đôi, cỡ, chật, thử, đổi, màu, đỏ, trắng, đen, lớn, giống, hơn, bằng, nhất | shop, hon-nhat-bang, tell-compare |
+| **3. Người khách đầu tiên** (written) | At the home of Minh. In the south a person with a lucky name, such as Kim, is a good first guest. Ben comes, and before him the wet dog. Cô Tư: *Kim không may mắn.* | *vô, ra, lên, xuống* | Tết, chúc, may mắn, sức khoẻ, bánh tét, lì xì, hoa, dọn, sạch, cũ, đứng, đầu tiên, vô, ra, lên, xuống | move-words, small-talk, write-past |
+| **4. Đông mà lỗ** (written) | A hundred glasses, sixty paid. Everybody has advice. Then all regulars pay, and nobody says thank you. Lan: who owns the house? Minh has never met him. | *phải, nên, có thể* | chủ, trả, giá, lương, lỗ, đếm, đông, vắng, nhiều, sai, nhưng, cũng, phải, nên, có thể | phai-nen-co-the, opinion |
+| **5. A lô, ai vậy?** (written) | A voice from the north asks for the rent, and for Kim. Ben writes *KEM*: ice cream. The contract names only a company. Cô Tư picks up the phone, hears the voice, and answers like the north: *Vâng, nhầm số rồi ạ!* | *nói là, hỏi* | a lô, nghe, giọng, nhắn, tìm, lộn, nhanh, chậm, rõ, chút xíu, chủ nhà, tiền nhà, nói là, nghĩ là | phone, write-note, say-that, hear-announcement |
+| **6. Ngân hàng** (review) (written) | Minh pays the owner at the bank, and signs six times. The clerk nearly reads the name of cô Tư aloud. On the slip stands Trần Quang Vinh. For the first time she has no answer. | units 1 to 5 | ngân hàng, tài khoản, chuyển, tiền mặt, thẻ, phí, giấy tờ, ký tên, họ, bưu điện, quầy, xếp hàng, mở, dễ, khó | service, read-find |
 | **7. Má của Anna** | Sue arrives. At the hotel Anna translates all, nicer than it was. Sue and cô Tư need no translator. | *phải không, à, nhỉ* | khách sạn, đặt, nhận phòng, thang máy, hộ chiếu, hành lý, máy lạnh, khăn, ồn, yên tĩnh, dịch, đúng, phải không, lầu, chìa | tag, service, hear-way |
 | **8. Một muỗng, hai muỗng** | Cô Tư shows Sue the bread filling of her father. One thing is missing in the recipe: Hai had that page. | *trước khi, sau khi* | công thức, nước mắm, muối, tiêu, tỏi, hành, chanh, cắt, trộn, chiên, luộc, nồi, chảo, muỗng, khi, phút | read-rules, when |
 | **9. Cái cửa trong hình** | Sue looks at the old photo longer than all others: "I know that door." It is the door of the shop. | *từng, bao giờ chưa* | hồi đó, từng, bao giờ, sinh, lớn lên, mất, cưới, anh trai, chị gái, ông, bà, cháu, cửa, gỗ, kể | tung, tell-life, experience |
@@ -60,4 +70,4 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 15 in a un
 - **Texts**: letter 1, 12 and 19, timetable 15, label 13, advertisement 22, recipe 8, story of one page 12, 18 and 24.
 - **Sound**: tones in a whole sentence 1 to 6, *iê, uô, ươ, oa, uy* 7 to 12, a voice from the north beside a voice from the south 5, 17 and 18, the melody of *nha, à, nhỉ* 7 and 14.
 - **Script**: a dictation of known words in each review, and messages without marks in 5, 10 and 15.
-- **Before you write**: read a source for the first visitor at Tết, for the words of Huế, for the trains, and for each pair of south and north. Nothing in this plan about them has a source yet.
+- **Before you write**: read a source for the first visitor at Tết, for the words of Huế, for the trains, and for each pair of south and north. Units 1 to 6 name their sources. The words of Huế, the trains, and the pairs *rẽ, quả, bát, cốc, thìa* of unit 17 have no source yet.
