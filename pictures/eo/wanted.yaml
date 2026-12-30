@@ -66,3 +66,5 @@ word-birdo: {show: "an icon: a bird", search: [icon]}
 word-mapo: {show: "an icon: a folded map", search: [icon]}
 word-koverto: {show: "an icon: an envelope", search: [icon]}
 word-kuracisto: {show: "an icon: a stethoscope", search: [icon]}
+word-radio: {show: "an icon: a radio", search: [icon]}
+word-novajo: {show: "an icon: a newspaper", search: [icon]}
