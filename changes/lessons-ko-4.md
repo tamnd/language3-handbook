@@ -1,0 +1,1 @@
+- Fixed: Units 4 to 8 and 10 of the Korean course for Vietnamese speakers: three links that did not open or were weak, the sound of *팔*, a source for the warm floor, one word for the repairman, and five Korean sentences that nobody would say.
