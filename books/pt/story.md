@@ -108,8 +108,9 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 ## Who says what to whom
 
 - Hải says *você* to Bia, Nazaré and the young ones, *o senhor* to Seu Raimundo and *a senhora* to Dona Socorro.
-- All say *você* to Hải, as one says to a guest. In unit 6 Bia says *tu* to him for the first time, and he sees that he is not a guest any more. In unit 13 Seu Raimundo does the same.
-- Raimundo, Socorro, Nazaré and Bia say *tu* to each other. In units 1 to 5 this comes in one or two lines, with a gloss.
+- All say *você* to Hải, as one says to a guest. In unit 6 Bia says *tu* to him for the first time, and he sees that he is not a guest any more. In unit 13 Seu Raimundo does the same. Both keep it to the end, with *teu, tua* and the verb of *tu*.
+- Raimundo, Socorro, Nazaré and Bia say *tu* to each other, with one exception: Bia says *o senhor* to Seu Raimundo, because he likes it. She says *tu* to Dona Socorro, in whose kitchen she grows up. In units 1 to 5 *tu* comes in one or two lines, with a gloss.
+- Before a name both *de Bia* and *do Zeca* are right, and Belém says the article more often. The narrator writes no article, except in *a casa do Zeca* and *do Seu Raimundo*. Signs and lists have it. Unit 10 says that one hears both.
 - *Seu* and *Dona* stand before the first name. *Seu* is also "your".
 - **Hải** speaks in short sentences and is sure of each one. Voice m2.
 - **Bia** asks and writes. Her sentences are as short as headlines. Voice f1.
@@ -203,7 +204,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 ### 7. Onde fica o mercado?
 
 - Goal: ask the way in a small town and follow a short answer.
-- Happens: Friday, Santarém. The boat stays until noon. Hải wants to find a guitar player whom the baker of the town knows. Everybody sends him to the river, because in Santarém everything is by the river.
+- Happens: Friday, Santarém. The boat stays until noon. Hải wants to find a guitar player whom the baker of the town knows. Everybody sends him to the river, because in Santarém everything is by the river. The way can be drawn. There: straight on, left at the church, right at the pharmacy. Back: left at the pharmacy, right at the church. On the way back he says *à direita* at the church and goes left, three times round one block.
 - Pattern: *Onde fica ...? Fica ...* Second small thing: *perto de, em frente a*.
 - Words: *fica, a rua, o mercado, a praça, a igreja, a farmácia, à direita, à esquerda, em frente, perto, longe, reto, depois, a esquina*.
 - Sound: *r* and *rr*: *caro, carro*. Real: a map in words. Culture: two rivers of two colours meet at Santarém too.
@@ -226,6 +227,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 
 - Goal: say what you like and do not like, and ask.
 - Happens: a hot afternoon after Santarém. All talk of music. Hải says: "I do not like music", and his foot moves with it. Jaqueline has a speaker, and three songs play at one time. The deck finds a rule: *a gente* listens to one song each.
+- Bia says *tu* to Hải here and in unit 10: *tu gostas, teu pé, tu tens*. He and the reader keep *você*.
 - Pattern: *Gosto de ..., gosto do ..., gosto da ...* Second small thing: *a gente gosta*.
 - Words: *gostar de, a gente, dançar, ouvir, ler, jogar dominó, o jogo, muito, pouco, triste, alegre, porque, também não, a voz*.
 - Sound: *eu jogo* open, *o jogo* round. Real: a list of songs, invented. Culture: *carimbó* and *brega* of Pará.
