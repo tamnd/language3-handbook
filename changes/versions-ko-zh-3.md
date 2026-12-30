@@ -1,0 +1,1 @@
+- Changed: units 4 to 10 of the Korean course for Chinese speakers, after a second reading: clearer times and prices, more words from Chinese, and keys that accept a second right answer.
