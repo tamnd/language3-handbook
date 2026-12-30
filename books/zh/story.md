@@ -44,7 +44,7 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 ### 1. 你好！ Say hello and say a name
 - Story: Tom has pointed at bowls for two weeks. Today he speaks, says 好 to a question about chili, and cries for water. He wants to sit on the red chair and may not.
 - Pattern: 你叫什么名字？ 我叫……。 The small words 吗 and 呢 at the end.
-- Words: 你好 (nǐ hǎo), 谢谢 (xièxie), 再见 (zàijiàn), 好 (hǎo), 老板 (lǎobǎn), 我 (wǒ), 你 (nǐ), 叫 (jiào), 什么 (shénme), 名字 (míngzi), 呢 (ne), 吃 (chī), 辣 (là), 水 (shuǐ), 吗 (ma)
+- Words: 你好 (nǐ hǎo), 谢谢 (xièxie), 再见 (zàijiàn), 好 (hǎo), 老板 (lǎobǎn), 我 (wǒ), 你 (nǐ), 叫 (jiào), 什么 (shénme), 名字 (míngzi), 呢 (ne), 吃 (chī), 辣 (là), 吗 (ma). To understand: 水 (shuǐ)
 - Sound: tone 1 and tone 4, 汤 and 烫. Real: the sign above the door, a chat.
 - Signs: 好 你 我 口 叫 吃 水
 - Surprise: the chair is empty, but 这里有人.
@@ -52,7 +52,7 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 ### 2. 你是哪国人？ Say where you are from
 - Story: the sisters have made a bet for ten yuan about the country of Tom. The mother of Tom calls, and he must tell the sisters what she says. He does not tell it all.
 - Pattern: 我是……人。 不 before the verb. 也 before the verb.
-- Words: 是 (shì), 不 (bù), 人 (rén), 哪国 (nǎ guó), 中国 (Zhōngguó), 英国 (Yīngguó), 美国 (Měiguó), 对 (duì), 也 (yě), 他 (tā), 她 (tā), 你们 (nǐmen), 老师 (lǎoshī), 朋友 (péngyou), 妈妈 (māma)
+- Words: 是 (shì), 不 (bù), 人 (rén), 哪国 (nǎ guó), 中国 (Zhōngguó), 英国 (Yīngguó), 美国 (Měiguó), 对 (duì), 也 (yě), 他 (tā), 你们 (nǐmen), 老师 (lǎoshī), 朋友 (péngyou), 妈妈 (māma). To understand: 她 (tā)
 - Sound: tone 2 and tone 3, and why 你好 sounds like ní hǎo. Real: the form for a new teacher (ticket). Puzzle.
 - Signs: 人 不 国 中 英 妈 他 她
 - Surprise: the guest who looks Chinese is American, and the first word that she says in Chinese is 不辣.
