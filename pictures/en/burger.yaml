@@ -1,0 +1,23 @@
+id: en/burger
+file: burger.svg
+title: 'Phosphor: hamburger'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a hamburger.'
+  vi: 'Biểu tượng: một cái hamburger.'
+  zh: 图标：一个汉堡包。
+people: 'no'
+language: en
+role: icon
+sha256: 1b87a39b7afe436183be6f1bf888e96344ba8983c18d51150a75b1b0fd0ac622
+retrieved: '2026-12-30'
