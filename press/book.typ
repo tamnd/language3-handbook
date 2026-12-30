@@ -62,6 +62,7 @@
   set text(font: sans, size: 9.7pt, lang: lang, fill: ink, number-type: "lining")
   set par(leading: 0.58em, spacing: 0.95em, justify: false)
   set list(marker: context text(fill: accent.get(), weight: 700, [•]), indent: 0pt, body-indent: 0.5em, spacing: 0.6em)
+  show regex("[\u{AC00}-\u{D7A3}]+[.,?!]*"): box       // a line does not end inside a Korean word
   paint(color)
   body
 }

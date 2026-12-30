@@ -163,6 +163,8 @@ class Method(unittest.TestCase):
             self.assertTrue(method.finder(word, target).search(text), word)
         self.assertFalse(method.finder("an", "vi").search("Anh ăn bánh."))
         self.assertFalse(method.finder("이", "ko").search("아이"))
+        self.assertTrue(method.finder("-은, -는", "ko").search("이름은 마이예요."))
+        self.assertFalse(method.finder("-은, -는", "ko").search("은행이에요."))
 
     def test_the_command(self):
         out = io.StringIO()
