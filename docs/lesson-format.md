@@ -87,7 +87,7 @@ A unit has six steps, always in this order. Each step trains one skill, takes 10
 
 1. The head, and `first` in unit 1 or `recall` from unit 2. From level A2, unit 1 can have `first` and then `recall`.
 2. `## listen`: one or two sentences of story, the first `talk` with 5 to 8 lines, and one exercise for the ear that asks what happens.
-3. `## words`: 10 to 14 new words in two or three groups, one exercise that asks for the words from the head, and a `puzzle` in each second unit.
+3. `## words`: 10 to 14 new words (up to 16 from level A2) in two or three groups, one exercise that asks for the words from the head, and a `puzzle` in each second unit.
 4. `## build`: one rule, and at most one small second rule. The examples come first (`pattern`, `ladder`, `examples`), then the rule in one line. One `mistake` that this learner makes. One exercise.
 5. `## speak`: the second scene, with something new that goes a little further. Then one or two sounds with `tones`, `pitch` or `say`, and `role` cards to play.
 6. `## read`: one `real` thing from life with two or three questions, and the `story` of 50 to 120 words with a small surprise at the end, and a `try`. One line asks the learner to read or say a known text again, faster.

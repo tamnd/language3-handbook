@@ -230,4 +230,4 @@ Use each one a few times, never two in one scene: *the egg thing* (a word that y
 - Words: visit, stay, show, partner, postcard, summer, ready, learn, language, accent, remember, same, different, proud.
 - Sound: say names slowly, with a small stop before and after them. Real: sign (LYNN & SAM'S DINER, the opening hours, and where Ruth is), note (Ruth's postcard: "The ocean is big. The coffee is bad.").
 - Surprise: the sign says LYNN. Linh laughs and keeps it: "I remember Lynn. She always says *yes*." Then the new nurse comes in. "I'm Kofi." Sam writes COFFEE on the cup, and Kofi says yes. Linh knows that *yes*.
-- End: she takes the pen. "Sorry. How do you spell that?" The same counter and the same question as in unit 1, but now Linh asks it. The `can` list of this unit has all 28 lines of A1.
+- End: she takes the pen. "Sorry. How do you spell that?" The same counter and the same question as in unit 1, but now Linh asks it. The `can` list of this unit sums up A1 in 13 short lines.

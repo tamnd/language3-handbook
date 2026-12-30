@@ -1,6 +1,6 @@
 # The first book of Esperanto: a card for Jack
 
-This is the plan of the whole book. Units 1 to 15 are written. Write each other unit from its part here, and use only words from the units before it, the new words of the unit, and glosses.
+This is the plan of the whole book. All 20 units are written. The plan of the second book is in [story-a2.md](story-a2.md).
 
 ## The story in short
 
@@ -179,7 +179,7 @@ New words are the words of the `words` blocks. Verbs stand in the form with *-as
 - New: *-is*, in the third person, with *hieraŭ*. *Antaŭ ... jaroj* is a fixed piece.
 - Words: hieraŭ, jaro, tiam, subite, fine, kaŝas, sendas, ricevas, portas, soldato, gaja, kolera, ploras, ridas
 - Sound: -as and -is (portas, portis). Real: note, the page of a diary of Rozo, January 1982: *Hodiaŭ venis nenio.* Puzzle. Culture: martial law in Poland and the opened post, and the years when speakers of Esperanto were persecuted.
-- Surprise: Petro: "Mi estis poŝtisto. Mi portis ĉiujn kartojn. Unu mi ne portis."
+- Surprise: Petro looked at box 17 each day in case Jack writes again. Kate must tell him that Jack died five months ago. She says: "Ni portu ĝin!"
 
 ### 17. Kiam ni venos
 
@@ -187,7 +187,7 @@ New words are the words of the `words` blocks. Verbs stand in the form with *-as
 - New: *-os*. *Kiam* also in the future. No pattern with *se ... -os*.
 - Words: se, baldaŭ, kongreso, partoprenas, aliĝas, renkontas, esperas, naĝas, lago, tendo, prelego, tuta, revenas
 - Sound: -as and -os (venas, venos). Real: note, the confirmation of the congress. Culture: the youth congress IJK, its place in 2027 and how one takes part.
-- Surprise: at the train, one seat is free. One minute before it leaves, Petro stands there with a small suitcase and with Fiŝo in a basket. For the first time Mei is not the last.
+- Surprise: at the train, one minute before it leaves, Petro stands there in his old cap, with a small suitcase and with Fiŝo in a basket. "Mi estis poŝtisto." "Do morgaŭ vi estos poŝtisto!"
 
 ### 18. Gufujo
 
@@ -195,20 +195,20 @@ New words are the words of the `words` blocks. Verbs stand in the form with *-as
 - New: *-il-, -ul-, -et-, -eg-*, and *-ej-* again. Order of the parts: the last part says what it is.
 - Words: lernas, tranĉas, malsana, dolori, kapo, pordo, domo, ĝardeno, gufo, boato, laca, forta, stelo, ilo. *Malsanulo* and *malsanulejo* are built from *sana*, for the body and the doctor. Only to understand: akceptas, necesa, vendas
 - Sound: the stress moves when a word grows (kafo, kafejo). Real: sign, the signs of the congress (*akceptejo, manĝejo, dormejo, necesejo, gufujo*). Surprise step: a tournament of words with points. Puzzle. Culture: slang of speakers, such as *krokodili*.
-- Surprise: Mei wins with a word for Petro: *kartkaŝulo*. He laughs for the first time about it. A short review of units 13 to 17 stands at the end.
+- Surprise: Mei wins with a word for Petro: *kartkaŝulo*. He laughs, and says that he will write to his sister tomorrow. Marek is "ill" after a night of wine.
 
 ### 19. Kara Rozo
 
-- Happens: they write a message to Rozo. It has five versions. Ana cuts it to four sentences.
+- Happens: Monday evening Petro reads his first version, and the card comes on page six. At midnight Kate writes four sentences. On Wednesday at three the answer comes.
 - New: *ke*: *Mi scias, ke ...* Only to understand: the question inside a sentence, *Mi volas demandi, ĉu ...*
 - Words: kara, ke, jam, ankoraŭ, mesaĝo, adreso, vizitas, konas, memoras, bezonas, dum, afero, amike, sincere
 - Sound: the melody of a question with *ĉu* and of one with *kiu*. Real: chat, the first answers of Rozo. Culture: letters and cards between speakers, before the internet and now.
-- Surprise: after two days one line comes from Rozo: *Ĉu li ankoraŭ korektas ĉiujn?*
+- Surprise: Rozo asks: *Ĉu li ankoraŭ korektas ĉiujn?* Then: "Diru al li, ke mi jam konas la karton. Mi volas nur ricevi ĝin." They meet on Saturday at three, at the green bench at the lake.
 
 ### 20. Nun vi
 
 - Happens: a review. Rozo sits on a bench at the lake with a small chess board. She talks five minutes with Kate. Then Petro brings the card, his last delivery, 45 years late. Rozo reads *Kxf7+*, plays *Re7*, and says to Kate: "Nun vi." Kate plays *Ĉd5*.
 - New: no new rule. All that the reader can do, in one talk of five minutes. The learner writes a card about himself or herself with six sentences.
-- Words: lasta, preta, feliĉa, ĉevalo, movas, rigardas, mano, vivo, revido, adiaŭ
-- Sound: a whole text with a steady rhythm. Real: note, a new card from Rozo to Kate with *e4*: the next game. Puzzle. Culture: where one goes from here: clubs, Pasporta Servo, meetings, courses on the internet.
-- Surprise: Rozo has known since 1981 that she would lose. She waited only for the post. And Mei gives eleven spoons back to Ana, who counts them: twelve.
+- Words: preta, lasta, feliĉa, rigardas, movas, mano, ĉevalo, naskiĝis, vivo, donas, ne plu, ĝis revido, adiaŭ
+- Sound: a whole text with a steady rhythm. A test in two parts (mouth, ear) and the full self check of level A1. Real: the note of Mei with the spoons, and a new card from Rozo to Kate with *e4*: the next game. Puzzle. Culture: where one goes from here.
+- Surprise: the word *estis* told Rozo that Jack is dead. She has known since 1981 that she would lose, and she waited only for the post. Fiŝo throws the black king into the lake, where Mei swims at last. Mei gives eleven spoons back to Ana, who counts twelve: the last one is from the congress.
