@@ -98,12 +98,13 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Surprise: Wang takes the tomatoes out of the bag. 老友粉不要西红柿。 In the evening Xiaolan looks into the old notebook. The father wrote 三斤西红柿, and a second hand wrote 不要西红柿！！！ below it.
 
 ### 8. 现在几点？ Tell the time and the day
-- Story: Tom wants to be the first guest for once. He stands before a closed door at six and reads the sign again and again. Wang stands there too. They drink tea on the step.
+- Story: Tom wants to be the first guest for once. At six he stands before the closed door, and Wang stands there already: 你是第二个。 They drink tea on the step. It is Monday, 12 April, and it is the birthday of Wang. He says it only when Tom asks for the date.
 - Pattern: 现在……点. 今天星期……. The time stands before the verb.
-- Words: 现在 (xiànzài), 点 (diǎn), 分 (fēn), 今天 (jīntiān), 明天 (míngtiān), 昨天 (zuótiān), 星期 (xīngqī), 早上 (zǎoshang), 下午 (xiàwǔ), 晚上 (wǎnshang), 开门 (kāi mén), 上课 (shàng kè), 下课 (xià kè), 月 (yuè), 号 (hào)
-- Sound: 不 and 一 change before a falling tone: bú duì, yí kuài. Unit 2 said it of 不 and unit 3 of 一; here the ear and the mouth train it. Real: the opening hours (sign). Puzzle.
+- Words: 现在 (xiànzài), 点 (diǎn), 今天 (jīntiān), 明天 (míngtiān), 星期 (xīngqī), 月 (yuè), 号 (hào), 早上 (zǎoshang), 下午 (xiàwǔ), 晚上 (wǎnshang), 开门 (kāi mén), 来 (lái). To understand: 分, 中午, 商店, 生日, 生日快乐, 第一个, 第二个, 星期日 and 星期天, 每个……都.
+- Sound: 不 and 一 change before a falling tone: bú duì, yí kuài. In a date 一 does not change. Real: the opening hours (sign), a chat with Xiaomei. Puzzle.
 - Signs: 今 天 明 早 上 下 月 日
-- Surprise: the sign says 星期一不开门, and today is Monday. Wang knew it. 我每个星期一都来。 (每 and 都 with a gloss)
+- Facts: the birthday of Wang is 12 April, the birthday of Tom is 8 May. The shop is closed on Mondays.
+- Surprise: the sign says 星期一不开门, and today is Monday. Wang knew it. 我每个星期一都来。 In the evening Xiaolan says: 四月十二号，我知道。
 
 ### 9. 我的一天 Talk about your day
 - Story: the pupils of Tom must write about their day, and he asks the sisters for an example. Xiaolan gives a perfect day with no problem in it. Xiaomei gives the true one, but she stops at ten in the evening.
