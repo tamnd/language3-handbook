@@ -52,7 +52,7 @@ New words are the words of the `words` blocks. Verbs stand in the form with *-as
 
 ### 1. Saluton!
 
-- Happens: Kate meets Petro at the station and gets a new name. In the evening she shows him the card, and he goes to bed at eight.
+- Happens: Kate meets Petro at the station and gets a new name. In the evening she shows him the last of the five cards, and he goes to bed at eight.
 - New: *Mi estas*, one form for all persons. *Ĉu* and *kiu* without a change of the order.
 - Words: saluton, dankon, ĝis, jes, ne, mi, vi, ĝi, mia, nomo, kiu, estas, kaj, ĉu, jen, kato
 - Sound: c and ĉ (celo, ĉelo). Real: note, the card of 1981. Culture: how many people speak it.
@@ -62,7 +62,7 @@ New words are the words of the `words` blocks. Verbs stand in the form with *-as
 
 - Happens: the club evening in the café of Ana. Everybody shows Kate a tooth. All guess who R. is.
 - New: *Mi venas el ...*, *Mi loĝas en ...*. One root and its endings *-o*, *-as*; the part *-ist-*. *Mi parolas Esperanton* is one whole phrase.
-- Words: venas, loĝas, laboras, parolas, kie, kio, via, el, en, la, sed, ĉi tie, urbo, dento, dentisto, poŝtisto, muzikisto
+- Words: venas, loĝas, laboras, parolas, kie, kio, via, el, en, la, sed, ĉi tie, urbo, dento, dentisto, poŝtisto. The reader builds *muzikisto*.
 - Sound: s and ŝ (sako, ŝako). Real: note, the page of Petro as a host. Culture: Pasporta Servo. Puzzle.
 - Surprise: "Petro, vi estas poŝtisto!" Petro drinks from a cup that is empty.
 
