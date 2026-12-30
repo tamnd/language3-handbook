@@ -57,16 +57,17 @@ class Book:
         return (m[1], m[2], meaning, example, pic) if m else (word, "", meaning, example, pic)
 
     def wordlist(self):
-        seen, out = set(), []
+        """Each new word with its reading and its meanings, and the unit of each meaning."""
+        seen = {}
         for x in self.lessons:
             for b in x.blocks:
                 if b.kind == "words":
                     for line in filter(str.strip, b.lines):
                         word, reading, meaning, _, _ = self.word(line)
-                        if lesson.plain(word) not in seen:
-                            seen.add(lesson.plain(word))
-                            out.append((word, reading, meaning, x.head["unit"]))
-        return sorted(out, key=lambda x: order.key(x[0], x[1], self.target))
+                        meanings = seen.setdefault((lesson.plain(word), lesson.plain(reading)), (word, reading, []))[2]
+                        if meaning not in [m for m, _ in meanings]:
+                            meanings.append((meaning, x.head["unit"]))
+        return sorted(seen.values(), key=lambda x: order.key(x[0], x[1], self.target))
 
     def about(self):
         l = self.labels

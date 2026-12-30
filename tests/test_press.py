@@ -1,6 +1,8 @@
 """Tests of the parser, the tracks and the puzzle."""
 
 import pathlib
+import shutil
+import tempfile
 import unittest
 
 from press import check, lesson, order, puzzle, tracks
@@ -73,6 +75,18 @@ class Sign(unittest.TestCase):
         self.assertEqual(title("::: real sign | Over the door"), "Over the door")
 
 
+class Meanings(unittest.TestCase):
+    def test_a_word_with_two_meanings(self):
+        with tempfile.TemporaryDirectory() as t:
+            folder = pathlib.Path(t) / "vi/en/a1"
+            shutil.copytree(ROOT / "books/vi/en/a1", folder)
+            for name, rows in (("01.md", "xoa | one | *Xoa.*"), ("02.md", "xoa | two | *Xoa.*\nxoa | one | *Xoa.*")):
+                path = folder / name
+                path.write_text(path.read_text(encoding="utf-8").replace("::: words ", f"::: words More\n{rows}\n:::\n\n::: words ", 1), encoding="utf-8")
+            found = {lesson.plain(w): m for w, _, m in Book(folder, ROOT / "pictures").wordlist()}
+            self.assertEqual(found["xoa"], [("one", 1), ("two", 2)])
+
+
 class Order(unittest.TestCase):
     """The list of all words has the order of a dictionary of its language."""
 
@@ -82,6 +96,8 @@ class Order(unittest.TestCase):
             "eo": "cent ĉambro dek geavo ĝis sed ŝuo tablo unu ŭa valizo",
             "la": "amīcus an ānulus aqua fīcus fūr salvē salvēte",
             "sjn": "adan ionn sardh sell sûl û ú-chenion",
+            "es": "año árbol nada niño noche ñu ojo",
+            "ko": "가 가나 각 까 나 물 사과 우유",
             "en": "bus_driver bye my Sunday to_go",
             "ja": "ありがとう いいえ {絵|え} {鍵|かぎ} かさ {学校|がっこう} コーヒー この タオル {誰|だれ} {日本|にほん} はい",
         }.items():

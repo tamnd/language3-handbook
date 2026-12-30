@@ -8,6 +8,7 @@ from .lesson import inline, plain
 VI = {c: i for i, c in enumerate("aăâbcdđeêfghijklmnoôơpqrstuưvwxyz")}
 VI_TONES = {c: i for i, c in enumerate("\u0300\u0309\u0303\u0301\u0323", 1)}      # huyền, hỏi, ngã, sắc, nặng
 EO = {c: i for i, c in enumerate("abcĉdefgĝhĥijĵklmnoprsŝtuŭvz")}
+ES = {c: i for i, c in enumerate("abcdefghijklmnñopqrstuvwxyz")}
 ZH_TONES = {c: i for i, c in enumerate("\u0304\u0301\u030c\u0300", 1)}
 SYLLABLE = re.compile(r"(?:[zcs]h|[bpmfdtnlgkhjqxrzcsyw])?[aeiouvê]+(?:(?:ng|n|r)(?![aeiouvê]))?|[a-zê]+")      # v is ü
 VOWELS = {v: row for v, row in zip("あいうえお", ("あかさたなはまやらわ", "いきしちにひみり", "うくすつぬふむゆる", "えけせてねへめれ", "おこそとのほもよろを"))}
@@ -65,5 +66,8 @@ def key(word, reading, target):
         return japanese(word), text
     if target == "eo":
         return alphabet("".join(c for c in text if c.isalpha() or c == " "), {" ": -1} | EO), text
+    if target == "es":      # ñ is a letter of its own, and an accent does not count
+        bare = "".join(c if c == "ñ" else unicodedata.normalize("NFD", c)[0] for c in text if c.isalpha() or c == " ")
+        return alphabet(bare, {" ": -1} | ES), text
     letters = "".join(c for c in unicodedata.normalize("NFD", text) if c.isalpha() or c == " ")      # a macron or an accent does not count
     return letters.strip(), text

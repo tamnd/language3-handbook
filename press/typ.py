@@ -358,7 +358,7 @@ class Writer:
             out.append(f"#answers(title: {self.x(title)}, items: {self.list(self.x(re.sub(r'^[0-9]+[.] ', '', a)) for a in answers)})")
         out.append("]\n#pagebreak(weak: true)")
         out.append(f"#conf.update(c => c + (running: {self.x(l['allwords'])}))\n#part({self.x(l['allwords'])})\n{self.parts(inline(l['wordlist_about']))}\n#wordlist(items: " +
-                   self.list(f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.x(m)}, {s(str(u))})" for w, r, m, u in b.wordlist()) + ")\n#pagebreak(weak: true)")
+                   self.list(f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.list(f'({self.x(m)}, {s(str(u))})' for m, u in ms)})" for w, r, ms in b.wordlist()) + ")\n#pagebreak(weak: true)")
         out.append(f"#conf.update(c => c + (running: {self.x(l['about'])}))\n#part({self.x(l['about'])})\n" + "\n\n".join(self.parts(inline(x)) for x in b.about()))
         if self.sources:
             out.append(f"\n#h3({self.x(l['sources'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(f"*{self.unit(u)}.* " + self.flow(lines, u) for u, lines in self.sources))

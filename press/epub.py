@@ -346,7 +346,7 @@ class Epub:
                 last = u
             key.append(f'<h3 id="k{n}"><a href="unit-{u:02}.xhtml#q{n}">{self.x(title)}</a></h3><ol>' + "".join(f"<li>{self.x(re.sub('^[0-9]+[.] ', '', a))}</li>" for a in answers) + "</ol>")
         pages.append(("key", l["key"], "".join(key), ""))
-        words = "".join(f"<dt>{self.t(w)}" + (f' <span class="r">{self.x(r)}</span>' if r else "") + f'</dt><dd>{self.x(m)} <a href="unit-{u:02}.xhtml">{u}</a></dd>' for w, r, m, u in b.wordlist())
+        words = "".join(f"<dt>{self.t(w)}" + (f' <span class="r">{self.x(r)}</span>' if r else "") + "</dt><dd>" + "; ".join(f'{self.x(m)} <a href="unit-{u:02}.xhtml">{u}</a>' for m, u in ms) + "</dd>" for w, r, ms in b.wordlist())
         pages.append(("words", l["allwords"], f'<h1>{e(l["allwords"])}</h1><p>{self.x(l["wordlist_about"])}</p><dl>{words}</dl>', ""))
         credits = f'<h2>{e(l["pictures"])}</h2><div class="credits">' + "".join(f"<p>{self.x(c)}</p>" for c in b.credits()) + "</div>" if b.used else ""
         pages.append(("about", l["about"], f'<h1>{e(l["about"])}</h1>' + "".join(f"<p>{self.x(x)}</p>" for x in b.about()) + credits, ""))

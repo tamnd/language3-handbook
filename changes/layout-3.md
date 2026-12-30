@@ -1,0 +1,2 @@
+- Fixed: The list of all words shows each meaning of a word with its unit. Before, it showed only the first one.
+- Added: The list of all words has the order of a dictionary for Spanish and Korean too.
