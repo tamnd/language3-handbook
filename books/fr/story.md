@@ -171,7 +171,7 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 - Happens: Saturday. Hugo comes at eleven instead of nine, because of a very big cat in the street, and brings a form for Vy. He says *tu* at once, and Vy says *tu* back. Josette says that she is fifty, Riri says his age, and then she says 63. Vy gives her number, 06 39 98 80 11, and Hugo writes 91 for 80 and 11. All words of units 1 to 5 come back in it.
 - Pattern: *J'ai 26 ans.* Second small thing: numbers from 60 to 99, and the phone number in pairs.
 - Words: *quel âge, un an, l'adresse, la rue, le numéro, le téléphone, zéro, six, soixante, soixante-dix, quatre-vingts, quatre-vingt-dix, je suis né / née*.
-- Sound: the join in *deux ans, six ans, dix ans*. Real: the form. The shop has the address 20, rue de la Virgule. Culture: the numbers with 06 39 98 are kept for films.
+- Sound: the join in *deux ans, six ans, dix ans*. Real: the form. Vy lives at 20, rue de la Virgule, in the street of the shop. Culture: the numbers with 06 39 98 are kept for films.
 - Riri: *Soixante et onze.* Elsewhere: *septante, nonante*.
 - Surprise: on the form of the shop stands *jusqu'au 30 juin*. Hugo says it is a mistake. He is late, he must go, and the form stays on the table.
 - Covers: a1-write-form, a1-person, a1-numbers.
