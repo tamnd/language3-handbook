@@ -53,7 +53,7 @@ Units 1 to 6 have 14 new words, units 7 to 12 have 15, unit 13 is a lighter one 
 ## Facts of units 13 to 18
 
 - **The money:** late in October Xiaomei asks a bank for 5,000 yuan. The answer comes in two weeks. She wrote 李小兰 as the person to ask, and on the next day the bank called Xiaolan. So Xiaolan knows it since then. Unit 20 must say what the bank answered.
-- **The fridge:** the landlord took it away for repair, with her identity card in it. 阿明 brought the card, and he was in time.
+- **The fridge:** a repair man took it away, with her identity card in it. The landlord still never comes himself. 阿明 brought the card, and he was in time.
 - **The parcel:** Xiaolan sent sour bamboo shoots made at home. The guests got them in the soup, and that is the salt of the fourth note.
 - **The two old men:** in November the father wrote "gui" in his phone, wanted Guilin and bought tickets to Guiyang. Wang said three times that it was wrong. In a shop in Guiyang the father said that his daughter cooks better than he does. "Don't tell her." Wang knows it.
 - **The evening of the stories:** 对面老板 said that he had never been in her shop. She found out that he came in August, and since then they are nearly friends. 阿明 told of a friend who cooked on a boat for forty years and eats the noodles each day: "They are a bit cold." The others did not believe it at first.
