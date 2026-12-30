@@ -10,15 +10,21 @@ In the second week a note hangs on her door. It has one sign: 少. No name. More
 
 At home the others go on. The father and Wang travel through the south by train and find fault with each noodle shop. Tom and Xiaolan have seen three films, and nobody asks them about it, except Auntie Chen. Susan writes emails from England, and her Chinese is soon better than Tom's. She is the friend who learns together with the reader.
 
-In the middle (unit 12) Xiaomei wants to give up. A note comes with her lost purse: 别走. In unit 20 she tells her sister the truth, and she learns that everybody knew it: 阿明 is the son of Auntie Chen. In unit 21 she goes up to the fourth floor. There lives **吴奶奶 (81)**, who cooked on a boat on the river for forty years. The lift has been broken since spring, and she cannot walk down. She has never eaten in the shop. She smells the pot through her window, and that is enough for her. 阿明 brings her food each day. He hangs up her notes, and he promised not to tell.
+In the middle (unit 12) Xiaomei wants to give up. A note comes with her lost purse: 别走. In unit 20 she tells her sister the truth, and she learns that everybody knew it: 阿明 is the son of Auntie Chen. In unit 21 she goes up to the fourth floor. There lives **吴奶奶 (81)**, who cooked on a boat on the river for forty years. The lift has been broken since spring, and she cannot walk down. 阿明 brings her food each day. He hangs up her notes, and he promised not to tell. She has never sat in the shop, and she has never had a hot bowl from it.
 
-The end is the evening before the Spring Festival. Everybody comes to Guangzhou, and they carry a chair down the stairs, with 吴奶奶 on it. The chair is the red one from Wang, and it came by train. She tastes the noodles and writes the last note. It has one sign: 好.
+The end is the evening before the Spring Festival. Everybody comes to Guangzhou, and they carry a chair down the stairs, with 吴奶奶 on it. The chair is the red one from Wang. It came by post, and 阿明 brought it from the post office on his bicycle, for once in time. She sits at a table with the others, eats her first hot bowl and writes the last note. It has one sign: 好.
 
 **The notes, in order:** 少 (4), 先等，再放 (8), 别走 (12), 又咸了 (16), 好一点了 (20), 好 (24). The reader can find the writer from unit 11 on: in the storm the light on the fourth floor is on, and the lift does not work.
 
+**How she knows:** the first two notes come from her nose, and the others about food come from her tongue. Hot oil and burnt garlic rise to her window, so she can write 少 and 先等，再放. Salt has no smell. So from unit 8 on 阿明 buys one more bowl each day, "for a friend". He pays for it and does not say who eats it. It is cold when it comes to the fourth floor, because he is late. This bowl tells her 又咸了 and 好一点了, and it is a clue for the reader. The last bowl is not the first that she tastes. It is the first one that is hot, and the first one that she eats with others.
+
 **Faults that move the story:** Xiaomei asks nobody for help. 阿明 promises too much. Tom now asks about everything, also when it is better to be quiet. Xiaolan calls three times a day.
 
-**To check before writing:** the date of the Spring Festival in 2028, the food of the river boats in Guangzhou, the lines of the trains, and each phrase in Cantonese. People in Guangzhou speak it every day. The book shows at most one phrase in a unit, with a gloss and a source.
+**阿明 and his mother:** Auntie Chen has one son and one daughter, and 阿明 is the son. In unit 12 of book 1 he goes to the cinema with her in Nanning, on Friday 7 May 2027. He moved to Guangzhou in June 2027. So he knows the house when Xiaomei opens, and his mother knows everything about the shop from him.
+
+**Checked:** New Year's Day of the lunar year is Wednesday, 26 January 2028, so unit 24 plays on Tuesday, 25 January ([Hong Kong Observatory](https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2028e.txt)). On a high-speed train, one thing may have 130 cm in total (length, width and height together) and 20 kg, on other trains 160 cm ([12306](https://www.12306.cn/en/faq.html)). The red chair is larger than that. So nobody takes it on a train.
+
+**To check before writing:** the food of the river boats in Guangzhou, the lines of the trains, and each phrase in Cantonese. People in Guangzhou speak it every day. The book shows at most one phrase in a unit, with a gloss and a source.
 
 ## The size
 
@@ -47,7 +53,7 @@ Units 1 to 6 have 14 new words and 7 signs to write in each, and units 7 to 24 h
 | 5. 他骑得很快 | 阿明 rides very fast, to a bridge far away. The customer is the shoe shop next door. | verb + 得; 往, 离, 从, 对 | 骑 自行车 送 外卖 迟到 清楚 得 路口 红绿灯 转 往 离 桥 附近 | 骑 送 往 离 桥 近 远 | a2-de-state, a2-small-words, a2-hear-way |
 | 6. 苏珊的邮件 | Susan writes. She has an examination, and she believes that Tom sold his bicycle: he wrote 卖 for 买. Review. | 学了六个月; 看了三次 | 邮件 收到 考试 复习 练习 努力 进步 汉字 句子 词典 回答 分钟 小时 以前 | 邮 件 收 考 练 习 时 | a2-how-long, a2-read-letter |
 | 7. 哪个更好？ | Two shops in one street. The other one is full. Xiaomei goes in as a guest, with dark glasses. | 比, 没有, 跟……一样 | 比 一样 高 矮 瘦 年轻 聪明 认真 热闹 城市 南方 北方 差 简单 方便 | 比 样 高 城 市 方 便 | a2-bi, a2-tell-compare |
-| 8. 先等，再放 | The second note is a recipe in four signs. She tries it, and one guest asks for a second bowl. | 先……再; ……的时候; 以前 | 先 切 洗 煮 加 肉 葱 蒜 刀 筷子 勺子 盘子 时候 半 斤 | 切 肉 刀 加 盘 候 煮 | a2-first-then, a2-read-rules |
+| 8. 先等，再放 | The second note is a recipe in four signs. She tries it, and one guest asks for a second bowl. 阿明 buys one more bowl, "for a friend". | 先……再; ……的时候; 以前 | 先 切 洗 煮 加 肉 葱 蒜 刀 筷子 勺子 盘子 时候 半 斤 | 切 肉 刀 加 盘 候 煮 | a2-first-then, a2-read-rules |
 | 9. 满满的店 | The photo for home: twenty guests, and all are students with free tea. | 因为……所以 | 所以 生意 生气 担心 着急 心情 无聊 相信 秘密 骗 照片 假 学生 免费 想家 | 所 意 急 担 相 照 片 | a2-because-so, a2-feelings |
 | 10. 越来越有名 | 阿明 makes a video. A million people see it. They all ask about his bicycle. | 最, 更, 越来越 | 最 更 越来越 视频 拍 网红 有名 评论 同意 流行 新闻 节目 讨厌 其实 可能 | 更 越 视 拍 名 新 同 | a2-zui-geng, a2-hear-video, a2-opinion |
 | 11. 台风要来了 | A storm comes. The city stands still. One light is on, on the fourth floor. | 快要……了, 就要……了 | 台风 刮风 停 通知 快要 夏天 秋天 阴天 晴 航班 取消 安全 关门 注意 海 | 风 停 夏 秋 晴 海 通 | a2-soon, a2-hear-announcement |
@@ -60,7 +66,7 @@ Units 1 to 6 have 14 new words and 7 signs to write in each, and units 7 to 24 h
 | 18. 一比零 | The street plays football against the other street. Tom is in goal, to everybody's surprise. Review. | 一……就, 才; 让, 请, 叫 | 才 让 身体 锻炼 跑步 足球 比赛 赢 输 腿 手 脚 受伤 健康 教练 | 才 让 身 体 跑 脚 球 | a2-as-soon, a2-ask-let, a2-plan |
 | 19. 穿黑衣服的人 | Who writes the notes? Everybody describes somebody else. | sentence + 的 + thing | 介绍 头发 长 短 戴 眼镜 穿 帽子 性格 热情 耐心 同事 像 个子 害羞 | 长 短 穿 戴 眼 镜 像 | a2-de-relative, a2-write-describe |
 | 20. 我有事 | Xiaomei tells her sister the truth. Her sister knew it for months: 阿明 is the son of Auntie Chen. | 虽然……但是, 不过 | 虽然 但是 不过 原来 明白 帮助 解释 勇敢 重要 事情 当然 一定 原谅 后来 真话 | 虽 然 但 情 重 当 原 | a2-although-but, a2-tell-past |
-| 21. 四楼 | She goes up. The door is open, and the pot of the shop is easy to smell. | 上来, 下去, 拿过来 | 上来 下来 过来 进去 楼梯 推 拉 扶 步 抱 花 瓶子 关心 年纪 故乡 | 推 拉 步 花 抱 关 梯 | a2-direction, a2-write-past |
+| 21. 四楼 | She goes up. The door is open, the pot of the shop is easy to smell, and a bowl from the shop stands on the table. It is cold. | 上来, 下去, 拿过来 | 上来 下来 过来 进去 楼梯 推 拉 扶 步 抱 花 瓶子 关心 年纪 故乡 | 推 拉 步 花 抱 关 梯 | a2-direction, a2-write-past |
 | 22. 亲爱的奶奶 | Xiaomei writes her first letter by hand. The answer is long, and it has a map of the river. | 每……都; 谁都, 什么都 | 每 感谢 亲爱 地址 信封 邮票 抱歉 收 身边 重新 永远 世界 生活 幸福 日记 | 感 谢 址 封 世 界 活 | a2-each-all, a2-write-letter |
 | 23. 快过年了 | Seven people want to come, and there are two beds. Everybody has a plan, and no two fit. | 左右, 差不多, 一两个 | 左右 差不多 过年 春节 打扫 红包 新年 放假 亲戚 计划 准备 提前 团圆 灯笼 对联 | 春 节 准 备 包 差 团 | a2-about, a2-tell-plan, a2-small-talk |
 | 24. 好 | The evening before the festival. The red chair comes down the stairs. Tom gives a short talk in Chinese, and nobody corrects it, not even Wang. The last note. Review. | all | 年夜饭 恭喜 讲 笑话 表演 举 成功 感动 梦 未来 拥抱 自己 终于 全家 从前 | 恭 讲 举 成 功 梦 己 | a2-read-story, a2-tell-talk |
