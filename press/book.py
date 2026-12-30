@@ -21,7 +21,8 @@ class Book:
         self.name, self.target, self.learner = h["name"], h["target"], h["learner"]
         self.title, self.subtitle, self.own_name, self.level, self.people = h["title"], h["subtitle"], h["own_name"], h["level"], h["people"]
         self.colour, self.tag = COLOURS[self.target], TAGS.get(self.target, self.target)
-        self.labels = yaml.safe_load((HERE / "labels.yaml").read_text(encoding="utf-8"))[self.learner]
+        labels = yaml.safe_load((HERE / "labels.yaml").read_text(encoding="utf-8"))
+        self.labels = labels[self.learner] | {"own": labels["own"][self.learner]}
         self.lessons = [lesson.read(p) for p in sorted(self.folder.glob("[0-9][0-9].md"))]
         self.pictures, self.used = pathlib.Path(pictures), []
         self.audio = pathlib.Path(audio) / self.name

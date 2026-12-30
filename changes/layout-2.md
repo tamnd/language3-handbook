@@ -1,1 +1,3 @@
 - Fixed: The list of all words at the end of a book has the order of a dictionary of its language. Vietnamese, Esperanto, Chinese and Japanese follow their own alphabet, and Latin and Sindarin follow the letters and not the sound.
+- Changed: The pages of a unit are fuller and calmer. The last page of a unit is no longer half empty, the dialogues and word lists break in better places, and the task, the check and the next unit stand in one band.
+- Added: If the last page of a unit has free space, it has lines for your own words.

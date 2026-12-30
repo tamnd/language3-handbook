@@ -112,7 +112,11 @@ class Writer:
     def items(self, bs, u):
         """The blocks as the parts that the function `flow` puts on the pages."""
         out, before = [], None
+        end = [b.kind for b in bs[-3:]] == ["task", "can", "next"] and not any(x.kind in PARTS for x in blocks(bs[-3].lines))
         for b, after in zip(bs, [*bs[1:], None]):
+            if end and b is bs[-3]:
+                out.append(self.ending(*bs[-3:], u))
+                break
             text = self.block(b, u)
             if not text.strip():
                 continue
@@ -121,10 +125,15 @@ class Writer:
             else:
                 wide = b.kind in WIDE
                 near = "7mm" if b.kind == "h3" else {"h3": "2.4mm", "p": "2.6mm"}.get(before, "5.6mm")
-                glue = b.kind in ("h2", "h3") or b.kind == "p" and after and after.kind in LEADS_TO
+                glue = b.kind in ("h2", "h3") or b.kind == "p" and after and after.kind in (*LEADS_TO, "talk")
                 out.append(f"{'w' if wide else 'a' if b.kind == 'pattern' else 'n'}([{text}], gap: {near}, glue: {'true' if glue else 'false'})")
             before = b.kind
         return " + ".join(out) or "()"
+
+    def ending(self, task, can, after, u):
+        """The task, the check and the next unit in one band."""
+        head = f"step(unit: {u}, n: 0, skill: \"task\", name: {self.x(self.labels['task'])}, title: {self.x(task.title)})"
+        return head + f" + w([#ending(task: [{self.flow(task.lines, u)}], can: [{self.block(can, u)}], next: [{self.block(after, u)}])])"
 
     def b_first(self, b, u):
         return f"#first(head: {self.x(self.labels['first'])})[{self.flow(b.lines, u)}]"
@@ -332,7 +341,7 @@ class Writer:
             out.append(f"#paint(rgb({s(b.colour)}))")
             out.append(f"#opener(first: {f'[{first}]' if first else 'none'}, people: {self.crowd(here[:3])}, steps: {steps}, unit: {u}, name: {self.x(self.unit(u))}, title: {self.target(h['title'])}, subtitle: {self.x(h['subtitle'])}, goals: {self.list(self.x(g) for g in h['goals'])}, goals-label: {self.x(l['goals'])}, "
                        f"running: {self.target(h['title'])})")
-            out.append(f"#flow(unit: {s(str(u))}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in ('first', 'recall')], u)})")
+            out.append(f"#flow(unit: {s(str(u))}, own: {self.x(l['own'])}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in ('first', 'recall')], u)})")
             out.append("#pagebreak(weak: true)")
         out.append(f"#paint(rgb({s(b.colour)}))\n#conf.update(c => (:))")
         out.append("#conf.update(c => c + (running: " + self.x(l["key"]) + f"))\n#part({self.x(l['key'])})\n{self.parts(inline(l['key_about']))} {self.parts(inline(l['other']))}\n")

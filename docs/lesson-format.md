@@ -94,6 +94,8 @@ A unit has six steps, always in this order. Each step trains one skill, takes 10
 8. `culture`: one page about life, with facts that are true, and `sources` after it if the facts need them.
 9. `task`, `can` and `next`. The last line of `next` makes the reader want to know what happens.
 
+The program chooses where each page ends. It keeps a short `talk`, a group of words and the lines of a story together, and it puts `task`, `can` and `next` in one band at the end, so write these three in this order and after everything else. If the last page still has much free space, it gets lines for the learner's own words. You do not need to write a unit for the page.
+
 Not each unit has to look the same. Change the kind of exercise, the kind of `real` thing and the place of `smile`. One time in three units, one step has a surprise: a letter, a map, a recipe, a song that is free, a riddle.
 
 ## How people learn
