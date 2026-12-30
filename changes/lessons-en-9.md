@@ -1,0 +1,3 @@
+- Added: Units 19 to 24 of the English A2 book for Vietnamese speakers: a black bag with the wrong shoes, a train on the wrong line to the ocean, Ruth's window, a choir on the bus, and the week when the number 9 needs 200 passengers. All 24 units of the book are written.
+- Added: The plan of the first English B1 book, with 18 units and the points that each unit covers.
+- Changed: Unit 14 of the A2 book shows both meanings of "right" in the word list, and unit 17 helps with "the woman who never smiled smiled".
