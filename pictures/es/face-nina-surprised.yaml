@@ -1,0 +1,32 @@
+id: es/face-nina-surprised
+file: face-nina-surprised.svg
+title: 'Notionists: Luz María'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Luz María: a girl of about 7 with black hair in two round knots and a backpack. The face is surprised.'
+  vi: 'Hình vẽ nét Luz María: bé gái khoảng 7 tuổi, tóc đen búi hai bên, đeo ba lô. Vẻ mặt ngạc nhiên.'
+  zh: Luz María（线条画）：七岁左右的女孩，黑发扎成两个圆髻，背着背包。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '59'
+  body: '03'
+  nose: '03'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 53cf105ceeb4d00fba761de99c127a5e9627d4aef297dc411a0528ccfb6ab10f
+retrieved: '2026-12-31'

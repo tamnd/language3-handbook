@@ -1,0 +1,32 @@
+id: ko/face-imo
+file: face-imo.svg
+title: 'Notionists: the owner of the house'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of glasses on the hair
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the owner of the house: a woman of about 74 with short white curls, glasses pushed up on her hair and a blouse with flowers.'
+  vi: 'Hình vẽ nét bà chủ nhà: người phụ nữ khoảng 74 tuổi, tóc bạc xoăn ngắn, kính đẩy lên tóc, mặc áo có hoa.'
+  zh: 房东阿姨（线条画）：七十四岁左右的女人，白色短卷发，眼镜推在头上，穿花衬衫。
+people: 'no'
+language: ko
+role: face
+mood: normal
+options:
+  hair: '22'
+  body: '15'
+  nose: '02'
+  brows: '12'
+  eyes: '04'
+  lips: '03'
+sha256: 7e7bdb1ad04f687632103acc5e495ca27dea7ef4348b941deb0ca3b11497d2a9
+retrieved: '2026-12-31'

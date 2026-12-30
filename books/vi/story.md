@@ -246,6 +246,6 @@ The narrator writes *Anna*, *Lan*, *Nam* and *Leo* without a word before the nam
 - Happens: Friday, 4 December, and the next morning. Anna invites each person in the right order and with the right word. When she comes to the dog, Nam is full. Here one sentence for all is enough. Leo calls, and speaks Vietnamese: he answers each question with *Dạ!*
 - Pattern: the whole book. *Con mời cô Tư ăn cơm.*
 - Words: *khách, ngồi, đói, no, quà, chúc mừng, chén, đũa, canh, thêm*. Glossed only: *thôi, bà, dạy, mở, trang, chữ, viết, đêm, Tết*.
-- Sound: read the first talk of the book again and record it. Real: note (the last page, by Anna). Culture: how a family says "please eat", in the north and in the south.
-- Comes back: a word of each unit. The `can` block has all lines of A1 in short form.
+- Sound: read the first talk of the book again. Real: note (the last page, by Anna). Culture: how a family says "please eat", in the north and in the south.
+- Comes back: a word of each unit. The `can` block sums up A1 in 12 short lines.
 - Surprise: The paper boat is the answer under *Chị về Anh hả?* Lan gives Anna one more page, and Anna writes it. Minh drinks his own coffee and does not sleep. At eight in the morning a young man says "Hello!" and answers *Dạ!* to "black, or with milk?" Anna calls: *Anh Minh ơi, một ly "Dạ"!*

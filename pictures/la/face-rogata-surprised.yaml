@@ -1,0 +1,32 @@
+id: la/face-rogata-surprised
+file: face-rogata-surprised.svg
+title: 'Notionists: Rogata'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Rogata: a woman of about 50 with large black curls and a cloak over one shoulder. The face is surprised.'
+  vi: 'Hình vẽ nét Rogata: người phụ nữ khoảng 50 tuổi, tóc đen xoăn to, khoác áo choàng qua một vai. Vẻ mặt ngạc nhiên.'
+  zh: Rogata（线条画）：五十岁左右的女人，黑色大卷发，一边肩上披着披风。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '20'
+  body: tunic-mantle
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 24903e4cd61b73196b2ad5ec579bef9fa724dfb1a53f2dd52983dbdc703c8d48
+retrieved: '2026-12-31'
