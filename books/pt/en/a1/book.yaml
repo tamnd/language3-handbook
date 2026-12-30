@@ -1,0 +1,22 @@
+name: pt-from-en-a1
+target: pt
+learner: en
+level: A1
+own_name: Português
+title: Portuguese for English speakers
+subtitle: Who sings on the river boat?
+state: draft
+cover: cover
+# The voices speak the Portuguese of Brazil, as in Manaus and Belém. Hải speaks it too. The notes "In Portugal" and "On the river" say what is different.
+narrator: nazare
+about: "This book teaches the Portuguese of Brazil, as people speak it in the north. Notes say what is different in Portugal, and which words belong to the river. The Amazon, the towns and the way from Manaus to Belém are real. The boat Esperança II, its timetable, its cook and all people are invented."
+people:
+  hai: {name: Hải, age: 28, voice: m2, about: "He is a mechanic for boat engines from Cần Thơ in Vietnam. He knows all about rivers, or so he says. He never sleeps on a boat, or so he says. On Monday he must be in Belém."}
+  bia: {name: Bia, age: 9, voice: f1, about: "She travels with her mother and writes the whole boat into her notebook. She has never kept a secret for more than an hour."}
+  raimundo: {name: Raimundo, age: 70, voice: m1, about: "He was a river pilot, and he still tells the river where to go. This time he is a passenger. There is one boat that he does not talk about."}
+  socorro: {name: Socorro, age: 63, voice: f3, about: "She cooks for the whole boat. She never says that she is angry. You see it in the size of your fish."}
+  nazare: {name: Nazaré, age: 31, voice: f2, about: "She is the mother of Bia. She wears sunglasses, also at night, and she does not say why."}
+  rosa: {name: Dona Rosa, age: 60, voice: f3, about: "She sells bread at the port of Santarém. For her, everything in the world is near the river."}
+  zeca: {name: Zeca, age: 45, voice: m2, about: "He plays the guitar in Santarém. He does not sing, and his neighbours thank him for it."}
+  jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "She studies to be a nurse in Santarém. She has two hundred songs on her phone, and in nearly all of them somebody cries."}
+  vendedora: {name: A vendedora, age: 40, voice: f2, about: "Marlene sells lunch in Juruti, on a pole. She has seen many hungry men, but only one who wanted twelve."}

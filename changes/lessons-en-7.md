@@ -1,0 +1,2 @@
+- Added: Units 7 to 12 of the English A2 book for Vietnamese speakers: the used fridge, the soup without numbers, the secret of route nine, and the evening when Linh speaks to the town.
+- Changed: Units 1 to 6 of the same book are shorter, unit 3 has a smaller table and more practice, and the points of a second reader are corrected.

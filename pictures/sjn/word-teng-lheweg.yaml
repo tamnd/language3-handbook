@@ -1,0 +1,23 @@
+id: sjn/word-teng-lheweg
+file: word-teng-lheweg.svg
+title: 'Tengwar: lheweg'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 309
+height: 161
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word lheweg in tengwar.'
+  vi: 'Từ lheweg viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 lheweg。
+people: 'no'
+language: sjn
+role: icon
+sha256: b913d049de800b57d3f8306d4efa7ad70b088a352f94f31caf0dad84aaf32927
+retrieved: '2026-12-31'

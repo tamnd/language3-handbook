@@ -1,0 +1,23 @@
+id: sjn/word-teng-forod
+file: word-teng-forod.svg
+title: 'Tengwar: forod'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word forod in tengwar.'
+  vi: 'Từ forod viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 forod。
+people: 'no'
+language: sjn
+role: icon
+sha256: c70ad7de8e4733b4660c2c050b40c0d797906d6558617a9b46e74c768f43904a
+retrieved: '2026-12-31'

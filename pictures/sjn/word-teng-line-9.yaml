@@ -1,0 +1,23 @@
+id: sjn/word-teng-line-9
+file: word-teng-line-9.svg
+title: 'Tengwar: Linnar aew vi eryn.'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 488
+height: 321
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word Linnar aew vi eryn. in tengwar.'
+  vi: 'Từ Linnar aew vi eryn. viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 Linnar aew vi eryn.。
+people: 'no'
+language: sjn
+role: line
+sha256: 2e07b04a4246df8f57089245f452e5d1cc536e28fa37a46172ab0a1f68e0b4ec
+retrieved: '2026-12-31'
