@@ -13,7 +13,7 @@ from press import levels
 from press.book import Book
 
 ROOT = pathlib.Path(__file__).parent.parent
-TARGETS = ("en", "eo", "es", "ja", "ko", "la", "sjn", "vi", "zh")
+TARGETS = sorted(x.stem for x in levels.FILES.glob("*.yaml"))
 SKILLS = ["listen", "read", "talk", "tell", "write", "mediate"]
 SMALL = {"a1": {"size": {"units": 2, "words": {"use": 4, "know": 6}}, "can": {"talk": {"a1-greet": "Greet."}}, "points": {"a1-la": "Say who you are."}},
          "a2": {"size": {"units": 2, "words": {"use": 10, "know": 15}}, "can": {"talk": {"a2-plan": "Plan."}}, "points": {"a2-hon": "Compare."}}}
@@ -81,6 +81,18 @@ class Check(unittest.TestCase):
 
     def test_a_second_level_counts_only_its_own_words(self):
         self.assertEqual(levels.size(SMALL, "a2"), {"words to use": 6, "words to know": 9})
+
+    def test_words_of_the_book_before_do_not_count_again(self):
+        self.book(self.root / "a1", [["a1-greet"], []])
+        book = self.book(self.root / "a2", [["a2-plan"], [], ["a2-hon"]])      # the units 1 and 2 have words that the first book has too
+        faults, lines = levels.compare([book], SMALL)
+        self.assertEqual(faults, [])
+        self.assertIn("1 of 6 words to use, 1 of 9 words to know", lines[0])
+
+    def test_the_books_before_a_book(self):
+        books = [self.book(self.root / x, [[]]).folder for x in ("a1", "a2", "b1-1", "b1-2")]
+        self.assertEqual([levels.earlier(x) for x in books], [books[:n] for n in range(4)])
+        self.assertEqual(levels.earlier(self.book(self.root / "en", [[]], "A2").folder), [])
 
     def test_two_parts_are_one_level(self):
         a, b = self.book(self.root / "a2-1", [["a2-plan"]]), self.book(self.root / "a2-2", [["a2-hon"]])

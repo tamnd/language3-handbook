@@ -222,7 +222,7 @@ If these groups come in as words to understand, and words above level 3 leave th
 | 5 | `tell-people`, `ge`, `numbers` | Say an age: *Mi havas dudek jarojn*. Ask *Kiom da infanoj vi havas?* **Adds** `kiom`. |
 | 6 | `hear-slow`, `la` | Say with a small table when *la* stands and that there is no word for *a*. Fill in a form for a guest: name, country, address, phone. **Adds** `write-form`. |
 | 7 | `agreement`, `tell-thing` | Add three colours to *blanka* and *nigra*: *ruĝa, blua, verda*. Let *kontraŭ* and *fermas* be understood only. |
-| 8 | `clock`, `time`, `hear-numbers`, `read-sign` | The seven days stand in one table. Teach two, and let the learner find the others on the board. Months and the date: *la dekkvina de julio*. **Adds** `date`. |
+| 8 | `clock`, `time`, `hear-numbers`, `read-sign` | The seven days stand in one table. Teach two, and let the learner find the others on the board. Months and the date: *la dek-kvina de julio*. **Adds** `date`. |
 | 9 | `tell-day`, `habit`, `adverb-e` | Let *letero* and *poŝtejo* be understood only. |
 | 10 | `place`, `tell-place`, `hear-place` | Let the learner write four sentences about their own room. |
 | 11 | `way`, `direction` | *Dekstre* needs its opposite and *mal-* gives it. Add one exercise of doing what the voice says. **Adds** `hear-request`. |

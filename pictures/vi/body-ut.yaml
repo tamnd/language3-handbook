@@ -1,0 +1,32 @@
+id: vi/body-ut
+file: body-ut.svg
+title: 'Notionists: cô Út'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an apron
+width: 1340
+height: 1468
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of cô Út: a woman of about 50 with black hair in a bun, a blouse with a pattern and an apron.'
+  vi: 'Hình vẽ nét cô Út: người phụ nữ khoảng 50 tuổi, tóc đen búi sau đầu, mặc áo có hoa văn, đeo tạp dề.'
+  zh: cô Út（线条画）：五十岁左右的女人，黑发盘在脑后，穿有花纹的衬衫，围着围裙。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '30'
+  body: '22'
+  nose: '02'
+  brows: '05'
+  eyes: '04'
+  lips: '22'
+sha256: ddbce62ecb5cbc9d541fa1b370d1e41f171ba7da75ccea261b0879771298af07
+retrieved: '2026-12-31'

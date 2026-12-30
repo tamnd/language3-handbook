@@ -1,2 +1,0 @@
-- Fixed: A unit does not stop any more if a part near the end of a page is too high for the second column. Before, the book stopped with "label does not exist".
-- Changed: If a book stops, the press shows all faults, and the cause of the fault comes first.

@@ -1,0 +1,33 @@
+id: la/face-verus-surprised
+file: face-verus-surprised.svg
+title: 'Notionists: Verus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Verus: a man of about 30 with short black curls, a black beard and a plain tunic. The face is surprised.'
+  vi: 'Hình vẽ nét Verus: người đàn ông khoảng 30 tuổi, tóc đen xoăn ngắn, râu đen, mặc áo dài La Mã đơn giản. Vẻ mặt ngạc nhiên.'
+  zh: Verus（线条画）：三十岁左右的男人，黑色短卷发，黑胡子，穿朴素的古罗马长衣。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '31'
+  body: tunic
+  nose: '04'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: 46d8597f6618788bd3e77d990fab9d680cc38728f4ae2e0ea02b1e97e0bd1aca
+retrieved: '2026-12-31'

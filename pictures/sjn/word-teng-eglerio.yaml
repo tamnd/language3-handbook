@@ -1,0 +1,23 @@
+id: sjn/word-teng-eglerio
+file: word-teng-eglerio.svg
+title: 'Tengwar: eglerio'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 364
+height: 163
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word eglerio in tengwar.'
+  vi: 'Từ eglerio viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 eglerio。
+people: 'no'
+language: sjn
+role: icon
+sha256: b04ee3e526ffc3bcd2061b254ffd4e572ff60105e3ee59fc6a5eecd24588fea4
+retrieved: '2026-12-31'
