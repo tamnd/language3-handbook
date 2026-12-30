@@ -1,6 +1,6 @@
 # The first book of Esperanto: a card for Jack
 
-This is the plan of the whole book. Units 1 to 6 are written. Write each other unit from its part here, and use only words from the units before it, the new words of the unit, and glosses.
+This is the plan of the whole book. Units 1 to 10 are written. Write each other unit from its part here, and use only words from the units before it, the new words of the unit, and glosses.
 
 ## The story in short
 
@@ -103,35 +103,35 @@ New words are the words of the `words` blocks. Verbs stand in the form with *-as
 
 ### 7. Malblanka
 
-- Happens: chess evening at the café. Marek, the man from the shower, looks at the card, laughs and says: "Tio estas ŝako!" Kate puts the cards in order and sets up the game.
+- Happens: chess evening at the café. Marek, the man from the shower, looks at the card, laughs and says: "Tio estas ŝako!" Kate thinks that K is the king. In Esperanto the king is R. Kate reads the five cards aloud, and the black bishop takes the white queen.
 - New: *mal-* as a system for qualities. *-a* takes *-j* and *-n* with its noun (*grandajn kukojn*).
-- Words: ŝako, ludas, reĝo, damo, blanka, nigra, ruĝa, blua, verda, nova, longa, rapida, facila, gajnas. Only to understand: fermas, kontraŭ
-- Sound: l and r (lando, rando). Real: note, the board after the fifth move as a list of pieces. Culture: the letters of the chess pieces in Esperanto, and why English readers go wrong.
-- Surprise: Mei calls the black pieces *malblankaj*. Petro corrects her, and then nobody can say why it is wrong: it is clear, but speakers say *nigra*. It is the turn of White. So Jack never answered. Or did he?
+- Words: ŝako, ludas, gajnas, reĝo, damo, blanka, nigra, ruĝa, blua, verda, nova, longa, rapida, facila. Only to understand: kuriero, turo, ĉevalo, peono, movo, diras, legas, vorto, lasta, prenas, eble, nur
+- Sound: l and r (lando, rando). Real: note, the board after the fifth move as a list of pieces, and a chat with Marek about a lost shoe. Culture: the letters of the chess pieces in Esperanto, and why English readers go wrong.
+- Surprise: Mei wants the *malblankajn* pieces. Petro says *la nigrajn*, and then he cannot say why hers is wrong: it is clear, but speakers say *nigra*. It is the turn of White, and Kate has no card from Jack. Petro looks at his tea.
 
 ### 8. Je la kvina
 
-- Happens: Kate and Mei agree to meet at five. Mei waits at the wrong five: *la kvina matene*. They want the train to a village and miss it two times.
-- New: *Estas la tria horo*, *je la tria*. *Hodiaŭ*, *morgaŭ*. The date: *la dekdua de julio*.
-- Words: horo, minuto, duono, tago, semajno, hodiaŭ, morgaŭ, je, trajno, vespero, frua, atendas, sabato, dimanĉo. The other days and the months stand on a board, only to understand.
-- Sound: h and ĥ (horo, ĥoro). Real: sign, a board with the times of trains. Puzzle. Culture: 15 December, the day of Zamenhof, and what clubs do.
-- Surprise: the time on the clock in the kitchen of Petro is wrong by one hour, and he knows it. He has not changed it since the last visit of his sister.
+- Happens: it is Saturday, 10 July. Kate and Mei plan a train for Sunday at five, to a lake and a concert in Ełk. Mei waits at the wrong five: *la kvina matene*. In the evening both of them miss the train, because the clock of Petro is slow. On Monday they try it a third time (chat).
+- New: *Estas la tria*, *je la tria*. *Hodiaŭ*, *morgaŭ*. The date: *la dek-dua de julio*, with a hyphen as in PMEG.
+- Words: horo, minuto, duono, tago, semajno, hodiaŭ, morgaŭ, je, trajno, vespero, frua, atendas, sabato, dimanĉo. The other days stand on a board, only to understand. Also only to understand: horloĝo, stacidomo, lago, koncerto, vespere, matene
+- Sound: h and ĥ (horo, ĥoro). Real: sign, a board with the times of trains, note, the week in the café, and a chat. Puzzle. Culture: 15 December, the day of Zamenhof and of the book.
+- Surprise: the clock in the kitchen of Petro is wrong by one hour, and he knows it: "Tio estas la horo de mia fratino." Nobody has changed it since a winter, so her last visit was in a winter.
 
 ### 9. La tago de Petro
 
-- Happens: Kate follows a day of Petro. He is no longer a postman, but he walks to the post office each day at three, looks at box 17 and goes home.
-- New: the present for what you do each day. *Unue*, *poste*.
-- Words: vekiĝas, legas, skribas, promenas, aĉetas, kuiras, unue, poste, ĉiam, ofte, neniam, pano. Only to understand: letero, poŝtejo
-- Sound: aŭ and eŭ (ankaŭ, Eŭropo). Real: note, the timetable of a day in the voice of Fiŝo: *Mi dormas. Mi manĝas. Mi dormas.* Culture: magazines and broadcasts in Esperanto today.
+- Happens: Kate and Mei stay with Petro again. Kate follows him one day, with a Polish newspaper that she cannot read, and Mei asks on the telephone. He is no longer a postman, but he walks to the post office each day at three, buys two loaves (one for the birds), looks at box 17 and goes home.
+- New: the present for what you do each day. *Unue*, *poste*. The ending *-e*.
+- Words: vekiĝas, legas, skribas, promenas, aĉetas, kuiras, unue, poste, ĉiam, ofte, neniam, pano. Only to understand: faras, ĉiutage, poŝtejo, gazeto, kesto, malplena, malfermas, nenio, hejmen
+- Sound: aŭ and eŭ (aŭto, eŭro). Real: note, the timetable of a day in the voice of Fiŝo. Culture: *Monato* and Polish Radio.
 - Surprise: box 17 is empty each day, and he pays for it. The name on it is *Rozo*.
 
 ### 10. Kie estas Fiŝo?
 
-- Happens: the cat has gone. All four search the flat.
-- New: *Kie estas ...?* with *sur, sub, apud, antaŭ, inter*. No *-n* after them when nothing moves.
-- Words: sur, sub, apud, antaŭ, inter, serĉas, trovas, skatolo, ŝranko, seĝo, fenestro, planko, tie, timas
-- Sound: sc as s and ts (scias, sceno). Real: note, a paper for the wall of the house: *Kie estas mia kato?* Exercise with a plan of the room in words. The learner writes four sentences about the own room. Puzzle. Culture: the Esperanto Museum in Vienna.
-- Surprise: Fiŝo sleeps in an old tin box below the bed of Petro. Under the cat is a card with an English stamp. Petro closes the box: "Tio estas malnova skatolo." Kate has seen the queen on the stamp.
+- Happens: the cat has gone. All five search the flat. Two of them do not want a search: Petro (under his bed) and Mei (in her suitcase, where the spoons are). Marek brings a black cat, and Ana brings a white cat with three black shoes.
+- New: *Kie estas ...?* with *sur, sub, apud, antaŭ, inter*. No *-n* after them when nothing moves. A review of units 1 to 9 with a test of ten questions, and a second letter to Petro, next to the one of unit 1.
+- Words: sur, sub, apud, antaŭ, inter, serĉas, trovas, timas, skatolo, ŝranko, seĝo, fenestro, planko. Only to understand: malfermita, homo, sidas, alia, jam, karto, fermas
+- Sound: sc as s and ts (scias, sceno). Real: note, a paper for the wall of the house: *Kie estas mia kato?* A plan of the room of Kate, from the sound. Puzzle. Culture: the Esperanto Museum in Vienna.
+- Surprise: Fiŝo sleeps in an old tin box below the bed of Petro. Under the cat is a card with a blue queen on the stamp. Petro closes the box: "Tio estas malnova skatolo." Kate knows the queen, because she comes from England too.
 
 ### 11. Kien vi iras?
 
