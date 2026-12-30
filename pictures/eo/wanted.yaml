@@ -56,3 +56,4 @@ word-legomo: {show: "an icon: a carrot", search: [icon]}
 word-frukto: {show: "an icon: two cherries", search: [icon]}
 word-ovo: {show: "an icon: an egg", search: [icon]}
 word-poto: {show: "an icon: a cooking pot", search: [icon]}
+word-kanto: {show: "an icon: music notes", search: [icon]}
