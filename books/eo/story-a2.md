@@ -16,6 +16,16 @@ The truth: the second ticket was for his daughter **Helen**, the mother of Kate,
 - **Ana** writes a new menu and looks for a cook. **Mei** has found work in Kraków and comes too early now. **Marek** wants to sing on a real stage.
 - **Kofi**, 34, from Togo, works for a small radio on the internet and wants the story of the cards. Fault: he asks the best question at the worst time.
 
+## Rozo in 1987
+
+She was at the congress in Warsaw too, and she said so for the first time in unit 12. Units 13 to 24 use it:
+
+- **13**: She tells it herself: she asked everybody about Jack for six days, and nobody knew him.
+- **14**: She meets Helen for the first time and says "I know you". Everybody thinks that it is the fever.
+- **15**: Kofi asks Helen where she was in the summer of 1987.
+- **18**: An old woman in Warsaw remembers a girl with a black horse on her bag.
+- **21 to 24**: Helen finds her own memory again, and she tells it on the stage. Rozo knows the question before anybody else.
+
 ## The game
 
 Rozo has the white pieces and began with *e4*. The cards go by post, and nobody may telephone. Rozo laughs too early again.
@@ -32,7 +42,7 @@ Rozo has the white pieces and began with *e4*. The cards go by post, and nobody 
 
 A year later, the café in Białystok. Ana has found the large photo of the congress in Warsaw. Helen gives her first talk in Esperanto. She tells of the woman and her question, stops, and looks at Rozo. In the photo Jack stands in the third row and Rozo in the fourth, right behind him. Both look at the camera. Then Kate puts down the last card: *Ĉf3. Pardonu!* Rozo laughs, this time at the right moment.
 
-**Clues for the reader:** two tickets, one of them for a person below 18, and Helen forgets her coat (1), an *-n* is missing in her message, so no telephone wrote it (2), she sells green shoes in Esperanto while her telephone sleeps in a box (5), she knows the word *kongreso* (6), she speaks while her telephone is asleep (7), a green star that she does not sell and a dictionary (10), she speaks "very well" on the mountain (11), Jack writes *ni* in his letter (12), her "I don't remember" (15), a woman "with a black ĉevalo on her bag" (18).
+**Clues for the reader:** two tickets, one of them for a person below 18, and Helen forgets her coat (1), an *-n* is missing in her message, so no telephone wrote it (2), she sells green shoes in Esperanto while her telephone sleeps in a box (5), she knows the word *kongreso* (6), she speaks while her telephone is asleep (7), a green star that she does not sell and a dictionary (10), she speaks "very well" on the mountain (11), Jack writes *ni* in his letter (12), Rozo knows her face (14), her "I don't remember" (15), a woman "with a black ĉevalo on her bag" (18).
 
 ## The units
 

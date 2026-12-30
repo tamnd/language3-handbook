@@ -1,0 +1,1 @@
+- Changed: The test of the letter unit (unit 12) in the second Esperanto book for English speakers ends with sentences to write, and the walk in the fog (unit 11) builds only words that people use.
