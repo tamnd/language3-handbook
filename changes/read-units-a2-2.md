@@ -1,1 +1,0 @@
-- Fixed: Chinese A2 for English speakers, units 1 to 6, after a second reading. The forty bowls are empty from the start, Xiaomei cooks noodles and not chili powder, the furniture in unit 2 fits the note, and unit 6 shows *我学了六个月中文* beside *我学了六个月中文了*. The short help for 离, 习 and 色 now names something that the reader can see.
