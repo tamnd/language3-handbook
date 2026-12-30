@@ -6,7 +6,7 @@ This is the plan of the 20 units of English, level A1. Every book that teaches E
 
 - American English in spelling, words and voices: diner, store, neighbor, pants, two fifty.
 - The new words below are the only words of the `words` blocks. A word stands in one unit only. Any other word that is not in a unit before gets a gloss on its line, at most two or three in a line. A word with a gloss is not learned: gloss it again when it comes back, until it stands in a list.
-- These words had only a gloss in units 1 to 15: cup, for, or, too, job, not, sure, look at, smile, say, here, good, luck, kitchen, pan, really, counter, diner, I don't know, minute, smell, help, table, today, very, note, dear, bread, butter, salt, white, box, station, lost and found, put, baby, me, cat, eyes, café, door, sign, nothing, cake, candle, fire, everybody, card, restaurant, after, Saturday, map, hospital, need, on foot, radio, head, open, here's, last, when, by, about, hungry, paper, guest, third, know how, look, talking about, word, only, letter, nobody, on the phone, make, more, onion, oven, apple, from ... to, quiet, hand, line, writes, meeting, sixty, like (in "like the onion"), slowly, under, for sale, tomorrow, then, summer, hold, back. The numbers 1 to 12 are taught in unit 3, and 13 to 20, 30 and 40 in unit 6. Man, woman, child and person with their plurals stand in the examples of unit 4.
+- These words had only a gloss in units 1 to 20: cup, for, or, too, job, not, sure, look at, smile, say, here, good, luck, kitchen, pan, really, counter, diner, I don't know, minute, smell, help, table, today, very, note, bread, butter, salt, white, box, station, lost and found, put, baby, me, cat, eyes, café, door, nothing, cake, candle, fire, everybody, card, restaurant, after, Saturday, need, on foot, radio, open, here's, last, when, by, about, hungry, paper, guest, third, know how, look, talking about, word, only, letter, nobody, on the phone, make, more, onion, oven, apple, from ... to, quiet, line, writes, meeting, sixty, like (in "like the onion"), slowly, right?, under, for sale, then, hold, church, sleep, count, get to, wall, in front of, other, other side, understand, first (in "first turn left"), fine, chair, how many, young, move, finger, practice, watch (the noun), over, take out, go by, polite, well, times, pay, ticket, one way, round trip, hat, hear, put down, order, take, pen, TV, rice. The numbers 1 to 12 are taught in unit 3, 13 to 20, 30 and 40 in unit 6, and 60 to 100 in unit 18. Man, woman, child and person with their plurals stand in the examples of unit 4.
 - Grammar goes up to the pattern of the unit and no further. This book has no past, no future with *will* or *going to*, and no comparative. A form from a later unit is only allowed as a whole chunk with a gloss.
 - Only Linh, Ruth, Sam and Wei speak in `talk`, because only they have voices. All the other people speak in the `story`, which Ruth's voice reads.
 - An English line never needs the learner's mother tongue. A joke or a mistake that only works for one language goes into the explanation.
@@ -185,49 +185,49 @@ Use each one a few times, never two in one scene: *the egg thing* (a word that y
 ### 16. Turn left at the bridge.
 
 - Goal: ask for directions and give them.
-- Events: Wei is ill at home, and a new driver has the number 9. She is lost and phones the office. Only Linh is there. Wei helps from his bed on the other phone. In the first talk Linh asks Wei for the way. In the second one Sam wants to bring soup to Wei, and Linh tells him the way. The call with the driver is the story.
+- Events: Wei is ill at home, and a new driver has the number 9. She is lost and phones the office, where only Linh is. In the first talk Linh asks Wei for the way, and he helps from his bed. In the second one Sam goes to Wei on foot with soup, a pie and a big knife, and Linh tells him the way: "Put the knife in the bag!" The second call with the driver is the story.
 - Patterns: Turn ..., Go ..., Don't turn ...; at the bridge, on the left.
-- Words: excuse me, turn, left, right, go straight, traffic light, bridge, stop, sign, near, far, follow. Only to understand: block, church.
-- Sound: *l* and *r*: light and right, left, road. Real: sign (BRIDGE CLOSED, an arrow and TURN LEFT).
-- Surprise: the driver follows each word, and the bus with nineteen people stops in front of the diner. "Is this the hospital?" "No. But there's pie."
-- End: Linh notices that she spoke on the phone for ten minutes and did not say *yes* once without understanding.
+- Words: excuse me, turn, left, right, go straight, stop, follow, traffic light, bridge, sign, map, hospital, near, far. Knife, pie and taste come back.
+- Sound: *l* and *r*: light and right, left, road. Real: sign (BRIDGE CLOSED, NO LEFT TURN, HOSPITAL: GO STRAIGHT, NO STOPPING).
+- Surprise: the driver asks "Do I turn left here?" Linh says "Right!", because it is correct. The driver turns right, and the bus with nineteen people stops in front of the diner. "Is this the hospital?" "No. But there's pie."
+- End: Linh never says *yes* now when she doesn't understand. Now she says *right*. The reader also sees that Ruth serves the pie with one hand, and her other hand is on her back.
 
 ### 17. My back hurts.
 
 - Goal: say what hurts.
-- Events: Ruth cannot lift the coffee pot. She says that she is fine. Linh and Sam ask one question after the other until she sits down. Wei drives her to the doctor, and for once he does not count the minutes.
-- Patterns: I have a headache; my back hurts, my feet hurt. *Better* is one word here, not the pattern of comparing.
-- Words: doctor, hurt, head, back, hand, foot, headache, sick, tired, medicine, rest, feel, better, beach.
-- Sound: the vowel of hurt, first, nurse, work. Real: note (from the doctor).
-- Surprise: the doctor's note does not name a medicine. "Rest. Two weeks. Go to the beach."
+- Events: Ruth cannot lift the coffee pot. She says that she is fine. Linh and Sam ask one question after the other until she sits down on a chair of her own diner, for the first time in thirty years: "Is it new?" Wei drives her to the doctor, and for once he does not count the minutes: "The bus can wait."
+- Patterns: I have a headache; my back hurts, my feet hurt; How do you feel? *Better* is one word here, not the pattern of comparing.
+- Words: head, hand, foot (feet), back, hurt, headache, tired, sick, doctor, medicine, feel, better, rest, beach.
+- Sound: the vowel of hurt, first, nurse, work. Real: note (from the doctor, with Ruth's finger over line 4).
+- Surprise: line 4 of the note is "Go to the beach."
 - End: Ruth says that there is no beach in Ohio. Sam says: "Yes, there is."
 
 ### 18. The practice ocean
 
 - Goal: plan a weekend. Review of units 1 to 17.
-- Events: the four friends plan a trip to Lake Erie at Cleveland. Everybody has a condition: the time, the weather, the food. Sam's grandmother waits there with lunch, and Sam brings his pie.
-- Patterns to add to the review: some and any with the picnic (*Is there any milk? We need some bread*), four months and a date.
-- Words: weekend, tomorrow, plan, let's, lake, weather, sunny, cold, picnic, boat, bring, together, idea, maybe.
-- Sound: words that hold hands: *an idea*, *let's eat*, *good idea*. Real: chat (the group makes the plan).
-- Surprise: Ruth looks at the water for a long time. Then she takes the FOR SALE sign out of her big bag and puts it on the picnic table, between Linh and Sam. "I don't want to sell to Frank. I want to sell to you."
-- End: Linh says: "I'm an accountant." Wei says: "Good. A diner needs one."
+- Events: the four friends plan a trip to Lake Erie at Cleveland on Sunday, May 17. Everybody has a condition: the time, the weather, the coffee. Before they leave, Wei asks about Ruth's big bag. "Nothing," she says. Sam's grandmother, 81, waits at the lake. She tastes the pie: "This isn't my pie. It's your pie, Sam."
+- Patterns to add to the review: Let's; some and any with the picnic (*Is there any milk? We need some eggs*); the twelve months, a date, and the numbers 60 to 100.
+- Words: weekend, weather, sunny, cold, lake, boat, picnic, let's, idea, tomorrow, bring, together, maybe, some, any.
+- Sound: words that hold hands: *good idea*, *an old apple*. Real: chat (who brings what; milk and plates are missing).
+- Surprise: Ruth takes the FOR SALE sign out of her bag and puts it between Linh and Sam. "I don't want to sell to Frank. I want to sell to you."
+- End: Linh says: "And I'm an accountant." Wei says: "Good. A diner needs one."
 
 ### 19. Dear Mr. Hill
 
 - Goal: write a short message and an email.
-- Events: Linh and Sam say yes. Now somebody must write to Frank Hill. Sam's text has eleven words and no capital letter. Linh writes the email three times, each time shorter and kinder.
-- Patterns: capital letters (names, days, I); the parts of an email: Subject, Dear ..., Thank you for ..., Sincerely.
-- Words: email, message, write, send, subject, dear, sincerely, offer, owner, sell, keep, soon, important, sure.
-- Sound: letters that nobody says: write, sign, know, answer. Real: note (two of them: Linh's email and Frank's answer), ticket (a form that the learner fills in: name, address, phone, date of birth).
-- Surprise: the answer comes after four minutes. "Dear Ms. Tran, I understand. Can I have one egg sandwich, please? To go. Sincerely, Frank Hill."
-- End: Ruth buys a bus ticket to Maine, one way.
+- Events: Linh and Sam say yes. They pay Ruth a part each month. Now somebody must write to Frank Hill. Sam's message has eleven words and no capital letter. Linh writes the email three times, each time shorter. Ruth tells her: "You aren't sorry, Linh. You're the owner!"
+- Patterns: Thank you for + a thing or -ing; I'm sorry, but ...; capital letters (names, days, months, languages, I); the parts of an email: Subject, Dear ..., Sincerely.
+- Words: email, message, write, send, subject, dear, sincerely, owner, sell, keep, offer, important, soon, address.
+- Sound: letters that nobody says: write, sign, know, answer. Real: note (Linh's email), ticket (the form for a library card: name, address, phone, date of birth).
+- Surprise: the answer comes after four minutes. "Dear Ms. Tran, I understand. Can I have one egg sandwich, please? To go. Sincerely, Frank Hill." He is standing outside the door. He pays, and puts a dollar in the box "for the new owners".
+- End: Ruth buys a bus ticket to Maine. "One way or round trip?" She looks back at the diner, where Linh is singing. "One way."
 
 ### 20. How do you spell that?
 
 - Goal: talk for five minutes with a visitor to your town. Review of the whole book.
-- Events: it is June and Ruth's Diner has new owners. Wei brings the new sign on his bus. Linh shows a visitor the street of unit 7: the bank, the park, the library with a book about the ocean. In the talk scenes Wei plays the visitor first, and then Ruth phones from the beach.
-- Grammar: no past. The learner tells the week in the present.
-- Words: visit, stay, show, remember, learn, language, accent, same, different, partner, postcard, summer, ready, proud.
-- Sound: say names slowly, with a small stop before and after them. Real: note (Ruth's postcard: "Dear Linh and Sam, the ocean is big. The coffee is bad. Love, Ruth").
-- Surprise: the new sign says LYNN & SAM'S DINER. Linh looks at it, laughs and keeps it. Then the new nurse comes in. "I'm Kofi." Sam writes COFFEE on the cup: "One coffee for Coffee!" Kofi is polite and says yes. Linh takes the pen: "Sorry. How do you spell that?"
-- End: the same counter, the same question as in unit 1, but now Linh asks it.
+- Events: it is June and Ruth's Diner has new owners. A new person comes to town today, and Linh is nervous. In the first talk Wei plays the visitor, with Sam's hat on. In the second one Ruth phones from the ocean: "I'm proud of you." Linh asks her to say it again, and this time she understood. Wei brings the new sign on his bus.
+- Grammar: no past. The learner asks the questions, not only answers them.
+- Words: visit, stay, show, partner, postcard, summer, ready, learn, language, accent, remember, same, different, proud.
+- Sound: say names slowly, with a small stop before and after them. Real: sign (LYNN & SAM'S DINER, the opening hours, and where Ruth is), note (Ruth's postcard: "The ocean is big. The coffee is bad.").
+- Surprise: the sign says LYNN. Linh laughs and keeps it: "I remember Lynn. She always says *yes*." Then the new nurse comes in. "I'm Kofi." Sam writes COFFEE on the cup, and Kofi says yes. Linh knows that *yes*.
+- End: she takes the pen. "Sorry. How do you spell that?" The same counter and the same question as in unit 1, but now Linh asks it. The `can` list of this unit has all 28 lines of A1.
