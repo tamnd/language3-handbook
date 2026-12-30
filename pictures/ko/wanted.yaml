@@ -28,3 +28,7 @@ word-jip: {show: "an icon: a house", search: [icon]}
 word-chimdae: {show: "an icon: a bed", search: [icon]}
 word-bul: {show: "an icon: a lamp", search: [icon]}
 word-bam: {show: "an icon: the moon", search: [icon]}
+word-saengil: {show: "an icon: a cake with a candle", search: [icon]}
+word-seonmul: {show: "an icon: a present", search: [icon]}
+word-gajok: {show: "an icon: three people", search: [icon]}
+word-sajin: {show: "an icon: a picture of mountains", search: [icon]}
