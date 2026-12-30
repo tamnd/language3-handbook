@@ -6,7 +6,7 @@ The press does not know the block `strokes` yet. When it does, put each part bel
 
 ### The word on the door in Tolkien's letters
 
-Tolkien drew a script for his languages, the tengwar. A vowel has no letter there. It is a small mark, and it stands over the letter that comes after it.
+Tolkien drew a script for his languages, the tengwar. He used it in more than one way. In the way of this book, a vowel has no letter. It is a small mark, and it stands over the letter that comes after it.
 
 ::: strokes Write mellon
 malta | m | gold | A short stem, two bows, and a line along the bottom: an m with a floor.
@@ -46,7 +46,7 @@ There are no capital letters, so in tengwar *Lom* and *lom* look the same. Owen 
 ::: strokes Write Pedo mellon a minno
 parma | p | book | A long stem below the line, one bow, and a floor: an English p.
 ando | d | gate | A long stem below the line and two bows. No floor.
-silme | s | light | One pull from the top down and round, like a 6 that stays open.
+silme | s | starlight | One pull from the top down and round, like a 6 that stays open.
 the line above | nn | one more n | Draw it over númen, and n becomes nn. The vowel mark goes above the line.
 word: pedo | parma, ando with e, telco with o
 word: minno | malta, númen with i and the line above, telco with o
@@ -58,4 +58,4 @@ With *mellon* from unit 1 and *a* from unit 2 (telco with the mark for a) you ca
 
 ## Sources for these blocks
 
-The sound of the letters: [Tecendil, Tengwar Handbook](https://www.tecendil.com/tengwar-handbook/), "The Sindarin Mode". The names and their meanings: [Amanye Tenceli, Tengwar Names](https://at.boktypografen.se/teng_names.htm). In our mode the gates of Moria do not look the same: they use another mode, with a letter for each vowel.
+The sound of the letters: [Tecendil, Tengwar Handbook](https://www.tecendil.com/tengwar-handbook/), "The Sindarin Mode". The names and their meanings: [Amanye Tenceli, Tengwar Names](https://at.boktypografen.se/teng_names.htm); *silme* as "starlight": _The Lord of the Rings_, Appendix E. In our mode the gates of Moria do not look the same: they use another mode, with a letter for each vowel.
