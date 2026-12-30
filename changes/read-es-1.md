@@ -1,0 +1,1 @@
+- Fixed: Units 5, 6, 8, 9 and 10 of the first Spanish book for Vietnamese speakers, after a second reading: a question about a word that was never taught, an unnatural sentence, a missing meaning and two sources.
