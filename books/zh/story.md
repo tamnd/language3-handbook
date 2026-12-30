@@ -90,12 +90,12 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Surprise: he sits on the red chair. Xiaolan says 这里有人, and he says 我知道. He says 我姓王, and a bowl falls from her hand. 没事，没事！
 
 ### 7. 太贵了！ Shop at a market
-- Story: Tom must buy sour bamboo shoots and tomatoes. He knows 便宜一点, but he uses it when the price is already good, and all the sellers laugh. Wang comes past and picks the things for him.
-- Pattern: number + 斤 + thing. 太……了. 便宜一点.
-- Words: 买 (mǎi), 卖 (mài), 斤 (jīn), 太 (tài), 贵 (guì), 便宜 (piányi), 一点 (yīdiǎn), 菜 (cài), 酸笋 (suānsǔn), 西红柿 (xīhóngshì), 辣椒 (làjiāo), 鸡蛋 (jīdàn), 水果 (shuǐguǒ), 市场 (shìchǎng), 半 (bàn)
-- Sound: j, q and x: 鸡, 七, 西. Real: the price signs of a stand (menu).
-- Signs: 买 卖 斤 太 贵 菜 西 红
-- Surprise: Wang takes the tomatoes out of the bag. 老友粉不要西红柿。 How does he know for whom they are?
+- Story: Tom must buy tomatoes. He knows 太贵了！便宜一点！ and says it also when the tomato is free. Then the eggs cost too much, and he says 好. Wang stands behind him and gets the price down to five yuan.
+- Pattern: 太……了. 多少钱一斤？ Number + 斤 or 个 + thing. 便宜一点.
+- Words: 买 (mǎi), 斤 (jīn), 太 (tài), 贵 (guì), 便宜 (piányi), 一点 (yīdiǎn), 菜 (cài), 西红柿 (xīhóngshì), 辣椒 (làjiāo), 鸡蛋 (jīdàn), 水果 (shuǐguǒ), 半 (bàn). To understand: 一百, 苹果, 酸笋, 不要钱, 十二块五, 太好了, 番茄. 卖 looks like 买 and waits for a later unit.
+- Sound: j, q and x: 鸡, 七, 西. Real: the price board of a stand (menu), a chat with Xiaomei.
+- Signs: 买 斤 半 菜 太 贵 西 红
+- Surprise: Wang takes the tomatoes out of the bag. 老友粉不要西红柿。 In the evening Xiaolan looks into the old notebook. The father wrote 三斤西红柿, and a second hand wrote 不要西红柿！！！ below it.
 
 ### 8. 现在几点？ Tell the time and the day
 - Story: Tom wants to be the first guest for once. He stands before a closed door at six and reads the sign again and again. Wang stands there too. They drink tea on the step.

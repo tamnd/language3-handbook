@@ -15,3 +15,4 @@ people:
   wang: {name: 王叔叔 Wáng shūshu, age: 68, voice: m2, about: "He has a favourite word, and it is not yes."}
   chen: {name: 陈阿姨 Chén āyí, age: 60, voice: f3, about: "She eats at the shop every day. She asks everybody everything, and she remembers each answer."}
   guest: {name: 客人 kèrén, voice: m2}
+  seller: {name: 菜老板 cài lǎobǎn, voice: f3}
