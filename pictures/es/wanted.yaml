@@ -10,3 +10,4 @@ face-nina: {show: "a drawn girl of 7, Mexican, two short plaits, one front tooth
 face-marisol: {show: "a drawn woman of 45, Mexican, curly dark hair tied up, big earrings, an apron, a wooden spoon in her hand", search: [drawing]}
 face-memo: {show: "a drawn man of 42, Mexican, broad face, dark cap, checked shirt with rolled sleeves, a small loudspeaker behind his shoulder", search: [drawing]}
 face-grande: {show: "a drawn man of 55, Mexican, very small and slim, bald on top, big friendly eyes, a bow tie", search: [drawing]}
+face-nacho: {show: "a drawn man of 52, Mexican, grey curly hair, dark round glasses, head a little to one side, he listens", search: [drawing]}
