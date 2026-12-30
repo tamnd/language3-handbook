@@ -8,3 +8,6 @@ face-petro: {show: a drawn man of 66 with a grey moustache and a friendly and st
 face-kate: {show: a drawn woman of 29 with short hair and a quick smile, search: [drawing]}
 face-ana: {show: a drawn woman of 31 from Brazil with curly dark hair and an apron, search: [drawing]}
 face-mei: {show: a drawn woman of 26 from China with a travel bag, search: [drawing]}
+word-valizo: {show: "an icon: a suitcase on wheels", search: [icon]}
+word-suo: {show: "an icon: a shoe", search: [icon]}
+word-libro: {show: "an icon: a book", search: [icon]}
