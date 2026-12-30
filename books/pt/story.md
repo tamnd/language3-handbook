@@ -70,7 +70,7 @@ Small parts. If one of them must speak in a `talk`, add the person to `book.yaml
 
 **The three Esperanças.** *Esperança* is "hope", and also a name for a woman. *Esperança II* is the boat. *Esperança I* lies in the river (unit 2). *Esperança III* is the baby (unit 20). Nobody says this name before unit 20: Hạnh only says "the baby".
 
-**The name Hải.** The *h* of Portuguese is silent, so *Hải* on paper is read *Ai*, and *ai!* is "ouch!". The sound _h_ is written *r* at the start of a word, so his name becomes *Raí*, as the footballer. The joke is in units 1 and 2, and comes back only in 15 and 20.
+**The name Hải.** The *h* of Portuguese is silent, so *Hải* on paper is read *Ai*, and *ai!* is "ouch!". The joke needs the paper: Bia reads the name in her notebook, and Seu Raimundo reads it on the ticket. Who only hears the name says *Raí* at once. The sound _h_ is written *r* at the start of a word, so his name becomes *Raí*, as the footballer. The joke is in units 1 and 2, and comes back only in 15 and 20.
 
 **The name Socorro** is short for *Maria do Socorro*, and *socorro!* is also "help!". Unit 4 uses it, and then it rests.
 
@@ -93,10 +93,10 @@ Each night somebody sings on the deck. In the morning Hải asks: *Quem canta?* 
 **The clues.** Do not explain them before unit 19.
 
 - Unit 3: all look at the same place and say *Shhh!* Bia says *Não sei*. The text says: *Bia sabe*.
-- Unit 4: each person answers *Não sou eu*, and that is true. Nobody asks him.
+- Unit 4: each person answers *Não sou eu*, and that is true. Only Bia asks him, and his *não* comes too fast.
 - Unit 6: Bia has a list of suspects. One line is covered with her hand.
 - Unit 9: they all praise "the song", but one says sad and one says funny.
-- Unit 10: on the photo of the wedding Hải holds a microphone. He says: "It is a lamp."
+- Unit 10: on the photo of the wedding Hải holds a microphone. He says: "It is a lantern", *uma lanterna*.
 - Unit 12: the notebook has a high voice, a low voice and an old voice.
 - Unit 13: he hums while he repairs the engine. He does not notice it. All others stop their work.
 - Unit 17: Bia asks how one says "sleep, my child" in Vietnamese. He says: *Ầu ơ*. She writes: *Au, ô*. She had the word already.
@@ -137,9 +137,9 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 ### 1. Meu nome é...
 
 - Goal: greet a person, say your name, ask for a name.
-- Happens: the port of Manaus, Wednesday morning. Bia writes the names of all passengers. Hải writes his name for her, and she reads *Ai*: ouch. With an *r* it works. A man with the cap of a captain gives orders at the door. He is a passenger.
+- Happens: the port of Manaus, Wednesday morning. Bia writes the names of all passengers. Hải writes his name for her, and she reads *Ai*: ouch. With an *r* it works. A man with the cap of a captain reads the tickets at the door, and reads *Ai* too. He is a passenger.
 - Pattern: *Meu nome é ... Eu sou ...* Second small thing: *não* before the verb.
-- Words: *oi, bom dia, tchau, prazer, obrigado / obrigada, sim, não, eu, você, sou, é, meu nome é, como é seu nome?*
+- Words: *oi, tudo bem?, bom dia, tchau, prazer, obrigado / obrigada, sim, não, eu, você, sou, é, meu nome é, como é seu nome?*
 - Sound: the first vowel through the nose, *não*. *R* at the start is _h_, and *h* is nothing. Real: the board at the boat. Culture: Raí and his brothers.
 - In Portugal: *Chamo-me ...*
 - Surprise: the boat is *Esperança II*. Where is *Esperança I*? Seu Raimundo looks at the river.
@@ -151,7 +151,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - Happens: Hải looks for his bed. On this boat one has a hammock, and his hammock is in Vietnam. He buys one at the last minute, without a rope. Seu Raimundo gives him one. He makes a perfect knot and falls: *Ai!* "Yes", says Bia, "that is your name."
 - Pattern: *está no ..., está na ...* Second small thing: *estou*.
 - Words: *onde?, estou, está, no / na, aqui, ali, desculpa, o barco, o rio, a rede, a corda, o banheiro, a cozinha, a porta*.
-- Sound: *de* and *te* at the end are "jee" and "chee"; the weak *o* is "oo". Real: the signs of the decks. Culture: how one hangs a hammock on this boat.
+- Sound: *de* and *te* at the end are "jee" and "chee"; the weak *o* is "oo". One line says that *está* is often *tá* in quick talk; the book writes *está*. Real: the signs of the decks. Culture: how one hangs a hammock on this boat.
 - In Portugal: *a casa de banho*.
 - Surprise: *Esperança I* is *no rio*. *No* is "on" and also "in". And the pilot is here: Seu Raimundo.
 - Covers: a1-estar-place, a1-em-no, a1-hear-place, a1-read-sign.
@@ -195,7 +195,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - Happens: Óbidos, where the river is narrow. Hải makes Bia his assistant, and they fill in a page for each suspect. She covers one line with her hand. In the evening she says *tu* to him.
 - Pattern: units 1 to 5 as questions. Second small thing: *tu* with its verb, to understand.
 - Words: *o caderno, a página, a pergunta, a resposta, o nome, o país, a cidade, o telefone, o segredo, sei, talvez, ainda não*.
-- Sound: the voice of a real question. Real: a page of the notebook. Culture: *tu* and *você* on one map of Brazil.
+- Sound: the voice of a real question. Real: a page of the notebook. An *r* before a consonant is breathed: *caderno*. Culture: Óbidos, the throat of the river.
 - In Portugal: *tu* for friends, *você* can sound cold.
 - Surprise: the second night. A woman sings near the kitchen. Hải is awake, jumps up, runs, and stands before a pot and an empty kitchen.
 - Covers: a1-write-form, a1-tu, a1-hear-slow, a1-repair.
@@ -207,8 +207,8 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - Pattern: *Onde fica ...? Fica ...* Second small thing: *perto de, em frente a*.
 - Words: *fica, a rua, o mercado, a praça, a igreja, a farmácia, à direita, à esquerda, em frente, perto, longe, reto, depois, a esquina*.
 - Sound: *r* and *rr*: *caro, carro*. Real: a map in words. Culture: two rivers of two colours meet at Santarém too.
-- On the river: *Fica bem ali*, which can be far.
-- Surprise: the guitar player says: "I play. I do not sing. But last night I heard a man on the telephone. He sang a sad song and it came from your boat." He means the first night.
+- In Portugal: *sempre em frente* more than *reto*. (*Fica bem ali*, which can be far, has only jokes as a source.)
+- Surprise: the guitar player says: "I play. I do not sing. But on Wednesday night a friend called me from your boat, and a man sang in the telephone, a sad song."
 - Covers: a1-way, a1-ficar, a1-place, a1-hear-request.
 
 ### 8. Que horas são?
@@ -228,20 +228,20 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - Happens: a hot afternoon after Santarém. All talk of music. Hải says: "I do not like music", and his foot moves with it. Jaqueline has a speaker, and three songs play at one time. The deck finds a rule: *a gente* listens to one song each.
 - Pattern: *Gosto de ..., gosto do ..., gosto da ...* Second small thing: *a gente gosta*.
 - Words: *gostar de, a gente, dançar, ouvir, ler, jogar dominó, o jogo, muito, pouco, triste, alegre, porque, também não, a voz*.
-- Sound: *o* and *a* melt with *de*. Real: a list of songs, invented. Culture: *carimbó* and *brega* of Pará.
-- On the river: *Égua!* for surprise, in Pará.
-- Surprise: "What a sad song on Wednesday", says one. "Sad? It was funny", says another. Hải writes: one of the two lies.
+- Sound: *eu jogo* open, *o jogo* round. Real: a list of songs, invented. Culture: *carimbó* and *brega* of Pará.
+- On the river: *Égua!* for surprise, in Pará. The note says that it is a word of the region: in other places it can be a strong word. The reader from Belém must agree.
+- Surprise: Wednesday's song is sad, says one. It is cheerful, says another. "The voice is sad. The face is cheerful." "Whose face?" "Ah... of the moon." And all of them say: *A gente não sabe.*
 - Covers: a1-likes, a1-gostar, a1-too, a1-a-gente.
 
 ### 10. A família
 
 - Goal: speak about your family, with a photo.
-- Happens: they show photos on the telephone. Seu Raimundo has one of a young woman with a pan, and Dona Socorro has the same photo without him. Hải shows the wedding of his sister. In his hand there is "a lamp".
+- Happens: they show photos on the telephone. Seu Raimundo has one of a young woman with a pan, and Dona Socorro has the same photo without him. Hải shows the wedding of his sister. In his hand there is "a lantern".
 - Pattern: *Tenho uma irmã. Ela tem 30 anos.* Second small thing: *meu, minha, dele, dela*.
 - Words: *a família, a mãe, o pai, a irmã / o irmão, a filha / o filho, a avó / o avô, casado / casada, tenho, o ano, a foto, meu / minha, seu / sua, dele / dela, o bebê*.
-- Sound: *avó* and *avô*, open and closed. Real: a message of Hạnh. Culture: many names in one family.
+- Sound: *avó* and *avô*, open and closed. Real: a message of Hạnh. Culture: the surname of the mother and of the father.
 - In Portugal: *a minha irmã*, *o telemóvel*.
-- Surprise: Hạnh writes: *Você canta para o bebê?* Hải puts the telephone away.
+- Surprise: Hạnh writes: *Você canta para o bebê?* Hải puts the telephone away. And on the photo of Dona Socorro there is still a hand of the man: "Of the photographer", she says.
 - Covers: a1-tell-people, a1-ter, a1-possessive, a1-read-message.
 
 ### 11. Todo dia
@@ -338,7 +338,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - Happens: midnight, silence, forty people who do not sleep and wait. Hải opens the notebook of Bia. On page one stands: *Noite 1: au, ô.* He reads it aloud and hears his mother. He counts: four nights, four voices, and the first one is his. *Sou eu.* He tells about the wedding. Nobody laughs.
 - Pattern: *porque, então, mas*. Second small thing: all verbs with *a gente*.
 - Words: *então, esquecer, lembrar, a palavra, a vergonha, a verdade, sozinho / sozinha, acordado / acordada, o silêncio, começar, o casamento, rir, chorar, primeiro*.
-- Sound: a pause before the last word. Real: page one of the notebook. Culture: people can sing in their sleep. Only with a source.
+- Sound: a pause before the last word. Real: page one of the notebook. Culture: people can sing in their sleep. The source is at the end of this file.
 - On the river: none. The page needs the silence.
 - Surprise: he sings awake, and at the second line he forgets the words. The deck goes on for him: *au, ô, au, ô*. A new passenger comes from a cabin and asks: *Quem canta?* And they say: *A gente.*
 - Covers: a1-join, a1-a-gente, a1-verbs-ar.
@@ -368,5 +368,5 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - The trip: a [travel report of 2018](https://roraimaonlinee.blogspot.com/2018/05/de-manaus-belem-de-barco-como-e-fazer.html) with the times of the towns, a [report of April 2025](https://finnsaway.com/riverboat-adventure-on-the-amazon-river-from-manaus-to-belem/) with the poles of Juruti, and Wikivoyage, [Voyaging along the Amazon River](https://en.wikivoyage.org/wiki/Voyaging_along_the_Amazon_River).
 - The clock: Wikipedia, [Time in Brazil](https://en.wikipedia.org/wiki/Time_in_Brazil).
 - *Tu* and *você*: L. B. da Costa, [Variação dos pronomes "tu"/"você" nas capitais do Norte](https://alib.ufba.br/sites/alib.ufba.br/files/dissertacao_variacaopronomestuvoce.pdf), Universidade Federal do Pará, 2013, tables 4 and 11.
-- The speech of the north: Wikipedia, [Dialeto nortista](https://pt.wikipedia.org/wiki/Dialeto_nortista). People who speak in their sleep: Wikipedia, [Sleep-talking](https://en.wikipedia.org/wiki/Sleep-talking). For singing it names only the Dormouse in _Alice_. Unit 19 needs a better source.
+- The speech of the north: Wikipedia, [Dialeto nortista](https://pt.wikipedia.org/wiki/Dialeto_nortista). People who speak in their sleep: Wikipedia, [Sleep-talking](https://en.wikipedia.org/wiki/Sleep-talking). For singing it names only the Dormouse in _Alice_. People can sing in their sleep: K. Kimura and others, [Sleep 1997, 20(10), 891 to 894](https://doi.org/10.1093/sleep/20.10.891), describe a woman of 72 who talked and sang in REM sleep, once the words of a song for about 3 minutes. Read only as an abstract. The known cases are patients, so unit 19 says that it is rare, and says nothing about other people.
 - The lullaby: Wikiquote, [Ca dao hát ru](https://vi.wikiquote.org/wiki/Ca_dao_h%C3%A1t_ru). The song of the fish: [Instituto Butantan](https://butantan.gov.br/bubutantan/como-pode-um-peixe-vivo-viver-fora-d%E2%80%99agua-fria-a-ciencia-por-tras-da-cantiga-popular).

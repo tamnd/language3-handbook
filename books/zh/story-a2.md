@@ -1,6 +1,6 @@
 # The note on the door: the plan of book 2
 
-Units 1 to 12 are written, and the table says what is in them. Units 13 to 24 are a plan. The rules of [story.md](story.md) stay, and so do the people.
+Units 1 to 18 are written, and the table says what is in them. Units 19 to 24 are a plan. The rules of [story.md](story.md) stay, and so do the people.
 
 ## The story
 
@@ -28,7 +28,7 @@ The end is the evening before the Spring Festival. Everybody comes to Guangzhou,
 
 ## The size
 
-Units 1 to 6 have 14 new words and 7 signs to write in each, and units 7 to 24 have 15 and 7. With book 1 that makes 621 words to use and 326 signs to write. Level A2 asks for 620 and 320. The units 6, 12, 18 and 24 are reviews with a small test. A `real` text grows from a note to a page of 300 to 500 signs.
+Units 1 to 6 have 14 new words, units 7 to 12 have 15, unit 13 is a lighter one with 11, units 14 to 18 have 14, and units 19 to 24 have 15. Each unit has 7 signs to write. This book then has 345 words to use, and the check asks for 340. With the 267 words of book 1 it makes 612, and 326 signs to write. Level A2 names 620 and 320, so eight more words can go into units 19 to 24. The units 6, 12, 18 and 24 are reviews with a small test. A `real` text grows from a note to a page of 300 to 500 signs.
 
 ## Facts of units 1 to 6
 
@@ -45,10 +45,21 @@ Units 1 to 6 have 14 new words and 7 signs to write in each, and units 7 to 24 h
 - **对面老板:** he has the noodle shop across the street, with wheat noodles (面) and three dishes on the menu. He knew Xiaomei from the first moment. Each of them has now looked at the shop of the other in dark glasses. He stands in the photo of unit 9, because he likes free tea.
 - **The second note:** 先等，再放. It means the garlic: the oil must cool for one minute. 阿明 thinks that it means him. The soup is good from now on, and seven people eat and pay on one day.
 - **The bowl for a friend:** 阿明 buys it for the first time in unit 8. His bicycle stays at the door. In the storm of unit 11 he carries one too, and in the morning the clean, empty bowl stands at the door of the shop.
-- **The photo:** twenty students with empty bowls and free tea. Xiaolan sees that it is false, and she does not say it. Auntie Chen knew of the free tea before her.
+- **The photo:** twenty students with empty bowls and free tea. Xiaolan sees that it is false, and she does not say it. In a chat without Xiaomei the others speak about it, so she learns only in unit 20 that all of them saw it. Auntie Chen knew of the free tea before her.
 - **The video:** a million people watched it, and it made the bicycle famous. Two of the first five views came from the two phones of 阿明's mother, and he says 我妈妈, not her name. One comment asks who is at the window on the fourth floor. 阿明 does not answer it.
 - **The storm:** October 2027. Xiaolan wanted to fly to Guangzhou, and the flight was cancelled. She wants to come later. Xiaomei saw the light on the fourth floor. The lift is still broken.
 - **The purse:** forty yuan, a key and a photo of Xiaolan. It came back with the third note, 别走, which smells of tea like the first one. Only 阿明 knew that Xiaomei wanted to go. He does not say who found the purse. The fridge in her room is broken since the storm.
+
+## Facts of units 13 to 18
+
+- **The money:** late in October Xiaomei asks a bank for 5,000 yuan. The answer comes in two weeks. She wrote 李小兰 as the person to ask, and on the next day the bank called Xiaolan. So Xiaolan knows it since then. Unit 20 must say what the bank answered.
+- **The fridge:** the landlord took it away for repair, with her identity card in it. 阿明 brought the card, and he was in time.
+- **The parcel:** Xiaolan sent sour bamboo shoots made at home. The guests got them in the soup, and that is the salt of the fourth note.
+- **The two old men:** in November the father wrote "gui" in his phone, wanted Guilin and bought tickets to Guiyang. Wang said three times that it was wrong. In a shop in Guiyang the father said that his daughter cooks better than he does. "Don't tell her." Wang knows it.
+- **The evening of the stories:** 对面老板 said that he had never been in her shop. She found out that he came in August, and since then they are nearly friends. 阿明 told of a friend who cooked on a boat for forty years and eats the noodles each day: "They are a bit cold." The others did not believe it at first.
+- **The fourth note:** 又咸了. Xiaomei hung up eight notes of her own. The house answered them, and below one there is a question mark on paper that smells of tea. She said sorry on the door.
+- **The bad line:** Xiaomei understood that Tom had left, and Xiaolan that the shop was closed. Tom had only gone the wrong way, and Xiaomei had closed the window. She ended the chat with 没事.
+- **Tom in Guangzhou:** December. Xiaolan sent him to look. He saw the empty shop at eleven in the morning and promised nothing, but he did not tell. The street won 1:0. The shoe shop owner was the coach, 对面老板 made the goal, Xiaomei gave him the ball, and Tom's head saved the last one. Somebody clapped on the fourth floor, and Xiaomei saw only the cat.
 
 **Pinyin:** a word has pinyin only in the first two units that use it, with book 1 and book 2 counted together. Signs, menus, tickets, chats and notes have none.
 
@@ -68,12 +79,12 @@ Units 1 to 6 have 14 new words and 7 signs to write in each, and units 7 to 24 h
 | 10. 越来越有名 | 阿明 makes a video. A million people see it. They all ask about his bicycle. | 最, 更, 越来越; 我不同意 | 最 更 越来越 其实 可能 视频 拍 评论 新闻 节目 有名 流行 网红 同意 讨厌 | 更 越 视 拍 名 新 同 | a2-zui-geng, a2-hear-video, a2-opinion |
 | 11. 台风要来了 | A storm comes. The city stands still. One light is on, on the fourth floor. | 快要……了, 要……了 | 台风 刮风 停 阴天 晴 快要 夏天 秋天 海 通知 关门 注意 安全 航班 取消 | 风 停 夏 秋 晴 海 通 | a2-soon, a2-hear-announcement |
 | 12. 丢了 | Her purse is gone, and she wants to go home. In the morning it hangs at the door, with a note: 别走. Review. | 找到, 看完, 写错, 听懂 | 丢 找到 看见 捡 发现 完 坏 错 记得 到处 钱包 护照 警察 赶快 放心 | 丢 完 坏 错 记 得 到 | a2-result, a2-problem |
-| 13. 三个窗口 | Bank, post office, bank again. Each window sends her to the next one. | 教, 问, 告诉, 借 + person + thing | 银行 邮局 寄 包裹 取 借 教 填 表 身份证 排队 窗口 卡 服务 | 银 行 寄 借 教 填 告 | a2-two-things, a2-service |
-| 14. 两个老人坐火车 | The father and Wang travel. One planned the trip, and one is sure that the train is the wrong one. He is right. | 是……的 | 火车 高铁 座位 行李 时刻表 出发 到达 旅行 酒店 风景 司机 检查 地图 拍照 古老 | 座 位 李 旅 店 图 司 | a2-shi-de, a2-read-find |
-| 15. 你吃过吗？ | Everybody tells what he has eaten, seen and never dared. One story is not true. Whose? | verb + 过; 从来没 | 过 尝 从来 敢 游泳 爬山 山 河 船 鱼 熊猫 动物 树 特别 有趣 | 尝 山 河 船 鱼 树 动 | a2-guo, a2-experience |
-| 16. 又咸了 | The fourth note. Xiaomei gets angry and hangs up her own notes. The house answers. | 又 and 再; 别 and 不要 | 又 咸 习惯 抽烟 禁止 停车 规定 吵 小声 麻烦 垃圾 扔 门口 敲门 道歉 | 又 吵 声 扔 敲 麻 烦 | a2-you-zai, a2-dont |
-| 17. 如果你在这里 | A bad line, and a call that both sisters understand wrongly. | 如果……就, 的话 | 如果 就 信号 充电 打错 转告 联系 约 见面 安排 决定 机会 消息 聊天 想念 | 如 果 就 约 决 定 消 | a2-if-then, a2-phone |
-| 18. 一比零 | The street plays football against the other street. Tom is in goal, to everybody's surprise. Review. | 一……就, 才; 让, 请, 叫 | 才 让 身体 锻炼 跑步 足球 比赛 赢 输 腿 手 脚 受伤 健康 教练 | 才 让 身 体 跑 脚 球 | a2-as-soon, a2-ask-let, a2-plan |
+| 13. 三个窗口 | Bank, post office, bank again. The identity card is in the fridge, and the fridge is away. | 教, 问, 告诉, 借 + person + thing | 银行 借 填表 身份证 邮局 寄 包裹 取 窗口 排队 教 | 银 行 寄 借 教 填 告 | a2-two-things, a2-service |
+| 14. 两个老人坐火车 | The father and Wang want to see Guilin, and the train goes to Guiyang. Wang says so three times, and he is right. | 是……的 | 火车 高铁 座位 行李 检查 时刻表 出发 到达 地图 司机 旅行 酒店 风景 拍照 | 座 位 李 旅 店 图 司 | a2-shi-de, a2-read-find |
+| 15. 你吃过吗？ | Everybody tells what he has eaten, seen and never dared. One story is not true. Whose? | verb + 过; 从来没 | 山 河 船 树 爬山 动物 熊猫 鱼 游泳 过 尝 从来 敢 特别 | 尝 山 河 船 鱼 树 动 | a2-guo, a2-experience |
+| 16. 又咸了 | The fourth note. Xiaomei gets angry and hangs up her own notes. The house answers. The salt came from her sister's parcel. | 又 and 再; 别 and 不要 | 禁止 抽烟 停车 垃圾 扔 规定 习惯 吵 小声 敲门 又 咸 麻烦 道歉 | 又 吵 声 扔 敲 麻 烦 | a2-you-zai, a2-dont |
+| 17. 如果你在这里 | A bad line, and a call that both sisters understand wrongly. At midnight everybody knows a thing that is not true. | 如果……就, 的话 | 信号 充电 打错 转告 消息 联系 约 见面 聊天 想念 如果 就 决定 机会 | 如 果 就 约 决 定 消 | a2-if-then, a2-phone |
+| 18. 一比零 | Xiaolan sends Tom to look. The street plays football against the next street. Tom is in goal, to everybody's surprise. Review. | 一……就, 才; 让, 请, 叫 | 足球 比赛 赢 输 教练 身体 腿 脚 受伤 健康 锻炼 跑步 才 让 | 才 让 身 体 跑 脚 球 | a2-as-soon, a2-ask-let, a2-plan |
 | 19. 穿黑衣服的人 | Who writes the notes? Everybody describes somebody else. | sentence + 的 + thing | 介绍 头发 长 短 戴 眼镜 穿 帽子 性格 热情 耐心 同事 像 个子 害羞 | 长 短 穿 戴 眼 镜 像 | a2-de-relative, a2-write-describe |
 | 20. 我有事 | Xiaomei tells her sister the truth. Her sister knew it for months: 阿明 is the son of Auntie Chen. | 虽然……但是, 不过 | 虽然 但是 不过 原来 明白 帮助 解释 勇敢 重要 事情 当然 一定 原谅 后来 真话 | 虽 然 但 情 重 当 原 | a2-although-but, a2-tell-past |
 | 21. 四楼 | She goes up. The door is open, the pot of the shop is easy to smell, and a bowl from the shop stands on the table. It is cold. | 上来, 下去, 拿过来 | 上来 下来 过来 进去 楼梯 推 拉 扶 步 抱 花 瓶子 关心 年纪 故乡 | 推 拉 步 花 抱 关 梯 | a2-direction, a2-write-past |

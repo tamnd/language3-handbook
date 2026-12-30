@@ -1,0 +1,1 @@
+- Added: the first Portuguese book for Vietnamese speakers (A1), units 1 to 3.

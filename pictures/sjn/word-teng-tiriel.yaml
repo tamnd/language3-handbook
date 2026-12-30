@@ -1,0 +1,23 @@
+id: sjn/word-teng-tiriel
+file: word-teng-tiriel.svg
+title: 'Tengwar: tíriel'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 315
+height: 167
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word tíriel in tengwar.'
+  vi: 'Từ tíriel viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 tíriel。
+people: 'no'
+language: sjn
+role: icon
+sha256: e00d8d40d8ba925cc50766bec0310d16a54fa7297ecdc710c58da3308945cf83
+retrieved: '2026-12-31'

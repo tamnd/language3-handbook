@@ -2,6 +2,7 @@
 
 import json
 import pathlib
+import re
 import shutil
 import tempfile
 import unittest
@@ -48,6 +49,24 @@ class Lesson(unittest.TestCase):
         book = Book(ROOT / "books/vi/en/a1")
         table = lesson.blocks(["| a | b |", "| --- | --- |", "| c | d |"])[0]
         self.assertEqual((table.kind, tracks.lines_of(table, book)), ("table", []))
+
+    def test_a_table_can_have_empty_cells(self):
+        """An empty cell in the corner keeps its column, and a head with only empty cells is no head."""
+        rows = lambda *lines: lesson.blocks([lines[0], "| --- | --- | --- |", *lines[1:]])[0].lines
+        self.assertEqual(rows("| | he | she |", "| near | hic | haec |"), [["", "he", "she"], ["near", "hic", "haec"]])
+        self.assertEqual(rows("|| he | she |", "| near | hic ||", "| far |"), [["", "he", "she"], ["near", "hic", ""], ["far", "", ""]])
+        self.assertEqual(rows("| | | |", "| 1 | 2 | 3 |"), [["", "", ""], ["1", "2", "3"]])
+        book = Book(ROOT / "books/vi/en/a1")
+        plain, headed = (lesson.blocks([x, "| --- | --- |", "| 1 | 2 |"])[0] for x in ("| | |", "| | b |"))
+        self.assertEqual([Writer(book).b_table(x, 1).startswith("#plaintable(head: true") for x in (plain, headed)], [False, True])
+        self.assertEqual(["<thead>" in Epub(book).b_table(x, 1) for x in (plain, headed)], [False, True])
+
+    def test_a_line_after_the_sounds_stays_with_them(self):
+        """In Korean unit 6, the line about two sounds stood alone at the left, over the cards to play."""
+        book = Book(ROOT / "books/vi/en/a1")
+        parts = lambda *lines: [x.endswith("glue: true)") for x in re.split(r" \+ (?=[nwa]\()", Writer(book).items(lesson.blocks(lines), 1))]
+        self.assertEqual(parts("::: say", "a | b", ":::", "About a.", "::: role", "You", "- Ask.", ":::"), [True, False, False])
+        self.assertEqual(parts("Now play it.", "::: role", "You", "- Ask.", ":::"), [True, False])
 
 
 class Song(unittest.TestCase):
@@ -115,6 +134,17 @@ class Meanings(unittest.TestCase):
             self.assertEqual(found["xoa"], [("one", 1), ("two", 2)])
 
 
+class LinePicture(unittest.TestCase):
+    def test_a_whole_line_stands_below_its_word(self):
+        with tempfile.TemporaryDirectory() as t:
+            folder = pathlib.Path(t) / "sjn/en/f2"
+            shutil.copytree(ROOT / "books/sjn/en/f2", folder)
+            book = Book(folder, ROOT / "pictures")
+            self.assertEqual([book.wide(x) for x in ("word-teng-line-4", "word-teng-daer", "", None)], [True, False, False, False])
+            block = next(b for x in book.lessons for b in x.blocks if b.kind == "words" and "word-teng-line-4" in "".join(b.lines))
+            self.assertIn("wide: true", Writer(book).b_words(block, 6))
+
+
 class Order(unittest.TestCase):
     """The list of all words has the order of a dictionary of its language."""
 
@@ -126,6 +156,7 @@ class Order(unittest.TestCase):
             "sjn": "adan ionn sardh sell sûl û ú-chenion",
             "es": "año árbol nada niño noche ñu ojo",
             "pt": "a_água amigo a_avó o_avô cá o_café a_irmã_mais_velha o_irmão a_mãe não o_nariz o_pão o_pau a_rede tu",
+            "it": "l'acqua un'amica l'amico il_biglietto il_caffè c'è chi la_città gli_gnocchi i_guanti il_libro lo_zio",
             "ko": "가 가나 각 까 나 물 사과 우유",
             "en": "bus_driver bye my Sunday to_go",
             "ja": "ありがとう いいえ {絵|え} {鍵|かぎ} かさ {学校|がっこう} コーヒー この タオル {誰|だれ} {日本|にほん} はい",
@@ -210,6 +241,22 @@ class Pages(unittest.TestCase):
         self.assertLessEqual(max(self.pages(*some)), 3)
         chain = [f"part({a}) + part(60, chain: \"talk\") + part(60, chain: \"talk\") + part({b}, alone: true) + w(block(height: 40mm))" for a in range(20, 220, 60) for b in (60, 120)]
         self.assertLessEqual(max(self.pages(*chain)), 3)
+
+    def test_a_long_talk_goes_on_in_the_next_column_and_on_the_next_page(self):
+        """A talk of 16 to 34 lines is higher than one column, and it can start at each height of the page."""
+        text = "#let line(i) = (person: calc.rem(i, 2), target: [When I was twenty-four, I opened my own café. It was full every day.#context [#metadata((i, here().page(), here().position().x / 1mm, here().position().y / 1mm)) <x>]], notes: ())\n"
+        cases = [(before, n) for before in (0, 90, 170, 230) for n in (6, 16, 20, 34)]
+        talk = "talk(title: [The first café], people: ((n: 0, name: [Linh], face: none), (n: 1, name: [Sam], face: none)), lines: range({}).map(line), translation: [{}]).flatten()"
+        code = "".join(f"#flow(step(unit: {i}, n: 1, name: [Listen], title: [Rain]) + w(block(height: {before}mm, width: 100%)) + {talk.format(n, 'It was full every day. ' * 40)} + n(block(height: 30mm)))\n#pagebreak()\n" for i, (before, n) in enumerate(cases))
+        at = self.typst(text + code)
+        for before, n in cases:
+            lines, at = at[:n], at[n:]
+            self.assertEqual([x[0] for x in lines], list(range(n)))
+            place = [(page, x > 105, y) for _, page, x, y in lines]
+            self.assertEqual(place, sorted(place), (before, n))         # down the left column, down the right column, then the next page
+            self.assertLess(max(y for *_, y in lines), 280, (before, n))
+            self.assertLessEqual(lines[-1][1] - lines[0][1], 1 if n < 30 else 2, (before, n))
+        self.assertEqual(at, [])
 
     def test_the_last_step_leaves_the_second_column_empty(self):
         """The last units of a book end with a long check of oneself."""
