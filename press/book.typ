@@ -116,7 +116,7 @@
 }
 
 // What it costs to cut a block: between the two columns of a page, between two pages, and more if fewer than two items stand alone.
-#let cuts = (talk: (3, 30, 12), words: (6, 40, 12), story: (1, 12, 6), signs: (1, 4, 14), parts: (0, 16, 0))
+#let cuts = (talk: (3, 30, 12), words: (6, 160, 12), story: (1, 12, 6), signs: (1, 4, 14), parts: (0, 16, 0))
 
 // Sets the parts of a unit on pages. It tries all good places for the end of a page and takes the way with few pages, equal pages, and few cuts in a block. The numbers in it are in mm.
 #let flow(unit: "", running: [], own: none, items) = context {
@@ -151,7 +151,7 @@
     let g = atoms.at(i)
     if g.kind == "step" { return 0 }
     if i > 0 and (atoms.at(i - 1).kind == "step" or atoms.at(i - 1).hold) { return 200 }
-    if g.chain == none or g.at == 0 { return if way == 0 { 0 } else if g.h < 14 { 30 } else { 6 } }      // a short remark stays on the page of the thing that it is about
+    if g.chain == none or g.at == 0 { return if way == 0 { 0 } else if g.h < 18 { 30 } else { 6 } }      // a short remark stays on the page of the thing that it is about
     let c = cuts.at(g.chain)
     if g.tail { return if way == 0 { 0 } else { 25 } }
     c.at(way) + if calc.min(g.at, g.of - g.at) < 2 { c.at(2) * (1 + 2 * way) } else { 0 }
@@ -431,7 +431,14 @@
     text(size: 13pt, weight: 700, x.word); h(1.4mm); text(size: 8pt, fill: quiet, x.name); linebreak(); text(size: 8.8pt, x.meaning)
   }))
 }
-#let say(columns: 3, qr: none, intro: [], items: ()) = { if intro != [] { block(below: 3mm, intro) }; headline(qr, context grid(columns: (1fr,) * columns, column-gutter: 3mm, row-gutter: 3mm, ..items.map(p => text(size: 11.6pt, weight: 600, p.join(text(fill: accent.get(), weight: 400)[#h(1.2mm)/#h(1.2mm)]))))) }
+// Words to say side by side. A word never breaks, and as many pairs stand in a row as have room.
+#let say(qr: none, intro: [], items: ()) = { if intro != [] { block(below: 3mm, intro) }; headline(qr, context layout(size => {
+  let whole(x) = if measure(text(size: 11.6pt, weight: 600, x)).width < size.width { box(x) } else { x }
+  let pairs = items.map(p => text(size: 11.6pt, weight: 600, p.map(whole).join(text(fill: accent.get(), weight: 400)[#h(1.2mm)/#h(1.2mm)])))
+  let widest = calc.max(0mm, ..pairs.map(p => measure(p).width))
+  let k = if widest * 3 + 8mm <= size.width { 3 } else if widest * 2 + 4mm <= size.width { 2 } else { 1 }
+  grid(columns: (1fr,) * k, column-gutter: 3mm, row-gutter: 3mm, ..pairs)
+})) }
 
 // ---- Exercises
 

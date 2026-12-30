@@ -125,7 +125,7 @@ class Writer:
             else:
                 wide = b.kind in WIDE
                 near = "7mm" if b.kind == "h3" else {"h3": "2.4mm", "p": "2.6mm"}.get(before, "5.6mm")
-                glue = b.kind in ("h2", "h3") or b.kind == "p" and after and after.kind in (*LEADS_TO, "talk", "song")
+                glue = b.kind in ("h2", "h3") or b.kind == "p" and after and after.kind in (*LEADS_TO, "talk", "song") or b.kind in ("ul", "tones", "pitch") and after and after.kind == "say"
                 out.append(f"{'w' if wide else 'a' if b.kind in ('pattern', 'song') else 'n'}([{text}], gap: {near}, glue: {'true' if glue else 'false'})")
             before = b.kind
         return " + ".join(out) or "()"
@@ -196,7 +196,7 @@ class Writer:
         grid, places = square([plain(a) for a, _ in rows])
         self.key.append((u, b.title, [f"*{a}*: {self.labels['row']} {y}, {self.labels['column']} {x}, {self.labels[way]}" for (a, _), (y, x, way) in zip(rows, places)]))
         hint = " ".join(x for x in b.lines if x.strip() and " | " not in x)
-        return f"#puzzle(title: {self.x(b.title)}, hint: {self.x(hint)}, grid-rows: {self.list(self.list(s(c) for c in r) for r in grid)}, words: {self.list(self.x(m) for _, m in rows)})"
+        return f"#puzzle(title: {self.x(b.title)}, hint: {self.x(hint)}, grid-rows: {self.list(self.list(self.target(c) for c in r) for r in grid)}, words: {self.list(self.x(m) for _, m in rows)})"
 
     def b_smile(self, b, u):
         return f"#smile(title: {self.x(b.title)})[{self.flow(b.lines, u)}]"
@@ -260,9 +260,7 @@ class Writer:
     def b_say(self, b, u):
         intro = " ".join(x for x in b.lines if x.strip() and " | " not in x)
         rows = [x for x in b.lines if " | " in x]
-        longest = max((len(plain(x)) for x in rows), default=0)
-        columns = 3 if longest < 15 else 2 if longest < 26 else 1
-        return f"#say(columns: {columns}, qr: {self.qr(b)}, intro: {self.x(intro) if intro else '[]'}, items: " + self.list("(" + ", ".join(self.target(x) for x in line.split(" | ")) + ",)" for line in rows) + ")"
+        return f"#say(qr: {self.qr(b)}, intro: {self.x(intro) if intro else '[]'}, items: " + self.list("(" + ", ".join(self.target(x) for x in line.split(" | ")) + ",)" for line in rows) + ")"
 
     def b_pitch(self, b, u):
         out = []
