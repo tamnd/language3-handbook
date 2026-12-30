@@ -1,0 +1,28 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees, and `search` has words to search with.
+cover: {show: a street of Ostia Antica with brick houses and pines in warm light, search: [Ostia Antica street, Ostia Antica Via di Diana, Ostia Antica Casa di Diana]}
+opener-1: {show: a street in Ostia Antica with the open fronts of shops and bars, search: [Ostia Antica Via di Diana, Ostia Antica shops street]}
+story-1: {show: a raven that looks at the camera, search: [common raven portrait, Corvus corax]}
+culture-1: {show: the bar counter of the House of the Wine Bar in Ostia, search: [Ostia Antica Thermopolium counter, Ostia Caseggiato del Termopolio]}
+word-aqua: {show: a Roman water basin or a fountain in Ostia or Pompeii with water, search: [Pompeii street fountain, Roman fountain water]}
+word-malum: {show: one red apple on a plain ground, search: [red apple, single apple]}
+word-corvus: {show: a whole raven, black, from the side, search: [common raven, Corvus corax]}
+face-felix: {show: "a drawn man of 23 with dark curls, a tunic and wet hair, a little worried", search: [drawing]}
+face-tacita: {show: "a drawn woman of 20 with brown hair tied back and a simple tunic, her mouth open to speak", search: [drawing]}
+face-hilara: {show: "a drawn woman of 45 with grey in her dark hair and a serious face", search: [drawing]}
+face-albus: {show: a drawn black raven with his head to one side, search: [drawing]}
+opener-2: {show: ships or the ruins of the harbour at Ostia or Portus, or the river Tiber near Ostia, search: [Portus Romae ruins, Ostia Antica Tiber, Fiumicino Portus hexagonal basin]}
+story-2: {show: a cock with a red comb that crows, search: [crowing rooster, rooster crowing]}
+culture-2: {show: a mosaic floor of a shipping office on the Piazzale delle Corporazioni in Ostia, search: [Piazzale delle Corporazioni mosaic, Ostia Navicularii mosaic]}
+word-vir: {show: a painted mummy portrait of a man from Roman Egypt, search: [Fayum mummy portrait man]}
+word-femina: {show: a painted mummy portrait of a woman from Roman Egypt, search: [Fayum mummy portrait woman]}
+word-nauta: {show: a Roman mosaic or relief of sailors on a ship, search: [Ostia mosaic ship, Roman relief ship sailors]}
+word-gallus: {show: a whole cock from the side, search: [rooster, Gallus gallus domesticus male]}
+opener-3: {show: "a Roman painting of food, for example bread, fruit or a jug, from Pompeii or Herculaneum", search: [Pompeii fresco bread, Roman fresco still life food, Naples museum still life fresco]}
+story-3: {show: scratched letters on a plaster wall in Pompeii or Ostia, search: [Pompeii graffiti wall, Roman graffito plaster]}
+culture-3: {show: the bar counter with shelves in the Via di Diana in Ostia, search: [Ostia Thermopolium Via di Diana, Caseggiato del Termopolio counter]}
+word-panis: {show: a round Roman loaf cut into eight parts, search: [carbonized bread Pompeii, panis quadratus]}
+word-caseus: {show: a small round fresh cheese of sheep milk, search: [pecorino cheese, sheep cheese wheel]}
+word-oliva: {show: green olives in a bowl or on a branch, search: [green olives, olives branch]}
+word-mel: {show: honey that runs from a spoon or a honeycomb, search: [honey spoon, honeycomb]}
+word-vinum: {show: red wine in a simple cup or a glass, search: [red wine cup, red wine glass]}
+word-as: {show: a bronze as of the emperor Hadrian, search: [Hadrian as coin, Roman as coin bronze]}
