@@ -27,3 +27,4 @@ people:
   rufus: {name: Rūfus, age: 47, voice: m1, about: "A potter in Puteolī, and the father of Prūdēns. His name means red-haired, and he is bald. He likes the dead: they are quiet neighbours."}
   iuvenalis: {name: Iuvenālis, age: 80, voice: m2, about: "The oldest potter in Puteolī. His name means young. He brings flowers to a stone, and he has hidden a letter for ten years."}
   mater: {name: Māter, age: 40, voice: f3, about: "The mother of Tacita is called Tacita, too: silent. In twenty years nobody in her street has finished a sentence. She made a pot once, and she wrote her name on it."}
+  serenus: {name: Serēnus, age: 50, voice: m2, about: "The helmsman of the last ship. His name means clear sky. He has been afraid of storms for thirty years, and he has never seen one."}
