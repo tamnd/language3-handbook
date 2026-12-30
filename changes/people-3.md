@@ -1,0 +1,2 @@
+- Added: Drawings of 29 people of the A2 books and of the new units of the Spanish and Esperanto books.
+- Changed: The text of the Chinese shop owner fits the woman of the A1 book and the woman of the A2 book.

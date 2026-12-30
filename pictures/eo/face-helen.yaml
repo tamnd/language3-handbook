@@ -1,0 +1,32 @@
+id: eo/face-helen
+file: face-helen.svg
+title: 'Notionists: Helen'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Helen: a woman of about 57 with light hair to the chin, earrings and a blouse with flowers, who laughs.'
+  vi: 'Hình vẽ nét Helen: người phụ nữ khoảng 57 tuổi, tóc sáng màu dài ngang cằm, đeo khuyên tai, mặc áo hoa, đang cười.'
+  zh: Helen（线条画）：五十七岁左右的女人，浅色头发到下巴，戴耳环，穿花衬衫，在笑。
+people: 'no'
+language: eo
+role: face
+mood: normal
+options:
+  hair: '02'
+  body: '15'
+  nose: '06'
+  brows: '04'
+  eyes: '05'
+  lips: '25'
+sha256: 456f58ec152f8f92872b39a463dd604e398a1b46cb9feedb664c04ada491c988
+retrieved: '2026-12-31'
