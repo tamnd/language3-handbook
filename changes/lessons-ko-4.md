@@ -1,4 +1,0 @@
-- Added: Units 16 to 20 of the Korean course for Vietnamese speakers: the way and the bus, an illness, an appointment, the open door of room 4, and the graduation with a test and a self check. The A1 book is complete.
-- Added: The plan of the second Korean book, 24 units, with a list of the easy words that the first book left.
-- Fixed: Units 4 to 8 and 10 of the Korean course for Vietnamese speakers: three links that did not open or were weak, the sound of *팔*, a source for the warm floor, one word for the repairman, and twelve Korean sentences that did not sound natural or came too early. The clock in unit 8 no longer jumps by twelve minutes.
-- Fixed: Units 11 to 15 of the Korean course for Vietnamese speakers: two wrong answers in the key of unit 14, the rule for stems in *ㄹ* in unit 13, and lines that did not sound natural. The daughter of Imo is now one year old in the family photo, so that the ages agree.
