@@ -13,3 +13,5 @@ people:
   tacita: {name: Tacita, age: 20, voice: f1, about: "She works in the tavern as a slave, and she saves each coin to buy her freedom. Her name means silent. She talks all day."}
   hilara: {name: Hilara, age: 45, voice: f2, about: "The tavern is hers. Once she was a slave too. Her name means cheerful. Nobody has seen her laugh."}
   albus: {name: Albus, age: 9, voice: m1, about: "He is a raven, and he says what he hears. His name means white. Look at him."}
+  rogata: {name: Rogāta, age: 50, voice: f2, about: "She sells fish at the market and has four daughters. Her name is common in Africa and means asked for. Nobody asks her for a lower price twice."}
+  medicus: {name: Medicus, age: 60, voice: m2, about: "He is a doctor, and he comes when you call. He sees everything, except what is wrong."}
