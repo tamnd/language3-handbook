@@ -17,3 +17,12 @@ word-vir: {show: a painted mummy portrait of a man from Roman Egypt, search: [Fa
 word-femina: {show: a painted mummy portrait of a woman from Roman Egypt, search: [Fayum mummy portrait woman]}
 word-nauta: {show: a Roman mosaic or relief of sailors on a ship, search: [Ostia mosaic ship, Roman relief ship sailors]}
 word-gallus: {show: a whole cock from the side, search: [rooster, Gallus gallus domesticus male]}
+opener-3: {show: "a Roman painting of food, for example bread, fruit or a jug, from Pompeii or Herculaneum", search: [Pompeii fresco bread, Roman fresco still life food, Naples museum still life fresco]}
+story-3: {show: scratched letters on a plaster wall in Pompeii or Ostia, search: [Pompeii graffiti wall, Roman graffito plaster]}
+culture-3: {show: the bar counter with shelves in the Via di Diana in Ostia, search: [Ostia Thermopolium Via di Diana, Caseggiato del Termopolio counter]}
+word-panis: {show: a round Roman loaf cut into eight parts, search: [carbonized bread Pompeii, panis quadratus]}
+word-caseus: {show: a small round fresh cheese of sheep milk, search: [pecorino cheese, sheep cheese wheel]}
+word-oliva: {show: green olives in a bowl or on a branch, search: [green olives, olives branch]}
+word-mel: {show: honey that runs from a spoon or a honeycomb, search: [honey spoon, honeycomb]}
+word-vinum: {show: red wine in a simple cup or a glass, search: [red wine cup, red wine glass]}
+word-as: {show: a bronze as of the emperor Hadrian, search: [Hadrian as coin, Roman as coin bronze]}
