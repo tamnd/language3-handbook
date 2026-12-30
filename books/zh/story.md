@@ -58,7 +58,7 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 ### 3. 我要一碗粉 Order food and pay
 - Story: Tom can order without chili now. The sisters leave him alone in the shop for five minutes, and a guest takes him for the owner.
 - Pattern: 我要 + number + measure word + thing: 一碗粉, 一杯茶, 两碗. 多少钱？
-- Words: 要 (yào), 喝 (hē), 粉 (fěn), 牛肉 (niúròu), 茶 (chá), 豆浆 (dòujiāng), 冰 (bīng), 热 (rè), 碗 (wǎn), 杯 (bēi), 两 (liǎng), 多少钱 (duōshao qián), 块 (kuài), 和 (hé). The numbers 0 to 99 stand in a list.
+- Words: 要 (yào), 喝 (hē), 粉 (fěn), 牛肉 (niúròu), 茶 (chá), 豆浆 (dòujiāng), 冰 (bīng), 热 (rè), 碗 (wǎn), 杯 (bēi), 两 (liǎng), 多少钱 (duōshao qián), 块 (kuài), 和 (hé). The numbers 一 二 三 四 五 八 十 stand in a list, and they build prices such as 三十三. Unit 4 adds 零 六 七 九 for the ages.
 - Sound: b and p, 饱 and 跑, and yì bēi, yì wǎn. Real: the menu.
 - Signs: 一 二 三 十 茶 要 杯 牛
 - Surprise: an old man sits down on the red chair. Tom says 这里有人. The man says 对，有人, eats, says 不对 and goes.
