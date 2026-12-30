@@ -23,7 +23,7 @@ The story starts in early November and ends at the end of March with the cherry 
 
 Mrs Tanaka is afraid that Mr Mori will be angry about the small things. Mr Mori is afraid that she will stop if he says a word. So both say nothing for five months. Everybody in the street knows that he painted the mountain. Nobody told Emma, because she never asked.
 
-Small parts. They speak in the story and in the exercises. If one of them must speak in a `talk`, add the person to `book.yaml` with a voice that nobody else has in this scene.
+Small parts. They speak in the story and in the exercises. If one of them must speak in a `talk`, add the person to `book.yaml` with a voice that nobody else has in this scene. Mrs Tsuruta (f3) speaks from unit 4, Mr Kameda (m3) too.
 
 - *{亀田|かめだ}さん*, 78, always with a small towel on his head. He is the doctor of the street. Emma learns it only in unit 19.
 - *{鶴田|つるた}さん*, 55, the woman from the fish shop. She speaks loudly and quickly.
@@ -120,42 +120,42 @@ Each small thing is a person, and the key is the name. Never explain it before u
 - Sound: the small *っ*, a beat of silence. Real: menu (the counter in the lobby). Culture: milk after the bath.
 - Surprise: The cat on the wall has a bottle now. And Mrs Tanaka asks something very fast. *はい！* says Emma.
 
-### 4. これはだれの？
+### 4. これは{誰|だれ}の？ (written)
 
 - Goal: ask what a thing is and whose it is.
-- Happens: Once a month Mrs Tanaka empties the box with the forgotten things. Emma holds up one thing after the other. Three guests want the same black umbrella. Then she holds up a set of false teeth. *これは{誰|だれ}の……* Nobody speaks. *{亀田|かめだ}さん* lifts one hand and keeps the other in front of his mouth.
-- Pattern: *これ, それ, あれ. {誰|だれ}の ですか. {私|わたし}のです.*
-- Words: *これ, それ, あれ, {誰|だれ}, の, タオル, かさ, {靴|くつ}, {鍵|かぎ}, {眼鏡|めがね}, かばん, {本|ほん}, {箱|はこ}, {筆|ふで}*.
-- Sound: *k, t* and *g, d*: *かぎ, かき*; two dots change the sound. Real: note (the list on the box). Culture: lost things in Japan come back.
-- Comes back: *{何|なん}ですか, ありますか, どうぞ, そうです, {隣|となり}*.
-- Surprise: The last thing is a brush with wet blue paint. *{誰|だれ}の{筆|ふで}ですか。* Mrs Tanaka: *{私|わたし}のです。……いいえ！* At the end Haru points through the door at the wall: *あの{絵|え}は、エマさんのですか。* Emma hears her name and says *はい！* Now all believe that she paints the wall.
+- Happens: Once a month Mrs Tanaka empties the box with the forgotten things. Emma holds up a black umbrella, and Mrs Tsuruta, Haru and Mr Mori all want it. She opens it: small cats inside. Haru sees his own at the door, Mrs Tsuruta has hers in her hand. *……{私|わたし}のです。どうも。* It is Mr Mori's. Then she holds up a set of false teeth. *これは{誰|だれ}の……* *{亀田|かめだ}さん* lifts one hand and says *ふがふが*. *もう{一度|いちど}お{願|ねが}いします*, says Emma.
+- Pattern: *これ, それ, あれ. {誰|だれ}の ですか. {私|わたし}のです. この{鍵|かぎ}. ... も.*
+- Words: *これ, それ, あれ, この, {誰|だれ}, も, かさ, {鍵|かぎ}, {靴|くつ}, {眼鏡|めがね}, かばん, タオル, {本|ほん}, もう{一度|いちど}お{願|ねが}いします*. (*{箱|はこ}* and *{筆|ふで}* only with a gloss.)
+- Sound: *k, t* and *g, d*: *かぎ, かき*; two dots change the sound. Real: note (the list on the box, with six countries). Culture: phones come back in Japan, umbrellas do not.
+- Comes back: *{何|なん}ですか, ありますか, どうぞ, お{国|くに}, お{茶|ちゃ}*.
+- Surprise: The last thing is a brush with wet blue paint. Mrs Tanaka: *{私|わたし}のです。……いいえ！* Emma touched it, and her hand is blue. Then Haru looks at the wall: *あの{絵|え}も、エマさんのですか。* Emma thinks of her own small drawing of a cat, which hangs beside the door: *はい！{私|わたし}の{猫|ねこ}です！* Now all believe that she paints the wall. And the brush is gone.
 
-### 5. {私|わたし}じゃありません！
+### 5. {私|わたし}じゃありません！ (written)
 
-- Goal: say no, and ask again.
-- Happens: The crane is new, and everybody thanks Emma for it. She must say her first real no. Then Haru says a sentence about Saturday, three times, and at the third time she understands what she said *はい* to in unit 3: she works at the bathhouse on Saturday evening. She could say no now. She says *はい*, and this time she means it.
-- Pattern: *... じゃありません. もう{一度|いちど}お{願|ねが}いします.*
-- Words: *じゃありません, もう{一度|いちど}, ゆっくり, わかります, わかりません, {大丈夫|だいじょうぶ}, {土曜日|どようび}, {手伝|てつだ}います, {猫|ねこ}, {小|ちい}さい, {大|おお}きい, でも, {病院|びょういん}, {美容院|びよういん}*.
-- Sound: small *ょ*: *びょういん* (hospital) and *びよういん* (hairdresser). Real: chat with Haru. Culture: what *はい* and the small sounds of a listener mean.
-- Comes back: *それ, あれ, の, {絵|え}, {二|ふた}つ, すみません*.
-- Surprise: *{森|もり}さんは びよういんです。* Emma hears "hospital" and buys flowers. Mr Mori comes in with new hair, takes the flowers and says *……どうも。*
+- Goal: say no, and say that you do not understand.
+- Happens: The crane is new, and Mrs Tsuruta thanks Emma for it. *またまた！* Nobody believes her first real no. Then Haru says the sentence about Saturday, and at the slow repeat she understands what she said *はい* to in unit 3: she works at the bathhouse on Saturday evening. She could say no now. She says *はい*, and this time she means it.
+- Pattern: *... じゃありません.* Second small thing: *ます* becomes *ません* (*わかりません, {手伝|てつだ}いません*).
+- Words: *じゃありません, わかります, わかりません, ゆっくり, でも, {土曜日|どようび}, {手伝|てつだ}います, {大丈夫|だいじょうぶ}, {猫|ねこ}, {一|いち}, {二|に}, {三|さん}, {四|よん}, {五|ご}*. (*{病院|びょういん}* and *{美容院|びよういん}* only with a gloss: they look too much alike to learn on one day. *{病院|びょういん}* is learned in unit 19.)
+- Sound: small *ょ*: *びょういん* (hospital) and *びよういん* (hairdresser), and beats counted in Japanese. A riddle: *{冷|つめ}たいいす*. Real: chat with Haru. Culture: *はい* often means "I hear you", and the word *{相槌|あいづち}*.
+- Comes back: *この, {誰|だれ}, の, も, {鍵|かぎ}, {眼鏡|めがね}, {絵|え}, コーヒー, お{茶|ちゃ}, もう{一度|いちど}*.
+- Surprise: *びよういんです。* Emma hears "hospital" and buys flowers. Mr Mori comes in with new hair, takes the flowers and says *……どうも。* At the door: *……{明日|あした}も、びよういん。*
 
 ### 6. いらっしゃいませ！ (review)
 
 - Goal: get through a first night at work.
-- Happens: Emma sits at the desk. She counts guests, sells towels, answers questions. At the opening she hung up the curtains the wrong way round. Mr Mori is the first guest and has already lifted the curtain in front of the picture. *すみません！そちらは{女湯|おんなゆ}です！* She shouts the sentence from unit 1. He stops, looks past the curtain one second longer than he must, and goes back.
+- Happens: Emma sits at the desk. She counts guests, gives out keys and towels. At the opening she hung up the curtains from the inside, so left and right are changed. Mr Mori is the first guest and has already lifted the curtain in front of the picture. *すみません！そちらは{女湯|おんなゆ}です！* She shouts the sentence from unit 1. He stops, looks past the curtain one second longer than he must, and goes back.
 - Pattern: units 1 to 5.
-- Words: *いらっしゃいませ, お{客|きゃく}さん, {大人|おとな}, {子|こ}ども, {一|いち}, {二|に}, {三|さん}, {一人|ひとり}, {二人|ふたり}, シャンプー, {熱|あつ}い, {右|みぎ}, {左|ひだり}, お{疲|つか}れさまでした*.
-- Sound: long, short and small *っ* mixed (units 1, 3, 5). Real: note (Mrs Tanaka writes what to do, step by step). Culture: a bathhouse after the last guest.
+- Words: *いらっしゃいませ, お{客|きゃく}さん, {子|こ}ども, {一人|ひとり}, {二人|ふたり}, {六|ろく}, {七|なな}, {大|おお}きい, {小|ちい}さい, {熱|あつ}い, {右|みぎ}, {左|ひだり}, お{疲|つか}れさまでした*. (*{大人|おとな}* only with a gloss.)
+- Sound: long, short and small *っ* mixed (units 1, 3, 5). Real: note (Mrs Tanaka writes what to do, step by step). Culture: a picture sign of old bathhouses that is a play on words.
 - Comes back: all greetings, *{一|ひと}つ, {二|ふた}つ, ありません, {誰|だれ}の, もう{一度|いちど}*.
-- Surprise: Mr Mori saw the mountain for two seconds. He says *おやすみなさい*, two words more than on other days, and leaves without his umbrella. Do not explain why. The reader understands it in unit 11.
+- Surprise: Mr Mori saw the mountain for two seconds. He says *おやすみなさい*, two words more than on other days, and leaves without his umbrella with the cats. It rains. Do not explain why. The reader understands it in unit 11.
 
 ### 7. いくらはいくらですか
 
 - Goal: ask a price and buy.
 - Happens: Mrs Tanaka sends Emma shopping with a list. At the fish shop Emma asks *いくらですか* and gets *いくら*, salmon roe. Then the right question: *いくらは いくらですか。*
 - Pattern: *いくらですか.* Counting: *...つ* for things, *...{枚|まい}* for flat things, *...{本|ほん}* for long things.
-- Words: *いくら, {四|よん}, {五|ご}, {六|ろく}, {七|なな}, {八|はち}, {九|きゅう}, {十|じゅう}, {百|ひゃく}, {千|せん}, {円|えん}, {枚|まい}, {本|ほん}, {高|たか}い, {安|やす}い, {買|か}います*. (Prices only to 9,999. Give *{三百|さんびゃく}, {六百|ろっぴゃく}, {八百|はっぴゃく}, {三千|さんぜん}* as a list.)
+- Words: *いくら, {八|はち}, {九|きゅう}, {十|じゅう}, {百|ひゃく}, {千|せん}, {円|えん}, {枚|まい}, {本|ほん}, {高|たか}い, {安|やす}い, {買|か}います*. (Prices only to 9,999. Give *{三百|さんびゃく}, {六百|ろっぴゃく}, {八百|はっぴゃく}, {三千|さんぜん}* as a list. *{一|いち}* to *{五|ご}* are learned in unit 5, where one counts beats, *{六|ろく}* and *{七|なな}* in unit 6, as numbers of lockers.)
 - Sound: *tsu* and *su*: *つき, すき*. Real: ticket (a till receipt). Culture: coins, and the small tray at the till.
 - Comes back: *タオル, {一|ひと}つ, ください, {青|あお}い* (gloss)*, {筆|ふで}, もう{一度|いちど}*.
 - Surprise: The last line of the list is *{青|あお}い{絵|え}の{具|ぐ} {二本|にほん}* (two tubes of blue paint). The man in the shop: *いつもの{青|あお}ですね。* The usual blue. On the wall is a turtle with something white on its head.
