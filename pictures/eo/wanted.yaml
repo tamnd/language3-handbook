@@ -20,3 +20,7 @@ word-horo: {show: "an icon: a clock", search: [icon]}
 word-trajno: {show: "an icon: a train", search: [icon]}
 word-semajno: {show: "an icon: a calendar", search: [icon]}
 word-tago: {show: "an icon: a sun", search: [icon]}
+word-pano: {show: "an icon: a loaf of bread", search: [icon]}
+word-legas: {show: "an icon: an open book", search: [icon]}
+word-skribas: {show: "an icon: a pencil", search: [icon]}
+word-kuiras: {show: "an icon: a cooking pot", search: [icon]}
