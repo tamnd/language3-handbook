@@ -5,7 +5,7 @@ import re
 
 import segno
 
-from .lesson import blocks, fields, glosses, inline, plain, task_parts, write_parts
+from .lesson import blocks, fields, glosses, inline, plain, plain_parts, task_parts, write_parts
 from .puzzle import square
 
 
@@ -22,7 +22,9 @@ class Writer:
 
     def parts(self, parts):
         out = []
-        for kind, v in parts:
+        for i, (kind, v) in enumerate(parts):
+            if i and parts[i - 1][0] == "blank" and re.match(r"[.,;:!?)。，！？、]", plain_parts([(kind, v)])):
+                out.append("#sym.wj;")      # a gap and the mark after it stay on one line
             if kind == "text":
                 out.append("#" + s(v) + ";")
             elif kind == "target":

@@ -7,6 +7,7 @@ A lesson is one Markdown file. The program in `press/` makes the PDF, the EPUB a
 - `books/<target>/<learner>/book.yaml`: the title, the people and the voices of the book.
 - `books/<target>/<learner>/NN.md`: unit NN.
 - `pictures/<target>/<name>.yaml` or `pictures/all/<name>.yaml`: the record of a picture, with the person who made it, the licence and the source.
+- `pictures/<target>/wanted.yaml`: the pictures that the lessons ask for. For each name one line about what the picture shows, and words to search with. The picture must be of the right country.
 - `audio/<target>/NN-NN.m4a`: the sound of a track. A program makes it. It is not in git.
 
 The versions of a unit for different learners have the same lines in the target language, the same blocks and the same order. Then they share one sound. Only the explanation, the notes and the translation change, and the explanation is for the learner of that version: a speaker of Vietnamese has other problems with English than a speaker of Chinese.
@@ -28,7 +29,7 @@ goals:
 
 ## The text
 
-One paragraph is one line. `## Title` starts a part and `### Title` starts a small part.
+One paragraph is one line. `## skill: Title` starts a step of the unit, for example `## listen: Anna finds the coffee cart`. The skills are `listen`, `words`, `build`, `speak`, `read` and `write`. A step can have a photo in its head: `## listen: Title | name-of-picture`. `### Title` starts a small part.
 
 | You write | You get |
 | --- | --- |
@@ -64,6 +65,11 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `exercise Title` | an exercise | the practice part |
 | `story Title \| meaning \| picture` | `sentence \| word = gloss; word = gloss` | the story of the unit |
 | `culture Title \| picture` | normal text | the page about life |
+| `role` | the name of a card, then lines `- ` | two cards for two people who play the scene |
+| `real kind \| title` | `text \| second part` | a thing from life. The kind is `sign`, `menu`, `chat`, `ticket` or `note`. In a menu the second part is the price. In a chat a line with ` \| me` is from the reader |
+| `write Title` | normal text, `start: ...`, `lines: 4`, `= an example` | a text to write by hand. The example goes into the key |
+| `puzzle Title` | `word \| meaning` | a square of letters with 5 to 8 hidden words. The program makes the square. For Chinese and Japanese the words have two or more signs, or use kana |
+| `smile Title` | normal text | one funny true thing. At most one in a unit |
 | `task Title` | normal text | a thing to do with real people |
 | `can` | `I can ... \| example` | the check at the end |
 | `next` | normal text | one or two sentences about the next unit |
@@ -74,20 +80,27 @@ An exercise has an instruction, items `1. ...`, and answers `= 1. ...`. The prog
 
 ## The shape of a unit
 
-1. The opener: a photo, the title and the goals.
-2. `first`: a look at the photo and one small thing to do.
-3. The first scene: two sentences of story, a `talk`, and what happened in it.
-4. The words, in small groups with a meaning for each group.
-5. How it works: two or three rules. Each one has a `pattern`, a few lines of explanation, and a `try`.
-6. `mistake`: the mistakes that this learner makes, and why.
-7. The second scene: the same people, and something new that goes a little further than the first scene.
-8. Listen and say it: one or two sounds, with pairs.
-9. Practise: five to eight exercises, from easy to free. Two of them use the sound, and one uses words of units before.
-10. The story: 60 to 150 words. At least 95 of 100 words are known or have a gloss. It has a small surprise at the end. A `try` follows.
-11. The page about life, with facts that are true.
-12. `task`, `can` and `next`.
+A unit has six steps, always in this order. Each step trains one skill, takes 10 to 20 minutes and is one or two pages. The learner can stop after each step. The map at the start of the unit shows the six titles, so a title says what happens and not what the grammar is.
 
-One unit is 10 to 16 pages. A person can finish it in three or four evenings.
+1. The head and `first`: what you learn to do, and one small thing to do with the photo.
+2. `## listen`: two sentences of story, the first `talk` with 5 to 8 lines, one `big` idea, and one exercise for the ear.
+3. `## words`: 12 to 16 new words in two or three groups, one `note` with a help that nobody tells you, one exercise, and a `puzzle` in each second unit.
+4. `## build`: at most two rules. Each one has a `pattern` (or `ladder`, `examples`, a table) and a few lines of explanation. One `mistake` that this learner makes. One exercise.
+5. `## speak`: the second scene, with something new that goes a little further. Then one or two sounds with `tones`, `pitch` or `say`, and `role` cards to play.
+6. `## read`: one `real` thing from life with two or three questions, and the `story` of 50 to 120 words with a small surprise at the end, and a `try`.
+7. `## write`: write what you hear, a `real chat` or note as a model, and `write` for a short own text. In Chinese and Japanese also the `signs` of the unit.
+8. `culture`: one page about life, with facts that are true, and `sources` after it if the facts need them.
+9. `task`, `can` and `next`. The last line of `next` makes the reader want to know what happens.
+
+Not each unit has to look the same. Change the kind of exercise, the kind of `real` thing and the place of `smile`. One time in three units, one step has a surprise: a letter, a map, a recipe, a song that is free, a riddle.
+
+## Not too much
+
+- 12 to 16 new words, at most two rules, one or two exercises in a step, five to seven exercises in a unit.
+- No paragraph has more than 60 words. No step has more than four paragraphs of explanation.
+- At least 95 of 100 words in a `talk` or a `story` are known or have a gloss.
+- An exercise has 3 to 6 items. The first one is so easy that nobody fails.
+- A unit is 14 to 18 pages with much white space.
 
 ## The quality
 

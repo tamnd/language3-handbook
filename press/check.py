@@ -9,9 +9,11 @@ import re
 import sys
 
 from .book import Book
-from .lesson import LessonError, fields, task_parts
+from .lesson import SKILLS, LessonError, fields, plain, task_parts, write_parts
+from .puzzle import square
 
-EVERY = ("first", "talk", "words", "exercise", "story", "culture", "task", "can", "next")
+REAL = ("sign", "menu", "chat", "ticket", "note")
+EVERY = ("first", "talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
 
 
 def faults(book, lesson):
@@ -25,6 +27,13 @@ def faults(book, lesson):
     for kind in EVERY:
         if not kinds[kind]:
             yield 1, f"the unit has no block {kind}"
+    if [b.args[0] for b in lesson.steps()] != list(SKILLS):
+        yield 1, "a unit has the steps " + ", ".join(SKILLS) + " in this order"
+    new = sum(1 for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip())
+    if not 8 <= new <= 18:
+        yield 1, f"{new} new words; a unit has 12 to 16"
+    if not 4 <= kinds["exercise"] <= 8:
+        yield 1, f"{kinds['exercise']} exercises; a unit has five to seven"
     for b in lesson.blocks:
         rows = [(b.line + i, x) for i, x in enumerate(b.lines, 1) if isinstance(x, str) and x.strip()]
         if b.kind == "talk":
@@ -65,8 +74,19 @@ def faults(book, lesson):
                 yield b.line, f"{len(items)} items and {len(heard)} texts to listen to"
             if b.kind == "exercise" and not answers:
                 yield b.line, "an exercise has answers"
-        elif b.kind == "exercise" and not b.title:
-            yield b.line, "an exercise has a title"
+            if b.kind == "exercise" and not b.title:
+                yield b.line, "an exercise has a title"
+        elif b.kind == "real" and b.title not in REAL:
+            yield b.line, "the kind is one of " + ", ".join(REAL)
+        elif b.kind == "write" and not write_parts(b.lines)[2]:
+            yield b.line, "a text to write has an example for the key"
+        elif b.kind == "role" and sum(not x.startswith("- ") for _, x in rows) != 2:
+            yield b.line, "a role play has two cards"
+        elif b.kind == "puzzle":
+            try:
+                square([plain(x.split(" | ")[0]) for _, x in rows if " | " in x])
+            except ValueError as e:
+                yield b.line, str(e)
 
 
 def main(folders):
@@ -89,7 +109,7 @@ def main(folders):
                 a, b = next(((a, b) for a, b in zip(first, said) if a != b), (f"{len(first)} lines", f"{len(said)} lines"))
                 print(f"{lesson.path}: the voice says {b}, and in {other} it says {a}")
                 count += 1
-            names = [lesson.head.get("picture")] + [b.args[-1] for b in lesson.blocks if b.kind in ("story", "culture") and b.args]
+            names = [lesson.head.get("picture")] + [b.args[-1] for b in lesson.blocks if b.kind in ("story", "culture", "step") and len(b.args) > (b.kind == "step")]
             names += [book.word(x)[4] for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip()]
             names += [b.title for b in lesson.blocks if b.kind == "picture"] + [fields(x, 1)[0] for b in lesson.blocks if b.kind == "pictures" for x in b.lines if x.strip()]
             missing |= {f"{book.target}/{n}" for n in names if n and not book.record(n)}

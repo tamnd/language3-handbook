@@ -380,9 +380,10 @@
 #let puzzle(title: [], hint: [], grid-rows: (), words: ()) = block(above: 7mm, below: 6mm, breakable: false, context {
   let c = accent.get(); let n = grid-rows.at(0).len(); let cell = calc.min(7.4mm, 74mm / n)
   block(below: 4mm, { icon("smiley-wink", c, size: 6mm); h(2mm); text(font: sans, size: 12.5pt, weight: 700, title) })
-  grid(columns: (auto, 1fr), column-gutter: 7mm,
+  if hint != [] { block(below: 4.5mm, hint) }
+  grid(columns: (auto, 1fr), column-gutter: 8mm,
     grid(columns: (cell,) * n, rows: cell, align: center + horizon, fill: (x, y) => if calc.even(x + y) { pale(c, 17%) } else { pale(c, 8%) }, ..grid-rows.flatten().map(x => text(font: sans, size: 11pt, weight: 600, x))),
-    { set par(leading: 0.5em, spacing: 0.75em); text(size: 9.2pt, hint); for w in words { block(above: 2.6mm, below: 0mm, text(size: 9.4pt, w)) } })
+    { set par(leading: 0.5em); for w in words { block(above: 0mm, below: 3mm, grid(columns: (6mm, 1fr), box(width: 3.4mm, height: 3.4mm, fill: pale(c, 40%)), text(font: sans, size: 10.5pt, weight: 500, w))) } })
 })
 
 #let smile(title: [], body) = block(above: 8mm, below: 6mm, breakable: false, width: 100%, fill: rgb("#FFE3EE"), inset: 5.5mm, grid(columns: (15mm, 1fr), icon("smiley-wink", rgb("#D22F78"), size: 11mm), { if title != [] { block(below: 3mm, text(font: sans, size: 11pt, weight: 700, title)) }; body }))
