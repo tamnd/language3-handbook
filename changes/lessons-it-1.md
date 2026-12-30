@@ -1,1 +1,0 @@
-- Added: the levels of Italian, A1 to C1, the plan of the first Italian book, and its units 1 to 3 for English speakers.

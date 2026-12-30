@@ -1,2 +1,0 @@
-- Added: units 11 to 15 of the Korean course for Chinese speakers, with a birthday, what happened yesterday, sixty cabbages, a song contest, and the coldest week in Busan.
-- Changed: units 4 to 10 of the Korean course for Chinese speakers, after a second reading: clearer times and prices, more words from Chinese, and keys that accept a second right answer.
