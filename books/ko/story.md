@@ -62,7 +62,7 @@ The answer: Imo is ㅁㅅ (*말순*), she takes the labels, and room 4 is her sc
 ## The language
 
 - The standard language of Seoul of today, with the spelling and the spaces of the rules. *예요* after a vowel, *이에요* after a consonant, and *아니에요*.
-- From unit 4 each sentence has *이* or *가* before *있어요* and *없어요*. Unit 4 says in one line that speech often drops it. Units 1 to 3 have the short form of speech, *물 있어요?*
+- From unit 4 each sentence has *이* or *가* (or *도, 은, 는*) before *있어요* and *없어요*. Unit 4 says in one line that speech often drops it. Units 1 to 3 and the recall of unit 4 have the short form of speech, *물 있어요?*, and *밥 더 있어요?* in unit 5 keeps it.
 - A form that follows the ear needs a source: *마눤* for *만 원* has the sound of *만원* (滿員) in the dictionary, and *마이* for *많이* stands in 우리말샘 as a word of 강원, 경상 and 충청.
 - The romanisation is the official one of South Korea. It stands in the word lists and sign tables of units 1 to 3 and nowhere after that. In unit 1 it also stands above both talks and the examples, in units 2 and 3 only above the new words of the first talk. A word that the reader can spell with his letters has no help in a story. It writes the sound and not the letters: *감사합니다* is *gamsahamnida*.
 - A line in Vietnamese uses *chị Nana, anh Noah, em Mai, dì*. In Chinese *이모* is *阿姨*, in English it stays *Imo*.
@@ -221,50 +221,50 @@ A unit shows all its words in Hangul, also when a letter comes later. The table 
 - Sound: *ㅂ* that becomes *우*. Real: a weather warning. Culture: *시원해요* over a soup that boils. Snow is rare in Busan, about four days a year, and the cold stays above 10 below zero.
 - Surprise: The mother of Mai wants to see the sea on the telephone. Imo hears it, and hangs a photo of the sea on the wall opposite the window. It is the poster of a *김밥* shop.
 
-### 16. 어떻게 가요?
+### 16. 어떻게 가요? (written)
 
 - Goal: ask the way and take a bus.
 - Happens: Imo goes to town alone for the first time, because all are busy. She does not ask anybody. At the bus stop she reads, letter by letter: *부, 산, 역*. She takes the bus three times there and back, for the joy of it.
-- Pattern: *에 가요, (으)로, 에서 ... 까지*.
+- Pattern: *에 가요, (으)로, 에서 ... 까지*. *(으)ㄹ 수 있어요* and *못* of unit 14 come back in an exercise.
 - Words: *어떻게, 버스, 지하철, 역, 정류장, 타요, 내려요, 걸어요, 까지, 길, 오른쪽, 왼쪽, 글자, 여보세요*.
 - Sound: *ㄹ* between vowels and at the end. Real: the sign at the bus stop. Culture: seats for old people.
 - Surprise: The three look for her in the whole city. She comes home at nine and says only: *버스가 좋아요.*
 
-### 17. 많이 아파요
+### 17. 많이 아파요 (written)
 
 - Goal: say what hurts, and give advice.
-- Happens: Mai has a fever. Noah is out and Nana is on the stage. Imo sits beside the bed with a box of medicine, and the letters on it are small.
+- Happens: Mai has a fever. In the evening Noah has a class and Nana is on the stage. Imo sits beside the bed. The bag of the pharmacy has small letters, and Noah wrote the times on it by hand, very large.
 - Pattern: *(으)세요, 지 마세요.* Second small thing: *아서, 어서*.
 - Words: *아파요, 머리, 배, 목, 열, 감기, 약, 병원, 하루, 번, 드세요, 쉬세요, 하지 마세요, 걱정*.
 - Sound: *약, 약국* and *목, 못*. Real: the bag of the pharmacy. Culture: rice soup for sick people.
 - Surprise: Mai is half asleep. She hears a slow voice: *하, 루, 세, 번.* In the morning she thinks that she dreamed it.
 
-### 18. 약속이 있어요
+### 18. 약속이 있어요 (written)
 
 - Goal: make plans.
 - Happens: Mai and ㅁㅅ want to meet, on Saturday at three on the bench before the welfare centre. Both dress up. Mai sits down beside Imo. *이모, 여기 왜 있어요?* Each one hopes that the other goes away soon.
-- Pattern: *(으)ㄹ 거예요.*
+- Pattern: *(으)ㄹ 거예요.* Second small thing: *(으)러 가요*.
 - Words: *약속, 기다려요, 늦었어요, 편지, 꽃, 공원, 웃어요, 아직, 벌써, 처음, 아무도, 생각해요, 그럼, 모두*.
-- Sound: *갈 거예요* is *갈 꺼예요*. Real: the last note. Culture: on time, and *어디예요?*
+- Sound: *갈 거예요* is *갈 꺼예요*, and a finger game with all four sets of three: *기 키 끼, 달 탈 딸, 불 풀 뿔, 자요 차요 짜요*. Real: the last note. Culture: *동백꽃*, the flower of Busan, which blooms from January to March. Both women have a flower.
 - Surprise: They wait an hour. Mr *문영* walks past with his hat, and the parcel man *민수* too, and both women look at them. Then Imo takes out a pencil and writes *좋아요* on her hand, as *조아요*. Mai sees it. She says nothing. She goes home first.
 
-### 19. 사 호
+### 19. 사 호 (written)
 
 - Goal: understand a simple speech, and offer help.
 - Happens: At night *사각사각*. Mai knocks and pushes a note under the door: *ㅁㅅ 씨, 안녕하세요?* The door opens. On the wall are all the labels of half a year, in the order in which Imo learned them. Noah knew it. Nana cries first, and then makes a timetable for the lessons.
-- Pattern: *입니다, 습니다.*
+- Pattern: *입니다, 습니다.* Second small thing: *지만*.
 - Words: *열어요, 닫아요, 배워요, 가르쳐요, 부끄러워요, 연필, 공책, 숙제, 반, 이제, 함께, 하지만, 고마워요, 부탁해요*.
 - Sound: *합니다* is *함니다*. Real: the invitation to the graduation. Culture: why many women of this age could not go to school.
-- Surprise: The first label on the wall is *마이*. Under it stands the date of the first night.
+- Surprise: The first label on the wall is *마이*. Under it stands the date of the first night, *9월 3일*, and *처음 일거써요*. The window is there, but it is night and nobody sees outside. The graduation is on Saturday, the 24th of February, at two.
 
-### 20. 졸업식 (review)
+### 20. 졸업식 (review, written)
 
 - Goal: tell who you are and what you did, before people.
 - Happens: The graduation in room 201. Imo reads her poem. The whole house sits in the first row, and Mr *문영* takes off his hat.
-- Pattern: all units.
-- Words: *졸업식, 시, 박수, 꿈, 세상, 떠나요, 다시, 이사해요, 보내요, 사랑해요, 봄, 잘 가요, 잘 있어요*.
+- Pattern: *고*, and all units. A test in two parts, and a self check with the numbers of the units.
+- Words: *졸업식, 시, 박수, 꿈, 세상, 사랑해요, 봄, 이사해요, 보내요, 다시, 안녕히 가세요, 안녕히 계세요, 잘 가요*.
 - Sound: read a poem with pauses. Real: the poem on the wall. Culture: exhibitions of poems by people who learned to write late.
-- Surprise: The room without a number gets a label. Imo wrote it alone: *마이*. It has the only window with a view of the sea. Now it is true what Mai told her mother. And in the fridge stands a bottle of milk with the label *마이*, empty.
+- Surprise: The room without a number gets a label. Imo wrote it alone: *마이*. It has the only window with a view of the sea. Now it is true what Mai told her mother. And in the fridge stands a bottle of milk with the label *마이*, empty. Imo sends her first letter to her daughter. The second book starts with the answer, see [story-a2.md](story-a2.md).
 
 The poem, with the words of the book. Its last line has both senses of *마이*.
 
