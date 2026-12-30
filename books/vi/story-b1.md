@@ -1,12 +1,12 @@
 # The story of level B1
 
-This is the plan for level B1: 36 units in two books, for a reader who has finished *A letter for Kim*. The place, the table "Who says what to whom" and the rules of language in `story.md` stay valid, and so does all that `story-a2.md` has fixed. No unit is written yet. If you must change something, change this file too.
+This is the plan for level B1: 36 units in two books, for a reader who has finished *A letter for Kim*. The place, the table "Who says what to whom" and the rules of language in `story.md` stay valid, and so does all that `story-a2.md` has fixed. If you must change something, change this file too.
 
 The books are `b1-1`, *Một mét* (One metre), units 1 to 18, and `b1-2`, *Em nghĩ sao?* (What do you think?), units 19 to 36.
 
 ## The question of the level
 
-In June two people measure the alley. A paper on the pole says that Hẻm 45 will get wider. Each house on the left side must give one metre. On the left side stand the shop, the door with the fish, the wall with the four heights and the bread of cô Tư.
+In June a man measures the alley. A paper on the pole says that Hẻm 45 can get wider: two metres now, four metres then. It asks each house, on both sides, to give one metre. **Nobody must.** Who agrees signs, and who does not agree writes down why. The city pays the road and the pipes, and a part of the repair of the houses. It does not pay the land. One metre is the door with the fish, the wall with the four heights and the bread of cô Tư.
 
 Some want it. No ambulance comes in, and the water stands in the alley after each big rain. Some do not. **Both sides have good reasons, and the reader must be able to say all of them.** No person in the story is stupid or bad because of a view.
 
@@ -14,13 +14,13 @@ Both sides ask Anna. She translates, carries messages and takes notes, and she s
 
 The first book was about a *dạ* that means nothing. The second was about a question that nobody asks. This level is about an opinion that somebody has and does not say. **What do you think, Anna?**
 
-The truth: somebody asked for the wider alley long ago. All look for the person who did it. In unit 24 Anna finds the old request. The father of cô Tư wrote it, in the last month of his life, because an ambulance had waited at the mouth of the alley for a neighbour. For fifteen years it lay in a file. His children fight for his wall, and he himself wanted to give it away. Now Anna has a letter that she does not want to translate, not even into a nicer one.
+The truth: somebody asked for the wider alley long ago. All look for the person who did it. In unit 24 Anna finds the old request. The father of cô Tư wrote it, in the last month of his life, because an ambulance had waited at the mouth of the alley for a neighbour. Such a paper has a name: *phiếu đề nghị mở rộng hẻm*. For fifteen years it lay in a file. His children fight for his wall, and he himself wanted to give it away. Now Anna has a letter that she does not want to translate, not even into a nicer one.
 
 ## The people
 
 - **Anna**, 29, turns 30 in the first book. She writes a small blog about the alley. Fault: she never says what she thinks, and calls it polite.
 - **Cô Tư**, 56, is against the plan. She has got her brother back, and now she must lose the wall. She still says *Ừ... À không!* when she hides something.
-- **Minh** is against it, because he pays for the shop. **Hạnh** is for it, because she has seen the ambulance wait. They live over the shop with both views. In unit 17 she drinks no coffee, in unit 23 we learn why, and in unit 34 a baby is born.
+- **Minh** is against it, because he pays for the shop. **Hạnh** is for it, because she saw the ambulance wait for cô Tư last October. They live over the shop with both views. In unit 17 she drinks no coffee, in unit 23 we learn why, and in unit 34 a baby is born.
 - **Lan**, 16, turns 17. She is with Sue until August, then in class 12. She writes and draws what she thinks. Her father learns it from her page.
 - **Hoa** is for it, with a timetable. **Nam** works for Đèn Nhỏ and plans the new lamps. He comes from a village in the delta, and units 7 to 9 go there.
 - **Ben** stays and looks for work. He believes each thing that he reads, and sends it on. In book two he makes a podcast, because people like to tell him things.
@@ -36,18 +36,18 @@ The four children vote at dinner. Cô Tư signs first, with her full name: Trầ
 
 ## The units
 
-Units 6, 12, 18, 24, 30 and 36 review. Unit 18 has the test of the first book, and unit 36 the test of the level. A unit has about 18 new words. The table gives twelve of them, and the text of the unit gives the others. The words to use are 609 after A2, and the level asks for 1,250. The names in "Covers" are those of `levels/vi.yaml` without the start `b1-`.
+Units 6, 12, 18, 24, 30 and 36 review. Unit 18 has the test of the first book, and unit 36 the test of the level. A unit has 14 to 16 words in its lists, because `press/method.py` allows 16, and some more with a gloss in the texts. The table gives twelve, and a unit can change them. The words to use are 609 after A2, and the level asks for 1,250. With 16 in each unit we come to about 1,185, so either the limit or the number must change. The names in "Covers" are those of `levels/vi.yaml` without the start `b1-`.
 
 ### Book one: Một mét
 
 | Unit | Happens, and the last line | Main point | Words | Covers |
 | --- | --- | --- | --- | --- |
-| **1. Một mét** | June. Khoa measures the alley, and Hoa tells him to be faster. A paper hangs on the pole. Everybody reads it, and everybody reads something else. Anna: *Sao cũng được.* | *bị, được*, and the passive | đo, thước, mở rộng, mất đất, bên trái, bảng thông báo, dân, kỹ, lý do, ảnh hưởng, đề nghị, sao cũng được | bi-duoc, hear-talk, read-facts |
+| **1. Một mét** | June. Khoa measures the alley, and Hoa tells him to be faster. A paper hangs on the pole. Everybody reads it, and everybody reads something else. Anna: *Sao cũng được.* | *bị, được*, and the passive | đo, thước, phân, kỹ, đất, mở rộng, người dân, đề nghị, hiến, hỗ trợ, ảnh hưởng, lý do, sao cũng được, tuỳ, tiện | bi-duoc, hear-talk, read-facts |
 | **2. Blog của Lan** | Lan writes from Leeds. The more it rains, the more people say that it is fine. She explains *dạ* to the neighbours of Sue. | *càng ngày càng, càng ... càng* | bài viết, đăng, bình luận, nước ngoài, lịch sự, quen, lạ, nhớ nhà, thời tiết, khác nhau, thói quen, ngạc nhiên | cang, write-mail, read-facts |
 | **3. Cô phóng viên** | Thảo comes with a microphone and a voice from Huế. After ten minutes cô Tư knows all about her, and she knows nothing. | *nói rằng, cho rằng, nghe nói* | phóng viên, báo, đài, ghi âm, câu trả lời, quê quán, đời sống, dân cư, tự nhiên, tò mò, hấp dẫn, cho rằng | rang, interview, hear-media |
 | **4. Bãi giữ xe** | Ben reads that the alley will be a car park, and sends it on. In the evening ten thousand people know it. He must write that it is wrong. | *chính, cả, ngay, đến* | tin giả, nguồn, chia sẻ, xoá, kiểm tra, sự thật, đáng tin, lan ra, tiêu đề, bãi giữ xe, chịu trách nhiệm, đính chính | chinh-ca, pass-on, read-facts |
-| **5. Nước lên** | The big rain and the high water of the river come on one day. The fridge swims. For the first time somebody says aloud: a wider alley has a bigger pipe. | *xong, hết, ra, lại, mất* after a verb | ngập, cống, thoát nước, trôi, vớt, khiêng, bao cát, thiệt hại, bùn, lau, cúp điện, nguyên nhân | result, solve, hear-media |
-| **6. Hai cái bàn** (review) | The people who are for it sit left, the others sit right. Minh serves both. Anna carries messages across three metres, and each side thanks her. | units 1 to 5 | phe, ủng hộ, phản đối, tranh luận, lợi ích, bất tiện, công bằng, thoả thuận, trung lập, nhắn lại, tức giận, cãi nhau | discuss, tell-reasons, pass-on |
+| **5. Nước lên** | The big rain and the high water of the river come on one day. The fridge swims. For the first time somebody says aloud: a wider alley can get a bigger pipe. Khoa does not promise that the water stays away. | *xong, hết, ra, lại, mất* after a verb | ngập, cống, thoát nước, trôi, vớt, khiêng, bao cát, thiệt hại, bùn, lau, cúp điện, nguyên nhân | result, solve, hear-media |
+| **6. Hai cái bàn** (review) | The people who are for it sit left, the others sit right. Minh serves both. Anna carries messages across two metres, and each side thanks her. | units 1 to 5 | phe, ủng hộ, phản đối, tranh luận, lợi ích, bất tiện, công bằng, thoả thuận, trung lập, nhắn lại, tức giận, cãi nhau | discuss, tell-reasons, pass-on |
 | **7. Về miền Tây** | Anna, Ben and Nam ride to the village of Nam. They miss a bus, a boat and a lunch. A driver invites them, and they arrive with a duck. | *vừa ... vừa, cả ... lẫn* | miền Tây, phà, bến tàu, ghé, đi nhờ, lỡ chuyến, đường tắt, ruộng, vịt, vườn, chủ xe, dọc đường | both, travel, tell-story |
 | **8. Chiếc phà cuối cùng** | The grandmother of Nam sold tea on the ferry. Then the bridge came. The road to the hospital got short, and she lost her work. She is glad and sad, and both are true. Anna translates for her and Ben. | *tuy ... nhưng, mặc dù* | làng, đò, bờ sông, khánh thành, nuôi sống, tiếc, mừng, thời gian, thay đổi, thế hệ, bà con, kỷ vật | tuy-nhung, read-story, tell-story, between |
 | **9. Nước mặn** | Salt water comes up the river, and the rice dies. An uncle of Nam has changed his field to prawns. What does he win, and what does he lose? | *làm cho, khiến, để* | nước mặn, nước ngọt, lúa, tôm, hạn hán, khí hậu, mùa khô, nông dân, thu hoạch, đê, bảo vệ, môi trường | make, read-facts, hear-talk |
@@ -91,4 +91,25 @@ Units 6, 12, 18, 24, 30 and 36 review. Unit 18 has the test of the first book, a
 - **Sound**: groups of words 1 to 12, a voice from the centre with help 3, 20 and 21 (Thảo and bác Ba), a long voice without a stop 28, 33 and 35.
 - **Two sides**: units 1, 5, 6, 8, 12 to 18, 24, 26, 27, 29 and 30 each give one good reason for the plan or one against it. In the reviews the reader says one of each before the own view.
 - **What comes back**: the bread bags, the late clocks, *khứ hồi*, the bed and the window, *Không có Một!*
-- **Before you write**: read a source for how the city makes an alley wider and what the owners sign, for the ambulance in an alley, for high water in the city, for salt water in the delta, for the day of remembrance of a dead person, for the exam at the end of class 12, for customs around a birth, and for the speech of Huế and Đà Nẵng. The plan above is a story. It says nothing about the law, and a unit must not do so without a source.
+- **Before you write**: read a source for salt water in the delta, for the day of remembrance of a dead person, for the exam at the end of class 12, for customs around a birth, and for the speech of Đà Nẵng. The next part has the sources for the alley, the ambulance, the high water, the false news and the speech of Huế.
+
+## What the sources say
+
+We opened these pages in December 2026. The plan above is a story. It says nothing about the law, and a unit must not do so without a source.
+
+| Fact | Source | What it means for the story |
+| --- | --- | --- |
+| The land is given: *tự nguyện, công khai, minh bạch*. The city forbids that somebody forces the people. Alleys under two metres come first. New papers for the land cost nothing. | Thanh Niên, *TP.HCM vận động hiến đất, ưu tiên mở rộng hẻm dưới 2 mét*, August 2026 | Nobody must sign. The first plan said "must", and that was wrong. |
+| 24 houses moved back by 1 to 1.4 metres each, and the alley went from 1.5 to 2.4 metres to 4 metres. | Thanh Niên, *Mở rộng hẻm nhờ hiến đất ở TP.HCM*, November 2024 | Two metres, one metre from each house, four metres. |
+| In one alley each side moved back by about 1.3 metres. | VTV, *Niềm vui trong con hẻm được mở rộng*, February 2026 | Both sides give. The first plan said "the left side". We found no source for an alley that gets wider on one side only. |
+| An old rule of one district: meetings with the houses, a vote with open hands, a report of the meeting, and the paper *phiếu đề nghị mở rộng hẻm*. Who signs it gives the land and asks for no money. 90 of 100 must agree. | Công báo Thành phố Hồ Chí Minh, *Quy chế ... quận Gò Vấp* | The paper of the father (24), the meeting (17), the vote (30). The rule is from the years of the father, and we do not know if it is still valid. Never give 90 as the rule of today. |
+| "If the people do not agree, not one metre of an alley opens." People refuse because they lose land, because the neighbour gives less, or because they want money for it. | Tuổi Trẻ, *Dân không đồng thuận thì đừng mong mở một mét hẻm nào*, December 2018 | The reasons of the right table. |
+| One family got 5 million đồng for the repair, and it was just enough. Another said that it is not enough for families with little money. The ambulance could come to the door of two old people. | Thanh Niên, *Người dân TP.HCM hiến đất mở hẻm*, July 2024 | What a metre costs (14), and the reasons of the left table. |
+| In another alley the state paid the pipes and the road, and a part of taking down and repairing the houses. One man gave 5 square metres and paid the rest himself. The alley had stood under water after rain. | Quân đội nhân dân, *Nhân dân đồng lòng hiến "tấc đất tấc vàng"*, December 2026 | Units 5 and 14. |
+| It took three years of talks in one alley and five in another. | VnExpress, *Diện mạo loạt hẻm ở TP HCM*, November 2024, and VTV as above | Our alley needs one year, and that is fast. The first request is fifteen years old. |
+| New pipes of 60 centimetres came with the wider alley, against the water. But a new pipe does not always help. | VnExpress as above; Thanh Niên, *Sống chung với ngập ở TP.HCM*, May 2024 (only the summary of the search) | Unit 5: Khoa does not promise that the water stays away. |
+| On 1 October 2026 heavy rain and the high water of the river came together. Water ran into houses in an alley. People put fans on the beds and lifted the fridge, and they took the rubbish out of the drain. | VOH, *Mưa lớn gặp triều cường*, October 2026 | Unit 5. The high water of the river is *triều cường*. |
+| The men of the ambulance pushed the bed for more than 200 metres through an alley. Another alley was as wide as one person. | Soha, *Hai đêm "vào nghề" chạy đua với tử thần*, September 2018 | Unit 13. |
+| Before you share: where does the news come from? The centre against false news has a page and a phone number. | tingia.gov.vn, *Hướng dẫn* | Unit 4. |
+| Huế has five tones. *Hỏi* and *ngã* are one, and they come near to *nặng*. *N* and *t* at the end often become *ng* and *c*. | Vương Hữu Lễ, *Các đặc điểm ngữ âm của tiếng Huế*, 1992, on a blog | Units 3 and 21. |
+| *Mô, tê, răng, rứa, chi, ni, nớ*: *đâu, kia, sao, vậy, gì, này, đó*. | Nôm Na, *Mô, tê, răng, rứa* | Units 3 and 21, as in unit 16 of A2. |
