@@ -3,3 +3,4 @@
 - Added: `press.check` reports a line in a `say` block that is not a pair. Before, the line moved into the text above without a word.
 - Changed: `press.check` says which words of a puzzle are too short to hide.
 - Fixed: A cell or a word that starts with an apostrophe, for example *'m* or *'ll* in an English book, gets the sign ’ in the PDF and in the EPUB. Before, it got an opening quote. A quote at the start of another quote opens too.
+- Fixed: The counting song in unit 17 of the first Sindarin book shows each line with its meaning. Before, its lines ran together.
