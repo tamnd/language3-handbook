@@ -1,2 +1,0 @@
-- Added: Units 1 to 6 of the second Vietnamese course book for English speakers: a letter for nobody, clothes, the new year, the money of a shop, a phone call, and a day at the bank. A reader who starts with level A2 can begin here.
-- Changed: a unit from level A2 can have up to 16 new words.

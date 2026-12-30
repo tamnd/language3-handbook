@@ -1,1 +1,0 @@
-- Added: Units 16 to 20 of the Esperanto course book for English speakers: the winter of 1981, the way to the congress, a contest of words, a letter to Rozo and the last move. Unit 20 has a test and a full self check of level A1. The plan of the A2 book is in `books/eo/story-a2.md`.
