@@ -13,7 +13,7 @@ import unicodedata
 
 from . import lesson
 from .book import Book
-from .lesson import LessonError, fields, plain, task_parts, write_parts
+from .lesson import LessonError, fields, plain, song_parts, task_parts, write_parts
 from .levels import earlier
 
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
@@ -99,6 +99,8 @@ def spoken(b):
         return [("see", plain(fields(x.partition(": ")[2], 1)[0])) for x in rows]
     if b.kind in ("story", "examples", "ladder", "tones", "pitch", "signs"):
         return [("see", plain(fields(x, 1)[0])) for x in rows]
+    if b.kind == "song":
+        return [("see", plain(a)) for v in song_parts(b.lines)[0] for a, _ in v]
     if b.kind == "pattern":
         return [("see", plain(x.removeprefix("+ ").replace(" | ", " "))) for i, x in enumerate(rows) if i != 1]
     if b.kind == "real":
@@ -204,8 +206,9 @@ def check(book, unit, before):
             run = 0
 
     # 4. little at a time
-    if not 10 <= len(new) <= 14:
-        say(faults, 1, f"{len(new)} new words; a unit has 10 to 14")
+    most = 14 if book.level == "A1" or book.level.startswith("F") else 16
+    if not 10 <= len(new) <= most:
+        say(faults, 1, f"{len(new)} new words; a unit has 10 to {most}")
     for b in blocks:
         if b.kind == "words" and sum(1 for x in b.lines if x.strip()) > 7:
             say(faults, b.line, f"{sum(1 for x in b.lines if x.strip())} words in one group; at most 7")
@@ -246,6 +249,7 @@ def check(book, unit, before):
     last = next((b for b in reversed(blocks) if b.kind == "exercise"), None)
     if last and n > 1:
         _, items, answers, _, heard = task_parts(last.lines)
+        items = items or [""] * len(heard)
         rows = [" ".join(x) for x in zip(items, answers if len(answers) == len(items) else [""] * len(items), heard or [""] * len(items))]
         kept = sum(not any(f.search(" ".join(stars(x))) for _, f in find) for x in rows)
         if not kept or kept == len(rows):
@@ -253,9 +257,9 @@ def check(book, unit, before):
 
     # 8. each item has its answer
     for b in tasks:
-        _, items, answers, _, _ = task_parts(b.lines)
-        if (b.kind == "exercise" or answers) and len(answers) != max(1, len(items)):
-            say(faults, b.line, f"{len(items)} items and {len(answers)} answers")
+        _, items, answers, _, heard = task_parts(b.lines)
+        if (b.kind == "exercise" or answers) and len(answers) != max(1, len(items or heard)):
+            say(faults, b.line, f"{len(items or heard)} items and {len(answers)} answers")
         elif not answers:
             say(look, b.line, "these questions have no answer in the key")
 
@@ -275,7 +279,7 @@ def check(book, unit, before):
     for b in blocks:
         if b.kind in ("picture", "pictures") or b.kind == "step" and len(b.args) > 1 or b.kind == "story" and len(b.args) > 1 or b.kind == "culture" and b.args:
             say(faults, b.line, "the units have no photos; take the picture away")
-        if b.kind in ("talk", "story", "words", "examples", "real", "table"):
+        if b.kind in ("talk", "story", "song", "words", "examples", "real", "table"):
             continue
         for i, x in enumerate([b.title, *b.lines]):
             text = TARGET.sub("", x) if isinstance(x, str) else ""

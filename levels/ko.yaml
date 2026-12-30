@@ -1,4 +1,6 @@
 # Korean. A1 holds all letters of Hangul. Hanja are not a part of the size
+# TOPIK and CEFR: NIIED, the institute behind TOPIK, links them level by level in its table of 28 December 2023: TOPIK 1 = A1, 2 = A2, 3 = B1, 4 = B2, 5 = C1, 6 = C2
+# https://www.topik.com.tw/upload/newsDoc/202401081118175oVO.pdf (the copy of the examination centre in Taiwan)
 # How to read this file: levels/README.md. The lines are ours. They copy no list of an examination.
 # The order of the points is our own plan. Sources: the table of TOPIK and CEFR (NIIED, 2023), and the article on the standard curriculum in 새국어생활 28-2 (2018), which gives 45 grammar points and 735 words for level 1
 target: ko

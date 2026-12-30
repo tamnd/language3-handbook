@@ -6,6 +6,7 @@ usage: python3 -m press [FOLDER ...] [--out dist]
 import argparse
 import io
 import pathlib
+import re
 import shutil
 
 from .book import Book
@@ -35,6 +36,12 @@ def small_fonts(folder):
     return make
 
 
+def cause_first(diagnostic):
+    """All faults that Typst found. A unit that stops with a fault has no labels, so the faults about labels come last."""
+    faults = re.split(r"(?m)^(?=error: )", diagnostic)
+    return "".join(sorted(faults, key=lambda x: x.startswith("error: label ")))
+
+
 def make(folder, a):
     import typst
 
@@ -48,7 +55,10 @@ def make(folder, a):
         shutil.copytree(a.pictures, root / "pictures", copy_function=lambda x, y: pathlib.Path(y).symlink_to(pathlib.Path(x).resolve()))
     (root / "main.typ").write_text(Writer(book).write(), encoding="utf-8")
     given = {"root": "/", "font_paths": [a.fonts], "ignore_system_fonts": True}
-    typst.compile(root / "main.typ", output=a.out / f"{book.name}.pdf", timestamp=0, **given)
+    try:
+        typst.compile(root / "main.typ", output=a.out / f"{book.name}.pdf", timestamp=0, **given)
+    except typst.TypstError as error:      # the text of the error is only the first fault, and that is often not the cause
+        raise SystemExit(f"{book.name}: {cause_first(error.diagnostic)}")
 
     if a.epub:
         from PIL import Image

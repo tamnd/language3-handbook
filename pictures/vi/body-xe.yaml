@@ -1,0 +1,33 @@
+id: vi/body-xe
+file: body-xe.svg
+title: 'Notionists: the driver'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a mask; own drawing of a helmet
+width: 1567
+height: 1532
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the driver: a driver of a motorbike with a helmet, a mask over nose and mouth and a black jacket.'
+  vi: 'Hình vẽ nét tài xế: người lái xe máy đội nón bảo hiểm, đeo khẩu trang, mặc áo khoác đen.'
+  zh: 司机（线条画）：骑摩托车的司机，戴头盔和口罩，穿黑外套。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '05'
+  body: 08
+  nose: '03'
+  brows: '07'
+  eyes: '05'
+  lips: '23'
+  gesture: okLongArm
+sha256: 83670d41ab365e52920b01fdfd601ae832f6799e87abcdbf5367ee002e078896
+retrieved: '2026-12-31'

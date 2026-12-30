@@ -13,7 +13,7 @@ from press import levels
 from press.book import Book
 
 ROOT = pathlib.Path(__file__).parent.parent
-TARGETS = ("en", "eo", "es", "ja", "ko", "la", "sjn", "vi", "zh")
+TARGETS = sorted(x.stem for x in levels.FILES.glob("*.yaml"))
 SKILLS = ["listen", "read", "talk", "tell", "write", "mediate"]
 SMALL = {"a1": {"size": {"units": 2, "words": {"use": 4, "know": 6}}, "can": {"talk": {"a1-greet": "Greet."}}, "points": {"a1-la": "Say who you are."}},
          "a2": {"size": {"units": 2, "words": {"use": 10, "know": 15}}, "can": {"talk": {"a2-plan": "Plan."}}, "points": {"a2-hon": "Compare."}}}
