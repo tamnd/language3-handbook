@@ -12,14 +12,20 @@ import urllib.request
 GOOGLE = "https://raw.githubusercontent.com/google/fonts/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/"
 WENKAI = "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v1.530/"
 SOURCES = {
-    "Commissioner.ttf": (GOOGLE + "commissioner/Commissioner%5BFLAR,VOLM,slnt,wght%5D.ttf", "866b403dd8ab4168858e1e8fca6485eea5c3ea7b99f7342039d083f28d561912"),
-    "Literata.ttf": (GOOGLE + "literata/Literata%5Bopsz,wght%5D.ttf", "b41138c9373112f32abb589cc22e8674b06ed4048b0c513be922bdd26f274440"),
-    "Literata-Italic.ttf": (GOOGLE + "literata/Literata-Italic%5Bopsz,wght%5D.ttf", "d483dfaeba9cbf4ce71d32a52ee65df82f7e35b15fff8d1011cdb242d1fcd465"),
+    "SourceSans3.ttf": (GOOGLE + "sourcesans3/SourceSans3%5Bwght%5D.ttf", "042fe2cc0b933e328410d7acbd0aa6a1873dca5aef81875f4bc214b08825c7b9"),
+    "SourceSans3-Italic.ttf": (GOOGLE + "sourcesans3/SourceSans3-Italic%5Bwght%5D.ttf", "39e3ab05ccd7cb94907c31005bb5bec1d5432f0b096a2b782976e217a540eb6c"),
+    "Baloo2.ttf": (GOOGLE + "baloo2/Baloo2%5Bwght%5D.ttf", "d47a6852548059b1db49a1319d06d499d546c3fa2237cf9eee9c43c8abb025c2"),
+    "PlaypenSans.ttf": (GOOGLE + "playpensans/PlaypenSans%5Bwght%5D.ttf", "e083f9da8be210e08ea982ab510894641aab37590e70620d6db73f8de881ec4a"),
     "KleeOne-Regular.ttf": (GOOGLE + "kleeone/KleeOne-Regular.ttf", "bf4063f030cc2ae6adf0a11424a1888e5c0eb4438f1f6d02f52294af868e9b3a"),
     "KleeOne-SemiBold.ttf": (GOOGLE + "kleeone/KleeOne-SemiBold.ttf", "b031ec426c23ca1143ef1f7d58bee7a79efe119ed654152f121c922202b303fd"),
     "LXGWWenKaiGB-Regular.ttf": (WENKAI + "LXGWWenKaiGB-Regular.ttf", "5561d48097d92e5ab99fe7b1459d381bbcdff533bfc479207b089c6860c3990e"),
     "LXGWWenKaiGB-Medium.ttf": (WENKAI + "LXGWWenKaiGB-Medium.ttf", "6d30174e433f33c582f6dc2e221aea0d53ca70f2f6ee12929bb60577bb24cc73"),
 }
+STYLES = (
+    ("Source Sans 3", "SourceSans3", ((400, "Regular"), (500, "Medium"), (600, "SemiBold"), (700, "Bold"), (400, "Italic"), (700, "Bold Italic"))),
+    ("Baloo 2", "Baloo2", ((800, "ExtraBold"),)),
+    ("Playpen Sans", "PlaypenSans", ((400, "Regular"), (500, "Medium"), (700, "Bold"))),
+)
 AXES = ("STAT", "fvar", "avar")
 
 
@@ -71,13 +77,11 @@ def main(folder):
             (folder / name).write_bytes(path.read_bytes())
     with concurrent.futures.ProcessPoolExecutor(3) as pool:
         jobs = []
-        for weight, style in ((400, "Regular"), (700, "Bold")):
-            jobs.append(pool.submit(fixed, paths["Literata.ttf"], folder / f"Literata-{style}.ttf", "Literata", style, weight, opsz=11))
-            jobs.append(pool.submit(fixed, paths["Literata-Italic.ttf"], folder / f"Literata-{style}Italic.ttf", "Literata", f"{style} Italic".replace("Regular ", ""), weight, True, opsz=11))
-        for weight, style in ((400, "Regular"), (500, "Medium"), (600, "SemiBold"), (700, "Bold")):
-            jobs.append(pool.submit(fixed, paths["Commissioner.ttf"], folder / f"Commissioner-{style}.ttf", "Commissioner", style, weight, FLAR=0, VOLM=0, slnt=0))
-        for weight, style in ((700, "Bold"), (800, "ExtraBold")):
-            jobs.append(pool.submit(fixed, paths["Commissioner.ttf"], folder / f"CommissionerDisplay-{style}.ttf", "Commissioner Display", style, weight, FLAR=100, VOLM=0, slnt=0))
+        for family, name, styles in STYLES:
+            for weight, style in styles:
+                italic = "Italic" in style
+                source = paths[f"{name}-Italic.ttf" if italic else f"{name}.ttf"]
+                jobs.append(pool.submit(fixed, source, folder / f"{name}-{style.replace(' ', '')}.ttf", family, style, weight, italic))
         for job in jobs:
             job.result()
     for path in sorted(folder.glob("*.ttf")):

@@ -1,23 +1,12 @@
-# The pictures that the lessons of this language ask for. `show` says what one sees, and `search` has words to search with.
-cover: {show: a street of old Tokyo in the evening with the lit front of a bathhouse and its cloth curtain, search: [sento Tokyo exterior night, 銭湯 外観 夜, bathhouse Tokyo entrance]}
-opener-1: {show: "the two curtains inside a bathhouse, one with the sign 男 and one with the sign 女; both signs must be easy to read", search: [銭湯 暖簾 男 女, sento noren men women, onsen curtain 男湯 女湯]}
-story-1: {show: a painting of Mount Fuji on the tiled wall above the tub of a public bath, search: [銭湯 富士山 ペンキ絵, sento Mount Fuji mural, public bath Fuji painting]}
-culture-1: {show: the bathing room of a sento without people, with rows of taps, stools and buckets, search: [銭湯 浴室, sento interior washing area, public bath Japan stools buckets]}
-opener-2: {show: a hand that draws a small cat with a pencil in a sketchbook, search: [drawing cat sketchbook hand, pencil drawing cat, sketching animal]}
-story-2: {show: Japanese coins that lie on a wooden counter or a table, search: [Japanese yen coins, 日本 硬貨, 100 yen coins]}
-culture-2: {show: a wooden or stone name plate with a family name beside the door of a house in Japan, search: [表札, Japanese house nameplate, hyosatsu]}
-word-e: {show: a painting or a drawing on paper with brushes beside it, search: [watercolour painting brushes, 絵 水彩, painting on paper]}
-opener-3: {show: "a fridge with a glass door full of small glass bottles of milk and coffee milk in a Japanese bathhouse, or the bottles in a row", search: [コーヒー牛乳 瓶 銭湯, sento milk fridge, Japanese milk bottles]}
-story-3: {show: one glass bottle of Japanese coffee milk, search: [コーヒー牛乳 瓶, Japanese coffee milk bottle]}
-culture-3: {show: "an old station platform or a sales stand in Japan with lunch boxes and drinks, or a row of milk bottles with paper lids", search: [駅弁 売店 ホーム, Japanese milk bottle paper cap, 牛乳瓶]}
-word-mizu: {show: a glass of cold water, search: [glass of water]}
-word-ocha: {show: a cup of green tea without a handle, search: [Japanese green tea cup, 緑茶 湯のみ]}
-word-koohii: {show: a cup of black coffee, search: [cup of black coffee]}
-word-gyuunyuu: {show: a small glass bottle of milk from Japan, search: [牛乳瓶, Japanese milk bottle]}
-word-biiru: {show: a glass of cold beer in Japan, search: [生ビール, Japanese draft beer glass]}
-word-yu: {show: "a cloth curtain or a lamp with only the sign 湯 or ゆ", search: [ゆ 暖簾 銭湯, 湯 noren, sento sign ゆ]}
-word-onna: {show: "a red curtain with the sign 女", search: [女湯 暖簾, women bath noren red]}
-word-otoko: {show: "a blue curtain with the sign 男", search: [男湯 暖簾, men bath noren blue]}
+# The pictures that the lessons of this language ask for. `show` says what one sees.
+word-mizu: {show: "an icon: a glass of water", search: [icon]}
+word-ocha: {show: "an icon: a Japanese tea cup without a handle", search: [icon]}
+word-koohii: {show: "an icon: a cup of coffee", search: [icon]}
+word-gyuunyuu: {show: "an icon: a bottle of milk", search: [icon]}
+word-biiru: {show: "an icon: a glass of beer", search: [icon]}
+word-yu: {show: "an icon: a tub of hot water with steam", search: [icon]}
+word-onna: {show: "an icon: a woman, as on a door", search: [icon]}
+word-otoko: {show: "an icon: a man, as on a door", search: [icon]}
 face-emma: {show: "a drawn woman of 29, British, with a pencil behind her ear", search: [drawing]}
 face-haru: {show: a drawn man of 22, Japanese, in a short work coat of a bathhouse, search: [drawing]}
 face-tanaka: {show: "a drawn woman of 71, Japanese, short grey hair and a firm smile", search: [drawing]}

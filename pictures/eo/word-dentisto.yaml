@@ -1,0 +1,23 @@
+id: eo/word-dentisto
+file: word-dentisto.svg
+title: 'Phosphor: tooth'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a tooth.'
+  vi: 'Biểu tượng: một cái răng.'
+  zh: 图标：一颗牙。
+people: 'no'
+language: eo
+role: icon
+sha256: cebf963184b1a7390af12d2a50c570b0f33bf92c59092276e4edca3149b1079a
+retrieved: '2026-12-30'

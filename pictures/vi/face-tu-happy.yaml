@@ -1,0 +1,32 @@
+id: vi/face-tu-happy
+file: face-tu-happy.svg
+title: 'Notionists: cô Tư'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of cô Tư: a woman of about 55 with short black hair and a blouse with flowers. The face is happy.'
+  vi: 'Hình vẽ nét cô Tư: người phụ nữ khoảng 55 tuổi, tóc đen ngắn, mặc áo có hoa. Vẻ mặt vui.'
+  zh: cô Tư（线条画）：五十五岁左右的女人，黑色短发，穿花衬衫。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '11'
+  body: '15'
+  nose: '02'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: 7b8248f648fe2e916390027aa3c1435d2e21a463fd7bc36ec6993045c4a1fbc5
+retrieved: '2026-12-30'

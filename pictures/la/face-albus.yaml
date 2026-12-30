@@ -1,0 +1,23 @@
+id: la/face-albus
+file: face-albus.svg
+title: 'Drawing: Albus'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Albus: a black raven.'
+  vi: 'Hình vẽ nét Albus: con quạ đen.'
+  zh: Albus（线条画）：一只黑色的渡鸦。
+people: 'no'
+language: la
+role: face
+mood: normal
+sha256: 6c1c6156565d05da76c4c2d5d2566fe9cee42bd650bd177f6e35941aee1e9f60
+retrieved: '2026-12-30'

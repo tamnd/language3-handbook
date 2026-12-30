@@ -24,7 +24,7 @@ class Book:
         self.labels = yaml.safe_load((HERE / "labels.yaml").read_text(encoding="utf-8"))[self.learner]
         self.lessons = [lesson.read(p) for p in sorted(self.folder.glob("[0-9][0-9].md"))]
         self.pictures, self.used = pathlib.Path(pictures), []
-        self.audio = pathlib.Path(audio) / self.target
+        self.audio = pathlib.Path(audio) / self.name
         self.tracks = {t["id"]: t for x in self.lessons for t in tracks(x, self)}
         self.edition, self.date = edition, date
 
@@ -74,9 +74,14 @@ class Book:
         return [x for x in out if x]
 
     def credits(self):
+        """One line for each set of drawings that the book uses."""
         out = []
         for name in self.used:
             r = self.record(name)[1]
-            line = f"{r['title']}. {r['author']}. [{r['licence']}]({r['licence_url']}). [{re.sub('^www[.]', '', re.sub('^https?://', '', r['source'])).split('/')[0]}]({r['source']})."
-            out.append(re.sub(r"[*_{}`]", "", line.replace("](", "\0")).replace("\0", "](") if "*" in line else line)
+            source = r["source"]
+            site = re.sub("^https?://(www[.])?", "", source).split("/")[0]
+            where = f" [{site}]({source})." if source.startswith("http") else ""
+            line = f"{r['title'].partition(': ')[0]}. {r['author']}. [{r['licence']}]({r['licence_url']}).{where}"
+            if line not in out:
+                out.append(line)
         return out

@@ -1,4 +1,4 @@
-"""Check the lessons of the course books: the form of each block, the answers, and that all versions of a unit have the same sound.
+"""Check the lessons of the course books: the form of each block, the answers, and that all versions of a unit have the same dialogues and story.
 
 usage: python3 -m press.check [FOLDER ...]
 """
@@ -13,20 +13,25 @@ from .lesson import SKILLS, LessonError, fields, plain, task_parts, write_parts
 from .puzzle import square
 
 REAL = ("sign", "menu", "chat", "ticket", "note")
-EVERY = ("first", "talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
+EVERY = ("talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
 
 
 def faults(book, lesson):
     """The faults of one lesson as (line, message)."""
-    for name in ("unit", "title", "subtitle", "picture", "goals"):
+    for name in ("unit", "title", "subtitle", "goals"):
         if not lesson.head.get(name):
             yield 1, f"the head has no {name}"
+    if lesson.head.get("picture") or any(len(b.args) > 1 for b in lesson.steps()):
+        yield 1, "the books have no photos; take the name of the picture away"
     if lesson.path.stem != f"{lesson.head['unit']:02}":
         yield 1, "the name of the file is not the number of the unit"
     kinds = collections.Counter(b.kind for b in lesson.blocks)
     for kind in EVERY:
         if not kinds[kind]:
             yield 1, f"the unit has no block {kind}"
+    start = "first" if lesson.head["unit"] == 1 else "recall"
+    if kinds[start] != 1:
+        yield 1, f"the unit starts with one block {start}"
     if [b.args[0] for b in lesson.steps()] != list(SKILLS):
         yield 1, "a unit has the steps " + ", ".join(SKILLS) + " in this order"
     new = sum(1 for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip())
@@ -46,10 +51,13 @@ def faults(book, lesson):
                     yield n, "this line has no meaning"
                 if len(parts) > 3:
                     yield n, "this line has more than three parts"
+        elif b.kind == "recall":
+            if len(rows) != 4 or any(len(x.split(" | ")) != 2 for _, x in rows):
+                yield b.line, "recall has four lines, each one with a situation and its answer"
         elif b.kind == "words":
             for n, x in rows:
                 if len(fields(x, 1)) > 4 or not fields(x, 2)[1]:
-                    yield n, "a word has a meaning, and at most an example and a picture after it"
+                    yield n, "a word has a meaning, and at most an example and an icon after it"
         elif b.kind == "pattern":
             sizes = {len(x.split(" | ")) for _, x in rows[:2]}
             if len(rows) < 2 or len(sizes) != 1 or any(len(x.split(" | ")) > max(sizes) for _, x in rows):
@@ -91,7 +99,7 @@ def faults(book, lesson):
 
 def main(folders):
     count, sound, missing = 0, {}, set()
-    for folder in folders or sorted(x.parent for x in pathlib.Path("books").glob("*/*/book.yaml")):
+    for folder in folders or sorted(x.parent for x in pathlib.Path("books").glob("*/*/*/book.yaml")):
         try:
             book = Book(folder)
         except (LessonError, KeyError, ValueError) as e:
@@ -103,18 +111,17 @@ def main(folders):
                 print(f"{lesson.path}:{line}: {message}")
                 count += 1
             unit = lesson.head["unit"]
-            said = [(t["id"], x["speaker"], x["text"]) for t in book.tracks.values() if t["id"].startswith(f"{unit:02}-") for x in t["lines"]]
-            other, first = sound.setdefault((book.target, unit), (lesson.path, said))
+            said = [(t["kind"], x["speaker"], x["text"]) for t in book.tracks.values() if t["id"].startswith(f"{unit:02}-") and t["kind"] in ("talk", "story") for x in t["lines"]]
+            other, first = sound.setdefault((book.target, folder.name, unit), (lesson.path, said))
             if first != said:
                 a, b = next(((a, b) for a, b in zip(first, said) if a != b), (f"{len(first)} lines", f"{len(said)} lines"))
                 print(f"{lesson.path}: the voice says {b}, and in {other} it says {a}")
                 count += 1
-            names = [lesson.head.get("picture")] + [b.args[-1] for b in lesson.blocks if b.kind in ("story", "culture", "step") and len(b.args) > (b.kind == "step")]
-            names += [book.word(x)[4] for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip()]
-            names += [b.title for b in lesson.blocks if b.kind == "picture"] + [fields(x, 1)[0] for b in lesson.blocks if b.kind == "pictures" for x in b.lines if x.strip()]
+            names = [book.word(x)[4] for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip()]
+            names += [f"face-{x.partition(': ')[0]}" for b in lesson.blocks if b.kind == "talk" for x in b.lines if x.strip()]
             missing |= {f"{book.target}/{n}" for n in names if n and not book.record(n)}
     if missing:
-        print("check: no picture yet for", ", ".join(sorted(missing)))
+        print("check: no drawing yet for", ", ".join(sorted(missing)))
     print(f"check: {count} faults")
     return 1 if count else 0
 

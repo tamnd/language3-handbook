@@ -1,0 +1,411 @@
+# Standard Chinese with simplified signs
+# How to read this file: levels/README.md. The lines are ours. They copy no list of an examination.
+target: zh
+highest: c2
+levels:
+  a1:
+    size: {books: 1, units: 20, words: {use: 280, know: 500}, signs: {write: 160, read: 300}, hours: {near: [100, 120], far: [150, 200]}}
+    beside:
+      - {name: "HSK 1", version: "syllabus of 2025-11", how: "The syllabus names no CEFR level. This is an estimate of others."}
+    can:
+      listen:
+        a1-hear-slow: "Follow a slow, clear voice that speaks about you, your family and the things around you, and that makes pauses."
+        a1-hear-numbers: "Catch a price, a time, a day or a phone number."
+        a1-hear-request: "Do what a short request or a simple direction asks."
+        a1-hear-place: "Hear where a thing or a place near you is."
+      read:
+        a1-read-sign: "Find the word that you need on a sign, a door or a timetable."
+        a1-read-menu: "Choose food from a menu, and see what it costs."
+        a1-read-message: "Understand a short message from a friend: who, when and where."
+        a1-read-story: "Follow a very short story with words that you know and a little help."
+      talk:
+        a1-greet: "Say hello and goodbye, ask how a person is, and answer."
+        a1-name: "Say your name, ask for a name, and help the other person to write it."
+        a1-person: "Ask and answer about country, home, work, age and phone number."
+        a1-order: "Order food and drink, and say how many."
+        a1-buy: "Ask for a price, understand it, and pay."
+        a1-clock: "Ask and say the time, the day and the date, and make an appointment."
+        a1-way: "Ask where a place is and how to get there, and follow a short answer."
+        a1-likes: "Say what you like and do not like, and ask the other person."
+        a1-invite: "Invite somebody, propose something, and say yes or no to it."
+        a1-favour: "Ask for a thing or for help, say thank you, and say sorry."
+        a1-repair: "Say that you do not understand, and ask for it again or more slowly."
+        a1-ill: "Say that you are ill or what hurts, and ask for help."
+      tell:
+        a1-tell-self: "Say in a few sentences who you are, where you live and what you do."
+        a1-tell-people: "Name the people in your family or in a photo, and say one thing about each."
+        a1-tell-day: "Tell what you do on a normal day."
+        a1-tell-thing: "Say what a thing is, what it is like, and what colour or size it has."
+        a1-tell-place: "Say what there is in your room, your house or your street."
+      write:
+        a1-write-form: "Fill in a form with name, country, address, phone number and date."
+        a1-write-message: "Write a short message: a greeting, a thank you, a time and a place."
+        a1-write-self: "Write a few simple sentences about yourself or a person that you know."
+    points:
+      a1-shi: "Say what a person or a thing is with 是."
+      a1-bu: "Say no with 不, and its tone before a fourth tone."
+      a1-ma: "Ask yes or no with 吗, and answer with the verb."
+      a1-question-stay: "The question word stays in the place of the answer: 什么, 谁, 哪, 哪儿, 几, 多少, 怎么."
+      a1-ne: "Give the question back with 呢."
+      a1-ye-dou: "也 and 都 stand before the verb."
+      a1-pronouns: "我, 你, 您, 他, 她, 它, and more than one with 们."
+      a1-you: "Have, and there is: 有 and 没有."
+      a1-numbers: "Count to 100, and use 两 before a measure word."
+      a1-measure-words: "A number needs a measure word: 个, 杯, 碗, 本, 件, 张."
+      a1-money: "Ask and say a price with 多少钱 and 块."
+      a1-de: "Say whose it is, or which one, with 的, and leave it out in the family."
+      a1-zhe-na: "这 and 那 with and without a measure word: 这个, 那本书, 这些."
+      a1-polite: "请, 请问, 您, 贵姓."
+      a1-too-very: "很 before an adjective in place of 是, and 太, 真, 非常, 有点儿."
+      a1-time: "Say the time and the date from large to small: 五月八号星期六下午三点."
+      a1-time-place-first: "Time and place stand before the verb: 我晚上在家吃饭."
+      a1-zai: "Say where: 在 and 上, 下, 里, 外, 前, 后, 旁边."
+      a1-verb-row: "Verbs in a row: 去买菜."
+      a1-go-by: "Say how you go, and from where to where: 坐地铁去, 从这儿到车站."
+      a1-ba-particle: "Propose something with 吧."
+      a1-want: "想 and 要 with a thing or a verb."
+      a1-like-think: "喜欢 and 觉得 with a thing, a verb or a sentence."
+      a1-can: "会 for what you learned, 能 for what is possible, 可以 for what is allowed."
+      a1-le-done: "了 after the verb for a thing that is done, and 没 without 了."
+      a1-le-change: "了 at the end when something is new: 下雨了."
+      a1-now: "What happens now: 在 ... 呢."
+      a1-with: "和 and 跟: 我跟朋友一起去."
+      a1-give: "给 with a person and a thing: 给我一杯水."
+      a1-a-little: "一下 after a verb and 一点儿 after an adjective or before a thing."
+      a1-again-still: "再 for one more time and 还 for something more."
+      a1-age-order: "Ask the age with 几岁 and 多大, and count in order with 第."
+    topics:
+      - "names and greetings"
+      - "countries and people"
+      - "food, drink and the menu"
+      - "money and the market"
+      - "family and age"
+      - "my things, colours and clothes"
+      - "numbers, days and dates"
+      - "a normal day"
+      - "home and where things are"
+      - "the way, bus and underground"
+      - "free time and films"
+      - "likes"
+      - "school and work"
+      - "weather"
+      - "at the doctor"
+      - "phone and messages"
+    sound:
+      - "read and write pinyin for all beginnings and ends"
+      - "the four tones alone, and then in pairs"
+      - "the third tone before a third tone"
+      - "一 and 不 with their changing tones"
+      - "the syllable without a tone"
+      - "the pairs z c s, zh ch sh and j q x"
+      - "ü, and u after j q x"
+      - "p t k with air, b d g without voice"
+    script:
+      - "the basic strokes and their order"
+      - "see the parts of a sign: a part for the sense and a part for the sound"
+      - "write 160 signs by hand from memory"
+      - "read 300 signs in words that the unit has"
+      - "write on a phone with pinyin"
+  a2:
+    size: {books: 1, units: 24, words: {use: 620, know: 1000}, signs: {write: 320, read: 500}, hours: {near: [200, 260], far: [350, 450]}}
+    beside:
+      - {name: "HSK 2", version: "syllabus of 2025-11", how: "The syllabus names no CEFR level. This is an estimate of others."}
+    can:
+      listen:
+        a2-hear-topic: "Know what people near you talk about, when they speak slowly and clearly."
+        a2-hear-announcement: "Take the main point from a short announcement or a voice message."
+        a2-hear-way: "Follow directions with two or three steps, on foot or by bus and train."
+        a2-hear-video: "Follow the main event of a short video when the pictures help."
+      read:
+        a2-read-letter: "Understand a simple letter or email about daily things."
+        a2-read-find: "Find a fact in a timetable, an advertisement or a page on the internet."
+        a2-read-rules: "Understand simple instructions, rules and labels, for example of a medicine or a recipe."
+        a2-read-story: "Read a story of about one page in simple language and say what happened."
+      talk:
+        a2-small-talk: "Keep a short friendly talk going: the weekend, the weather, the family."
+        a2-plan: "Decide with others what to do, where to go and when to meet."
+        a2-service: "Do simple business at a hotel, a post office, a bank or a ticket desk."
+        a2-shop: "Compare things in a shop, ask for another size or colour, and change something."
+        a2-opinion: "Say what you think about a simple thing, and agree or disagree in a polite way."
+        a2-feelings: "Say how you feel and why, and answer the feelings of the other person."
+        a2-phone: "Make a short phone call, and check what you heard."
+        a2-problem: "Report a simple problem: something is lost, broken or late."
+        a2-experience: "Ask and answer about a trip, the last days or things that you have done."
+      tell:
+        a2-tell-past: "Tell what happened, in order."
+        a2-tell-life: "Describe your family, your home, your school or your job in linked sentences."
+        a2-tell-plan: "Tell a plan, and give a short reason."
+        a2-tell-compare: "Compare two people, places or things."
+        a2-tell-talk: "Give a very short talk that you prepared, and answer simple questions about it."
+      write:
+        a2-write-letter: "Write a simple letter or email to say thank you, to say sorry or to ask for something."
+        a2-write-past: "Write in simple linked sentences about a day, a trip or a meeting."
+        a2-write-note: "Write down a short piece of information for another person, for example from a phone call."
+        a2-write-describe: "Describe a person or a place that you know."
+    points:
+      a2-bi: "Compare with 比, 没有 and 跟 ... 一样."
+      a2-zui-geng: "最, 更 and 越来越."
+      a2-de-state: "Say how somebody does it: 说得很好."
+      a2-result: "The end of an action: 看完, 听懂, 找到, 做好, 写错."
+      a2-direction: "来 and 去 after a verb: 进来, 拿去, 走上来."
+      a2-guo: "Experience with 过."
+      a2-zhe: "A state that lasts with 着."
+      a2-shi-de: "是 ... 的 for when, where and how it happened."
+      a2-because-so: "因为 ... 所以."
+      a2-although-but: "虽然 ... 但是, 不过."
+      a2-if-then: "如果 ... 就, 的话."
+      a2-or: "还是 in a question, 或者 in an answer."
+      a2-soon: "快要 ... 了, 就要 ... 了."
+      a2-as-soon: "一 ... 就, and 就 for early, 才 for late."
+      a2-first-then: "先 ... 再, 然后, 以后, 以前, 的时候."
+      a2-small-words: "给, 对, 从, 离, 往, 为 before the verb."
+      a2-already-yet: "已经, 还没, 刚, 刚才."
+      a2-double: "看看, 试一试, 高高兴兴."
+      a2-dont: "别 and 不要."
+      a2-each-all: "每 ... 都, and a question word with 都: 谁都知道."
+      a2-must: "应该, 得, 必须, 需要, 不用."
+      a2-you-zai: "又 for the past and 再 for the future."
+      a2-about: "几, 多, 左右, 差不多, 一两个."
+      a2-ask-let: "请, 让, 叫 with a person and a verb."
+      a2-how-long: "How long and how often: 学了三年, 去过两次."
+      a2-two-things: "Verbs with a person and a thing: 教, 问, 告诉, 借."
+      a2-de-relative: "A whole sentence before 的: 我昨天买的书."
+      a2-existence: "桌子上放着一本书: a place, a verb, a thing."
+    topics:
+      - "trips"
+      - "hotel, bank, post"
+      - "shopping on the internet and in the shop"
+      - "food and how to cook it"
+      - "school, examinations and work"
+      - "sport and health"
+      - "flat and neighbours"
+      - "feasts of the year"
+      - "weather and seasons"
+      - "mishaps"
+      - "clothes"
+      - "plans"
+      - "people and character"
+      - "nature and animals"
+      - "the city and transport"
+    sound:
+      - "tones in a whole sentence"
+      - "weight and pause in groups of words"
+      - "儿 at the end of a word"
+      - "the voice in questions without 吗"
+      - "tell apart the pairs that are still weak"
+    script:
+      - "write 320 signs, read 500"
+      - "20 parts for the sense and 20 parts for the sound that come often"
+      - "use a dictionary with pinyin and with parts"
+      - "type and choose the right sign"
+    texts:
+      - "message"
+      - "timetable"
+      - "advertisement"
+      - "recipe"
+      - "note on a door"
+      - "letter"
+      - "story of 300 to 500 signs"
+  b1:
+    size: {books: 2, units: 36, words: {use: 1250, know: 2200}, signs: {write: 550, read: 1000}, hours: {near: [400, 490], far: [700, 900]}}
+    beside:
+      - {name: "HSK 3", version: "syllabus of 2025-11", how: "The syllabus names no CEFR level. This is an estimate of others."}
+    can:
+      listen:
+        b1-hear-talk: "Follow the main points of a clear talk about work, school or free time."
+        b1-hear-media: "Follow the main points of news, interviews and series about things that you know, when they are not too fast."
+      read:
+        b1-read-facts: "Read clear texts about a thing that interests you, and find what you need in a longer text."
+        b1-read-view: "See what the writer of a simple article thinks, and why."
+        b1-read-story: "Read an easy book or a long story, and follow the people and their feelings."
+      talk:
+        b1-travel: "Get through most things that happen on a journey."
+        b1-discuss: "Join a talk about daily life, hobbies, work and news without preparing it."
+        b1-solve: "Complain, explain a problem and find an answer together."
+        b1-interview: "Take part in an interview or a visit to an office, and give more than short answers."
+      tell:
+        b1-tell-story: "Tell a story, a film or an experience, and what you felt."
+        b1-tell-reasons: "Give short reasons for a view, a plan or a wish."
+        b1-tell-talk: "Give a prepared talk about something that you know, and answer questions."
+      write:
+        b1-write-text: "Write a clear linked text about something that you know or have lived through."
+        b1-write-mail: "Write personal and simple formal emails with news, questions and reasons."
+      mediate:
+        b1-pass-on: "Tell another person the main points of a short text or talk in simple words."
+        b1-between: "Help two people who have no common language in a daily situation."
+        b1-group: "Help a group to work: ask for views, and say again what was decided."
+    points:
+      b1-ba: "把 for what you do with a thing."
+      b1-bei: "被, 叫 and 让 for what is done to it."
+      b1-potential: "Can and cannot reach the end: 看得懂, 买不到."
+      b1-yue-yue: "越 ... 越."
+      b1-except: "除了 ... 以外, 都 or 还."
+      b1-only-if: "只有 ... 才, 只要 ... 就."
+      b1-not-only: "不但 ... 而且."
+      b1-both: "一边 ... 一边, 又 ... 又."
+      b1-for: "为了 and 为."
+      b1-question-any: "Question words for anything: 想吃什么就吃什么."
+      b1-rhetoric: "Questions that are none: 不是 ... 吗, 怎么会."
+      b1-not-at-all: "一点儿也不, 一次也没."
+      b1-direction-more: "下来, 起来, 出来, 过去 in their first extended uses."
+      b1-appear: "来了一个人, 少了一把椅子."
+      b1-contrast: "却, 倒, 其实."
+      b1-text: "首先, 其次, 另外, 总之."
+    topics:
+      - "study and work"
+      - "history in stories"
+      - "money and buying"
+      - "nature and environment"
+      - "media"
+      - "customs"
+      - "friendship and conflict"
+      - "travel in the country"
+      - "health and habits"
+    sound:
+      - "speed close to normal talk"
+      - "weight for contrast"
+    texts:
+      - "short news"
+      - "story of up to 1,000 signs"
+      - "email"
+      - "interview"
+      - "opinion text"
+      - "instruction"
+  b2:
+    size: {books: 2, units: 36, words: {use: 2000, know: 4000}, signs: {write: 800, read: 1900}, hours: {near: [600, 650], far: [1100, 1400]}}
+    beside:
+      - {name: "HSK 4", version: "syllabus of 2025-11", how: "The syllabus names no CEFR level. This is an estimate of others."}
+      - {name: "HSK 5", version: "syllabus of 2025-11", how: "The syllabus names no CEFR level. This is an estimate of others."}
+    can:
+      listen:
+        b2-hear-argument: "Follow a longer talk and a line of argument about a subject that you know."
+        b2-hear-media: "Understand most news, reports and films in the standard language."
+      read:
+        b2-read-views: "Read articles and reports about questions of today, and see the position of the writer."
+        b2-read-fast: "Go through long texts quickly to find what matters, and change the way of reading for the aim."
+        b2-read-prose: "Read stories and novels of today."
+      talk:
+        b2-talk-free: "Talk so freely that a person who grew up with the language does not need to help you."
+        b2-debate: "Hold a view in a discussion, answer the other side, and weigh pros and cons."
+        b2-negotiate: "Work out an agreement, for example after damage or in a team."
+      tell:
+        b2-tell-clear: "Describe and explain many subjects clearly and with detail."
+        b2-tell-talk: "Give a talk with a clear plan, and leave the plan when a question needs it."
+      write:
+        b2-write-essay: "Write an essay or a report that gives reasons for and against."
+        b2-write-letter: "Write letters and emails in the right tone for the person who reads them."
+      mediate:
+        b2-sum-up: "Sum up several texts or a discussion, and keep the views apart."
+        b2-explain: "Explain a difficult text or idea with simpler words and examples."
+        b2-bridge: "Notice a misunderstanding between people from different places, and help to clear it up."
+    points:
+      b2-since-no-matter: "既然, 无论, 不管."
+      b2-even-if: "即使 ... 也, 尽管, 哪怕."
+      b2-otherwise: "否则, 不然, 要不."
+      b2-rather: "不如, 与其 at first sight."
+      b2-double-no: "不得不, 没有不."
+      b2-ba-more: "把 with 成, 作, 给 and 在."
+      b2-cause: "使, 令, 由于, 因此, 从而."
+      b2-by: "由, 据, 凭, 自从, 随着."
+      b2-attitude: "竟然, 究竟, 难道, 居然, 毕竟."
+      b2-states: "起来, 下去, 过来 for states."
+      b2-degree: "得不得了, 极了, 得要命."
+      b2-shares: "Fractions, percent, and more or less than."
+      b2-written-first: "于, 以, 而 in written style."
+      b2-collocations: "Words that go together, and near words with a different use."
+    topics:
+      - "science and technology"
+      - "society"
+      - "business"
+      - "literature"
+      - "psychology"
+      - "history and heritage"
+      - "art"
+      - "law in daily life"
+      - "education"
+      - "city and country"
+    sound:
+      - "speak in groups of sense"
+      - "understand speakers from north and south"
+    texts:
+      - "article"
+      - "report"
+      - "essay"
+      - "novel in parts"
+      - "debate"
+      - "lecture"
+  c1:
+    size: {books: 2, units: 32, words: {use: 2800, know: 6500}, signs: {write: 1000, read: 2600}, hours: {near: [800, 950], far: [1700, 2200]}}
+    beside:
+      - {name: "HSK 6", version: "syllabus of 2025-11", how: "The syllabus names no CEFR level. This is an estimate of others."}
+    can:
+      listen:
+        c1-hear-long: "Follow long talks also when the plan is not clear and things are only meant and not said."
+        c1-hear-voices: "Understand films, jokes and fast talk between people with some ways of speaking from other regions."
+      read:
+        c1-read-long: "Understand long and difficult texts of facts and of literature, and see differences of style."
+        c1-read-special: "Read special texts outside your own field, with a dictionary at times."
+      talk:
+        c1-talk-easy: "Speak without looking much for words, with friends and at work."
+        c1-argue: "Lead or join a difficult discussion, and answer a counter argument at once."
+      tell:
+        c1-tell-complex: "Present a difficult subject with details, a clear line and a good end."
+      write:
+        c1-write-long: "Write a clear, well built text about a difficult subject, and show what is important."
+        c1-write-style: "Choose the style for the reader: a report, a letter, an essay, a story."
+      mediate:
+        c1-pass-long: "Pass on a long and difficult text in clear and short form, with what it means and not only what it says."
+        c1-lead-talk: "Help people with different views to find common ground."
+    points:
+      c1-conditions: "除非, 凡是, 就算, 一旦."
+      c1-aim: "以便, 以免, 为 ... 所."
+      c1-choice: "要么 ... 要么, 宁可."
+      c1-as-for: "至于, 就 ... 而言, 对于."
+      c1-word-parts: "性, 化, 式, 者, 率 and other parts that build words."
+      c1-frames: "Frames of four signs: 有 ... 有 ..., 不 ... 不 ...."
+      c1-feeling: "嘛, 啦, 罢了, 而已."
+      c1-long-sentences: "Long parts before the thing, and how to cut them."
+    topics:
+      - "own field"
+      - "public debate"
+      - "literature and film"
+      - "philosophy"
+      - "economy"
+    texts:
+      - "editorial"
+      - "academic article"
+      - "literary prose"
+      - "speech"
+      - "contract"
+      - "satire"
+  c2:
+    size: {books: 1, units: 12, words: {know: 11000}, signs: {write: 1200, read: 3100}, hours: {near: [1100], far: [2500]}}
+    beside:
+      - {name: "HSK 7 to 9", version: "syllabus of 2025-11", how: "The syllabus names no CEFR level. This is an estimate of others."}
+    can:
+      listen:
+        c2-hear-all: "Follow almost any speech, live or recorded, after a short time to get used to the voice."
+      read:
+        c2-read-all: "Read almost any text, also abstract, old or literary ones, and see the hidden meaning."
+      talk:
+        c2-talk-shade: "Speak in any discussion with the small shades of meaning, and go round a problem so well that nobody notices."
+      tell:
+        c2-tell-form: "Give a talk that holds the listeners, also when they do not know the subject."
+      write:
+        c2-write-form: "Write texts of high quality in a style that fits, also a review or a literary text."
+      mediate:
+        c2-put-together: "Put together what several texts say, and give it again as one clear account."
+    points:
+      c2-literary: "倘若, 鉴于, 乃至, 未免, 何必 and other written words."
+      c2-chengyu: "Set phrases of four signs with their stories, and when they sound wrong."
+      c2-text-flow: "总而言之, 话说回来 and other ways to lead a reader."
+      c2-classical: "Old Chinese in quotes and in modern texts."
+      c2-regional: "Differences between the mainland, Taiwan, Singapore, and the speech of regions."
+    topics:
+      - "free choice of each learner"
+    texts:
+      - "classical text with notes"
+      - "poetry"
+      - "essay"
+      - "research report"
+      - "translation with a comment"

@@ -1,0 +1,14 @@
+name: vi-from-en-a1
+target: vi
+learner: en
+level: A1
+own_name: Tiếng Việt
+title: Vietnamese for English speakers
+subtitle: Your first words in Saigon
+state: draft
+cover: cover
+people:
+  minh: {name: Minh, age: 40, voice: m1, about: "He sells coffee from a cart at the mouth of the alley. He wants a small shop with a roof, but he gives too much coffee away."}
+  anna: {name: Anna, age: 29, voice: f1, about: "She came from England three months ago and works in English. Now she wants to talk with her street. When she does not understand, she says yes."}
+  lan: {name: Lan, age: 16, voice: f2, about: "She is the daughter of Minh. She helps at the cart after school, corrects everybody and sees everything."}
+  tu: {name: Cô Tư, age: 55, voice: f3, about: "She sells bread from a stand opposite the cart. She asks everything, and she tells everything."}

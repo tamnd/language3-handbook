@@ -1,0 +1,396 @@
+# English, the speech of the United States first, with British forms beside it
+# How to read this file: levels/README.md. The lines are ours. They copy no list of an examination.
+target: en
+highest: c2
+levels:
+  a1:
+    size: {books: 1, units: 20, words: {use: 280, know: 600}, hours: {near: [100, 120], far: [150, 200]}}
+    beside:
+      - {name: "no examination for adults at Cambridge at this level", version: "2025", how: "The first examination of the main line is A2 Key."}
+    can:
+      listen:
+        a1-hear-slow: "Follow a slow, clear voice that speaks about you, your family and the things around you, and that makes pauses."
+        a1-hear-numbers: "Catch a price, a time, a day or a phone number."
+        a1-hear-request: "Do what a short request or a simple direction asks."
+        a1-hear-place: "Hear where a thing or a place near you is."
+      read:
+        a1-read-sign: "Find the word that you need on a sign, a door or a timetable."
+        a1-read-menu: "Choose food from a menu, and see what it costs."
+        a1-read-message: "Understand a short message from a friend: who, when and where."
+        a1-read-story: "Follow a very short story with words that you know and a little help."
+      talk:
+        a1-greet: "Say hello and goodbye, ask how a person is, and answer."
+        a1-name: "Say your name, ask for a name, and help the other person to write it."
+        a1-person: "Ask and answer about country, home, work, age and phone number."
+        a1-order: "Order food and drink, and say how many."
+        a1-buy: "Ask for a price, understand it, and pay."
+        a1-clock: "Ask and say the time, the day and the date, and make an appointment."
+        a1-way: "Ask where a place is and how to get there, and follow a short answer."
+        a1-likes: "Say what you like and do not like, and ask the other person."
+        a1-invite: "Invite somebody, propose something, and say yes or no to it."
+        a1-favour: "Ask for a thing or for help, say thank you, and say sorry."
+        a1-repair: "Say that you do not understand, and ask for it again or more slowly."
+        a1-ill: "Say that you are ill or what hurts, and ask for help."
+      tell:
+        a1-tell-self: "Say in a few sentences who you are, where you live and what you do."
+        a1-tell-people: "Name the people in your family or in a photo, and say one thing about each."
+        a1-tell-day: "Tell what you do on a normal day."
+        a1-tell-thing: "Say what a thing is, what it is like, and what colour or size it has."
+        a1-tell-place: "Say what there is in your room, your house or your street."
+      write:
+        a1-write-form: "Fill in a form with name, country, address, phone number and date."
+        a1-write-message: "Write a short message: a greeting, a thank you, a time and a place."
+        a1-write-self: "Write a few simple sentences about yourself or a person that you know."
+    points:
+      a1-be: "Am, is, are, with the short forms: I'm, she's, they're."
+      a1-be-no: "Say no and ask with be: I'm not, she isn't, Are you ...?"
+      a1-pronouns: "I, you, he, she, it, we, they."
+      a1-a-an: "A or an before one thing or a job."
+      a1-plural: "More than one: cups, boxes, and the common ones without -s: people, men, women, children."
+      a1-this-that: "This, that, these, those."
+      a1-possessive: "My, your, his, her, our, their."
+      a1-s-of-owner: "Ruth's sister, Sam's phone."
+      a1-have: "Have and has for things, family and illness."
+      a1-there-is: "There is and there are, with the question and the no."
+      a1-the: "The for a thing that both people know, and a for a new one."
+      a1-place: "In, on, at, next to, under, between, behind."
+      a1-present: "The present for what is usual: I work, they live."
+      a1-present-s: "The -s for he, she and it."
+      a1-do-does: "Questions and no with do and does."
+      a1-wh: "Who, what, where, when, how, why, how much, how many."
+      a1-often: "Always, often, sometimes, never, in the right place."
+      a1-time: "At five, on Monday, in June, from nine to five."
+      a1-numbers: "Numbers to 100, prices, phone numbers and dates."
+      a1-can: "Can and can't for skill, for permission and for a request."
+      a1-would-like: "I'd like and Can I have ...? as fixed pieces."
+      a1-like-ing: "Like, love and hate with a thing or with -ing."
+      a1-object-pronouns: "Me, you, him, her, it, us, them."
+      a1-ing-now: "Am, is, are and -ing for what happens now."
+      a1-imperative: "Tell a person what to do: Turn left. Don't stop. And Let's go."
+      a1-want-to: "Want to, need to and have to as pieces with a verb."
+      a1-some-any: "Some and any with things that you can and cannot count."
+      a1-adjectives: "An adjective before the thing and after be, without a change, and too and very."
+      a1-and-but-because: "Join with and, but, or, because, and then."
+    topics:
+      - "names and spelling"
+      - "countries, languages and jobs"
+      - "coffee shop and prices"
+      - "things and colours"
+      - "family and friends"
+      - "home, street and town"
+      - "a normal day"
+      - "free time and likes"
+      - "food"
+      - "clothes and size"
+      - "weather"
+      - "the way"
+      - "health"
+      - "dates and birthdays"
+      - "messages and email"
+    sound:
+      - "say the names of the letters, to spell a name"
+      - "hear and say the ends of words: -s, -t, -d, -k, and the extra beat in boxes"
+      - "put weight on the right part of a word"
+      - "join words: an egg, look at"
+      - "hear short and long vowels: sit and seat"
+      - "let the voice go down or up at the end of a question"
+    script:
+      - "write all letters, small and large, by hand"
+      - "capital letters for names, days, months and I"
+      - "full stop, question mark, comma, apostrophe"
+      - "for readers of Chinese: write on the line and leave a space between words"
+  a2:
+    size: {books: 1, units: 24, words: {use: 620, know: 1200}, hours: {near: [200, 260], far: [350, 450]}}
+    beside:
+      - {name: "A2 Key (Cambridge)", version: "word list of August 2025", how: "The book aims at the same level. It does not train the examination."}
+    can:
+      listen:
+        a2-hear-topic: "Know what people near you talk about, when they speak slowly and clearly."
+        a2-hear-announcement: "Take the main point from a short announcement or a voice message."
+        a2-hear-way: "Follow directions with two or three steps, on foot or by bus and train."
+        a2-hear-video: "Follow the main event of a short video when the pictures help."
+      read:
+        a2-read-letter: "Understand a simple letter or email about daily things."
+        a2-read-find: "Find a fact in a timetable, an advertisement or a page on the internet."
+        a2-read-rules: "Understand simple instructions, rules and labels, for example of a medicine or a recipe."
+        a2-read-story: "Read a story of about one page in simple language and say what happened."
+      talk:
+        a2-small-talk: "Keep a short friendly talk going: the weekend, the weather, the family."
+        a2-plan: "Decide with others what to do, where to go and when to meet."
+        a2-service: "Do simple business at a hotel, a post office, a bank or a ticket desk."
+        a2-shop: "Compare things in a shop, ask for another size or colour, and change something."
+        a2-opinion: "Say what you think about a simple thing, and agree or disagree in a polite way."
+        a2-feelings: "Say how you feel and why, and answer the feelings of the other person."
+        a2-phone: "Make a short phone call, and check what you heard."
+        a2-problem: "Report a simple problem: something is lost, broken or late."
+        a2-experience: "Ask and answer about a trip, the last days or things that you have done."
+      tell:
+        a2-tell-past: "Tell what happened, in order."
+        a2-tell-life: "Describe your family, your home, your school or your job in linked sentences."
+        a2-tell-plan: "Tell a plan, and give a short reason."
+        a2-tell-compare: "Compare two people, places or things."
+        a2-tell-talk: "Give a very short talk that you prepared, and answer simple questions about it."
+      write:
+        a2-write-letter: "Write a simple letter or email to say thank you, to say sorry or to ask for something."
+        a2-write-past: "Write in simple linked sentences about a day, a trip or a meeting."
+        a2-write-note: "Write down a short piece of information for another person, for example from a phone call."
+        a2-write-describe: "Describe a person or a place that you know."
+    points:
+      a2-was-were: "Was and were."
+      a2-past: "The past with -ed, and its sounds."
+      a2-past-irregular: "The common past forms without -ed: went, had, saw, about 60 of them."
+      a2-past-question: "Questions and no with did."
+      a2-going-to: "Going to for a plan."
+      a2-will: "Will for an offer, a promise and a guess."
+      a2-present-for-plans: "I'm meeting Wei on Friday."
+      a2-count: "Much, many, a lot of, a few, a little, enough."
+      a2-compare: "Bigger, more expensive, as big as, the best."
+      a2-should-must: "Should, must, have to, don't have to."
+      a2-manner: "Adverbs: slowly, well, hard, and where they stand."
+      a2-verb-verb: "To or -ing after a verb: want to go, enjoy cooking, and to for a purpose."
+      a2-past-ing: "Was and were with -ing, with when and while."
+      a2-perfect: "Have you ever ...? with been, seen, eaten, and just, yet, already."
+      a2-if-will: "If it rains, we'll stay."
+      a2-who-which: "The man who, the bus that."
+      a2-could-would: "Polite questions with could and would."
+      a2-mine: "Mine, yours, hers, and one, ones."
+      a2-nobody: "Somebody, anything, nowhere."
+      a2-movement: "Prepositions of movement, and first verbs with a small word: get up, turn off, look for."
+      a2-passive-see: "Read made in and is called as pieces."
+      a2-join: "So, when, before, after, first, then, finally."
+    topics:
+      - "last weekend and trips"
+      - "shopping and changing"
+      - "hotel, bank and post"
+      - "transport"
+      - "food and recipes"
+      - "health and advice"
+      - "school and work"
+      - "the home and problems in it"
+      - "films, music, sport"
+      - "feasts and invitations"
+      - "phone calls"
+      - "weather and nature"
+      - "people and character"
+      - "plans and dreams"
+      - "rules in public places"
+    sound:
+      - "-ed as t, d and an extra beat"
+      - "weak small words: to, for, was, can"
+      - "weight in a sentence"
+      - "final groups: asked, months"
+    script:
+      - "write linked sentences in a paragraph"
+      - "use commas and speech marks"
+    texts:
+      - "email"
+      - "advertisement"
+      - "timetable"
+      - "label"
+      - "review of a place"
+      - "story of one page"
+  b1:
+    size: {books: 2, units: 36, words: {use: 1250, know: 2500}, hours: {near: [400, 490], far: [700, 900]}}
+    beside:
+      - {name: "B1 Preliminary (Cambridge)", version: "2025-2026", how: "Same level by its name."}
+      - {name: "IELTS 4 to 5", version: "2025-2026", how: "IELTS says that the match is not exact."}
+    can:
+      listen:
+        b1-hear-talk: "Follow the main points of a clear talk about work, school or free time."
+        b1-hear-media: "Follow the main points of news, interviews and series about things that you know, when they are not too fast."
+      read:
+        b1-read-facts: "Read clear texts about a thing that interests you, and find what you need in a longer text."
+        b1-read-view: "See what the writer of a simple article thinks, and why."
+        b1-read-story: "Read an easy book or a long story, and follow the people and their feelings."
+      talk:
+        b1-travel: "Get through most things that happen on a journey."
+        b1-discuss: "Join a talk about daily life, hobbies, work and news without preparing it."
+        b1-solve: "Complain, explain a problem and find an answer together."
+        b1-interview: "Take part in an interview or a visit to an office, and give more than short answers."
+      tell:
+        b1-tell-story: "Tell a story, a film or an experience, and what you felt."
+        b1-tell-reasons: "Give short reasons for a view, a plan or a wish."
+        b1-tell-talk: "Give a prepared talk about something that you know, and answer questions."
+      write:
+        b1-write-text: "Write a clear linked text about something that you know or have lived through."
+        b1-write-mail: "Write personal and simple formal emails with news, questions and reasons."
+      mediate:
+        b1-pass-on: "Tell another person the main points of a short text or talk in simple words."
+        b1-between: "Help two people who have no common language in a daily situation."
+        b1-group: "Help a group to work: ask for views, and say again what was decided."
+    points:
+      b1-perfect-past: "Present perfect against the past."
+      b1-for-since: "For, since, and how long."
+      b1-used-to: "Used to."
+      b1-if-would: "If I had time, I would ..."
+      b1-relative: "Who, which, that, where, whose."
+      b1-passive: "The passive in the present and the past."
+      b1-reported: "Tell what a person said or asked."
+      b1-past-perfect: "Had done."
+      b1-guess: "Must be, might be, can't be."
+      b1-phrasal: "Verbs with a small word, about 60."
+      b1-polite-question: "Do you know where ...?"
+      b1-so-such: "So, such, too, enough."
+      b1-tags: "Isn't it? Don't you?"
+      b1-linkers: "Although, however, because of, in order to."
+    topics:
+      - "work and applications"
+      - "travel"
+      - "media"
+      - "environment"
+      - "health"
+      - "money"
+      - "education"
+      - "culture shock"
+      - "technology"
+      - "relationships"
+    sound:
+      - "linking and weak forms at normal speed"
+      - "weight for contrast"
+    texts:
+      - "article"
+      - "story"
+      - "interview"
+      - "formal email"
+      - "report of an event"
+      - "opinion text"
+  b2:
+    size: {books: 2, units: 36, words: {use: 2000, know: 4500}, hours: {near: [600, 650], far: [1100, 1400]}}
+    beside:
+      - {name: "B2 First (Cambridge)", version: "2025-2026", how: "Same level by its name."}
+      - {name: "IELTS 5.5 to 6.5", version: "2025-2026", how: "IELTS says that the match is not exact."}
+    can:
+      listen:
+        b2-hear-argument: "Follow a longer talk and a line of argument about a subject that you know."
+        b2-hear-media: "Understand most news, reports and films in the standard language."
+      read:
+        b2-read-views: "Read articles and reports about questions of today, and see the position of the writer."
+        b2-read-fast: "Go through long texts quickly to find what matters, and change the way of reading for the aim."
+        b2-read-prose: "Read stories and novels of today."
+      talk:
+        b2-talk-free: "Talk so freely that a person who grew up with the language does not need to help you."
+        b2-debate: "Hold a view in a discussion, answer the other side, and weigh pros and cons."
+        b2-negotiate: "Work out an agreement, for example after damage or in a team."
+      tell:
+        b2-tell-clear: "Describe and explain many subjects clearly and with detail."
+        b2-tell-talk: "Give a talk with a clear plan, and leave the plan when a question needs it."
+      write:
+        b2-write-essay: "Write an essay or a report that gives reasons for and against."
+        b2-write-letter: "Write letters and emails in the right tone for the person who reads them."
+      mediate:
+        b2-sum-up: "Sum up several texts or a discussion, and keep the views apart."
+        b2-explain: "Explain a difficult text or idea with simpler words and examples."
+        b2-bridge: "Notice a misunderstanding between people from different places, and help to clear it up."
+    points:
+      b2-if-past: "If I had known, I would have ..."
+      b2-if-mixed: "Mixed conditions."
+      b2-past-modals: "Should have, might have, can't have."
+      b2-perfect-ing: "Have been doing."
+      b2-passive-more: "The passive in all times, and have something done."
+      b2-relative-extra: "Extra information between commas."
+      b2-wish: "Wish and if only."
+      b2-report-verbs: "Verbs for reports: claim, deny, admit."
+      b2-future-more: "Will be doing, will have done."
+      b2-participles: "Shorter sentences with -ing and -ed."
+      b2-contrast: "Despite, whereas, even though."
+      b2-articles: "Fine points of a, the and none."
+      b2-collocations: "Words that go together: make a decision, heavy rain."
+    topics:
+      - "science"
+      - "politics and law"
+      - "business"
+      - "art"
+      - "migration"
+      - "ethics"
+      - "cities"
+      - "psychology"
+      - "sport and money"
+      - "history"
+    sound:
+      - "speak in clear groups, with pauses"
+      - "follow different accents"
+    texts:
+      - "essay"
+      - "report"
+      - "review"
+      - "long article"
+      - "novel in parts"
+      - "debate"
+      - "lecture"
+  c1:
+    size: {books: 2, units: 32, words: {use: 2800, know: 7000}, hours: {near: [800, 950], far: [1700, 2200]}}
+    beside:
+      - {name: "C1 Advanced (Cambridge)", version: "2025-2026", how: "Same level by its name."}
+      - {name: "IELTS from about 7", version: "2025-2026", how: "IELTS puts the start of C1 between 6.5 and 7."}
+    can:
+      listen:
+        c1-hear-long: "Follow long talks also when the plan is not clear and things are only meant and not said."
+        c1-hear-voices: "Understand films, jokes and fast talk between people with some ways of speaking from other regions."
+      read:
+        c1-read-long: "Understand long and difficult texts of facts and of literature, and see differences of style."
+        c1-read-special: "Read special texts outside your own field, with a dictionary at times."
+      talk:
+        c1-talk-easy: "Speak without looking much for words, with friends and at work."
+        c1-argue: "Lead or join a difficult discussion, and answer a counter argument at once."
+      tell:
+        c1-tell-complex: "Present a difficult subject with details, a clear line and a good end."
+      write:
+        c1-write-long: "Write a clear, well built text about a difficult subject, and show what is important."
+        c1-write-style: "Choose the style for the reader: a report, a letter, an essay, a story."
+      mediate:
+        c1-pass-long: "Pass on a long and difficult text in clear and short form, with what it means and not only what it says."
+        c1-lead-talk: "Help people with different views to find common ground."
+    points:
+      c1-inversion: "Never have I ..., Not only ..."
+      c1-cleft: "What I need is ..., It was Ruth who ..."
+      c1-that-verb: "I suggest that she go."
+      c1-leave-out: "Leave out and replace: so do I, if so."
+      c1-noun-style: "Dense nouns in formal texts."
+      c1-hedge: "Say it with care: seems, tends to, arguably."
+      c1-front: "Put a part first for weight."
+      c1-if-none: "Conditions without if: had I known, provided that."
+      c1-said-to: "Is said to, is thought to have."
+      c1-idiom: "Idioms and the picture in them, with their register."
+    topics:
+      - "own field"
+      - "public debate"
+      - "literature"
+      - "language and identity"
+      - "economy and power"
+    texts:
+      - "academic article"
+      - "editorial"
+      - "literary prose"
+      - "lecture"
+      - "proposal"
+      - "satire"
+  c2:
+    size: {books: 1, units: 12, hours: {near: [1100], far: [2500]}}
+    beside:
+      - {name: "C2 Proficiency (Cambridge)", version: "2025-2026", how: "Same level by its name."}
+      - {name: "IELTS 8.5 and 9", version: "2025-2026", how: "IELTS puts 8.5 and up at C2."}
+    can:
+      listen:
+        c2-hear-all: "Follow almost any speech, live or recorded, after a short time to get used to the voice."
+      read:
+        c2-read-all: "Read almost any text, also abstract, old or literary ones, and see the hidden meaning."
+      talk:
+        c2-talk-shade: "Speak in any discussion with the small shades of meaning, and go round a problem so well that nobody notices."
+      tell:
+        c2-tell-form: "Give a talk that holds the listeners, also when they do not know the subject."
+      write:
+        c2-write-form: "Write texts of high quality in a style that fits, also a review or a literary text."
+      mediate:
+        c2-put-together: "Put together what several texts say, and give it again as one clear account."
+    points:
+      c2-style: "Rhythm, sentence length and a voice of your own."
+      c2-varieties: "Differences between the Englishes of the world, and older English in texts."
+      c2-irony: "Irony, allusion and word play."
+    topics:
+      - "free choice of each learner"
+    texts:
+      - "poetry"
+      - "essay as literature"
+      - "legal text"
+      - "speech"
+      - "translation with a comment"

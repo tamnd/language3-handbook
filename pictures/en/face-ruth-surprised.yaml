@@ -1,0 +1,33 @@
+id: en/face-ruth-surprised
+file: face-ruth-surprised.svg
+title: 'Notionists: Ruth'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ruth: a woman of about 60 with short white hair, glasses and a shirt with two pens in the pocket. The face is surprised.'
+  vi: 'Hình vẽ nét Ruth: người phụ nữ khoảng 60 tuổi, tóc bạc ngắn, đeo kính, áo sơ mi có hai cây bút trong túi. Vẻ mặt ngạc nhiên.'
+  zh: Ruth（线条画）：六十岁左右的女人，白色短发，戴眼镜，衬衫口袋里有两支笔。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '11'
+  body: '25'
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: 08
+sha256: cf1fb3b1d9eb3f2473060965e38b3eac4fdd35e65d41032a97bd76c046dda193
+retrieved: '2026-12-30'

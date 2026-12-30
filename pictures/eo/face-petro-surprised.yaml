@@ -1,0 +1,33 @@
+id: eo/face-petro-surprised
+file: face-petro-surprised.svg
+title: 'Notionists: Petro'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Petro: a man of about 65 with white hair, a black moustache and a jacket. The face is surprised.'
+  vi: 'Hình vẽ nét Petro: người đàn ông khoảng 65 tuổi, tóc bạc, ria mép đen, mặc áo khoác. Vẻ mặt ngạc nhiên.'
+  zh: Petro（线条画）：六十五岁左右的男人，白头发，黑胡子，穿外套。表情惊讶。
+people: 'no'
+language: eo
+role: face
+mood: surprised
+options:
+  hair: '55'
+  body: '16'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '07'
+sha256: acf5bcf04754c02bdfd97f39a10e9d908ab43e7ba82a119c864df247e236002d
+retrieved: '2026-12-30'

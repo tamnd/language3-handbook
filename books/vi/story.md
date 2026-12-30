@@ -51,7 +51,7 @@ The narrator writes *Anna*, *Lan*, *Nam* and *Leo* without a word before the nam
 
 ## The units
 
-"Comes back" names old words and patterns that must be in the scene or the story again. "Sound" goes into the step *speak*. Units 6, 12, 18 and 20 review: they have no new rule and at most 12 to 14 words. A `puzzle` stands in units 1, 3, 5 and so on.
+"Comes back" names old words and patterns that must be in the scene or the story again. "Sound" goes into the step *speak*. Units 6, 12, 18 and 20 review: they have no new rule and at most 12 to 14 words. A `puzzle` stands in units 1, 5, 7 and so on.
 
 ### 1. Chào em! (written)
 
@@ -76,8 +76,8 @@ The narrator writes *Anna*, *Lan*, *Nam* and *Leo* without a word before the nam
 - Goal: order food and drink, and pay.
 - Happens: Anna answers "this or that?" with *dạ*. Then she gives cô Tư a note of 500.000 in the place of 20.000, because both are blue.
 - Pattern: *Cho em một ly ...*, *A hay B?* The describing word stands after the thing: *trà đá*.
-- Words: *cho, uống, ăn, trà, sữa, đá, đường* (sugar)*, nóng, bánh mì, ly, ổ, hay, mang về, bao nhiêu tiền, ngàn, cảm ơn*.
-- Sound: sắc, and *a, ă, â*. Real: ticket (the bill of a table). Culture: money without zeros, the blue notes.
+- Words: *cho, uống, trà, sữa, đá, đường* (sugar)*, nóng, bánh mì, ly, hay, mang về, bao nhiêu tiền, ngàn, cảm ơn*.
+- Sound: sắc, and *a, ă*. Real: ticket (the bill of a table). Culture: money without zeros, the blue notes.
 - Surprise: Lan mixes up three orders. The glass that is left is iced tea, and it is the glass of Minh, who sells coffee. "You do not drink coffee?" He says only: "*Dạ!*"
 
 ### 4. Cái này là cái gì?
@@ -105,7 +105,7 @@ The narrator writes *Anna*, *Lan*, *Nam* and *Leo* without a word before the nam
 - Goal: buy three things at a market.
 - Happens: Cô Tư sends Anna to the market with a list. Rain falls on it, and the last line is only *một ký cà ...*. *Cà chua* (tomato), *cà rốt* (carrot), *cà tím* (aubergine): which one?
 - Pattern: units 1 to 5. *Một ký, hai trái. Nữa.*
-- Words: *chợ, ký, trái, chuối, xoài, rau, cá, tôm, trứng, cà chua, tươi, nữa*.
+- Words: *ăn, ổ, chợ, ký, trái, chuối, xoài, rau, cá, tôm, trứng, cà chua, tươi, nữa*.
 - Sound: the tones of units 1 to 4 in pairs. Real: note (the list). Culture: a market at six in the morning.
 - Comes back: *cho, bao nhiêu, mắc quá, bớt, con này, cái đó*.
 - Surprise: Anna buys all three. The word was *cà phê*: Minh had no coffee left.

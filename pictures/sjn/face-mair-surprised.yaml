@@ -1,0 +1,33 @@
+id: sjn/face-mair-surprised
+file: face-mair-surprised.svg
+title: 'Notionists: Mair'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mair: an old woman with white hair in a bun, round glasses and a blouse with a pattern. The face is surprised.'
+  vi: 'Hình vẽ nét Mair: bà cụ tóc bạc búi sau đầu, đeo kính tròn, mặc áo có hoa văn. Vẻ mặt ngạc nhiên.'
+  zh: Mair（线条画）：白发盘在脑后的老太太，戴圆眼镜，穿有花纹的衬衫。表情惊讶。
+people: 'no'
+language: sjn
+role: face
+mood: surprised
+options:
+  hair: '30'
+  body: '22'
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 7fea296e1c45e394cf55f5557ec6886b5436da1d3148f32a03c54b012d726606
+retrieved: '2026-12-30'

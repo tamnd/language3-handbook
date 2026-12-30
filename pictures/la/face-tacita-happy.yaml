@@ -1,0 +1,32 @@
+id: la/face-tacita-happy
+file: face-tacita-happy.svg
+title: 'Notionists: Tacita'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Tacita: a young woman with a black ponytail and a plain tunic. The face is happy.'
+  vi: 'Hình vẽ nét Tacita: cô gái trẻ tóc đen buộc sau đầu, mặc áo dài La Mã đơn giản. Vẻ mặt vui.'
+  zh: Tacita（线条画）：黑发扎在脑后的年轻女人，穿朴素的古罗马长衣。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '39'
+  body: tunic
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 944a800546283577e31120157ca1f15995b6171d4f8db6e23f26856ababcee9e
+retrieved: '2026-12-30'

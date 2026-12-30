@@ -1,0 +1,33 @@
+id: zh/face-wang-happy
+file: face-wang-happy.svg
+title: 'Notionists: Uncle Wang'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Uncle Wang: a man of about 70 with white hair, round glasses and a jacket. The face is happy.'
+  vi: 'Hình vẽ nét chú Vương: người đàn ông khoảng 70 tuổi, tóc bạc, đeo kính tròn, mặc áo khoác. Vẻ mặt vui.'
+  zh: 王叔叔（线条画）：七十岁左右的男人，白头发，戴圆眼镜，穿外套。表情高兴。
+people: 'no'
+language: zh
+role: face
+mood: happy
+options:
+  hair: '13'
+  body: '16'
+  nose: '18'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  glasses: '11'
+sha256: 819bdfc9e5657bb44027a8af0d29f6fd0be24de94a81332d14988a2c7108e4cc
+retrieved: '2026-12-30'
