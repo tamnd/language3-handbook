@@ -66,3 +66,5 @@ face-sajang: {show: "a drawn man of 66, Korean, silver hair combed to the side, 
 word-ppang: {show: "an icon: a loaf of bread", search: [icon]}
 word-don: {show: "an icon: a banknote", search: [icon]}
 word-son: {show: "an icon: a hand", search: [icon]}
+face-jeomwon: {show: "a drawn man of 38, Korean, neat black hair, a tape measure around his neck, a salesman's smile", search: [drawing]}
+word-baji: {show: "an icon: trousers", search: [icon]}
