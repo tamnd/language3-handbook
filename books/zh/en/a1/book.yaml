@@ -19,3 +19,5 @@ people:
   linmei: {name: 林美 Lín Měi, voice: f2}
   passer: {name: 路人 lùrén, voice: f3}
   doctor: {name: 医生 yīshēng, voice: f1}
+  neighbour: {name: 邻居 línjū, voice: m1}
+  father: {name: 爸爸 bàba, voice: m2}

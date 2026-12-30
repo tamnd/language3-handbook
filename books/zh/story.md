@@ -191,12 +191,12 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Surprise: the same photo stands beside his bed. He empties the bowl and says for the first time: 对。 The culture box has the legend of the dish, in which an owner cooks for an old man with a cold.
 
 ### 19. 喂？ Make a call and leave a message
-- Story: Xiaolan calls her father. He does not answer. She starts the message three times and says that all is well. Then she says the true sentence.
-- Pattern: 给……打电话. 请 + person or verb for a wish. 让 with a gloss only.
-- Words: 给 (gěi), 喂 (wéi), 电话 (diànhuà), 号码 (hàomǎ), 留言 (liúyán), 一会儿 (yīhuìr), 再 (zài), 接 (jiē), 听见 (tīngjiàn), 懂 (dǒng), 问 (wèn), 回来 (huílái), 爱 (ài), 应该 (yīnggāi), 慢慢 (mànmàn)
-- Sound: the melody of a question and of a sentence, with the tones inside. Real: the message in text (chat).
+- Story: Xiaolan calls her father in Yangmei. A neighbour answers: he went to buy tomatoes. In the evening she speaks to his voice mail two times and says 没事. At night she calls a third time, and she says 我有事: Wang is here, he repaired his chair, the chair is still here, come back. She does not say 我爱你, she asks 你吃饭了吗？, and for her that is the same.
+- Pattern: 给 + person + thing. 给妈妈打电话. 再 (one more time) and 还 (still, what else).
+- Words: 喂 (wéi), 接 (jiē), 号码 (hàomǎ), 留言 (liúyán), 听见 (tīngjiàn), 回来 (huílái), 一会儿 (yīhuìr), 给 (gěi), 再 (zài), 还 (hái), 慢慢 (mànmàn), 问 (wèn), 懂 (dǒng), 爱 (ài). To understand: 有事, 有什么事, 幺. 应该 and 让 wait for A2.
+- Sound: a question without 吗 has only its melody: 他回来了 and 他回来了？ Real: the chat with 爸爸 at night, a chat with 林美 that invites her for Friday.
 - Signs: 给 再 接 爱 懂 留 言 码
-- Surprise: the answer comes at night and has three signs: 他在吗？ Then two more: 我来。
+- Surprise: the answer comes at night: 他还在吗？ 他还说“不对”吗？ Then two signs: 我来。
 
 ### 20. 老友 Tell a friend about your week (review)
 - Story: the mother of Tom arrives with a notebook full of words. She has learned Chinese for four months, because her son spoke it so well. The father comes with a bag of bamboo shoots. At one table sit two people who cannot stop, and two who do not start.
