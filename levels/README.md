@@ -23,6 +23,7 @@ The base for all is the [CEFR](https://www.coe.int/en/web/common-european-framew
 | --- | --- | --- | --- |
 | Vietnamese | the frame of six levels for Vietnamese as a foreign language, Thông tư 17/2015/TT-BGDĐT | 2015 | Its levels (*bậc*) 1 to 6 go with A1 to C2. It has no word numbers |
 | English | A2 Key, B1 Preliminary, B2 First, C1 Advanced, C2 Proficiency (Cambridge), and IELTS | word list of A2 Key, August 2025 | IELTS says that its scores and the CEFR do not match exactly |
+| Spanish | DELE A1 to C2 (Instituto Cervantes), and SIELE | calendar of DELE for 2027; pages read in December 2026 | DELE has one examination for each level. SIELE is one examination with points and stops at C1. The Plan curricular gives the forms of Spain first and marks the others. We teach the forms of Mexico first and mark those of Spain |
 | Chinese | HSK, levels 1 to 9 | syllabus of November 2025, in use from July 2026 | The syllabus names no CEFR level. The match below is an estimate of others |
 | Japanese | JLPT, and the JF Standard | report of results with CEFR levels, from December 2025 | The JLPT tests no speaking and no writing. The CEFR level in its report is for listening and reading |
 | Esperanto | examinations of UEA with the CEFR (KER in Esperanto) | page of 2025 with B1, B2, C1 and C2 | No examination for A1 and A2 |
@@ -40,13 +41,15 @@ How they lie beside each other:
 | C1 | bậc 5 | C1 Advanced, IELTS from about 7 | HSK 6 | N1 from 142 | KER C1 | Advanced High to Superior |
 | C2 | bậc 6 | C2 Proficiency, IELTS from 8.5 | HSK 7 to 9 | none | KER C2 | Distinguished |
 
+Spanish needs no column: each DELE examination has the name of its CEFR level.
+
 This table helps to find a level. It does not say that a person who has read our book passes the examination. No examination body has read or approved our books. Do not write "HSK 1 book" or "passes N5" on a cover.
 
 ## The highest level
 
 | Language | Highest | Why |
 | --- | --- | --- |
-| English, Chinese, Vietnamese | C2 | An official frame or an examination describes this level |
+| English, Spanish, Chinese, Vietnamese | C2 | An official frame or an examination describes this level |
 | Japanese | C2 | The CEFR describes it. But the last level with a report is C1, so nobody can check our C2 against an examination |
 | Esperanto | C2 | UEA examines it. Texts for it are fewer than for a large language |
 | Latin | C1, and reading comes first | There is enough to read for a whole life. But nobody speaks it from birth, and we found no examination that tests speaking. "C2 in Latin" would be a claim that nobody can check |
@@ -65,12 +68,13 @@ All numbers count from zero, so A2 includes A1. "Use" means words from the word 
 | C1 | 2 | 32 | 25 |
 | C2 | 1 | 12 longer workshops with real texts | no number |
 
-Vietnamese, English, Chinese, Japanese and Esperanto have this shape. Latin has it up to C1. Sindarin has two books with 20 units.
+Vietnamese, English, Spanish, Chinese, Japanese and Esperanto have this shape. Latin has it up to C1. Sindarin has two books with 20 units.
 
 | Language | Words to use, A1 / A2 / B1 / B2 / C1 | Words to know, A1 / A2 / B1 / B2 / C1 / C2 | Signs |
 | --- | --- | --- | --- |
 | Vietnamese | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,100 / 2,500 / 4,500 / 7,000 / open | the 29 letters and 5 marks of tone, in A1 |
 | English | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,500 / 4,500 / 7,000 / open | the alphabet, and for Chinese readers the hand, in A1 |
+| Spanish | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,500 / 4,500 / 7,000 / open | the 27 letters and the accent mark, in A1 |
 | Chinese | 280 / 620 / 1,250 / 2,000 / 2,800 | 500 / 1,000 / 2,200 / 4,000 / 6,500 / 11,000 | to write 160 / 320 / 550 / 800 / 1,000 / 1,200, to read 300 / 500 / 1,000 / 1,900 / 2,600 / 3,100 |
 | Japanese | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,800 / 5,500 / 9,000 / open | all kana in A1; kanji to read 100 / 300 / 650 / 1,100 / 2,136 |
 | Esperanto | 280 / 620 / 1,100 / 1,600 / 2,200 | 500 / 900 / 1,800 / 3,000 / 4,500 / open | the 28 letters, in A1 |
@@ -138,6 +142,8 @@ Read in December 2026, if nothing else is written.
 - 中外语言交流合作中心, the HSK syllabus of November 2025, in the [copy of the Confucius Institute of Macerata](https://confucio.unimc.it/it/certificazioni/SillaboHSK1219.pdf): words, characters and grammar of the levels 1 to 9.
 - [CEFR page of Wikipedia](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages) and [HSK page](https://en.wikipedia.org/wiki/Hanyu_Shuiping_Kaoshi): hours of the schools, and the estimate of HSK levels against the CEFR.
 - Japan Foundation, [news about the CEFR level in the JLPT report](https://www.jpf.go.jp/e/project/japanese/teach/tsushin/news/202601.html).
+- Instituto Cervantes, [Plan curricular](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm), 2006: grammar, sounds, functions and notions of A1 to C2. We compared our order with it and copied no list.
+- Instituto Cervantes, [DELE](https://cervantes.org/es/examenes/dele), calendar of 2027, and the [page about DELE in the Spanish Wikipedia](https://es.wikipedia.org/wiki/Diplomas_de_Espa%C3%B1ol_como_Lengua_Extranjera) for the parts of each examination. [SIELE](https://siele.org/en/web/guest/examenes), with the points for each level.
 - Thông tư 17/2015/TT-BGDĐT, read on two pages with laws ([luatvietnam.vn](https://luatvietnam.vn/giao-duc/thong-tu-17-2015-tt-bgddt-bo-giao-duc-va-dao-tao-97909-d1.html) and [hoatieu.vn](https://hoatieu.vn/thong-tu-17-2015-tt-bgddt-ban-hanh-khung-nang-luc-tieng-viet-dung-cho-nguoi-nuoc-ngoai-101817)), not in the state gazette.
 - UEA examinations: [edukado.net](https://edukado.net/ekzamenoj/ker/).
 - [Euroclassica](https://euroclassica.eu/eccl/), ACTFL for [ALIRA](https://www.actfl.org/assessments/k-12-assessments/alira), and the [table between the scale of ACTFL and the CEFR](https://www.actfl.org/uploads/files/general/Assigning_CEFR_Ratings_To_ACTFL_Assessments.pdf).
