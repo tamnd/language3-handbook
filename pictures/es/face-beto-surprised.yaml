@@ -1,0 +1,33 @@
+id: es/face-beto-surprised
+file: face-beto-surprised.svg
+title: 'Notionists: Beto'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Beto: a man of about 41 with a paper hat, a black beard and an apron. The face is surprised.'
+  vi: 'Hình vẽ nét Beto: người đàn ông khoảng 41 tuổi, đội mũ giấy, râu đen, đeo tạp dề. Vẻ mặt ngạc nhiên.'
+  zh: Beto（线条画）：四十一岁左右的男人，戴纸帽，留黑胡子，围着围裙。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '14'
+  body: '11'
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: 4aa1e5850717bd42cd9daec5af0d098724bc9f67ed3af4c9148875dc72b845ee
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: es/face-ofelia-happy
+file: face-ofelia-happy.svg
+title: 'Notionists: Ofelia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ofelia: a woman of about 71 with white hair in a high knot, a pencil in the knot and a blouse. The face is happy.'
+  vi: 'Hình vẽ nét Ofelia: người phụ nữ khoảng 71 tuổi, tóc bạc búi cao, cài một cây bút chì, mặc áo có cổ tròn. Vẻ mặt vui.'
+  zh: Ofelia（线条画）：七十一岁左右的女人，白发高高盘起，发髻里插着一支铅笔，穿圆领衬衫。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '48'
+  body: '21'
+  nose: '12'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: bde2624afef1921a0c07f17f0bb1227ffec3e0e0c4c1908d84df3f4985fc8ef7
+retrieved: '2026-12-31'

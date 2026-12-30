@@ -1,0 +1,32 @@
+id: ko/face-noah-happy
+file: face-noah-happy.svg
+title: 'Notionists: Noah'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Noah: a man of about 26 with black curls, a black T-shirt and an open jacket. The face is happy.'
+  vi: 'Hình vẽ nét Noah: chàng trai khoảng 26 tuổi, tóc đen xoăn, áo thun đen, áo khoác mở. Vẻ mặt vui.'
+  zh: Noah（线条画）：二十六岁左右的男人，黑色卷发，黑T恤，外套敞开。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '33'
+  body: 09
+  nose: '01'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: a7d438ef0261c8a0756a986372bcce641713a8b596075e23f71053749886be63
+retrieved: '2026-12-31'

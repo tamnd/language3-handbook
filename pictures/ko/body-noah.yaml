@@ -1,0 +1,32 @@
+id: ko/body-noah
+file: body-noah.svg
+title: 'Notionists: Noah'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1340
+height: 1500
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Noah: a man of about 26 with black curls, a black T-shirt and an open jacket.'
+  vi: 'Hình vẽ nét Noah: chàng trai khoảng 26 tuổi, tóc đen xoăn, áo thun đen, áo khoác mở.'
+  zh: Noah（线条画）：二十六岁左右的男人，黑色卷发，黑T恤，外套敞开。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '33'
+  body: 09
+  nose: '01'
+  brows: '04'
+  eyes: '05'
+  lips: '22'
+sha256: 737f1a4820597a37749b3f3b9871f8a78afcd7fa2a6970f635b6584b1762938e
+retrieved: '2026-12-31'

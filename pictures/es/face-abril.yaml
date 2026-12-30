@@ -1,0 +1,32 @@
+id: es/face-abril
+file: face-abril.svg
+title: 'Notionists: Abril'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a bicycle helmet
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Abril: a woman of about 22 with black curls, a bicycle helmet and a backpack.'
+  vi: 'Hình vẽ nét Abril: cô gái khoảng 22 tuổi, tóc đen xoăn, đội mũ xe đạp, đeo ba lô.'
+  zh: Abril（线条画）：二十二岁左右的女人，黑色卷发，戴自行车头盔，背着背包。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: '20'
+  body: '01'
+  nose: 08
+  brows: '07'
+  eyes: '05'
+  lips: '25'
+sha256: 0ca3495a4c17a5ff740522f31ce444ed4b39026e3b6afe00830a70ea1490361d
+retrieved: '2026-12-31'
