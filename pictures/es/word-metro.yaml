@@ -1,0 +1,23 @@
+id: es/word-metro
+file: word-metro.svg
+title: 'Phosphor: train'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a train.'
+  vi: 'Biểu tượng: một đoàn tàu.'
+  zh: 图标：一列火车。
+people: 'no'
+language: es
+role: icon
+sha256: 81bfd41bd41aeeff9d2804acd4c2dd677ae91ae2b45b82e4ede56e32a4072fa6
+retrieved: '2026-12-30'
