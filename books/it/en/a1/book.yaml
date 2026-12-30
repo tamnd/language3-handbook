@@ -1,0 +1,18 @@
+name: it-from-en-a1
+target: it
+learner: en
+level: A1
+own_name: Italiano
+title: Italian for English speakers
+subtitle: Who sits in seat eight?
+state: draft
+cover: cover
+# The voices speak clear standard Italian. Nobody speaks dialect. The notes "In the south" say what belongs to Puglia.
+narrator: carmela
+about: "This book teaches the Italian that people speak in all of Italy today. Notes say what belongs to the south. Lecce, Prato and the films in the notes Tonight at the Futuro are real. The town Acquasecca, its cinema, the crime film of 1987 and all people are invented."
+people:
+  wen: {name: Wen, age: 26, voice: f2, about: "She comes from Wenzhou in China and has been in Italy for one year. Since tonight she sells the tickets of the Cinema Futuro. She counts everything. When she does not understand, she says yes."}
+  nico: {name: Nico, age: 11, voice: f1, about: "He makes the popcorn. He tells you the end of every film before you have found your seat."}
+  vito: {name: Vito, age: 68, voice: m1, about: "He is a barber. He comes to the cinema every evening, and his ticket is older than the ticket seller. He never explains."}
+  carmela: {name: Carmela, age: 58, voice: f3, about: "The cinema is hers, and the bar too. She is back in a moment, or in an hour. She cries at all films and says that it is an allergy."}
+  rocco: {name: Rocco, age: 69, voice: m2, about: "He shows the films. Nobody sees him: he is a voice in a tube in the wall. He is always right, he says."}
