@@ -1,0 +1,2 @@
+- Changed: units 16 to 20 of the Spanish course for English and Vietnamese speakers are shorter. The first long dialogue of unit 17 and the dialogue and story of unit 18 lost one or two lines, and the last checklist of unit 20 has only the points that its test leaves out.
+- Fixed: unit 16 for Vietnamese speakers now says how people in Spain take the metro; the old note had a source that did not name Spain.
