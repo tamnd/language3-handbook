@@ -1,0 +1,23 @@
+id: sjn/word-teng-fair
+file: word-teng-fair.svg
+title: 'Tengwar: fair'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 131
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word fair in tengwar.'
+  vi: 'Từ fair viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 fair。
+people: 'no'
+language: sjn
+role: icon
+sha256: 6204b0ba95e515e8946f16dbd8c981018733b0cf6f0537837896ce47498cedc3
+retrieved: '2026-12-31'

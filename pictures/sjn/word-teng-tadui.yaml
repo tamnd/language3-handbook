@@ -1,0 +1,23 @@
+id: sjn/word-teng-tadui
+file: word-teng-tadui.svg
+title: 'Tengwar: tadui'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 163
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word tadui in tengwar.'
+  vi: 'Từ tadui viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 tadui。
+people: 'no'
+language: sjn
+role: icon
+sha256: 30de728f4758ca882032895b9bb8be3e948ef2f10e3dbf145a760c3230bf8b56
+retrieved: '2026-12-31'
