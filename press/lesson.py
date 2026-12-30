@@ -88,7 +88,7 @@ def blocks(lines, path="", start=0):
                 body.append(re.sub(r"^(- |\d+\. )", "", lines[i]))
                 i += 1
             if kind == "table":
-                body = [[c.strip() for c in x.strip().strip("|").split("|")] for x in body if not re.fullmatch(r"[|\s:-]+", x)]
+                body = table_rows(body)
             out.append(Block(kind, lines=body, line=at))
         elif line.startswith("#") or line.startswith(":::"):
             fail("this line is not a heading and not a block")
@@ -102,6 +102,13 @@ def fields(line, n):
     """The parts of a line between ` | `, filled up to n."""
     parts = [x.strip() for x in line.split(" | ")]
     return parts + [""] * (n - len(parts))
+
+
+def table_rows(lines):
+    """The rows of a Markdown table without the line under the head, each with the same number of cells. A cell can be empty, also the first one. A head with only empty cells stays, as a row of empty cells."""
+    rows = [[c.strip() for c in x.strip().removeprefix("|").removesuffix("|").split("|")] for x in lines if not re.fullmatch(r"[|\s:]*-[|\s:-]*", x)]
+    n = max(map(len, rows), default=0)
+    return [r + [""] * (n - len(r)) for r in rows]
 
 
 def pattern_rows(lines):

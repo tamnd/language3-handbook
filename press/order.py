@@ -71,5 +71,7 @@ def key(word, reading, target):
         return alphabet(bare, {" ": -1} | ES), text
     if target == "pt":      # "a rede" stands under r. ç counts as c, and ã as a
         text = re.sub(r"^[oa]s? (?=\w)", "", text)
+    if target == "it":      # "il libro" stands under l, and "l'amico" under a
+        text = re.sub(r"^(?:(?:il|lo|la|i|gli|le|un|uno|una) (?=\w)|(?:l|un)['’](?=\w))", "", text)
     letters = "".join(c for c in unicodedata.normalize("NFD", text) if c.isalpha() or c == " ")      # a macron or an accent does not count
     return letters.strip(), text

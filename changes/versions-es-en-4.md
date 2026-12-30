@@ -1,0 +1,3 @@
+- Fixed: units 4 to 10 of the Spanish course for Chinese speakers, after a second reading: a mistake box with a right sentence, a question that could mean "a little", and keys that now take every right answer. New short rules: the place after the verb, the plural in *-es*, *veinticinco* as one word, and a better hint for ñ.
+- Changed: unit 14 for Chinese speakers has three practice lines on 很, which is *es* or *está* in Spanish.
+- Added: units 16 to 20 of the Spanish course for English speakers: the way, an illness, an invitation, a secret, and the riddle in front of the whole quarter. The course has all its 20 units now.

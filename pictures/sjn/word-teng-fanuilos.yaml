@@ -1,0 +1,23 @@
+id: sjn/word-teng-fanuilos
+file: word-teng-fanuilos.svg
+title: 'Tengwar: Fanuilos'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 464
+height: 170
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word Fanuilos in tengwar.'
+  vi: 'Từ Fanuilos viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 Fanuilos。
+people: 'no'
+language: sjn
+role: icon
+sha256: 1afb77a973953bcccd2a4800167b2ff71c918a986f2d2148e50b1ad5f5afc7b2
+retrieved: '2026-12-31'
