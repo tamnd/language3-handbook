@@ -63,6 +63,15 @@ You can help without code. A person who grew up with a language can read one uni
 
 ## Licence
 
-The text and the figures in this repository are under CC BY-NC-SA 4.0 ([LICENSE](LICENSE)). The course books contain data of language3-courses, and the licence of that data is not chosen yet. All rights in that data are reserved for now, and the first page of each course book says so. The programs are under the MIT licence ([LICENSE-CODE](LICENSE-CODE)).
+Each part of a book keeps its own licence. The first page of each book names the licences.
 
-Sindarin has a licence of its own. The chapters in `languages/sjn/` are under CC BY-SA 4.0 ([languages/sjn/LICENSE](languages/sjn/LICENSE)), as our Sindarin sentences and explanations in language3-courses are. This licence does not cover the words and names from the works of J.R.R. Tolkien. The word data is from [Eldamo](https://pfstrack.github.io/eldamo/) by Paul Strack, under CC BY 4.0. The first page of each Sindarin book gives this licence and this credit. The other books keep the terms above.
+| Part | Licence |
+| --- | --- |
+| The books in `general/`, the chapters in `languages/` except `languages/sjn/`, and the figures | CC BY-NC-SA 4.0 ([LICENSE](LICENSE)) |
+| The chapters in `languages/sjn/` | CC BY-SA 4.0, with limits ([languages/sjn/LICENSE](languages/sjn/LICENSE)) |
+| The course in a course book: the units, the key and the other parts that come from [language3-courses](https://github.com/tamnd/language3-courses) | CC BY-SA 4.0 ([LICENSE of language3-courses](https://github.com/tamnd/language3-courses/blob/main/LICENSE)) |
+| The programs | MIT ([LICENSE-CODE](LICENSE-CODE)) |
+
+So you can use the data of a course for money, but not the chapters under CC BY-NC-SA 4.0. A course book has both, one after the other.
+
+The licence of the Sindarin text does not cover the words and names from the works of J.R.R. Tolkien. The word data is from [Eldamo](https://pfstrack.github.io/eldamo/) by Paul Strack, under CC BY 4.0. The first page of each Sindarin book gives this licence and this credit.

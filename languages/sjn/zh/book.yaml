@@ -1,5 +1,5 @@
 language: zh
 state: draft
-# This text stands in place of `licence` of labels/zh.yaml, because the Sindarin text has a licence of its own.
+# This text stands in place of `licence` of labels/zh.yaml, because the Sindarin chapters are not under the licence of the other chapters, and the licence has limits.
 licence: >-
-  这本书里我们自己写的辛达林语课文（句子、故事、解释和书前面的几章）使用 CC BY-SA 4.0 许可，https://creativecommons.org/licenses/by-sa/4.0/ 。使用时请写明“Language 3.0”和这个许可。许可不包括 J.R.R. 托尔金作品里的辛达林语词和名字，它们不属于我们。词语数据来自 Paul Strack 的 Eldamo 0.8.14，使用 CC BY 4.0 许可，https://creativecommons.org/licenses/by/4.0/ 。来源：https://pfstrack.github.io/eldamo/ 。和我们其他课程共用的文字，比如句子的意思和任务，还没有选定许可，所以目前保留所有权利。课程来自 github.com/tamnd/language3-courses。
+  这本书里我们自己写的辛达林语课文（句子、故事、解释和书前面的几章）使用 CC BY-SA 4.0 许可，https://creativecommons.org/licenses/by-sa/4.0/ 。使用时请写明“Language 3.0”和这个许可。许可不包括 J.R.R. 托尔金作品里的辛达林语词和名字，它们不属于我们。词语数据来自 Paul Strack 的 Eldamo 0.8.14，使用 CC BY 4.0 许可，https://creativecommons.org/licenses/by/4.0/ 。来源：https://pfstrack.github.io/eldamo/ 。和我们其他课程共用的文字，比如句子的意思和任务，也使用 CC BY-SA 4.0 许可。课程来自 github.com/tamnd/language3-courses。

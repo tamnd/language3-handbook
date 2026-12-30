@@ -1,5 +1,4 @@
 # The words of the book itself, for people who read English. The names are those of lhb/labels.json in language3-agent, which has the other words.
-licence: The course comes from github.com/tamnd/language3-courses. The licence of the course is not chosen yet, so all rights are reserved for now.
+licence: The course is from github.com/tamnd/language3-courses. Our own text in it is under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. When a book has chapters about sounds, writing or grammar before the course, these chapters are from github.com/tamnd/language3-handbook and are under CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/.
 unread_deck: No person who speaks the language has read all units of this deck. It can have mistakes.
 licence_language: Our own text in {language} has the licence {licence}.
-no_licence: The licence of the course is not chosen yet, so all rights are reserved for now.
