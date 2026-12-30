@@ -1,0 +1,2 @@
+- Added: Units 13 to 18 of the second Vietnamese course book for English speakers: a week in hospital, an alley that sells bread, a train, the words of Huế and of Hanoi, and one question after fifteen years.
+- Changed: Units 7 to 12 of the same book are shorter, and follow the corrections of a second reader.
