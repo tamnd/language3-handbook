@@ -5,7 +5,7 @@ import re
 
 import yaml
 
-from . import lesson
+from . import lesson, order
 from .tracks import tracks
 
 HERE = pathlib.Path(__file__).parent
@@ -65,7 +65,7 @@ class Book:
                         if lesson.plain(word) not in seen:
                             seen.add(lesson.plain(word))
                             out.append((word, reading, meaning, x.head["unit"]))
-        return sorted(out, key=lambda x: (x[1] or lesson.plain(x[0])).lower())
+        return sorted(out, key=lambda x: order.key(x[0], x[1], self.target))
 
     def about(self):
         l = self.labels

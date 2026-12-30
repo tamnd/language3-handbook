@@ -3,7 +3,7 @@
 import pathlib
 import unittest
 
-from press import lesson, puzzle, tracks
+from press import lesson, order, puzzle, tracks
 from press.book import Book
 from press.typ import Writer
 
@@ -40,6 +40,29 @@ class Lesson(unittest.TestCase):
         book = Book(ROOT / "books/vi/en/a1")
         table = lesson.blocks(["| a | b |", "| --- | --- |", "| c | d |"])[0]
         self.assertEqual((table.kind, tracks.lines_of(table, book)), ("table", []))
+
+
+class Order(unittest.TestCase):
+    """The list of all words has the order of a dictionary of its language."""
+
+    def test_each_language(self):
+        for target, words in {
+            "vi": "ạ ai ăn bán bạn cà_chua cá cảm_ơn dạ đá đó em mưa na ngày nghề ổ ở ơi tên trà uống ước",
+            "eo": "cent ĉambro dek geavo ĝis sed ŝuo tablo unu ŭa valizo",
+            "la": "amīcus an ānulus aqua fīcus fūr salvē salvēte",
+            "sjn": "adan ionn sardh sell sûl û ú-chenion",
+            "en": "bus_driver bye my Sunday to_go",
+            "ja": "ありがとう いいえ {絵|え} {鍵|かぎ} かさ {学校|がっこう} コーヒー この タオル {誰|だれ} {日本|にほん} はい",
+        }.items():
+            words = [x.replace("_", " ") for x in words.split()]
+            self.assertEqual(sorted(reversed(words), key=lambda x: order.key(x, "", target)), words, target)
+
+    def test_pinyin(self):
+        words = "bà bāo bù dìdi dòujiāng duì duìbuqǐ lù lǜ mā má mǎ mà ma mèimei nǐ nǐmen Xī'ān xiān".split()
+        self.assertEqual(sorted(reversed(words), key=lambda x: order.key("字", x, "zh")), words)
+
+    def test_the_sound_does_not_change_the_order(self):
+        self.assertLess(order.key("ionn", "yon", "sjn"), order.key("sardh", "*th* of this", "sjn"))
 
 
 class Pages(unittest.TestCase):

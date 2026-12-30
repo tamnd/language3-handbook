@@ -1,0 +1,1 @@
+- Fixed: The list of all words at the end of a book has the order of a dictionary of its language. Vietnamese, Esperanto, Chinese and Japanese follow their own alphabet, and Latin and Sindarin follow the letters and not the sound.
