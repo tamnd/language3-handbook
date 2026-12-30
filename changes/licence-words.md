@@ -1,1 +1,0 @@
-- Fixed: The last sentence about the licence on the first page speaks of the course only, and not of the chapters before it.
