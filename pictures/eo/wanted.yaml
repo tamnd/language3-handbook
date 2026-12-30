@@ -44,3 +44,10 @@ word-trancas: {show: "an icon: a knife", search: [icon]}
 word-mesago: {show: "an icon: a mobile phone", search: [icon]}
 word-mano: {show: "an icon: a hand", search: [icon]}
 word-cevalo: {show: "an icon: a horse", search: [icon]}
+word-lampo: {show: "an icon: a lamp", search: [icon]}
+word-butiko: {show: "an icon: a shop with a sun roof", search: [icon]}
+word-cemizo: {show: "an icon: a folded shirt", search: [icon]}
+word-pantalono: {show: "an icon: trousers", search: [icon]}
+word-strumpo: {show: "an icon: a sock", search: [icon]}
+word-telefono: {show: "an icon: a telephone", search: [icon]}
+word-horlogo: {show: "an icon: a clock", search: [icon]}

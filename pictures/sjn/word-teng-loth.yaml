@@ -1,0 +1,23 @@
+id: sjn/word-teng-loth
+file: word-teng-loth.svg
+title: 'Tengwar: loth'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 157
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word loth in tengwar.'
+  vi: 'Từ loth viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 loth。
+people: 'no'
+language: sjn
+role: icon
+sha256: c7e7ed898953a3c5b391f23bc50b3e989344f6f6fa45a8c34e8899745ffdbb9a
+retrieved: '2026-12-31'

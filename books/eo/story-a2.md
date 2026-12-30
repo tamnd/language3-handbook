@@ -1,6 +1,6 @@
 # The second book of Esperanto: the second ticket
 
-This is the plan of level A2: 24 units for a reader who has finished the first book. No unit is written. The people and the rules of language in [story.md](story.md) stay. If a unit changes something, change this file too.
+This is the plan of level A2: 24 units for a reader who has finished the first book. Units 1 to 6 are written, and the table shows their real words. The people and the rules of language in [story.md](story.md) stay. If a unit changes something, change this file too.
 
 ## The question of the book
 
@@ -32,7 +32,7 @@ Rozo has the white pieces and began with *e4*. The cards go by post, and nobody 
 
 A year later, the café in Białystok. Ana has found the large photo of the congress in Warsaw. Helen gives her first talk in Esperanto. She tells of the woman and her question, stops, and looks at Rozo. In the photo Jack stands in the third row and Rozo in the fourth, right behind him. Both look at the camera. Then Kate puts down the last card: *Ĉf3. Pardonu!* Rozo laughs, this time at the right moment.
 
-**Clues for the reader:** two tickets, one of them for a person below 18 (1), Helen knows the word *kongreso* (6), a green star in a box of shoes (10), her "I don't remember" (15), a woman "with a black ĉevalo on her bag" (18).
+**Clues for the reader:** two tickets, one of them for a person below 18, and Helen forgets her coat (1), an *-n* is missing in her message, so no telephone wrote it (2), she sells green shoes in Esperanto while her telephone sleeps in a box (5), she knows the word *kongreso* (6), a green star in a box of shoes (10), her "I don't remember" (15), a woman "with a black ĉevalo on her bag" (18).
 
 ## The units
 
@@ -40,12 +40,12 @@ Units 6, 12, 18 and 24 review and have a test. A unit has about 15 new words. Wi
 
 | Unit | Happens, and the last line | Pattern | Words | Covers |
 | --- | --- | --- | --- | --- |
-| **1. Du biletoj** | Kate cleans the wardrobe of Jack: a coat, a badge, two tickets. "Du?" | *si, sia*; *eniri, eliri* | mantelo, poŝo, vesto, ordo, purigas, insigno, memoraĵo, eniras, eliras, alvenas, foriras, propra, mem, avo, stranga | si, prefix-prepositions, tell-past |
-| **2. La nova dentisto** | First day at work. The first patient bites. He is her new boss. | *-n* for time: *tri tagojn* | laboro, laborejo, estro, kolego, paciento, buŝo, mordas, kontrakto, salajro, paŭzo, ĝentila, nervoza, okupata, regulo, daŭras | accusative-more, tell-life, small-talk |
-| **3. Tri gastoj, unu sofo** | Kate said "Jes!" to three guests. Kofi interviews the other two in the kitchen. | *unua, duono, duope* | gasto, gastiganto, sofo, matraco, kuseno, kovrilo, kuirejo, duope, duobla, dividas, invitas, akceptas, dankas, bonvena, sufiĉa | ordinals, service, write-letter |
-| **4. La regularo de Kate** | She writes rules for guests, and they are stricter than those of Marek. Helen breaks the first one. | *por, sen, anstataŭ* with *-i* | anstataŭ, uzas, lavas, lavmaŝino, rubo, najbaro, bruo, malpermesas, permesas, atentas, zorgas, trankvila, etaĝo, lifto, lampo | por-i, read-rules, write-note |
-| **5. Tro malgranda** | Kate buys shoes from her mother and gets the wrong ones. Helen: "Prenu la malgrandajn. Ili estas belaj." | *da* and *de* | vendas, butiko, vendisto, mezuro, paro, koloro, griza, bruna, ŝtrumpo, jupo, pantalono, ĉemizo, surhavas, ŝanĝas, rabato | da-de, shop, tell-compare |
-| **6. Halo? Halo!** (review) | Rozo telephones about the clock, on a very bad line. Kate writes down the wrong day. Helen says *kongreso*, and nobody asks her how she knows it. | units 1 to 5 | halo, linio, voko, numero, ripetas, klara, konfirmas, informo, mesaĝas, forgesas, skribaĵo, ĉefa, ĝusta, erara, provas | phone, hear-topic, write-note |
+| **1. Du biletoj** | Kate lives in the old flat of Jack and cleans his wardrobe: a coat, a badge, two tickets. Helen puts them into her pocket and gives them back. "Du?" | *si, sia*; *eniri, eliri* | mantelo, poŝo, insigno, ordo, stranga, avo, purigas, eniras, eliras, alvenas, foriras, por, nur, aŭ, mem, sia | si, prefix-prepositions, tell-past |
+| **2. La nova dentisto** | First day at work. The first patient bites. He is her new boss, and he is afraid of dentists. Her colleague is Dev. | *-n* for time: *tri tagojn* | laboro, estro, kolego, kontrakto, salajro, paŭzo, regulo, paciento, buŝo, mordas, sidas, daŭras, unua, ĝentila, nervoza, okupata | accusative-more, tell-life, small-talk |
+| **3. Tri gastoj, unu sofo** | Kate said "Jes!" to three guests. All are so polite that they sleep on the floor, and the sofa and a bed stay empty. | *unua, duono, duope* | gasto, sofo, matraco, kuseno, kovrilo, kuirejo, invitas, akceptas, dividas, manĝas, prenas, dankas, ĉiuj, sufiĉa, duope, duobla | ordinals, service, write-letter |
+| **4. La regularo de Kate** | She writes rules for guests, and they are stricter than those of Marek. Helen breaks the first one. The old neighbour of the second floor knocks, and wants Marek to sing louder. | *por, sen, anstataŭ* with *-i* | najbaro, bruo, lampo, lifto, etaĝo, rubo, lavmaŝino, uzas, lavas, permesas, zorgas pri, trankvila, anstataŭ, el, iom, lakto | por-i, read-rules, write-note |
+| **5. Tro malgranda** | Kate buys shoes from her mother and gets the wrong ones. Helen: "Prenu la malgrandajn. Ili estas belaj." The next pair is green. | *da* and *de* | vendas, butiko, paro, mezuro, rabato, ŝanĝas, vesto, ĉemizo, pantalono, jupo, ŝtrumpo, surhavas, koloro, griza, bruna, tro | da-de, shop, tell-compare |
+| **6. Halo? Halo!** (review) | Rozo sends the clock of Petro to Kate in secret and telephones about it, on a very bad line. Kate writes down the wrong day. Helen says *kongreso*, and nobody asks her how she knows it. | units 1 to 5 | halo, telefono, voko, linio, numero, voĉo, horloĝo, klara, ĝusta, erara, informo, ripetas, konfirmas, forgesas, provas | phone, hear-topic, write-note |
 | **7. Rompita, rompiĝis** | Everything in the flat breaks on one day. Who broke it? Nobody: "Ĝi rompiĝis." | *-ig-* and *-iĝ-* | rompas, riparas, meblo, muro, tubo, akvumas, sekigas, varmigas, fridujo, forno, ŝaltas, funkcias, elektro, plenigas, okazas | ig-igh, problem, small-talk |
 | **8. La recepto de Ana** | Ana sends a recipe with one mistake. Seven people cook, and each of them finds another one. | *dum, antaŭ ol, post kiam, ĝis* | recepto, salo, pipro, oleo, ovo, rizo, legomo, terpomo, cepo, frukto, miksas, bolas, telero, poto, antaŭ ol | dum, read-rules, write-describe |
 | **9. Plej laŭta najbaro** | Marek practises for a contest of songs, by video. The neighbours of Kate vote. | *ajn, eĉ, almenaŭ, ja* | kanto, kantisto, koncerto, scenejo, publiko, aplaŭdas, venkas, malvenkas, aŭskultas, laŭta, eĉ, almenaŭ, ajn, juĝas, bela | ajn-ech, hear-video, opinion |

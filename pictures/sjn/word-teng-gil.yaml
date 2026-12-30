@@ -1,0 +1,23 @@
+id: sjn/word-teng-gil
+file: word-teng-gil.svg
+title: 'Tengwar: gil'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 154
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word gil in tengwar.'
+  vi: 'Từ gil viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 gil。
+people: 'no'
+language: sjn
+role: icon
+sha256: 8911c1fd1f1072c213dd876cd05cb81ae77ab1b61ba0b51021f6ea440ea0d34c
+retrieved: '2026-12-31'

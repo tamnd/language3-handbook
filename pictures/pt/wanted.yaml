@@ -1,0 +1,6 @@
+# The people of the book and the icons that the lessons of this language ask for. `show` says what one sees.
+face-hai: {show: "a drawn man of 28, Vietnamese, short black hair, light work shirt with a small stain of oil, a pencil behind his ear, very sure of himself", search: [drawing]}
+face-bia: {show: "a drawn girl of 9, Brazilian, brown skin, dark curly hair in two puffs, a pencil in her hand, eyes that miss nothing", search: [drawing]}
+face-raimundo: {show: "a drawn man of 70, Brazilian, brown skin with deep lines, white beard of three days, the white cap of a captain", search: [drawing]}
+face-socorro: {show: "a drawn woman of 63, Brazilian, dark brown skin, grey hair under a flowered scarf, apron, a big spoon", search: [drawing]}
+face-nazare: {show: "a drawn woman of 31, Brazilian, brown skin, long black hair, large sunglasses, red lips, a hand that hides half a smile", search: [drawing]}
