@@ -1,0 +1,13 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees, and `search` has words to search with. The story is in a small town in Wales. No picture from the films and no drawing of Tolkien.
+cover: {show: an old wooden door with a warm light behind it on a rainy evening in a small Welsh town, search: [Wales old door night, wooden door lantern rain, Welsh town street rain evening]}
+opener-1: {show: a wet street in a small town in the evening with one lit window or door, search: [rainy street evening Wales, lit window rain night, wet cobbled street lamp]}
+story-1: {show: a big dog that lies in front of a wooden door, search: [large dog lying at door, dog waiting wooden door, Bernese mountain dog door]}
+culture-1: {show: an old desk or shelf with dictionaries and handwritten notes, search: [old dictionaries shelf, handwritten notebook desk lamp, philology books]}
+step-1-tea: {show: two cups of tea and a teapot on a wooden table by a window, search: [teapot two cups wooden table, tea room Wales table]}
+word-fen: {show: a closed old wooden door in a stone wall, search: [old wooden door stone wall Wales]}
+word-ross: {show: rain on a window or on a street, search: [rain on window, heavy rain street]}
+word-suithlas: {show: a cup of tea from above, search: [cup of tea, tea cup top view]}
+face-nora: {show: a drawn woman of 29 with wet hair and a big scarf, search: [drawing]}
+face-idris: {show: a drawn man of 36 with a beard and the jacket of a bus driver, search: [drawing]}
+face-mair: {show: a drawn woman of 63 with grey hair and an apron, search: [drawing]}
+face-owen: {show: a drawn boy of 11 with a school bag and a pencil behind his ear, search: [drawing]}
