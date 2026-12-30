@@ -16,3 +16,4 @@ people:
   vito: {name: Vito, age: 68, voice: m1, about: "He is a barber. He comes to the cinema every evening, and his ticket is older than the ticket seller. He never explains."}
   carmela: {name: Carmela, age: 58, voice: f3, about: "The cinema is hers, and the bar too. She is back in a moment, or in an hour. She cries at all films and says that it is an allergy."}
   rocco: {name: Rocco, age: 69, voice: m2, about: "He shows the films. Nobody sees him: he is a voice in a tube in the wall. He is always right, he says."}
+  ute: {name: Ute, age: 47, voice: f3, about: "A tourist for one evening, in unit 3. She reads a ticket word by word."}
