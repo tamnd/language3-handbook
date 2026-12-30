@@ -17,7 +17,7 @@ The story starts in early September and ends in December. Unit 12 is at the end 
 | **Lan**, 16, daughter of Minh, at school | to draw and to go to England one day | She corrects everybody. She sleeps in class. | She draws a comic about the alley each night. Anna is in the middle of it. It comes out in units 14 and 15. |
 | **Cô Tư**, 55, sells bánh mì. Her own name is Kim. | to speak with her grandson Leo, 6, who lives in Australia and speaks only English | She asks everything and tells everything. | She learns English in a language school, some afternoons after the bread is sold. So she understood Anna on the phone and knew about the ticket from the start. It comes out in unit 17. |
 
-Small parts: **Hoa**, 35, the landlady of Anna, always in a hurry. **Nam**, 24, a student who drives a motorbike taxi. **Hạnh**, 38, wife of Minh and mother of Lan, cooks in a restaurant in Vũng Tàu and comes home one Sunday in the month. **Leo**, 6, only on the phone. **Mực**, the black dog of the alley, belongs to nobody and to all. His name means "ink" and "squid".
+Small parts: **Hoa**, 35, the landlady of Anna, always in a hurry. **Nam**, 24, a student who drives a motorbike taxi. **Hạnh**, 38, wife of Minh and mother of Lan, cooks in a restaurant in Vũng Tàu and comes home one Sunday in the month. **Leo**, 6, only on the phone. **Mực**, the black dog of the alley, belongs to nobody and to all. His name means "ink" and "squid". **Bích** sells hats. **Chú Bảy** has a small restaurant near the alley. **Cô Út** sells vegetables at the market, and **chú Sáu** sells fish there. Anna says *con* to the last three.
 
 ## Who says what to whom
 
@@ -80,42 +80,42 @@ The narrator writes *Anna*, *Lan*, *Nam* and *Leo* without a word before the nam
 - Sound: sắc, and *a, ă*. Real: ticket (the bill of a table). Culture: money without zeros, the blue notes.
 - Surprise: Lan mixes up three orders. The glass that is left is iced tea, and it is the glass of Minh, who sells coffee. "You do not drink coffee?" He says only: "*Dạ!*"
 
-### 4. Cái này là cái gì?
+### 4. Cái này là cái gì? (written)
 
 - Goal: ask what a thing is, and whose it is.
-- Happens: Minh must go away for ten minutes, and Anna watches the cart. Customers ask for things that she cannot name. Lan helps by phone: *Cái đó là cái phin.*
-- Pattern: *cái* for things, *con* for animals. *Cái này, cái kia, cái đó.* *Của ai?*
-- Words: *cái, con* (for animals)*, này, kia, đó, ai, của, nón, ghế, chìa khoá, điện thoại, phin, nhà, chó, mèo*.
+- Happens: Minh must go away for ten minutes, and Anna watches the cart. Hoa wants a *cà phê phin*, and Anna shows Lan by phone first the hat of Minh, then the filter. Later she asks whose key she found: it is her own.
+- Pattern: *cái* for things, *con* for animals. *Cái này, cái đó.* *Của ai?* *Kia* has one line only. Two sentences for each day: *Xin lỗi, chị nói lại được không?* and *Chị khoẻ không?*
+- Words: *cái, con* (for animals)*, nón, chìa khoá, chó, mèo, này, đó, ai, của, và, bốn, năm, sáu*. (*Phin, ghế, mực* have only a gloss.)
 - Sound: the closed ends *p, t, c* without air, and nặng. Real: sign (*Hôm nay có mực nướng*). Culture: names of dogs, which often come from the colour.
 - Comes back: *cho, ly, uống, không phải, hả, nào*.
 - Surprise: Anna looks for the dog Mực and finds the sign "Today grilled *mực*". She runs into the kitchen. It is squid, and the dog sits there and waits for his part.
 
-### 5. Mắc quá!
+### 5. Mắc quá! (written)
 
 - Goal: ask a price, understand it, and say that it is too much.
 - Happens: Cô Tư teaches Anna one sentence for shopping: *Mắc quá!* Anna uses it for a hat that costs very little.
-- Pattern: *Cái này bao nhiêu?* The numbers to 999 with *mươi, mốt, lăm*. Adjective + *quá*.
-- Words: *bốn, năm, sáu, bảy, tám, chín, mười, mươi, mốt, lăm, trăm, mua, mắc, rẻ, bớt*. (*Một, hai, ba* are known from units 1 and 3.)
-- Sound: *o, ô, ơ*. Real: sign (prices at a stand). Culture: when people bargain and when they do not.
+- Pattern: *Cái này bao nhiêu?* Prices with *mươi* and *trăm*. *Mốt* and *lăm* come in unit 7, with the ages. Adjective + *quá*.
+- Words: *mua, mắc, rẻ, bớt, quá, bảy, tám, chín, mười, mươi, trăm, nhà, số, điện thoại*. (*Một, hai, ba* are known from units 1 and 3.)
+- Sound: *o, ô, ơ*. Real: sign (prices at a stand) and note (an order form). Culture: when people bargain and when they do not.
 - Comes back: *cái này, nón, ngàn, cảm ơn, cô ơi, người nước nào*.
-- Surprise: Anna pays 40.000. Cô Tư has the same hat and paid 90.000.
+- Surprise: Anna pays 40.000. Cô Tư has the same hat and paid 90.000. So Anna must go to the market for her.
 
-### 6. Một ký cà (review)
+### 6. Một ký cà (review, written)
 
 - Goal: buy three things at a market.
-- Happens: Cô Tư sends Anna to the market with a list. Rain falls on it, and the last line is only *một ký cà ...*. *Cà chua* (tomato), *cà rốt* (carrot), *cà tím* (aubergine): which one?
-- Pattern: units 1 to 5. *Một ký, hai trái. Nữa.*
-- Words: *ăn, ổ, chợ, ký, trái, chuối, xoài, rau, cá, tôm, trứng, cà chua, tươi, nữa*.
-- Sound: the tones of units 1 to 4 in pairs. Real: note (the list). Culture: a market at six in the morning.
+- Happens: Cô Tư sends Anna to the market with a list. Rain falls on it, and the last line is only *một ký cà ...*. *Cà chua* (tomato), *cà rốt* (carrot), *cà tím* (aubergine): which one? Her phone is empty. Then a fish looks at her, and she buys no fish.
+- Pattern: units 1 to 5. *Một ký, hai trái.* *Nữa* stands last. *Bao nhiêu một ký?*
+- Words: *chợ, ký, trái, ổ, nữa, ăn, rau, cá, trứng, chuối, cà chua, hôm nay, ngày mai*. (*Tôm, tươi, cà rốt, cà tím* have only a gloss.)
+- Sound: four tones on one word: *ca, cà, cá, cả*. Real: note (the list), menu (prices), chat. Culture: a *chục* of fruit that is more than ten, and the free spring onion.
 - Comes back: *cho, bao nhiêu, mắc quá, bớt, con này, cái đó*.
-- Surprise: Anna buys all three. The word was *cà phê*: Minh had no coffee left.
+- Surprise: Anna buys all three. The word was *cà phê*: Minh had no coffee left. Lan tells Nam: "Today we have tomatoes, carrots and aubergines", and he drinks carrot juice.
 
 ### 7. Tại sao "cô Tư"?
 
 - Goal: say who is in your family, and choose the word for a person.
 - Happens: Lan shows Anna a family photo. Nobody is "number one", and cô Tư, "Aunt Four", is the third child. Lan misses her mother.
-- Pattern: *có*: *Em có một em trai.* *Mấy người? Mấy tuổi?* *Của* can go away: *ba em*.
-- Words: *gia đình, ba* (father)*, má, ông, bà, vợ, chồng, con trai, con gái, cháu, có, mấy, tuổi, hình*.
+- Pattern: *có*: *Em có một em trai.* *Mấy người? Mấy tuổi?* The ages bring *mốt* and *lăm*: *hai mươi mốt, bốn mươi lăm*. *Của* can go away: *ba em*.
+- Words: *gia đình, ba* (father)*, má, ông, bà, vợ, chồng, con trai, con gái, cháu, có, mấy, tuổi, mốt, lăm, hình*.
 - Sound: *u, ư*: *cô Tư, tu*. Real: note (names on the back of a photo). Culture: names by birth order in the south, which start with *Hai*.
 - Comes back: *của ai, không phải, ở đâu, nghề gì*, the numbers to ten.
 - Surprise: The boy on the phone of cô Tư is her grandson Leo. He says "Hello, who are you?", and cô Tư gives the phone to Anna very fast.
@@ -125,9 +125,9 @@ The narrator writes *Anna*, *Lan*, *Nam* and *Leo* without a word before the nam
 - Goal: say the time and the day, and make an appointment.
 - Happens: Lan and Anna want to meet. Anna mixes *thứ ba* (Tuesday, and also "the third") and *ba giờ* (three o'clock). She waits alone on the wrong day.
 - Pattern: *Mấy giờ? Bảy giờ rưỡi. Lúc ... Thứ mấy?* The days from *thứ hai* to *chủ nhật*.
-- Words: *giờ, rưỡi, lúc, hôm nay, ngày mai, thứ, chủ nhật, sáng, trưa, chiều, tối, gặp, đợi, bận, rảnh*.
+- Words: *giờ, rưỡi, lúc, thứ, chủ nhật, sáng, trưa, chiều, tối, gặp, đợi, bận, rảnh*.
 - Sound: *d* (as "y") and *đ*. Real: ticket (cinema, with day and time). Culture: where *sáng, trưa, chiều* and *tối* begin and end, and time that is made of rubber (*giờ dây thun*). The sleep at noon belongs to unit 9.
-- Comes back: the numbers, *mấy, không phải, ở đâu, ly thứ ba* of unit 1.
+- Comes back: the numbers, *mấy, không phải, ở đâu, hôm nay, ngày mai, ly thứ ba* of unit 1.
 - Surprise: While Anna waits, cô Tư comes out of a language school with a book under her arm. "*Cô đi bán bánh mì!*" She has no bread with her.
 
 ### 9. Ba thức dậy lúc bốn giờ
@@ -145,9 +145,9 @@ The narrator writes *Anna*, *Lan*, *Nam* and *Leo* without a word before the nam
 - Goal: tell a driver where to go.
 - Happens: It is late, and Anna goes home on a motorbike taxi. The driver asks left or right, and she says *dạ*. They ride in a circle.
 - Pattern: *tới, quẹo, đi thẳng, ngừng ở đây*. *Từ ... tới ...*
-- Words: *tới, quẹo, trái* (left)*, phải* (right)*, thẳng, đường* (street, the same word as sugar)*, hẻm, ngã tư, số, gần, xa, ngừng, đón, xe máy*.
+- Words: *tới, quẹo, trái* (left)*, phải* (right)*, thẳng, đường* (street, the same word as sugar)*, hẻm, ngã tư, gần, xa, ngừng, đón, xe máy*.
 - Sound: the slides *iê, uô, ươ*: *đường, uống, tiền*. Real: sign (house numbers and street signs). Culture: how to read 45/12/3.
-- Comes back: *hay, ở đâu, không phải, thứ, giờ, trễ, trái* of unit 6.
+- Comes back: *hay, ở đâu, không phải, thứ, giờ, trễ, số, trái* of unit 6.
 - Surprise: The driver takes off his helmet. It is Nam. "I asked because I wanted to hear your Vietnamese."
 
 ### 11. Bí mật của ba
@@ -175,9 +175,9 @@ The narrator writes *Anna*, *Lan*, *Nam* and *Leo* without a word before the nam
 - Goal: say what you can and cannot eat.
 - Happens: Anna invites the alley to lunch. She cannot eat peanuts, Nam eats no fish, Hoa eats nothing spicy (*cay*), and cô Tư eats no meat today. Lan is silent and does not eat.
 - Pattern: *ăn được, không ăn được, ... được không?* *Không có ...*
-- Words: *được, món, cơm, thịt, heo, bò, gà, đậu phộng, nước mắm, cay, mặn, ngọt, ngon, ăn chay*.
+- Words: *được, món, cơm, tôm, thịt, heo, bò, gà, đậu phộng, nước mắm, cay, mặn, ngọt, ngon, ăn chay*.
 - Sound: nặng and huyền: *lạ, là*. Real: menu (with small signs for spicy and meatless). Culture: the meatless days of the moon, on the 1st and the 15th.
-- Comes back: *cá, tôm, rau, trứng, cho, hay, thích, thứ, bao nhiêu*.
+- Comes back: *cá, rau, trứng, cho, hay, thích, thứ, bao nhiêu*.
 - Surprise: One thing on the menu is right for all: plain *bánh mì*. It comes from the stand of cô Tư.
 
 ### 14. Dưới giường có con gì?

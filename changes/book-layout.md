@@ -1,4 +1,0 @@
-- Changed: The course books have a new design on A4 paper: white pages, one colour and one icon for each skill, line drawings of the people, and larger tables of words. The EPUB has the same design.
-- Changed: Each book has one level. It is in `books/<target>/<learner>/<level>/`, and its name ends with the level, as `vi-from-en-a1`. The old names `vi-from-en`, `en-from-vi`, `zh-from-en`, `zh-from-vi`, `ja-from-en`, `eo-from-en`, `la-from-en` and `sjn-from-en` are not in new releases.
-- Changed: The books have no photos. The people come from the Notionists set by Zoish (CC0), and the icons come from Phosphor (MIT).
-- Fixed: Word lists show their text in all languages.

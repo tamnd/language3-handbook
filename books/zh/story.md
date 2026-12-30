@@ -1,6 +1,6 @@
 # The red chair in Nanning: the plan of book 1
 
-This file is the plan for the writers of the units 4 to 20. Units 1 to 3 are written. Each writer can start at once: the words, the pattern, the sound and the facts of the story are fixed here. A writer can change a scene, but not the words, the last line of a unit or a fact below.
+This file is the plan for the writers of the units 7 to 20. Units 1 to 6 are written. Each writer can start at once: the words, the pattern, the sound and the facts of the story are fixed here. A writer can change a scene, but not the words, the last line of a unit or a fact below.
 
 ## The place
 
@@ -17,6 +17,8 @@ A small shop for rice noodles in Nanning, in the south of China. The sign says �
 **王叔叔 (王大明, 68)** comes into the shop at the end of unit 3, and nobody knows him. In unit 6 he moves in next door. Fault: he corrects everything and says 不对. Secret: he and the father of the sisters opened the shop together, and the red chair was his.
 
 **爸爸 (李爸爸, 67)** lives in 扬美 (Yángměi), an old town on the river, west of the city. He speaks little. We see him in a photo in unit 4, hear him in unit 19 and meet him in unit 20. **妈妈** is the mother of Tom: a voice on the phone in unit 2, and a guest in unit 20. Her name is Susan. The mother of the sisters is dead. Nobody says more about it than one line in unit 4.
+
+**陈阿姨 (Auntie Chen, 60)** is a small person from unit 4 on. She eats at the shop every day, asks everybody everything and remembers each answer. She has a son and a daughter, and a red umbrella. **林美 (Lin Mei, 26)** is the American of unit 2. She is a student and lives at the school.
 
 ## What happened twenty years ago
 
@@ -64,28 +66,28 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Surprise: an old man sits down on the red chair. Tom says 这里有人. The man says 对，有人, eats, says 不对 and goes.
 
 ### 4. 我有一个姐姐 Say who is in your family
-- Story: Xiaomei looks at the photos on the phone of Tom, and he must explain who is who. Then he asks about the old photo on the wall. It shows the father with a young man. Xiaolan says 没有人 and wipes the glass.
-- Pattern: 我有……。 没有 and never 不有. 几个？ with the measure word 个.
-- Words: 有 (yǒu), 没有 (méiyǒu), 个 (gè), 几 (jǐ), 家 (jiā), 爸爸 (bàba), 哥哥 (gēge), 姐姐 (jiějie), 弟弟 (dìdi), 妹妹 (mèimei), 孩子 (háizi), 谁 (shéi), 照片 (zhàopiàn), 岁 (suì)
-- Sound: the light second part of 爸爸, 妈妈, 谢谢, 名字. Real: a chat of the family group of Tom, with a photo. Puzzle.
+- Story: Xiaomei looks at the photos on the phone of Tom and takes the little boy for his brother: 三十岁。他是我！ Then Auntie Chen asks 你有孩子吗？ Tom does not understand, says 好 and has "three children". He learns 听不懂，请再说一次. At the end he asks about the old photo on the wall. It shows the father and a second man. Xiaolan says 没有人.
+- Pattern: 我有……。 没有 and never 不有. 几个？ with the measure word 个. 你几岁？ for a child and 你多大？ for an adult, without 是.
+- Words: 家 (jiā), 爸爸 (bàba), 哥哥 (gēge), 姐姐 (jiějie), 弟弟 (dìdi), 妹妹 (mèimei), 孩子 (háizi), 有 (yǒu), 没有 (méiyǒu), 个 (gè), 几 (jǐ), 岁 (suì), 谁 (shéi), 听不懂 (tīng bu dǒng). To understand: 零 六 七 九, 照片, 儿子, 女儿, 我们, 他们, 多大, 请再说一次, 学生, the five countries for the card.
+- Sound: the light second part of 哥哥, 孩子, 姐姐, 弟弟. Real: the card of a new student (ticket), an empty card to fill in, a chat with Xiaomei. Puzzle.
 - Signs: 有 没 个 家 爸 姐 妹 子
-- Surprise: in a corner of the photo stands 老友, and no name.
+- Surprise: in the photo stands 老友, and no name. In unit 1 the empty chair was 有人. Here two men are 没有人.
 
-### 5. 这是谁的？ Say what this and that is
-- Story: rain. The guests run home and forget half of their things. Tom goes from table to table with a box and asks 这是你的吗？ At the end one umbrella is left. It is his own.
-- Pattern: 这是……。 那是……。 我的……, 谁的……？
-- Words: 这 (zhè), 那 (nà), 的 (de), 椅子 (yǐzi), 桌子 (zhuōzi), 手机 (shǒujī), 雨伞 (yǔsǎn), 书 (shū), 本子 (běnzi), 钥匙 (yàoshi), 包 (bāo), 东西 (dōngxi), 把 (bǎ), 知道 (zhīdào)
-- Sound: zh and z, 这 and 字, 知道 and 名字. Real: a note on the lost box.
+### 5. 这是谁的？ Say what a thing is, and whose it is
+- Story: rain. The guests run home and forget half of their things. Tom goes round with a box and asks Auntie Chen 这是你吗？ She is not an umbrella. The guest of unit 3 comes back for his black bag, and a bowl of the shop is in it. At the end one umbrella is left. It is Tom's own.
+- Pattern: 这是……。 那是……。 我的……, 谁的……？ The question word stays where the answer stands. 这 or 那 + measure word + thing, 这些 and 那些 for many.
+- Words: 东西 (dōngxi), 手机 (shǒujī), 雨伞 (yǔsǎn), 书 (shū), 本子 (běnzi), 包 (bāo), 钥匙 (yàoshi), 椅子 (yǐzi), 桌子 (zhuōzi), 衣服 (yīfu), 知道 (zhīdào), 这 (zhè), 那 (nà), 的 (de). To understand: 把, 本, 张, 件, the colours 红 黑 白 蓝, 这些, 那些, 坐.
+- Sound: zh and z: 找 and 早, 纸 and 紫. Real: a note on the lost box, a chat with 林美.
 - Signs: 这 那 的 手 雨 书 本 知
-- Surprise: in the box lies an old notebook with noodle recipes in two handwritings. Xiaolan says 这是我的 and puts it away.
+- Surprise: in the box lies an old notebook with noodle recipes in two handwritings. Xiaolan says 这是我的 and takes it away.
 
 ### 6. 新邻居 Meet a new neighbour (review)
-- Story: somebody moves in next door. It is the old man of unit 3. Everybody says a name, a country, a job and a family, and he corrects the tones of Tom.
-- Pattern: review of 1 to 5. New: 您贵姓？ 我姓……。 请 + verb. 认识你很高兴 as one piece.
-- Words: 新 (xīn), 邻居 (línjū), 您 (nín), 贵姓 (guìxìng), 姓 (xìng), 叔叔 (shūshu), 先生 (xiānsheng), 请 (qǐng), 坐 (zuò), 进 (jìn), 认识 (rènshi), 高兴 (gāoxìng), 住 (zhù), 对不起 (duìbuqǐ), 没关系 (méi guānxi)
-- Sound: review of the four tones in names: 王, 李, 汤, 谢. Real: the card on the door of the new neighbour (note). Puzzle.
+- Story: somebody moves in next door. It is the old man of unit 3. Tom says 我姓烫, and he corrects the tone. He sees Xiaomei and says 你七岁……. She is twenty-seven, and she takes it for a mistake.
+- Pattern: review of 1 to 5. New: 我姓……，叫……。 请 + verb. 您贵姓？ and 认识您很高兴 as fixed pieces.
+- Words: 新 (xīn), 邻居 (línjū), 住 (zhù), 请 (qǐng), 进 (jìn), 坐 (zuò), 高兴 (gāoxìng), 您 (nín), 姓 (xìng), 先生 (xiānsheng), 叔叔 (shūshu), 认识 (rènshi), 对不起 (duìbuqǐ), 没关系 (méi guānxi). To understand: 贵姓, 这里, 有事, 老王.
+- Sound: review of the four tones in names: 汤, 王, 李, 谢. Real: the note on the door of the new neighbour, a chat with him. Puzzle.
 - Signs: 王 您 姓 请 坐 先 生 住
-- Surprise: he says 我姓王, and a bowl falls from the hand of Xiaolan. 没事，没事！
+- Surprise: he sits on the red chair. Xiaolan says 这里有人, and he says 我知道. He says 我姓王, and a bowl falls from her hand. 没事，没事！
 
 ### 7. 太贵了！ Shop at a market
 - Story: Tom must buy sour bamboo shoots and tomatoes. He knows 便宜一点, but he uses it when the price is already good, and all the sellers laugh. Wang comes past and picks the things for him.

@@ -1,1 +1,0 @@
-- Added: The plan of the story of the first Vietnamese book for English speakers, and its units 2 and 3.
