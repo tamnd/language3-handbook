@@ -1,1 +1,0 @@
-- Added: The first units of a Sindarin book for English speakers, with the plan of its story. A star marks each word that Tolkien did not leave in his Sindarin.

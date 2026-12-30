@@ -12,3 +12,5 @@ people:
   haru: {name: Haru, age: 22, voice: m1, about: "*はる*. He helps at the bathhouse and studies in the daytime. He wants to go far away for a year, and he cannot say it at home."}
   tanaka: {name: Tanaka, age: 71, voice: f2, about: "*{田中|たなか}さん*. She is the grandmother of Haru, and the bathhouse is hers. All is well, she always says. She stays alone in the bathhouse after it closes."}
   mori: {name: Mori, age: 74, voice: m2, about: "*{森|もり}さん*. He is the first guest every afternoon. He speaks two words in an evening, and he looks at the wall for a long time."}
+  kameda: {name: Kameda, age: 78, voice: m3, about: "*{亀田|かめだ}さん*. He comes every evening with a small towel on his head. Emma does not know what he did all day."}
+  tsuruta: {name: Tsuruta, age: 55, voice: f3, about: "*{鶴田|つるた}さん*. She sells fish across the street. She speaks loudly and quickly, and she is sure of everything."}
