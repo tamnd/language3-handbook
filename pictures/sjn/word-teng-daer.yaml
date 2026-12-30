@@ -1,0 +1,23 @@
+id: sjn/word-teng-daer
+file: word-teng-daer.svg
+title: 'Tengwar: daer'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 162
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word daer in tengwar.'
+  vi: 'Từ daer viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 daer。
+people: 'no'
+language: sjn
+role: icon
+sha256: f2614544530eecb235d39b539b528b54af97edaa38848fbf34510c27705272be
+retrieved: '2026-12-31'

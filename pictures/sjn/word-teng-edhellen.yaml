@@ -1,0 +1,23 @@
+id: sjn/word-teng-edhellen
+file: word-teng-edhellen.svg
+title: 'Tengwar: edhellen'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 362
+height: 157
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word edhellen in tengwar.'
+  vi: 'Từ edhellen viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 edhellen。
+people: 'no'
+language: sjn
+role: icon
+sha256: 4bb7dcf85fb505d9d091b6c390029e18dbbd2595f7f13cc5553bf752e7c1f68a
+retrieved: '2026-12-31'

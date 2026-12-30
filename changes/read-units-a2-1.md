@@ -1,1 +1,0 @@
-- Fixed: Vietnamese A2 for English speakers, units 1 to 6, after a second reading. Trần is the name of almost 9 people in 100 (not 11), Lan says *con* to Ben when he is called *ông*, cô Tư picks up the phone with a line that a northern speaker can say, and four weak sources are replaced by better ones.
