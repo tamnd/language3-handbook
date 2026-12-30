@@ -24,7 +24,7 @@ levels:
         a1-person: "Ask and answer about country, home, work, age and phone number."
         a1-order: "Order food and drink, and say how many."
         a1-buy: "Ask for a price, understand it, and pay."
-        a1-time: "Ask and say the time, the day and the date, and make an appointment."
+        a1-clock: "Ask and say the time, the day and the date, and make an appointment."
         a1-way: "Ask where a place is and how to get there, and follow a short answer."
         a1-likes: "Say what you like and do not like, and ask the other person."
         a1-invite: "Invite somebody, propose something, and say yes or no to it."
