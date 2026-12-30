@@ -6,7 +6,7 @@ This is the plan of the 20 units of English, level A1. Every book that teaches E
 
 - American English in spelling, words and voices: diner, store, neighbor, pants, two fifty.
 - The new words below are the only words of the `words` blocks. A word stands in one unit only. Any other word that is not in a unit before gets a gloss on its line, at most two or three in a line. A word with a gloss is not learned: gloss it again when it comes back, until it stands in a list.
-- These words had only a gloss in units 1 to 6: cup, for, or, too, but, job, not, sure, look at, smile, say, here, good, luck, kitchen, pan, really, counter, next to, diner, I don't know, minute, smell, help, table, today, very, eat, note, dear, bread, butter, salt, black, blue, white, box, station, lost and found, put, baby, me, cat, eyes, café, house, ocean, door, sign, nothing, cake, candle, fire, everybody, question, card, restaurant, big, after, Saturday. The numbers 1 to 12 are taught in unit 3, and 13 to 20, 30 and 40 in unit 6. Man, woman, child and person with their plurals stand in the examples of unit 4.
+- These words had only a gloss in units 1 to 10: cup, for, or, too, but, job, not, sure, look at, smile, say, here, good, luck, kitchen, pan, really, counter, next to, diner, I don't know, minute, smell, help, table, today, very, eat, note, dear, bread, butter, salt, black, blue, white, box, station, lost and found, put, baby, me, cat, eyes, café, house, ocean, door, sign, nothing, cake, candle, fire, everybody, question, card, restaurant, big, after, Saturday, town, map, hospital, need, on foot, radio, head, open, here's, last, shirt, small, why, when, by, about, hungry, paper, guest. The numbers 1 to 12 are taught in unit 3, and 13 to 20, 30 and 40 in unit 6. Man, woman, child and person with their plurals stand in the examples of unit 4.
 - Grammar goes up to the pattern of the unit and no further. This book has no past, no future with *will* or *going to*, and no comparative. A form from a later unit is only allowed as a whole chunk with a gloss.
 - Only Linh, Ruth, Sam and Wei speak in `talk`, because only they have voices. All the other people speak in the `story`, which Ruth's voice reads.
 - An English line never needs the learner's mother tongue. A joke or a mistake that only works for one language goes into the explanation.
@@ -95,42 +95,42 @@ Use each one a few times, never two in one scene: *the egg thing* (a word that y
 ### 7. There's a bank on the corner.
 
 - Goal: say what is in your street.
-- Events: Wei shows Linh the town in his break: twelve minutes, one street. Later she explains the street to Sam, who never leaves the kitchen. At the office a plan of First Street hangs on the wall.
-- Patterns: there's, there are, *Is there ...?*; next to, behind, between, across from. *A* when one names a house for the first time, and *the* after it.
-- Words: street, bank, park, library, school, store, bus station, house, corner, map, next to, behind, between, across from.
-- Sound: *th* and *t*: three and tree, thank and tank. Real: note (the plan as a list of the houses from left to right).
-- Surprise: on the plan there is a burger restaurant between the bus station and the store. There is no diner.
-- End: Linh shows Wei a photo of the plan. They agree to find out more before they tell Ruth.
+- Events: Wei shows Linh the town in his break: twelve minutes, one street. Behind the diner stands Sam with a black pan. Later Linh explains the street to Sam, who never leaves the kitchen and needs eggs. At the office a new map of First Street hangs on the wall.
+- Patterns: there's, there are, there isn't, *Is there ...?*; next to, behind, between, across from. *A* when one names a house for the first time, and *the* after it.
+- Words: bank, park, library, school, store, bus station, house, street, corner, next to, behind, between, across from. Only to understand: town, map, hospital, restaurant.
+- Sound: *th* and *t*: three and tree, thank and tank. Real: two maps as tables (the learner fills the first one and looks for the difference in the second one), note (a house for you).
+- Surprise: on the map Hill's Burgers stands between the bus station and the store. There is no diner.
+- End: Linh shows Wei a photo of the map, and for the first time he lets his bus wait. Ruth comes and asks who is in the photo. Wei says: "It's... my grandmother." Ruth has no glasses: "She has your eyes."
 
 ### 8. The first bus
 
 - Goal: tell the time and talk about your day.
-- Events: Linh cannot sleep, takes the first number 9 at 5:40 and rides the whole round, from the station back to the station. Wei tells her about his day minute by minute. Linh tells about hers, and it has no friends in it after six o'clock.
-- Patterns: I + verb (I get up, I start); *What time is it?* At five, on Monday, in June; from ... to ... with the timetable.
-- Words: get up, breakfast, go to work, start, finish, lunch, go home, dinner, go to bed, early, late, evening, o'clock, sing. Also the numbers up to 59.
-- Sound: thirTEEN and THIRty. Real: ticket (timetable of bus 9).
-- Surprise: Linh falls asleep in the last row. Wei does not see her in the mirror, thinks that she is off the bus, and sings, loud and very well.
-- End: Linh keeps his secret. Wei now has dinner with her on Thursdays.
+- Events: Linh cannot sleep and takes the first number 9 at 5:40. Wei does not see her, and sings, loud and very well. "It's... the radio." He tells her about his day minute by minute. At lunch Ruth hears that Linh and Wei both have dinner at six, alone, and gives Linh the key of the closed diner for Thursday evening.
+- Patterns: I + verb (I get up, I start); *What time is it?* At five, on Monday, in June. *Monday to Friday* only in the timetable.
+- Words: get up, breakfast, go to work, start, lunch, finish, go home, dinner, evening, go to bed, o'clock, early, late, sing. Also fifty and the numbers up to 59. Only to understand: radio, open, last, shirt, Monday, Thursday, Friday, Saturday, Sunday.
+- Sound: thirTEEN and THIRty. Real: the timetable of bus 9 as a table.
+- Surprise: Wei's notebook of Thursday. He buys a blue shirt, praises two black sandwiches, forgets the last bus and walks home.
+- End: "Friday. I get up at five forty." That is the minute when his bus leaves. Linh keeps the secret of the radio. From now on they have dinner on Thursdays.
 
 ### 9. Where does Ruth go?
 
 - Goal: talk about the day of another person.
-- Events: each Tuesday at three Ruth leaves, takes a big bag and says nothing. Sam has one idea (a man) and Wei has another (a bank). Linh walks behind her down First Street.
-- Patterns: -s on the verb (she walks, she sits); does (*Where does she go? What does he do?*).
-- Words: every, Tuesday, afternoon, live, walk, leave, read, sit, ask, window, picture, ocean, quiet, alone. Teach three days with the story, and let the learner find the others in the timetable of unit 8.
-- Sound: the end of asks, walks, sits, lives. Real: ticket (library slip: Ruth Miller, "The Big Blue Ocean", back by Tuesday).
-- Surprise: Ruth goes to the library. She sits at the window and looks at pictures of the ocean, the same book every week.
-- End: Linh knows where Ruth goes, but not why. She tells Sam: "She reads."
+- Events: each Tuesday at three Ruth leaves, takes a big bag and says nothing. Sam has one idea (a man in the red house) and Wei has another (the bank). A week later there are two coffees in the bag. Linh asks Ruth about June, who is a nurse, lives in a white house by the ocean and asks every year: "Ruth, when?"
+- Patterns: -s on the verb (she walks, she sits), goes, has, finishes; does (*Where does she go? Does he live alone?*), doesn't.
+- Words: leave, walk, live, sit, read, ask, every, Tuesday, afternoon, window, picture, ocean, alone. All seven days stand in one block of the last step.
+- Sound: the end of walks, sits, lives, reads. Real: ticket (library card of Ruth Miller with four dates of February in the American order, and four times the same book, "The Big Blue Ocean").
+- Surprise: Linh follows Ruth to the library and hides behind a very big book. "Linh, your book is for babies. Sit here. Your coffee is hot." The second coffee is for Linh.
+- End: Linh asks: "Why the ocean, Ruth?" Ruth says: "Shh, Linh. This is a library." Linh tells Sam only that Ruth sits at the window.
 
 ### 10. How often do you eat the soup?
 
 - Goal: ask and answer about habits.
-- Events: Sam wants a better menu, so he writes six questions and asks each guest. Wei answers in one breath, because he has four minutes. Linh counts the answers: she is an accountant.
+- Events: Sam wants a better menu, so he writes six questions and asks each guest. Wei has four minutes, until the question about the soup comes. Linh answers, and asks back: "Do you eat the soup?" "Me? Never!" "You're the cook!" "I'm... never hungry." Then she counts the answers: she is an accountant.
 - Patterns: Do you ...? Yes, I do. No, I don't. How often ...? The word order: *I often eat*, but *I'm often late*.
 - Words: always, often, sometimes, never, once, twice, week, eat, drink, buy, water, watch TV, question, answer.
-- Sound: *v* and *w*: vest and west, never, water. Real: note (the page with the questions and Linh's marks).
-- Surprise: thirty guests from the town, one answer about the soup: never. Only one person writes "every day": Ruth.
-- End: the soup stays. Sam still does not say what is wrong with it.
+- Sound: *v* and *w*: vest and west, never, water. Real: table (the answers of thirty guests), ticket (the page with the questions, for the learner).
+- Surprise: twenty-nine guests never eat the soup, and Sam is happy about that. Paper thirty says "every day". The guest always drinks coffee and never buys it.
+- End: Ruth calls: "Sam! Where's my soup?" The soup stays. Sam still does not say what is wrong.
 
 ### 11. I don't like cooking.
 
