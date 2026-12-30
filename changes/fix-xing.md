@@ -1,1 +1,0 @@
-- Fixed: The second Chinese book gives the right reading of 行 in the words for luggage and travel: xíng.
