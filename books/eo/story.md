@@ -44,7 +44,7 @@ What Kate has: the five cards of Rozo with *e5*, *d6*, *Kg4*, *g6* and *Kxd1*. W
 - A cat is *ĝi*. Speakers say *vi* to everybody.
 - Words for jobs and roles are neutral: *Kate estas dentisto*. Use *-in-* where the root is male (*frato*, *patro*, *filo*, *edzo*) or where the sex matters.
 - Use *mal-* and the other parts in each unit after unit 3. In each unit the reader guesses at least three words that are built from known parts and that no list has shown.
-- Numbers: 1 to 5 in unit 4, 6 to 10 in unit 5 (and ages, built from them), 11 to 59, the hours and the date in unit 8, prices to 1,000 in unit 15, years in unit 16.
+- Numbers: 1 to 5 in unit 4, 6 to 10 in unit 5 (and ages, built from them), 11 to 59, the hours in unit 8, the date in unit 12, prices to 1,000 in unit 15, years in unit 16.
 - The words of a unit that the learner uses are at most 14. The other words of a scene have a gloss and are only to understand.
 - The culture pages say true things, also when they are not flattering. Open a source for each fact. The topics below are proposals.
 
@@ -112,9 +112,9 @@ New words are the words of the `words` blocks. Verbs stand in the form with *-as
 ### 8. Je la kvina
 
 - Happens: it is Saturday, 10 July. Kate and Mei plan a train for Sunday at five, to a lake and a concert in Ełk. Mei waits at the wrong five: *la kvina matene*. In the evening both of them miss the train, because the clock of Petro is slow. On Monday they try it a third time (chat).
-- New: *Estas la tria*, *je la tria*. *Hodiaŭ*, *morgaŭ*. The date: *la dek-dua de julio*, with a hyphen as in PMEG.
+- New: *Estas la tria*, *je la tria*. *Hodiaŭ*, *morgaŭ*.
 - Words: horo, minuto, duono, tago, semajno, hodiaŭ, morgaŭ, je, trajno, vespero, frua, atendas, sabato, dimanĉo. The other days stand on a board, only to understand. Also only to understand: horloĝo, stacidomo, lago, koncerto, vespere, matene
-- Sound: h and ĥ (horo, ĥoro). Real: sign, a board with the times of trains, note, the week in the café, and a chat. Puzzle. Culture: 15 December, the day of Zamenhof and of the book.
+- Sound: h and ĥ (horo, ĥoro). Real: sign, a board with the times of trains, note, the week in the café, note, the plan for the one shower of Marek, and a chat. Puzzle. Culture: 15 December, the day of Zamenhof and of the book.
 - Surprise: the clock in the kitchen of Petro is wrong by one hour, and he knows it: "Tio estas la horo de mia fratino." Nobody has changed it since a winter, so her last visit was in a winter.
 
 ### 9. La tago de Petro
