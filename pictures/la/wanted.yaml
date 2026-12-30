@@ -1,0 +1,12 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees, and `search` has words to search with.
+cover: {show: a street of Ostia Antica with brick houses and pines in warm light, search: [Ostia Antica street, Ostia Antica Via di Diana, Ostia Antica Casa di Diana]}
+opener-1: {show: a street in Ostia Antica with the open fronts of shops and bars, search: [Ostia Antica Via di Diana, Ostia Antica shops street]}
+story-1: {show: a raven that looks at the camera, search: [common raven portrait, Corvus corax]}
+culture-1: {show: the bar counter of the House of the Wine Bar in Ostia, search: [Ostia Antica Thermopolium counter, Ostia Caseggiato del Termopolio]}
+word-aqua: {show: a Roman water basin or a fountain in Ostia or Pompeii with water, search: [Pompeii street fountain, Roman fountain water]}
+word-malum: {show: one red apple on a plain ground, search: [red apple, single apple]}
+word-corvus: {show: a whole raven, black, from the side, search: [common raven, Corvus corax]}
+face-felix: {show: "a drawn man of 23 with dark curls, a tunic and wet hair, a little worried", search: [drawing]}
+face-tacita: {show: "a drawn woman of 20 with brown hair tied back and a simple tunic, her mouth open to speak", search: [drawing]}
+face-hilara: {show: "a drawn woman of 45 with grey in her dark hair and a serious face", search: [drawing]}
+face-albus: {show: a drawn black raven with his head to one side, search: [drawing]}
