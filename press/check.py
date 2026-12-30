@@ -71,6 +71,10 @@ def faults(book, lesson):
         elif b.kind == "mistake":
             if sorted(x.split(": ")[0] for _, x in rows) != ["no", "why", "yes"]:
                 yield b.line, "a mistake has the lines no, yes and why"
+        elif b.kind == "say":
+            for n, x in rows[1:] if len(rows) > 1 else rows:
+                if " | " not in x:
+                    yield n, "this line is not a pair, `word | word`, so it goes into the text above; only the first line can be an instruction"
         elif b.kind == "tones":
             for n, x in rows:
                 if not re.fullmatch(r"[1-5](\.\d)?( [1-5](\.\d)?)+", fields(x, 4)[3]):

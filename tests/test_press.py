@@ -337,6 +337,16 @@ class Puzzle(unittest.TestCase):
         self.assertEqual(puzzle.square(["anh", "chị"]), puzzle.square(["anh", "chị"]))
 
 
+class Say(unittest.TestCase):
+    def test_a_line_without_a_pair(self):
+        """In Sindarin unit 17 a song stood in this block, and its lines became one paragraph."""
+        book = Book(ROOT / "books/vi/en/a1")
+        unit = book.lessons[0]
+        for lines, faults in ((["Say both.", "ba | bà"], 0), (["ba | bà"], 0), (["ba | bà", "Say both."], 1), (["Say both.", "ba|bà", "ma | mà"], 1), (["one, two", "three, four"], 1)):
+            blocks = lesson.blocks(["::: say", *lines, ":::"])
+            self.assertEqual(sum("a pair" in x for _, x in check.faults(book, lesson.Lesson(unit.path, unit.head, [*unit.blocks, *blocks]))), faults, lines)
+
+
 class Tracks(unittest.TestCase):
     def test_numbers(self):
         book = Book(ROOT / "books/vi/en/a1")
