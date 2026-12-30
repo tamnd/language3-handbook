@@ -41,7 +41,7 @@
 #let sans = ("Source Sans 3", cjk, "Klee One", "LXGW WenKai GB")
 #let display = ("Baloo 2", cjk, "Klee One", "LXGW WenKai GB")
 #let hand = ("Playpen Sans", cjk, "Klee One", "LXGW WenKai GB")
-#let kana(body) = text(font: "Klee One", body)   // Japanese in a book for people who read Chinese
+#let kana(body) = text(font: ("Klee One", "LXGW WenKai GB"), body)   // Japanese in a book for people who read Chinese
 
 #let line-grey = rgb("#d5dade")
 #let pale(c, p) = color.mix((c, p), (white, 100% - p), space: rgb)
@@ -440,11 +440,12 @@
 #let bankrow(..xs) = block(above: 3mm, below: 3mm, context { set text(size: 10pt, weight: 600); set par(leading: 1.15em); for x in xs.pos() { box(stroke: 0.7pt + pale(accent.get(), 55%), outset: (y: 1.4mm), inset: (x: 2.4mm), x); h(1.4mm, weak: false); sym.zws } })
 #let practice-head(n, heard, title, qr) = headline(qr, context { let c = accent.get(); grid(columns: (8.4mm, 1fr), align: horizon, block(width: 6.4mm, height: 6.4mm, fill: flat.get().at(0), align(center + horizon, big-type(12pt, fill: flat.get().at(1), str(n)))), { if heard { icon("speaker-high", c, size: 4.4mm); h(1.4mm) }; text(size: 11pt, weight: 700, title) }) })
 #let indent(body) = pad(left: 8.4mm, body)
-#let practice(n: 1, heard: false, title: [], qr: none, before: none, xs: (), bank: ()) = {
+#let practice(n: 1, heard: false, short: false, title: [], qr: none, before: none, xs: (), bank: ()) = {
   let head = practice-head(n, heard, title, qr)
   let lead = { if before != none { block(above: 0mm, below: 2.8mm, before) } }
   let bankr = if bank.len() > 0 { bankrow(..bank) } else { none }
-  let body = stack(spacing: 2.6mm, head, indent({ lead; bankr; if xs.len() > 0 { items(..xs) } }))
+  if short { xs = (context { let c = accent.get(); grid(columns: (5.4mm, 1fr) * 2, column-gutter: (0mm, 6mm, 0mm), row-gutter: 2.9mm, ..range(xs.len()).map(i => (text(weight: 700, fill: c, str(i + 1)), writeline)).flatten()) },) }
+  let body = stack(spacing: 2.6mm, head, indent({ lead; bankr; if short { xs.at(0) } else if xs.len() > 0 { items(..xs) } }))
   let k = calc.max(2, calc.ceil(xs.len() / 2))
   let parts = if xs.len() < 4 { none } else {
     let one = stack(spacing: 2.6mm, head, indent({ lead; bankr; numbered(1, xs.slice(0, k)) }))
@@ -494,9 +495,16 @@
   })))
 }
 
+// A small kana stands low and on the left in its square. The two broken lines show the middle, so the eye sees that it is small.
+#let small-sign(x) = box(width: 19mm, height: 19mm, stroke: 0.6pt + line-grey, {
+  let thin = (paint: line-grey, thickness: 0.5pt, dash: "dashed")
+  place(top + left, dx: 9.5mm, line(length: 19mm, angle: 90deg, stroke: thin)); place(top + left, dy: 9.5mm, line(length: 19mm, stroke: thin))
+  place(bottom + left, dx: 3mm, dy: -3mm, text(size: 32pt, top-edge: "bounds", bottom-edge: "bounds", x))
+})
+
 // Characters. The sign is large, and beside it the sound, the meaning, a help for the memory and words with it.
 #let signs(items) = items.map(x => n(gap: 3.4mm, chain: "signs", context { let c = accent.get(); grid(columns: (19mm, 1fr), column-gutter: 3.4mm,
-  box(width: 19mm, height: 19mm, stroke: 0.6pt + line-grey, align(center + horizon, text(size: 38pt, top-edge: "bounds", bottom-edge: "bounds", x.sign))),
+  if x.small { small-sign(x.sign) } else { box(width: 19mm, height: 19mm, stroke: 0.6pt + line-grey, align(center + horizon, text(size: 38pt, top-edge: "bounds", bottom-edge: "bounds", x.sign))) },
   { set par(leading: 0.42em, spacing: 0.55em); text(size: 11pt, weight: 700, x.reading); h(1.6mm); x.meaning; if x.about != [] { parbreak(); text(size: 8.8pt, fill: quiet, x.about) }; if x.more != [] { parbreak(); text(size: 9.6pt, weight: 600, x.more) } }) }))
 #let sources(head: [], body) = { label(head); v(1.6mm, weak: false); set text(size: 7.9pt, fill: quiet); set par(leading: 0.45em, spacing: 0.6em); body }
 

@@ -76,9 +76,9 @@ def faults(book, lesson):
                     yield n, "each part of the word has one H or L"
         elif b.kind in ("try", "exercise"):
             _, items, answers, _, heard = task_parts(b.lines)
-            if answers and len(answers) != len(items):
-                yield b.line, f"{len(items)} items and {len(answers)} answers"
-            if heard and len(heard) != len(items):
+            if answers and len(answers) != len(items or heard):
+                yield b.line, f"{len(items or heard)} items and {len(answers)} answers"
+            if heard and items and len(heard) != len(items):
                 yield b.line, f"{len(items)} items and {len(heard)} texts to listen to"
             if b.kind == "exercise" and not answers:
                 yield b.line, "an exercise has answers"

@@ -7,7 +7,7 @@ import re
 import uuid
 import zipfile
 
-from .lesson import blocks, changes, fields, glosses, inline, plain, real_parts, song_parts, task_parts, write_parts
+from .lesson import blocks, changes, fields, glosses, inline, pattern_rows, plain, real_parts, small, song_parts, task_parts, write_parts
 from .puzzle import square
 from .tracks import SITE
 
@@ -250,9 +250,7 @@ class Epub:
         return f'<h3><span class="n">{self.count}</span> {self.x(b.title)}</h3>{self.sound(b)}{self.tasks(b, u, b.title)}'
 
     def b_pattern(self, b, u):
-        rows = [[x.strip() for x in line.lstrip("+ ").split(" | ")] for line in b.lines if line.strip()]
-        n = len(rows[0])
-        rows = [r + [""] * (n - len(r)) for r in rows]
+        rows = pattern_rows(b.lines)
         change = changes(rows)
         out = []
         for i, r in enumerate(rows):
@@ -293,7 +291,8 @@ class Epub:
         out = []
         for line in filter(str.strip, b.lines):
             sign, reading, meaning, about, more = fields(line, 5)[:5]
-            out.append(f'<div class="line"><p class="sign" {self.lang}>{self.x(sign)}</p><p><strong>{self.x(reading)}</strong> {self.x(meaning)}</p>' + (f'<p class="m">{self.x(about)}</p>' if about else "") + (f"<p>{self.t(more)}</p>" if more else "") + "</div>")
+            word, _, means = more.partition(" = ")
+            out.append(f'<div class="line"><p class="sign{" small" if small(sign) else ""}" {self.lang}>{self.x(sign)}</p><p><strong>{self.x(reading)}</strong> {self.x(meaning)}</p>' + (f'<p class="m">{self.x(about)}</p>' if about else "") + (f"<p>{self.t(word)}{' = ' + self.x(means) if means else ''}</p>" if word else "") + "</div>")
         return (self.lab(b.title) if b.title else "") + "".join(out)
 
     def b_say(self, b, u):

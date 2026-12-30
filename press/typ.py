@@ -5,7 +5,7 @@ import re
 
 import segno
 
-from .lesson import blocks, changes, fields, glosses, inline, plain, plain_parts, real_parts, song_parts, task_parts, write_parts
+from .lesson import blocks, changes, fields, glosses, inline, pattern_rows, plain, plain_parts, real_parts, short_answers, small, song_parts, task_parts, write_parts
 from .puzzle import square
 
 
@@ -234,12 +234,10 @@ class Writer:
     def b_exercise(self, b, u):
         self.count += 1
         text, items, bank = self.tasks(b, u, b.title)
-        return f"practice(n: {self.count}, heard: {'true' if task_parts(b.lines)[4] else 'false'}, title: {self.x(b.title)}, qr: {self.qr(b)}, before: {f'[{text}]' if text else 'none'}, xs: {self.list(items)}, bank: {self.list(bank)})"
+        return f"practice(n: {self.count}, heard: {'true' if task_parts(b.lines)[4] else 'false'}, short: {'true' if short_answers(b.lines) else 'false'}, title: {self.x(b.title)}, qr: {self.qr(b)}, before: {f'[{text}]' if text else 'none'}, xs: {self.list(items)}, bank: {self.list(bank)})"
 
     def b_pattern(self, b, u):
-        rows = [[x.strip() for x in line.lstrip("+ ").split(" | ")] for line in b.lines if line.strip()]
-        n = len(rows[0])
-        rows = [r + [""] * (n - len(r)) for r in rows]
+        rows = pattern_rows(b.lines)
         change = changes(rows)
         return (f"#pattern(target: {self.list(self.target(x) for x in rows[0])}, gloss: {self.list(self.x(x) for x in rows[1])}, "
                 f"more: {self.list(self.list(self.target(x) for x in r) for r in rows[2:])}, change: {self.list('true' if x else 'false' for x in change)})")
@@ -274,12 +272,17 @@ class Writer:
                 out.append(f"(word: {self.target(word)}, meaning: {self.x(meaning)}, morae: {self.list(s(x) for x in morae.split())}, high: {self.list('true' if x == 'H' else 'false' for x in heights)})")
         return f"#pitch(qr: {self.qr(b)}, items: {self.list(out)})"
 
+    def with_words(self, text):
+        """The words with a sign, `word = meaning`. The meaning is in the language of the learner, so it has the font of that language."""
+        word, _, meaning = text.partition(" = ")
+        return "[" + (self.target(word) if word else "") + (f" = {self.x(meaning)}" if meaning else "") + "]"
+
     def b_signs(self, b, u):
         out = []
         for line in b.lines:
             if line.strip():
                 sign, reading, meaning, about, more = fields(line, 5)[:5]
-                out.append(f"(sign: {self.target(sign)}, reading: {self.x(reading)}, meaning: {self.x(meaning)}, about: {self.x(about) if about else '[]'}, more: {self.target(more) if more else '[]'})")
+                out.append(f"(sign: {self.target(sign)}, reading: {self.x(reading)}, meaning: {self.x(meaning)}, about: {self.x(about) if about else '[]'}, small: {'true' if small(sign) else 'false'}, more: {self.with_words(more)})")
         return (f"n([#h3({self.x(b.title)})], gap: 7mm, glue: true) + " if b.title else "") + f"signs({self.list(out)}).flatten()"
 
     def b_sources(self, b, u):

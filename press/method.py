@@ -237,6 +237,7 @@ def check(book, unit, before):
     last = next((b for b in reversed(blocks) if b.kind == "exercise"), None)
     if last and n > 1:
         _, items, answers, _, heard = task_parts(last.lines)
+        items = items or [""] * len(heard)
         rows = [" ".join(x) for x in zip(items, answers if len(answers) == len(items) else [""] * len(items), heard or [""] * len(items))]
         kept = sum(not any(f.search(" ".join(stars(x))) for _, f in find) for x in rows)
         if not kept or kept == len(rows):
@@ -244,9 +245,9 @@ def check(book, unit, before):
 
     # 8. each item has its answer
     for b in tasks:
-        _, items, answers, _, _ = task_parts(b.lines)
-        if (b.kind == "exercise" or answers) and len(answers) != max(1, len(items)):
-            say(faults, b.line, f"{len(items)} items and {len(answers)} answers")
+        _, items, answers, _, heard = task_parts(b.lines)
+        if (b.kind == "exercise" or answers) and len(answers) != max(1, len(items or heard)):
+            say(faults, b.line, f"{len(items or heard)} items and {len(answers)} answers")
         elif not answers:
             say(look, b.line, "these questions have no answer in the key")
 

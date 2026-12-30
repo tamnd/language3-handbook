@@ -63,7 +63,7 @@ dt { font-weight: 700; font-size: 1.12em; margin-top: 0; padding-top: .6em; bord
 dt .r, h3 .r { font-weight: 400; font-size: .76em; font-family: Sans3, sans-serif; }
 dd { margin: 0 0 .6em; line-height: 1.35; }
 .pic { float: right; width: 2em; height: 2em; background: #fff; margin: 0 0 0 .8em; }
-.sign { font-size: 2.6em; line-height: 1.2; }
+.sign { font-size: 2.6em; line-height: 1.2; } .sign.small { font-size: 1.8em; }
 table { border-collapse: collapse; margin: 1em 0 1.3em; }
 td, th { padding: .4em .9em .4em 0; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(128, 128, 128, .3); }
 th { font-size: .85em; opacity: .72; }

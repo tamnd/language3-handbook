@@ -3,6 +3,7 @@
 import dataclasses
 import pathlib
 import re
+import unicodedata
 
 import yaml
 
@@ -102,6 +103,13 @@ def fields(line, n):
     return parts + [""] * (n - len(parts))
 
 
+def pattern_rows(lines):
+    """The rows of a pattern, each with the same number of parts. A part can be empty, also the first and the last one."""
+    rows = [[x.strip() for x in re.split(r"(?:^|\s)\|(?=\s|$)", line.strip().removeprefix("+").strip())] for line in lines if line.strip()]
+    n = max(map(len, rows), default=0)
+    return [r + [""] * (n - len(r)) for r in rows]
+
+
 def changes(rows):
     """For each part of a pattern, if one of the lines below it has another word there. With no line below, or with no change, each part counts."""
     def same(x):
@@ -145,6 +153,19 @@ def write_parts(lines):
         else:
             text.append(line)
     return text, start, answer, n
+
+
+def small(sign):
+    """If the sign is one of the small kana, for example ゃ and っ."""
+    return bool(re.fullmatch("[ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ]", plain(sign)))
+
+
+def short_answers(lines):
+    """If each item of an exercise for the ear is an empty line and has a short answer. Then a short line is enough."""
+    _, items, answers, _, heard = task_parts(lines)
+    def wide(x):
+        return sum(2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in plain(re.sub(r"^\d+[.] ", "", x)))
+    return bool(heard and answers and items) and all(re.fullmatch(r"\**_{3,}\**", x) for x in items) and all(wide(x) <= 14 for x in answers)
 
 
 def real_parts(b):

@@ -56,7 +56,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `words Title` | `word (reading) \| meaning \| example \| picture` | new words. The example has the target language between stars. The picture is the name of a record |
 | `big` | normal text | one idea in very large letters. The last line is small |
 | `note Title` | normal text | a warning or a piece of advice |
-| `pattern` | `part \| part \| part`, then the meanings of the parts, then lines `+ part \| part \| part` | the plan of a sentence with parts that you can change |
+| `pattern` | `part \| part \| part`, then the meanings of the parts, then lines `+ part \| part \| part` | the plan of a sentence with parts that you can change. A part can be empty, for example `+ \| part \| part` or `+ part \| \| part` |
 | `ladder` | `word \| meaning \| note` | words in an order, for example from polite to close |
 | `examples` | `sentence \| meaning` | sentences for a rule |
 | `mistake` | `no: ...`, `yes: ...`, `why: ...` | a mistake that this learner makes |
@@ -79,7 +79,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `next` | normal text | one or two sentences about the next unit |
 | `sources` | normal text | the sources of facts and forms |
 
-An exercise has an instruction, items `1. ...`, and answers `= 1. ...`. The program puts the answers in the key at the end of the book. `bank: a / b / c` gives words to choose from. `listen: a / b / c` gives the text that the voice says, one for each item. Each item has one answer that is right, or the key says that others are right too. Say why, if the reason is not clear.
+An exercise has an instruction, items `1. ...`, and answers `= 1. ...`. The program puts the answers in the key at the end of the book. `bank: a / b / c` gives words to choose from. `listen: a / b / c` gives the text that the voice says, one for each item. If the learner answers aloud, or draws or does something, leave the items out: then the page has no lines to write on, and the key has one answer for each text. If all answers are short, the lines are short too. Each item has one answer that is right, or the key says that others are right too. Say why, if the reason is not clear.
 
 ## The shape of a unit
 

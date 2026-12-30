@@ -1,2 +1,6 @@
+- Fixed: A part of a pattern can be empty, also the first and the last one. Before, the row moved or showed a bar.
+- Fixed: The small kana stand small in their square, low and on the left, as on paper for writing.
 - Fixed: The list of all words shows each meaning of a word with its unit. Before, it showed only the first one.
 - Added: The list of all words has the order of a dictionary for Spanish and Korean too.
+- Changed: An exercise for the ear with short answers has short lines. An exercise without items has no lines, for example if the learner draws or answers aloud.
+- Fixed: The meaning of a word in a table of signs has the font of the language of the learner. Before, some Chinese signs in the Japanese book for Chinese speakers were too heavy.

@@ -7,6 +7,7 @@ import unittest
 
 from press import check, lesson, order, puzzle, tracks
 from press.book import Book
+from press.epub import Epub
 from press.typ import Writer
 
 ROOT = pathlib.Path(__file__).parent.parent
@@ -73,6 +74,28 @@ class Sign(unittest.TestCase):
             return lesson.real_parts(lesson.blocks([head, "QUÁN CHÚ BẢY", "HÔM NAY", ":::"])[0])[1]
         self.assertEqual(title("::: real sign | Quán Chú Bảy"), "")
         self.assertEqual(title("::: real sign | Over the door"), "Over the door")
+
+    def test_a_meaning_is_not_in_the_language_of_the_book(self):
+        book = Book(ROOT / "books/ja/en/a1")
+        book.learner = "zh"
+        self.assertRegex(Writer(book).with_words("ミルク = 牛奶"), r"kana\[.*ミルク.*\]\] = \[.*牛奶")
+        page = "".join(Epub(book).b_signs(lesson.blocks(["::: signs", "ミ | mi | 米 |  | ミルク = 牛奶", ":::"])[0], book.lessons[0]))
+        self.assertIn("</strong> 米</p>", page)
+        self.assertIn("ミルク</span> = 牛奶</p>", page)
+
+
+class Pattern(unittest.TestCase):
+    def test_a_part_can_be_empty(self):
+        rows = lesson.pattern_rows(["Tôi | uống | trà", "I | drink | tea", "+ | uống | trà", "+  |  | trà", "+ Tôi |  | trà", "+ Tôi | uống |", "+ {茶|ちゃ} | を"])
+        self.assertEqual(rows[2:], [["", "uống", "trà"], ["", "", "trà"], ["Tôi", "", "trà"], ["Tôi", "uống", ""], ["{茶|ちゃ}", "を", ""]])
+
+
+class Exercise(unittest.TestCase):
+    def test_short_answers(self):
+        heard = ["listen: a / b", "1. ___", "2. ___"]
+        self.assertTrue(lesson.short_answers([*heard, "= 1. *tea*", "= 2. 三十五"]))
+        self.assertFalse(lesson.short_answers([*heard, "= 1. *tea*", "= 2. She says that it is late."]))
+        self.assertFalse(lesson.short_answers(["1. ___", "= 1. tea"]))
 
 
 class Meanings(unittest.TestCase):
