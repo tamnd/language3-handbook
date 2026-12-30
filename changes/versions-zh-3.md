@@ -1,0 +1,1 @@
+- Added: units 1 to 3 of the Latin book for Chinese speakers, `la-from-zh-a1`: the same story as the English version, with new tips, sound pairs, exercises and culture for this reader.
