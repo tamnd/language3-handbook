@@ -15,7 +15,7 @@ NOT_PLAIN = re.compile(r"^(\s*([-*+>|#<]|\d+[.)])|\s{4,}|\s*$|\s*\[[^]]+\]:|---)
 
 def faults(path):
     """The faults of one file as (line, message)."""
-    fence, before = False, False
+    fence, before, block = False, False, False
     for i, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if DASH.search(line):
             yield i, "an em dash or an en dash; use a colon, a comma or two sentences"
@@ -24,7 +24,10 @@ def faults(path):
         if line.lstrip().startswith("```"):
             fence, before = not fence, False
             continue
-        plain = not fence and not NOT_PLAIN.match(line)
+        if line.startswith(":::"):      # each line of a block in a lesson is one item
+            block, before = line.strip() != ":::", False
+            continue
+        plain = not fence and not block and not NOT_PLAIN.match(line)
         if plain and before:
             yield i, "a line break in a paragraph; write one paragraph on one line"
         before = plain

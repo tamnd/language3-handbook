@@ -1,0 +1,103 @@
+"""Check the lessons of the course books: the form of each block, the answers, and that all versions of a unit have the same sound.
+
+usage: python3 -m press.check [FOLDER ...]
+"""
+
+import collections
+import pathlib
+import re
+import sys
+
+from .book import Book
+from .lesson import LessonError, fields, task_parts
+
+EVERY = ("first", "talk", "words", "exercise", "story", "culture", "task", "can", "next")
+
+
+def faults(book, lesson):
+    """The faults of one lesson as (line, message)."""
+    for name in ("unit", "title", "subtitle", "picture", "goals"):
+        if not lesson.head.get(name):
+            yield 1, f"the head has no {name}"
+    if lesson.path.stem != f"{lesson.head['unit']:02}":
+        yield 1, "the name of the file is not the number of the unit"
+    kinds = collections.Counter(b.kind for b in lesson.blocks)
+    for kind in EVERY:
+        if not kinds[kind]:
+            yield 1, f"the unit has no block {kind}"
+    for b in lesson.blocks:
+        rows = [(b.line + i, x) for i, x in enumerate(b.lines, 1) if isinstance(x, str) and x.strip()]
+        if b.kind == "talk":
+            for n, x in rows:
+                who, _, rest = x.partition(": ")
+                parts = fields(rest, 3)
+                if who not in book.people:
+                    yield n, f"{who} is not in the people of book.yaml"
+                if not parts[1]:
+                    yield n, "this line has no meaning"
+                if len(parts) > 3:
+                    yield n, "this line has more than three parts"
+        elif b.kind == "words":
+            for n, x in rows:
+                if len(fields(x, 1)) > 4 or not fields(x, 2)[1]:
+                    yield n, "a word has a meaning, and at most an example and a picture after it"
+        elif b.kind == "pattern":
+            sizes = {len(x.split(" | ")) for _, x in rows[:2]}
+            if len(rows) < 2 or len(sizes) != 1 or any(len(x.split(" | ")) > max(sizes) for _, x in rows):
+                yield b.line, "each part of a pattern has one meaning, and no line has more parts than the first"
+        elif b.kind == "mistake":
+            if sorted(x.split(": ")[0] for _, x in rows) != ["no", "why", "yes"]:
+                yield b.line, "a mistake has the lines no, yes and why"
+        elif b.kind == "tones":
+            for n, x in rows:
+                if not re.fullmatch(r"[1-5](\.\d)?( [1-5](\.\d)?)+", fields(x, 4)[3]):
+                    yield n, "the heights of a tone are two or more numbers from 1 to 5"
+        elif b.kind == "pitch":
+            for n, x in rows:
+                morae, heights = fields(x, 4)[2:4]
+                if len(morae.split()) != len(heights) or set(heights) - set("HL"):
+                    yield n, "each part of the word has one H or L"
+        elif b.kind in ("try", "exercise"):
+            _, items, answers, _, heard = task_parts(b.lines)
+            if answers and len(answers) != len(items):
+                yield b.line, f"{len(items)} items and {len(answers)} answers"
+            if heard and len(heard) != len(items):
+                yield b.line, f"{len(items)} items and {len(heard)} texts to listen to"
+            if b.kind == "exercise" and not answers:
+                yield b.line, "an exercise has answers"
+        elif b.kind == "exercise" and not b.title:
+            yield b.line, "an exercise has a title"
+
+
+def main(folders):
+    count, sound, missing = 0, {}, set()
+    for folder in folders or sorted(x.parent for x in pathlib.Path("books").glob("*/*/book.yaml")):
+        try:
+            book = Book(folder)
+        except (LessonError, KeyError, ValueError) as e:
+            print(e if isinstance(e, LessonError) else f"{folder}: {type(e).__name__} {e}")
+            count += 1
+            continue
+        for lesson in book.lessons:
+            for line, message in faults(book, lesson):
+                print(f"{lesson.path}:{line}: {message}")
+                count += 1
+            unit = lesson.head["unit"]
+            said = [(t["id"], x["speaker"], x["text"]) for t in book.tracks.values() if t["id"].startswith(f"{unit:02}-") for x in t["lines"]]
+            other, first = sound.setdefault((book.target, unit), (lesson.path, said))
+            if first != said:
+                a, b = next(((a, b) for a, b in zip(first, said) if a != b), (f"{len(first)} lines", f"{len(said)} lines"))
+                print(f"{lesson.path}: the voice says {b}, and in {other} it says {a}")
+                count += 1
+            names = [lesson.head.get("picture")] + [b.args[-1] for b in lesson.blocks if b.kind in ("story", "culture") and b.args]
+            names += [book.word(x)[4] for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip()]
+            names += [b.title for b in lesson.blocks if b.kind == "picture"] + [fields(x, 1)[0] for b in lesson.blocks if b.kind == "pictures" for x in b.lines if x.strip()]
+            missing |= {f"{book.target}/{n}" for n in names if n and not book.record(n)}
+    if missing:
+        print("check: no picture yet for", ", ".join(sorted(missing)))
+    print(f"check: {count} faults")
+    return 1 if count else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main([pathlib.Path(x) for x in sys.argv[1:]]))
