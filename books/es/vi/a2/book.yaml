@@ -30,3 +30,4 @@ people:
   recepcion: {name: El recepcionista, age: 33, voice: m1, about: "Người ở quầy khách sạn. Anh có một phòng, bốn giường, và không còn chìa khóa nào."}
   dueno: {name: El dueño, age: 66, voice: m1, about: "Chủ căn nhà xanh ở Veracruz. Ông mang xoài đến mỗi sáng. Con vẹt thì nghĩ ông là khách."}
   perico: {name: Capitán, age: 40, voice: f2, about: "Con vẹt trong sân. Nó có mười một giọng, và giọng nào cũng có lý."}
+  lautaro: {name: Lautaro, age: 40, voice: m2, about: "Thợ làm bánh ở Buenos Aires, bạn cũ của Ene. Anh nhớ mọi thứ, trừ cái bánh trong lò."}
