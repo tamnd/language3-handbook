@@ -1,0 +1,23 @@
+id: eo/word-trancas
+file: word-trancas.svg
+title: 'Phosphor: knife'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a knife.'
+  vi: 'Biểu tượng: một con dao.'
+  zh: 图标：一把刀。
+people: 'no'
+language: eo
+role: icon
+sha256: b1918cc8c3032ef625996cc2d5763b6090b3015b7ef4cdf6b42be0b68dfcb062
+retrieved: '2026-12-30'
