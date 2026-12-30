@@ -25,3 +25,4 @@ people:
   firmus: {name: Firmus, age: 38, voice: m1, about: "He mends carts below Mount Vesuvius. His name means solid. Everything that he mends breaks again, and he is never sad about it."}
   clarus: {name: Clārus, age: 44, voice: m2, about: "The crier of Neāpolis. His name means loud and clear, and he has lost his voice. He whispers, and the whole town comes, because he whispers about money."}
   rufus: {name: Rūfus, age: 47, voice: m1, about: "A potter in Puteolī, and the father of Prūdēns. His name means red-haired, and he is bald. He likes the dead: they are quiet neighbours."}
+  iuvenalis: {name: Iuvenālis, age: 80, voice: m2, about: "The oldest potter in Puteolī. His name means young. He brings flowers to a stone, and he has hidden a letter for ten years."}
