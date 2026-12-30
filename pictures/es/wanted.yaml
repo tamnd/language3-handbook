@@ -18,3 +18,4 @@ face-bueno: {show: "a drawn man of 40, Mexican, round face, short beard, a telep
 face-lucia: {show: "a drawn woman of 38, Mexican, shoulder-length dark hair, a light jacket, a telephone at her ear, a calm smile", search: [drawing]}
 face-chayo: {show: "a drawn woman of 74, Mexican, short white curls, a flowered dress, a fan in her hand, a friendly smile", search: [drawing]}
 face-empleada: {show: "a drawn woman of 29, Mexican, dark hair in a tight knot, a uniform jacket with a scarf, one eyebrow raised", search: [drawing]}
+face-conductor: {show: "a drawn man of 45, Mexican, broad face, short moustache, a driver's cap, a tie, sleeves rolled up", search: [drawing]}

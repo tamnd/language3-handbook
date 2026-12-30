@@ -26,3 +26,4 @@ people:
   lucia: {name: Lucía Campos, age: 38, voice: f3, about: "Chị cũng từng viết cho Giọng nói. Số điện thoại của chị, chị đọc rất rõ."}
   chayo: {name: Chayo, age: 74, voice: f3, about: "Bà từng là cô giáo ở Veracruz. Bà nhớ hết học trò cũ. Bà chỉ quên chữ s."}
   empleada: {name: La empleada, age: 29, voice: f1, about: "Cô bán vé ở bến xe. Cô chưa bao giờ thấy một cái va li biết nướng bánh mì."}
+  conductor: {name: El conductor, age: 45, voice: m2, about: "Bác tài. Ông nghe động cơ suốt hai mươi năm. Máy nướng bánh mì thì ông mới nghe lần đầu."}
