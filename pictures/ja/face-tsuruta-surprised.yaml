@@ -1,0 +1,32 @@
+id: ja/face-tsuruta-surprised
+file: face-tsuruta-surprised.svg
+title: 'Notionists: Mrs Tsuruta'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mrs Tsuruta: a woman of about 55 with black hair in a high knot, an apron and a big laugh. The face is surprised.'
+  vi: 'Hình vẽ nét cô Tsuruta: người phụ nữ khoảng 55 tuổi, tóc đen búi cao, đeo tạp dề, cười to. Vẻ mặt ngạc nhiên.'
+  zh: 鹤田（线条画）：五十五岁左右的女人，黑发高高盘起，围着围裙，大笑着。表情惊讶。
+people: 'no'
+language: ja
+role: face
+mood: surprised
+options:
+  hair: '48'
+  body: '14'
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: b57390076c20cf12458d4f811de15e51cef393ba61b239a1015fe468246daa5a
+retrieved: '2026-12-31'

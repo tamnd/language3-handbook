@@ -1,0 +1,2 @@
+- Added: Drawings of the people who had none in the Korean, Spanish, Vietnamese, Chinese, Japanese, Latin, English, Esperanto and Sindarin books.
+- Changed: The drawing of Owen now shows a child, and the moustache of Petro is white.

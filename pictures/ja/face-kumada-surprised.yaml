@@ -1,0 +1,33 @@
+id: ja/face-kumada-surprised
+file: face-kumada-surprised.svg
+title: 'Notionists: Mr Kumada'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; drawn in another size; own drawing of the clothes
+width: 860
+height: 860
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr Kumada: a very large man of about 40 with short black hair and a full beard. The face is surprised.'
+  vi: 'Hình vẽ nét anh Kumada: người đàn ông rất to lớn, khoảng 40 tuổi, tóc đen ngắn, râu quai nón. Vẻ mặt ngạc nhiên.'
+  zh: 熊田（线条画）：四十岁左右、个子非常大的男人，黑色短发，留着大胡子。表情惊讶。
+people: 'no'
+language: ja
+role: face
+mood: surprised
+options:
+  hair: '49'
+  body: wide
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: 88044ce6e96d747a7851036b276a889b13aa5e8cc122358ca03e8ecec9321046
+retrieved: '2026-12-31'
