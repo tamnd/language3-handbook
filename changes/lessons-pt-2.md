@@ -1,0 +1,2 @@
+- Added: units 4 to 10 of the first Portuguese book for English speakers.
+- Changed: units 1 to 3 of the same book after a second reading, with *Tudo bem?*, a line on *tá* and corrected facts.
