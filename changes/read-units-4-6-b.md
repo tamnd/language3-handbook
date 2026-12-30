@@ -4,3 +4,4 @@
 - Fixed: Latin 6 for English speakers has the right case in the joke about figs, and its English prices are coins and not "asses" beside a mule.
 - Changed: Esperanto 4 and 5 for English speakers name the letter of Zamenhof and the article of Corsetti as sources, and not only Wikipedia.
 - Changed: Some answers and tasks in Latin 4 and 6 and in Esperanto 4 and 6 are clearer.
+- Fixed: Esperanto 5 for Chinese speakers has the same corrections of the *-n* and of the rule for *kiom da*.
