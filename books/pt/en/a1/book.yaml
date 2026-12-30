@@ -20,3 +20,5 @@ people:
   zeca: {name: Zeca, age: 45, voice: m2, about: "He plays the guitar in Santarém. He does not sing, and his neighbours thank him for it."}
   jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "She studies to be a nurse in Santarém. She has two hundred songs on her phone, and in nearly all of them somebody cries."}
   vendedora: {name: A vendedora, age: 40, voice: f2, about: "Marlene sells lunch in Juruti, on a pole. She has seen many hungry men, but only one who wanted twelve."}
+  lucia: {name: Dona Lúcia, age: 58, voice: f3, about: "She sells cheese in Almeirim, from a small boat, at five in the morning. She sells the news of the river with it, and the news is free."}
+  hanh: {name: Hạnh, age: 30, voice: f2, about: "She is the sister of Hải and lives in Belém with her husband and a baby of one month. She has waited a long time for one song."}

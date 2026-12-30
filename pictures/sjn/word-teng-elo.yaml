@@ -1,0 +1,23 @@
+id: sjn/word-teng-elo
+file: word-teng-elo.svg
+title: 'Tengwar: elo'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 145
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word elo in tengwar.'
+  vi: 'Từ elo viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 elo。
+people: 'no'
+language: sjn
+role: icon
+sha256: c00912f4910c41462d7a8660e0267fca0c139f2ecad3e898643b66b8f5484d97
+retrieved: '2026-12-31'
