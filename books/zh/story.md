@@ -8,7 +8,7 @@ A small shop for rice noodles in Nanning, in the south of China. The sign says �
 
 ## The people
 
-**小兰 (李小兰, 34)** runs the shop. She wants to keep it as her father left it. Fault: when something is wrong, she says 没事 or speaks about something else. Secret: she knows whose chair it is, and she knows the new neighbour from the moment he says his name. She tells nobody until unit 16.
+**小兰 (李小兰, 34)** runs the shop. She wants to keep it as her father left it. Fault: when something is wrong, she says 没事 or speaks about something else. Secret: she knows whose chair it is, and she knows the new neighbour from the moment he says his name. She tells the others in unit 16, and her father in unit 19.
 
 **小梅 (李小梅, 27)** is the younger sister and the cook. She is direct and quick, and she puts too much chili into the pot. She wants a shop of her own in a big city. Secret: she has asked for work in Guangzhou, and she studies at night for it.
 
@@ -167,12 +167,12 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Surprise: the longest review says 我找了二十年 ("I searched for twenty years"). It is by 老友王 and has four stars. "Why not five?" "Because of the tomatoes," says Xiaolan. She knows who he is, and Tom looks at the red chair.
 
 ### 16. 你昨天做了什么？ Say what you did
-- Story: the big pot is black and the soup is burnt. Who forgot the fire? Each one tells what he or she did yesterday, and each story has a hole. At the end Xiaolan tells the story of the two friends and the tomatoes.
-- Pattern: verb + 了. 没 + verb, without 了.
-- Words: 了 (le), 没 (méi), 已经 (yǐjīng), 刚才 (gāngcái), 告诉 (gàosu), 忘 (wàng), 写 (xiě), 信 (xìn), 问题 (wèntí), 年 (nián), 以前 (yǐqián), 吵架 (chǎojià), 关 (guān), 火 (huǒ), 汤 (tāng)
-- Sound: an and ang after a glide: 前 and 墙, 年 and 娘. Real: a letter with an offer of work from Guangzhou (note). Puzzle.
+- Story: the big pot is black and the soup is gone. Who did not turn off the fire? Xiaomei looked at her phone and forgot it. Wang buys a new pot, and Tom asks whose sign stands below the red chair. "It is mine." "Why didn't you say so?" "You didn't ask." Then Xiaolan tells the story of the two friends and the tomatoes.
+- Pattern: verb + 了 + thing. 没 + verb, without 了. A state in the past has no 了 (昨天我很忙).
+- Words: 昨天 (zuótiān), 刚才 (gāngcái), 年 (nián), 去年 (qùnián), 了 (le), 没 (méi), 忘 (wàng), 锅 (guō), 汤 (tāng), 火 (huǒ), 关 (guān), 写 (xiě), 信 (xìn), 问题 (wèntí). To understand: 二十年前, 吵架, 面粉, 封, 没问题, 问. 已经, 告诉 and 以前 wait for A2.
+- Sound: ian and iang: 年 and 娘, 前 and 墙. Real: a letter from Guangzhou (note), a chat with 林美 about the evening that Tom forgot. Puzzle.
 - Signs: 了 年 前 写 信 忘 火 问
-- Surprise: the letter lies in the flour. It is addressed to 李小梅.
+- Surprise: the letter lies in the flour. It is addressed to 李小梅: a new shop in August, and she is the boss.
 
 ### 17. 你在做什么？ Say what you are doing now
 - Story: Xiaolan visits her father, and the rain does not stop. She calls. Water comes in below the door, and Tom says on the phone 没事，我们在喝茶. He has learned it from her.
