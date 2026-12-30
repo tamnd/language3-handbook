@@ -228,11 +228,11 @@ def sound(book, track):
         return None     # the sound is of an older text
     slow = path.with_suffix(".slow.m4a")
     slow_times = path.with_suffix(".slow.json")
-    out = {"file": f"{book.target}/{path.name}", "times": [[x["start"], x["end"]] for x in data["cues"]], "credit": sorted({x["credit"] for x in data.get("speakers", {}).values()})}
+    out = {"file": f"{book.name}/{path.name}", "times": [[x["start"], x["end"]] for x in data["cues"]], "credit": sorted({x["credit"] for x in data.get("speakers", {}).values()})}
     if slow.exists() and slow_times.exists():
         cues = json.loads(slow_times.read_text(encoding="utf-8"))["cues"]
         if len(cues) == len(track["lines"]):
-            out |= {"slow": f"{book.target}/{slow.name}", "slow_times": [[x["start"], x["end"]] for x in cues]}
+            out |= {"slow": f"{book.name}/{slow.name}", "slow_times": [[x["start"], x["end"]] for x in cues]}
     return out
 
 

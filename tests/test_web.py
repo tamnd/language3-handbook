@@ -96,7 +96,7 @@ class Units(unittest.TestCase):
             (book.audio / "01-01.m4a").write_bytes(b"")
             times = book.audio / "01-01.json"
             times.write_text(json.dumps({"cues": [{"text": "a", "start": 1, "end": 2}], "speakers": {"x": {"credit": "A voice"}}}))
-            self.assertEqual(web.sound(book, track), {"file": f"{book.target}/01-01.m4a", "times": [[1, 2]], "credit": ["A voice"]})
+            self.assertEqual(web.sound(book, track), {"file": f"{book.name}/01-01.m4a", "times": [[1, 2]], "credit": ["A voice"]})
             self.assertIsNotNone(web.sound(book, {"id": "01-01", "lines": [{"text": "“a”"}]}))
             times.write_text(json.dumps({"cues": [{"text": "b", "start": 1, "end": 2}]}))
             self.assertIsNone(web.sound(book, track))
