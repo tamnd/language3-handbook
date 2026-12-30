@@ -59,6 +59,47 @@ Check each form in [Eldamo](https://eldamo.org) before you use it. The last word
 
 1: t to d by ear, *têw, i dêw*. 2: p to b by ear, *peth, i beth*. 3: b to v, c to g, s to h after *anno*, as four fixed orders. 4: the rule after *i*, with m to v. 5: d to dh by ear, and a name does not change. 6: review. 7: *têw, i thiw*. 8: describing words change. 9: the thing that you see, write or make changes. 10: after place words. 11: g goes away and c to g after *na*. 12: review. 13: s to h in *hen* "this". 14: after *ú-* and *avo*. 15: orders with things. 16: after the thing comes *vín*. 17: numbers after the thing do not change. 18 to 20: read with all of them.
 
+## The script: 3 to 5 signs in each unit
+
+Each unit ends its write step with one small part of Tolkien's script, the tengwar, stroke by stroke. The Latin letters stay the main text of the book. After unit 13 the reader has all letters that the words of the book need. The units after that teach numbers, marks and a good hand.
+
+**The mode.** Tolkien used the letters in more than one way, and each way is called a mode. This book uses the General Use: the series of *quesse* is for c and g, and a vowel is a mark over the letter that comes after it. The reasons and the places:
+
+- Tolkien wrote to Anthony Howlett about "the general use (applicable to both S[indarin] and Q[uenya]) of the period of the tale". In the lists of learners this is sample DTS58. Quoted in [Tehtar-Mode Origin](http://www.science-and-fiction.org/elvish/mode_origin.html).
+- One version of the King's Letter in _Sauron Defeated_, from page 128, has Sindarin text in this mode: sample DTS49, in the list of [Amanye Tenceli, Tengwar Modes](https://at.boktypografen.se/teng_modes.htm) under "General Use".
+- The sound of each letter: the mode files of [Tecendil](https://www.tecendil.com/tengwar-handbook/) and Glaemscribe. They agree on all that this book uses. Not each letter is in the King's Letter. [Wikibooks](https://en.wikibooks.org/wiki/History_of_Elven_Writing_Systems/Third_Age) says that some values are filled in from the pattern of the table. The book says this in unit 10.
+- The names of the letters and what they mean: [Amanye Tenceli, Tengwar Names](https://at.boktypografen.se/teng_names.htm). The order of the strokes: the numbered arrows on [Amanye Tenceli, Tengwar Calligraphy](https://at.boktypografen.se/teng_calligraphy.htm), the formal book-hand.
+- We have not seen the page of _Sauron Defeated_ itself. The gates of Moria use another mode, with full letters for the vowels, so do not take letters from there.
+
+**Rules for the writer.** Vowel marks: *a* three dots, *e* a stroke, *i* one dot, *o* a hook that opens to the right, *u* a hook that opens to the left, *y* two dots. The mark stands over the next letter. With no letter after it, it stands on *telco*, the short stem. A long vowel stands on *ára*, the long stem. The last *r* of a word is *óre*, each other *r* is *rómen*. The *s* that carries a mark is *silme nuquerna*, which is *silme* turned round. The *f* at the end of a word sounds like v and is *ampa*. *Dh*, *th*, *ch* and *ph* are one letter each. There are no capital letters.
+
+| Unit | New signs | Words of the unit that the reader can write |
+| --- | --- | --- |
+| 1 | malta (m), lambe (l, with a line inside for ll), númen (n), the marks for e and o | *mellon* |
+| 2 | telco, ára, the marks for a and i, rómen (r) | *im, le, lom, ma, man, a, nín, lín*, and *Im Nora* |
+| 3 | parma (p), ando (d), silme (s), the line above for nn | *pedo, minno*, so the whole card; *anno, annon, annin, allen, nen, linno, penin, sí* |
+| 4 | tinco (t), thúle (th), umbar (b), óre (last r), silme nuquerna | *tiro, peth, dolen, losta, ennas, bast*, and the whole first note: *Dolen i beth. Man im?* |
+| 5 | hyarmen (h), esse nuquerna (ss), yanta (i before a vowel), anna with the a mark (ai) | *bâr, adar, emel, hanar, nethel, ionn, iell, mam, dâd, bess*, and *bâr Mair* |
+| 6 | quesse (c), ungwe (g), formen (f), the mark for u | *nîn, salph, basgorn, loss, sûl, dû, daro, mado, sogo*; from before: *fen, calar, tegil, egor* |
+| 7 | hwesta (ch), anto (dh), vala (w), the mark for y | *mellyn, pith, tîw, edain, edhil, hîn, crebain, gelaidh, emyn, yrch, gil* |
+| 8 | ampa (v), anna with the u mark (ui), the line above for an n or m before another letter | *luin, calen, caran, morn, glân, mallen, mith, baran, beleg, pîn, and, thent, bain, cîw, vorn*; from before: *suilad, randir* |
+| 9 | anna with the e mark (ei), two dots for the stop, the sign for a question | all; *Man ceril?* |
+| 10 | yanta with the a mark (ae), ñwalme (ng at the end), one dot for the comma | all; from before: *ring, sael, saeb, laew, novaer* |
+| 11 | arda (rh), alda (lh), ungwe with the line above (ng inside a word) | all; on the map also the names *Rhûn* and *Lhûn* |
+| 12 | review: three pairs that the hand mixes up: tinco and parma, númen and malta, thúle and formen | all, and the note on the gate |
+| 13 | vala with the a mark (au, aw), the small wave for w (gw, dw), malta with the line above (mm) | all; from before: *naur, iaur, gwain, gwinig* |
+| 14 | the sign for a call (!), ára with the u mark (ú- at the start), rómen with the line below (rr) | *Avo bedo!, ú-beth*, and the false word of Owen; rr only for names, as *Rohirrim* |
+| 15 | the numbers 0 to 4 | the recipe |
+| 16 | a large first letter with a double stem, for a name: malta, númen, óre | the four labels |
+| 17 | the numbers 5 to 9 | the calendar. The small end of the number comes first: 21 is written 1, 2 |
+| 18 | four dots at the end of a part, the wave at the end of a text, tinco with the line above (nt) | the first page of the old copy |
+| 19 | the flowing hand: lambe that touches the next letter, the hooks that touch the letter below, a whole word in one pull | the first line of the letter |
+| 20 | review: the five signs of *mellon* | the whole card for the door of the reader |
+
+For the units 14 to 19 the writer must open a source for the shapes before writing: Amanye Tenceli has the double stems, the dots, the wave and the flowing hand. For the numbers we have only seen the tables of Tecendil and Wikipedia. The numbers can also be written in twelves. The book uses tens and says so.
+
+The blocks for units 1 to 3 are in `books/sjn/strokes-plan.md` until the press knows the block.
+
 ## The 20 units
 
 A star here means: put a star before the meaning.
@@ -125,4 +166,4 @@ A star here means: put a star before the meaning.
 
 ## The culture pages
 
-1 whose language it is. 2 how a word gets into this book. 3 Welsh changes its first letters too. 4 letters over a door: the gates of Moria. 5 names in Tolkien: how *X Y* means "X of Y". 6 bread of the road: *lembas*. 7 why the vowel changes: English *foot, feet* and the same idea in Sindarin. 8 colours in names of places. 9 how Tolkien worked: three words for one thing. 10 tengwar, a first look. 11 maps. 12 hills and walks in Wales. 13 the journals: Vinyar Tengwar and Parma Eldalamberon. 14 made words: who makes them, and how to check one. 15 Welsh cakes. 16 names that people take for themselves. 17 the days of the week and their trees, stars and moon. 18 the letter of the king in _Sauron Defeated_. 19 what you can read now. 20 where learners meet, and how to write your own card in tengwar. Each fact needs a source that the writer has opened.
+1 whose language it is. 2 how a word gets into this book. 3 Welsh changes its first letters too. 4 letters over a door: the gates of Moria. 5 names in Tolkien: how *X Y* means "X of Y". 6 bread of the road: *lembas*. 7 why the vowel changes: English *foot, feet* and the same idea in Sindarin. 8 colours in names of places. 9 how Tolkien worked: three words for one thing. 10 whose letters: the ring, the gate and the king write in different modes, and which letters of our mode are filled in. 11 maps. 12 hills and walks in Wales. 13 the journals: Vinyar Tengwar and Parma Eldalamberon. 14 made words: who makes them, and how to check one. 15 Welsh cakes. 16 names that people take for themselves. 17 the days of the week and their trees, stars and moon. 18 the letter of the king in _Sauron Defeated_. 19 what you can read now. 20 where learners meet. Each fact needs a source that the writer has opened.
