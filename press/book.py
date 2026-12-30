@@ -24,7 +24,7 @@ class Book:
         self.labels = yaml.safe_load((HERE / "labels.yaml").read_text(encoding="utf-8"))[self.learner]
         self.lessons = [lesson.read(p) for p in sorted(self.folder.glob("[0-9][0-9].md"))]
         self.pictures, self.used = pathlib.Path(pictures), []
-        self.audio = pathlib.Path(audio) / self.target
+        self.audio = pathlib.Path(audio) / self.name
         self.tracks = {t["id"]: t for x in self.lessons for t in tracks(x, self)}
         self.edition, self.date = edition, date
 

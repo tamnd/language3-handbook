@@ -1,11 +1,10 @@
-name: eo-from-en
+name: eo-from-en-a1
 target: eo
 learner: en
 level: A1
-number: 1
 own_name: Esperanto
 title: Esperanto for English speakers
-subtitle: Book 1. A card for Jack
+subtitle: A card for Jack
 state: draft
 cover: cover
 people:

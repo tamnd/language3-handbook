@@ -307,7 +307,7 @@ def report(book):
 def main(folders):
     books = pathlib.Path("books")
     count = collections.Counter()
-    for folder in folders or sorted(x.parent for x in (*books.glob("*/*/book.yaml"), *books.glob("*/*/*/book.yaml"))):
+    for folder in folders or sorted(x.parent for x in books.glob("*/*/*/book.yaml")):
         try:
             faults, look = report(Book(folder))
         except (LessonError, OSError, KeyError, ValueError) as e:

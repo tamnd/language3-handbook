@@ -1,11 +1,10 @@
-name: sjn-from-en
+name: sjn-from-en-f1
 target: sjn
 learner: en
 level: F1
-number: 1
 own_name: Sindarin
 title: Sindarin for English speakers
-subtitle: Book 1. The tea house with the locked door
+subtitle: The tea house with the locked door
 state: draft
 cover: cover
 cover_size: 72

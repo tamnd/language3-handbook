@@ -1,11 +1,10 @@
-name: la-from-en
+name: la-from-en-a1
 target: la
 learner: en
 level: A1
-number: 1
 own_name: Lingua Latīna
 title: Latin for English speakers
-subtitle: Book 1. A tavern in Ostia
+subtitle: A tavern in Ostia
 state: draft
 cover: cover
 cover_size: 60

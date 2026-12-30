@@ -37,7 +37,7 @@ class Lesson(unittest.TestCase):
         self.assertEqual(lesson.changes(rows[:2]), [True, True, True])
 
     def test_a_table_has_no_voice(self):
-        book = Book(ROOT / "books/vi/en")
+        book = Book(ROOT / "books/vi/en/a1")
         table = lesson.blocks(["| a | b |", "| --- | --- |", "| c | d |"])[0]
         self.assertEqual((table.kind, tracks.lines_of(table, book)), ("table", []))
 
@@ -45,7 +45,7 @@ class Lesson(unittest.TestCase):
 class Pages(unittest.TestCase):
     def test_no_code_goes_into_the_text(self):
         """A block that is a part of the pages must not stand inside a text, because then the reader sees its code."""
-        for folder in sorted(x.parent for x in (ROOT / "books").glob("*/*/book.yaml")):
+        for folder in sorted(x.parent for x in (ROOT / "books").glob("*/*/*/book.yaml")):
             text = Writer(Book(folder, ROOT / "pictures")).write()
             for name in ("wordrows", "talk", "story", "step", "exercise"):
                 self.assertNotIn(f"[{name}(", text, folder)
@@ -66,7 +66,7 @@ class Puzzle(unittest.TestCase):
 
 class Tracks(unittest.TestCase):
     def test_numbers(self):
-        book = Book(ROOT / "books/vi/en")
+        book = Book(ROOT / "books/vi/en/a1")
         first = [t for t in book.tracks.values() if t["id"].startswith("01-")]
         self.assertEqual([t["id"] for t in first], [f"01-{n:02}" for n in range(1, len(first) + 1)])
         self.assertTrue(all(x["voice"] and x["text"] for t in first for x in t["lines"]))

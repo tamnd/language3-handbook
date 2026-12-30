@@ -46,7 +46,7 @@ def lines_of(block, book):
 
 
 def tracks(lesson, book):
-    """The tracks of a unit. A track has the number of its place in the unit, so that each version of a book has the same numbers."""
+    """The tracks of a unit. A track has the number of its place in the unit, and the sound of a book is in audio/<name of the book>/. A line that two books share needs only one recording: the program for the sound knows it by its voice and its text."""
     out = []
     for block in lesson.blocks:
         lines = lines_of(block, book)
@@ -54,6 +54,6 @@ def tracks(lesson, book):
             n = len(out) + 1
             unit = lesson.head["unit"]
             block.track = f"{unit:02}-{n:02}"
-            out.append({"id": block.track, "kind": block.kind, "title": plain(block.title), "url": f"{SITE}/{book.target}/{unit}/#{n}",
+            out.append({"id": block.track, "kind": block.kind, "title": plain(block.title), "url": f"{SITE}/{book.name}/{unit}/#{n}",
                         "lines": [{"speaker": who, "voice": book.people[who]["voice"], "gap": gap, **spoken(text)} for who, text, gap in lines]})
     return out

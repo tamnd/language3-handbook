@@ -46,17 +46,18 @@ def books(data, courses):
     for folder in sorted(pathlib.Path("general").glob("*/*/")):
         labels = f"labels/{folder.name}.yaml"
         out[f"{folder.parent.name}-{folder.name}"] = (key([labels, folder, "uv.lock"], courses), [*tool, "--text", str(folder), "--labels", labels])
-    for folder in sorted(p.parent for p in pathlib.Path("books").glob("*/*/book.yaml")):
+    for folder in sorted(p.parent for p in pathlib.Path("books").glob("*/*/*/book.yaml")):
         name = next(x[6:].strip() for x in (folder / "book.yaml").read_text(encoding="utf-8").splitlines() if x.startswith("name: "))
-        target = folder.parent.name
-        shared = ["press", "scripts/fonts.py", "uv.lock", "pictures/all", f"pictures/{target}", f"audio/{target}"]
+        target = folder.parts[1]
+        shared = ["press", "scripts/fonts.py", "uv.lock", "pictures/all", f"pictures/{target}", f"audio/{name}"]
         out[name] = (key([folder, *shared]), [sys.executable, "-m", "press", str(folder)])
     # A pair with no written lessons gets a book that the program makes from the course data.
+    written = {name.rpartition("-")[0] for name in out}
     subprocess.run([*LHB, "--root", str(data), "join", "--out", "build/pairs"], check=True, stdout=subprocess.DEVNULL)
     for file in sorted(pathlib.Path("build/pairs").glob("*.json")):
         pair = file.stem
         target, learner = pair.split("-from-")
-        if pair not in out:
+        if pair not in written:
             text, labels = pathlib.Path("languages") / target / learner, f"labels/{learner}.yaml"
             out[pair] = (key([labels, text, "uv.lock"], courses), [*tool, pair, "--labels", labels, *(["--text", str(text)] if text.is_dir() else [])])
     return out
