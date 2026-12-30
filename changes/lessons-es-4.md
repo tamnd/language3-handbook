@@ -1,3 +1,4 @@
 - Added: Units 16 to 20 of the first Spanish book for Vietnamese speakers. The book is complete.
 - Added: The plan of the second Spanish book, `books/es/story-a2.md`.
 - Changed: `books/es/story.md` tells units 16 to 20 as they are in the lessons.
+- Fixed: Units 12 to 15 of the first Spanish book for Vietnamese speakers use no word that the reader has not met: *y cuarto* and *fría* are gone, *mil* and *le gustan* have an explanation.
