@@ -13,12 +13,12 @@ import unicodedata
 
 from . import lesson
 from .book import Book
-from .lesson import LessonError, fields, plain, task_parts, write_parts
+from .lesson import LessonError, fields, plain, song_parts, task_parts, write_parts
 
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
 SIGNS = {"zh", "ja"}             # no spaces between the words
-ENDS = {"en", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
+ENDS = {"en", "es", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
 GLUED = {"ko"}                   # small words and endings stand at the end of a word without a space
 TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
@@ -66,7 +66,7 @@ def has_target(text, learner, target):
 
 def clean(word):
     """The word of a word list without the marks around it: `to be (is)`, `-kan`, `der ...`."""
-    return " ".join(re.sub(r"\(.*?\)|[.…!?,;。！？、～~]", " ", plain(word)).split()).strip(" -").lower()
+    return " ".join(re.sub(r"\(.*?\)|[.…!?¿¡,;。！？、～~]", " ", plain(word)).split()).strip(" -").lower()
 
 
 def finder(word, target):
@@ -98,6 +98,8 @@ def spoken(b):
         return [("see", plain(fields(x.partition(": ")[2], 1)[0])) for x in rows]
     if b.kind in ("story", "examples", "ladder", "tones", "pitch", "signs"):
         return [("see", plain(fields(x, 1)[0])) for x in rows]
+    if b.kind == "song":
+        return [("see", plain(a)) for v in song_parts(b.lines)[0] for a, _ in v]
     if b.kind == "pattern":
         return [("see", plain(x.removeprefix("+ ").replace(" | ", " "))) for i, x in enumerate(rows) if i != 1]
     if b.kind == "real":
@@ -242,6 +244,7 @@ def check(book, unit, before):
     last = next((b for b in reversed(blocks) if b.kind == "exercise"), None)
     if last and n > 1:
         _, items, answers, _, heard = task_parts(last.lines)
+        items = items or [""] * len(heard)
         rows = [" ".join(x) for x in zip(items, answers if len(answers) == len(items) else [""] * len(items), heard or [""] * len(items))]
         kept = sum(not any(f.search(" ".join(stars(x))) for _, f in find) for x in rows)
         if not kept or kept == len(rows):
@@ -249,9 +252,9 @@ def check(book, unit, before):
 
     # 8. each item has its answer
     for b in tasks:
-        _, items, answers, _, _ = task_parts(b.lines)
-        if (b.kind == "exercise" or answers) and len(answers) != max(1, len(items)):
-            say(faults, b.line, f"{len(items)} items and {len(answers)} answers")
+        _, items, answers, _, heard = task_parts(b.lines)
+        if (b.kind == "exercise" or answers) and len(answers) != max(1, len(items or heard)):
+            say(faults, b.line, f"{len(items or heard)} items and {len(answers)} answers")
         elif not answers:
             say(look, b.line, "these questions have no answer in the key")
 
@@ -271,7 +274,7 @@ def check(book, unit, before):
     for b in blocks:
         if b.kind in ("picture", "pictures") or b.kind == "step" and len(b.args) > 1 or b.kind == "story" and len(b.args) > 1 or b.kind == "culture" and b.args:
             say(faults, b.line, "the units have no photos; take the picture away")
-        if b.kind in ("talk", "story", "words", "examples", "real", "table"):
+        if b.kind in ("talk", "story", "song", "words", "examples", "real", "table"):
             continue
         for i, x in enumerate([b.title, *b.lines]):
             text = TARGET.sub("", x) if isinstance(x, str) else ""
