@@ -1,6 +1,6 @@
-id: sjn/word-teng-linnom
-file: word-teng-linnom.svg
-title: 'Tengwar: linnom'
+id: sjn/word-teng-linnam
+file: word-teng-linnam.svg
+title: 'Tengwar: linnam'
 author: Language 3.0
 source: https://github.com/tamnd/language3-handbook
 licence: CC BY-SA 4.0
@@ -8,16 +8,16 @@ licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 made_with: 'our own drawings of the letters, General Use'
 changes: None
 width: 372
-height: 141
+height: 140
 focus:
 - 0.5
 - 0.5
 alt:
-  en: 'The word linnom in tengwar.'
-  vi: 'Từ linnom viết bằng chữ tengwar.'
-  zh: 用腾格瓦字母写的单词 linnom。
+  en: 'The word linnam in tengwar.'
+  vi: 'Từ linnam viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 linnam。
 people: 'no'
 language: sjn
 role: icon
-sha256: dc3d8b0c17c6d5a2854b70c356d7a3c52e19f9ec6eab11a9426fb62f948bfe86
+sha256: 46f53ba4a422fc346def62e8759f23a1144388d3ee0752403a087e12fdf55d41
 retrieved: '2026-12-31'
