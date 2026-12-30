@@ -210,6 +210,9 @@
 #let tall(p) = float(read(p).match(regex("viewBox=\"\S+ \S+ \S+ ([\d.]+)\"")).captures.at(0))
 #let crowd(people, high) = { let most = calc.max(..people.map(tall)); box(height: high, stack(dir: ltr, spacing: 3mm, ..people.map(p => box(height: high, align(bottom, image(p, height: high * (tall(p) / most))))))) }
 
+// The same row, but never wider than the room.
+#let crowd-in(people, high, room) = context { let wide = measure(crowd(people, high)).width; crowd(people, if wide > room { high * (room / wide) } else { high }) }
+
 // The cover is the one page with a full colour. It has the name of the language and the people of the book.
 #let cover(people: (), name: "", title: "", subtitle: "", level: "", state: "", color: black, size: 78pt) = page(margin: 0pt, footer: none, {
   place(top + left, rect(width: W, height: H, fill: color))
@@ -223,7 +226,7 @@
     v(3.6mm)
     text(size: 12.5pt, subtitle)
   }))
-  if people != () { place(bottom + center, layout(size => { let row = crowd(people, 132mm); let wide = measure(row).width; let room = W - 24mm; if wide > room { crowd(people, 132mm * (room / wide)) } else { row } })) }
+  if people != () { place(bottom + center, crowd-in(people, 132mm, W - 24mm)) }
 })
 
 #let opener(steps: (), unit: 1, name: [], title: [], subtitle: [], goals: (), goals-label: "", first: none, people: (), running: "") = {
@@ -241,7 +244,7 @@
       text(size: 14pt, weight: 600, subtitle)
     }))
     // The people stand on a line over the full page.
-    if people != () { place(top + right, dx: -R, dy: high - 88mm, crowd(people, 88mm)) }
+    if people != () { place(top + left, dx: L, block(width: FULL, height: high, align(bottom + right, crowd-in(people, 78mm, FULL)))) }
     place(top + left, dy: high, line(length: W, stroke: 1.2pt + ink))
     place(top + left, dx: L, dy: high + 12mm, block(width: FULL, {
       grid(columns: (COL, COL), column-gutter: GUT,
@@ -271,7 +274,7 @@
 // ---- A dialogue. Each line is a part, so the talk can go on in the second column.
 
 #let tint(i, c) = (soft, pale(c, 9%), rgb("#F8F6F1"), pale(c, 16%)).at(calc.rem(i, 4))
-#let face(p, i, c, size: 13mm, flip: false) = box(width: size, height: size, radius: 50%, clip: true, fill: tint(i, c), if p.face != none { scale(x: if flip { -100% } else { 100% }, image(p.face, width: size, height: size, fit: "cover")) } else { align(center + horizon, big-type(size * 0.56, fill: if i == 0 { quiet } else { c }, p.initial)) })
+#let face(p, i, c, size: 13mm, flip: false) = box(width: size, height: size, radius: 50%, clip: true, fill: if p.face != none { white } else { tint(i, c) }, stroke: 0.8pt + ink, if p.face != none { scale(x: if flip { -100% } else { 100% }, image(p.face, width: size, height: size, fit: "cover")) } else { align(center + horizon, big-type(size * 0.56, fill: if i == 0 { quiet } else { c }, p.initial)) })
 #let glosses(xs) = { set text(size: 7.9pt); set par(leading: 0.45em); xs.map(x => box[#text(weight: 700, x.at(0)) #text(fill: quiet, x.at(1))]).join([#h(2.2mm) ]) }
 #let bubble(l, people, first) = context {
   let p = people.at(l.person); let i = l.person; let c = accent.get(); let left-side = i == first; let fill = tint(i, c)
@@ -471,7 +474,7 @@
     place(left + horizon, box(width: 12mm, height: 12mm, fill: c, align(center + horizon, big-type(17pt, fill: on, str(x.unit)))))
   block(width: 100%, height: high, inset: (left: 18mm, right: 2mm), align(horizon, text-of))
 }) }) }
-#let cast(items: ()) = grid(columns: (1fr,) * 2, column-gutter: GUT, row-gutter: 6mm, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (24mm, 1fr), column-gutter: 4mm, box(width: 24mm, height: 24mm, clip: true, fill: pale(c, 20%), radius: 50%, if p.face != none { image(p.face, width: 24mm, height: 24mm, fit: "cover") } else { align(center + horizon, big-type(30pt, fill: c, p.initial)) }), { set par(leading: 0.45em); big-type(15pt, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: 9.4pt, p.about) })) }))
+#let cast(items: ()) = grid(columns: (1fr,) * 2, column-gutter: GUT, row-gutter: 6mm, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (24mm, 1fr), column-gutter: 4mm, box(width: 24mm, height: 24mm, clip: true, fill: if p.face != none { white } else { pale(c, 20%) }, stroke: 1pt + ink, radius: 50%, if p.face != none { image(p.face, width: 24mm, height: 24mm, fit: "cover") } else { align(center + horizon, big-type(30pt, fill: c, p.initial)) }), { set par(leading: 0.45em); big-type(15pt, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: 9.4pt, p.about) })) }))
 #let part(body) = { show heading: it => context big-type(26pt, fill: accent.get(), it.body); block(below: 6mm, heading(level: 1, body)) }
 #let answers(title: [], items: ()) = block(breakable: false, above: 3.6mm, below: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
 #let wordlist(items: ()) = {
