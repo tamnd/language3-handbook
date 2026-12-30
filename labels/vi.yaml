@@ -35,4 +35,4 @@ not: Không nói
 say: Hãy nói
 licence: Khoá học lấy từ github.com/tamnd/language3-courses. Phần do chúng tôi tự viết trong khoá học theo giấy phép CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Nếu trong sách có các chương về âm, chữ viết hoặc ngữ pháp trước khoá học, thì các chương đó lấy từ github.com/tamnd/language3-handbook và theo giấy phép CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/.
 unread_deck: Chưa có người thạo ngôn ngữ này đọc hết các bài của bộ thẻ này. Bộ thẻ có thể có lỗi.
-licence_language: "Phần do chúng tôi tự viết bằng {language} theo giấy phép {licence}."
+licence_language: "Phần {language} do chúng tôi tự viết trong khoá học theo giấy phép {licence}."
