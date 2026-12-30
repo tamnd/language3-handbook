@@ -1,0 +1,3 @@
+- Fixed: Esperanto units 11 to 15 for English speakers. *Ajo* is not garlic, so the pair for *j* and *ĵ* is now *jeto* and *ĵeto*; "the fastest" is *la plej rapida*; the bus ticket says *Por 30 minutoj*; and a source that had moved is linked again.
+- Fixed: Japanese units 11 to 14. *Un* and *uun* now have examples from the talk of friends, the invitation in unit 12 names a day, and the last lines of units 11 and 12 say what really comes next. The Chinese version has the same changes in units 12 and 13.
+- Fixed: Sindarin units 17 and 18. Owen wears Mair's hat, as in unit 16, and the source for the king's letter is the book itself.
