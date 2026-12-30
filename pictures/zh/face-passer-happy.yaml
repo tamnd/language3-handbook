@@ -1,0 +1,32 @@
+id: zh/face-passer-happy
+file: face-passer-happy.svg
+title: 'Notionists: a woman on the street'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a woman on the street: a woman with long black hair, a hair band and a jacket. The face is happy.'
+  vi: 'Hình vẽ nét người qua đường: người phụ nữ tóc đen dài, cài bờm, mặc áo khoác. Vẻ mặt vui.'
+  zh: 路人（线条画）：黑色长发的女人，戴发箍，穿外套。表情高兴。
+people: 'no'
+language: zh
+role: face
+mood: happy
+options:
+  hair: 08
+  body: '07'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: d8f1cc4333721964e333b0acf7e6267f7d119e5fa1a61196fd229552c8656d17
+retrieved: '2026-12-31'

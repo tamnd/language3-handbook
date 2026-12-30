@@ -1,0 +1,23 @@
+id: sjn/word-teng-teithannel
+file: word-teng-teithannel.svg
+title: 'Tengwar: teithannel'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 472
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word teithannel in tengwar.'
+  vi: 'Từ teithannel viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 teithannel。
+people: 'no'
+language: sjn
+role: icon
+sha256: 7d12b20baff2c84426bd6ce1641c7dc7763279d3b5009ffb8e9238e16ff08ffc
+retrieved: '2026-12-31'

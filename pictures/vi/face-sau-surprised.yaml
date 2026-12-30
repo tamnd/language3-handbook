@@ -1,0 +1,33 @@
+id: vi/face-sau-surprised
+file: face-sau-surprised.svg
+title: 'Notionists: chú Sáu'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of chú Sáu: a man of about 50 with very short black hair, a moustache and an apron. The face is surprised.'
+  vi: 'Hình vẽ nét chú Sáu: người đàn ông khoảng 50 tuổi, tóc đen cắt sát, có ria mép, đeo tạp dề. Vẻ mặt ngạc nhiên.'
+  zh: chú Sáu（线条画）：五十岁左右的男人，黑发剪得很短，留着小胡子，围着围裙。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '60'
+  body: '11'
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '07'
+sha256: a07e13d94e906ccf4c4f0c3036edfe674286ef056485bb9cc3ac023c0063fe95
+retrieved: '2026-12-31'
