@@ -1,0 +1,32 @@
+id: zh/face-doctor-surprised
+file: face-doctor-surprised.svg
+title: 'Notionists: the doctor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the doctor: a woman with black hair tied at the back, a white coat and a stethoscope. The face is surprised.'
+  vi: 'Hình vẽ nét bác sĩ: người phụ nữ tóc đen buộc sau gáy, mặc áo khoác trắng, đeo ống nghe. Vẻ mặt ngạc nhiên.'
+  zh: 医生（线条画）：黑发扎在脑后的女人，穿白大褂，挂着听诊器。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '39'
+  body: '16'
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: c9491db719dafcdf7dc686579e4c517845fb6f3abdacd6e152649f3f5d930682
+retrieved: '2026-12-31'

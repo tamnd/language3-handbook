@@ -1,1 +1,0 @@
-- Added: Units 16 to 20 of the English course for speakers of Vietnamese, which close the A1 book: directions, health, a weekend plan, messages and email, and a talk with a visitor. The plan of the English A2 book is there too.

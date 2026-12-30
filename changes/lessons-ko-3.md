@@ -1,0 +1,4 @@
+- Added: Units 11 to 15 of the Korean course for Vietnamese speakers: dates and family, the past, invitations, likes and skills, and the weather.
+- Changed: The Korean course writes *이* and *가* in full from unit 4, and says that speech often drops them.
+- Fixed: Units 1 and 2 of the Korean course for Vietnamese speakers name a source that has the text: the book of 1446 for the ten days, and 우리말샘 for *이모* in a restaurant.
+- Fixed: The Korean course does not show a spelling of the sound that no dictionary has.

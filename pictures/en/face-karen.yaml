@@ -1,0 +1,32 @@
+id: en/face-karen
+file: face-karen.svg
+title: 'Notionists: Karen'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Karen: a woman of about 45 with black hair in a small knot and a black jacket.'
+  vi: 'Hình vẽ nét Karen: người phụ nữ khoảng 45 tuổi, tóc đen búi nhỏ, mặc áo vest đen.'
+  zh: Karen（线条画）：四十五岁左右的女人，黑发盘成小髻，穿黑色西装外套。
+people: 'no'
+language: en
+role: face
+mood: normal
+options:
+  hair: '29'
+  body: '17'
+  nose: '10'
+  brows: '13'
+  eyes: '05'
+  lips: '22'
+sha256: b966b62bf893fb35911f58c5dd184f6850dcd400b29d63bd9909c27577457640
+retrieved: '2026-12-31'
