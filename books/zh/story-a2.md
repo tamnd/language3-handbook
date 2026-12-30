@@ -1,6 +1,6 @@
-# Notes from the fourth floor: the plan of book 2
+# The note on the door: the plan of book 2
 
-This is a plan. No unit of book 2 is written. The rules of [story.md](story.md) stay, and so do the people.
+Units 1 to 6 are written, and the table says what is in them. Units 7 to 24 are a plan. The rules of [story.md](story.md) stay, and so do the people.
 
 ## The story
 
@@ -22,25 +22,37 @@ The end is the evening before the Spring Festival. Everybody comes to Guangzhou,
 
 ## The size
 
-24 units with 15 new words and 7 signs to write in each. With book 1 that makes 627 words to use and 326 signs to write. Level A2 asks for 620 and 320. The units 6, 12, 18 and 24 are reviews with a small test. A `real` text grows from a note to a page of 300 to 500 signs.
+Units 1 to 6 have 14 new words and 7 signs to write in each, and units 7 to 24 have 15 and 7. With book 1 that makes 621 words to use and 326 signs to write. Level A2 asks for 620 and 320. The units 6, 12, 18 and 24 are reviews with a small test. A `real` text grows from a note to a page of 300 to 500 signs.
+
+## Facts of units 1 to 6
+
+- **The house:** 5 the language school, 4 no name on the sign, 3 Dr Chen, 2 the room of Xiaomei (1,800 a month), 1 the shop. The lift does not work. In unit 1 one light upstairs is still on in the evening.
+- **The cat:** in unit 1 somebody looks for a cat, in unit 2 a cat sits in the empty room, and in unit 4 it looks up at the fourth floor. It belongs to 吴奶奶, and nobody says it before unit 21.
+- **The shoe shop (鞋店老板):** next door, five metres away. Xiaomei bought shoes there that were too small, and her clothes brought the shop twenty customers. In unit 5 the owner is the first person who pays: two bowls, 50 yuan. She likes them cold and orders them each day.
+- **The first note:** 少. It smells of tea, the writing is beautiful, and Uncle Wang says that an old person wrote it. Xiaomei answers it on the door and hangs up a pen. In the morning the pen is gone. 吴奶奶 still has it.
+- **阿明:** says "no problem", rides fast and goes the wrong way. The next time he must walk.
+- **Susan:** began in March 2027 and has her examination on 16 October 2027, a Saturday. She has a cat, and notes hang on all her walls.
+- **Tom:** bought a bicycle in September. He practises five minutes a day.
+
+**Pinyin:** a word has pinyin only in the first two units that use it, with book 1 and book 2 counted together. Signs, menus, tickets, chats and notes have none.
 
 ## The units
 
 | Unit | Scene | Pattern | Words | Signs | covers |
 | --- | --- | --- | --- | --- | --- |
-| 1. 开门了！ | The first morning. Forty bowls are ready, and the first person only asks for the way. | 已经, 还没, 刚 | 客人 已经 刚 开始 楼 层 电梯 空 一直 希望 灯 办法 奇怪 害怕 欢迎 | 已 刚 始 楼 空 直 灯 | a2-already-yet, a2-hear-topic |
-| 2. 楼上的房间 | Xiaomei rents a room. The landlord explains everything by phone and never comes. | place + verb + 着 + thing; 应该, 必须, 不用 | 搬 租 房子 房东 客厅 洗手间 窗户 冰箱 洗衣机 安静 应该 必须 需要 不用 地方 | 房 租 搬 洗 应 该 需 | a2-existence, a2-must, a2-tell-life |
-| 3. 试一试 | New clothes for a boss. She buys shoes that are too small, because they are cheap. | 试一试; 或者 and 还是 | 试 换 或者 双 鞋 裤子 件 颜色 白色 蓝色 网上 付 打折 质量 合适 | 试 换 或 双 白 色 网 | a2-double, a2-or, a2-shop |
-| 4. 少 | The first note hangs on the door. Less of what? | verb + 着 | 字条 贴 墙 楼上 奶奶 闻 香 盐 油 糖 味道 淡 挂 笔 纸 | 字 墙 香 油 糖 条 纸 | a2-zhe, a2-write-note |
-| 5. 他骑得很快 | 阿明 rides very fast, to the wrong house. Xiaomei tells him the way by phone. | verb + 得; 往, 离, 从, 对 | 骑 自行车 送 外卖 路口 红绿灯 转 往 离 桥 迟到 得 清楚 附近 小时 | 骑 送 往 离 桥 近 远 | a2-de-state, a2-small-words, a2-hear-way |
-| 6. 苏珊的邮件 | Susan writes. She has an examination, and she corrects one word of Tom's. Review. | 学了四个月; 去过两次 | 邮件 收到 努力 复习 考试 练习 进步 汉字 句子 分钟 时间 水平 词典 成绩 回答 | 邮 件 收 考 练 习 时 | a2-how-long, a2-read-letter |
+| 1. 开门了！ | The first morning. Forty bowls are ready, and the five people who come want something else. | 已经, 还没, 刚 | 已经 刚 开始 上午 怎么样 一直 客人 欢迎 楼 层 电梯 灯 空 后面 | 已 刚 始 楼 空 直 灯 | a2-already-yet, a2-hear-topic |
+| 2. 楼上的房间 | Xiaomei rents the room above the shop. The landlord explains everything by phone and never comes. The fridge is in the bathroom. | place + verb + 着 + thing; 应该, 必须, 不用 | 租 房子 房东 搬 应该 必须 不用 客厅 洗手间 窗户 冰箱 安静 地方 告诉 | 房 租 搬 洗 应 该 必 | a2-existence, a2-must, a2-tell-life |
+| 3. 试一试 | New clothes for a boss. She buys shoes that are too small, because they are cheap. White trousers meet chili oil. | 试一试; 或者 and 还是 | 试 换 或者 双 件 鞋 裤子 颜色 白色 网上 打折 漂亮 合适 百 | 试 换 或 双 白 色 网 | a2-double, a2-or, a2-shop |
+| 4. 少 | The first note hangs on the door. Less of what? It is the oil. | verb + 着; 少 and 多 + verb | 字条 贴 挂 墙 笔 纸 闻 盐 油 糖 酸 香 淡 味道 | 字 条 纸 墙 香 油 糖 | a2-zhe, a2-write-note |
+| 5. 他骑得很快 | 阿明 rides very fast, to a bridge far away. The customer is the shoe shop next door. | verb + 得; 往, 离, 从, 对 | 骑 自行车 送 外卖 迟到 清楚 得 路口 红绿灯 转 往 离 桥 附近 | 骑 送 往 离 桥 近 远 | a2-de-state, a2-small-words, a2-hear-way |
+| 6. 苏珊的邮件 | Susan writes. She has an examination, and she believes that Tom sold his bicycle: he wrote 卖 for 买. Review. | 学了六个月; 看了三次 | 邮件 收到 考试 复习 练习 努力 进步 汉字 句子 词典 回答 分钟 小时 以前 | 邮 件 收 考 练 习 时 | a2-how-long, a2-read-letter |
 | 7. 哪个更好？ | Two shops in one street. The other one is full. Xiaomei goes in as a guest, with dark glasses. | 比, 没有, 跟……一样 | 比 一样 高 矮 瘦 年轻 聪明 认真 热闹 城市 南方 北方 差 简单 方便 | 比 样 高 城 市 方 便 | a2-bi, a2-tell-compare |
-| 8. 先等，再放 | The second note is a recipe in four signs. She tries it, and one guest asks for a second bowl. | 先……再; ……的时候; 以前 | 先 切 洗 煮 加 肉 葱 蒜 酸 刀 筷子 勺子 盘子 以前 时候 | 切 肉 刀 加 盘 候 酸 | a2-first-then, a2-read-rules |
+| 8. 先等，再放 | The second note is a recipe in four signs. She tries it, and one guest asks for a second bowl. | 先……再; ……的时候; 以前 | 先 切 洗 煮 加 肉 葱 蒜 刀 筷子 勺子 盘子 时候 半 斤 | 切 肉 刀 加 盘 候 煮 | a2-first-then, a2-read-rules |
 | 9. 满满的店 | The photo for home: twenty guests, and all are students with free tea. | 因为……所以 | 所以 生意 生气 担心 着急 心情 无聊 相信 秘密 骗 照片 假 学生 免费 想家 | 所 意 急 担 相 照 片 | a2-because-so, a2-feelings |
 | 10. 越来越有名 | 阿明 makes a video. A million people see it. They all ask about his bicycle. | 最, 更, 越来越 | 最 更 越来越 视频 拍 网红 有名 评论 同意 流行 新闻 节目 讨厌 其实 可能 | 更 越 视 拍 名 新 同 | a2-zui-geng, a2-hear-video, a2-opinion |
 | 11. 台风要来了 | A storm comes. The city stands still. One light is on, on the fourth floor. | 快要……了, 就要……了 | 台风 刮风 停 通知 快要 夏天 秋天 阴天 晴 航班 取消 安全 关门 注意 海 | 风 停 夏 秋 晴 海 通 | a2-soon, a2-hear-announcement |
 | 12. 丢了 | Her purse is gone, and she wants to go home. In the morning it lies at the door, with a note: 别走. Review. | 找到, 看完, 写错, 听懂 | 丢 找到 看见 完 坏 钱包 护照 警察 捡 发现 记得 错 赶快 到处 放心 | 丢 完 坏 错 记 得 到 | a2-result, a2-problem |
-| 13. 三个窗口 | Bank, post office, bank again. Each window sends her to the next one. | 教, 问, 告诉, 借 + person + thing | 银行 邮局 寄 包裹 取 借 教 告诉 填 表 身份证 排队 窗口 卡 服务 | 银 行 寄 借 教 告 诉 | a2-two-things, a2-service |
+| 13. 三个窗口 | Bank, post office, bank again. Each window sends her to the next one. | 教, 问, 告诉, 借 + person + thing | 银行 邮局 寄 包裹 取 借 教 填 表 身份证 排队 窗口 卡 服务 | 银 行 寄 借 教 填 告 | a2-two-things, a2-service |
 | 14. 两个老人坐火车 | The father and Wang travel. One planned the trip, and one is sure that the train is the wrong one. He is right. | 是……的 | 火车 高铁 座位 行李 时刻表 出发 到达 旅行 酒店 风景 司机 检查 地图 拍照 古老 | 座 位 李 旅 店 图 司 | a2-shi-de, a2-read-find |
 | 15. 你吃过吗？ | Everybody tells what he has eaten, seen and never dared. One story is not true. Whose? | verb + 过; 从来没 | 过 尝 从来 敢 游泳 爬山 山 河 船 鱼 熊猫 动物 树 特别 有趣 | 尝 山 河 船 鱼 树 动 | a2-guo, a2-experience |
 | 16. 又咸了 | The fourth note. Xiaomei gets angry and hangs up her own notes. The house answers. | 又 and 再; 别 and 不要 | 又 咸 习惯 抽烟 禁止 停车 规定 吵 小声 麻烦 垃圾 扔 门口 敲门 道歉 | 又 吵 声 扔 敲 麻 烦 | a2-you-zai, a2-dont |
