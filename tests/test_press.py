@@ -82,7 +82,7 @@ class Sign(unittest.TestCase):
     def test_a_meaning_is_not_in_the_language_of_the_book(self):
         book = Book(ROOT / "books/ja/en/a1")
         book.learner = "zh"
-        self.assertRegex(Writer(book).with_words("ミルク = 牛奶"), r"kana\[.*ミルク.*\]\] = \[.*牛奶")
+        self.assertRegex(Writer(book).with_words("ミルク = 牛奶"), r"^\[#\[.*kana\[.*ミルク.*\]\] = #\[.*牛奶.*\]\]$")      # without the # the reader sees the brackets
         page = "".join(Epub(book).b_signs(lesson.blocks(["::: signs", "ミ | mi | 米 |  | ミルク = 牛奶", ":::"])[0], book.lessons[0]))
         self.assertIn("</strong> 米</p>", page)
         self.assertIn("ミルク</span> = 牛奶</p>", page)
