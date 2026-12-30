@@ -33,7 +33,7 @@ Each name lies at the start and is true at the end. *Nōmen atque ōmen*, "a nam
 
 **Vērus**, about 30, brother of Fēlīx, is not seen before unit 20. He left debts in the tavern, went home to Gades to buy oil, and passed Fēlīx on the sea. He does not know that Fēlīx cannot read, because Fēlīx has always hidden it.
 
-Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *coquus* (a cook). Only Rogāta, who sells fish (units 6, 8 and 10), and *medicus*, a doctor (unit 9), speak in a `talk`.
+Others have one scene each and speak only in stories, not in a `talk`: *nauta* (a sailor), *coquus* (a cook). Only Rogāta, who sells fish (units 6, 8, 10 and 12), and *medicus*, a doctor (unit 9), speak in a `talk`.
 
 Fēlīx and Tacita are friends. A love story is not said. Write honestly about slavery: jokes go up, at the owner or at bad luck, and never at a person because she is a slave.
 
@@ -84,7 +84,7 @@ A unit uses the forms of the units before it. A form that comes later may stand 
 | 10 | *in, sub* with *-ō, -ā, -e* for "where"; the third person of the present | |
 | 11 | *eō, īs, it, īmus, ītis, eunt*; *ad, in, per* with *-m* for "where to"; *-ōs, -ās, -a* for things | |
 | 12 | *venī, venīte* and all other orders; *nōlī, nōlīte* with *-re* | |
-| 13 | *mihi placet, placent*; *amō* with a thing; both with *-re* | |
+| 13 | *mihi placet, placent*, also with *-re*; *amō* with a thing | |
 | 14 | *possum, potes, potest, possumus, potestis, possunt*; *dēbeō*, *volō* | |
 | 15 | *-ior, -ius*; *quam* | *quam* without the verb after it is enough |
 | 16 | *eram, erat*; *-bam* with four verbs | the full table |
@@ -213,23 +213,24 @@ Day 12. Fēlīx and Tacita walk to Portus to ask for Vērus. She goes with him a
 
 ### 12. *Venī ad cēnam!* Invite somebody to dinner
 
-Day 14, the feast of Fors Fortuna. Hilara wants a full tavern. Everybody invites everybody. But the guests turn round at the door.
+Day 14, the feast of Fors Fortuna. Hilara wants a full tavern and has no money for a cook, so Fēlīx is the cook. The guests turn round at the door.
 
-- **Pattern:** *venī, venīte*; *nōlī, nōlīte* with *-re*.
-- **Words:** cēna, cibus, coquus, garum, piper, invītō, rogō, gustā, accumbe, nōlī, libenter, bene, male, fortūna.
-- **Sound:** stress in orders: *venīte, tacēte*, but *legite, dīcite*.
-- **Real:** the birthday invitation of Claudia Severa, Tab. Vindol. 291 (Britain, about the year 100), one or two lines.
-- **Surprise:** the raven sits over the door and calls *Nōlī venīre! Nōlī venīre!* Hilara asks: *Quis hoc docet?* Tacita looks into the soup.
+- **Pattern:** *venī, venīte*; *nōlī, nōlīte* with *-re*. *Male* and *libenter*.
+- **Words:** cēna, cibus, coquus, garum, piper, venī, gustā, bibe, invītā, nōlī, libenter, male.
+- **Sound:** stress in orders: *venīte, tacēte*, but *bibite, dīcite*.
+- **Real:** the birthday invitation of Claudia Severa, Tab. Vindol. 291 (Britain, about the year 100), cut short.
+- **Culture:** the feast on the Tiber (Ovid, Fasti 6.773 to 784) and the price of pepper (Pliny 12.28).
+- **Surprise:** the raven calls *Nōlī venīre!* in the street. Rogāta sees the sailors come, hear him and go. Hilara asks: *Quis corvum docet?* Tacita looks into the soup. Fēlīx gives the raven a fig, and he is silent. The cook used a whole jar of fish sauce, so the guests drink all the wine. The chest is full: *Crās quoque coquus es.*
 
 ### 13. *Mihi placet* Say what you like
 
-Day 15. Fēlīx makes a plan: today Hilara will laugh. He brings a flute player, a rose and a story from the theatre.
+Day 15. Fēlīx makes a plan: today Hilara will laugh. He brings a rose, a pipe and a story from the theatre.
 
-- **Pattern:** *mihi placet, mihi placent*; *amō* with a thing; *mihi placet cantāre*.
-- **Words:** placet, amō, cantō, saltō, lūdō, theātrum, fābula, tībia, rosa, dulcis, ōs, caput, manus, pēs, venter. The pairs *os, ōs* and *populus, pōpulus* stand only on the page of sounds.
-- **Sound:** long o: *os, ōs*; *populus, pōpulus*.
+- **Pattern:** *mihi placet, mihi placent*; *mihi placet cantāre*; *amō* with a thing.
+- **Words:** placet, amō, cantō, saltō, dulcis, rosa, tībia, fābula, caput, ōs, manus, pēs, venter. The pairs *os, ōs* and *populus, pōpulus* stand only under the sound.
 - **Real:** Martial 1.32, a poem of two lines: *Non amo te, Sabidi, nec possum dicere quare: hoc tantum possum dicere, non amo te.*
-- **Surprise:** nothing works. *Quid tibi placet, domina?* She thinks for a long time. *Mihi placet tacēre.*
+- **Culture:** the Hecyra of Terence lost its public to a rope walker, then to gladiators.
+- **Surprise:** nothing works, not even Celer with his head in a jar. *Quid tibi placet, domina?* *Mihi placet tacēre.* At night she stands alone in the kitchen with the rose in her hand.
 
 ### 14. *Legere nōn possum* Say what you can and what you must
 
