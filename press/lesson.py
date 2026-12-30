@@ -3,10 +3,11 @@
 import dataclasses
 import pathlib
 import re
+import unicodedata
 
 import yaml
 
-BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story",
+BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story", "song",
           "culture", "task", "can", "next", "signs", "sources", "role", "real", "write", "puzzle", "smile"}
 SKILLS = ("listen", "words", "build", "speak", "read", "write")      # the steps of a unit
 QUOTES = {"en": "“”‘’", "vi": "“”‘’", "zh": "“”‘’"}
@@ -102,6 +103,13 @@ def fields(line, n):
     return parts + [""] * (n - len(parts))
 
 
+def pattern_rows(lines):
+    """The rows of a pattern, each with the same number of parts. A part can be empty, also the first and the last one."""
+    rows = [[x.strip() for x in re.split(r"(?:^|\s)\|(?=\s|$)", line.strip().removeprefix("+").strip())] for line in lines if line.strip()]
+    n = max(map(len, rows), default=0)
+    return [r + [""] * (n - len(r)) for r in rows]
+
+
 def changes(rows):
     """For each part of a pattern, if one of the lines below it has another word there. With no line below, or with no change, each part counts."""
     def same(x):
@@ -145,6 +153,41 @@ def write_parts(lines):
         else:
             text.append(line)
     return text, start, answer, n
+
+
+def small(sign):
+    """If the sign is one of the small kana, for example ゃ and っ."""
+    return bool(re.fullmatch("[ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ]", plain(sign)))
+
+
+def short_answers(lines):
+    """If each item of an exercise for the ear is an empty line and has a short answer. Then a short line is enough."""
+    _, items, answers, _, heard = task_parts(lines)
+    def wide(x):
+        return sum(2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in plain(re.sub(r"^\d+[.] ", "", x)))
+    return bool(heard and answers and items) and all(re.fullmatch(r"\**_{3,}\**", x) for x in items) and all(wide(x) <= 14 for x in answers)
+
+
+def real_parts(b):
+    """A thing from life: its kind, its title and its rows. The title goes away if the first line of a sign says the same."""
+    kind, title = b.title, b.args[0] if b.args else ""
+    rows = [fields(x, 2)[:2] for x in b.lines if x.strip()]
+    if kind == "sign" and rows and plain(title).lower() == plain(rows[0][0]).lower():
+        title = ""
+    return kind, title, rows
+
+
+def song_parts(lines):
+    """A song or a poem: the verses, each with its lines and their translations, and who made it. An empty line ends a verse."""
+    verses, by = [[]], ""
+    for line in lines:
+        if line.startswith("by: "):
+            by = line[4:]
+        elif line.strip():
+            verses[-1].append(tuple(fields(line, 2)[:2]))
+        elif verses[-1]:
+            verses.append([])
+    return [v for v in verses if v], by
 
 
 INLINE = re.compile(r"\*\*(?P<strong>.+?)\*\*|\*(?P<target>.+?)\*|`(?P<key>.+?)`|\[(?P<text>[^\]]+)\]\((?P<url>[^)]+)\)|\{(?P<base>[^|{}]+)\|(?P<ruby>[^{}]+)\}|(?P<blank>_{3,})|_(?P<em>[^_]+)_")

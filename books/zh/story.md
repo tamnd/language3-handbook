@@ -1,6 +1,6 @@
 # The red chair in Nanning: the plan of book 1
 
-This file is the plan for the writers of the units 16 to 20. Units 1 to 15 are written. Each writer can start at once: the words, the pattern, the sound and the facts of the story are fixed here. A writer can change a scene, but not the words, the last line of a unit or a fact below.
+All 20 units are written. This file says what is in them: the words, the pattern, the sound and the facts of the story. Whoever changes a unit changes it here, too. The plan of book 2 is in story-a2.md.
 
 ## The place
 
@@ -8,7 +8,7 @@ A small shop for rice noodles in Nanning, in the south of China. The sign says �
 
 ## The people
 
-**小兰 (李小兰, 34)** runs the shop. She wants to keep it as her father left it. Fault: when something is wrong, she says 没事 or speaks about something else. Secret: she knows whose chair it is, and she knows the new neighbour from the moment he says his name. She tells nobody until unit 16.
+**小兰 (李小兰, 34)** runs the shop. She wants to keep it as her father left it. Fault: when something is wrong, she says 没事 or speaks about something else. Secret: she knows whose chair it is, and she knows the new neighbour from the moment he says his name. She tells the others in unit 16, and her father in unit 19.
 
 **小梅 (李小梅, 27)** is the younger sister and the cook. She is direct and quick, and she puts too much chili into the pot. She wants a shop of her own in a big city. Secret: she has asked for work in Guangzhou, and she studies at night for it.
 
@@ -16,7 +16,7 @@ A small shop for rice noodles in Nanning, in the south of China. The sign says �
 
 **王叔叔 (王大明, 68)** comes into the shop at the end of unit 3, and nobody knows him. In unit 6 he moves in next door. Fault: he corrects everything and says 不对. Secret: he and the father of the sisters opened the shop together, and the red chair was his. The sisters say 叔叔 and not 伯伯: 叔叔 is for a man of the age of the father or a little younger, 伯伯 is for a man who is older than the father ([Wiktionary, 叔叔](https://en.wiktionary.org/wiki/叔叔), [伯伯](https://en.wiktionary.org/wiki/伯伯)).
 
-**爸爸 (李爸爸, 69)** lives in 扬美 (Yángměi), an old town on the river, west of the city. He speaks little. We see him in a photo in unit 4, hear him in unit 19 and meet him in unit 20. **妈妈** is the mother of Tom: a voice on the phone in unit 2, and a guest in unit 20. Her name is Susan. The mother of the sisters is dead. Nobody says more about it than one line in unit 4.
+**爸爸 (李爸爸, 69)** lives in 扬美 (Yángměi), an old town on the river, west of the city. He speaks little. We see him in a photo in unit 4, hear him in unit 19 and meet him in unit 20. **妈妈** is the mother of Tom: a voice on the phone in unit 2, and a guest in unit 20. Her name is Susan (苏珊). The mother of the sisters is dead. Nobody says more about it than one line in unit 4.
 
 **陈阿姨 (Auntie Chen, 60)** is a small person from unit 4 on. She eats at the shop every day, asks everybody everything and remembers each answer. She has a son and a daughter, and a red umbrella. **林美 (Lin Mei, 26)** is the American of unit 2. She is a student and lives at the school.
 
@@ -167,41 +167,42 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Surprise: the longest review says 我找了二十年 ("I searched for twenty years"). It is by 老友王 and has four stars. "Why not five?" "Because of the tomatoes," says Xiaolan. She knows who he is, and Tom looks at the red chair.
 
 ### 16. 你昨天做了什么？ Say what you did
-- Story: the big pot is black and the soup is burnt. Who forgot the fire? Each one tells what he or she did yesterday, and each story has a hole. At the end Xiaolan tells the story of the two friends and the tomatoes.
-- Pattern: verb + 了. 没 + verb, without 了.
-- Words: 了 (le), 没 (méi), 已经 (yǐjīng), 刚才 (gāngcái), 告诉 (gàosu), 忘 (wàng), 写 (xiě), 信 (xìn), 问题 (wèntí), 年 (nián), 以前 (yǐqián), 吵架 (chǎojià), 关 (guān), 火 (huǒ), 汤 (tāng)
-- Sound: an and ang after a glide: 前 and 墙, 年 and 娘. Real: a letter with an offer of work from Guangzhou (note). Puzzle.
+- Story: the big pot is black and the soup is gone. Who did not turn off the fire? Xiaomei looked at her phone and forgot it. Wang buys a new pot, and Tom asks whose sign stands below the red chair. "It is mine." "Why didn't you say so?" "You didn't ask." Then Xiaolan tells the story of the two friends and the tomatoes.
+- Pattern: verb + 了 + thing. 没 + verb, without 了. A state in the past has no 了 (昨天我很忙).
+- Words: 昨天 (zuótiān), 刚才 (gāngcái), 年 (nián), 去年 (qùnián), 了 (le), 没 (méi), 忘 (wàng), 锅 (guō), 汤 (tāng), 火 (huǒ), 关 (guān), 写 (xiě), 信 (xìn), 问题 (wèntí). To understand: 二十年前, 吵架, 面粉, 封, 没问题, 问. 已经, 告诉 and 以前 wait for A2.
+- Sound: ian and iang: 年 and 娘, 前 and 墙. Real: a letter from Guangzhou (note), a chat with 林美 about the evening that Tom forgot. Puzzle.
 - Signs: 了 年 前 写 信 忘 火 问
-- Surprise: the letter lies in the flour. It is addressed to 李小梅.
+- Surprise: the letter lies in the flour. It is addressed to 李小梅: a new shop in August, and she is the boss.
 
 ### 17. 你在做什么？ Say what you are doing now
-- Story: Xiaolan visits her father, and the rain does not stop. She calls. Water comes in below the door, and Tom says on the phone 没事，我们在喝茶. He has learned it from her.
-- Pattern: 在 + verb. 正在……呢.
-- Words: 正在 (zhèngzài), 打电话 (dǎ diànhuà), 下雨 (xià yǔ), 外面 (wàimiàn), 笑 (xiào), 哭 (kū), 玩 (wán), 拿 (ná), 放 (fàng), 修 (xiū), 声音 (shēngyīn), 进来 (jìnlái), 出去 (chūqù), 房间 (fángjiān), 怎么了 (zěnme le)
-- Sound: r and l: 热 and 乐, 肉 and 楼. Real: a chat with voice messages in text.
+- Story: Xiaolan is with her father for two days, and the rain does not stop. She calls. Water comes in below the door, and Tom says on the phone 没事，我们在喝茶. He has learned it from her. The cat of Auntie Chen eats the beef on top of the fridge.
+- Pattern: 在 + verb. 正在……呢. 了 at the end for a thing that is new (下雨了, 我不喝了).
+- Words: 正在 (zhèngzài), 打电话 (dǎ diànhuà), 下雨 (xià yǔ), 笑 (xiào), 哭 (kū), 玩 (wán), 怎么了 (zěnme le), 拿 (ná), 放 (fàng), 修 (xiū), 进来 (jìnlái), 出去 (chūqù), 声音 (shēngyīn), 房间 (fángjiān). To understand: 它, 冰箱, 牛肉, 坏了, 腿, 小心.
+- Sound: r and l: 热 and 乐, 肉 and 漏, 入 and 路. Real: the sign 小心地滑, a chat with 小兰.
 - Signs: 正 打 话 外 笑 出 放 进
-- Surprise: in the middle of the water Wang sits on the floor. 他在修红椅子。
+- Surprise: at night Wang sits in the water and repairs the red chair. 它等了我二十年。 Tom sits down beside him and does not say 没事. The father does not know yet that Wang is there.
 
 ### 18. 你哪里疼？ See a doctor
-- Story: Wang does not come for three days. He has a cold, sends the doctor away and corrects the words of the pharmacist. The sisters bring him a hot bowl with much chili.
-- Pattern: 我……疼. 要 for must. 别 + verb.
-- Words: 疼 (téng), 头 (tóu), 肚子 (dùzi), 医生 (yīshēng), 医院 (yīyuàn), 药 (yào), 感冒 (gǎnmào), 发烧 (fāshāo), 休息 (xiūxi), 舒服 (shūfu), 次 (cì), 别 (bié), 看病 (kàn bìng), 眼睛 (yǎnjing), 身体 (shēntǐ)
-- Sound: o, uo and ou: 我, 国, 头, 走. Real: the label of a medicine (note). Puzzle.
+- Story: Wang does not come for three days ("Wrong. Two and a half."). He has a cold and corrects the doctor. She says 别吃辣, but she is from Shanghai, and that explains it. The sisters bring him a hot bowl with much chili and no tomatoes.
+- Pattern: 我头疼. 别 + verb. 要 for must. 一天三次.
+- Words: 疼 (téng), 头 (tóu), 眼睛 (yǎnjing), 肚子 (dùzi), 感冒 (gǎnmào), 发烧 (fāshāo), 舒服 (shūfu), 医生 (yīshēng), 医院 (yīyuàn), 看病 (kàn bìng), 药 (yào), 次 (cì), 休息 (xiūxi), 别 (bié). To understand: 片, 床, 一口, 多喝热水. 身体 waits for A2.
+- Sound: uo and ou: 多 and 都, 左 and 走, 果 and 狗. Real: the label of a medicine (note), a chat with the school. Puzzle.
 - Signs: 头 医 药 休 息 次 别 心
-- Surprise: the same photo stands beside his bed. He empties the bowl and says for the first time: 对。 The culture page has the legend of the dish, in which an owner cooks for a friend with a cold.
+- Surprise: the same photo stands beside his bed. He empties the bowl and says for the first time: 对。 The culture box has the legend of the dish, in which an owner cooks for an old man with a cold.
 
 ### 19. 喂？ Make a call and leave a message
-- Story: Xiaolan calls her father. He does not answer. She starts the message three times and says that all is well. Then she says the true sentence.
-- Pattern: 给……打电话. 请 + person or verb for a wish. 让 with a gloss only.
-- Words: 给 (gěi), 喂 (wéi), 电话 (diànhuà), 号码 (hàomǎ), 留言 (liúyán), 一会儿 (yīhuìr), 再 (zài), 接 (jiē), 听见 (tīngjiàn), 懂 (dǒng), 问 (wèn), 回来 (huílái), 爱 (ài), 应该 (yīnggāi), 慢慢 (mànmàn)
-- Sound: the melody of a question and of a sentence, with the tones inside. Real: the message in text (chat).
+- Story: Xiaolan calls her father in Yangmei. A neighbour answers: he went to buy tomatoes. In the evening she speaks to his voice mail two times and says 没事. At night she calls a third time, and she says 我有事: Wang is here, he repaired his chair, the chair is still here, come back. She does not say 我爱你, she asks 你吃饭了吗？, and for her that is the same.
+- Pattern: 给 + person + thing. 给妈妈打电话. 再 (one more time) and 还 (still, what else).
+- Words: 喂 (wéi), 接 (jiē), 号码 (hàomǎ), 留言 (liúyán), 听见 (tīngjiàn), 回来 (huílái), 一会儿 (yīhuìr), 给 (gěi), 再 (zài), 还 (hái), 慢慢 (mànmàn), 问 (wèn), 懂 (dǒng), 爱 (ài). To understand: 有事, 有什么事, 幺. 应该 and 让 wait for A2.
+- Sound: a question without 吗 has only its melody: 他回来了 and 他回来了？ Real: the chat with 爸爸 at night, a chat with 林美 that invites her for Friday.
 - Signs: 给 再 接 爱 懂 留 言 码
-- Surprise: the answer comes at night and has three signs: 他在吗？ Then two more: 我来。
+- Surprise: the answer comes at night: 他还在吗？ 他还说“不对”吗？ Then two signs: 我来。
 
-### 20. 老友 Tell a friend about your week (review)
-- Story: the mother of Tom arrives with a notebook full of words. She has learned Chinese for four months, because her son spoke it so well. The father comes with a bag of bamboo shoots. At one table sit two people who cannot stop, and two who do not start.
-- Pattern: review of 7 to 19: last week with 了, times, places, wishes.
-- Words: 上个星期 (shàng ge xīngqī), 以后 (yǐhòu), 开心 (kāixīn), 难过 (nánguò), 故事 (gùshi), 带 (dài), 礼物 (lǐwù), 飞机 (fēijī), 机场 (jīchǎng), 最后 (zuìhòu), 第一 (dì yī), 干杯 (gānbēi), 老友 (lǎoyǒu), 开 (kāi), 祝 (zhù)
-- Sound: one long sentence with all four tones and a natural rhythm. Real: the menu of a new shop in Guangzhou: 李记老友粉. Puzzle.
+### 20. 老友 Tell your story (review)
+- Story: a Friday. The mother of Tom arrives. She has learned Chinese for four months, because her son spoke it so well. He praises her, she says 哪里，哪里！, and he asks 在哪里？ Then he does not say 好. He says 没听懂. At six the father comes with a bag of bamboo shoots. "Sixty-nine." "Wrong! Last Saturday was your birthday." "You didn't forget." "No."
+- Pattern: 第一, 第二, 最后一 with a measure word. 几岁 for a child, 多大 for a grown-up. Review of 7 to 19: last week with 了.
+- Words: 上个星期 (shàng ge xīngqī), 第一 (dì yī), 最后 (zuìhòu), 以后 (yǐhòu), 故事 (gùshi), 老友 (lǎoyǒu), 难过 (nánguò), 飞机 (fēijī), 机场 (jīchǎng), 带 (dài), 礼物 (lǐwù), 开心 (kāixīn), 祝 (zhù), 干杯 (gānbēi). To understand: 哪里，哪里, 酸笋.
+- Sound: lines with the tones 1, 2, 3, 4 in order (中国很大, 开门请进), and one long sentence. Real: the menu of the new shop in Guangzhou, 李记老友粉, with and without tomatoes. A chat: Xiaolan has two tickets, and Tom understands. Puzzle.
 - Signs: 老 友 后 开 第 飞 过 带
-- Surprise: the father serves a bowl without tomatoes. Wang looks into it and says: 不对。西红柿呢？ The last lines: a guest points at the red chair. 这里有人吗？ Xiaolan: 没有。请坐！
+- Surprise: the father serves a bowl without tomatoes. Wang tastes it and says: 不对。西红柿呢？ Xiaolan cries and does not say 没事. She says 我很开心.
+- The end: the last guest is the reader. 这里有人吗？ 没有。请坐！ Then all six ask the reader a question. The last one is 要西红柿吗？, and both answers are right. After it come the task (five minutes with a Chinese speaker) and the check of all 28 things of level A1, with an example and the unit in the key.

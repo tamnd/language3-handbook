@@ -11,3 +11,20 @@ word-seonsaengnim: {show: "an icon: a teacher at a blackboard", search: [icon]}
 word-hwajangsil: {show: "an icon: a toilet", search: [icon]}
 word-angyeong: {show: "an icon: a pair of glasses", search: [icon]}
 word-mun: {show: "an icon: a door", search: [icon]}
+word-chaek: {show: "an icon: a book", search: [icon]}
+word-gabang: {show: "an icon: a backpack", search: [icon]}
+word-usan: {show: "an icon: an umbrella", search: [icon]}
+word-sinbal: {show: "an icon: a sports shoe", search: [icon]}
+word-haendeupon: {show: "an icon: a mobile phone", search: [icon]}
+word-sijang: {show: "an icon: a small shop", search: [icon]}
+word-keopi: {show: "an icon: a hot cup of coffee", search: [icon]}
+word-sagwa: {show: "an icon: an apple", search: [icon]}
+face-seller: {show: "a drawn woman of 58, Korean, short curly hair, an apron and a big shopping bag in her hand", search: [drawing]}
+word-uija: {show: "an icon: a chair", search: [icon]}
+face-fixer: {show: "a drawn man of 55, Korean, a cap and a tape measure", search: [drawing]}
+word-gyeran: {show: "an icon: an egg", search: [icon]}
+word-jigeum: {show: "an icon: a clock", search: [icon]}
+word-jip: {show: "an icon: a house", search: [icon]}
+word-chimdae: {show: "an icon: a bed", search: [icon]}
+word-bul: {show: "an icon: a lamp", search: [icon]}
+word-bam: {show: "an icon: the moon", search: [icon]}
