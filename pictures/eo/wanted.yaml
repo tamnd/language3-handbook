@@ -12,3 +12,7 @@ word-valizo: {show: "an icon: a suitcase on wheels", search: [icon]}
 word-suo: {show: "an icon: a shoe", search: [icon]}
 word-libro: {show: "an icon: a book", search: [icon]}
 word-familio: {show: "an icon: a group of three people", search: [icon]}
+word-lito: {show: "an icon: a bed", search: [icon]}
+word-slosilo: {show: "an icon: a key", search: [icon]}
+word-dusejo: {show: "an icon: a shower", search: [icon]}
+face-marek: {show: a drawn man of 45 with a round face and a big open smile, search: [drawing]}
