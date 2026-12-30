@@ -15,7 +15,7 @@ The story starts in early September and ends in December. Unit 12 is at the end 
 | **Anna** Bell, 29, English, from Leeds, an engineer for software (*kỹ sư*). She works in an office where all speak English. | to live in the street and not only in it | She says *dạ* when she does not understand. | Her contract ends in November. She has a ticket to England for 29 November and tells nobody. Lan finds it in unit 12. |
 | **Minh**, 40, sells coffee from a cart | a small shop with a roof, so that his wife can come home and cook there | He gives too much away and counts badly. | He never drinks coffee. One glass, and he does not sleep. The reader sees it in unit 3, he says it in unit 11. |
 | **Lan**, 16, daughter of Minh, at school | to draw and to go to England one day | She corrects everybody. She sleeps in class. | She draws a comic about the alley each night. Anna is in the middle of it. It comes out in units 14 and 15. |
-| **Cô Tư**, 55, sells bánh mì. Her own name is Kim. | to speak with her grandson Leo, 6, who lives in Australia and speaks only English | She asks everything and tells everything. | She learns English in an evening class. So she understood Anna on the phone and knew about the ticket from the start. It comes out in unit 17. |
+| **Cô Tư**, 55, sells bánh mì. Her own name is Kim. | to speak with her grandson Leo, 6, who lives in Australia and speaks only English | She asks everything and tells everything. | She learns English in a language school, some afternoons after the bread is sold. So she understood Anna on the phone and knew about the ticket from the start. It comes out in unit 17. |
 
 Small parts: **Hoa**, 35, the landlady of Anna, always in a hurry. **Nam**, 24, a student who drives a motorbike taxi. **Hạnh**, 38, wife of Minh and mother of Lan, cooks in a restaurant in Vũng Tàu and comes home one Sunday in the month. **Leo**, 6, only on the phone. **Mực**, the black dog of the alley, belongs to nobody and to all. His name means "ink" and "squid".
 
@@ -26,20 +26,27 @@ Keep this table in each line. A person can break it only as a joke, and then the
 | Speaker | to Anna | to Minh | to Lan | to cô Tư | to Hoa | to Nam |
 | --- | --- | --- | --- | --- | --- | --- |
 | Anna | | em, anh Minh | chị, em | con, cô Tư | em, chị Hoa | chị, em |
-| Minh | anh, em | | ba, con | em, chị Tư | anh Minh, chị Hoa (no word for "I") | anh, em |
+| Minh | anh, em | | ba, con | em, chị Tư | no word for "I", chị Hoa | anh, em |
 | Lan | em, chị | con, ba | | con, cô Tư | con, cô Hoa | em, anh Nam |
 | Cô Tư | cô, con | chị, em | cô, con | | cô, con | cô, con |
 | Hoa | chị, em | no word for "I", anh Minh | cô, con | con, cô Tư | | chị, em |
 | Nam | em, chị | em, anh Minh | anh, em | con, cô Tư | em, chị Hoa | |
 
-The narrator writes *Anna* and *Lan* without a word before the name, and *anh Minh, cô Tư, chị Hoa, Nam*.
+The first word is "I", the second is "you". The small parts:
+
+- **Hạnh** and Minh: she says *em, anh*, and he says *anh, em*. Hạnh and Lan: *má, con*, and Lan says *con, má*. Hạnh says *chị, em* to Anna, Hoa and Nam, and they say *em, chị Hạnh*. To cô Tư she says *em, chị Tư*, and cô Tư says *chị, em*.
+- **Leo**: cô Tư says *bà, con* to him. He speaks English, until he learns to say *con, bà*.
+- To a stranger each person uses the word for the age. To the whole chat group Anna says *em*, and the group is *cả nhà*.
+
+The narrator writes *Anna*, *Lan*, *Nam* and *Leo* without a word before the name, and *anh Minh, cô Tư, chị Hoa, chị Hạnh*.
 
 ## The language
 
 - Speech and words of Ho Chi Minh City: *ba, má, ngàn, mắc, trái, heo, ốm* (thin), *mập, đậu phộng, muỗng, chén, ly, tô, quẹo, tới, dù, kiếng, nha, nè, hả*. Say the northern word once if the reader will meet it: *nghìn, đắt, quả, lợn, gầy, lạc, thìa, bát, cốc, rẽ, đến, ô, kính, nhé*.
-- Write *không*. Say once that people in the street say *hông*. Spell with *y* in *kỹ sư, Mỹ, ký*, and *hoà, khoẻ, thuỷ* in the style of the schools.
+- Write *không*. Say once, in unit 11, that people in the street say *hông*. Spell with *y* in *kỹ sư, Mỹ, ký*, and *hoà, khoẻ, thuỷ* in the style of the schools.
 - A younger person starts an answer with *dạ*. *Ạ* at the end is right, but use it less than *dạ*. Nobody says *tôi* in the alley.
 - *Hỏi* and *ngã* have one sound in the south, but two marks. Heights: ngang 3.6 3.6, huyền 2 1, sắc 3.5 5, hỏi and ngã 2 1.4 4, nặng 2 1 2. A syllable that ends in *p, t, c, ch* has only sắc (4 5) or nặng (2 1).
+- After most vowels a final *t* sounds as *c* and a final *n* as *ng*. A final *nh* sounds as *n*, and *ch* as *t*. *D* and *gi* sound as "y", and many people say *v* in the same way when they do not speak with care. Never make an exercise for the ear with two words that sound the same here, such as *cát* and *các*, or *mả* and *mã*. The chapter `languages/vi/en/04-final-sounds.md` has the table.
 - Do not teach a word from a later unit without a gloss. Words glossed in a unit are not learned. The lists below are the learned words.
 
 ## The units
@@ -103,7 +110,7 @@ The narrator writes *Anna* and *Lan* without a word before the name, and *anh Mi
 - Comes back: *cho, bao nhiêu, mắc quá, bớt, con này, cái đó*.
 - Surprise: Anna buys all three. The word was *cà phê*: Minh had no coffee left.
 
-### 7. Vì sao "cô Tư"?
+### 7. Tại sao "cô Tư"?
 
 - Goal: say who is in your family, and choose the word for a person.
 - Happens: Lan shows Anna a family photo. Nobody is "number one", and cô Tư, "Aunt Four", is the third child. Lan misses her mother.
@@ -119,7 +126,7 @@ The narrator writes *Anna* and *Lan* without a word before the name, and *anh Mi
 - Happens: Lan and Anna want to meet. Anna mixes *thứ ba* (Tuesday, and also "the third") and *ba giờ* (three o'clock). She waits alone on the wrong day.
 - Pattern: *Mấy giờ? Bảy giờ rưỡi. Lúc ... Thứ mấy?* The days from *thứ hai* to *chủ nhật*.
 - Words: *giờ, rưỡi, lúc, hôm nay, ngày mai, thứ, chủ nhật, sáng, trưa, chiều, tối, gặp, đợi, bận, rảnh*.
-- Sound: *d* (as "y") and *đ*. Real: ticket (cinema, with day and time). Culture: *trưa*, the hours when the city sleeps, and time that is made of rubber (*giờ dây thun*).
+- Sound: *d* (as "y") and *đ*. Real: ticket (cinema, with day and time). Culture: where *sáng, trưa, chiều* and *tối* begin and end, and time that is made of rubber (*giờ dây thun*). The sleep at noon belongs to unit 9.
 - Comes back: the numbers, *mấy, không phải, ở đâu, ly thứ ba* of unit 1.
 - Surprise: While Anna waits, cô Tư comes out of a language school with a book under her arm. "*Cô đi bán bánh mì!*" She has no bread with her.
 
@@ -149,7 +156,7 @@ The narrator writes *Anna* and *Lan* without a word before the name, and *anh Mi
 - Happens: At the cart each one says what he wants. Anna says for the first time *Em không hiểu* and not *dạ*. Minh looks at the sign on the empty shop.
 - Pattern: *muốn, thích, cần* + verb or thing. The question *... không?* and the answer with the verb: *Thích. Không thích.*
 - Words: *muốn, thích, cần, biết, hiểu, nói, tiếng* (language)*, hát, vẽ, thử, tại sao, vì, quán, bí mật*.
-- Sound: *kh* and *h*, and *không* with closed lips at the end. Real: sign (*Cho thuê*, for rent). Culture: the many kinds of a *quán*.
+- Sound: *kh* and *h*, and *không* with closed lips at the end. Say here that people in the street say *hông*. Real: sign (*Cho thuê*, for rent). Culture: the many kinds of a *quán*.
 - Comes back: *dạ, cà phê, uống, hả, mấy giờ, ngủ, thức dậy, má*.
 - Surprise: Minh tells his secret: he does not drink coffee, because then he does not sleep. Anna promises to be silent. The whole alley knows it already.
 
@@ -166,10 +173,10 @@ The narrator writes *Anna* and *Lan* without a word before the name, and *anh Mi
 ### 13. Ăn chay được không?
 
 - Goal: say what you can and cannot eat.
-- Happens: Anna invites the alley to lunch. She cannot eat peanuts, Nam eats no fish, Hoa eats nothing hot, and cô Tư eats no meat today. Lan is silent and does not eat.
+- Happens: Anna invites the alley to lunch. She cannot eat peanuts, Nam eats no fish, Hoa eats nothing spicy (*cay*), and cô Tư eats no meat today. Lan is silent and does not eat.
 - Pattern: *ăn được, không ăn được, ... được không?* *Không có ...*
 - Words: *được, món, cơm, thịt, heo, bò, gà, đậu phộng, nước mắm, cay, mặn, ngọt, ngon, ăn chay*.
-- Sound: nặng and huyền: *lạ, là*. Real: menu (with small signs for hot and meatless). Culture: the meatless days of the moon, on the 1st and the 15th.
+- Sound: nặng and huyền: *lạ, là*. Real: menu (with small signs for spicy and meatless). Culture: the meatless days of the moon, on the 1st and the 15th.
 - Comes back: *cá, tôm, rau, trứng, cho, hay, thích, thứ, bao nhiêu*.
 - Surprise: One thing on the menu is right for all: plain *bánh mì*. It comes from the stand of cô Tư.
 
@@ -190,7 +197,7 @@ The narrator writes *Anna* and *Lan* without a word before the name, and *anh Mi
 - Pattern: adjective without *là*: *Anh Minh cao.* *Rất* before, *lắm* after, *hơi* before.
 - Words: *cao, thấp, mập, ốm* (thin)*, trẻ, già, tóc, dài, ngắn, mắt, kiếng, hiền, vui, rất, lắm, hơi*.
 - Sound: *r* and *g*: *rất, già, gà* (*gi* sounds as "y" in the south). Real: note (Lan looks for her notebook). Culture: why people say *mập* to your face, and what it means.
-- Comes back: *ảnh, chỉ, cổ, bả, vẽ, giống, kỹ sư, bán, có*.
+- Comes back: *ảnh, chỉ, cổ, bả* of unit 2*, vẽ, kỹ sư, bán, có*. *Giống* had only a gloss in unit 3, so gloss it again.
 - Surprise: The woman on each page has long hair and a speech bubble that says only *Dạ!* It is Anna. The last page is empty, with one line: *Chị về Anh hả?*
 
 ### 16. Nếu trời mưa
@@ -201,7 +208,7 @@ The narrator writes *Anna* and *Lan* without a word before the name, and *anh Mi
 - Words: *trời, mưa, nắng, gió, lạnh, mát, mặc, áo, quần, dép, áo mưa, dù, ướt, nếu, thì*.
 - Sound: sắc and ngang in a question: the voice must not go up on *mưa*. Real: chat (the boss of Anna, in Vietnamese). Culture: the two seasons of the south.
 - Comes back: *trong, trên, dưới, cái, của ai, nóng, quá, về nhà*.
-- Surprise: The boss writes: *Nếu em muốn, em ở lại một năm nữa.* (If you want, stay one more year.) Anna does not answer yet. The phone is wet, and she sneezes.
+- Surprise: The boss writes: *Nếu em muốn thì em ở lại một năm nữa.* (If you want, stay one more year. Gloss *ở lại*, and *năm* for "year".) Anna does not answer yet. The phone is wet, and she sneezes.
 
 ### 17. Em bị đau đầu
 
@@ -209,7 +216,7 @@ The narrator writes *Anna* and *Lan* without a word before the name, and *anh Mi
 - Happens: Anna is ill after the rain. In the pharmacy a tourist needs help, and nobody understands him.
 - Pattern: *đau* + part of the body. *Bị* for a bad thing. *Nên* for advice.
 - Words: *đau, đầu, bụng, họng, lưng, bị, sốt, ho, thuốc, viên, nhà thuốc, bác sĩ, nên, nghỉ, khoẻ*.
-- Sound: *th* and *t*: *thuốc, tuốt*. Real: note (the label of a medicine: *ngày 2 lần, mỗi lần 1 viên*). Culture: the pharmacy, green oil and *cạo gió*.
+- Sound: *th* and *t*: *thư* (letter)*, Tư*. Real: note (the label of a medicine: *ngày 2 lần, mỗi lần 1 viên*). Culture: the pharmacy, green oil and *cạo gió*.
 - Comes back: *uống, mấy, sáng, tối, không phải là bác sĩ* of unit 2*, hiểu, tiếng, cần*.
 - Surprise: Cô Tư speaks with the tourist in English. Then she turns to Anna: "And you, my dear, you should tell us about that ticket."
 
@@ -227,7 +234,7 @@ The narrator writes *Anna* and *Lan* without a word before the name, and *anh Mi
 
 - Goal: read a chat, a sign and a menu, and answer a message.
 - Happens: The chat group *Hẻm 45* is silent when Anna comes in. Then Hoa sends a message to the wrong person: *Đừng nói với Anna!* (Do not tell Anna!)
-- Pattern: the small words at the end: *ạ, nha, nhé, vậy, hả*. *Đừng* with a gloss.
+- Pattern: the small words at the end: *ạ, nha, nhé, vậy, hả*. *Đừng* + verb: do not.
 - Words: *tin nhắn, gửi, trả lời, mời, mở cửa, đóng cửa, cấm, giảm giá, miễn phí, khai trương, nha, nhé, vậy, đừng*.
 - Sound: the melody of the small words. Real: chat, sign and menu, all three. Culture: writing without marks and in short forms (*ko, dc, vs*).
 - Comes back: *quán, thuê, thứ bảy, mấy giờ, bí mật, món*.
