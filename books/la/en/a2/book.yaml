@@ -1,0 +1,16 @@
+name: la-from-en-a2
+target: la
+learner: en
+level: A2
+own_name: Lingua Latīna
+title: Latin for English speakers
+subtitle: A pot with a name
+state: draft
+cover: cover
+cover_size: 60
+people:
+  felix: {name: Fēlīx, age: 23, voice: m1, about: "He comes from Gades in Hispania and works in the tavern. He learned to read this summer, and now he reads everything, aloud."}
+  tacita: {name: Tacita, age: 20, voice: f1, about: "She was a slave in the tavern until yesterday. Her name means silent, and she talks all day. She does not know where she was born."}
+  hilara: {name: Hilara, age: 45, voice: f2, about: "The tavern is hers. Her name means cheerful. She has laughed once, and she has something to say that she does not say."}
+  albus: {name: Albus, age: 9, voice: m1, about: "He is a raven, and he repeats what he hears at the worst moment. His name means white. He is black."}
+  verus: {name: Vērus, age: 30, voice: m2, about: "He is the brother of Fēlīx and sells oil. His name means true. He has paid his debts, and he likes to talk about the weather."}
