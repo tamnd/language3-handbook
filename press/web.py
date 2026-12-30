@@ -181,7 +181,7 @@ def inner(b, learner):
 MAKE = {
     "step": step, "talk": lambda b, learner: {"rows": [person(x) for x in rows(b.lines)]}, "words": words, "pattern": pattern, "mistake": mistake, "say": say, "role": role,
     "real": real, "write": write, "puzzle": puzzle, "tones": heights, "pitch": heights, "story": story, "picture": picture, "pictures": picture, "try": exercise, "exercise": exercise,
-    "ladder": table(("text", "meaning", "note")), "examples": table(("text", "meaning")), "signs": table(("text", "reading", "meaning", "about", "words")), "can": table(("goal", "text")),
+    "ladder": table(("text", "meaning", "note")), "examples": table(("text", "meaning")), "signs": table(("text", "reading", "meaning", "about", "words")), "can": table(("goal", "text")), "recall": table(("text", "answer")),
     "p": lines_of_text, "ul": lines_of_text, "ol": lines_of_text, "table": lines_of_text, "big": lambda b, learner: {"rows": [spans(x) for x in rows(b.lines)]},
 }
 

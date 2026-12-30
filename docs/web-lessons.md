@@ -57,6 +57,7 @@ Each block has a `kind`. It can have a `title` and a `track`. The kinds are the 
 | `ladder` | `rows` with `text`, `meaning`, `note` |
 | `examples` | `rows` with `text`, `meaning` |
 | `signs` | `rows` with `text`, `reading`, `meaning`, `about`, `words` |
+| `recall` | `rows` with `text`, the situation, and `answer`. It stands before the first `step`, and the online lesson starts with it |
 | `can` | `rows` with `goal`, `text` |
 | `tones` | `rows` with `text`, `meaning`, `name` and `heights`, numbers from 1 to 5 |
 | `pitch` | `rows` with `text`, `meaning`, `beats` and `heights`, 5 for high and 2 for low |

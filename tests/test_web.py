@@ -63,6 +63,10 @@ class Blocks(unittest.TestCase):
         self.assertEqual([x["answer"]["right"] for x in b["items"]], [[[["a"]]], [[["b"]]]])
         self.assertEqual(b["text"][0]["rows"], [["Choose."]])
 
+    def test_recall(self):
+        b = web.block(lesson.Block("recall", lines=["You see a man of 40. | *Em chào anh.*", ""]), "en")
+        self.assertEqual(b["rows"], [{"text": ["You see a man of 40."], "answer": [{"target": ["Em chào anh."]}]}])
+
     def test_real(self):
         b = one("::: real chat | Lan\nChào!\nChào em! | me\n:::")
         self.assertEqual((b["form"], b["title"], b["rows"]), ("chat", ["Lan"], [{"text": ["Chào!"]}, {"text": ["Chào em!"], "me": True}]))
