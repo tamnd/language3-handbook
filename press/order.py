@@ -73,5 +73,7 @@ def key(word, reading, target):
         text = re.sub(r"^[oa]s? (?=\w)", "", text)
     if target == "fr":      # "le livre" stands under l and "l'eau" under e. œ counts as oe
         text = re.sub(r"^(?:l['’]|(?:le|la|les|un|une|des|du) )(?=\w)", "", text).replace("œ", "oe").replace("æ", "ae")
+    if target == "it":      # "il libro" stands under l, and "l'amico" under a
+        text = re.sub(r"^(?:(?:il|lo|la|i|gli|le|un|uno|una) (?=\w)|(?:l|un)['’](?=\w))", "", text)
     letters = "".join(c for c in unicodedata.normalize("NFD", text) if c.isalpha() or c == " ")      # a macron or an accent does not count
     return letters.strip(), text

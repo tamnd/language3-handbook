@@ -1,0 +1,2 @@
+- Added: units 11 to 15 of the Spanish course for Chinese speakers: the family, a run after a truck, what people like, how people look and feel, and a whole day.
+- Changed: units 13 and 15 of the Spanish course for English speakers have shorter explanations.

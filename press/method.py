@@ -13,14 +13,14 @@ import unicodedata
 
 from . import lesson
 from .book import Book
-from .lesson import LessonError, fields, plain, song_parts, task_parts, write_parts
+from .lesson import FIRST_LEVELS, LessonError, fields, plain, song_parts, task_parts, write_parts
 from .levels import earlier
 
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
 SIGNS = {"zh", "ja"}             # no spaces between the words
-ENDS = {"en", "es", "fr", "pt", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
-ARTICLES = {"en": {"a", "an", "the"}, "es": {"el", "la", "los", "las", "un", "una", "unos", "unas"}, "fr": {"le", "la", "les", "un", "une", "des", "du"}, "pt": {"o", "a", "os", "as", "um", "uma", "uns", "umas"}, "eo": {"la"}}     # `el limón` in a word list is also `un limón` in a text
+ENDS = {"en", "es", "fr", "pt", "it", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
+ARTICLES = {"en": {"a", "an", "the"}, "es": {"el", "la", "los", "las", "un", "una", "unos", "unas"}, "fr": {"le", "la", "les", "un", "une", "des", "du"}, "pt": {"o", "a", "os", "as", "um", "uma", "uns", "umas"}, "it": {"il", "lo", "la", "i", "gli", "le", "un", "uno", "una"}, "eo": {"la"}}     # `el limón` in a word list is also `un limón` in a text
 GLUED = {"ko"}                   # small words and endings stand at the end of a word without a space
 TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
@@ -82,6 +82,8 @@ def finder(word, target):
             form = re.sub(r"^[oa]s? (?=\w)", "", form)
         if target == "fr":      # "l'eau" is also in "un verre d'eau"
             form = re.sub(r"^l['’](?=\w)", "", form)
+        if target == "it":      # "l'amico" is also in "un amico" and "gli amici"
+            form = re.sub(r"^(?:l|un)['’](?=\w)", "", form)
         parts = re.split(r"[ -]", form) if target not in SIGNS else [re.sub(r"\s", "", form)]
         if target in SIGNS:
             stem = parts[0][:-1] if target == "ja" and len(parts[0]) > 1 and re.search(r"[うくぐすつぬぶむるい]$", parts[0]) else parts[0]
@@ -171,9 +173,11 @@ def check(book, unit, before):
     start = "first" if n == 1 else "recall"
     if not blocks or blocks[0].kind != start:
         say(faults, 1, f"the unit opens with {start}")
-    for b in blocks:
+    for i, b in enumerate(blocks):
         if b.kind != "recall":
             continue
+        if n == 1 and (i != 1 or book.level in FIRST_LEVELS):
+            say(faults, b.line, "unit 1 has a recall only from level A2, directly after first")
         rows = [(b.line + i, *fields(x, 2)[:2]) for i, x in enumerate(b.lines, 1) if x.strip()]
         if len(rows) != 4 or not all(x[1] and x[2] for x in rows):
             say(faults, b.line, "recall has four lines, each with a situation and its answer")

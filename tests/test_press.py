@@ -2,6 +2,7 @@
 
 import json
 import pathlib
+import re
 import shutil
 import tempfile
 import unittest
@@ -48,6 +49,24 @@ class Lesson(unittest.TestCase):
         book = Book(ROOT / "books/vi/en/a1")
         table = lesson.blocks(["| a | b |", "| --- | --- |", "| c | d |"])[0]
         self.assertEqual((table.kind, tracks.lines_of(table, book)), ("table", []))
+
+    def test_a_table_can_have_empty_cells(self):
+        """An empty cell in the corner keeps its column, and a head with only empty cells is no head."""
+        rows = lambda *lines: lesson.blocks([lines[0], "| --- | --- | --- |", *lines[1:]])[0].lines
+        self.assertEqual(rows("| | he | she |", "| near | hic | haec |"), [["", "he", "she"], ["near", "hic", "haec"]])
+        self.assertEqual(rows("|| he | she |", "| near | hic ||", "| far |"), [["", "he", "she"], ["near", "hic", ""], ["far", "", ""]])
+        self.assertEqual(rows("| | | |", "| 1 | 2 | 3 |"), [["", "", ""], ["1", "2", "3"]])
+        book = Book(ROOT / "books/vi/en/a1")
+        plain, headed = (lesson.blocks([x, "| --- | --- |", "| 1 | 2 |"])[0] for x in ("| | |", "| | b |"))
+        self.assertEqual([Writer(book).b_table(x, 1).startswith("#plaintable(head: true") for x in (plain, headed)], [False, True])
+        self.assertEqual(["<thead>" in Epub(book).b_table(x, 1) for x in (plain, headed)], [False, True])
+
+    def test_a_line_after_the_sounds_stays_with_them(self):
+        """In Korean unit 6, the line about two sounds stood alone at the left, over the cards to play."""
+        book = Book(ROOT / "books/vi/en/a1")
+        parts = lambda *lines: [x.endswith("glue: true)") for x in re.split(r" \+ (?=[nwa]\()", Writer(book).items(lesson.blocks(lines), 1))]
+        self.assertEqual(parts("::: say", "a | b", ":::", "About a.", "::: role", "You", "- Ask.", ":::"), [True, False, False])
+        self.assertEqual(parts("Now play it.", "::: role", "You", "- Ask.", ":::"), [True, False])
 
 
 class Song(unittest.TestCase):
@@ -115,6 +134,17 @@ class Meanings(unittest.TestCase):
             self.assertEqual(found["xoa"], [("one", 1), ("two", 2)])
 
 
+class LinePicture(unittest.TestCase):
+    def test_a_whole_line_stands_below_its_word(self):
+        with tempfile.TemporaryDirectory() as t:
+            folder = pathlib.Path(t) / "sjn/en/f2"
+            shutil.copytree(ROOT / "books/sjn/en/f2", folder)
+            book = Book(folder, ROOT / "pictures")
+            self.assertEqual([book.wide(x) for x in ("word-teng-line-4", "word-teng-daer", "", None)], [True, False, False, False])
+            block = next(b for x in book.lessons for b in x.blocks if b.kind == "words" and "word-teng-line-4" in "".join(b.lines))
+            self.assertIn("wide: true", Writer(book).b_words(block, 6))
+
+
 class Order(unittest.TestCase):
     """The list of all words has the order of a dictionary of its language."""
 
@@ -127,6 +157,7 @@ class Order(unittest.TestCase):
             "es": "año árbol nada niño noche ñu ojo",
             "fr": "un_ami la_baguette ça le_café c'est_ça la_clé l'eau l'école une_lettre le_livre un_nœud non l'œuf l'ordre où une_page du_pain",
             "pt": "a_água amigo a_avó o_avô cá o_café a_irmã_mais_velha o_irmão a_mãe não o_nariz o_pão o_pau a_rede tu",
+            "it": "l'acqua un'amica l'amico il_biglietto il_caffè c'è chi la_città gli_gnocchi i_guanti il_libro lo_zio",
             "ko": "가 가나 각 까 나 물 사과 우유",
             "en": "bus_driver bye my Sunday to_go",
             "ja": "ありがとう いいえ {絵|え} {鍵|かぎ} かさ {学校|がっこう} コーヒー この タオル {誰|だれ} {日本|にほん} はい",
@@ -164,6 +195,44 @@ class Pages(unittest.TestCase):
             starts, last = query("<starts>"), query("<last>")
         return [b - a - 1 for a, b in zip(starts, [*starts[1:], last])]
 
+    def typst(self, code, name="<x>"):
+        """The metadata with this label in a page of Typst code."""
+        with tempfile.TemporaryDirectory() as t:
+            root = pathlib.Path(t)
+            shutil.copytree(ROOT / "press/icons", root / "icons")
+            shutil.copy(ROOT / "press/book.typ", root)
+            (root / "main.typ").write_text('#import "book.typ": *\n#set page(paper: "a4", margin: (left: L, right: R, top: TOP, bottom: BOT))\n' + code, encoding="utf-8")
+            return [x["value"] for x in json.loads(typst.query(root / "main.typ", name, ignore_system_fonts=True))]
+
+    def test_contents_and_people_have_two_pages_at_most(self):
+        """The people of a book stand together. In release 0.1.7 the last people of a list stood alone on a page."""
+        text = "She cooked for her sister, and now she has her own shop in the city. She asks nobody for help."
+        unit = "(unit: {}, title: [Where are you from?], subtitle: [Say where you are from, and what you are not], goals: ([say where you are from, and ask others],) * 4)"
+        person = f'(name: [Xiaomei], age: "28", about: [{text}], face: none)'
+        cases = [(n, k) for n in (3, 6, 10, 15, 20, 24, 32, 36) for k in (4, 6, 7, 10)]
+        code = "".join(f'#context [#metadata(here().page()) <x>]\n#front(contents: [Contents], people: [People], units: ({", ".join(unit.format(i + 1) for i in range(n))},), items: ({person},) * {k})\n#pagebreak()\n' for n, k in cases)
+        starts = self.typst(code + "#context [#metadata(here().page()) <x>]\n" + "".join(f"#[x#label-of({i}, 1)]" for i in range(1, 37)))
+        pages = {case: b - a for case, a, b in zip(cases, starts, starts[1:])}
+        self.assertEqual({k: v for k, v in pages.items() if v > 2}, {})
+        self.assertEqual([pages[x] for x in ((3, 4), (10, 6), (15, 4), (36, 10))], [1, 1, 1, 2])
+
+    def test_the_start_of_a_unit_stays_on_one_page(self):
+        """Unit 1 of a book from level A2 has a guess and four questions. The line under the people goes up for them."""
+        steps = "(" + "(skill: \"listen\", name: [Listen], title: [The first guest]), " * 8 + ")"
+        more = "first(head: [Guess])[A sign on a door. Can you go in now, or only tomorrow? Guess, then listen.] + v(3mm) + recall(head: [Do you still know?], about: [Answer from memory.], items: ([You want one bowl of noodles, not too hot.],) * 4) + [#context [#metadata(here().position().y / 1mm) <x>]]"
+        code = f"#opener(first: {more}, steps: {steps}, unit: 1, name: [Unit 1], title: [Open], subtitle: [Say what is done], goals: ([say what is done already, and what is not yet],) * 4, goals-label: [Goals], running: [Open])\n#[x#label-of(1, 1)]" + "".join(f"#[x#label-of(1, {i})]" for i in range(2, 9))
+        self.assertEqual([x < 290 for x in self.typst(code)], [True])
+
+    def test_signs_are_larger_on_a_page_with_room(self):
+        """The large signs must not need one more page, and all signs of a list have one size."""
+        signs = "signs(((sign: [A], reading: [a], meaning: [one], about: [], small: false, more: []),) * 8).flatten()"
+        self.assertEqual(self.pages(signs, f"w(block(height: (ROOM - 100) * 1mm)) + {signs}", f"w(block(height: (ROOM - 130) * 1mm)) + {signs}"), [1, 1, 1])
+        text = "#let sign(n) = (sign: [A], reading: [a#context [#metadata(here().position().x / 1mm) <x>]], meaning: [one], about: [], small: false, more: [])\n"
+        code = "".join(f"#flow({x}signs((sign(1),) * 8).flatten())\n#pagebreak()\n" for x in ("", "w(block(height: AREA - 105mm, width: 100%)) + "))
+        at = self.typst(text + code)
+        self.assertEqual([len({round(x, 1) for x in at[i:i + 8]}) for i in (0, 8)], [2, 2])
+        self.assertAlmostEqual(at[0] - at[8], 8, 1)
+
     def test_a_unit_ends_at_the_end_of_the_page(self):
         self.assertEqual(self.pages("part(ROOM)", "part(ROOM + 5)", "part(ROOM) + part(ROOM)", "part(ROOM) + part(ROOM) + part(10)"), [1, 2, 1, 2])
 
@@ -173,6 +242,22 @@ class Pages(unittest.TestCase):
         self.assertLessEqual(max(self.pages(*some)), 3)
         chain = [f"part({a}) + part(60, chain: \"talk\") + part(60, chain: \"talk\") + part({b}, alone: true) + w(block(height: 40mm))" for a in range(20, 220, 60) for b in (60, 120)]
         self.assertLessEqual(max(self.pages(*chain)), 3)
+
+    def test_a_long_talk_goes_on_in_the_next_column_and_on_the_next_page(self):
+        """A talk of 16 to 34 lines is higher than one column, and it can start at each height of the page."""
+        text = "#let line(i) = (person: calc.rem(i, 2), target: [When I was twenty-four, I opened my own café. It was full every day.#context [#metadata((i, here().page(), here().position().x / 1mm, here().position().y / 1mm)) <x>]], notes: ())\n"
+        cases = [(before, n) for before in (0, 90, 170, 230) for n in (6, 16, 20, 34)]
+        talk = "talk(title: [The first café], people: ((n: 0, name: [Linh], face: none), (n: 1, name: [Sam], face: none)), lines: range({}).map(line), translation: [{}]).flatten()"
+        code = "".join(f"#flow(step(unit: {i}, n: 1, name: [Listen], title: [Rain]) + w(block(height: {before}mm, width: 100%)) + {talk.format(n, 'It was full every day. ' * 40)} + n(block(height: 30mm)))\n#pagebreak()\n" for i, (before, n) in enumerate(cases))
+        at = self.typst(text + code)
+        for before, n in cases:
+            lines, at = at[:n], at[n:]
+            self.assertEqual([x[0] for x in lines], list(range(n)))
+            place = [(page, x > 105, y) for _, page, x, y in lines]
+            self.assertEqual(place, sorted(place), (before, n))         # down the left column, down the right column, then the next page
+            self.assertLess(max(y for *_, y in lines), 280, (before, n))
+            self.assertLessEqual(lines[-1][1] - lines[0][1], 1 if n < 30 else 2, (before, n))
+        self.assertEqual(at, [])
 
     def test_the_last_step_leaves_the_second_column_empty(self):
         """The last units of a book end with a long check of oneself."""
