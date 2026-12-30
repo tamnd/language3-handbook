@@ -6,6 +6,8 @@ This is the plan for level A2: 24 units, for a reader who has finished the first
 
 The first book ended on a Sunday in October. On Monday the postman brings an envelope to *Radio Tres Calles*. The stamp on it is thirty years old, and it comes from Veracruz. In it a child has written the right answer: *Eres mi voz.* Under it stands only *N., 9 años*.
 
+How did she hear a small station of one quarter from the sea? She did not. That summer she stayed with an aunt three streets from the studio. She heard the programme for one week and wrote when she was at home again.
+
 The old poster of the programme promised something: who sends the right answer speaks the next riddle on the radio. One child did it, and nobody ever answered her. **Who is N., and does she still want to?**
 
 The truth: N. is Nora, now 39. She waited for an answer for one year. Then she decided that the radio had lied, and that a voice is something to lend and never to give. She teaches at the dubbing school in Mexico City, twenty minutes from the shop. She is the strict teacher who failed Abril: "You copy every voice. Where is yours?" She could ask herself the same.
@@ -55,13 +57,13 @@ Under her answer Nora began her own riddle, the one for the prize. The rain of t
 
 It is a Sunday in June, eight o'clock, in the kiosk. *¿Quién soy?* is on the air again, from a telephone and one good microphone. Nora speaks her riddle, and Luz María asks the last line together with her. The crowd has six wrong answers. The right one comes from Fermín, who shouts it and is the first to be surprised. For once he knew, and did not say *casi*.
 
-Hà does not go back for good, and she does not stay for good. She has written a letter by hand, with all the answers that she owed, and brings it to Huế herself. She arrives before the letter that she posted in unit 12.
+Hà does not go back for good, and she does not stay for good. She has written a letter by hand, with all the answers that she owed, and brings it to Huế herself. She arrives before the letter that she posted in unit 12, in March.
 
 For the third book: at night there is light in the old house of *Radio Tres Calles*, and it has been empty for thirty years.
 
 ## The units
 
-Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a unit. With those of the first book they make about 620. The names in "Covers" are those of `levels/es.yaml` without the start `a2-`.
+Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a unit. These 336 words and the 263 of the lists of the first book make 599. The tables of the first book with numbers, days and months bring them to about 660. The names in "Covers" are those of `levels/es.yaml` without the start `a2-`.
 
 | Unit | Happens, and the last line | Pattern | Words | Covers |
 | --- | --- | --- | --- | --- |
@@ -76,7 +78,7 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a un
 | **9. Dormíamos cuando paró** | The bus stops in the mountains, and nobody knows why. Fermín repairs it with a pencil. Nobody finds out whether it was broken. | *dormía cuando paró* | el conductor, la montaña, la carretera, el motor, el humo, el aviso, los pasajeros, subir, bajar, parar, de repente, el retraso, romperse, funcionar | two-pasts, problem, hear-announcement, tell-past |
 | **10. Me encanta el viento** | Veracruz. The north wind takes the hat, the map and the room key. In the hotel there is one room, with four beds and Ofelia's voice. | *me encanta, me falta, me parece* | el viento, la nube, el sol, la playa, el mar, el puerto, el hotel, la habitación, la reservación, la toalla, el piso, el mapa, cruzar, el puente | doler-parecer, service, hear-way |
 | **11. El perico** | The old house. On the wall of the yard stands line 3, at the height of a child. The parrot says line 4, and then one hundred times *¡Llegas tarde!* Abril meets somebody who copies voices better than she does. | *más que, tan como* | el perico, el pájaro, el ala, la altura, igual, diferente, peor, tan, menos, la jaula, la pintura, el dueño, inteligente, orgulloso | compare, tell-compare, write-describe |
-| **12. Querida abuela** (review) | On the way home Hà writes to Huế, five pages about the wind and one line about the question. Chayo's last sentence: the father of N. went to sea, and she went with him, to Buenos Aires. | units 7 to 11 | la tarjeta postal, el barco, mudarse, el país, el mundo, describir, la arena, la ola, por eso, al final, luego, mojado, tranquilo, la despedida | read-story, write-past, join, experience |
+| **12. Querida abuela** (review) | March. On the way home Hà writes to Huế, five pages about the wind and one line about the question. Chayo's last sentence: the father of N. went to sea, and she went with him, to Buenos Aires. | units 7 to 11 | la tarjeta postal, el barco, mudarse, el país, el mundo, describir, la arena, la ola, por eso, al final, luego, mojado, tranquilo, la despedida | read-story, write-past, join, experience |
 | **13. ¿Vos sos la Voz?** | Lautaro calls while his bread is in the oven. He tells of the girl who never stopped to talk. The bread burns, line 5 is safe. | *la niña que ...*; *vos tenés* to hear | el panadero, el horno, quemarse, la harina, reconocer, el compañero, conocer, mandar, la grabación, el acento, distinto, el barrio, la costumbre, che | vos, que-relative, phone |
 | **14. Pon el coco** | Marisol makes a dessert for the programme. She takes the two halves of a coconut that lie in the shop. Fermín eats three pieces, praises it, and asks for his horse. | *pon, haz, sal, ponlo* | la receta, la leche, la mantequilla, la olla, el cuchillo, la cuchara, cortar, mezclar, hervir, probar, el postre, dulce, el pedazo, la taza | command-tu, read-rules, pronoun-place |
 | **15. Quiero que descanse** | Fermín falls from the ladder, because he wanted to clean the clock. He may lie for a week. He tells the doctor what is wrong with the bed. For the first time Ofelia says a sentence without a full stop. | *quiero que descanse* | el hospital, la doctora, el dolor, la fiebre, la pastilla, la receta médica, la pierna, el brazo, la espalda, caer, cuidar, preocupado, mejorarse, la visita | wish-que, feelings, read-rules |
@@ -99,6 +101,8 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a un
 - **In Spain**: each unit keeps its one line. Take what the unit uses, for example *el sello* for *el timbre* (1), *el billete* for *el boleto* (8), *la habitación* and *el cuarto* (10), *¿has comido ya?* for *¿ya comiste?* (16).
 - **The other kinds of Spanish** are for the ear only. The reader hears Chayo, Lautaro and Rocío and answers in the Spanish of the book. Nobody laughs at an accent. They laugh at the bread.
 - **The past**: tell the events of the first book again in units 1, 3 and 7, now in the past. The reader knows them, so only the form is new.
+- Words with a second meaning get a gloss at the first place: *el timbre* (a stamp, and also the bell of a door), *el papel*, *el cuarto*, *la letra*, *el sueño*, *la receta*.
+- The date and the telephone number are known from units 17, 18 and 20 of the first book. Use them in units 3, 6 and 8.
 - *Vos* had its joke in unit 17 of the first book. In unit 13 Fermín asks Lautaro the same question again, and this time the answer is yes.
 
 ## Before you write
@@ -114,5 +118,6 @@ Read a source for each of these, and name it in the unit. None has one yet.
 
 ## Not checked
 
+- Is line 4 of the riddle fair? One closes an envelope with a kiss, not a letter.
 - Nobody who grew up with Spanish has read this plan. The lines of the riddle need a reader first, because everything hangs on them.
 - The words of the table are a first choice. Count them against the first book before you write a unit.

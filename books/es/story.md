@@ -274,7 +274,7 @@ In unit 1 Hà opens a box with the label *NO ABRIR* and finds a recorder with a 
 - Goal: ask the way and explain it.
 - Happens: Hà carries the toaster to Nacho, 52, who does not see. He guides her on the telephone by sounds and smells: the fountain, the metro, the hot bread. A man with two good eyes sends her to the right, three times. At the end Nacho opens his door, so that she hears it.
 - Pattern: *sigue, da vuelta*, as whole pieces. Second small thing: *al, del*.
-- Words: *a la derecha, a la izquierda, derecho, sigue, da vuelta, cerca, lejos, la esquina, la fuente, el parque, el metro, al lado de, enfrente de*. *Camina* and *caliente* have only a gloss.
+- Words: *a la derecha, a la izquierda, derecho, sigue, da vuelta, cerca, lejos, la esquina, la fuente, el parque, el metro, al lado de, enfrente de, el teléfono*. *Camina* and *caliente* have only a gloss.
 - Sound: *derecho* and *derecha*, two ways. Real: the way that Nacho wrote, by sounds. Culture: each metro station has a picture, so that also a person who does not read finds the way (Lance Wyman).
 - In Spain: *recto* or *todo recto* for *derecho*.
 - Surprise: Nacho hears the tape. "The Voice of Radio Tres Calles. She sells pencils, and she speaks very low." *Es la radio*, doña Ofelia always says. And it is true.
@@ -283,24 +283,24 @@ In unit 1 Hà opens a box with the label *NO ABRIR* and finds a recorder with a 
 ### 17. No tengo voz
 
 - Goal: say what hurts, understand advice.
-- Happens: Hà stood in the rain for one night to record it, and now she has no voice. *Un mo...* "A monkey?" All give advice, and each one another. Ofelia forgets herself and says "Thirty years" when she means three days. In the evening Hà cleans the last piece: *Cuando estás enfermo, a veces me voy. ¿Quién soy?* She understands. And she cannot say it.
-- Pattern: *me duele ...* Second small thing: *tengo que, hay que*.
+- Happens: Hà stood in the rain for one night to record it, and now she has no voice. *Un mo...* "A monkey?" All give advice, and each one another. Ofelia forgets herself and says "Thirty years" when she means three days. At the clinic Beto answers for Hà and gives the telephone number of his tacos. In the evening Hà cleans the last piece: *Cuando estás enfermo, a veces me voy. ¿Quién soy?* She understands. And she cannot say it.
+- Pattern: *me duele ...* Second small thing: *tengo que, hay que*. Also: a telephone number, read in pairs.
 - Words: *me duele, la garganta, la cabeza, la boca, el ojo, enfermo, descansar, tengo que, hay que, mejor, un momento, la medicina, la farmacia, el té*.
 - Sound: *voz* and *vos* sound the same here. Real: a chat with Abril. Culture: the doctor beside the cheap pharmacy, and its fat doll, which people throw on the stage at concerts.
 - In Spain: *la gripe* for *la gripa*, and *voz* sounds different from *vos*.
 - Surprise: she writes *VOZ*. Fermín reads aloud: "*¿Vos?* Are you from Argentina?" She writes *TU VOZ*. Then he orders with cheese, sits down, and says "Thirty years" without *casi*.
-- Covers: a1-ill, a1-me-duele, a1-tener-que, a1-read-message.
+- Covers: a1-ill, a1-me-duele, a1-tener-que, a1-read-message, a1-person, a1-hear-numbers, a1-numbers.
 
 ### 18. El domingo a las ocho
 
 - Goal: make plans, invite, say no politely.
 - Happens: they want to give the answer to the city, thirty years late, on Sunday at eight in the kiosk. Ofelia must say it. She says no. Abril has already told the whole street that she says yes, and with each house the programme gets more horses.
-- Pattern: *voy a, vamos a*. Second small thing: a polite no with *lo siento*.
+- Pattern: *voy a, vamos a*. Second small thing: a polite no with *lo siento*. Also: the date and a table of the twelve months. The learner needs only the month of now and that of the own birthday.
 - Words: *voy a, invitar, venir, preparar, llevar, decir, la gente, el kiosco, el micrófono, el cartel, claro, tal vez, lo siento, nos vemos*.
-- Sound: *voy a hablar* in one breath. Real: the poster, with corrections in red pencil: *No. O.* Culture: the Kiosco Morisco, which stood at a world fair in 1884 and which its quarter asked for.
+- Sound: *voy a hablar* in one breath. Real: the poster for Sunday, 12 October, with corrections in red pencil: *No. O.* Culture: the Kiosco Morisco, which stood at a world fair in 1884 and which its quarter asked for.
 - In Spain: *¡Vale!* for *¡Sale!*
 - Surprise: Abril goes to Ofelia alone and says six words in which nothing is improved: *No es verdad. Lo siento mucho.* Ofelia asks whether Fermín knows the answer. *¿Casi?*
-- Covers: a1-ir-a, a1-invite.
+- Covers: a1-ir-a, a1-invite, a1-clock, a1-time.
 
 ### 19. No sé
 
@@ -316,14 +316,14 @@ In unit 1 Hà opens a box with the label *NO ABRIR* and finds a recorder with a 
 ### 20. Soy yo (review)
 
 - Goal: tell who you are, before people.
-- Happens: a short test in two parts, for the mouth and for the ear. Then Sunday at eight: four hundred people in the park. Fermín makes the rain with rice, and Abril is the horse and does not speak. Ofelia asks *¿Quién soy?* Nobody answers. She gives the microphone to Hà: *Soy tu voz.*
+- Happens: a short test in three parts, for the mouth, the ear and the pencil (a form). Then Sunday at eight: four hundred people in the park. Fermín makes the rain with rice, and Abril is the horse and does not speak. Ofelia asks *¿Quién soy?* Nobody answers. She gives the microphone to Hà: *Soy tu voz.*
 - Pattern: all units. The learner writes and reads the own riddle: *Hola. Soy yo. ... ¿Quién soy?*
-- Words: *por fin, empezar, terminar, recuerdo, gritar, nadie, el silencio, el corazón, la vida, el final, nosotros, ustedes*.
+- Words: *por fin, empezar, terminar, recuerdo, gritar, nadie, el silencio, el corazón, la vida, el final, nosotros, ustedes, la fecha*.
 - Sound: a pause before the last word. Real: the text of the whole tape. Culture: a riddle that hides its answer: *espera, es pera*.
 - In Spain: the same riddle works. *Voz* only sounds different.
 - Surprise: Hà gets her recorder back with a ticket: "All is repaired. Name: Ja." On it a girl sings with her grandmother in Huế. Hà cuts nothing out of the recording of the evening. The sound that tells the whole city is a crowd that asks: *¿Quién eres?* On Monday the post brings an old envelope for *Radio Tres Calles*: see `story-a2.md`.
 - The end has three lists of what the learner can do now. They cover all points of A1.
-- Covers: a1-tell-self, a1-write-self, a1-read-story, a1-hear-slow.
+- Covers: a1-tell-self, a1-write-self, a1-write-form, a1-read-story, a1-hear-slow.
 
 ## Not checked
 
