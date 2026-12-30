@@ -36,6 +36,8 @@ SETS = {"numbers": "one two three four five six seven eight nine ten / một hai
         "colours": "red blue green yellow black white brown grey orange pink / đỏ xanh vàng đen trắng nâu xám cam hồng / 红色 蓝色 绿色 黄色 黑色 白色 棕色 灰色",
         "days": "monday tuesday wednesday thursday friday saturday sunday / 星期一 星期二 星期三 星期四 星期五 星期六 星期日"}
 
+MOST_NEW = {"A1": 14, "A2": 16, "B1": 18, "B2": 20, "C1": 25}      # new words in a unit, see levels/README.md
+
 
 def plain(text):
     """The text with the breaks between Khmer words, because they show where a word ends."""
@@ -242,7 +244,7 @@ def check(book, unit, before):
             run = 0
 
     # 4. little at a time
-    most = 14 if book.level == "A1" or book.level.startswith("F") else 16
+    most = 14 if book.level.startswith("F") else MOST_NEW.get(book.level.split("-")[0].upper(), 16)
     if not 10 <= len(new) <= most:
         say(faults, 1, f"{len(new)} new words; a unit has 10 to {most}")
     for b in blocks:

@@ -149,6 +149,12 @@ class Method(unittest.TestCase):
         book.level = "A2"
         self.assertFalse([x for x in method.report(book)[0] if "a unit has" in x])
 
+    def test_level_b1_has_up_to_18_words(self):
+        for number, fits in ((18, True), (19, False)):
+            book = self.book(unit(1, words="\n".join(f"w{i} | thing | *Em muốn w{i}.*" for i in range(number))))
+            book.level = "B1"
+            self.assertEqual(not [x for x in method.report(book)[0] if "a unit has" in x], fits)
+
     def test_words_that_do_not_come_again(self):
         faults, look = method.report(self.book(unit(1, story="Minh có trà.", items="1. Ask.\n= 1. *Em muốn sữa.*").replace(" | *Em muốn ghế.*", "")))
         self.has(faults, "ghế does not come again")

@@ -4,3 +4,4 @@
 - Changed: `press.check` says which words of a puzzle are too short to hide.
 - Fixed: A cell or a word that starts with an apostrophe, for example *'m* or *'ll* in an English book, gets the sign ’ in the PDF and in the EPUB. Before, it got an opening quote. A quote at the start of another quote opens too.
 - Fixed: The counting song in unit 17 of the first Sindarin book shows each line with its meaning. Before, its lines ran together.
+- Changed: A unit of level B1 can have up to 18 new words, B2 up to 20 and C1 up to 25, as the plan of the levels says.
