@@ -266,13 +266,13 @@ Day 21, a quiet evening. It rains and there are no guests. Hilara talks about th
 
 ### 17. *Epistulam lēgī* Say what you did
 
-Day 22. The raven says two things together: *Nōlī venīre! Vērus!* Fēlīx asks from whom he has that.
+Day 22. Hilara is at the market. The raven repeats what he has heard in the last weeks, and then the first line of the letter: *Vērus Fēlīcī frātrī! Nōlī venīre!* Then *Fūr es!*, which Tacita said to him in the night of unit 7. Fēlīx asks from whom he has that.
 
-- **Pattern:** *lēgī, lēgistī, lēgit*; *vēnī, vīdī, dīxī, fēcī, audīvī*.
-- **Words:** lēgī, vēnī, vīdī, dīxī, fēcī, audīvī, quī, cui, verbum, vērum, nihil, quandō, clāmō, īrātus.
-- **Sound:** *qu* and *c*: *quī, cui*.
-- **Real:** *Veni, vidi, vici*, the board that Caesar carried in a triumph (Suetonius, Divus Iulius 37). Check the text there.
-- **Surprise:** *Tacita, cui dīxistī?* *Corvō.* *Et quid mihi dīxistī?* *Nihil.* The same lines show both faults: he lied about his brother, she kept silent about the letter.
+- **Pattern:** *lēgī, lēgistī, lēgit*; *vēnī, vīdī, dīxī, fēcī, audīvī*. *Cui dīxistī?* *Corvō.* Questions: *quandō, cui, num*, and an exercise with all question words.
+- **Words:** lēgī, vēnī, vīdī, dīxī, fēcī, audīvī, verbum, vērum, nihil, clāmō, īrātus, quandō, cui, num.
+- **Sound:** *qu* and *c*: *quis, cui*.
+- **Real:** *VENI : VIDI : VICI*, the board that Caesar carried in a triumph (Suetonius, Divus Iulius 37). On the culture page the raven of a shoemaker, who said *Opera et impensa periit* to Augustus (Macrobius, Saturnalia 2.4.30).
+- **Surprise:** *Cui dīxistī?* *Corvō.* *Et quid mihi dīxistī?* *Nihil.* Then she turns it round: *"Frātrem nōn habeō!" Cui hoc dīxistī?* *Tibi.* Both faults in the same words. He wants to read the letter himself, and she talks before she thinks: *Num legere potes?* He takes his bag and goes.
 
 ### 18. *Ignōsce mihi* Ask for a favour, and say thank you
 
