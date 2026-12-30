@@ -14,6 +14,7 @@ import unicodedata
 from . import lesson
 from .book import Book
 from .lesson import LessonError, fields, plain, task_parts, write_parts
+from .levels import earlier
 
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
@@ -148,7 +149,7 @@ def step(unit, name):
 
 
 def check(book, unit, before):
-    """The faults and the lines to look at in one unit, as (line, message). `before` has the new words of the units before it: [(unit, word, finder)]."""
+    """The faults and the lines to look at in one unit, as (line, message). `before` has the new words of the units before it: [(unit, word, finder)]. Words of the books before have unit 0."""
     faults, look = [], []
     say, learner, n = lambda out, line, text: out.append((line, text)), book.learner, unit.head["unit"]
     blocks = unit.blocks
@@ -173,9 +174,9 @@ def check(book, unit, before):
                 say(faults, line, "the situation has more than 10 words")
             if any(f.search(plain(right)) for w, f in find if clean(w[0]) not in old):
                 say(look, line, "the answer has a new word of this unit")
-            ages.append(max((u for u, _, f in before if f.search(plain(right))), default=0))
+            ages.append(max((u for u, _, f in before if f.search(plain(right))), default=-1))
         if n > 2 and before and sum(x == n - 1 for x in ages) != 2:
-            say(look, b.line, f"the newest words of the answers are from the units {', '.join(str(x or '?') for x in ages)}; two questions are from unit {n - 1} and two from older units")
+            say(look, b.line, f"the newest words of the answers are from the units {', '.join({-1: '?', 0: 'of the book before'}.get(x, str(x)) for x in ages)}; two questions are from unit {n - 1} and two from older units")
 
     # 2. meaning first
     tasks = [b for b in blocks if b.kind in ("exercise", "try")]
@@ -208,6 +209,9 @@ def check(book, unit, before):
     for b in blocks:
         if b.kind == "words" and sum(1 for x in b.lines if x.strip()) > 7:
             say(faults, b.line, f"{sum(1 for x in b.lines if x.strip())} words in one group; at most 7")
+    for w in new:
+        if clean(w[0]) in old:
+            say(look, w[3], f"{plain(w[0])} is not new; {next(f'unit {u}' if u else 'the book before' for u, x, _ in before if clean(x) == clean(w[0]))} has it")
     patterns = [b for b in blocks if b.kind == "pattern"]
     if len(patterns) > 2:
         say(look, patterns[2].line, f"{len(patterns)} patterns; a unit has one main pattern and at most one small one")
@@ -297,7 +301,8 @@ def later(book, finders):
 
 def report(book):
     """All faults and all lines to look at, as text."""
-    faults, look, before, finders = [], [], [], {}
+    faults, look, finders = [], [], {}
+    before = [(0, plain(w[0]), finder(w[0], book.target)) for b in map(Book, earlier(book.folder)) for u in b.lessons for w in words(b, u)]
     for unit in book.lessons:
         bad, see = check(book, unit, before)
         faults += [f"{unit.path}:{line}: {text}" for line, text in sorted(bad)]
