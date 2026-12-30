@@ -1,1 +1,0 @@
-- Added: Units 7 to 12 of the A2 Vietnamese course book for Chinese speakers: a hotel desk and a mother who knows one word, a recipe with a missing page, a small fish on a door, a roof that leaks, a school report, and the first of seven letters.

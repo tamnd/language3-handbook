@@ -1,0 +1,23 @@
+id: sjn/word-teng-emig
+file: word-teng-emig.svg
+title: 'Tengwar: emig'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 161
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word emig in tengwar.'
+  vi: 'Từ emig viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 emig。
+people: 'no'
+language: sjn
+role: icon
+sha256: b307a87898fd09fcaf185fef34e2844751d5591a11b40c96cf2db6e91b557f32
+retrieved: '2026-12-31'
