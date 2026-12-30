@@ -1,0 +1,1 @@
+- Changed: Units 1 to 3 of the Vietnamese and the Chinese course book for speakers of English are shorter: less text, and the same story, words and practice.
