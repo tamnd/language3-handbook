@@ -1,0 +1,23 @@
+id: la/word-iter
+file: word-iter.svg
+title: 'Phosphor: map-trifold'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a map.'
+  vi: 'Biểu tượng: một tấm bản đồ.'
+  zh: 图标：一张地图。
+people: 'no'
+language: la
+role: icon
+sha256: 552cc2463c0804d6823b6baaa3aa77daddd30b5dcbbf1dfe6d361a4665dd12a8
+retrieved: '2026-12-30'

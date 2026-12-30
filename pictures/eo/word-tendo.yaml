@@ -1,0 +1,23 @@
+id: eo/word-tendo
+file: word-tendo.svg
+title: 'Phosphor: tent'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a tent.'
+  vi: 'Biểu tượng: một cái lều.'
+  zh: 图标：一顶帐篷。
+people: 'no'
+language: eo
+role: icon
+sha256: 843c1327b9f100a140374fee4234b490d01db0eda7bba840d36dd2edf6542b7c
+retrieved: '2026-12-30'
