@@ -15,3 +15,7 @@ people:
   fermin: {name: Fermín, age: 68, voice: m1, about: "修理铺的老板。他跟机器说话，还给它们起名字。他从不说“我不知道”，只说 casi，“差不多”。他的柜台下面有一个盒子。"}
   abril: {name: Abril, age: 22, voice: f1, about: "骑自行车替铺子送货。谁托她带话，她都要添上一点。她想有一副让人忘不掉的嗓子。有一场考试，她没跟任何人提过。"}
   ofelia: {name: Ofelia, age: 71, voice: f3, about: "在隔壁卖纸和笔。整条街的错别字，她都用红铅笔改。她对谁都说 usted，“您”，对猫也一样。而且她说话总是很小声。"}
+  reyes: {name: Señora Reyes, age: 44, voice: f1, about: "在市场卖水果。到她摊前的人，走时手里都多了一个袋子，连问路的也一样。"}
+  beto: {name: Beto, age: 41, voice: m2, about: "街角塔可摊的老板。他对谁都问同一句话，然后等着看人家后不后悔。"}
+  senor: {name: Un señor, age: 50, voice: m2, about: "一位顾客。他一口咬定，那盏红灯是他的。"}
+  nina: {name: Luz María, age: 7, voice: f1, about: "她说话比她的自行车还快。"}
