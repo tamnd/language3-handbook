@@ -13,3 +13,4 @@ people:
   noah: {name: 노아, age: 26, voice: m1, about: "Noah là người Mỹ, dạy tiếng Anh cho trẻ em. Anh giữ bí mật cho cả nhà. Anh cũng có một bí mật của riêng mình."}
   nana: {name: 나나, age: 25, voice: f2, about: "Nana từ Trung Quốc sang học kinh doanh. Chị viết bài hát, và viết nội quy. Chị đếm cái gì cũng đúng."}
   imo: {name: 이모, age: 74, voice: f3, about: "Dì là chủ nhà. Mùa đông rồi dì mới biết đọc, nên bây giờ gặp chữ nào dì cũng đọc to. Chỉ một lá thư là dì không nhắc tới."}
+  taeo: {name: 태오, age: 29, voice: m2, about: "Taeo từ Daegu đến, ở phòng số 5. Anh làm ở quầy đồ thất lạc của đường sắt. Anh tìm được đồ của cả thành phố, và mỗi tuần làm mất một cái dù của mình."}

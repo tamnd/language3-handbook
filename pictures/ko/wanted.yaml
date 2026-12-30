@@ -58,3 +58,4 @@ word-gongwon: {show: "an icon: a tree", search: [icon]}
 word-yeonpil: {show: "an icon: a pencil", search: [icon]}
 word-gongchaek: {show: "an icon: a notebook", search: [icon]}
 word-saranghaeyo: {show: "an icon: a heart", search: [icon]}
+face-taeo: {show: "a drawn man of 29, Korean, short messy black hair, a railway jacket with a name badge, two umbrellas under his arm", search: [drawing]}
