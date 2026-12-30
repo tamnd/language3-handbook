@@ -74,3 +74,4 @@ word-jigap: {show: "an icon: a wallet", search: [icon]}
 face-uisa: {show: "a drawn man of 52, Korean, short hair with grey sides, a white coat, thin glasses, a pen in his hand", search: [drawing]}
 word-uisa: {show: "an icon: a stethoscope", search: [icon]}
 word-bihaenggi: {show: "an icon: an airplane", search: [icon]}
+word-moja: {show: "an icon: a cap", search: [icon]}
