@@ -1,0 +1,23 @@
+id: sjn/word-teng-caun
+file: word-teng-caun.svg
+title: 'Tengwar: caun'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 308
+height: 162
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word caun in tengwar.'
+  vi: 'Từ caun viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 caun。
+people: 'no'
+language: sjn
+role: icon
+sha256: b0ad45c77b0a3acc90e573afc9d15a02da6e021f30644c0ab17c5c272135fd9a
+retrieved: '2026-12-31'
