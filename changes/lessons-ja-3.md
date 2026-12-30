@@ -1,0 +1,1 @@
+- Added: units 7 to 10 of the Japanese course for English speakers, with prices, times, a day from morning to night, a picture to draw from words, and a first small test.
