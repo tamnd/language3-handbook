@@ -1,0 +1,1 @@
+- Changed: The checks of a second book of a course know the words of the first book, and do not count them again.
