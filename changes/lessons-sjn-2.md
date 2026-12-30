@@ -1,0 +1,1 @@
+- Added: units 4 to 6 of the first Sindarin book for English speakers. The dog learns a second name, one photo has no name, and a wet stranger measures the house.

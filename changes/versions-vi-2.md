@@ -1,0 +1,1 @@
+- Added: Units 1 to 3 of the Latin book and of the Sindarin book for Vietnamese speakers, with their own tips, exercises and culture pages.
