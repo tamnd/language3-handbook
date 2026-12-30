@@ -1,0 +1,53 @@
+# The plan of the second Sindarin book: The wall under the paper
+
+This is the plan for the people who write the F2 units. The reader does not see it. Read [the story of the first book](story.md) first: its people, its decisions about the language and its star marks stay the same. The first book ends at 227 words to use. Each unit here has 14 new words, so the second book ends at about 507 of the 510 of the level.
+
+## The arc
+
+March to Midsummer, after the first book. The table meets in Nora's one room. Mair lives at the harbour, and the old tea house gets new walls.
+
+Huw, the man with the tape, works there. Under the wallpaper he finds writing: twelve lines in tengwar, in blue, and at the end *Alun, 1996*. He cannot read one letter. At Midsummer the wall gets a new white coat, and the builder does not wait for poems. So each Tuesday Huw copies one line with his pencil, he makes mistakes, and the table must find out what Alun really wrote.
+
+**What each one wants.** Huw wants to know what he measured for years and never read. Nora opens Tolkien's books at last, and for the first time she knows something that Idris does not. Idris wants to see one page of this language that nobody printed. Owen becomes twelve and does not want to be the child of the table. Mair does not want to hear about the wall, and she sends cake.
+
+**The riddle.** Line eleven is in another hand, big and crooked, with two mistakes. Line twelve is empty. Who wrote with Alun? The clues: the line stands low on the wall. Beside it somebody practised Latin letters, and the *g* is the *g* of Mair. Someone who says "I never learned that" hums the right tune. It was Mair's daughter Carys, the mother of Owen. She was seven. Alun promised her the last line for the next day, and on the next day he was dead. After that she never said a word of it, and she never told her mother that the wall exists.
+
+**The end.** Nobody saves the wall. It is white on Midsummer morning. In the evening they stand at the harbour and sing eleven lines, and Carys sings hers without the mistakes. For line twelve everybody has written one: Idris a correct one, Owen a funny one, Huw one word. They sing all of them. The book leaves the line empty for the reader.
+
+**What we promise.** The poem is ours, not Tolkien's: twelve short lines, each with a pattern of this book. One learner must check it line by line in Eldamo before unit 1 is written. From Tolkien's own texts the book shows short phrases with their place, and the reader opens his own copy beside it. For longer parts the owner of the project must decide first.
+
+## The units
+
+The other words of each unit are free for the writer: four at least, and more where the table has only a few. The words in the table are in texts of Tolkien after 1950, but for those with a star.
+
+| Unit | What happens | Pattern | Words | Covers |
+| --- | --- | --- | --- | --- |
+| 1 *Linnathon* Say what you will do | Huw comes with plaster in his hair and one line on a paper. | *-thon, -thol, -tha* | linn song, tirith watch, thurin secret, sarn small stone, glân white and clear, echuir early spring, anglenna- come near, meth end, ad- again, gond stone | f2-future, f2-tell-future |
+| 2 *Cerim!* Make a plan | Who copies, who reads, who brings cake? Four people, five plans. | *-m* we, *-r* they | carfa- talk, tir- watch, thel- intend, bo on, minui first, tadui second, nelui third, fair ready, pân all, laer summer | f2-verb-persons, f2-talk-plan |
+| 3 *I thiw* Read the first line | Huw's copy says "the orcs drink the door". It should say something else. | *i* before more than one | elleth, ellon, edhellen elvish, ered mountains, eryn wood, tawar woodland, ithryn wizards, gwath shadow, aew small bird, loth flower | f2-plural-i, f2-mutation-more |
+| 4 *Ab i vereth* Name the feast | Idris makes a calendar for the wall, and it has the wrong month. | small words and the letter after them: *ed, ab, dan, nef* | ab after, dan back, nef on this side, ed out of, Cerveth July, Narbeleth October, lasbelin autumn, minuial dawn, genediad reckoning | f2-mutation-more, f2-talk-plan |
+| 5 *Fennas* Read the gates | Line three does not fit the letters that they know. Nora finds the key in the picture of the gates. | the mode of Beleriand: a letter for each vowel | fennas doorway, annon great gate, ennyn gates, echant made, ithildin, hîr lord, golodh, pâd step, athrad crossing, sigil necklace | f2-read-tengwar, f2-read-tolkien |
+| 6 *Agarfant* Say what they did | Huw tells why he stopped singing: one laugh in a church, twenty years ago. | the other ways to the past | onnen born, gwanwen gone, brui* loud, thent short, daer great, faer spirit, bragol sudden, dorn stubborn, caun outcry, cabed leap | f2-past-more, f2-tell-story |
+| 7 *I beth i bent* Ask who it was | A riddle in the family: who is small, writes low, and makes the *g* like Mair? | *i* for who and which | gûr heart, finn* hair, lebed thumb, gwathel* sister of the heart, thalion strong, neldor beech, nim white, celon stream, mael well | f2-relative, f2-tell-story |
+| 8 *Gilthoniel* Hear a verse | Night bus, no light. Idris says the first lines of *A Elbereth*, and nobody corrects him. | the beat of a verse | gil star, el star, aerlinn hymn, silivren glittering, penna falls, aglar, elenath all the stars, menel, galadh, fuin night | f2-hear-verse, f2-read-tolkien |
+| 9 *Palan-díriel* Look far | The same song in slow steps. Huw sings it without one word of understanding, and it helps. | *-iel, -ol, -nen* | palan far and wide, tíriel, galadhremmin, nef aear, fanuilos, dortha- stay, síla shines, linnol*, gladhol*, dolen | f2-participles, f2-read-tolkien |
+| 10 *Yneg* Count by twelve | Owen is twelve. He gets a key, and Mair comes with a cake for twelve and hears the word "wall". | twelve, and the larger numbers | lefnui fifth, enchui sixth, othui seventh, minib eleven, yneg twelve, haran* hundred, host* gross | f2-numbers-twelve, f2-talk-free |
+| 11 *Lond Vair* Make a name | A map to the harbour. Owen names each hill, and Idris must accept two of the names. | two words in one, and its first letters | ethir mouth of a river, falas shore, duin large river, imlad deep valley, minas, barad tower, dôr land, ost town, ael lake, glandagol border stone | f2-compounds, f2-write-name |
+| 12 *Elenath* Name a whole people | Sheep, tourists and gulls on the way. All need a name. | *-ath, -rim, -hoth* | rim great number, hoth crowd, gwaith people, periannath, rochirrim, thoron eagle, lad plain, imrad path, harad south, forod north | f2-class-plural, f2-compounds |
+| 13 *Linnad* Love an action | At the harbour Mair says what she misses: his singing and his mistakes. | *-ad, -ed* | cened* seeing, pedi* to speak, mened to go, tírad to see, aderthad reuniting, rîn remembrance, meleth* love, hûn heart, ross foam, gwing spray | f2-gerund, f2-talk-free |
+| 14 *Ir Ithil* Hear a song | Nora reads Lúthien's song aloud. Carys, who "never learned that", moves her lips. | read verse aloud; *ir* and *síla* again | hiril lady, men road, elo behold!, niphredil, elanor, faen white mist, annûn west | f2-hear-verse, f2-read-tolkien |
+| 15 *Aníra ennas* Read a letter | The King's Letter has two versions. Idris loves one and Nora the other. | *aen*, *edregol*, the long sentence | edregol especially, aen should, trann shire, suilad, tolthatha will call*, anglennatha will come near, ennas, phain all, erin, mellyn | f2-read-tolkien, f2-read-letter |
+| 16 *Iaur egor gwain* See old and new | Is line six a mistake or an old form? Two people do not talk for one evening. | early and late forms in Eldamo | cŷr renewed, iaur, thenn and thent, nelui and nail third, naw*, inn intention, golodh lore-master, trenar-* tell to the end | f2-evidence, f2-read-letter |
+| 17 *Ú-iston i beth* Go round a word | Nora and Carys wash twelve cups. Nora knows half of the words that she needs. Then Carys tells it. | say it in another way | lach flame, sûl, ast* sunlight, heleg ice, nestad* healing, fael fair-minded, raud noble | f2-talk-free, f2-relative |
+| 18 *Certh* Tell a story | Idris finds the cirth on a bench at the harbour. They only say "Kev was here". Carys tells the story of the wall to Mair. | past, *ir* and *ab* in one story; a first look at the cirth | certh rune, cirth, angerthas, methed end, lanthir waterfall, tinnu dusk, glaer long tale, rain wandering | f2-tell-story, f2-past-more, f2-read-tengwar |
+| 19 *Têw nín* Write a letter | Everybody writes the last line, with its sources. Mair answers all of them with one letter, and it is not blue. | a letter or a poem with a source for each form | lind, erui* single, uir* eternal, gwest* oath, elia- help and bless, onna-, aderthad, tíra- see, forn north, rhûn east | f2-write-letter, f2-evidence |
+| 20 *Aderthad* The feast (review) | Midsummer. The wall is white, and eleven lines stand at the harbour. | review of all | all of them: the poem, and one empty line | f2-hear-verse, f2-tell-future, f2-write-letter |
+
+## What the writer must check
+
+- The words with a star are from an early source or made by learners. Look at each one in Eldamo again. Three titles are forms of Tolkien: *linnathon* (_The Lord of the Rings_), *cerim* and *agarfant* (_Parma Eldalamberon_ 17, pages 132 and 126). *Linnad* and *ú-iston* are built.
+- Words of the first book stand in some rows because the text of that unit needs them. They do not count as new, so take more of the free words there.
+- The years: Mair is 63 in the first book. The page in unit 18 of that book is from 1985, when she was 22. The wall is from 1996, when Carys was seven.
+- The larger numbers are thin in the sources. If a number is not in a text, say so, and count with the words that we have.
+- The mode of Beleriand and the cirth need drawings of their own. The project has only the letters of the General Use now.
+- Nobody has opened _Vinyar Tengwar_ or _Parma Eldalamberon_ for this plan. All places come through Eldamo.

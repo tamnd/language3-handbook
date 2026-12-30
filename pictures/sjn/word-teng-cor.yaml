@@ -1,0 +1,23 @@
+id: sjn/word-teng-cor
+file: word-teng-cor.svg
+title: 'Tengwar: cor'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 163
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word cor in tengwar.'
+  vi: 'Từ cor viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 cor。
+people: 'no'
+language: sjn
+role: icon
+sha256: 8d649acd5340f05071e804d2407be953208cba2f4eab64226788734f2bc36e7d
+retrieved: '2026-12-31'

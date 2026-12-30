@@ -1,0 +1,23 @@
+id: sjn/word-teng-neder
+file: word-teng-neder.svg
+title: 'Tengwar: neder'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 357
+height: 161
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word neder in tengwar.'
+  vi: 'Từ neder viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 neder。
+people: 'no'
+language: sjn
+role: icon
+sha256: 09477fc2f7b20f3040bb1efe81ec05a52b1cccf673d28a45c2f55bf4d4279e8e
+retrieved: '2026-12-31'
