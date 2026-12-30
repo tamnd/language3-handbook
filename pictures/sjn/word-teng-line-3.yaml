@@ -1,0 +1,23 @@
+id: sjn/word-teng-line-3
+file: word-teng-line-3.svg
+title: 'Tengwar: Ennas fennas dholen vi daur.'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, mode of Beleriand'
+changes: None
+width: 1032
+height: 323
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word Ennas fennas dholen vi daur. in tengwar.'
+  vi: 'Từ Ennas fennas dholen vi daur. viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 Ennas fennas dholen vi daur.。
+people: 'no'
+language: sjn
+role: icon
+sha256: eb4b13adefbce5a89a26dad69e9045579291a5c4d8e6cb1dc14b7e183e426b96
+retrieved: '2026-12-31'

@@ -51,7 +51,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | Block | One line in it | Use |
 | --- | --- | --- |
 | `first` | normal text | one guess before unit 1 starts |
-| `recall` | `situation \| answer` | the start of each unit from unit 2: four questions about older units. The answers go into the key |
+| `recall` | `situation \| answer` | the start of each unit from unit 2: four questions about older units. From level A2 it can also stand in unit 1, after `first`, with questions about the book before. The answers go into the key |
 | `talk Title` | `person: line \| meaning \| word = gloss; word = gloss` | a dialogue. The person is a key of `people` in `book.yaml`. Gloss each word that is new |
 | `words Title` | `word (reading) \| meaning \| example \| picture` | new words. The example has the target language between stars. The picture is the name of a record |
 | `big` | normal text | one idea in very large letters. The last line is small |
@@ -85,7 +85,7 @@ An exercise has an instruction, items `1. ...`, and answers `= 1. ...`. The prog
 
 A unit has six steps, always in this order. Each step trains one skill, takes 10 to 20 minutes and is one or two pages. The learner can stop after each step. The map at the start of the unit shows the six titles, so a title says what happens and not what the grammar is.
 
-1. The head, and `first` in unit 1 or `recall` from unit 2.
+1. The head, and `first` in unit 1 or `recall` from unit 2. From level A2, unit 1 can have `first` and then `recall`.
 2. `## listen`: one or two sentences of story, the first `talk` with 5 to 8 lines, and one exercise for the ear that asks what happens.
 3. `## words`: 10 to 14 new words (up to 16 from level A2) in two or three groups, one exercise that asks for the words from the head, and a `puzzle` in each second unit.
 4. `## build`: one rule, and at most one small second rule. The examples come first (`pattern`, `ladder`, `examples`), then the rule in one line. One `mistake` that this learner makes. One exercise.
