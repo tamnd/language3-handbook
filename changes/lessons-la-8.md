@@ -1,0 +1,3 @@
+- Changed: Unit 1 of the second Latin course book opens with four questions about the first book, and units 9 to 12 bring back more words of the unit before.
+- Changed: Units 7 to 12 of the second Latin course book have the corrections of a second reading, and their questions have one clear answer.
+- Added: Units 13 to 18 of the second Latin course book (A2) for English speakers.
