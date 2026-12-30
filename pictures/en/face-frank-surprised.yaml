@@ -1,0 +1,33 @@
+id: en/face-frank-surprised
+file: face-frank-surprised.svg
+title: 'Notionists: Frank'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Frank: a man of about 60 with white hair, a white moustache, a shirt and a light tie. The face is surprised.'
+  vi: 'Hình vẽ nét Frank: người đàn ông khoảng 60 tuổi, tóc bạc, ria mép bạc, áo sơ mi, cà vạt sáng màu. Vẻ mặt ngạc nhiên.'
+  zh: Frank（线条画）：六十岁左右的男人，白头发，白胡子，穿衬衫，系浅色领带。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '35'
+  body: '19'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: e21ee416af7e7bbc8a28c7742622c333e87ba89515079128ede66e85a972d2fe
+retrieved: '2026-12-31'
