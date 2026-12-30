@@ -1,0 +1,23 @@
+id: sjn/word-teng-line-5
+file: word-teng-line-5.svg
+title: 'Tengwar: Sen i beth i bent:'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 488
+height: 367
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word Sen i beth i bent: in tengwar.'
+  vi: 'Từ Sen i beth i bent: viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 Sen i beth i bent:。
+people: 'no'
+language: sjn
+role: line
+sha256: f8b7a8dff95a328bcbd9efde79cfdabf4bcf2cb560bfa87b43fc02d5daa02b20
+retrieved: '2026-12-31'

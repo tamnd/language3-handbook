@@ -18,6 +18,8 @@ LEADS_TO = ("role", "real", "say", "tones", "pitch", "pattern", "ladder", "examp
 # The blocks that give parts of a page and not one field.
 PARTS = ("words", "step", "talk", "story", "exercise", "culture", "task", "signs")
 WIDE = ("role", "strokes")
+# The blocks on the first page of a unit.
+OPEN = ("first", "recall")
 
 
 class Writer:
@@ -210,7 +212,7 @@ class Writer:
             if not line.strip():
                 continue
             word, reading, meaning, example, pic = self.book.word(line)
-            items.append(f"(word: {self.target(word)}, icon: {self.drawing(pic)}, reading: {self.x(reading) if reading else '[]'}, meaning: {self.x(meaning)}, example: {self.x(example) if example else '[]'})")
+            items.append(f"(word: {self.target(word)}, icon: {self.drawing(pic)}, wide: {str(self.book.wide(pic)).lower()}, reading: {self.x(reading) if reading else '[]'}, meaning: {self.x(meaning)}, example: {self.x(example) if example else '[]'})")
         return f"wordrows(title: {self.x(b.title)}, qr: {self.qr(b)}, items: {self.list(items)})"
 
     def b_note(self, b, u):
@@ -333,20 +335,21 @@ class Writer:
     def write(self):
         b, l = self.book, self.labels
         out = [self.cover()]
-        out.append(f"#h2({self.x(l['contents'])})\n#toc({self.list(f'(unit: {x.head["unit"]}, title: {self.target(x.head["title"])}, subtitle: {self.x(x.head["subtitle"])}, goals: {self.list(self.x(g) for g in x.head["goals"])})' for x in b.lessons)})")
-        out.append(f"#h2({self.x(l['people'])})\n#cast(items: " + self.list(f"(name: {self.target(p['name'])}, age: {s(str(p.get('age', '')))}, about: {self.x(p['about'])}, face: {self.drawing('face-' + k)})" for k, p in b.people.items() if p.get("about")) + ")")
+        units = self.list(f'(unit: {x.head["unit"]}, title: {self.target(x.head["title"])}, subtitle: {self.x(x.head["subtitle"])}, goals: {self.list(self.x(g) for g in x.head["goals"])})' for x in b.lessons)
+        people = self.list(f"(name: {self.target(p['name'])}, age: {s(str(p.get('age', '')))}, about: {self.x(p['about'])}, face: {self.drawing('face-' + k)})" for k, p in b.people.items() if p.get("about"))
+        out.append(f"#front(contents: {self.x(l['contents'])}, people: {self.x(l['people'])}, units: {units}, items: {people})")
         out.append("#pagebreak()")
         for lesson in b.lessons:
             h = lesson.head
             u = h["unit"]
             self.at = self.count = 0
             steps = self.list(f"(skill: {s(x.args[0])}, name: {self.x(l[x.args[0]])}, title: {self.x(x.title)})" for x in lesson.steps())
-            first = next((self.block(x, u) for x in lesson.blocks if x.kind in ("first", "recall")), "")
+            first = "\n#v(3mm)\n".join(self.block(x, u) for x in lesson.blocks if x.kind in OPEN)
             here = list(dict.fromkeys(line.partition(": ")[0] for x in lesson.blocks if x.kind == "talk" for line in x.lines if line.strip()))
             out.append(f"#paint(rgb({s(b.colour)}))")
             out.append(f"#opener(first: {f'[{first}]' if first else 'none'}, people: {self.crowd(here[:3])}, steps: {steps}, unit: {u}, name: {self.x(self.unit(u))}, title: {self.target(h['title'])}, subtitle: {self.x(h['subtitle'])}, goals: {self.list(self.x(g) for g in h['goals'])}, goals-label: {self.x(l['goals'])}, "
                        f"running: {self.target(h['title'])})")
-            out.append(f"#flow(unit: {s(str(u))}, own: {self.x(l['own'])}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in ('first', 'recall')], u)})")
+            out.append(f"#flow(unit: {s(str(u))}, own: {self.x(l['own'])}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in OPEN], u)})")
             out.append("#pagebreak(weak: true)")
         out.append(f"#paint(rgb({s(b.colour)}))\n#conf.update(c => (:))")
         out.append("#conf.update(c => c + (running: " + self.x(l["key"]) + f"))\n#part({self.x(l['key'])})\n{self.parts(inline(l['key_about']))} {self.parts(inline(l['other']))}\n")

@@ -9,7 +9,7 @@ import re
 import sys
 
 from .book import Book
-from .lesson import SKILLS, LessonError, fields, plain, song_parts, task_parts, write_parts
+from .lesson import FIRST_LEVELS, SKILLS, LessonError, fields, plain, song_parts, task_parts, write_parts
 from .puzzle import square
 
 REAL = ("sign", "menu", "chat", "ticket", "note")
@@ -32,6 +32,8 @@ def faults(book, lesson):
     start = "first" if lesson.head["unit"] == 1 else "recall"
     if kinds[start] != 1:
         yield 1, f"the unit starts with one block {start}"
+    if start == "first" and kinds["recall"] > (book.level not in FIRST_LEVELS):
+        yield 1, "unit 1 has a block recall only from level A2, and only one"
     if [b.args[0] for b in lesson.steps()] != list(SKILLS):
         yield 1, "a unit has the steps " + ", ".join(SKILLS) + " in this order"
     new = sum(1 for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip())

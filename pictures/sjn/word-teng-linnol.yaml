@@ -1,0 +1,23 @@
+id: sjn/word-teng-linnol
+file: word-teng-linnol.svg
+title: 'Tengwar: linnol'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 321
+height: 147
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word linnol in tengwar.'
+  vi: 'Từ linnol viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 linnol。
+people: 'no'
+language: sjn
+role: icon
+sha256: 7d62cda1e7b0283fa0cbf202d225d3ccc8cdcdbd99f35dbfeae10812cbe2a16d
+retrieved: '2026-12-31'

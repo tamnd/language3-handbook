@@ -37,6 +37,10 @@ class Book:
                 return folder, yaml.safe_load(path.read_text(encoding="utf-8"))
         return None
 
+    def wide(self, name):
+        """A picture of a whole line, with `role: line`, is too small beside a word: it stands below it."""
+        return bool(name) and (self.record(name) or ("", {}))[1].get("role") == "line"
+
     def picture(self, name):
         found = self.record(name) if name else None
         if not found:
