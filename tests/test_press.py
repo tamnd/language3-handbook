@@ -183,6 +183,13 @@ class Pages(unittest.TestCase):
         self.assertEqual({k: v for k, v in pages.items() if v > 2}, {})
         self.assertEqual([pages[x] for x in ((3, 4), (10, 6), (15, 4), (36, 10))], [1, 1, 1, 2])
 
+    def test_the_start_of_a_unit_stays_on_one_page(self):
+        """Unit 1 of a book from level A2 has a guess and four questions. The line under the people goes up for them."""
+        steps = "(" + "(skill: \"listen\", name: [Listen], title: [The first guest]), " * 8 + ")"
+        more = "first(head: [Guess])[A sign on a door. Can you go in now, or only tomorrow? Guess, then listen.] + v(3mm) + recall(head: [Do you still know?], about: [Answer from memory.], items: ([You want one bowl of noodles, not too hot.],) * 4) + [#context [#metadata(here().position().y / 1mm) <x>]]"
+        code = f"#opener(first: {more}, steps: {steps}, unit: 1, name: [Unit 1], title: [Open], subtitle: [Say what is done], goals: ([say what is done already, and what is not yet],) * 4, goals-label: [Goals], running: [Open])\n#[x#label-of(1, 1)]" + "".join(f"#[x#label-of(1, {i})]" for i in range(2, 9))
+        self.assertEqual([x < 290 for x in self.typst(code)], [True])
+
     def test_a_unit_ends_at_the_end_of_the_page(self):
         self.assertEqual(self.pages("part(ROOM)", "part(ROOM + 5)", "part(ROOM) + part(ROOM)", "part(ROOM) + part(ROOM) + part(10)"), [1, 2, 1, 2])
 

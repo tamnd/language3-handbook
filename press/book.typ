@@ -298,20 +298,7 @@
   conf.update(c => c + (running: running, steps: steps.map(x => x.skill), step: 0))
   page(margin: 0pt, footer: none, context {
     let c = accent.get()
-    let high = 158mm
-    place(top + left, dx: L, dy: 22mm, block(width: FULL, {
-      set par(leading: 0.28em, spacing: 0pt)
-      text(size: 11pt, weight: 700, fill: c, name)
-      v(5mm)
-      show heading: it => big-type(44pt, fill: c, it.body)
-      heading(level: 1, title)
-      v(5mm)
-      text(size: 14pt, weight: 600, subtitle)
-    }))
-    // The people stand on a line over the full page.
-    if people != () { place(top + left, dx: L, block(width: FULL, height: high, align(bottom + right, crowd-in(people, 78mm, FULL)))) }
-    place(top + left, dy: high, line(length: W, stroke: 1.2pt + ink))
-    place(top + left, dx: L, dy: high + 12mm, block(width: FULL, {
+    let below = {
       grid(columns: (COL, COL), column-gutter: GUT,
         {
           block(below: 3.4mm, big-type(14pt, fill: c, goals-label))
@@ -325,7 +312,22 @@
           }))
         })
       if first != none { v(5mm); first }
-    }))
+    }
+    let above = block(width: FULL, {
+      set par(leading: 0.28em, spacing: 0pt)
+      text(size: 11pt, weight: 700, fill: c, name)
+      v(5mm)
+      show heading: it => big-type(44pt, fill: c, it.body)
+      heading(level: 1, title)
+      v(5mm)
+      text(size: 14pt, weight: 600, subtitle)
+    })
+    // The people stand on a line over the full page. The line goes up if the part below it needs more room.
+    let high = calc.min(158mm, H - 12mm - 12mm - measure(block(width: FULL, below)).height)
+    place(top + left, dx: L, dy: 22mm, above)
+    if people != () { place(top + left, dx: L, block(width: FULL, height: high, align(bottom + right, crowd-in(people, calc.min(78mm, high - 28mm - measure(above).height), FULL)))) }
+    place(top + left, dy: high, line(length: W, stroke: 1.2pt + ink))
+    place(top + left, dx: L, dy: high + 12mm, block(width: FULL, below))
   })
 }
 #let first(head: [], body) = block(width: 100%, stroke: (top: 0.8pt + line-grey), inset: (top: 5mm), context grid(columns: (13mm, 1fr), icon("lightbulb-filament", orange, size: 9mm), { block(below: 2mm, big-type(12pt, fill: orange, head)); body }))

@@ -18,6 +18,8 @@ LEADS_TO = ("role", "real", "say", "tones", "pitch", "pattern", "ladder", "examp
 # The blocks that give parts of a page and not one field.
 PARTS = ("words", "step", "talk", "story", "exercise", "culture", "task", "signs")
 WIDE = ("role", "strokes")
+# The blocks on the first page of a unit.
+OPEN = ("first", "recall")
 
 
 class Writer:
@@ -342,12 +344,12 @@ class Writer:
             u = h["unit"]
             self.at = self.count = 0
             steps = self.list(f"(skill: {s(x.args[0])}, name: {self.x(l[x.args[0]])}, title: {self.x(x.title)})" for x in lesson.steps())
-            first = next((self.block(x, u) for x in lesson.blocks if x.kind in ("first", "recall")), "")
+            first = "\n#v(3mm)\n".join(self.block(x, u) for x in lesson.blocks if x.kind in OPEN)
             here = list(dict.fromkeys(line.partition(": ")[0] for x in lesson.blocks if x.kind == "talk" for line in x.lines if line.strip()))
             out.append(f"#paint(rgb({s(b.colour)}))")
             out.append(f"#opener(first: {f'[{first}]' if first else 'none'}, people: {self.crowd(here[:3])}, steps: {steps}, unit: {u}, name: {self.x(self.unit(u))}, title: {self.target(h['title'])}, subtitle: {self.x(h['subtitle'])}, goals: {self.list(self.x(g) for g in h['goals'])}, goals-label: {self.x(l['goals'])}, "
                        f"running: {self.target(h['title'])})")
-            out.append(f"#flow(unit: {s(str(u))}, own: {self.x(l['own'])}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in ('first', 'recall')], u)})")
+            out.append(f"#flow(unit: {s(str(u))}, own: {self.x(l['own'])}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in OPEN], u)})")
             out.append("#pagebreak(weak: true)")
         out.append(f"#paint(rgb({s(b.colour)}))\n#conf.update(c => (:))")
         out.append("#conf.update(c => c + (running: " + self.x(l["key"]) + f"))\n#part({self.x(l['key'])})\n{self.parts(inline(l['key_about']))} {self.parts(inline(l['other']))}\n")
