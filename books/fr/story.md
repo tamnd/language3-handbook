@@ -33,7 +33,7 @@ Each unit has at most one note: **Elsewhere** (Vietnamese: *Ở nơi khác*) for
 | --- | --- | --- | --- |
 | to go away | *au revoir* | Québec: also *bonjour*, all day long | 1 |
 | to give a thing | *voilà* | Belgium: *s'il vous plaît* | 2 |
-| nobody | *personne* | Marseille: *dégun*. "C'est qui ? Dégun." | 3 |
+| nobody | *personne* | Marseille: *dégun*. « C'est qui ? Dégun. » | 3 |
 | the *e* at the end | silent: *Hélène* (ay-LEN) | Marseille: many say it, *Hélène* (ay-LEN-uh) | 4 |
 | 70, 90 | *soixante-dix, quatre-vingt-dix* | Belgium, Switzerland: *septante, nonante* | 6 |
 | the noon meal | *le déjeuner* | Belgium, Switzerland, Québec: *le dîner* | 12 |
@@ -44,7 +44,7 @@ Each unit has at most one note: **Elsewhere** (Vietnamese: *Ở nơi khác*) for
 
 ## The place
 
-The story is in **Le Panier**, the oldest quarter of Marseille, on a hill north of the old port. The quarter and its narrow streets are real. The print shop *Imprimerie Vidal*, the café *Chez Hélène*, the street *rue de la Virgule* (Comma Street) and all people are invented. Say so in the book. Do not use the name of a real shop.
+The story is in **Le Panier**, in the oldest part of Marseille, on a hill north of the old port. The quarter and its narrow streets are real. The print shop *Imprimerie Vidal*, the café *Chez Hélène*, the street *rue de la Virgule* (Comma Street) and all people are invented. Say so in the book. Do not use the name of a real shop.
 
 Marseille is a city of 2,600 years with ships, offices, schools and rent that goes up. It is not a postcard. No lavender, no berets, no gangs, no "people of the south are lazy". A person who came from another country has a job, a joke and a will.
 
@@ -66,7 +66,7 @@ At the start the shop is open every day, Monday too, and Josette is tired. This 
 
 | Person | Wants | Fault | Secret |
 | --- | --- | --- | --- |
-| **Vy**, 26, from Huế. New at the shop, on trial until 21 June. | to stay. She loves letters, the ones of metal. | She believes everything that is written, and says every letter of it. When she listens, she writes what she hears. | At the interview Josette asked one very long question. Vy understood nothing and said *oui*. She does not know what she said yes to. |
+| **Vy**, 26, from Huế. New at the shop, on trial until 21 June. | to stay. She loves letters, the ones of metal. | She believes everything that is written, and says every letter of it. When she listens, she writes what she hears. | She and Josette met only by telephone before the first day. In that interview Josette asked one very long question. Vy understood nothing and said *oui*. She does not know what she said yes to. |
 | **Josette** Vidal, 63, owner of the shop. | that nobody worries. | She says *Tout va bien* when it is not true, and *C'est pas grave* when it is. | She closes the shop on 30 June. The sign FERMÉ lies ready in a drawer. She has told nobody. |
 | **Riri**, 71, has set type at the shop for forty years. | to say one thing to Josette. | He uses three words a day. Nobody counts on more, so nobody asks him anything. | He saw the sign in the drawer, and he wrote the letter. His name is Henri. |
 | **Hélène**, 38, has the café opposite. | news. | She talks so much that she hears only half. | A notebook with every coffee that Josette did not pay: 412. She has never said a word about it. |
@@ -146,7 +146,7 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 4. Pas le tiroir !
 
 - Goal: say what there is in a room, understand a small request, say that you do not understand.
-- Happens: Thursday. Josette offers first names and *vous*: *Pas de "madame" ! Ici, on dit "Josette" et "vous".* Vy learns the shop: the press, the paper, the ink. Josette asks for things with all words glued into one, *lepapiersurlapresse*. Vy writes a label for each thing. Only one drawer must stay shut, and Josette says that there is none.
+- Happens: Thursday. Josette offers first names and *vous*: *Pas de « madame » ! Ici, on dit « Josette » et « vous ».* Vy learns the shop: the press, the paper, the ink. Josette asks for things with all words glued into one, *lepapiersurlapresse*. Vy writes a label for each thing. Only one drawer must stay shut, and Josette says that there is none.
 - Pattern: *Il y a une presse. La presse est ici.* From *un, une* to *le, la, l'*. Second small thing: *Vous pouvez répéter ?* as a piece.
 - Words: *la presse, le papier, l'encre, le tiroir, la boîte, la fenêtre, il y a, grand / grande, petit / petite, je ne comprends pas, vous pouvez répéter, lentement*.
 - Sound: *l'* before a vowel. Real: labels on boxes. Culture: *un tiroir* from *tirer*, to pull, and *un boudoir* from *bouder*, to sulk.
@@ -256,7 +256,7 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 14. J'ai dit oui
 
 - Goal: say what you can and must do, and tell a truth about yourself.
-- Happens: Tuesday. Hélène asks Vy what she will play. Play? The case is open: an accordion. The very long question at the interview was: can you play the accordion on 21 June? Vy tells the truth, and it takes her four sentences.
+- Happens: Tuesday. Hélène asks Vy what she will play. Play? The case is open: an accordion. The very long question of the interview by telephone was: can you play the accordion on 21 June? Vy tells the truth, and it takes her four sentences.
 - Pattern: *Je peux, je dois, il faut* with a verb. Second small thing: whole pieces of the past, *j'ai dit oui, je n'ai pas compris*.
 - Words: *je peux, vous pouvez, je dois, il faut, jouer, la musique, l'accordéon, apprendre, j'ai dit, j'ai compris, la question, vrai / vraie, une chanson*.
 - Sound: *je, jouer, question*. Real: a poster for a lesson. Culture: the accordion between Paris, Italy and the ports. Only with a source.
@@ -327,7 +327,7 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 - Words: *bienvenue, ouvrir, danser, chanter, le monde, une carte, content / contente, ensemble, toi, à bientôt, la fin, un verre, plus tard*.
 - Sound: the voice of a whole sentence. Real: the sign, with one new line. Culture: what people say at the end of a feast.
 - Riri: he plays. He has used all his words.
-- Surprise: Vy prints a second line under FERMÉ: *LE LUNDI*. "C'est la vie", says Josette. "Non", says Riri. "C'est Vy."
+- Surprise: Vy prints a second line under FERMÉ: *LE LUNDI*. « C'est la vie », says Josette. « Non », says Riri. « C'est Vy. »
 - Covers: a1-tell-self, a1-write-self, a1-tell-people, a1-read-story.
 
 ## Not checked

@@ -9,7 +9,7 @@ state: draft
 cover: cover
 # The voices speak the French of France. Josette has the sound of Marseille, Awa that of Dakar. The notes "Elsewhere" and "In Marseille" say what is different.
 narrator: helene
-about: "This book teaches the French that people speak in France today. Notes say what is different in Marseille, and in Belgium, Switzerland and Québec. Le Panier, the old quarter of Marseille, is real, and so is the feast of 21 June. The print shop, the café, their street and all people are invented."
+about: "This book teaches the French that people speak in France today. Notes say what is different in Marseille, and in Belgium, Switzerland and Québec. Le Panier, the old quarter of Marseille, is real, and so is the music festival of 21 June. The print shop, the café, their street and all people are invented."
 people:
   vy: {name: Vy, age: 26, voice: f1, about: "She comes from Huế in Vietnam and loves metal letters. She believes everything that is written, and at first she says every letter of it. Today is her first day."}
   josette: {name: Josette, age: 63, voice: f3, about: "The print shop is hers. When a thing is bad, she says that it is not bad. When all is well, she says it too fast."}
