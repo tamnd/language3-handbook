@@ -1,2 +1,0 @@
-- Fixed: Units 4 to 6 of the Vietnamese, English, Chinese and Japanese course books had a second reader. The postcard in English unit 5 now says "It's next to the ocean." Some questions, keys and explanations are now correct or clearer.
-- Changed: The same units say less. Each one stays inside the limit of words for a unit.

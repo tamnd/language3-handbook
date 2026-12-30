@@ -1,1 +1,0 @@
-- Added: Units 11 to 15 of the Chinese course book for English speakers: the metro, a film, karaoke, a day without the cook, and the reviews of the shop. Units 1 and 2 have 14 new words each, and unit 9 has one more speaking exercise.
