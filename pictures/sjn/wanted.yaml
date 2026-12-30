@@ -8,3 +8,7 @@ word-bast: {show: a loaf of bread, search: [icon]}
 word-nen: {show: a glass of water, search: [icon]}
 word-cur: {show: a piece of cheese on a board, search: [icon]}
 word-gli: {show: a jar of honey with a spoon, search: [icon]}
+word-naur: {show: a small fire, search: [icon]}
+word-calar: {show: a lamp, search: [icon]}
+word-parf: {show: a closed book, search: [icon]}
+word-tegil: {show: a pen, search: [icon]}
