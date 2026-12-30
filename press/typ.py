@@ -5,7 +5,7 @@ import re
 
 import segno
 
-from .lesson import blocks, fields, glosses, inline, plain, plain_parts, task_parts, write_parts
+from .lesson import blocks, changes, fields, glosses, inline, plain, plain_parts, task_parts, write_parts
 from .puzzle import square
 
 
@@ -206,8 +206,9 @@ class Writer:
         rows = [[x.strip() for x in line.lstrip("+ ").split(" | ")] for line in b.lines if line.strip()]
         n = len(rows[0])
         rows = [r + [""] * (n - len(r)) for r in rows]
+        change = changes(rows)
         return (f"#pattern(target: {self.list(self.target(x) for x in rows[0])}, gloss: {self.list(self.x(x) for x in rows[1])}, "
-                f"more: {self.list(self.list(self.target(x) for x in r) for r in rows[2:])})")
+                f"more: {self.list(self.list(self.target(x) for x in r) for r in rows[2:])}, change: {self.list('true' if x else 'false' for x in change)})")
 
     def b_mistake(self, b, u):
         v = dict(line.split(": ", 1) for line in b.lines if line.strip())

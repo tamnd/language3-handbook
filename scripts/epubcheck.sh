@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Check each EPUB in dist/ with EPUBCheck of the W3C. A warning is an error here. This needs Java.
+# Check each EPUB that the last build made with EPUBCheck of the W3C. A warning is an error here. This needs Java.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -13,6 +13,12 @@ if [ ! -d "$folder" ]; then
   echo "$sha256  build/epubcheck.zip" | shasum -a 256 -c -
   unzip -q build/epubcheck.zip -d build
 fi
-files=(dist/*.epub)
+# The books that come from the last release passed this check when they were made.
+files=()
+while read -r file; do files+=("$file"); done <build/made.txt
+if [ "${#files[@]}" -eq 0 ]; then
+  echo "epubcheck: no new books"
+  exit 0
+fi
 printf '%s\0' "${files[@]}" | xargs -0 -n 1 -P 4 java -jar "$folder/epubcheck.jar" --failonwarnings --quiet
 echo "epubcheck: ${#files[@]} books, no errors and no warnings"

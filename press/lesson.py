@@ -102,6 +102,14 @@ def fields(line, n):
     return parts + [""] * (n - len(parts))
 
 
+def changes(rows):
+    """For each part of a pattern, if one of the lines below it has another word there. With no line below, or with no change, each part counts."""
+    def same(x):
+        return re.sub(r"[^\w]", "", plain(x)).lower()
+    change = [any(same(r[i]) != same(rows[0][i]) for r in rows[2:] if any(r)) for i in range(len(rows[0]))]
+    return change if any(change) else [True] * len(change)
+
+
 def glosses(text):
     """`chào = to greet; em = younger person` as pairs."""
     return [tuple(x.strip() for x in part.split(" = ", 1)) if " = " in part else ("", part.strip()) for part in text.split(";") if part.strip()]

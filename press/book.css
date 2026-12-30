@@ -29,8 +29,8 @@ a { color: ACCENT; }
 .panel { background: TINT; padding: 1em 1.1em .5em; margin: 1.3em 0; }
 .panel > :first-child { margin-top: 0; }
 .panel h4 { margin: 0 0 .5em; }
-.turn { background: ACCENT; color: #fff; padding: 1.2em 1.2em .6em; margin: 1.6em 0; }
-.turn h2, .turn .lab, .turn a { color: #fff; margin-top: 0; }
+.turn { margin: 2.4em 0 1.6em; page-break-before: always; break-before: page; }
+.turn h2, .turn .lab { color: #12805c; margin-top: 0; }
 .big { font-family: Title3, Sans3, sans-serif; font-size: 1.8em; font-weight: 700; color: ACCENT; line-height: 1.25; margin: .8em 0 .2em; }
 .after { font-family: Sans3, sans-serif; }
 dl { margin: 0 0 1.2em; }
@@ -43,7 +43,8 @@ table { border-collapse: separate; border-spacing: 2px; margin: 1em 0 1.3em; }
 td, th { padding: .3em .7em .3em 0; text-align: left; vertical-align: top; font-size: .95em; }
 th { font-family: Sans3, sans-serif; color: ACCENT; font-size: .85em; }
 .pattern td { padding: .25em .7em; font-family: Sans3, sans-serif; }
-.pattern .head td { background: ACCENT; color: #fff; font-weight: 700; font-size: 1.1em; padding: .5em .7em; }
+
+.pattern .head td { font-weight: 700; font-size: 1.1em; padding: .5em .7em; }
 .pattern .g td { font-size: .72em; opacity: .75; }
 .ladder .rung { font-family: Sans3, sans-serif; font-weight: 700; background: ACCENT; color: #fff; padding: .5em .8em; }
 .no { text-decoration: line-through; opacity: .7; }
@@ -64,28 +65,34 @@ th { font-family: Sans3, sans-serif; color: ACCENT; font-size: .85em; }
 audio { width: 100%; margin: .2em 0 1em; }
 figure { margin: 1.4em 0; } figcaption { font-size: .85em; opacity: .75; }
 
-/* The colours of the skills and of the people. A field with a flat colour sets its own text colour, so it is good on a dark page too. */
-.step { padding: 1em 1.1em .9em; margin: 2.4em 0 1.2em; page-break-before: always; break-before: page; color: #fff; }
-.step .icon { width: 3.2em; height: 3.2em; float: right; }
+/* The design stays quiet: grey fields, and one colour in each step. A line with STRONG, INK or PALE is written once for each skill. A field that sets its colour sets its text colour too, so it is good on a dark page. */
+.step { padding: .9em 1.1em .8em; margin: 2.4em 0 1.2em; page-break-before: always; break-before: page; }
+.step .icon { width: 2.6em; height: 2.6em; float: right; }
 .step p { font-family: Sans3, sans-serif; font-weight: 700; font-size: .85em; margin: 0; }
-.step h2 { color: inherit; margin: .2em 0 0; font-size: 1.7em; }
-.listen .step, .map .listen { background: #1769d2; } .words .step, .map .words { background: #ffc21a; color: #2b1d00; } .build .step, .map .build { background: #6b3fb5; }
-.speak .step, .map .speak { background: #e5482d; } .read .step, .map .read { background: #12855a; } .write .step, .map .write { background: #d22f78; }
-.map p { padding: .6em .9em; margin: 0 0 3px; font-family: Sans3, sans-serif; } .map a { color: #fff; text-decoration: none; } .map .words a { color: #2b1d00; }
-.n { background: ACCENT; color: #fff; padding: .05em .45em; } .words .n { background: #ffc21a; color: #2b1d00; } .listen .n { background: #1769d2; } .build .n { background: #6b3fb5; } .speak .n { background: #e5482d; } .read .n { background: #12855a; } .write .n { background: #d22f78; }
+.step h2 { color: inherit; margin: .2em 0 0; font-size: 1.6em; }
+.SKILL .step, .map .SKILL { background: STRONG; color: ON; }
+.map .SKILL a { color: ON; }
+.SKILL h3, .SKILL h4 { color: inherit; }
+.SKILL dt, .SKILL .big, .SKILL .who, .SKILL .lab, .SKILL .sign, .SKILL .pattern .change { color: INK; }
+.SKILL .n { background: INK; color: #fff; }
+.SKILL .pattern .head .change { background: INK; color: #fff; }
+.SKILL .says, .SKILL .card.p1, .SKILL .chat .mine > span, .SKILL .panel, .SKILL .bank span { background: PALE; }
+.map p { padding: .6em .9em; margin: 0 0 3px; font-family: Sans3, sans-serif; } .map a { text-decoration: none; }
+.n { background: ACCENT; color: #fff; padding: .05em .45em; }
 .line.other { margin-left: 18%; } .line:not(.other) { margin-right: 12%; }
 .says { padding: .6em .9em; }
-.p0 .says, .card.p0 { background: rgba(23, 105, 210, .14); } .p1 .says, .card.p1 { background: rgba(229, 72, 45, .14); } .p2 .says { background: rgba(18, 133, 90, .15); } .p3 .says { background: rgba(255, 194, 26, .24); } .p4 .says { background: rgba(107, 63, 181, .15); } .p5 .says { background: rgba(210, 47, 120, .14); }
-.p0 .who { color: #1769d2; } .p1 .who { color: #ce3518; } .p2 .who { color: #12855a; } .p3 .who { color: #8f5b00; } .p4 .who { color: #6b3fb5; } .p5 .who { color: #c42169; }
+.line.p0 .says, .card { background: rgba(128, 128, 128, .13); }
+.line.p0 .who { color: inherit; opacity: .7; }
 .line .gloss { margin: .3em .9em 0; }
-.meaning { background: rgba(128, 128, 128, .13); padding: .8em 1.1em .5em; margin: 1.3em 0; } .meaning p { margin: 0 0 .25em; font-size: .92em; }
-.pattern .head td.p0 { background: #1769d2; } .pattern .head td.p1 { background: #e5482d; } .pattern .head td.p2 { background: #12855a; } .pattern .head td.p3 { background: #a86a00; } .pattern .head td.p4 { background: #6b3fb5; } .pattern .head td.p5 { background: #d22f78; }
-.splash { background: #ffc21a; color: #2b1d00; padding: 1em 1.2em; margin: 1.5em 0; } .splash .big { color: #2b1d00; margin: 0; font-size: 2em; } .splash .after { margin: .5em 0 0; }
-.note, .smile, .card { padding: 1em 1.1em .4em; margin: 1.3em 0; } .note { background: rgba(255, 194, 26, .22); } .smile { background: rgba(210, 47, 120, .15); } .note h4, .smile h4, .card h4 { margin: 0 0 .5em; }
+.meaning { margin: 1.3em 0; } .meaning p { margin: 0 0 .25em; font-size: .92em; }
+.pattern .head td { background: rgba(128, 128, 128, .13); color: inherit; }
+.pattern .change { font-weight: 700; }
+.splash { margin: 1.6em 0; } .splash .big { margin: 0; font-size: 1.9em; } .splash .after { margin: .5em 0 0; }
+.note, .card { padding: 1em 1.1em .4em; margin: 1.3em 0; } .note { background: rgba(128, 128, 128, .13); } .smile { margin: 1.6em 0; } .note h4, .smile h4, .card h4 { margin: 0 0 .5em; }
 .real { padding: 1.1em 1.3em .7em; margin: 1.4em 0; font-family: Sans3, sans-serif; } .real h4 { margin: 0 0 .7em; } .real p { margin: 0 0 .5em; }
-.sign { } .real.sign { background: #0b5cad; color: #fff; font-size: 1.3em; } .real.menu { background: #23201c; color: #fff6e3; } .real.menu h4 { color: #ffc21a; font-size: 1.4em; } .price { color: #ffc21a; } .real.note, .real.ticket { background: #fff0a8; color: #161616; } .real.note .price, .real.ticket .price { color: #161616; }
-.real.chat { background: #e8eef5; color: #161616; } .chat .mine { text-align: right; } .chat span span { font-weight: 400; } .chat .mine > span { background: #1769d2; color: #fff; padding: .4em .7em; display: inline-block; } .chat .yours > span { background: #fff; padding: .4em .7em; display: inline-block; }
-.start { border-bottom: 1px solid #d22f78; padding-bottom: 5em; }
-.square { border-spacing: 0; } .square td { width: 1.7em; padding: .25em 0; text-align: center; background: rgba(255, 194, 26, .25); font-family: Sans3, sans-serif; font-weight: 700; }
-.life { background: rgba(255, 194, 26, .12); padding: 0 1em .5em; margin-top: 2em; page-break-before: always; break-before: page; } .life h2 { color: #b04a00; }
+.real.sign { background: #0b5cad; color: #fff; font-size: 1.3em; } .real.menu { background: #23201c; color: #fff6e3; } .real.menu h4 { color: #ffc21a; font-size: 1.4em; } .price { color: #ffc21a; } .real.note, .real.ticket { background: #fff0a8; color: #161616; } .real.note .price, .real.ticket .price { color: #161616; }
+.real.chat { background: rgba(128, 128, 128, .13); } .chat .mine { text-align: right; } .chat span span { font-weight: 400; } .chat .mine > span, .chat .yours > span { padding: .4em .7em; display: inline-block; } .chat .yours > span { background: rgba(255, 255, 255, .7); color: #161616; }
+.start { border-bottom: 1px solid #888; padding-bottom: 5em; }
+.square { border-spacing: 2px; } .square td { width: 1.7em; padding: .25em 0; text-align: center; background: rgba(128, 128, 128, .13); font-family: Sans3, sans-serif; font-weight: 700; }
+.life { margin-top: 2em; page-break-before: always; break-before: page; } .life h2 { color: #b04a00; }
 .tokey { font-size: .85em; }

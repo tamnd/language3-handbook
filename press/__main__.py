@@ -4,7 +4,6 @@ usage: python3 -m press [FOLDER ...] [--out dist]
 """
 
 import argparse
-import concurrent.futures
 import io
 import pathlib
 import shutil
@@ -74,9 +73,8 @@ def main():
     a = p.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
     folders = a.folder or sorted(x.parent for x in pathlib.Path("books").glob("*/*/book.yaml"))
-    with concurrent.futures.ProcessPoolExecutor(3) as pool:
-        for name in pool.map(make, folders, [a] * len(folders)):
-            print(name)
+    for folder in folders:
+        print(make(folder, a), flush=True)
 
 
 if __name__ == "__main__":

@@ -7,7 +7,7 @@ import re
 import uuid
 import zipfile
 
-from .lesson import blocks, fields, glosses, inline, plain, task_parts, write_parts
+from .lesson import blocks, changes, fields, glosses, inline, plain, task_parts, write_parts
 from .puzzle import square
 from .tracks import SITE
 
@@ -16,6 +16,22 @@ MEDIA = {"jpg": "image/jpeg", "png": "image/png", "svg": "image/svg+xml", "m4a":
 HERE = pathlib.Path(__file__).parent
 ICONS = {"listen": "ear", "words": "cards-three", "build": "puzzle-piece", "speak": "chats-circle", "read": "book-open-text", "write": "pencil-line"}
 e = html.escape
+
+
+CHANGE = ' class="change"'
+SKILLS = {"listen": ("#1769d2", "#1769d2", "#fff"), "words": ("#ffc21a", "#8f5b00", "#2b1d00"), "build": ("#6b3fb5", "#6b3fb5", "#fff"),
+          "speak": ("#e5482d", "#ce3518", "#fff"), "read": ("#12855a", "#12855a", "#fff"), "write": ("#d22f78", "#c42169", "#fff")}      # the same colours as in book.typ
+
+
+def skill_lines(css):
+    """A line of the style sheet about SKILL becomes one line for each skill."""
+    out = []
+    for line in css.split("\n"):
+        if "SKILL" in line and not line.startswith("/*"):
+            out += [line.replace("SKILL", k).replace("STRONG", a).replace("INK", b).replace("PALE", mix(b, .13)).replace("ON;", f"{c};") for k, (a, b, c) in SKILLS.items()]
+        else:
+            out.append(line)
+    return "\n".join(out)
 
 
 def mix(colour, part):
@@ -234,11 +250,13 @@ class Epub:
     def b_pattern(self, b, u):
         rows = [[x.strip() for x in line.lstrip("+ ").split(" | ")] for line in b.lines if line.strip()]
         n = len(rows[0])
+        rows = [r + [""] * (n - len(r)) for r in rows]
+        change = changes(rows)
         out = []
         for i, r in enumerate(rows):
             cls = ' class="head"' if i == 0 else ' class="g"' if i == 1 else ""
             tag = "" if i == 1 else " " + self.lang
-            out.append(f"<tr{cls}>" + "".join(f'<td class="p{k % 6}"{tag}>{self.x(c)}</td>' for k, c in enumerate(r + [""] * (n - len(r)))) + "</tr>")
+            out.append(f"<tr{cls}>" + "".join(f'<td{CHANGE if change[k] and i != 1 else ""}{tag}>{self.x(c)}</td>' for k, c in enumerate(r)) + "</tr>")
         return f'<table class="pattern"><tbody>{"".join(out)}</tbody></table>'
 
     def b_mistake(self, b, u):
@@ -338,7 +356,7 @@ class Epub:
         nav = "".join(f'<li><a href="{n}.xhtml">{e(title)}</a></li>' for n, title, _, _ in pages[1:])
         files["nav.xhtml"] = HEAD.format(b.learner, e(l["contents"]), f'<nav epub:type="toc" id="toc"><h1>{e(l["contents"])}</h1><ol>{nav}</ol></nav>', "").encode()
         css = (HERE / "book.css").read_text(encoding="utf-8")
-        files["book.css"] = css.replace("ACCENT", b.colour).replace("TINT", mix(b.colour, .1)).encode()
+        files["book.css"] = skill_lines(css).replace("ACCENT", b.colour).replace("TINT", mix(b.colour, .1)).encode()
         text = "".join(re.sub(r"<[^>]+>", "", p[2]) for p in pages) + "".join(p[1] for p in pages)
         files |= {f"fonts/{n}": data for n, data in fonts(text).items()} | self.files
         ids = {name: re.sub(r"[^a-z0-9]", "-", "f-" + name) for name in files}

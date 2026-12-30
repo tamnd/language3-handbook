@@ -1,6 +1,7 @@
 // The design of the course books. Two voices in type: the language that you learn is always in the sans (Commissioner), and the explanation is in the serif (Literata).
 // A unit has steps, and each step trains one skill. A skill has one colour and one icon in all books. The cover and the opener have the colour of the language.
-// Small notes and glosses hang in the left column. Flat colours, no lines around things, no round corners.
+// The design stays quiet, so that the eye goes to the language: a page has one colour, the colour of its step, and grey for the rest. A strong field stands only at the head of a step.
+// Small notes and glosses hang in the left column. No lines around things, no round corners.
 
 #let W = 190mm
 #let H = 250mm
@@ -20,7 +21,7 @@
   read: (rgb("#12855A"), rgb("#12855A"), white, "book-open-text"),
   write: (rgb("#D22F78"), rgb("#C42169"), white, "pencil-line"),
 )
-#let wheel = (rgb("#1769D2"), rgb("#E5482D"), rgb("#12855A"), rgb("#B87700"), rgb("#6B3FB5"), rgb("#D22F78"))
+#let soft = rgb("#f2f2ef")      // the quiet field
 #let icon(name, color, size: 5mm) = box(width: size, height: size, baseline: 18%, image(bytes(read("icons/" + name + ".svg").replace("<path", "<path fill=\"" + color.to-hex() + "\"")), format: "svg", width: size, height: size))
 #let accent = state("accent", rgb("#0A6C63"))
 #let conf = state("conf", (:))
@@ -137,16 +138,16 @@
   let k = skills.at(skill)
   conf.update(c => c + (step: n))
   accent.update(k.at(1))
-  let high = 46mm
-  let pic = 62mm
+  let high = 36mm
+  let pic = 56mm
   place(top + left, dx: -L, dy: -20mm, block(width: W, height: high, fill: k.at(0), {
     set text(fill: k.at(2)); set par(leading: 0.36em, spacing: 0pt)
     if photo != none { place(top + right, box(width: pic, height: high, clip: true, image(photo, width: pic, height: high, fit: "cover"))) }
-    place(left + horizon, dx: L - SIDE - GAP, icon(skills.at(skill).at(3), k.at(2), size: 24mm))
+    place(left + horizon, dx: L - SIDE - GAP, icon(k.at(3), k.at(2), size: 17mm))
     place(left + horizon, dx: L, block(width: W - L - if photo != none { pic + 6mm } else { R }, {
       text(font: sans, size: 10pt, weight: 700)[#n #h(1.4mm) #name]
       v(3mm)
-      text(font: display, size: 24pt, weight: 800, tracking: -0.4pt, hyphenate: false, title)
+      text(font: display, size: 22pt, weight: 800, tracking: -0.4pt, hyphenate: false, title)
     }))
   }))
   [#metadata(none) #label-of(unit, n)]
@@ -157,32 +158,32 @@
 #let nextup(head: [], body) = { v(8mm); block(breakable: false, { aside(label(head)); set text(font: sans, size: 11pt, weight: 500); body }) }
 
 // A dialogue. Each line: (who, target, notes, meaning). The notes stand beside the line that needs them.
-#let face(p, size: 14mm, flip: false) = {
-  let c = wheel.at(calc.rem(p.n, wheel.len()))
-  block(width: size, height: size, fill: pale(c, 30%), clip: true, if p.face != none { scale(x: if flip { -100% } else { 100% }, image(p.face, width: size, height: size, fit: "cover")) } else { align(center + horizon, text(font: display, size: size * 0.62, weight: 800, fill: c, p.initial)) })
+#let field(i, c) = if i == 0 { soft } else { pale(c, (11%, 22%, 5%).at(calc.rem(i - 1, 3))) }   // the first person is grey, the others have the colour of the step
+#let face(p, i, c, size: 14mm, flip: false) = {
+  block(width: size, height: size, fill: field(i, c), clip: true, if p.face != none { scale(x: if flip { -100% } else { 100% }, image(p.face, width: size, height: size, fit: "cover")) } else { align(center + horizon, text(font: display, size: size * 0.62, weight: 800, fill: if i == 0 { quiet } else { c }, p.initial)) })
 }
 #let talk(title: [], qr: none, translation: [], lines: (), people: ()) = {
   block(above: 6mm, below: 4mm, sticky: true, { if qr != none { aside(qr) }; text(font: sans, size: 12.5pt, weight: 700, title) })
   let first = if lines.len() > 0 { lines.at(0).person } else { 0 }
   for l in lines {
     let p = people.at(l.person)
-    let c = wheel.at(calc.rem(p.n, wheel.len()))
     let left-side = l.person == first
     let notes = { set text(font: sans, size: 7.9pt); set par(leading: 0.55em, spacing: 0.45em); for n in l.notes [#text(weight: 700, n.at(0)) #h(1mm) #text(fill: quiet, n.at(1)) #parbreak()] }
     block(breakable: false, width: 100%, above: 2.6mm, below: 0mm, {
       if l.notes.len() > 0 { aside(dy: 2mm, notes) }
       context {
-        let say = block(fill: pale(c, 13%), inset: (x: 4mm, y: 3mm), { text(font: sans, size: 7.6pt, weight: 700, fill: c, p.name); block(above: 1.8mm, text(font: sans, size: 13.2pt, weight: 500, par(leading: 0.5em, l.target))) })
-        let tail = polygon(fill: pale(c, 13%), ..if left-side { ((3mm, 0mm), (3mm, 4.5mm), (0mm, 1.2mm)) } else { ((0mm, 0mm), (0mm, 4.5mm), (3mm, 1.2mm)) })
+        let c = accent.get(); let i = l.person; let fill = field(i, c)
+        let say = block(fill: fill, inset: (x: 4mm, y: 3mm), { text(font: sans, size: 7.6pt, weight: 700, fill: if i == 0 { quiet } else { c }, p.name); block(above: 1.8mm, text(font: sans, size: 13.2pt, weight: 500, par(leading: 0.5em, l.target))) })
+        let tail = polygon(fill: fill, ..if left-side { ((3mm, 0mm), (3mm, 4.5mm), (0mm, 1.2mm)) } else { ((0mm, 0mm), (0mm, 4.5mm), (3mm, 1.2mm)) })
         let w = calc.min(measure(say).width, 93mm)
-        let row = if left-side { grid(columns: (14mm, 3mm, w), column-gutter: (1.4mm, 0mm), face(p), move(dy: 3mm, tail), say) } else { align(right, grid(columns: (w, 3mm, 14mm), column-gutter: (0mm, 1.4mm), align: left, say, move(dy: 3mm, tail), face(p, flip: true))) }
+        let row = if left-side { grid(columns: (14mm, 3mm, w), column-gutter: (1.4mm, 0mm), face(p, i, c), move(dy: 3mm, tail), say) } else { align(right, grid(columns: (w, 3mm, 14mm), column-gutter: (0mm, 1.4mm), align: left, say, move(dy: 3mm, tail), face(p, i, c, flip: true))) }
         let need = if l.notes.len() > 0 { measure(block(width: SIDE, notes)).height + 2mm } else { 0mm }
         block(height: calc.max(measure(block(width: W - L - R, row)).height, need), width: 100%, row)
       }
     })
   }
   v(5mm)
-  if translation != [] { block(width: 100%, breakable: false, fill: rgb("#f3f3f1"), inset: (x: 4.5mm, y: 4mm), { set text(size: 8.8pt); set par(leading: 0.62em); translation }) }
+  if translation != [] { block(width: 100%, breakable: false, inset: (x: 0mm, y: 1mm), { set text(size: 8.8pt); set par(leading: 0.62em); translation }) }
 }
 
 #let words(title: [], qr: none, items: ()) = block(above: 6mm, below: 5mm, {
@@ -208,28 +209,24 @@
 }))
 
 #let panel(body, p: 9%) = context block(width: 100%, breakable: false, above: 6mm, below: 6mm, fill: pale(accent.get(), p), inset: (x: 5mm, y: 4.6mm), body)
-#let note(title: [], body) = block(width: 100%, breakable: false, above: 6mm, below: 6mm, fill: rgb("#FFF3CF"), inset: (x: 5mm, y: 4.6mm), grid(columns: (11mm, 1fr), icon("lightbulb-filament", rgb("#D98E00"), size: 8mm), { block(below: 2.6mm, text(font: sans, size: 11pt, weight: 700, title)); body }))
-#let big(lines: ()) = block(above: 8mm, below: 8mm, breakable: false, context {
-  let c = accent.get()
-  pad(left: -L, right: -R, block(width: 100%, fill: rgb("#FFC21A"), inset: (left: L, right: R, y: 7mm), {
-    set text(fill: rgb("#2b1d00")); set par(leading: 0.4em, spacing: 0pt)
-    for (i, l) in lines.enumerate() {
-      if i + 1 < lines.len() or lines.len() == 1 { block(below: 2.6mm, text(font: display, size: 31pt, weight: 800, tracking: -0.6pt, l)) }
-      else { block(above: 4mm, text(font: sans, size: 11pt, weight: 600, l)) }
-    }
-  }))
+#let note(title: [], body) = block(width: 100%, breakable: false, above: 6mm, below: 6mm, fill: soft, inset: (x: 5mm, y: 4.6mm), grid(columns: (10mm, 1fr), context icon("lightbulb-filament", accent.get(), size: 6.5mm), { block(below: 2.6mm, text(font: sans, size: 11pt, weight: 700, title)); body }))
+#let big(lines: ()) = block(above: 9mm, below: 9mm, breakable: false, context {
+  set par(leading: 0.4em, spacing: 0pt)
+  for (i, l) in lines.enumerate() {
+    if i + 1 < lines.len() or lines.len() == 1 { block(below: 2.6mm, text(font: display, size: 29pt, weight: 800, tracking: -0.6pt, fill: accent.get(), l)) }
+    else { block(above: 4mm, text(font: sans, size: 11pt, weight: 600, l)) }
+  }
 })
 
 // The sentence as blocks. Under each part its meaning, and below it other parts that can stand there.
-// The same colour is the same place in the sentence.
-#let pattern(target: (), gloss: (), more: ()) = {
-  let c(i) = wheel.at(calc.rem(i, wheel.len()))
-  let n = target.len()
+// The parts that change have the strong colour, and the parts that stay are quiet. So the eye sees what to exchange.
+#let pattern(target: (), gloss: (), more: (), change: ()) = context {
+  let c = accent.get()
   block(above: 5.5mm, below: 6mm, breakable: false, {
     grid(columns: target.map(x => auto), column-gutter: 1.2mm,
-      ..target.enumerate().map(((i, x)) => grid.cell(fill: c(i), inset: (x: 3.8mm, y: 3.3mm), text(font: sans, size: 15pt, weight: 700, fill: white, x))),
-      ..gloss.enumerate().map(((i, x)) => grid.cell(fill: pale(c(i), 14%), inset: (x: 3.8mm, y: 1.9mm), text(font: sans, size: 8pt, x))),
-      ..more.map(row => row.enumerate().map(((i, x)) => grid.cell(inset: (x: 3.8mm, top: 2.2mm, bottom: 0.4mm), text(font: sans, size: 12pt, weight: 600, fill: c(i), x)))).flatten())
+      ..target.enumerate().map(((i, x)) => grid.cell(fill: if change.at(i) { c } else { soft }, inset: (x: 3.8mm, y: 3.3mm), text(font: sans, size: 15pt, weight: 700, fill: if change.at(i) { white } else { ink }, x))),
+      ..gloss.enumerate().map(((i, x)) => grid.cell(inset: (x: 3.8mm, y: 1.9mm), text(font: sans, size: 8pt, fill: quiet, x))),
+      ..more.map(row => row.enumerate().map(((i, x)) => grid.cell(inset: (x: 3.8mm, top: 2.2mm, bottom: 0.4mm), text(font: sans, size: 12pt, weight: if change.at(i) { 700 } else { 500 }, fill: if change.at(i) { c } else { ink }, x)))).flatten())
   })
 }
 
@@ -310,12 +307,12 @@
   pagebreak(weak: true)
   conf.update(c => c + (step: 0))
   accent.update(rgb("#B04A00"))
-  place(top + left, dx: -L, dy: -20mm, rect(width: W, height: H, fill: rgb("#FFF4DE")))
+  place(top + left, dx: -L, dy: -20mm, rect(width: W, height: H, fill: rgb("#FBF7EE")))
   if photo != none { place(top + left, dx: -L, dy: -20mm, box(width: W, height: 92mm, clip: true, image(photo, width: W, height: 92mm, fit: "cover"))); v(80mm) }
   block(below: 5mm, { aside(context { icon("globe-hemisphere-east", accent.get(), size: 13mm); v(1.5mm); label(head) }); context text(font: display, size: 25pt, weight: 800, tracking: -0.3pt, fill: accent.get(), title) })
   body
 }
-#let task(title: [], head: [], body) = { pagebreak(weak: true); accent.update(white); pad(left: -L, right: -R, top: -20mm, block(breakable: false, width: 100%, fill: rgb("#12805C"), inset: (left: L, right: R, top: 20mm, bottom: 12mm), { set text(fill: white, size: 10.5pt); aside(icon("flag-pennant", white, size: 24mm)); block(below: 2.4mm, text(font: sans, size: 9pt, weight: 700, head)); block(below: 6mm, text(font: display, size: 27pt, weight: 800, title)); body })) }
+#let task(title: [], head: [], body) = { pagebreak(weak: true); conf.update(c => c + (step: 0)); accent.update(rgb("#12805C")); block(below: 6mm, { aside(context icon("flag-pennant", accent.get(), size: 17mm)); context text(font: sans, size: 9pt, weight: 700, fill: accent.get(), head); v(-1mm); context text(font: display, size: 25pt, weight: 800, fill: accent.get(), title) }); body }
 #let after-task(c) = accent.update(c)
 #let can(head: [], items: ()) = block(breakable: false, above: 9mm, below: 5mm, { aside(label(head)); for x in items { block(above: 0mm, below: 4mm, grid(columns: (8mm, 1fr), box(width: 4mm, height: 4mm, fill: pale(rgb("#12805C"), 28%)), { x.at(0); if x.at(1) != [] { linebreak(); text(font: sans, weight: 600, x.at(1)) } })) } })
 
@@ -360,30 +357,30 @@
 #let sources(head: [], body) = { v(6mm); block(width: 100%, { aside(label(head)); set text(size: 8.4pt, fill: quiet); set par(leading: 0.55em, spacing: 0.7em); body }) }
 
 // Two cards for two people. Each one sees only one side.
-#let role(items: ()) = block(above: 6mm, below: 6mm, breakable: false, grid(columns: (1fr,) * calc.min(2, items.len()), gutter: 3mm, ..items.enumerate().map(((i, x)) => { let c = wheel.at(i); block(width: 100%, fill: pale(c, 14%), { block(width: 100%, fill: c, inset: (x: 4.5mm, y: 3mm), below: 0mm, text(font: sans, size: 12pt, weight: 700, fill: white, x.at(0))); block(inset: 4.5mm, { set par(leading: 0.6em); x.at(1) }) }) })))
+#let role(items: ()) = block(above: 6mm, below: 6mm, breakable: false, context grid(columns: (1fr,) * calc.min(2, items.len()), gutter: 3mm, ..items.enumerate().map(((i, x)) => block(width: 100%, fill: field(i, accent.get()), inset: 4.5mm, { block(below: 3.4mm, text(font: sans, size: 12pt, weight: 700, x.at(0))); set par(leading: 0.6em); x.at(1) }))))
 
 // Things from life: a sign, a menu, a ticket, a message on a phone.
 #let real(kind: "sign", title: [], rows: ()) = block(above: 7mm, below: 7mm, breakable: false, align(center, {
   set text(font: sans); set par(leading: 0.5em, spacing: 0.7em)
   if kind == "sign" { block(fill: rgb("#0B5CAD"), inset: (x: 11mm, y: 8mm), { set text(fill: white); for r in rows { block(below: 3mm, text(size: 20pt, weight: 700, r.at(0))) } }) }
   else if kind == "menu" { block(width: 86mm, fill: rgb("#23201c"), inset: 8mm, align(left, { set text(fill: rgb("#fff6e3")); block(below: 5mm, text(font: display, size: 20pt, weight: 800, fill: rgb("#FFC21A"), title)); for r in rows { block(below: 3mm, grid(columns: (1fr, auto), text(size: 12.5pt, weight: 600, r.at(0)), text(size: 12.5pt, fill: rgb("#FFC21A"), r.at(1, default: [])))) } })) }
-  else if kind == "chat" { block(width: 92mm, fill: rgb("#E8EEF5"), inset: 6mm, align(left, { block(below: 4mm, text(size: 9pt, weight: 700, fill: quiet, title)); for r in rows { let mine = r.at(1, default: []) != []; align(if mine { right } else { left }, block(below: 2.4mm, fill: if mine { rgb("#1769D2") } else { white }, inset: (x: 3.6mm, y: 2.6mm), text(size: 11.5pt, weight: 500, fill: if mine { white } else { ink }, align(left, r.at(0))))) } })) }
+  else if kind == "chat" { context block(width: 92mm, fill: soft, inset: 6mm, align(left, { block(below: 4mm, text(size: 9pt, weight: 700, fill: quiet, title)); for r in rows { let mine = r.at(1, default: []) != []; align(if mine { right } else { left }, block(below: 2.4mm, fill: if mine { accent.get() } else { white }, inset: (x: 3.6mm, y: 2.6mm), text(size: 11.5pt, weight: 500, fill: if mine { white } else { ink }, align(left, r.at(0))))) } })) }
   else { block(width: 86mm, fill: rgb("#FFF0A8"), inset: 8mm, align(left, { if title != [] { block(below: 4mm, text(size: 13pt, weight: 700, title)) }; for r in rows { block(below: 3mm, grid(columns: (1fr, auto), text(size: 12pt, weight: 500, r.at(0)), text(size: 12pt, r.at(1, default: [])))) } })) }
 }))
 
 // Lines to write on. The start of the text helps.
 #let writing(title: [], start: [], lines: 5, body) = block(above: 7mm, below: 6mm, breakable: false, width: 100%, {
   block(below: 3mm, text(font: sans, size: 12.5pt, weight: 700, title)); body
-  context block(width: 100%, above: 5mm, fill: pale(accent.get(), 8%), inset: (x: 6mm, top: 5mm, bottom: 7mm), { if start != [] { text(font: sans, size: 13pt, weight: 500, start) }; for i in range(lines) { block(above: 0mm, below: 0mm, width: 100%, height: 9.5mm, stroke: (bottom: 0.7pt + pale(accent.get(), 45%))) } })
+  context block(width: 100%, above: 5mm, fill: pale(accent.get(), 8%), inset: (x: 6mm, top: 5mm, bottom: 7mm), { if start != [] { text(font: sans, size: 13pt, weight: 500, start) }; for i in range(lines) { block(above: 0mm, below: 0mm, width: 100%, height: 8.6mm, stroke: (bottom: 0.7pt + pale(accent.get(), 45%))) } })
 })
 
 #let puzzle(title: [], hint: [], grid-rows: (), words: ()) = block(above: 7mm, below: 6mm, breakable: false, context {
   let c = accent.get(); let n = grid-rows.at(0).len(); let cell = calc.min(7.4mm, 74mm / n)
-  block(below: 4mm, { icon("smiley-wink", c, size: 6mm); h(2mm); text(font: sans, size: 12.5pt, weight: 700, title) })
+  block(below: 4mm, { text(font: sans, size: 12.5pt, weight: 700, title) })
   if hint != [] { block(below: 4.5mm, hint) }
   grid(columns: (auto, 1fr), column-gutter: 8mm,
-    grid(columns: (cell,) * n, rows: cell, align: center + horizon, fill: (x, y) => if calc.even(x + y) { pale(c, 17%) } else { pale(c, 8%) }, ..grid-rows.flatten().map(x => text(font: sans, size: 11pt, weight: 600, x))),
+    grid(columns: (cell,) * n, rows: cell, align: center + horizon, fill: soft, gutter: 0.6mm, ..grid-rows.flatten().map(x => text(font: sans, size: 11pt, weight: 600, x))),
     { set par(leading: 0.5em); for w in words { block(above: 0mm, below: 3mm, grid(columns: (6mm, 1fr), box(width: 3.4mm, height: 3.4mm, fill: pale(c, 40%)), text(font: sans, size: 10.5pt, weight: 500, w))) } })
 })
 
-#let smile(title: [], body) = block(above: 8mm, below: 6mm, breakable: false, width: 100%, fill: rgb("#FFE3EE"), inset: 5.5mm, grid(columns: (15mm, 1fr), icon("smiley-wink", rgb("#D22F78"), size: 11mm), { if title != [] { block(below: 3mm, text(font: sans, size: 11pt, weight: 700, title)) }; body }))
+#let smile(title: [], body) = block(above: 8mm, below: 6mm, breakable: false, width: 100%, grid(columns: (12mm, 1fr), context icon("smiley-wink", accent.get(), size: 8mm), { if title != [] { block(below: 3mm, text(font: sans, size: 11pt, weight: 700, title)) }; body }))

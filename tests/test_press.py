@@ -1,0 +1,61 @@
+"""Tests of the parser, the tracks and the puzzle."""
+
+import pathlib
+import unittest
+
+from press import lesson, puzzle
+from press.book import Book
+
+ROOT = pathlib.Path(__file__).parent.parent
+
+
+class Lesson(unittest.TestCase):
+    def test_step(self):
+        b = lesson.blocks(["## listen: At the cart | cart-1", "Text."])
+        self.assertEqual([x.kind for x in b], ["step", "p"])
+        self.assertEqual(b[0].args, ["listen", "cart-1"])
+
+    def test_a_block_needs_its_end(self):
+        with self.assertRaises(lesson.LessonError):
+            lesson.blocks(["::: note A", "text"])
+
+    def test_unknown_block(self):
+        with self.assertRaises(lesson.LessonError):
+            lesson.blocks(["::: nothing", ":::"])
+
+    def test_inline(self):
+        self.assertEqual(lesson.plain("Say *{日本|にほん}* **now**, ___!"), "Say 日本 now,  !")
+
+    def test_exercise(self):
+        intro, items, answers, bank, heard = lesson.task_parts(["Choose.", "bank: a / b", "1. ___ x", "2. y", "= 1. a", "= 2. b"])
+        self.assertEqual((intro, items, answers, bank, heard), (["Choose."], ["___ x", "y"], ["1. a", "2. b"], ["a", "b"], []))
+
+    def test_parts_of_a_pattern_that_change(self):
+        rows = [["Anh", "tên", "gì"], ["you", "name", "what"], ["Em", "tên", "gì?"]]
+        self.assertEqual(lesson.changes(rows), [True, False, False])
+        self.assertEqual(lesson.changes(rows[:2]), [True, True, True])
+
+
+class Puzzle(unittest.TestCase):
+    def test_the_words_are_where_the_key_says(self):
+        words = ["chào", "tên", "bạn", "gì"]
+        grid, places = puzzle.square(words)
+        step = {"right": (0, 1), "down": (1, 0), "diagonal": (1, 1)}
+        for word, (y, x, way) in zip(words, places):
+            dy, dx = step[way]
+            self.assertEqual([grid[y - 1 + dy * k][x - 1 + dx * k] for k in range(len(word))], puzzle.letters(word))
+
+    def test_same_words_same_square(self):
+        self.assertEqual(puzzle.square(["anh", "chị"]), puzzle.square(["anh", "chị"]))
+
+
+class Tracks(unittest.TestCase):
+    def test_numbers(self):
+        book = Book(ROOT / "books/vi/en")
+        first = [t for t in book.tracks.values() if t["id"].startswith("01-")]
+        self.assertEqual([t["id"] for t in first], [f"01-{n:02}" for n in range(1, len(first) + 1)])
+        self.assertTrue(all(x["voice"] and x["text"] for t in first for x in t["lines"]))
+
+
+if __name__ == "__main__":
+    unittest.main()

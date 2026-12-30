@@ -59,6 +59,9 @@ def fixed(source, out, family, style, weight, italic=False, **axes):
 
 
 def main(folder):
+    done, script = folder / "done", hashlib.sha256(pathlib.Path(__file__).read_bytes()).hexdigest()
+    if done.exists() and done.read_text() == script:
+        return
     source = folder / "source"
     source.mkdir(parents=True, exist_ok=True)
     with concurrent.futures.ThreadPoolExecutor() as pool:
@@ -79,6 +82,7 @@ def main(folder):
             job.result()
     for path in sorted(folder.glob("*.ttf")):
         print(path)
+    done.write_text(script)
 
 
 if __name__ == "__main__":

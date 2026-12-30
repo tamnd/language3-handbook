@@ -1,0 +1,4 @@
+- Added: A new design for the course books. Each unit has six short steps: listen, words, build, speak, read and write.
+- Added: The first unit of the new book "Vietnamese for English speakers". It takes the place of the old book. The old chapters about sounds stay in `languages/vi/en/`.
+- Added: `docs/lesson-format.md` shows how to write a unit, and `python -m press.check` checks its form.
+- Changed: `scripts/build.sh` makes only the books that changed since the last release. Each release has the file `books.json` for this.
