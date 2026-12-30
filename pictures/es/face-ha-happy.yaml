@@ -1,0 +1,32 @@
+id: es/face-ha-happy
+file: face-ha-happy.svg
+title: 'Notionists: Hà'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hà: a woman of about 27 with straight black hair, large headphones and a hooded jumper. The face is happy.'
+  vi: 'Hình vẽ nét Hà: người phụ nữ khoảng 27 tuổi, tóc đen thẳng, đeo tai nghe lớn, mặc áo có mũ. Vẻ mặt vui.'
+  zh: Hà（线条画）：二十七岁左右的女人，黑色直发，戴大耳机，穿连帽衫。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '43'
+  body: '23'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: a4a60ac5f075e053441e26cf08ef1bcfffeea8af7e7d4c29f863cddf6f25ef9d
+retrieved: '2026-12-31'

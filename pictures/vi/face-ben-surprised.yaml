@@ -1,0 +1,32 @@
+id: vi/face-ben-surprised
+file: face-ben-surprised.svg
+title: 'Notionists: Ben'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ben: a man of about 22 with light curls, a black jumper and a backpack. The face is surprised.'
+  vi: 'Hình vẽ nét Ben: chàng trai khoảng 22 tuổi, tóc xoăn sáng màu, mặc áo đen, đeo ba lô. Vẻ mặt ngạc nhiên.'
+  zh: Ben（线条画）：二十二岁左右的男人，浅色卷发，穿黑上衣，背着背包。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '33'
+  body: '02'
+  nose: '01'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 6b087939383b378b53c8e8d35cb5c1f690ce4097c3978cd997e1220817ae2af7
+retrieved: '2026-12-31'

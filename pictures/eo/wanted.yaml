@@ -25,3 +25,22 @@ word-legas: {show: "an icon: an open book", search: [icon]}
 word-skribas: {show: "an icon: a pencil", search: [icon]}
 word-kuiras: {show: "an icon: a cooking pot", search: [icon]}
 word-sego: {show: "an icon: a chair", search: [icon]}
+word-buso: {show: "an icon: a bus", search: [icon]}
+word-biciklo: {show: "an icon: a bicycle", search: [icon]}
+word-bileto: {show: "an icon: a ticket", search: [icon]}
+word-vino: {show: "an icon: a glass of wine", search: [icon]}
+word-vintro: {show: "an icon: a snowflake", search: [icon]}
+word-pluvas: {show: "an icon: a cloud with rain", search: [icon]}
+word-maro: {show: "an icon: waves", search: [icon]}
+word-vojago: {show: "an icon: a plane", search: [icon]}
+word-mono: {show: "an icon: coins", search: [icon]}
+word-sendas: {show: "an icon: an envelope", search: [icon]}
+word-tendo: {show: "an icon: a tent", search: [icon]}
+word-domo: {show: "an icon: a house", search: [icon]}
+word-pordo: {show: "an icon: a door", search: [icon]}
+word-boato: {show: "an icon: a sailing boat", search: [icon]}
+word-stelo: {show: "an icon: a star", search: [icon]}
+word-trancas: {show: "an icon: a knife", search: [icon]}
+word-mesago: {show: "an icon: a mobile phone", search: [icon]}
+word-mano: {show: "an icon: a hand", search: [icon]}
+word-cevalo: {show: "an icon: a horse", search: [icon]}

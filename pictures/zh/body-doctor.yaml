@@ -1,0 +1,32 @@
+id: zh/body-doctor
+file: body-doctor.svg
+title: 'Notionists: the doctor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope
+width: 1413
+height: 1430
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the doctor: a woman with black hair tied at the back, a white coat and a stethoscope.'
+  vi: 'Hình vẽ nét bác sĩ: người phụ nữ tóc đen buộc sau gáy, mặc áo khoác trắng, đeo ống nghe.'
+  zh: 医生（线条画）：黑发扎在脑后的女人，穿白大褂，挂着听诊器。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '39'
+  body: '16'
+  nose: '12'
+  brows: '04'
+  eyes: '05'
+  lips: '22'
+sha256: a4045101c08f281b4dbade6e2f74797b279b6233668211a51461d837802c9d64
+retrieved: '2026-12-31'

@@ -1,0 +1,33 @@
+id: sjn/face-greta-surprised
+file: face-greta-surprised.svg
+title: 'Notionists: Greta'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Greta: a woman of about 40 with light hair to the chin, glasses and a black jacket. The face is surprised.'
+  vi: 'Hình vẽ nét Greta: người phụ nữ khoảng 40 tuổi, tóc sáng màu ngang cằm, đeo kính, mặc áo khoác đen. Vẻ mặt ngạc nhiên.'
+  zh: Greta（线条画）：四十岁左右的女人，浅色头发到下巴，戴眼镜，穿黑外套。表情惊讶。
+people: 'no'
+language: sjn
+role: face
+mood: surprised
+options:
+  hair: '43'
+  body: 08
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: 08
+sha256: b46872d443f2e4bf8c3ee12734d77867d4312bdb16ede3d599fc03972b1267ef
+retrieved: '2026-12-31'
