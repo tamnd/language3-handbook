@@ -107,12 +107,12 @@ The clues, in order: the chair (1), a guest who tastes the noodles and says 不�
 - Surprise: the sign says 星期一不开门, and today is Monday. Wang knew it. 我每个星期一都来。 In the evening Xiaolan says: 四月十二号，我知道。
 
 ### 9. 我的一天 Talk about your day
-- Story: the pupils of Tom must write about their day, and he asks the sisters for an example. Xiaolan gives a perfect day with no problem in it. Xiaomei gives the true one, but she stops at ten in the evening.
-- Pattern: 我六点起床. 先……，然后…….
-- Words: 起床 (qǐchuáng), 睡觉 (shuìjiào), 工作 (gōngzuò), 学习 (xuéxí), 早饭 (zǎofàn), 午饭 (wǔfàn), 晚饭 (wǎnfàn), 回家 (huí jiā), 洗澡 (xǐzǎo), 先 (xiān), 然后 (ránhòu), 每天 (měi tiān), 都 (dōu), 忙 (máng), 累 (lèi)
-- Sound: d and t: 大 and 他, 点 and 天. Real: a page of a calendar (note).
+- Story: the pupils of Tom must write about their day, and he asks the sisters for an example. Xiaolan gives a perfect day, and Xiaomei says what is wrong with it. The day of Xiaomei is true, but it has a hole after ten. Now she says 没事 too.
+- Pattern: who, when, where, what: 我每天六点起床. 我在学校工作. 都 before the verb.
+- Words: 起床 (qǐchuáng), 早饭 (zǎofàn), 工作 (gōngzuò), 学习 (xuéxí), 回家 (huí jiā), 睡觉 (shuìjiào), 每天 (měi tiān), 都 (dōu), 然后 (ránhòu), 在家 (zài jiā), 忙 (máng), 累 (lèi). To understand: 午饭, 晚饭, 吃饭, 上班, 下班, 上课, 小时, 很, 店, 灯.
+- Sound: d and t: 大 and 他, 东 and 通. Real: the homework of a pupil (note), a chat with 林美.
 - Signs: 起 学 工 作 饭 回 每 忙
-- Surprise: the light in the kitchen is on at midnight. 小梅在学习。 (with a gloss for 在)
+- Surprise: the light in the shop is on at midnight. 小梅在学习。 Her book is called 我的第一个店. Tom gets a bowl of noodles for his silence, and in the morning he says to Xiaolan: 粉很好吃！
 
 ### 10. 钥匙在哪里？ Say where something is
 - Story: the key of the shop is gone and forty people want breakfast. Everybody gives orders, and nobody searches in the right place.
