@@ -1,0 +1,4 @@
+- Fixed: in units 16 to 20 of Vietnamese, English and Chinese, some cues did not fit their answers: a tired Nam on his motorbike, a man who sings, a first student, a soup that you drink and do not eat.
+- Fixed: the unit about the sea in the Vietnamese book said that the city has a beach only now. It has one more beach now.
+- Fixed: the Chinese book said "the police is 110". It is the number of the police.
+- Changed: units 14 and 16 to 20 of the Vietnamese and the English book are shorter, and all stay inside the word budget. The list of what you can do at the end of A1 has 12 or 13 short lines.
