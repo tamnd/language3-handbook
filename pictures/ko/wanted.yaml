@@ -55,3 +55,5 @@ word-byeongwon: {show: "an icon: a hospital", search: [icon]}
 word-pyeonji: {show: "an icon: a letter", search: [icon]}
 word-kkot: {show: "an icon: a flower", search: [icon]}
 word-gongwon: {show: "an icon: a tree", search: [icon]}
+word-yeonpil: {show: "an icon: a pencil", search: [icon]}
+word-gongchaek: {show: "an icon: a notebook", search: [icon]}
