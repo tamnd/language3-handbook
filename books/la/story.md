@@ -247,21 +247,22 @@ Day 17. Hilara gives Fēlīx a board with a list and says *Lege!* He says that i
 
 Day 19. A race: Celer against the new horse of Rogāta. While they wait, Hilara describes a man who owes her money.
 
-- **Pattern:** *maior, minor, melior, peior, -ior, -ius* with *quam*. *Fortis, forte*.
-- **Words:** quam, maior, minor, melior, peior, celer, altus, longus, fortis, similis, iuvenis, senex, nāsus, capillus.
-- **Sound:** the consonant *i*: *iuvenis, maior, peior*.
+- **Pattern:** *maior, minor, melior, -ior, -ius* with *quam*. *Fortis, forte*.
+- **Words:** quam, maior, minor, melior, celer, altus, longus, fortis, similis, iuvenis, senex, nāsus, capillus.
+- **Sound:** the consonant *i*: *iuvenis, maior, iam*.
 - **Real:** names of mules on the floor of the Baths of the Coachmen in Ostia: *Pudes, Podagrosus, Potiscus, Barosus* ([ostia-antica.org](https://www.ostia-antica.org/regio2/2/2-3.htm)).
 - **Surprise:** the finish is the tavern, and Tacita calls *Cēna!* *Celer celerior est quam equus!* The first name comes true. Hilara looks at the nose of Fēlīx, which is like the nose of Vērus: *Quid spectās, domina?* *Nihil.*
 
 ### 16. *Ōlim* Tell how life was
 
-Day 21, a quiet evening, no guests. Hilara talks about the years when she was a slave. This unit has no gag before the last page.
+Day 21, a quiet evening. It rains and there are no guests. Hilara talks about the years when she was a slave. This unit has no gag before the last page.
 
-- **Pattern:** *eram, erat*; *labōrābam, habēbat*: four verbs and no table.
-- **Words:** ōlim, tunc, annus, dominus, lībertās, līberta, pretium, tristis, laetus, cūr, quod, cotīdiē, iam, rīsus.
+- **Pattern:** *eram, erās, erat*; *labōrābam, dormiēbam, habēbam, rīdēbam*: four verbs and no table. *Cūr?* and *Quod...*
+- **Words:** ōlim, annus, cotīdiē, iam, cūr, quod, dominus, lībertās, pretium, trīstis, laetus, peior, rīsus. Back from unit 14: volō, discō, doceō, stilus, difficilis. Only with a gloss: pluit, mīlle, ōlla.
 - **Sound:** *-m, -s, -t* at the end: *eram, erās, erat*.
-- **Real:** a gravestone from Ostia that a freedwoman or a freedman put up, with its CIL XIV or EDR number. Open the record first.
+- **Real:** the tomb that L. Suallius Eupor made for Aphrodisia, *conlibertae karissimae*: one owner had freed both. Isola Sacra 71 ([ostia-antica.org](https://www.ostia-antica.org/valkvisuals/html/tombe_71_1.htm)).
 - **Surprise:** *Ōlim rīdēbam.* Her owner called her Hilara and wanted to hear her laugh. *Rīsus meus est.* "My laugh is mine." Then the raven says *Tacē!*, and she gives him a fig.
+- **For unit 20:** Tacita says *Ōllam habeō, domina*, and Hilara answers *Sciō*.
 
 ### 17. *Epistulam lēgī* Say what you did
 
