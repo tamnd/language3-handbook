@@ -1,0 +1,33 @@
+id: zh/face-neighbour
+file: face-neighbour.svg
+title: 'Notionists: a neighbour'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a neighbour: a man with very short black hair, a moustache and a hooded jumper.'
+  vi: 'Hình vẽ nét người hàng xóm: người đàn ông tóc đen cắt sát, có ria mép, mặc áo có mũ.'
+  zh: 邻居（线条画）：黑发剪得很短的男人，留着小胡子，穿连帽衫。
+people: 'no'
+language: zh
+role: face
+mood: normal
+options:
+  hair: '60'
+  body: '23'
+  nose: '18'
+  brows: '07'
+  eyes: '05'
+  lips: '23'
+  beard: '05'
+sha256: 9530bb09c77e7b446f0cfbd81ecadad6c830f81e473697610f19bf4e7da3c9de
+retrieved: '2026-12-31'

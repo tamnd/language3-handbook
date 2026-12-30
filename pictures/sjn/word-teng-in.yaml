@@ -1,0 +1,23 @@
+id: sjn/word-teng-in
+file: word-teng-in.svg
+title: 'Tengwar: în'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 148
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word în in tengwar.'
+  vi: 'Từ în viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 în。
+people: 'no'
+language: sjn
+role: icon
+sha256: 41ff1f798461786fe2823dd8cb23d6f91b7ab904ed620f011f64b426d5debbd8
+retrieved: '2026-12-31'
