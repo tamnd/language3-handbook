@@ -1,0 +1,211 @@
+# The first book of Esperanto: a card for Jack
+
+This is the plan of the whole book. Units 1 to 3 are written. Write each other unit from its part here, and use only words from the units before it, the new words of the unit, and glosses.
+
+## The story in short
+
+Kate finds five old cards in the desk of her dead grandfather Jack. They are in Esperanto, they come from Białystok in Poland, and somebody signs them with "R." The last card, from 3 December 1981, says: *Kara Ĝek! Saluton! Kiel vi fartas? Kxd1. Ha, ha! Nun vi! R.* Kate learns Esperanto for nine days and goes to Białystok. Her host Petro says that he does not know who R. is. It is not true.
+
+R. is Rozo, his older sister. She and Jack played chess by post. *Kxd1* is a move. Ten days after the last card, martial law began in Poland, and the post was opened. Jack answered in January 1982. Petro was a young postman, he saw the opened card with the "code" *Kxf7+* on it, and he was afraid for his sister. He hid the card and told her that nothing had come. He never told her the truth. In the last unit he brings her the card, 45 years late, and the game ends.
+
+## Place and time
+
+Białystok, early July to the middle of August 2027. Then the lake at Petzow near Potsdam in Germany, where the youth congress IJK 2027 takes place from 15 to 22 August. The book does not name the year in the text of a unit. The card has its date.
+
+## People
+
+- **Kate**, 29, a dentist from Leeds in England. She has left one job, and the next one starts in September. Want: she wants to know who R. is. Jack taught her chess and never spoke about the cards. Fault: she says "Jes!" before she understands. Secret: she told Petro that she had learned for a year. It was nine days. Petro knew it on the first evening. This comes out in unit 14. Petro reads her name as *KA-te*, and all Esperanto speakers do so.
+- **Petro**, 66, a retired postman, host in Pasporta Servo. He lives alone in a flat on the third floor with the cat **Fiŝo** ("Fish"), and he also speaks for the cat, in a high voice. Want: company, and good Esperanto at his table. Fault: he corrects everybody, also menus and signs. Secret: the hidden card. He still walks to the post office each day at three o'clock.
+- **Ana**, 31, from Brazil, has a small café in Białystok. The Esperanto club meets there each Thursday evening. Want: a full café and a full table. Fault: she decides for others. Secret: she sees all from the start, because the old photo of the chess club hangs on her wall. She waits for Petro to speak.
+- **Mei**, 26, from China. She travels by train through Europe and speaks only Esperanto with the others. She comes in unit 4. Want: she wants to swim in the lake at the congress and to have a friend in each city. Fault: she is always late. Secret: she takes one small spoon from each café and keeps it as a souvenir. Ana asks in each second unit: "Kie estas miaj kuleroj?" In unit 20 Mei gives them back, tied with a ribbon.
+- **Rozo**, 72, the sister of Petro, lives in Potsdam. She has no picture and no line before unit 20. In unit 19 she writes one message.
+
+## The game
+
+Jack has the white pieces, Rozo has the black ones. The letters are those of Esperanto: R *reĝo* (king), D *damo* (queen), T *turo* (rook), K *kuriero* (bishop), Ĉ *ĉevalo* (knight). An English reader thinks that K is the king, and Kate thinks so too until unit 7.
+
+1. e4 e5
+2. Ĉf3 d6
+3. Kc4 Kg4
+4. Ĉc3 g6
+5. Ĉxe5 Kxd1 (the last card of Rozo: she takes the queen and laughs)
+6. Kxf7+ (the hidden card of Jack) Re7 (the only move)
+7. Ĉd5 mate (Kate plays it in unit 20)
+
+It is a known trap with the name of Légal. Rozo laughed too early. She saw it one week after she sent the card. For 45 years she has believed that Jack saw it too and was too polite to send the move. Jack believed that she did not want to answer because she had lost. Each of them waited for the other.
+
+What Kate has: the five cards of Rozo with *e5*, *d6*, *Kg4*, *g6* and *Kxd1*. What Petro has in the tin box: the card of Jack with *Kxf7+. Pardonu! Ĝek*.
+
+## Rules for all units
+
+- The third person tells the stories. Before unit 16 all is in the present tense, and *estis* does not occur.
+- Direct objects have *-n* from unit 3 on. Names from other languages stay without *-n* (*Mi vidas Kate*), but *Petron*, *Fiŝon*, *Rozon* and *Anan* have it.
+- A cat is *ĝi*. Speakers say *vi* to everybody.
+- Words for jobs and roles are neutral: *Kate estas dentisto*. Use *-in-* where the root is male (*frato*, *patro*, *filo*, *edzo*) or where the sex matters.
+- Use *mal-* and the other parts in each unit after unit 3. In each unit the reader guesses at least three words that are built from known parts and that no list has shown.
+- Numbers: 1 to 5 in unit 4, 6 to 10 in unit 5, 11 to 59 and the hours in unit 8, prices and years in units 15 and 16.
+- The culture pages say true things, also when they are not flattering. Open a source for each fact. The topics below are proposals.
+
+## The 20 units
+
+New words are the words of the `words` blocks. Verbs stand in the form with *-as* until unit 14, which gives *-i*.
+
+### 1. Saluton!
+
+- Happens: Kate meets Petro at the station and gets a new name. In the evening she shows him the card, and he goes to bed at eight.
+- New: *Mi estas*, one form for all persons. *Ĉu* and *kiu* without a change of the order.
+- Words: saluton, dankon, ĝis, jes, ne, mi, vi, ĝi, mia, nomo, kiu, estas, kaj, ĉu, jen, kato
+- Sound: c and ĉ (celo, ĉelo). Real: note, the card of 1981. Culture: how many people speak it.
+- Surprise: Petro says that he does not know R. and leaves his guest alone.
+
+### 2. Ĉu vi estas dentisto?
+
+- Happens: the club evening in the café of Ana. Everybody shows Kate a tooth. All guess who R. is.
+- New: *Mi venas el ...*, *Mi loĝas en ...*. One root and its endings *-o*, *-as*; the part *-ist-*. *Mi parolas Esperanton* is one whole phrase.
+- Words: venas, loĝas, laboras, parolas, kie, kio, via, el, en, la, sed, ĉi tie, urbo, dento, dentisto, poŝtisto, muzikisto
+- Sound: s and ŝ (sako, ŝako). Real: note, the page of Petro as a host. Culture: Pasporta Servo. Puzzle.
+- Surprise: "Petro, vi estas poŝtisto!" Petro drinks from a cup that is empty.
+
+### 3. Jes, jes, jes!
+
+- Happens: Kate orders at noon in the café and says yes to everything. The table fills up.
+- New: *-n* for the thing that you want, have, drink or eat. The kit of parts: *mal-*, *-in-*, *-ej-* and *-ist-* as a game with points.
+- Words: kafo, teo, akvo, lakto, sukero, kuko, supo, ŝatus, havas, trinkas, manĝas, varma, granda, bona, kun, sen
+- Sound: the last *-n* (kafo, kafon). Real: menu. Culture: the *gufujo*, a tea room at night.
+- Surprise: a photo on the wall from 1979 with names on the back: *Petro kaj lia fratino Rozo*. The reader understands *fratino* alone.
+
+### 4. Kies valizo?
+
+- Happens: Kate opens her red suitcase at home, and eleven spoons are in it. It is not hers. At the door stands Mei with the same suitcase. She took the wrong one in the café.
+- New: *-j* for more than one, and *-jn*. *Tiu* for a thing that you choose, *tio* for "that" alone.
+- Words: valizo, kulero, libro, ŝuo, ĉambro, tablo, tiu, tio, kies, unu, du, tri, kvar, kvin
+- Sound: the last *-j* (floro, floroj). Real: note, the list of things in a suitcase. Culture: the green star, and who wears it today.
+- Surprise: one of the spoons has the name of the café of Ana on it. Puzzle.
+
+### 5. Ĉu vi havas fratinon?
+
+- Happens: breakfast for three. Mei asks about families, and Kate asks Petro the question of the title. He says "Jes" and no more. In the family photo on his wall, a strip of paper covers one face.
+- New: *mi havas* with people and *-n*. *-in-* and *ge-* in the family (*gepatroj*, *gefratoj*).
+- Words: patro, frato, filo, edzo, infano, familio, foto, li, ŝi, juna, ses, sep, ok, naŭ, dek
+- Sound: g and ĝ (ago, aĝo). Real: note, a family tree with gaps. Culture: children who have Esperanto from their parents.
+- Surprise: Fiŝo jumps at the photo, the paper falls, and a young woman with a chess piece in her hand looks at them.
+
+### 6. Unu banĉambro
+
+- Happens: a review. The page of Petro says three nights, and a new guest arrives. Kate and Mei go to a small hotel. Six guests, five languages, one bathroom, one key.
+- New: no new rule. Review of units 1 to 5 in a corridor in the morning.
+- Words: ni, ili, amiko, viro, lito, ŝlosilo, banĉambro, duŝo, mateno, nokto, komprenas, libera
+- Sound: review of all pairs so far with a game. Real: sign, the rules of the bathroom, with mistakes that Petro would correct. Surprise step: a riddle, who sleeps in which room. Puzzle. Culture: Herzberg am Harz, which calls itself the Esperanto town.
+- Surprise: the man who sings in the shower for one hour sings in Esperanto. He comes from the club.
+
+### 7. Malblanka
+
+- Happens: chess evening at the café. The man from the shower looks at the card, laughs and says: "Tio estas ŝako!" Kate puts the cards in order and sets up the game.
+- New: *mal-* as a system for qualities. *-a* takes *-j* and *-n* with its noun (*grandajn kukojn*).
+- Words: ŝako, ludas, reĝo, damo, blanka, nigra, nova, longa, rapida, facila, gajnas, fermas, kontraŭ, ankaŭ
+- Sound: l and r (lando, rando). Real: note, the board after the fifth move as a list of pieces. Culture: the letters of the chess pieces in Esperanto, and why English readers go wrong.
+- Surprise: Mei calls the black pieces *malblankaj*. Petro corrects her, and then nobody can say why it is wrong: it is clear, but speakers say *nigra*. It is the turn of White. So Jack never answered. Or did he?
+
+### 8. Je la kvina
+
+- Happens: Kate and Mei agree to meet at five. Mei waits at the wrong five: *la kvina matene*. They want the train to a village and miss it two times.
+- New: *Estas la tria horo*, *je la tria*. *Hodiaŭ*, *morgaŭ*.
+- Words: horo, minuto, duono, tago, semajno, hodiaŭ, morgaŭ, je, trajno, vespero, frua, atendas, sabato, dimanĉo. All seven days stand in one table.
+- Sound: h and ĥ (horo, ĥoro). Real: sign, a board with the times of trains. Puzzle. Culture: 15 December, the day of Zamenhof, and what clubs do.
+- Surprise: the time on the clock in the kitchen of Petro is wrong by one hour, and he knows it. He has not changed it since the last visit of his sister.
+
+### 9. La tago de Petro
+
+- Happens: Kate follows a day of Petro. He is no longer a postman, but he walks to the post office each day at three, looks at box 17 and goes home.
+- New: the present for what you do each day. *Unue*, *poste*.
+- Words: vekiĝas, legas, skribas, promenas, aĉetas, kuiras, unue, poste, ĉiam, ofte, neniam, pano, letero, poŝtejo
+- Sound: aŭ and eŭ (ankaŭ, Eŭropo). Real: note, the timetable of a day in the voice of Fiŝo: *Mi dormas. Mi manĝas. Mi dormas.* Culture: magazines and broadcasts in Esperanto today.
+- Surprise: box 17 is empty each day, and he pays for it. The name on it is *Rozo*.
+
+### 10. Kie estas Fiŝo?
+
+- Happens: the cat has gone. All four search the flat.
+- New: *Kie estas ...?* with *sur, sub, apud, antaŭ, inter*. No *-n* after them when nothing moves.
+- Words: sur, sub, apud, antaŭ, inter, serĉas, trovas, skatolo, ŝranko, seĝo, fenestro, planko, tie, timas
+- Sound: sc as s and ts (scias, sceno). Real: note, a paper for the wall of the house: *Kie estas mia kato?* Exercise with a plan of the room in words. Puzzle. Culture: the Esperanto Museum in Vienna.
+- Surprise: Fiŝo sleeps in an old tin box below the bed of Petro. Under the cat is a card with an English stamp. Petro closes the box: "Tio estas malnova skatolo." Kate has seen the queen on the stamp.
+
+### 11. Kien vi iras?
+
+- Happens: Petro leaves the house early, and Kate and Mei follow him through the city by bus, by bicycle and on foot. They are bad at it.
+- New: *al* and *per*. *-n* for a direction (*en la urbo* and *en la urbon*, *kien*).
+- Words: al, per, iras, veturas, buso, biciklo, strato, placo, stacidomo, bileto, dekstre, rekte, proksima, piede
+- Sound: j and ĵ (juro, ĵuro). Real: ticket, a bus ticket. Culture: the places of Zamenhof in Białystok, and how the city remembers him. Surprise step: a map in words.
+- Surprise: at the station Petro asks for the price of a ticket to Potsdam. He does not buy it. Then he says, without turning around: "Mei, vi estas malfrua."
+
+### 12. Ni kantu!
+
+- Happens: they plan an evening for the club. Each person wants another thing, and Ana has already decided. Kate says "Jes!" and has to sing.
+- New: *-u*: *Venu!*, *Ni kantu!*, *Ĉu ni dancu?*
+- Words: kune, eble, bedaŭrinde, kantas, dancas, helpas, alportas, komencas, festo, koncerto, ideo, vino, programo, kontenta
+- Sound: the weak last vowel stays clear (kantu, kanto, kanti). Real: chat, a group chat that decides nothing. Surprise step: the recipe of the cold beetroot soup, with *-u*. Puzzle. Culture: music in Esperanto.
+- Surprise: Petro sings, and well. It is a song for two voices, and he stops where the second voice begins.
+
+### 13. Ĉar mi timas
+
+- Happens: the morning after. They sit on a bench and say what they like and do not like, and why. Kate shows Petro the empty side of the game: "Kial Ĝek ne respondas?"
+- New: *ŝati* and *preferi* with *-n*. *Kial ...? Ĉar ...*
+- Words: ĉar, kial, preferas, amas, filmo, muziko, maro, arbaro, somero, vintro, trankvila, interesa, sama, koloro
+- Sound: ĉ and ŝ (ĉi, ŝi). Real: note, a form for a club with "I like" and "I do not like". Culture: books that people wrote in Esperanto first.
+- Surprise: Petro answers another question than the one that Kate asked: "Ĉar mi timas."
+
+### 14. Mi devas diri
+
+- Happens: secrets on the table. Kate says that it was nine days. Petro knew. Mei says a half of the truth about the spoons. Petro gets up and fetches the box.
+- New: *povi, scii, devi, voli* with *-i*. The verb with *-i* as the name of the verb.
+- Words: povas, scias, devas, volas, diras, demandas, respondas, kredas, pardonas, vero, sekreto, neniu, nenio, io
+- Sound: *scii* and the vowels in a row (scii, tie, neniu). Real: chat between Kate and her mother, with one long silence. Puzzle. Culture: honest criticism of Esperanto (many words from Europe, the male roots) and what speakers answer.
+- Surprise: "Mi scias, kiu estas R." The unit ends when he opens the box.
+
+### 15. Kiu ludas plej bone?
+
+- Happens: they read the card of Jack, *Kxf7+*, and put the piece on the board. All say who plays best. Then they compare the ways to Potsdam: bus, train, plane.
+- New: *pli ... ol*, *la plej*, *tre*.
+- Words: pli, plej, ol, tre, kostas, peza, komforta, vojaĝo, mono, prezo, elektas, kilometro, sufiĉe, saĝa
+- Sound: s and z (roso, rozo). Real: menu of prices for three ways to travel. Culture: the two large congresses, UK and IJK, with numbers. Surprise step: a table that the reader fills in from three talks.
+- Surprise: Kate looks at the board for one hour and sees that Jack wins in one more move. Black has only one answer.
+
+### 16. La karto
+
+- Happens: Petro tells the winter of 1981 and 1982.
+- New: *-is*. *Hieraŭ*, *antaŭ ... jaroj*.
+- Words: hieraŭ, jaro, tiam, subite, fine, kaŝas, sendas, ricevas, portas, soldato, gaja, kolera, ploras, ridas
+- Sound: -as and -is (portas, portis). Real: note, the page of a diary of Rozo, January 1982: *Hodiaŭ venis nenio.* Puzzle. Culture: martial law in Poland and the opened post, and the years when speakers of Esperanto were persecuted.
+- Surprise: Petro: "Mi estis poŝtisto. Mi portis ĉiujn kartojn. Unu mi ne portis."
+
+### 17. Kiam ni venos
+
+- Happens: they plan the way to the congress, which is near the town where Rozo lives. Each one says what he or she will do there. Petro says that he will not come.
+- New: *-os*. *Kiam* also in the future.
+- Words: kiam, se, baldaŭ, kongreso, partoprenas, aliĝas, renkontas, esperas, naĝas, lago, tendo, prelego, tuta, revenas
+- Sound: -as and -os (venas, venos). Real: note, the confirmation of the congress. Culture: the youth congress IJK, its place in 2027 and how one takes part.
+- Surprise: at the train, one seat is free. One minute before it leaves, Petro stands there with a small suitcase and with Fiŝo in a basket. For the first time Mei is not the last.
+
+### 18. Gufujo
+
+- Happens: the first day at the congress. The signs have words that no dictionary has shown to Kate. She understands all of them, and in the night she builds one herself.
+- New: *-il-, -ul-, -et-, -eg-*, and *-ej-* again. Order of the parts: the last part says what it is.
+- Words: lernas, vendas, tranĉas, akceptas, necesa, pordo, domo, ĝardeno, gufo, boato, laca, forta, stelo, ilo
+- Sound: the stress moves when a word grows (kafo, kafejo). Real: sign, the signs of the congress (*akceptejo, manĝejo, dormejo, necesejo, gufujo*). Surprise step: a tournament of words with points. Puzzle. Culture: slang of speakers, such as *krokodili*.
+- Surprise: Mei wins with a word for Petro: *kartkaŝulo*. He laughs for the first time about it.
+
+### 19. Kara Rozo
+
+- Happens: they write a message to Rozo. It has five versions. Ana cuts it to four sentences.
+- New: *ke*: *Mi scias, ke ...* The question inside a sentence: *Mi volas demandi, ĉu ...*
+- Words: kara, ke, jam, ankoraŭ, mesaĝo, adreso, vizitas, konas, memoras, bezonas, dum, afero, amike, sincere
+- Sound: the melody of a question with *ĉu* and of one with *kiu*. Real: chat, the first answers of Rozo. Culture: letters and cards between speakers, before the internet and now.
+- Surprise: after two days one line comes from Rozo: *Ĉu li ankoraŭ korektas ĉiujn?*
+
+### 20. Nun vi
+
+- Happens: a review. Rozo sits on a bench at the lake with a small chess board. She talks five minutes with Kate. Then Petro brings the card, his last delivery, 45 years late. Rozo reads *Kxf7+*, plays *Re7*, and says to Kate: "Nun vi." Kate plays *Ĉd5*.
+- New: no new rule. All that the reader can do, in one talk of five minutes.
+- Words: lasta, preta, feliĉa, ĉevalo, movas, rigardas, mano, vivo, revido, adiaŭ
+- Sound: a whole text with a steady rhythm. Real: note, a new card from Rozo to Kate with *e4*: the next game. Puzzle. Culture: where one goes from here: clubs, Pasporta Servo, meetings, courses on the internet.
+- Surprise: Rozo has known since 1981 that she would lose. She waited only for the post. And Mei gives eleven spoons back to Ana, who counts them: twelve.
