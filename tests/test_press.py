@@ -1,10 +1,17 @@
 """Tests of the parser, the tracks and the puzzle."""
 
+import json
 import pathlib
+import shutil
+import tempfile
 import unittest
 
-from press import lesson, puzzle, tracks
+import typst
+
+from press import check, lesson, order, puzzle, tracks
+from press.__main__ import cause_first
 from press.book import Book
+from press.epub import Epub
 from press.typ import Writer
 
 ROOT = pathlib.Path(__file__).parent.parent
@@ -42,13 +49,139 @@ class Lesson(unittest.TestCase):
         self.assertEqual((table.kind, tracks.lines_of(table, book)), ("table", []))
 
 
+class Song(unittest.TestCase):
+    TEXT = ["::: song *Ad corvum* | At the raven", "corve, veni | raven, come", "corve, mane | raven, stay", "", "nox est | it is night", "by: Language 3.0, CC BY-SA 4.0", ":::"]
+
+    def faults(self, lines):
+        book = Book(ROOT / "books/vi/en/a1")
+        unit = book.lessons[0]
+        return [text for _, text in check.faults(book, lesson.Lesson(unit.path, unit.head, [*unit.blocks, *lesson.blocks(lines)]))]
+
+    def test_verses(self):
+        verses, by = lesson.song_parts(lesson.blocks(self.TEXT)[0].lines)
+        self.assertEqual(([len(v) for v in verses], verses[1], by), ([2, 1], [("nox est", "it is night")], "Language 3.0, CC BY-SA 4.0"))
+
+    def test_the_voice_waits_after_a_verse(self):
+        lines = tracks.lines_of(lesson.blocks(self.TEXT)[0], Book(ROOT / "books/vi/en/a1"))
+        self.assertEqual([(text, gap) for _, text, gap in lines], [("corve, veni", 0.9), ("corve, mane", 1.8), ("nox est", 1.8)])
+
+    def test_check(self):
+        self.assertEqual(self.faults(self.TEXT), [])
+        self.assertIn("a line of a song has its translation after it", self.faults([*self.TEXT[:1], "corve, veni", *self.TEXT[2:]]))
+        self.assertTrue(any("by:" in x for x in self.faults([*self.TEXT[:-2], ":::"])))
+        self.assertTrue(any("title" in x for x in self.faults(["::: song", *self.TEXT[1:]])))
+
+
+class Sign(unittest.TestCase):
+    def test_the_title_does_not_stand_two_times(self):
+        def title(head):
+            return lesson.real_parts(lesson.blocks([head, "QUÁN CHÚ BẢY", "HÔM NAY", ":::"])[0])[1]
+        self.assertEqual(title("::: real sign | Quán Chú Bảy"), "")
+        self.assertEqual(title("::: real sign | Over the door"), "Over the door")
+
+    def test_a_meaning_is_not_in_the_language_of_the_book(self):
+        book = Book(ROOT / "books/ja/en/a1")
+        book.learner = "zh"
+        self.assertRegex(Writer(book).with_words("ミルク = 牛奶"), r"^\[#\[.*kana\[.*ミルク.*\]\] = #\[.*牛奶.*\]\]$")      # without the # the reader sees the brackets
+        page = "".join(Epub(book).b_signs(lesson.blocks(["::: signs", "ミ | mi | 米 |  | ミルク = 牛奶", ":::"])[0], book.lessons[0]))
+        self.assertIn("</strong> 米</p>", page)
+        self.assertIn("ミルク</span> = 牛奶</p>", page)
+
+
+class Pattern(unittest.TestCase):
+    def test_a_part_can_be_empty(self):
+        rows = lesson.pattern_rows(["Tôi | uống | trà", "I | drink | tea", "+ | uống | trà", "+  |  | trà", "+ Tôi |  | trà", "+ Tôi | uống |", "+ {茶|ちゃ} | を"])
+        self.assertEqual(rows[2:], [["", "uống", "trà"], ["", "", "trà"], ["Tôi", "", "trà"], ["Tôi", "uống", ""], ["{茶|ちゃ}", "を", ""]])
+
+
+class Exercise(unittest.TestCase):
+    def test_short_answers(self):
+        heard = ["listen: a / b", "1. ___", "2. ___"]
+        self.assertTrue(lesson.short_answers([*heard, "= 1. *tea*", "= 2. 三十五"]))
+        self.assertFalse(lesson.short_answers([*heard, "= 1. *tea*", "= 2. She says that it is late."]))
+        self.assertFalse(lesson.short_answers(["1. ___", "= 1. tea"]))
+
+
+class Meanings(unittest.TestCase):
+    def test_a_word_with_two_meanings(self):
+        with tempfile.TemporaryDirectory() as t:
+            folder = pathlib.Path(t) / "vi/en/a1"
+            shutil.copytree(ROOT / "books/vi/en/a1", folder)
+            for name, rows in (("01.md", "xoa | one | *Xoa.*"), ("02.md", "xoa | two | *Xoa.*\nxoa | one | *Xoa.*")):
+                path = folder / name
+                path.write_text(path.read_text(encoding="utf-8").replace("::: words ", f"::: words More\n{rows}\n:::\n\n::: words ", 1), encoding="utf-8")
+            found = {lesson.plain(w): m for w, _, m in Book(folder, ROOT / "pictures").wordlist()}
+            self.assertEqual(found["xoa"], [("one", 1), ("two", 2)])
+
+
+class Order(unittest.TestCase):
+    """The list of all words has the order of a dictionary of its language."""
+
+    def test_each_language(self):
+        for target, words in {
+            "vi": "ạ ai ăn bán bạn cà_chua cá cảm_ơn dạ đá đó em mưa na ngày nghề ổ ở ơi tên trà uống ước",
+            "eo": "cent ĉambro dek geavo ĝis sed ŝuo tablo unu ŭa valizo",
+            "la": "amīcus an ānulus aqua fīcus fūr salvē salvēte",
+            "sjn": "adan ionn sardh sell sûl û ú-chenion",
+            "es": "año árbol nada niño noche ñu ojo",
+            "ko": "가 가나 각 까 나 물 사과 우유",
+            "en": "bus_driver bye my Sunday to_go",
+            "ja": "ありがとう いいえ {絵|え} {鍵|かぎ} かさ {学校|がっこう} コーヒー この タオル {誰|だれ} {日本|にほん} はい",
+        }.items():
+            words = [x.replace("_", " ") for x in words.split()]
+            self.assertEqual(sorted(reversed(words), key=lambda x: order.key(x, "", target)), words, target)
+
+    def test_pinyin(self):
+        words = "bà bāo bù dìdi dòujiāng duì duìbuqǐ lù lǜ mā má mǎ mà ma mèimei nǐ nǐmen Xī'ān xiān".split()
+        self.assertEqual(sorted(reversed(words), key=lambda x: order.key("字", x, "zh")), words)
+
+    def test_the_sound_does_not_change_the_order(self):
+        self.assertLess(order.key("ionn", "yon", "sjn"), order.key("sardh", "*th* of this", "sjn"))
+
+
 class Pages(unittest.TestCase):
     def test_no_code_goes_into_the_text(self):
         """A block that is a part of the pages must not stand inside a text, because then the reader sees its code."""
         for folder in sorted(x.parent for x in (ROOT / "books").glob("*/*/*/book.yaml")):
             text = Writer(Book(folder, ROOT / "pictures")).write()
-            for name in ("wordrows", "talk", "story", "step", "exercise"):
+            for name in ("wordrows", "talk", "story", "step", "exercise", "ending"):
                 self.assertNotIn(f"[{name}(", text, folder)
+
+    def pages(self, *units):
+        """The number of pages of each unit. A unit is Typst code for the parts after its first step. Typst stops if a unit has a fault or no label."""
+        code = "".join(f'#flow(own: [My own words], step(unit: {i}, n: 1, name: [Listen], title: [Rain]) + {x})\n#pagebreak()\n#link(label-of({i}, 1))[back]\n#pagebreak()\n' for i, x in enumerate(units))
+        with tempfile.TemporaryDirectory() as t:
+            root = pathlib.Path(t)
+            for name in ("book.typ", "icons"):
+                (shutil.copytree if name == "icons" else shutil.copy)(ROOT / "press" / name, root / name)
+            (root / "main.typ").write_text('#import "book.typ": *\n#set page(paper: "a4", margin: (left: L, right: R, top: TOP, bottom: BOT))\n#let part(h, ..more) = n(block(height: h * 1mm, width: 100%), ..more)\n'
+                '#let ROOM = (AREA - band-high((:), true) + TOP) / 1mm - 5.6\n' + code + f'#context [#metadata(range({len(units)}).map(i => locate(label-of(i, 1)).page())) <starts>]\n'
+                + '#context [#metadata(counter(page).final().first()) <last>]\n', encoding="utf-8")
+            query = lambda x: json.loads(typst.query(root / "main.typ", x, field="value", one=True, ignore_system_fonts=True))
+            starts, last = query("<starts>"), query("<last>")
+        return [b - a - 1 for a, b in zip(starts, [*starts[1:], last])]
+
+    def test_a_unit_ends_at_the_end_of_the_page(self):
+        self.assertEqual(self.pages("part(ROOM)", "part(ROOM + 5)", "part(ROOM) + part(ROOM)", "part(ROOM) + part(ROOM) + part(10)"), [1, 2, 1, 2])
+
+    def test_a_large_part_at_each_place_of_the_page(self):
+        """In Esperanto unit 10, a part with 8 lines was too high for the second column, and the unit stopped."""
+        some = [f"w(block(height: {a}mm)) + part(20) + part({b}) + part(10)" for a in range(10, 200, 30) for b in (60, 140)]
+        self.assertLessEqual(max(self.pages(*some)), 3)
+        chain = [f"part({a}) + part(60, chain: \"talk\") + part(60, chain: \"talk\") + part({b}, alone: true) + w(block(height: 40mm))" for a in range(20, 220, 60) for b in (60, 120)]
+        self.assertLessEqual(max(self.pages(*chain)), 3)
+
+    def test_the_last_step_leaves_the_second_column_empty(self):
+        """The last units of a book end with a long check of oneself."""
+        last = lambda *more: "part(60) + part(60) + step(unit: 0, n: 2, name: [Task], title: [Check]) + " + " + ".join(more)
+        units = [last("part(150)"), last("part(ROOM)"), last("part(20)", "part(180)"), last("part(150)", "part(20, glue: true)"), last("part(100, chain: \"parts\")", "part(140, chain: \"parts\", tail: true)")]
+        units = [x.replace("unit: 0", f"unit: {i + 100}") for i, x in enumerate(units)]
+        self.assertEqual(self.pages(*units), [1, 2, 2, 1, 1])
+
+    def test_the_cause_of_a_fault_comes_first(self):
+        text = "error: label `<u10-1>` does not exist in the document\n  a\n\nerror: array index out of bounds\n  b\n\n"
+        self.assertTrue(cause_first(text).startswith("error: array"))
+        self.assertIn("<u10-1>", cause_first(text))
 
 
 class Puzzle(unittest.TestCase):

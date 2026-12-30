@@ -1,0 +1,7 @@
+- Fixed: The list of all words at the end of a book has the order of a dictionary of its language. Vietnamese, Esperanto, Chinese and Japanese follow their own alphabet, and Latin and Sindarin follow the letters and not the sound.
+- Changed: The pages of a unit are fuller and calmer. The last page of a unit is no longer half empty, the dialogues and word lists break in better places, and the task, the check and the next unit stand in one band.
+- Added: If the last page of a unit has free space, it has lines for your own words.
+- Fixed: A sign from life is one panel with its title and all its lines. Before, each line was a panel of its own, and the title was missing.
+- Added: The block `song` for a short song or poem that is free. Each line has its translation beside it, and the sound track has a pause for breath after each line.
+- Added: Drawings of Randir in the Sindarin book and of Auntie Chen in the Chinese book.
+- Changed: A person without a drawing has a quiet outline of a head and not only a letter.
