@@ -190,6 +190,16 @@ class Pages(unittest.TestCase):
         code = f"#opener(first: {more}, steps: {steps}, unit: 1, name: [Unit 1], title: [Open], subtitle: [Say what is done], goals: ([say what is done already, and what is not yet],) * 4, goals-label: [Goals], running: [Open])\n#[x#label-of(1, 1)]" + "".join(f"#[x#label-of(1, {i})]" for i in range(2, 9))
         self.assertEqual([x < 290 for x in self.typst(code)], [True])
 
+    def test_signs_are_larger_on_a_page_with_room(self):
+        """The large signs must not need one more page, and all signs of a list have one size."""
+        signs = "signs(((sign: [A], reading: [a], meaning: [one], about: [], small: false, more: []),) * 8).flatten()"
+        self.assertEqual(self.pages(signs, f"w(block(height: (ROOM - 100) * 1mm)) + {signs}", f"w(block(height: (ROOM - 130) * 1mm)) + {signs}"), [1, 1, 1])
+        text = "#let sign(n) = (sign: [A], reading: [a#context [#metadata(here().position().x / 1mm) <x>]], meaning: [one], about: [], small: false, more: [])\n"
+        code = "".join(f"#flow({x}signs((sign(1),) * 8).flatten())\n#pagebreak()\n" for x in ("", "w(block(height: AREA - 105mm, width: 100%)) + "))
+        at = self.typst(text + code)
+        self.assertEqual([len({round(x, 1) for x in at[i:i + 8]}) for i in (0, 8)], [2, 2])
+        self.assertAlmostEqual(at[0] - at[8], 8, 1)
+
     def test_a_unit_ends_at_the_end_of_the_page(self):
         self.assertEqual(self.pages("part(ROOM)", "part(ROOM + 5)", "part(ROOM) + part(ROOM)", "part(ROOM) + part(ROOM) + part(10)"), [1, 2, 1, 2])
 

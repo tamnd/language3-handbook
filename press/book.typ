@@ -86,8 +86,8 @@
 
 // ---- The parts of a page
 
-// `chain` is the kind of a block that has many items, so `flow` knows where a cut is bad. `tail` is a last item that can stand alone.
-#let n(body, glue: false, gap: 5.6mm, parts: none, alone: false, chain: none, tail: false) = ((kind: "n", body: body, glue: glue, gap: gap, parts: parts, alone: alone, chain: chain, tail: tail),)
+// `chain` is the kind of a block that has many items, so `flow` knows where a cut is bad. `tail` is a last item that can stand alone. `large` is the same item for a page with much room.
+#let n(body, glue: false, gap: 5.6mm, parts: none, alone: false, chain: none, tail: false, large: none) = ((kind: "n", body: body, glue: glue, gap: gap, parts: parts, alone: alone, chain: chain, tail: tail, large: large),)
 // `hold` keeps a wide part on the page of the columns after it.
 #let w(body, glue: false, gap: 5.6mm, hold: false) = ((kind: "w", body: body, glue: glue, gap: gap, parts: none, alone: false, hold: hold),)
 #let a(body, glue: false, gap: 5.6mm) = ((kind: "a", body: body, glue: glue, gap: gap, parts: none, alone: false),)
@@ -138,10 +138,12 @@
     pending.push(x)
     if x.glue and i + 1 < list.len() and list.at(i + 1).kind != "step" { continue }
     let wide = pending.any(p => p.kind == "w")
-    let body = for (j, p) in pending.enumerate() { if j > 0 { v(p.gap, weak: false) }; block(spacing: 0pt, width: 100%, p.body) }
+    let set-all(of) = for (j, p) in pending.enumerate() { if j > 0 { v(p.gap, weak: false) }; block(spacing: 0pt, width: 100%, of(p)) }
+    let body = set-all(p => p.body)
     let (first, last) = (pending.first(), pending.last())
     let g = (kind: if wide { "w" } else { "n" }, body: body, gap: first.gap / 1mm, alone: last.alone, hold: last.at("hold", default: false), chain: last.at("chain", default: none), tail: last.at("tail", default: false), at: 0, of: 1, h: high(body, if wide { FULL } else { COL }))
     if g.alone { g.insert("wide", high(body, FULL)) }
+    if pending.any(p => p.at("large", default: none) != none) { let more = set-all(p => if p.at("large", default: none) != none { p.large } else { p.body }); g.insert("large", (body: more, h: high(more, COL))) }
     // The place of the group in its block.
     if g.chain != none and pending.len() == 1 and atoms.len() > 0 and atoms.last().chain == g.chain { g.at = atoms.last().at + 1 }
     pending = ()
@@ -229,9 +231,16 @@
   // 3. Put the parts on each page. A page with free space gets larger gaps, up to a limit.
   let last = path.len() - 1
   for (i, (y, segs)) in path.enumerate() {
+    // Signs are larger if all signs of the list are on this page and the page has room for them.
+    let runs = segs.filter(g => g.kind == "run")
+    let signs = runs.map(g => range(g.a, g.b)).flatten().filter(k => "large" in atoms.at(k))
+    let growth-of(a, b) = signs.filter(k => a <= k and k < b).map(k => atoms.at(k).large.h - atoms.at(k).h).sum(default: 0)
+    let growth = runs.map(g => calc.max(growth-of(g.a, g.k), growth-of(g.k, g.b))).sum(default: 0)
+    let large = signs.len() > 0 and signs.len() == atoms.at(signs.first()).of and y + growth < area - 10
+    if large { y += growth }
     let gaps(a, b) = range(a + 1, b).filter(k => atoms.at(k).gap > 0).len()
     let units = segs.map(g => if g.kind == "run" { calc.max(gaps(g.a, g.k), gaps(g.k, g.b)) } else { 0 }).sum(default: 0) + 2.5 * (segs.len() - 1)
-    let more = if units == 0 { 0 } else { calc.min(1.6, 0.8 * calc.max(0, area - y) / units) }
+    let more = if units == 0 { 0 } else { calc.min(if i == last and own != none { 1.6 } else { 3 }, 0.8 * calc.max(0, area - y) / units) }
     let out = (); let down = 0
     for (n, g) in segs.enumerate() {
       if n > 0 { down += 2.5 * more }
@@ -243,12 +252,12 @@
         for (x, a, b) in ((0mm, g.a, g.k), (COL + GUT, g.k, g.b)) {
           let at = top
           for k in range(a, b) {
-            let one = atoms.at(k)
+            let one = atoms.at(k); if large and k in signs { one += one.large }
             if k > a { at += one.gap * s + if one.gap > 0 { more } else { 0 } }
             out.push((x: x, y: at * 1mm, w: if g.b == g.a + 1 and one.alone { FULL } else { COL }, body: one.body))
             at += one.h
           }
-          grown = calc.max(grown, gaps(a, b) * more)
+          grown = calc.max(grown, gaps(a, b) * more + if large { growth-of(a, b) } else { 0 })
         }
         down += grown
       }
@@ -515,9 +524,12 @@
 })
 
 // Characters. The sign is large, and beside it the sound, the meaning, a help for the memory and words with it.
-#let signs(items) = items.map(x => n(gap: 3.4mm, chain: "signs", context { let c = accent.get(); grid(columns: (19mm, 1fr), column-gutter: 3.4mm,
-  if x.small { small-sign(x.sign) } else { box(width: 19mm, height: 19mm, stroke: 0.6pt + line-grey, align(center + horizon, text(size: 38pt, top-edge: "bounds", bottom-edge: "bounds", x.sign))) },
-  { set par(leading: 0.42em, spacing: 0.55em); text(size: 11pt, weight: 700, x.reading); h(1.6mm); x.meaning; if x.about != [] { parbreak(); text(size: 8.8pt, fill: quiet, x.about) }; if x.more != [] { parbreak(); text(size: 9.6pt, weight: 600, x.more) } }) }))
+#let signs(items) = {
+  let one(x, size) = context grid(columns: (size, 1fr), column-gutter: 3.4mm,
+    if x.small { small-sign(x.sign) } else { box(width: size, height: size, stroke: 0.6pt + line-grey, align(center + horizon, text(size: size * 0.7, top-edge: "bounds", bottom-edge: "bounds", x.sign))) },
+    { set par(leading: 0.42em, spacing: 0.55em); text(size: 11pt, weight: 700, x.reading); h(1.6mm); x.meaning; if x.about != [] { parbreak(); text(size: 8.8pt, fill: quiet, x.about) }; if x.more != [] { parbreak(); text(size: 9.6pt, weight: 600, x.more) } })
+  items.map(x => n(gap: 3.4mm, chain: "signs", large: if not items.any(x => x.small) { one(x, 27mm) }, one(x, 19mm)))
+}
 #let sources(head: [], body) = { label(head); v(1.6mm, weak: false); set text(size: 7.9pt, fill: quiet); set par(leading: 0.45em, spacing: 0.6em); body }
 
 // Two cards for two people. Each one sees only one side.
