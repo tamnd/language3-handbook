@@ -18,3 +18,4 @@ people:
   jeomwon: {name: 점원, age: 38, voice: m1, about: "Người bán hàng: hôm trước bán váy, hôm sau bán gà rán. Khách nào anh cũng khen."}
   eunju: {name: 은주, age: 55, voice: f4, about: "Con gái của dì, sống ở Seoul. Ba mươi năm nay chị gửi khoai tây và gửi thư. Đến giờ chị mới nhận được một lá."}
   seonsaeng: {name: 선생님, age: 31, voice: f2, about: "Cô giáo Seo Jiwoo dạy cả lớp của Mai lẫn lớp của dì. Cô thấy hết, và không nói gì, vì đã lỡ hứa."}
+  uisa: {name: 의사, age: 52, voice: m2, about: "Bác sĩ ở phòng khám gần nhà. Câu đầu tiên của ông nghe như hỏi đường, và Noah đã trả lời y như vậy."}

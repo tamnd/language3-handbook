@@ -71,3 +71,6 @@ face-eunju: {show: "a drawn woman of 55, Korean, short hair with some grey, read
 word-baji: {show: "an icon: trousers", search: [icon]}
 face-seonsaeng: {show: "a drawn woman of 31, Korean, a ponytail, small earrings, a grey cardigan, a finger near her lips as for a secret", search: [drawing]}
 word-jigap: {show: "an icon: a wallet", search: [icon]}
+face-uisa: {show: "a drawn man of 52, Korean, short hair with grey sides, a white coat, thin glasses, a pen in his hand", search: [drawing]}
+word-uisa: {show: "an icon: a stethoscope", search: [icon]}
+word-bihaenggi: {show: "an icon: an airplane", search: [icon]}
