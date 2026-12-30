@@ -1,1 +1,2 @@
 - Changed: Unit 6 of the second Korean course (A2) for Vietnamese speakers has two more exercises, and its story stands on one page.
+- Fixed: Units 1 to 6 of the second Korean course for Vietnamese speakers use the respectful forms for the aunt, the owner and the teacher. The rules for stems in ㄹ, for two final consonants and for ㅎ are right now, more answers have a second right form, and the test of unit 6 sends you to the right unit.
