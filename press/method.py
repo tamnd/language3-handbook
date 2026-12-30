@@ -13,13 +13,14 @@ import unicodedata
 
 from . import lesson
 from .book import Book
-from .lesson import LessonError, fields, plain, song_parts, task_parts, write_parts
+from .lesson import FIRST_LEVELS, LessonError, fields, plain, song_parts, task_parts, write_parts
 from .levels import earlier
 
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
 SIGNS = {"zh", "ja"}             # no spaces between the words
-ENDS = {"en", "es", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
+ENDS = {"en", "es", "pt", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
+ARTICLES = {"en": {"a", "an", "the"}, "es": {"el", "la", "los", "las", "un", "una", "unos", "unas"}, "pt": {"o", "a", "os", "as", "um", "uma", "uns", "umas"}, "eo": {"la"}}     # `el limón` in a word list is also `un limón` in a text
 GLUED = {"ko"}                   # small words and endings stand at the end of a word without a space
 TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
@@ -77,6 +78,8 @@ def finder(word, target):
         form = clean(raw)
         if not form:
             continue
+        if target == "pt":      # "a rede" is also in "na rede", and "o pão" in "quero pão"
+            form = re.sub(r"^[oa]s? (?=\w)", "", form)
         parts = re.split(r"[ -]", form) if target not in SIGNS else [re.sub(r"\s", "", form)]
         if target in SIGNS:
             stem = parts[0][:-1] if target == "ja" and len(parts[0]) > 1 and re.search(r"[うくぐすつぬぶむるい]$", parts[0]) else parts[0]
@@ -85,6 +88,8 @@ def finder(word, target):
             tail = raw.strip().startswith("-")      # `-은` is found only at the end of a word
             out.append((r"\B" if tail else r"\b") + r"\W*".join(map(re.escape, parts)) + (r"\b" if tail else ""))
         elif target in ENDS:
+            if len(parts) > 1 and parts[0] in ARTICLES.get(target, ()):
+                parts = parts[1:]
             cut = [x if len(x) < 4 else x[:-1] if len(x) < 6 else x[:-2] for x in parts]
             out.append(r"\b" + r"\w*\W+".join(re.escape(x) + ("" if x != y else r"\b") for x, y in zip(cut, parts)) + (r"\w*" if len(parts[-1]) > 3 else ""))
         else:
@@ -164,9 +169,11 @@ def check(book, unit, before):
     start = "first" if n == 1 else "recall"
     if not blocks or blocks[0].kind != start:
         say(faults, 1, f"the unit opens with {start}")
-    for b in blocks:
+    for i, b in enumerate(blocks):
         if b.kind != "recall":
             continue
+        if n == 1 and (i != 1 or book.level in FIRST_LEVELS):
+            say(faults, b.line, "unit 1 has a recall only from level A2, directly after first")
         rows = [(b.line + i, *fields(x, 2)[:2]) for i, x in enumerate(b.lines, 1) if x.strip()]
         if len(rows) != 4 or not all(x[1] and x[2] for x in rows):
             say(faults, b.line, "recall has four lines, each with a situation and its answer")
