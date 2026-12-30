@@ -1,0 +1,32 @@
+id: es/face-ofelia-surprised
+file: face-ofelia-surprised.svg
+title: 'Notionists: Ofelia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ofelia: a woman of about 71 with white hair in a high knot, a pencil in the knot and a blouse. The face is surprised.'
+  vi: 'Hình vẽ nét Ofelia: người phụ nữ khoảng 71 tuổi, tóc bạc búi cao, cài một cây bút chì, mặc áo có cổ tròn. Vẻ mặt ngạc nhiên.'
+  zh: Ofelia（线条画）：七十一岁左右的女人，白发高高盘起，发髻里插着一支铅笔，穿圆领衬衫。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '48'
+  body: '21'
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 940b8e1847af93c152329f7026476fe399d2be427803bca5106c842ab1165b61
+retrieved: '2026-12-31'
