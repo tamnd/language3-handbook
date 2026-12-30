@@ -52,3 +52,6 @@ word-jihacheol: {show: "an icon: a train", search: [icon]}
 word-jeongnyujang: {show: "an icon: a sign for the way", search: [icon]}
 word-yeoboseyo: {show: "an icon: a telephone", search: [icon]}
 word-byeongwon: {show: "an icon: a hospital", search: [icon]}
+word-pyeonji: {show: "an icon: a letter", search: [icon]}
+word-kkot: {show: "an icon: a flower", search: [icon]}
+word-gongwon: {show: "an icon: a tree", search: [icon]}
