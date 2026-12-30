@@ -1,0 +1,23 @@
+id: sjn/word-teng-nidhin
+file: word-teng-nidhin.svg
+title: 'Tengwar: nidhin'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 403
+height: 131
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word nidhin in tengwar.'
+  vi: 'Từ nidhin viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 nidhin。
+people: 'no'
+language: sjn
+role: icon
+sha256: 52a903288e25d2301ed0d6dda723dd60279d9bb0fbf13ec37cf85ad459ee21ec
+retrieved: '2026-12-31'
