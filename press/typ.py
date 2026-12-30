@@ -273,7 +273,7 @@ class Writer:
     def with_words(self, text):
         """The words with a sign, `word = meaning`. The meaning is in the language of the learner, so it has the font of that language."""
         word, _, meaning = text.partition(" = ")
-        return "[" + (self.target(word) if word else "") + (f" = {self.x(meaning)}" if meaning else "") + "]"
+        return "[" + (f"#{self.target(word)}" if word else "") + (f" = #{self.x(meaning)}" if meaning else "") + "]"
 
     def b_signs(self, b, u):
         out = []
