@@ -20,7 +20,7 @@ class Book:
         h = self.head
         self.name, self.target, self.learner = h["name"], h["target"], h["learner"]
         self.title, self.subtitle, self.own_name, self.level, self.people = h["title"], h["subtitle"], h["own_name"], h["level"], h["people"]
-        self.colour, self.tag = COLOURS[self.target], TAGS.get(self.target, self.target)
+        self.colour, self.tag = COLOURS.get(self.target, "#3F5566"), TAGS.get(self.target, self.target)
         self.labels = yaml.safe_load((HERE / "labels.yaml").read_text(encoding="utf-8"))[self.learner]
         self.lessons = [lesson.read(p) for p in sorted(self.folder.glob("[0-9][0-9].md"))]
         self.pictures, self.used = pathlib.Path(pictures), []
@@ -65,7 +65,7 @@ class Book:
                         if lesson.plain(word) not in seen:
                             seen.add(lesson.plain(word))
                             out.append((word, reading, meaning, x.head["unit"]))
-        return sorted(out, key=lambda x: (x[1] or lesson.plain(x[0])).lower())
+        return sorted(out, key=lambda x: (x[1] if x[1] and self.target != "ko" else lesson.plain(x[0]).strip("-")).lower())      # Hangul sorts as in a dictionary: 가나다
 
     def about(self):
         l = self.labels

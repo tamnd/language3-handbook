@@ -5,10 +5,13 @@ import re
 from .lesson import fields, inline, plain, task_parts
 
 SITE = "https://language3.tamnd.com/listen"
+OWN_SOUND = {"ko"}      # the signs say their sound, and the reading above them in Latin letters is only for the eye
 
 
-def spoken(text):
-    """The text for the voice, and the reading if the text has one: `{日本|にほん}` gives 日本 and にほん."""
+def spoken(text, target=""):
+    """The text for the voice, and the reading if the text has one: `{日本|にほん}` gives 日本 and にほん. Hangul gives only itself."""
+    if target in OWN_SOUND:
+        return {"text": re.sub(r"(?<!\S)-(?=\w)", "", plain(text))}      # `-에` in a word list is only 에
     reading = "".join(v[1] if k == "ruby" else plain_one(k, v) for k, v in inline(text))
     text = plain(text)
     return {"text": text} if reading == text else {"text": text, "reading": reading}
@@ -55,5 +58,5 @@ def tracks(lesson, book):
             unit = lesson.head["unit"]
             block.track = f"{unit:02}-{n:02}"
             out.append({"id": block.track, "kind": block.kind, "title": plain(block.title), "url": f"{SITE}/{book.name}/{unit}/#{n}",
-                        "lines": [{"speaker": who, "voice": book.people[who]["voice"], "gap": gap, **spoken(text)} for who, text, gap in lines]})
+                        "lines": [{"speaker": who, "voice": book.people[who]["voice"], "gap": gap, **spoken(text, book.target)} for who, text, gap in lines]})
     return out
