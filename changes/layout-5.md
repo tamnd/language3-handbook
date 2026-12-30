@@ -1,0 +1,3 @@
+- Changed: The contents and the people of a book fit on one or two pages for each size of book. No people stand alone on a page after the others, and they are larger when they have their own page.
+- Added: Unit 1 of a book from level A2 can start with a guess and with four questions about the book before. The A2 books of Chinese and Esperanto for English speakers and of Vietnamese for English and Chinese speakers do so.
+- Changed: The parts of a page stand further apart when the page has much free space, and the signs to write are larger on a page with room for them.

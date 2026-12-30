@@ -1,2 +1,3 @@
 - Added: Units 11 to 15 of the Korean course for English speakers.
 - Changed: Units 4 to 8 of the Korean course for English speakers: lines of a second reading, and in unit 7 one more exercise and a richer culture part.
+- Fixed: Units 4 to 8 and 10 of the Korean book for Vietnamese speakers have better Korean lines and better sources after a second reading.

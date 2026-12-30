@@ -1,2 +1,0 @@
-- Changed: The checks of a second book of a course know the words of the first book, and do not count them again.
-- Added: Units 1 to 6 of the second Latin course book (A2) for English speakers.
