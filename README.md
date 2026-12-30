@@ -33,7 +33,7 @@ A book has one of three states. A `draft` is new text. A `checked` book has pass
 
 ## The folders
 
-- `books/<target>/<learner>/<level>/` has the new course books, one book for each level. For example, `books/vi/en/a1/` teaches Vietnamese to people who speak English, on level A1. Each unit is one Markdown file, and [docs/lesson-format.md](docs/lesson-format.md) shows how to write one.
+- `books/<target>/<learner>/<level>/` has the new course books, one book for each level. For example, `books/vi/en/a1/` teaches Vietnamese to people who speak English, on level A1. Each unit is one Markdown file, and [docs/lesson-format.md](docs/lesson-format.md) shows how to write one. [docs/add-a-language.md](docs/add-a-language.md) lists what a new language needs.
 - `press/` has the program that makes the PDF and the EPUB from these files.
 - `levels/` says what each level from A1 to C2 holds for each language, and which examinations stand beside it.
 - `pictures/<target>/` has the line drawings of the people of a book and the icons of its words, with a record of the maker and the licence.

@@ -1,0 +1,33 @@
+id: ja/body-ekiin
+file: body-ekiin.svg
+title: 'Notionists: the man at the station'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cap
+width: 1590
+height: 1462
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the man at the station: a man of about 45 with the cap of a station man, a shirt and a black tie.'
+  vi: 'Hình vẽ nét nhân viên nhà ga: người đàn ông khoảng 45 tuổi, đội mũ nhân viên nhà ga, mặc áo sơ mi, đeo cà vạt đen.'
+  zh: 车站工作人员（线条画）：四十五岁左右的男人，戴车站制服帽，穿衬衫，系黑领带。
+people: 'no'
+language: ja
+role: body
+mood: normal
+options:
+  hair: '05'
+  body: '20'
+  nose: '12'
+  brows: 09
+  eyes: '05'
+  lips: '21'
+  gesture: pointLongArm
+sha256: 5ffbbe7033ce5a7201aaa81c1816b1b5263d8ad9329fa18b33fc5d4bd86d0e98
+retrieved: '2026-12-31'
