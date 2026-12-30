@@ -146,12 +146,12 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 4. Pas le tiroir !
 
 - Goal: say what there is in a room, understand a small request, say that you do not understand.
-- Happens: Thursday. Vy learns the shop: the press, the paper, the ink. Josette asks for things, and Vy brings other things. Only one drawer must stay shut.
+- Happens: Thursday. Josette offers first names and *vous*: *Pas de "madame" ! Ici, on dit "Josette" et "vous".* Vy learns the shop: the press, the paper, the ink. Josette asks for things with all words glued into one, *lepapiersurlapresse*. Vy writes a label for each thing. Only one drawer must stay shut, and Josette says that there is none.
 - Pattern: *Il y a une presse. La presse est ici.* From *un, une* to *le, la, l'*. Second small thing: *Vous pouvez répéter ?* as a piece.
-- Words: *la presse, le papier, l'encre, le tiroir, la boîte, la table, la fenêtre, il y a, grand / grande, petit / petite, je ne comprends pas, vous pouvez répéter, lentement*.
-- Sound: *l'* before a vowel. Real: labels on boxes. Culture: a print shop of today has a computer too.
-- Riri: *Pas le tiroir.* In Marseille: the *e* that one hears.
-- Surprise: in the evening the drawer is open one finger wide. Vy shuts it and does not look. She writes it on her list: *Le tiroir ?*
+- Words: *la presse, le papier, l'encre, le tiroir, la boîte, la fenêtre, il y a, grand / grande, petit / petite, je ne comprends pas, vous pouvez répéter, lentement*.
+- Sound: *l'* before a vowel. Real: labels on boxes. Culture: *un tiroir* from *tirer*, to pull, and *un boudoir* from *bouder*, to sulk.
+- Riri: *Pas le tiroir.* In Marseille: the last *e* that one hears.
+- Surprise: in the evening the drawer is open one finger wide. A cat at the window sees it too. Vy shuts it and does not look. She writes it on her list: *Le tiroir ?*
 - Covers: a1-le-la, a1-il-y-a, a1-tell-place, a1-hear-request, a1-repair.
 
 ### 5. Cent portes
