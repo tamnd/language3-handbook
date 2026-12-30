@@ -75,7 +75,7 @@ Small parts. If one of them must speak in a `talk`, add the person to `book.yaml
 
 - **Hugo**, 18, the grandson of Josette, brings the orders by bicycle. He is always late, and each excuse is better than the last. He writes messages.
 - **Awa**, 34, from Dakar, brings the post. She knows every door of the quarter. *Cette porte n'existe pas*, she says, and she is nearly right.
-- A client from Brussels (unit 11) and the voice of the pharmacy (unit 17) have one page each.
+- Monsieur Claes from Brussels, a client who sells cheese at the market (unit 11), and the voice of the pharmacy (unit 17) have one page each.
 
 **Riri never lies.** All clues lie open. When somebody asks him, he answers with the truth, and nobody hears it. In unit 8 he says *Pas ce soir*, and Hélène answers: no coffee tonight, then. Nobody asks how he knows.
 
@@ -223,12 +223,12 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 11. Combien ?
 
 - Goal: buy food, ask for a price, pay.
-- Happens: Friday. Vy buys lunch for the shop. At the market a client from Brussels says *nonante*, and Vy pays too much, then too little.
-- Pattern: *du pain, de la salade, de l'eau, des tomates*. Second small thing: *Je voudrais, je veux, vous voulez*.
+- Happens: Friday. Vy buys lunch for the shop. Hugo wants fish and has two euros. At the market Monsieur Claes, a client from Brussels who sells cheese, asks *cinq euros nonante*. Vy pays five, greets Monsieur Nonante, hears ninety euros and in the end pays six.
+- Pattern: *du pain, de la salade, de l'eau, des tomates*. Second small thing: *Je voudrais, vous voulez*, and only *de* after *un kilo* and after *pas*.
 - Words: *le pain, l'eau, le fromage, une tomate, le poisson, un kilo, ça coûte, cher / chère, payer, je voudrais, vous voulez, un euro, un sac*.
-- Sound: *pain* and *peu*. Real: a price list and a receipt. Culture: a market in the morning.
+- Sound: *deux euros, trois euros* with a join, and *poisson, poison*. Real: Vy's account of the lunch. Culture: the fish market on the old port.
 - Riri: *Du fromage. Merci.* Elsewhere: *magasiner*.
-- Surprise: the fish is packed in an old poster of the shop, from the year of the photo. The name Vidal is on it, and the R of *Imprimerie* has no foot.
+- Surprise: the fish is packed in an old poster of the shop, from the year of the photo. The name Vidal is on it, with Josette at 22, and one R of *Imprimerie* has no foot. Riri looks at Vy.
 - Covers: a1-buy, a1-du, a1-want.
 
 ### 12. Midi chez Hélène (review)
