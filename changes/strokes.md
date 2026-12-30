@@ -1,1 +1,1 @@
-- Added: The block `strokes` shows how to write Chinese and Japanese signs and Tengwar letters, stroke by stroke, with squares to practise and a line as a person writes it by hand.
+- Added: The block `strokes` shows how to write Chinese and Japanese signs and Tengwar letters, stroke by stroke, with squares to practise and a line as a person writes it by hand. Units 1 to 3 of the Chinese, Japanese and Sindarin books use it.

@@ -92,7 +92,7 @@ hand: 我叫小兰。 | Wǒ jiào Xiǎolán. | I am Xiaolan.
 :::
 ```
 
-The program draws each sign large with a number at the start of each stroke, one small picture for each stroke, and a line of practice squares. The sound is necessary. The meaning can be empty, for example for kana. The help has at most eight words. A `word` line gives a word to trace, so each sign in it needs data. A `hand` line shows a word or a short sentence as a person writes it, and a line to copy it.
+The program draws each sign large with a number at the start of each stroke, one small picture for each stroke, and a line of practice squares. The sound is necessary. For kana the meaning is a word with the sign, as `はは = mother`. The help has at most eight words. A `word` line gives a word to trace, so each sign in it needs data. A `hand` line shows a word or a short sentence as a person writes it, and a line to copy it.
 
 In Sindarin the first field is the name of the letter or of the vowel mark, and the last field of a `word` or a `hand` line gives the letters in their order. ` / ` stands between two words.
 
@@ -117,7 +117,7 @@ A unit has six steps, always in this order. Each step trains one skill, takes 10
 4. `## build`: one rule, and at most one small second rule. The examples come first (`pattern`, `ladder`, `examples`), then the rule in one line. One `mistake` that this learner makes. One exercise.
 5. `## speak`: the second scene, with something new that goes a little further. Then one or two sounds with `tones`, `pitch` or `say`, and `role` cards to play.
 6. `## read`: one `real` thing from life with two or three questions, and the `story` of 50 to 120 words with a small surprise at the end, and a `try`. One line asks the learner to read or say a known text again, faster.
-7. `## write`: write what you hear, a `real chat` or note as a model, and `write` for a short own text. In Chinese and Japanese also the `signs` of the unit. In Chinese, Japanese and Sindarin also `strokes` for 2 to 6 signs that the learner meets in this unit.
+7. `## write`: write what you hear, a `real chat` or note as a model, and `write` for a short own text. In Chinese, Japanese and Sindarin also `strokes`, with 2 to 6 signs of the unit in each block. Use `signs` only for a sign that the learner reads and does not write yet: a sign stands in one of the two, not in both.
 8. `culture`: one page about life, with facts that are true, and `sources` after it if the facts need them.
 9. `task`, `can` and `next`. The last line of `next` makes the reader want to know what happens.
 
