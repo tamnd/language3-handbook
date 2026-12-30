@@ -41,3 +41,4 @@ word-pordo: {show: "an icon: a door", search: [icon]}
 word-boato: {show: "an icon: a sailing boat", search: [icon]}
 word-stelo: {show: "an icon: a star", search: [icon]}
 word-trancas: {show: "an icon: a knife", search: [icon]}
+word-mesago: {show: "an icon: a mobile phone", search: [icon]}
