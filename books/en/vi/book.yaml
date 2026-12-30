@@ -1,0 +1,19 @@
+name: en-from-vi
+target: en
+learner: vi
+level: A1
+number: 1
+own_name: English
+title: Tiếng Anh cho người Việt
+subtitle: "Quyển 1. Ly cà phê ở một thị trấn Mỹ"
+state: draft
+cover: cover
+# The voices speak American English (General American), also for Linh and Wei. The spelling is American too.
+english: en-US
+narrator: ruth
+about: "Sách này dạy tiếng Anh Mỹ: chính tả Mỹ, phiên âm Mỹ và giọng đọc Mỹ cho mọi nhân vật. Thị trấn Cedar Bend và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  linh: {name: Linh, age: 31, voice: f2, about: "Chị là kế toán, mới từ Đà Nẵng sang. Chị muốn nói chuyện mà không sợ. Tật của chị là nói yes khi chưa hiểu. Có một chuyện về quán cà phê mà chị chưa kể với ai."}
+  ruth: {name: Ruth, age: 58, voice: f1, about: "Bà là chủ quán ăn cạnh bến xe. Bà nhớ mặt mọi người và viết sai tên mọi người. Bà không bao giờ nhờ ai giúp. Dưới quầy của bà có một tấm bảng úp mặt xuống."}
+  sam: {name: Sam, age: 23, voice: m1, about: "Cậu là đầu bếp mới. Cậu muốn nấu ngon như bà của mình. Việc gì cậu cũng nhận lời trước rồi mới nghĩ sau. Trong bếp hay có mùi khét."}
+  wei: {name: Wei, age: 36, voice: m2, about: "Anh lái xe buýt số 9 và đến từ Trung Quốc. Anh muốn có người ăn sáng cùng. Lúc nào anh cũng chỉ có bốn phút. Khi xe không có khách, anh làm một việc không ai biết."}
