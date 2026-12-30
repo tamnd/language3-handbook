@@ -1,0 +1,23 @@
+id: sjn/word-teng-sennui
+file: word-teng-sennui.svg
+title: 'Tengwar: sennui'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 127
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word sennui in tengwar.'
+  vi: 'Từ sennui viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 sennui。
+people: 'no'
+language: sjn
+role: icon
+sha256: bc7609ca0a3379e5131eb7b89ee63c87d821d3669bb440861907312fa048b5a4
+retrieved: '2026-12-31'

@@ -1,0 +1,23 @@
+id: sjn/word-teng-uin
+file: word-teng-uin.svg
+title: 'Tengwar: uin'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 115
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word uin in tengwar.'
+  vi: 'Từ uin viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 uin。
+people: 'no'
+language: sjn
+role: icon
+sha256: f1e051f9c175798a15b366ca3c242b1152d4e521702abcb76e7167f7fae1fb90
+retrieved: '2026-12-31'

@@ -19,4 +19,12 @@ people:
   argus: {name: Argus, age: 35, voice: m1, about: "He guards the clothes at the baths. He has the name of a giant with a hundred eyes. He has two, and both are closed."}
   clemens: {name: Clēmēns, age: 48, voice: m2, about: "He is a schoolmaster in Rome. His name means mild. You hear him in the next street."}
   prudens: {name: Prūdēns, age: 8, voice: m1, about: "He goes to school. His name means sensible. He answers first, and he thinks later."}
-  valens: {name: Valēns, age: 55, voice: m2, about: "He was a soldier for twenty-five years. His name means strong and well. He has had a cold for twenty of them."}
+  valens: {name: Valēns, age: 55, voice: m2, about: "He was a soldier for twenty-five years. His name means strong and well. He has had a cold for twenty years."}
+  pulcher: {name: Pulcher, age: 41, voice: m1, about: "He sells clothes in the market of Neapolis. His name means handsome. He tells everybody that they are, and he starts with himself."}
+  tranquillus: {name: Tranquillus, age: 63, voice: m2, about: "He is in the theatre every day. His name means calm. He knows each play, and he tells you the end."}
+  firmus: {name: Firmus, age: 38, voice: m1, about: "He mends carts below Mount Vesuvius. His name means solid. Everything that he mends breaks again, and he is never sad about it."}
+  clarus: {name: Clārus, age: 44, voice: m2, about: "The crier of Neāpolis. His name means loud and clear, and he has lost his voice. He whispers, and the whole town comes, because he whispers about money."}
+  rufus: {name: Rūfus, age: 47, voice: m1, about: "A potter in Puteolī, and the father of Prūdēns. His name means red-haired, and he is bald. He likes the dead: they are quiet neighbours."}
+  iuvenalis: {name: Iuvenālis, age: 80, voice: m2, about: "The oldest potter in Puteolī. His name means young. He brings flowers to a stone, and he has hidden a letter for ten years."}
+  mater: {name: Māter, age: 40, voice: f3, about: "The mother of Tacita is called Tacita, too: silent. In twenty years nobody in her street has finished a sentence. She made a pot once, and she wrote her name on it."}
+  serenus: {name: Serēnus, age: 50, voice: m2, about: "The helmsman of the last ship. His name means clear sky. He has been afraid of storms for thirty years, and he has never seen one."}
