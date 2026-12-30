@@ -1,0 +1,33 @@
+id: ja/body-kumada
+file: body-kumada.svg
+title: 'Notionists: Mr Kumada'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; drawn in another size; own drawing of the clothes
+width: 2144
+height: 1583
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr Kumada: a very large man of about 40 with short black hair and a full beard.'
+  vi: 'Hình vẽ nét anh Kumada: người đàn ông rất to lớn, khoảng 40 tuổi, tóc đen ngắn, râu quai nón.'
+  zh: 熊田（线条画）：四十岁左右、个子非常大的男人，黑色短发，留着大胡子。
+people: 'no'
+language: ja
+role: body
+mood: normal
+options:
+  hair: '49'
+  body: wide
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  beard: '02'
+sha256: 57ad596191df642ac8ec80c50b061f5f5a1d6ee54297d7a52a4a8a60d401cb38
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: ja/face-kameda-surprised
+file: face-kameda-surprised.svg
+title: 'Notionists: Mr Kameda'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a towel
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr Kameda: a man of about 78 with white hair and a small folded towel on his head. The face is surprised.'
+  vi: 'Hình vẽ nét ông Kameda: người đàn ông khoảng 78 tuổi, tóc bạc, đội chiếc khăn nhỏ gấp gọn trên đầu. Vẻ mặt ngạc nhiên.'
+  zh: 龟田（线条画）：七十八岁左右的男人，白头发，头上顶着一条叠好的小毛巾。表情惊讶。
+people: 'no'
+language: ja
+role: face
+mood: surprised
+options:
+  hair: '55'
+  body: '14'
+  nose: '11'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 241bf986eec8cf9bd60dc410022702e1bbd46996dbce3f91079f03b7913ca016
+retrieved: '2026-12-31'

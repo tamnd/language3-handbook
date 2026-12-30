@@ -1,0 +1,23 @@
+id: sjn/word-teng-darthannen
+file: word-teng-darthannen.svg
+title: 'Tengwar: darthannen'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 571
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word darthannen in tengwar.'
+  vi: 'Từ darthannen viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 darthannen。
+people: 'no'
+language: sjn
+role: icon
+sha256: eee1779e2dcdc737c5310c808c51591e0f15da34b63f3106cb37824a7f2e7a5c
+retrieved: '2026-12-31'
