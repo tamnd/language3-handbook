@@ -191,13 +191,14 @@ Day 8. Tacita has not talked for two days. Fēlīx tries to make her angry. A do
 
 ### 10. *Ubi est epistula?* Say where something is
 
-Day 10. Fēlīx cannot find his letter. He looks in the whole house, and the reader looks with a plan of the tavern.
+Day 10. Fēlīx cannot find his letter. The house looks for it, and the reader looks on a plan. In the evening Hilara puts the raven before the judge. A review unit: each word of the raven comes from an earlier unit, the story has no gloss, and two small tests ask for units 1 to 9.
 
-- **Pattern:** *in saccō, in arcā, sub lectō*; *Ubi est?*
-- **Words:** ubi, in, sub, hīc, ibi, culīna, cubiculum, lectus, arca, angulus, thermae, templum, forum, via.
+- **Pattern:** *in saccō, in arcā, sub lectō*; *Ubi est?* The third person in *-t*.
+- **Words:** ubi, in, sub, hīc, ibi, culīna, cubiculum, lectus, arca, angulus, templum, forum.
 - **Sound:** short a and long ā at the end: *taberna, in tabernā*.
-- **Real:** a map: the plan of the tavern with labels (ours). For the culture page the Baths of Neptune and the barracks of the *vigilēs*, both new in these years.
-- **Surprise:** it is in the chest of Tacita. *Fūr est Albus!* she says. The raven says *Nesciō!* Now both of them have lied.
+- **Real:** CIL IV 813, a street corner in Pompeii: *Otiosis locus hic non est, discede, morator*. For the culture page the shrine of Fortuna in the latrine of the *vigilēs*.
+- **Map:** a plan of the house, as a table (ours).
+- **Surprise:** the letter is in the chest of Tacita. *Fūr est Albus!* she says. The raven says *Nesciō!* Now both of them have lied. At night Tacita reads the letter again, and Albus listens: this prepares his new words in unit 12.
 
 ### 11. *Ad portum* Go somewhere
 
