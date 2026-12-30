@@ -16,3 +16,4 @@ people:
   owen: {name: Owen, age: 11, voice: m2, about: "He is the grandson of Mair and comes after school. He wants to be the best at the table, and he makes new words so fast that nobody can check them. One of his words is already in the notebook of Idris, and Owen has not said that it is false."}
   randir: {name: Randir, voice: m1}
   lam: {name: Echo, voice: m2}
+  greta: {name: Greta, voice: f1}
