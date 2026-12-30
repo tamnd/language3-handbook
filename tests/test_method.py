@@ -1,0 +1,175 @@
+"""Tests of the check of a unit against the method."""
+
+import contextlib
+import io
+import pathlib
+import tempfile
+import unittest
+
+import yaml
+
+from press import method
+from press.book import Book
+
+GOOD = """---
+unit: {n}
+title: T
+---
+
+::: {start}
+
+## listen: At the stall
+
+::: talk Good morning
+an: Em chào anh, cà phê ạ. | Hello, coffee please.
+:::
+
+::: exercise What happens?
+1. Who says hello?
+= 1. An.
+:::
+
+## words: What stands there
+
+::: words Drinks
+{words}
+:::
+
+## build: Two words
+
+### I want
+
+::: pattern
+Em | muốn | cà phê
+I | want | coffee
+:::
+
+*Muốn* never changes.
+
+::: exercise Ask for it
+{items}
+:::
+
+## speak: At the stall
+
+Say the talk again, faster, without the page.
+
+## read: A story
+
+::: story Minh | Minh
+{story}
+:::
+
+## write: A note
+
+::: exercise All together
+1. Say hello to a man of 40.
+2. Ask for the first drink.
+= 1. *Em chào anh.*
+= 2. *Em muốn {one}.*
+:::
+
+::: task Go out
+Ask for a drink.
+:::
+
+::: can
+I can ask for a drink | *Em muốn {one}.*
+:::
+"""
+WORDS = {n: x.split() for n, x in enumerate(("trà sữa bia phở cơm trứng xôi đường đá ghế", "táo cam mít nho dưa bưởi chuối xoài ổi lê", "mèo chó gà vịt cá bò lợn ngựa chuột trâu"), 1)}
+RECALL = "recall\nGreet a man of 40. | *Em chào anh.*\nAsk for water. | *Em muốn trà.*\nAsk for tea. | *Em muốn sữa.*\nAsk again. | *Em muốn bia.*\n:::"
+
+
+def unit(n, **change):
+    names = WORDS[n]
+    lists = [names[:5], names[5:]]
+    part = {"start": "first\nWho stands there?\n:::" if n == 1 else RECALL,
+            "words": "\n:::\n\n::: words More\n".join("\n".join(f"{w} | thing {i} | *Em muốn {w}.*" for i, w in enumerate(x)) for x in lists),
+            "items": "\n".join([f"{i}. Ask for thing {i}." for i, w in enumerate(names, 1)] + [f"= {i}. *Em muốn {w}.*" for i, w in enumerate(names, 1)]),
+            "story": "\n".join(f"Minh có {w}." for w in names)}
+    return GOOD.format(n=n, one=names[0], **(part | change))
+
+
+class Method(unittest.TestCase):
+    def book(self, *units, target="vi", learner="en"):
+        folder = pathlib.Path(self.enterContext(tempfile.TemporaryDirectory()))
+        (folder / "book.yaml").write_text(yaml.safe_dump({"name": "x", "target": target, "learner": learner, "title": "T", "subtitle": "S", "own_name": "V", "level": "A1", "people": {"an": {"name": "An", "voice": "f1"}}}))
+        for n, text in enumerate(units, 1):
+            (folder / f"{n:02}.md").write_text(text, encoding="utf-8")
+        return Book(folder)
+
+    def has(self, lines, text):
+        self.assertTrue(any(text in x for x in lines), f"{text!r} is not in {lines}")
+
+    def test_a_good_unit_has_no_fault(self):
+        faults, look = method.report(self.book(unit(1), unit(2)))
+        self.assertEqual(faults, [])
+        self.assertEqual([x.partition("look: ")[2][:19] for x in look], ["not again in unit 2"])
+        self.assertNotIn("trà", look[0])      # the recall of unit 2 uses it
+
+    def test_the_start(self):
+        self.has(method.report(self.book(unit(1, start=RECALL)))[0], "opens with first")
+        long = RECALL.replace("Ask again.", "You stand at the stall in the rain and you want to ask one more time.")
+        faults = method.report(self.book(unit(1), unit(2, start=long.replace("Ask for tea. | *Em muốn sữa.*\n", ""))))[0]
+        self.has(faults, "four lines")
+        self.has(faults, "more than 10 words")
+        self.has(method.report(self.book(unit(1), unit(2, start=RECALL.replace("bia", "mít"))))[1], "new word of this unit")
+        self.has(method.report(self.book(unit(1), unit(2), unit(3)))[1], "two questions are from unit 2")
+
+    def test_form_after_meaning_and_text_after_examples(self):
+        early = unit(1).replace("::: exercise What", "::: examples\nCà phê ạ. | Coffee, please.\n:::\n\n::: exercise What")
+        self.has(method.report(self.book(early))[0], "before the first question")
+        self.has(method.report(self.book(unit(1).replace("### I want\n", "### I want\n\nThe verb is second.\n")))[0], "before the examples")
+
+    def test_the_number_of_words(self):
+        many = "\n".join(f"{w} | thing | *Em muốn {w}.*" for w in WORDS[1][:8])
+        faults = method.report(self.book(unit(1, words=many)))[0]
+        self.has(faults, "8 new words; a unit")
+        self.has(faults, "8 words in one group")
+
+    def test_words_that_do_not_come_again(self):
+        faults, look = method.report(self.book(unit(1, story="Minh có trà.", items="1. Ask.\n= 1. *Em muốn sữa.*").replace(" | *Em muốn ghế.*", "")))
+        self.has(faults, "ghế does not come again")
+        self.has(look, "bia: 1 times, only in words, never as an answer")
+
+    def test_words_that_look_alike_and_full_sets(self):
+        words = "\n".join(f"{w} | {m}" for w, m in (("muối", "salt"), ("muỗi", "mosquito"), ("một", "one"), ("hai", "two"), ("ba", "three"), ("bốn", "four"), ("năm", "five")))
+        look = method.report(self.book(unit(1, words=words)))[1]
+        self.has(look, "muối and muỗi look or sound alike")
+        self.has(look, "5 numbers are new at one time")
+        self.assertFalse(method.near("ba", "bò"))
+        self.assertTrue(method.near("kitchen", "kitchens"))
+
+    def test_choosing_is_not_producing(self):
+        text = unit(1).replace("::: exercise Ask for it\n", "::: exercise Ask for it\nbank: a / b\n").replace("::: exercise All together\n", "::: exercise All together\nChoose one.\n")
+        self.has(method.report(self.book(text))[1], "0 of 3 exercises")
+
+    def test_answers_and_the_line_to_get_faster(self):
+        text = unit(1).replace("= 1. An.\n", "= 1. An.\n= 2. Minh.\n").replace("Say the talk again, faster, without the page.", "Say the talk.")
+        faults, look = method.report(self.book(text))
+        self.has(faults, "1 items and 2 answers")
+        self.has(look, "getting faster")
+
+    def test_no_photos_and_no_promises(self):
+        text = unit(1).replace("::: story Minh | Minh", "::: story Minh | Minh | a-photo").replace("Ask for a drink.\n", "Look at the photo. This fits your learning style.\n")
+        faults, look = method.report(self.book(text))
+        self.has(faults, "no photos")
+        self.has(faults, "we never write this: learning style")
+        self.has(look, "speaks of a picture")
+
+    def test_the_word_is_found_with_another_end(self):
+        for word, target, text in (("caseus", "la", "Da mihi caseum."), ("līber, lībera", "la", "Hilara lībera est."), ("a / an", "en", "It is an egg."), ("飲む", "ja", "お茶を飲みます。"), ("和", "zh", "茶和水")):
+            self.assertTrue(method.finder(word, target).search(text), word)
+        self.assertFalse(method.finder("an", "vi").search("Anh ăn bánh."))
+
+    def test_the_command(self):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            self.assertEqual(method.main([self.book(unit(1)).folder]), 0)
+            self.assertEqual(method.main(["no-such-folder"]), 1)
+        self.assertIn("method: 0 faults", out.getvalue())
+
+
+if __name__ == "__main__":
+    unittest.main()

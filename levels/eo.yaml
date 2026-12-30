@@ -1,0 +1,341 @@
+# Esperanto. A word that the learner can build from known parts does not count again
+# How to read this file: levels/README.md. The lines are ours. They copy no list of an examination.
+target: eo
+highest: c2
+levels:
+  a1:
+    size: {books: 1, units: 20, words: {use: 280, know: 500}, hours: {near: [100, 120], far: [150, 200]}}
+    beside: []
+    can:
+      listen:
+        a1-hear-slow: "Follow a slow, clear voice that speaks about you, your family and the things around you, and that makes pauses."
+        a1-hear-numbers: "Catch a price, a time, a day or a phone number."
+        a1-hear-request: "Do what a short request or a simple direction asks."
+        a1-hear-place: "Hear where a thing or a place near you is."
+      read:
+        a1-read-sign: "Find the word that you need on a sign, a door or a timetable."
+        a1-read-menu: "Choose food from a menu, and see what it costs."
+        a1-read-message: "Understand a short message from a friend: who, when and where."
+        a1-read-story: "Follow a very short story with words that you know and a little help."
+      talk:
+        a1-greet: "Say hello and goodbye, ask how a person is, and answer."
+        a1-name: "Say your name, ask for a name, and help the other person to write it."
+        a1-person: "Ask and answer about country, home, work, age and phone number."
+        a1-order: "Order food and drink, and say how many."
+        a1-buy: "Ask for a price, understand it, and pay."
+        a1-clock: "Ask and say the time, the day and the date, and make an appointment."
+        a1-way: "Ask where a place is and how to get there, and follow a short answer."
+        a1-likes: "Say what you like and do not like, and ask the other person."
+        a1-invite: "Invite somebody, propose something, and say yes or no to it."
+        a1-favour: "Ask for a thing or for help, say thank you, and say sorry."
+        a1-repair: "Say that you do not understand, and ask for it again or more slowly."
+        a1-ill: "Say that you are ill or what hurts, and ask your host for help."
+      tell:
+        a1-tell-self: "Say in a few sentences who you are, where you live and what you do."
+        a1-tell-people: "Name the people in your family or in a photo, and say one thing about each."
+        a1-tell-day: "Tell what you do on a normal day."
+        a1-tell-thing: "Say what a thing is, what it is like, and what colour or size it has."
+        a1-tell-place: "Say what there is in your room, your house or your street."
+      write:
+        a1-write-form: "Fill in a form with name, country, address, phone number and date."
+        a1-write-message: "Write a short message: a greeting, a thank you, a time and a place."
+        a1-write-self: "Write a few simple sentences about yourself or a person that you know."
+    points:
+      a1-estas: "Estas is one form for all persons."
+      a1-chu: "Ask yes or no with ĉu, without a change of the order."
+      a1-ki-words: "Kiu, kio, kie, kiam, kiel, kial, kiom, kies."
+      a1-o-a-as: "The endings: -o for a thing, -a for a quality, -as for a verb."
+      a1-la: "La, and no word for a."
+      a1-ne: "Say no with ne before the verb."
+      a1-venas-el: "Say where you are from and where you live: venas el, loĝas en."
+      a1-accusative: "-n for the thing that you want, have or see."
+      a1-plural: "-j for more than one, and -jn."
+      a1-agreement: "A quality takes -j and -n with its thing: grandajn kukojn."
+      a1-mal: "Build the opposite with mal-."
+      a1-in-ist-ej: "Build a woman, a job and a place with -in-, -ist-, -ej-."
+      a1-ge: "Both sexes together with ge-."
+      a1-tiu-tio: "Tiu for one that you choose, tio for that alone, and ĉi for near."
+      a1-possessive: "Mia, via, lia, ŝia, nia, ilia."
+      a1-numbers: "Count to 100 and to 1,000 by joining: dudek tri, tricent."
+      a1-kiom: "Ask how many and how much, with da: kiom da pano."
+      a1-time: "La tria horo, je la tria, and the days."
+      a1-date: "Say a date: la dekkvina de julio."
+      a1-habit: "What you do each day, with ĉiam, ofte, neniam."
+      a1-adverb-e: "-e for how, when and where: bone, matene, hejme."
+      a1-place: "Sur, sub, apud, antaŭ, inter, en, without -n when nothing moves."
+      a1-direction: "Al, per, and -n for a direction: en la urbon."
+      a1-u: "-u for a wish, a proposal and an order: Venu! Ni kantu!"
+      a1-chati-char: "Ŝati with a thing, and kial and ĉar."
+      a1-i: "-i after povi, devi, voli, scii."
+      a1-pli-plej: "Pli ... ol, la plej, and tre."
+      a1-past: "-is for what is over, with hieraŭ and antaŭ."
+      a1-future: "-os for what will come."
+      a1-il-ul-et-eg: "Build with -il-, -ul-, -et-, -eg-."
+      a1-ke: "Join with ke: Mi scias, ke ..."
+    topics:
+      - "names and first meeting"
+      - "countries, languages and jobs"
+      - "food and drink"
+      - "things and owners"
+      - "family and age"
+      - "guest and host"
+      - "games and hobbies"
+      - "time, days and dates"
+      - "a normal day"
+      - "home"
+      - "the way and transport"
+      - "invitation and feast"
+      - "likes and reasons"
+      - "body and health"
+      - "weather and clothes"
+      - "prices"
+      - "a trip"
+      - "clubs and congresses"
+    sound:
+      - "one letter, one sound"
+      - "weight on the last but one syllable"
+      - "c, ĉ, ĝ, ĵ, ĥ, ŝ, ŭ"
+      - "hear the last -n and -j"
+      - "r and l"
+    script:
+      - "the 28 letters"
+      - "type the letters with hats, and know the x system"
+  a2:
+    size: {books: 1, units: 24, words: {use: 620, know: 900}, hours: {near: [200, 260], far: [350, 450]}}
+    beside: []
+    can:
+      listen:
+        a2-hear-topic: "Know what people near you talk about, when they speak slowly and clearly."
+        a2-hear-announcement: "Take the main point from a short announcement or a voice message."
+        a2-hear-way: "Follow directions with two or three steps, on foot or by bus and train."
+        a2-hear-video: "Follow the main event of a short video when the pictures help."
+      read:
+        a2-read-letter: "Understand a simple letter or email about daily things."
+        a2-read-find: "Find a fact in a timetable, an advertisement or a page on the internet."
+        a2-read-rules: "Understand simple instructions, rules and labels, for example of a medicine or a recipe."
+        a2-read-story: "Read a story of about one page in simple language and say what happened."
+      talk:
+        a2-small-talk: "Keep a short friendly talk going: the weekend, the weather, the family."
+        a2-plan: "Decide with others what to do, where to go and when to meet."
+        a2-service: "Arrange a stay with a host, a place at a congress or a ticket."
+        a2-shop: "Compare things in a shop, ask for another size or colour, and change something."
+        a2-opinion: "Say what you think about a simple thing, and agree or disagree in a polite way."
+        a2-feelings: "Say how you feel and why, and answer the feelings of the other person."
+        a2-phone: "Make a short phone call, and check what you heard."
+        a2-problem: "Report a simple problem: something is lost, broken or late."
+        a2-experience: "Ask and answer about a trip, the last days or things that you have done."
+      tell:
+        a2-tell-past: "Tell what happened, in order."
+        a2-tell-life: "Describe your family, your home, your school or your job in linked sentences."
+        a2-tell-plan: "Tell a plan, and give a short reason."
+        a2-tell-compare: "Compare two people, places or things."
+        a2-tell-talk: "Give a very short talk that you prepared, and answer simple questions about it."
+      write:
+        a2-write-letter: "Write a simple letter or email to say thank you, to say sorry or to ask for something."
+        a2-write-past: "Write in simple linked sentences about a day, a trip or a meeting."
+        a2-write-note: "Write down a short piece of information for another person, for example from a phone call."
+        a2-write-describe: "Describe a person or a place that you know."
+    points:
+      a2-table: "The whole table of ki-, ti-, i-, ĉi-, neni-."
+      a2-us: "-us for a wish and for a thing that is not so."
+      a2-si: "Si and sia."
+      a2-ordinals: "Unua, duono, duobla, duope."
+      a2-ig-igh: "-ig- and -iĝ-."
+      a2-por-i: "Por, sen and anstataŭ with -i."
+      a2-dum: "Dum, antaŭ ol, post kiam, ĝis."
+      a2-se: "Se with -os and with -us."
+      a2-relative: "Kiu in a relative clause, with -j and -n."
+      a2-parts-2: "-ebl-, -ind-, -em-, -ar-, -an-, -aĵ-, -ec-, -er-, re-, ek-, dis-."
+      a2-compounds: "Join roots: akvobotelo, manlibro."
+      a2-participle-first: "-anta and -inta as qualities."
+      a2-accusative-more: "-n for time and measure: tri tagojn."
+      a2-da-de: "Da and de."
+      a2-prefix-prepositions: "Eniri, eliri, alveni."
+      a2-ajn-ech: "Ajn, eĉ, nur, almenaŭ, ja."
+    topics:
+      - "trips with hosts"
+      - "youth congress"
+      - "work and school"
+      - "home and neighbours"
+      - "shopping"
+      - "health"
+      - "food of different countries"
+      - "news of the movement"
+      - "music"
+      - "nature"
+      - "feelings"
+      - "history of the language"
+      - "plans"
+      - "problems on the way"
+    sound:
+      - "groups of consonants: sc, kv, ekz"
+      - "hear speakers of different first languages"
+    script:
+      - "write linked sentences with the right commas before ke and kiu"
+    texts:
+      - "letter to a host"
+      - "programme"
+      - "song"
+      - "advertisement"
+      - "story of one page"
+      - "easy article"
+  b1:
+    size: {books: 2, units: 36, words: {use: 1100, know: 1800}, hours: {near: [400, 490], far: [700, 900]}}
+    beside:
+      - {name: "KER B1 (UEA)", version: "page of 2025", how: "Same level by its name."}
+    can:
+      listen:
+        b1-hear-talk: "Follow the main points of a clear talk about work, school or free time."
+        b1-hear-media: "Follow the main points of news, interviews and series about things that you know, when they are not too fast."
+      read:
+        b1-read-facts: "Read clear texts about a thing that interests you, and find what you need in a longer text."
+        b1-read-view: "See what the writer of a simple article thinks, and why."
+        b1-read-story: "Read an easy book or a long story, and follow the people and their feelings."
+      talk:
+        b1-travel: "Get through most things that happen on a journey."
+        b1-discuss: "Join a talk about daily life, hobbies, work and news without preparing it."
+        b1-solve: "Complain, explain a problem and find an answer together."
+        b1-interview: "Take part in an interview or a visit to an office, and give more than short answers."
+      tell:
+        b1-tell-story: "Tell a story, a film or an experience, and what you felt."
+        b1-tell-reasons: "Give short reasons for a view, a plan or a wish."
+        b1-tell-talk: "Give a prepared talk about something that you know, and answer questions."
+      write:
+        b1-write-text: "Write a clear linked text about something that you know or have lived through."
+        b1-write-mail: "Write personal and simple formal emails with news, questions and reasons."
+      mediate:
+        b1-pass-on: "Tell another person the main points of a short text or talk in simple words."
+        b1-between: "Help two people who have no common language in a daily situation."
+        b1-group: "Help a group to work: ask for views, and say again what was decided."
+    points:
+      b1-participles: "All six participles as qualities and as nouns."
+      b1-adverb-participle: "-ante, -inte for two actions of one person."
+      b1-passive: "The passive with estis -ita and -ata."
+      b1-reported: "Report speech and keep the time of the speaker."
+      b1-whole-parts: "All parts, and parts as words: ebla, ilo, ree."
+      b1-cases-free: "Free order for weight."
+      b1-je-prepositions: "The right preposition, and je."
+    topics:
+      - "culture of the movement"
+      - "travel"
+      - "media in Esperanto"
+      - "science in simple words"
+      - "customs of the world"
+      - "environment"
+      - "relationships"
+    sound:
+      - "speak clearly for people of all countries"
+    texts:
+      - "article"
+      - "story"
+      - "podcast"
+      - "formal email"
+      - "talk at a club"
+  b2:
+    size: {books: 2, units: 36, words: {use: 1600, know: 3000}, hours: {near: [600, 650], far: [1100, 1400]}}
+    beside:
+      - {name: "KER B2 (UEA)", version: "page of 2025", how: "Same level by its name."}
+    can:
+      listen:
+        b2-hear-argument: "Follow a longer talk and a line of argument about a subject that you know."
+        b2-hear-media: "Understand most news, reports and films in the standard language."
+      read:
+        b2-read-views: "Read articles and reports about questions of today, and see the position of the writer."
+        b2-read-fast: "Go through long texts quickly to find what matters, and change the way of reading for the aim."
+        b2-read-prose: "Read stories and novels of today."
+      talk:
+        b2-talk-free: "Talk so freely that a person who grew up with the language does not need to help you."
+        b2-debate: "Hold a view in a discussion, answer the other side, and weigh pros and cons."
+        b2-negotiate: "Work out an agreement, for example after damage or in a team."
+      tell:
+        b2-tell-clear: "Describe and explain many subjects clearly and with detail."
+        b2-tell-talk: "Give a talk with a clear plan, and leave the plan when a question needs it."
+      write:
+        b2-write-essay: "Write an essay or a report that gives reasons for and against."
+        b2-write-letter: "Write letters and emails in the right tone for the person who reads them."
+      mediate:
+        b2-sum-up: "Sum up several texts or a discussion, and keep the views apart."
+        b2-explain: "Explain a difficult text or idea with simpler words and examples."
+        b2-bridge: "Notice a misunderstanding between people from different places, and help to clear it up."
+    points:
+      b2-style-parts: "Short style with built verbs: bluas, matenas."
+      b2-near-words: "Near words and false friends from your own language."
+      b2-ata-ita: "The question of -ata and -ita, and how to avoid it."
+      b2-idioms: "Zamenhof's proverbs and phrases that all speakers know."
+      b2-argument: "Words for a line of argument: tamen, do, cetere, kvankam."
+    topics:
+      - "language politics"
+      - "literature from the first language and in translation"
+      - "history of the movement"
+      - "science"
+      - "society"
+    texts:
+      - "magazine"
+      - "novel"
+      - "debate"
+      - "lecture"
+      - "essay"
+  c1:
+    size: {books: 2, units: 32, words: {use: 2200, know: 4500}, hours: {near: [800, 950], far: [1700, 2200]}}
+    beside:
+      - {name: "KER C1 (UEA)", version: "page of 2025", how: "Same level by its name."}
+    can:
+      listen:
+        c1-hear-long: "Follow long talks also when the plan is not clear and things are only meant and not said."
+        c1-hear-voices: "Understand films, jokes and fast talk between people with some ways of speaking from other regions."
+      read:
+        c1-read-long: "Understand long and difficult texts of facts and of literature, and see differences of style."
+        c1-read-special: "Read special texts outside your own field, with a dictionary at times."
+      talk:
+        c1-talk-easy: "Speak without looking much for words, with friends and at work."
+        c1-argue: "Lead or join a difficult discussion, and answer a counter argument at once."
+      tell:
+        c1-tell-complex: "Present a difficult subject with details, a clear line and a good end."
+      write:
+        c1-write-long: "Write a clear, well built text about a difficult subject, and show what is important."
+        c1-write-style: "Choose the style for the reader: a report, a letter, an essay, a story."
+      mediate:
+        c1-pass-long: "Pass on a long and difficult text in clear and short form, with what it means and not only what it says."
+        c1-lead-talk: "Help people with different views to find common ground."
+    points:
+      c1-register: "Neutral, close, official and poetic style."
+      c1-neologisms: "New roots against built words, and the debate about them."
+      c1-poetry: "Poetic forms, rhythm and leaving out -o."
+      c1-academy: "Read the Fundamento and the decisions of the Academy."
+    topics:
+      - "original literature"
+      - "translation"
+      - "teaching"
+      - "own field"
+    texts:
+      - "poetry"
+      - "essay"
+      - "scientific article"
+      - "review"
+  c2:
+    size: {books: 1, units: 12, hours: {near: [1100], far: [2500]}}
+    beside:
+      - {name: "KER C2 (UEA)", version: "page of 2025", how: "Same level by its name."}
+    can:
+      listen:
+        c2-hear-all: "Follow almost any speech, live or recorded, after a short time to get used to the voice."
+      read:
+        c2-read-all: "Read almost any text, also abstract, old or literary ones, and see the hidden meaning."
+      talk:
+        c2-talk-shade: "Speak in any discussion with the small shades of meaning, and go round a problem so well that nobody notices."
+      tell:
+        c2-tell-form: "Give a talk that holds the listeners, also when they do not know the subject."
+      write:
+        c2-write-form: "Write texts of high quality in a style that fits, also a review or a literary text."
+      mediate:
+        c2-put-together: "Put together what several texts say, and give it again as one clear account."
+    points:
+      c2-authors: "Compare the style of the great authors."
+      c2-translate: "Translate a literary text and defend each choice."
+    topics:
+      - "free choice of each learner"
+    texts:
+      - "poetry"
+      - "novel"
+      - "speech"
+      - "translation with a comment"

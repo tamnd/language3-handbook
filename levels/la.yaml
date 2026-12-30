@@ -1,0 +1,295 @@
+# Latin, with the classical pronunciation. Reading comes first
+# How to read this file: levels/README.md. The lines are ours. They copy no list of an examination.
+target: la
+highest: c1
+levels:
+  a1:
+    size: {books: 1, units: 20, words: {use: 280, know: 450}, hours: {near: [100, 120], far: [150, 200]}}
+    beside:
+      - {name: "ALIRA (reading)", version: "table of ACTFL, read 2026-12", how: "Novice High to Intermediate Low on the scale of ACTFL, for reading."}
+      - {name: "Vestibulum (Euroclassica)", version: "read 2026-12", how: "First certificate for reading. It names no CEFR level."}
+    can:
+      listen:
+        a1-hear-slow: "Follow a slow, clear voice that speaks about you, your family and the things around you, and that makes pauses."
+        a1-hear-numbers: "Catch a number, a price, an hour or a day."
+        a1-hear-request: "Do what a short order asks: come, sit, give me the bread."
+        a1-hear-place: "Hear where a thing or a place near you is."
+      read:
+        a1-read-sign: "Read short real words on walls, stones and coins, with help."
+        a1-read-menu: "Read a short list with food and prices."
+        a1-read-message: "Read a short letter with its fixed beginning and end."
+        a1-read-story: "Read a story of 150 to 250 easy words without translating each word."
+      talk:
+        a1-greet: "Say hello and goodbye, ask how a person is, and answer."
+        a1-name: "Say your name, ask for a name, and help the other person to write it."
+        a1-person: "Ask and answer about home, family, work and age."
+        a1-order: "Order food and drink, and say how many."
+        a1-buy: "Ask for a price, understand it, and pay."
+        a1-clock: "Ask and say the time, the day and the date, and make an appointment."
+        a1-way: "Ask where a place is and how to get there, and follow a short answer."
+        a1-likes: "Say what you like and do not like, and ask the other person."
+        a1-invite: "Invite somebody, propose something, and say yes or no to it."
+        a1-favour: "Ask for a thing or for help, say thank you, and say sorry."
+        a1-repair: "Say that you do not understand, and ask for it again or more slowly."
+        a1-ill: "Say that you are ill or what hurts, and ask for help."
+      tell:
+        a1-tell-self: "Say in a few sentences who you are, where you live and what you do."
+        a1-tell-people: "Name the people in a family or in a picture, and say one thing about each."
+        a1-tell-day: "Tell what you do on a normal day."
+        a1-tell-thing: "Say what a thing is, what it is like, and what colour or size it has."
+        a1-tell-place: "Say what there is in your room, your house or your street."
+      write:
+        a1-write-message: "Write a short message: a greeting, a thank you, a time and a place."
+        a1-write-self: "Write a few simple sentences about yourself or a person that you know."
+        a1-write-wall: "Write your name, where you are from and one sentence in capital letters, as on a stone or a wall."
+    points:
+      a1-nomen-est: "Say a name: mihi nōmen est, tibi nōmen est."
+      a1-esse: "Sum, es, est, and then sumus, estis, sunt."
+      a1-gender: "Three groups of things, and -us, -a, -um with them."
+      a1-accusative: "The form for the thing that you want or have: -am, -um, -em."
+      a1-vocative: "Call a person: Fēlīx, Vēre, Albe."
+      a1-cum-sine-ex: "Cum, sine, ex with -ā, -ō, -e."
+      a1-hic: "Hic, haec, hoc, and hunc, hanc."
+      a1-meus: "Meus, tuus, and then noster, vester."
+      a1-questions: "Quis, quid, ubi, unde, quō, quot, cūr, -ne and num."
+      a1-genitive: "Whose: -ī, -ae, and -is in common words."
+      a1-numbers: "One to ten, and then to one hundred, with Roman numerals."
+      a1-plural: "More than one: -ī, -ae, -a, -ēs."
+      a1-time: "When: hōrā prīmā, and the days."
+      a1-present: "The present in all six persons, for the four groups of verbs."
+      a1-accusative-plural: "-ōs, -ās, -ēs, -a."
+      a1-place: "Where: in, sub with -ō, -ā, -e."
+      a1-motion: "Where to: ad, in, per with -m, and īre."
+      a1-imperative: "Orders to one and to many, and nōlī."
+      a1-placet: "Mihi placet, placent, and amō."
+      a1-possum: "Possum, dēbeō, volō with -re."
+      a1-dative: "Give to: mihi, tibi, eī, -ō, -ae."
+      a1-adjectives-is: "Adjectives such as brevis and celer."
+      a1-comparative: "-ior, -ius, and quam."
+      a1-imperfect: "How it was: eram, and -bam."
+      a1-perfect: "What happened: -ī, -istī, -it, in common verbs."
+      a1-join: "Et, sed, quod, sī, ubi, tum, nam, -que."
+    topics:
+      - "greetings and names"
+      - "where people come from"
+      - "food, drink and paying"
+      - "things and owners"
+      - "family"
+      - "market and numbers"
+      - "hours and days"
+      - "a normal day"
+      - "house and tavern"
+      - "the harbour, streets and ways"
+      - "invitation and dinner"
+      - "likes"
+      - "reading and writing"
+      - "people and animals: qualities, colours"
+      - "body and illness"
+      - "weather and sea"
+      - "letters and walls"
+    sound:
+      - "long and short vowels: ōs and os"
+      - "c and g always hard, v as w, ae as a glide"
+      - "double consonants"
+      - "the rule for the weight in a word"
+      - "know that other schools say it in the Italian way"
+    script:
+      - "read the long marks, and know that Romans rarely wrote them"
+      - "read capital letters without spaces, and the most common short forms"
+  a2:
+    size: {books: 1, units: 24, words: {use: 620, know: 900}, hours: {near: [200, 260], far: [350, 450]}}
+    beside:
+      - {name: "ALIRA (reading)", version: "table of ACTFL, read 2026-12", how: "Intermediate Mid on the scale of ACTFL, for reading."}
+    can:
+      listen:
+        a2-hear-topic: "Know what people near you talk about, when they speak slowly and clearly."
+        a2-hear-announcement: "Take the main point from a short message that somebody reads aloud."
+        a2-hear-way: "Follow directions with two or three steps, on foot or by bus and train."
+        a2-hear-video: "Follow the main event of a short video when the pictures help."
+      read:
+        a2-read-letter: "Read a simple letter, ancient and made easier, or written today."
+        a2-read-find: "Find names, offices and years in an inscription."
+        a2-read-rules: "Read simple rules, recipes and proverbs, with notes."
+        a2-read-story: "Read a story of about one page in simple language and say what happened."
+      talk:
+        a2-small-talk: "Keep a short friendly talk going: the weekend, the weather, the family."
+        a2-plan: "Decide with others what to do, where to go and when to meet."
+        a2-service: "Play a scene at an inn, a shop or a bath."
+        a2-shop: "Compare things in a shop, ask for another size or colour, and change something."
+        a2-opinion: "Say what you think about a simple thing, and agree or disagree in a polite way."
+        a2-feelings: "Say how you feel and why, and answer the feelings of the other person."
+        a2-problem: "Report a simple problem: something is lost, broken or late."
+        a2-experience: "Ask and answer about a trip, the last days or things that you have done."
+      tell:
+        a2-tell-past: "Tell what happened, in order."
+        a2-tell-life: "Describe your family, your home, your school or your job in linked sentences."
+        a2-tell-plan: "Tell a plan, and give a short reason."
+        a2-tell-compare: "Compare two people, places or things."
+        a2-tell-talk: "Give a very short talk that you prepared, and answer simple questions about it."
+      write:
+        a2-write-letter: "Write a simple letter or email to say thank you, to say sorry or to ask for something."
+        a2-write-past: "Write in simple linked sentences about a day, a trip or a meeting."
+        a2-write-note: "Write down a short piece of information for another person, for example from a phone call."
+        a2-write-describe: "Describe a person or a place that you know."
+    points:
+      a2-all-nouns: "All five groups of nouns, in all forms."
+      a2-pronouns: "Is, ille, iste, ipse, and quī."
+      a2-relative: "Quī, quae, quod in a sentence."
+      a2-future: "The future of all groups."
+      a2-passive: "The passive of the present, the past and the future."
+      a2-perfect-system: "All of the perfect, with the third stem, and had done."
+      a2-deponent: "Loquor, sequor and others."
+      a2-irregular: "Ferō, volō, nōlō, mālō, fīō."
+      a2-adverbs: "-ē, -iter, and their comparison."
+      a2-ablative-uses: "With what, when, how, by whom."
+      a2-reflexive: "Sē, suus and eius."
+      a2-superlative: "-issimus, -errimus, and optimus, maximus."
+      a2-numbers-more: "Large numbers, ordinals and years."
+      a2-date: "The Roman calendar: Kalends, Nones, Ides."
+      a2-infinitive-first: "First sentences with dīcit eum venīre."
+      a2-subordinate: "Cum with the indicative, dum, postquam, quamquam."
+    topics:
+      - "travel"
+      - "feasts and gods"
+      - "the baths and health"
+      - "school"
+      - "work and trades"
+      - "the army"
+      - "money"
+      - "myths"
+      - "heroes of early Rome"
+      - "houses and food"
+      - "feelings"
+      - "animals in fables"
+      - "theatre and games"
+    sound:
+      - "read a paragraph aloud with the right length and weight"
+      - "hear a hexameter for the first time"
+    script:
+      - "read inscriptions with their short forms"
+      - "write a letter in the ancient frame"
+    texts:
+      - "inscription"
+      - "fable"
+      - "easy story from Hyginus or the Vulgate"
+      - "letter"
+      - "proverb"
+  b1:
+    size: {books: 2, units: 36, words: {use: 1000, know: 1500}, hours: {near: [400, 490], far: [700, 900]}}
+    beside:
+      - {name: "ALIRA (reading)", version: "table of ACTFL, read 2026-12", how: "Intermediate High to Advanced Low on the scale of ACTFL, for reading."}
+      - {name: "Ianua (Euroclassica)", version: "read 2026-12", how: "Second certificate for reading. It names no CEFR level. The place here is our guess."}
+    can:
+      listen:
+        b1-hear-talk: "Follow a clear talk or a story in Latin about a subject that you know."
+      read:
+        b1-read-facts: "Read easy ancient prose with notes, and find what you look for."
+        b1-read-story: "Read a long easy story, and follow the people and their aims."
+      talk:
+        b1-discuss: "Talk in Latin about a text that all have read, and about daily life, with time to think."
+        b1-solve: "Ask and answer in a game or a scene with a problem."
+      tell:
+        b1-tell-story: "Tell a story, a film or an experience, and what you felt."
+        b1-tell-reasons: "Give short reasons for a view, a plan or a wish."
+        b1-tell-talk: "Give a prepared talk about something that you know, and answer questions."
+      write:
+        b1-write-text: "Write a clear linked text or a letter about something that you know."
+      mediate:
+        b1-pass-on: "Give the main points of a Latin text in your own language, and in simple Latin."
+        b1-between: "Explain a Roman custom that a reader of today does not know."
+    points:
+      b1-participles: "All participles."
+      b1-ablative-absolute: "Hōc factō."
+      b1-aci: "The accusative with the infinitive in all times."
+      b1-subjunctive-first: "The subjunctive for a wish, an aim and a result: ut, nē."
+      b1-gerund: "Gerund and gerundive."
+      b1-questions-indirect: "Questions inside a sentence."
+      b1-cum-subjunctive: "Cum with the subjunctive."
+    topics:
+      - "Caesar and his time"
+      - "myths"
+      - "daily life in letters"
+      - "the province"
+      - "early Christian texts"
+    texts:
+      - "Caesar with notes"
+      - "Nepos"
+      - "Phaedrus"
+      - "Vulgate"
+      - "letters of Pliny, made easier"
+  b2:
+    size: {books: 2, units: 36, words: {use: 1500, know: 2800}, hours: {near: [600, 650], far: [1100, 1400]}}
+    beside:
+      - {name: "ALIRA (reading)", version: "table of ACTFL, read 2026-12", how: "Advanced Mid on the scale of ACTFL, for reading."}
+    can:
+      listen:
+        b2-hear-argument: "Follow a lecture in clear Latin about a subject that you know."
+      read:
+        b2-read-prose: "Read ancient prose with a dictionary and few notes."
+        b2-read-verse: "Read verse with notes, and hear its rhythm."
+        b2-read-fast: "Read easy texts of all centuries quickly for their content."
+      talk:
+        b2-debate: "Hold a view about a text or a question, and answer the other side."
+      tell:
+        b2-tell-talk: "Give a short talk with a clear plan."
+      write:
+        b2-write-essay: "Write a text with reasons, in the style of classical prose."
+      mediate:
+        b2-sum-up: "Sum up what two authors say, and keep them apart."
+        b2-explain: "Translate a passage well, and explain the hard places."
+    points:
+      b2-indirect-speech: "Long indirect speech."
+      b2-conditions: "All conditions with sī."
+      b2-sequence: "The order of times in dependent sentences."
+      b2-metre: "Hexameter and couplet, read aloud."
+      b2-word-order: "Order for weight, and words that stand far apart."
+      b2-medieval: "What is different in Latin after antiquity."
+    topics:
+      - "politics of the republic"
+      - "love and friendship"
+      - "philosophy"
+      - "science from Pliny to Newton"
+      - "travel reports"
+    texts:
+      - "Cicero"
+      - "Ovid"
+      - "Pliny"
+      - "Seneca"
+      - "medieval and early modern prose"
+  c1:
+    size: {books: 2, units: 32, words: {use: 2000, know: 4500}, hours: {near: [800, 950], far: [1700, 2200]}}
+    beside:
+      - {name: "ALIRA (reading)", version: "table of ACTFL, read 2026-12", how: "Advanced High to Superior on the scale of ACTFL, for reading."}
+    can:
+      listen:
+        c1-hear-long: "Follow long talks and discussions in Latin."
+      read:
+        c1-read-long: "Read the great authors with little help, and see their style."
+        c1-read-special: "Read texts of law, science and the church from all centuries."
+      talk:
+        c1-argue: "Discuss a text in Latin without a long search for words."
+      tell:
+        c1-tell-complex: "Present a difficult subject in good Latin."
+      write:
+        c1-write-style: "Write prose in the style that fits the subject."
+      mediate:
+        c1-pass-long: "Translate and comment a difficult text, and defend each choice."
+    points:
+      c1-period: "Read and build a long period."
+      c1-style: "Figures of style, and the difference between authors."
+      c1-metre-more: "The metres of Horace and Catullus."
+      c1-composition: "Write good prose, and discuss a text in Latin."
+      c1-textual: "Use a text with notes on the manuscripts."
+    topics:
+      - "epic"
+      - "history"
+      - "philosophy"
+      - "law"
+      - "Latin as the language of learning"
+    texts:
+      - "Virgil"
+      - "Tacitus"
+      - "Livy"
+      - "Horace"
+      - "Augustine"
+      - "Erasmus"

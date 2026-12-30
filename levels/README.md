@@ -1,0 +1,147 @@
+# The levels
+
+Each course has one book for each level. This folder says what a level must hold, and a program checks that a book holds it.
+
+| File | What it says |
+| --- | --- |
+| `levels/<target>.yaml` | for each level of a language: the size, the things that the learner can do, the grammar points in order, the topics, the sounds, the signs, and the examinations beside it |
+| `levels/audit-a1.md` | how far the plans of the first books reach their level, and what to change |
+| `press/levels.py` | the check: `python -m press.levels [FOLDER ...]` |
+| `press/method.py` | the check of each unit against the method: `python -m press.method [FOLDER ...]` |
+
+## The names
+
+A book is in `books/<target>/<learner>/<level>/`, and its name is `<target>-from-<learner>-<level>`: the book in `books/zh/vi/a1/` is `zh-from-vi-a1`. The levels are `a1`, `a2`, `b1`, `b2`, `c1` and `c2`. A level with two books has two parts: `b1-1` and `b1-2`. The two parts together must hold the level.
+
+Sindarin has no standard, so its levels are `f1` and `f2`: our own first and second level. We do not call them A1 and A2.
+
+## The standard for each language
+
+The base for all is the [CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages) of the Council of Europe, with its Companion Volume of 2020. The CEFR says what a person can do. It gives no list of words, no grammar and no number of hours for a language. For these we look at the frames and examinations of each language.
+
+| Language | Beside the CEFR | Version that we read | What to know |
+| --- | --- | --- | --- |
+| Vietnamese | the frame of six levels for Vietnamese as a foreign language, Thông tư 17/2015/TT-BGDĐT | 2015 | Its levels (*bậc*) 1 to 6 go with A1 to C2. It has no word numbers |
+| English | A2 Key, B1 Preliminary, B2 First, C1 Advanced, C2 Proficiency (Cambridge), and IELTS | word list of A2 Key, August 2025 | IELTS says that its scores and the CEFR do not match exactly |
+| Chinese | HSK, levels 1 to 9 | syllabus of November 2025, in use from July 2026 | The syllabus names no CEFR level. The match below is an estimate of others |
+| Japanese | JLPT, and the JF Standard | report of results with CEFR levels, from December 2025 | The JLPT tests no speaking and no writing. The CEFR level in its report is for listening and reading |
+| Esperanto | examinations of UEA with the CEFR (KER in Esperanto) | page of 2025 with B1, B2, C1 and C2 | No examination for A1 and A2 |
+| Latin | ALIRA with the scale of ACTFL, and the certificates of Euroclassica (*Vestibulum* and *Ianua*) | pages read in December 2026 | They test reading. Euroclassica gives no CEFR level. We found no examination for speaking |
+| Sindarin | none | none | No standard, no examination, and nobody who grew up with it |
+
+How they lie beside each other:
+
+| CEFR | Vietnamese | English | Chinese, estimate | Japanese, by points | Esperanto | Latin, reading by ACTFL |
+| --- | --- | --- | --- | --- | --- | --- |
+| A1 | bậc 1 | no examination for adults at Cambridge | HSK 1 | N5 | none | Novice High to Intermediate Low |
+| A2 | bậc 2 | A2 Key | HSK 2 | N4, and N3 with 95 to 103 points | none | Intermediate Mid |
+| B1 | bậc 3 | B1 Preliminary | HSK 3 | N3 from 104, and N2 with 90 to 111 | KER B1 | Intermediate High to Advanced Low |
+| B2 | bậc 4 | B2 First | HSK 4 and 5 | N2 from 112, and N1 with 100 to 141 | KER B2 | Advanced Mid |
+| C1 | bậc 5 | C1 Advanced, IELTS from about 7 | HSK 6 | N1 from 142 | KER C1 | Advanced High to Superior |
+| C2 | bậc 6 | C2 Proficiency, IELTS from 8.5 | HSK 7 to 9 | none | KER C2 | Distinguished |
+
+This table helps to find a level. It does not say that a person who has read our book passes the examination. No examination body has read or approved our books. Do not write "HSK 1 book" or "passes N5" on a cover.
+
+## The highest level
+
+| Language | Highest | Why |
+| --- | --- | --- |
+| English, Chinese, Vietnamese | C2 | An official frame or an examination describes this level |
+| Japanese | C2 | The CEFR describes it. But the last level with a report is C1, so nobody can check our C2 against an examination |
+| Esperanto | C2 | UEA examines it. Texts for it are fewer than for a large language |
+| Latin | C1, and reading comes first | There is enough to read for a whole life. But nobody speaks it from birth, and we found no examination that tests speaking. "C2 in Latin" would be a claim that nobody can check |
+| Sindarin | the second level | Tolkien left about 1,400 words, and many words of daily life are not among them. More levels would teach words that we or other fans made |
+
+## The size of a level
+
+All numbers count from zero, so A2 includes A1. "Use" means words from the word lists of the units: the learner can say and write them. "Know" means these words and the words that come back with a gloss in dialogues, stories, signs and menus: the learner understands them.
+
+| Level | Books | Units | New words to use in a unit |
+| --- | --- | --- | --- |
+| A1 | 1 | 20 | 14 |
+| A2 | 1 | 24 | 14 |
+| B1 | 2 | 36 | 18 |
+| B2 | 2 | 36 | 20 |
+| C1 | 2 | 32 | 25 |
+| C2 | 1 | 12 longer workshops with real texts | no number |
+
+Vietnamese, English, Chinese, Japanese and Esperanto have this shape. Latin has it up to C1. Sindarin has two books with 20 units.
+
+| Language | Words to use, A1 / A2 / B1 / B2 / C1 | Words to know, A1 / A2 / B1 / B2 / C1 / C2 | Signs |
+| --- | --- | --- | --- |
+| Vietnamese | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,100 / 2,500 / 4,500 / 7,000 / open | the 29 letters and 5 marks of tone, in A1 |
+| English | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,500 / 4,500 / 7,000 / open | the alphabet, and for Chinese readers the hand, in A1 |
+| Chinese | 280 / 620 / 1,250 / 2,000 / 2,800 | 500 / 1,000 / 2,200 / 4,000 / 6,500 / 11,000 | to write 160 / 320 / 550 / 800 / 1,000 / 1,200, to read 300 / 500 / 1,000 / 1,900 / 2,600 / 3,100 |
+| Japanese | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,800 / 5,500 / 9,000 / open | all kana in A1; kanji to read 100 / 300 / 650 / 1,100 / 2,136 |
+| Esperanto | 280 / 620 / 1,100 / 1,600 / 2,200 | 500 / 900 / 1,800 / 3,000 / 4,500 / open | the 28 letters, in A1 |
+| Latin | 280 / 620 / 1,000 / 1,500 / 2,000 | 450 / 900 / 1,500 / 2,800 / 4,500 | the letters and the long marks, in A1 |
+| Sindarin | 270 / 510 in its two levels | 330 / 650 | the Latin letters, and 30 to 40 signs of the tengwar |
+
+For Esperanto a word that the learner can build from known parts does not count again.
+
+| From zero to the end of | A1 | A2 | B1 | B2 | C1 | C2 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Hours, a near language (Esperanto or English for a European) | 100 to 120 | 200 to 260 | 400 to 490 | 600 to 650 | 800 to 950 | 1,100 and more |
+| Hours, a far language (Chinese, Japanese or Vietnamese from English, English from Vietnamese) | 150 to 200 | 350 to 450 | 700 to 900 | 1,100 to 1,400 | 1,700 to 2,200 | 2,500 and more |
+
+**Where the numbers come from.** The hours up to B2 for a near language are near the numbers that Goethe, Alliance française and Cambridge give for people from Europe. We read them on the [CEFR page of Wikipedia](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages), not at the schools. All other hours and all words to use are our own plan. The words to know lie beside HSK (300, 500, 1,000, 2,000, 3,600, 5,400 and 11,000 words) and beside the list of A2 Key (about 1,100 entries), and for other languages they are an estimate. Hours are hours of work with the book, the sound and people together. A book alone does not fill them.
+
+**Why 14 words in a unit.** The method allows 10 to 14 new words in a unit, because each one must come back and be said from memory. Twenty units then give at most 280 words to use. This is less than the 300 words of HSK 1, and less than most A1 courses show. So an A1 book must do two more things: choose the 280 words well, and let about 16 more words in each unit be understood, in small sets and in real things, and come back in a later unit. The audit says which ones are missing.
+
+**Why B1 and up have two books.** A book of about 20 units can be carried and finished. B1 has almost two times the hours of A2.
+
+## What a level file holds
+
+```yaml
+target: zh
+highest: c2
+levels:
+  a1:
+    size: {books: 1, units: 20, words: {use: 280, know: 500}, signs: {write: 160, read: 300}, hours: {near: [100, 120], far: [150, 200]}}
+    beside: [{name: HSK 1, version: "2025-11", how: "..."}]
+    can:
+      talk:
+        a1-order: "Order food and drink, and say how many."
+    points:
+      a1-measure-words: "..."
+    topics: [...]
+    sound: [...]
+    script: [...]
+```
+
+`can` has the skills of the CEFR: `listen`, `read`, `talk` (with a person), `tell` (alone), `write` and, from B1, `mediate` (help other people to understand a text or each other). The CEFR has lines for mediation at A1 and A2 too. We begin at B1, because before it a beginner has enough to do. `points` are the grammar points in the order of teaching. A later unit can use a point again, but no unit should use a point long before its place. B1 to C2 also have `texts`: the kinds of text that the learner reads and writes.
+
+A1 and A2 are complete. B1 to C2 are a plan: the writer of such a book adds points before the first unit.
+
+The can-do lines are ours. We wrote them after we had read the CEFR, and we did not copy its lines. The CEFR and its Companion Volume, the HSK syllabus and the Cambridge lists have owners. Read them, name them, compare with them, but do not copy their lines or lists into this repository.
+
+## What a unit says
+
+The head of a unit names what the unit covers, with the short names from the level file:
+
+```yaml
+unit: 3
+covers: [a1-order, a1-buy, a1-measure-words]
+```
+
+Name a line only if the unit teaches it and lets the learner produce it. A word that stands one time in a dialogue does not cover a point. Two to five names are normal for a unit, and a review unit can name what it closes. A line can be covered in more than one unit.
+
+`python -m press.levels` looks at all books. `python -m press.levels books/vi/en/a1` looks at one. It prints what the units cover, what is missing, and the words and signs against the size. A name that is in no level file is a fault. A missing point is a fault only when the book is finished, that means when it has all units of its level. The number of words to know is a rough count: the words of the lists and all glossed words.
+
+The program counts names. It cannot see if a unit teaches a point well. A person must read the unit for that.
+
+## Sources
+
+Read in December 2026, if nothing else is written.
+
+- Council of Europe, *Common European Framework of Reference for Languages: Companion volume*, 2020, ISBN 978-92-871-8621-8. All rights reserved. We read the [copy of the Goethe-Institut](https://www.goethe.de/resources/files/pdf342/cefr-companion-volume_eng-v2.pdf), because the site of the Council did not let our program open the file.
+- 中外语言交流合作中心, the HSK syllabus of November 2025, in the [copy of the Confucius Institute of Macerata](https://confucio.unimc.it/it/certificazioni/SillaboHSK1219.pdf): words, characters and grammar of the levels 1 to 9.
+- [CEFR page of Wikipedia](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages) and [HSK page](https://en.wikipedia.org/wiki/Hanyu_Shuiping_Kaoshi): hours of the schools, and the estimate of HSK levels against the CEFR.
+- Japan Foundation, [news about the CEFR level in the JLPT report](https://www.jpf.go.jp/e/project/japanese/teach/tsushin/news/202601.html).
+- Thông tư 17/2015/TT-BGDĐT, read on two pages with laws ([luatvietnam.vn](https://luatvietnam.vn/giao-duc/thong-tu-17-2015-tt-bgddt-bo-giao-duc-va-dao-tao-97909-d1.html) and [hoatieu.vn](https://hoatieu.vn/thong-tu-17-2015-tt-bgddt-ban-hanh-khung-nang-luc-tieng-viet-dung-cho-nguoi-nuoc-ngoai-101817)), not in the state gazette.
+- UEA examinations: [edukado.net](https://edukado.net/ekzamenoj/ker/).
+- [Euroclassica](https://euroclassica.eu/eccl/), ACTFL for [ALIRA](https://www.actfl.org/assessments/k-12-assessments/alira), and the [table between the scale of ACTFL and the CEFR](https://www.actfl.org/uploads/files/general/Assigning_CEFR_Ratings_To_ACTFL_Assessments.pdf).
+- Cambridge English, [vocabulary list of A2 Key](https://www.cambridgeenglish.org/images/506886-a2-key-2020-vocabulary-list.pdf), August 2025, and the [IELTS page about the CEFR](https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr).
+- [Eldamo](https://eldamo.org) by Paul Strack: 1,396 Sindarin words, 944 names and 119 phrases in the lists of Tolkien's later years.
+
+**Not opened.** The JF Standard: its site is closed until 4 January 2027. The JLPT site is closed too, so the levels of the JLPT come from the news page above. The hours of Goethe and Cambridge on their own pages, and the pages of the FSI, did not open.
