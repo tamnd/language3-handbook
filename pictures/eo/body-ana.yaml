@@ -1,0 +1,33 @@
+id: eo/body-ana
+file: body-ana.svg
+title: 'Notionists: Ana'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 1581
+height: 1520
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ana: a woman of about 30 with large black curls and an apron.'
+  vi: 'Hình vẽ nét Ana: người phụ nữ khoảng 30 tuổi, tóc đen xoăn to, đeo tạp dề.'
+  zh: Ana（线条画）：三十岁左右的女人，黑色大卷发，围着围裙。
+people: 'no'
+language: eo
+role: body
+mood: normal
+options:
+  hair: '20'
+  body: '14'
+  nose: '02'
+  brows: '07'
+  eyes: '05'
+  lips: '14'
+  gesture: waveLongArm
+sha256: cded06d4c2104cf592a8f671d5d9c55dfa4bcbdb6ae9156216dc006b8d119850
+retrieved: '2026-12-30'

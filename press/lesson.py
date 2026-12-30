@@ -6,8 +6,8 @@ import re
 
 import yaml
 
-BLOCKS = {"first", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story",
-          "culture", "task", "can", "next", "picture", "pictures", "signs", "sources", "role", "real", "write", "puzzle", "smile"}
+BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story",
+          "culture", "task", "can", "next", "signs", "sources", "role", "real", "write", "puzzle", "smile"}
 SKILLS = ("listen", "words", "build", "speak", "read", "write")      # the steps of a unit
 QUOTES = {"en": "“”‘’", "vi": "“”‘’", "zh": "“”‘’"}
 

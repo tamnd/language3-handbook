@@ -1,0 +1,32 @@
+id: sjn/body-nora
+file: body-nora.svg
+title: 'Notionists: Nora'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1360
+height: 1427
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nora: a woman with long black hair and a scarf.'
+  vi: 'Hình vẽ nét Nora: người phụ nữ tóc đen dài, quàng khăn.'
+  zh: Nora（线条画）：黑色长发的女人，围着围巾。
+people: 'no'
+language: sjn
+role: body
+mood: normal
+options:
+  hair: '28'
+  body: '12'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '21'
+sha256: 3565af66880530dca30f4206b557460815cedb2ac60edcaaa2c286c7d3d9d8b8
+retrieved: '2026-12-30'

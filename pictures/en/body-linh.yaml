@@ -1,0 +1,33 @@
+id: en/body-linh
+file: body-linh.svg
+title: 'Notionists: Linh'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1581
+height: 1401
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Linh: a woman of about 30 with long black hair and a shirt.'
+  vi: 'Hình vẽ nét Linh: người phụ nữ khoảng 30 tuổi, tóc đen dài, mặc áo sơ mi.'
+  zh: Linh（线条画）：三十岁左右的女人，黑色长发，穿衬衫。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '23'
+  body: '14'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '03'
+  gesture: waveLongArm
+sha256: 0d5e5987d4838fed9b1a7b667d580dd8234160fe58e256c616de79d0ad167082
+retrieved: '2026-12-30'

@@ -1,0 +1,130 @@
+# Sindarin. No standard and no examination exists, so f1 and f2 are our own levels, not A1 and A2
+# How to read this file: levels/README.md. The lines are ours. They copy no list of an examination.
+target: sjn
+highest: f2
+levels:
+  f1:
+    name: "first level"
+    size: {books: 1, units: 20, words: {use: 270, know: 330}}
+    beside: []
+    can:
+      listen:
+        f1-hear-short: "Understand short known sentences when somebody reads them slowly."
+      read:
+        f1-read-card: "Read a short note, a label or a list in our letters."
+        f1-read-tengwar: "Read short known words and one-line notes in the tengwar."
+        f1-read-story: "Follow a short story with a gloss for each new word."
+        f1-read-tolkien: "Read short lines that Tolkien wrote, for example the words on the gates of Moria, and say what each word does."
+      talk:
+        f1-greet: "Greet, say goodbye, and say who you are."
+        f1-ask-name: "Ask for a name and answer."
+        f1-ask-give: "Ask for food and drink, offer it, and say thank you."
+        f1-order: "Tell a person to come in, wait, look or stop."
+        f1-refuse: "Say no, and forbid something."
+        f1-questions: "Ask what, where and why, and give a short answer."
+        f1-wish: "Say what you want and what you hope."
+      tell:
+        f1-tell-self: "Say how you are and what you do."
+        f1-tell-family: "Say who is in a family."
+        f1-tell-thing: "Say what a thing is like, whose it is and where it is."
+        f1-tell-way: "Say where you go and where you come from."
+        f1-tell-past: "Tell in a few sentences what happened."
+      write:
+        f1-write-note: "Write a short note or a wish in our letters and in the tengwar."
+        f1-write-name: "Write names in the tengwar."
+        f1-write-star: "Mark a word that Tolkien did not write in this form with a star."
+    points:
+      f1-no-is: "There is no word for is: Im Nora. Le sael."
+      f1-im-le: "Im and le for I and you."
+      f1-order-o: "Orders with -o: pedo, minno, tiro."
+      f1-no: "Baw to push away, and û for not so."
+      f1-anno: "Anno with a thing: Anno vast annin."
+      f1-i: "I for the, before one thing."
+      f1-lenition: "The first letter changes after i and for the thing that a verb acts on."
+      f1-of: "Of without a word: bâr Mair."
+      f1-plural: "More than one by a change of the vowels: mellon, mellyn."
+      f1-describe: "The describing word stands after the thing and changes its first letter: parf galen."
+      f1-verb-n-l: "The verb with -n for I and -l for you."
+      f1-place: "Mi, nu, erin with a place, and sen for this."
+      f1-na-o: "Na for to and o for from."
+      f1-question-words: "Man, mas, amman, and a question with the voice alone."
+      f1-not: "Ú- and law for not, avo for do not."
+      f1-order-thing: "An order with a thing: Togo nen!"
+      f1-my-your: "Nín, lín, dîn, vín after the thing."
+      f1-numbers: "One to ten, after the thing: mellyn canad."
+      f1-past: "The past with -nt and -nnen, and some short old forms."
+      f1-join: "A, egor, an, ach, ir, ae and i to join."
+    topics:
+      - "greeting at a door"
+      - "names and people"
+      - "tea, bread and song"
+      - "things in a room"
+      - "family and photos"
+      - "weather and walks"
+      - "colours and qualities"
+      - "daily work"
+      - "roads, rivers and the sea"
+      - "clothes and jewels"
+      - "days and numbers"
+      - "a winter that is over"
+      - "letters and farewell"
+    sound:
+      - "ch as in Bach, dh and th"
+      - "long and circumflex vowels"
+      - "the last f as v"
+      - "y as in French u"
+      - "the rolled r"
+      - "weight on the right syllable"
+    script:
+      - "three to five signs of the tengwar in a unit, 30 to 40 in all, in the General Use"
+      - "write one line from memory"
+  f2:
+    name: "second level"
+    size: {books: 1, units: 20, words: {use: 510, know: 650}}
+    beside: []
+    can:
+      listen:
+        f2-hear-verse: "Follow a poem or a story that you have read before."
+      read:
+        f2-read-tolkien: "Read all longer Sindarin texts of Tolkien, as A Elbereth Gilthoniel, Lúthien's song and the King's Letter, with notes."
+        f2-read-letter: "Read a letter of one page by a learner of today, and see what is sure and what is made."
+        f2-read-tengwar: "Read a page in the tengwar, also in the mode of Beleriand."
+      talk:
+        f2-talk-plan: "Make a plan with others."
+        f2-talk-free: "Keep a short talk going with words that you know, and go round the ones that are missing."
+      tell:
+        f2-tell-story: "Tell a short story in the past."
+        f2-tell-future: "Say what will be, and what you wish."
+      write:
+        f2-write-letter: "Write a letter or a short poem, and give the source of each form."
+        f2-write-name: "Build a name and explain it."
+    points:
+      f2-future: "The future with -tha."
+      f2-past-more: "The other ways to build the past."
+      f2-plural-i: "I before more than one, and its changes of the first letter."
+      f2-mutation-more: "The changes after a, o, na, an, ed and other small words."
+      f2-relative: "I for who and which."
+      f2-verb-persons: "We, you and they at the verb."
+      f2-gerund: "The verb as a thing with -d and -ed."
+      f2-participles: "-ol, -el, -nen."
+      f2-class-plural: "-ath, -rim, -hoth for a whole people or kind."
+      f2-compounds: "Join words, and see how the first letter changes inside."
+      f2-numbers-twelve: "Larger numbers, and counting by twelve."
+      f2-evidence: "Tell older and later forms of Tolkien apart, and use Eldamo."
+    topics:
+      - "feasts and the calendar"
+      - "journeys and maps"
+      - "stars and seasons"
+      - "history and songs"
+      - "names of people and places"
+      - "friendship and loss"
+    sound:
+      - "read verse aloud with its rhythm"
+    script:
+      - "the modes of the tengwar, and a first look at the cirth"
+    texts:
+      - "poem"
+      - "letter"
+      - "inscription"
+      - "list of names"
+      - "short story by learners"

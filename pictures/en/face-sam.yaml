@@ -1,0 +1,32 @@
+id: en/face-sam
+file: face-sam.svg
+title: 'Notionists: Sam'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Sam: a young man with black hair, a cook''s hat of paper and an apron.'
+  vi: 'Hình vẽ nét Sam: chàng trai tóc đen, đội mũ giấy của đầu bếp, đeo tạp dề.'
+  zh: Sam（线条画）：黑头发的年轻男人，戴厨师纸帽，围着围裙。
+people: 'no'
+language: en
+role: face
+mood: normal
+options:
+  hair: '14'
+  body: '14'
+  nose: 08
+  brows: '13'
+  eyes: '05'
+  lips: '14'
+sha256: 8c598d889a4a5dfc553b91a1f8d5382269f19716740a3c9a74bda2f64088d103
+retrieved: '2026-12-30'

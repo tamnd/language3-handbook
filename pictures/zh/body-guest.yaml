@@ -1,0 +1,33 @@
+id: zh/body-guest
+file: body-guest.svg
+title: 'Notionists: a guest'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1340
+height: 1424
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a guest: a man with a cap, a moustache and an open jacket.'
+  vi: 'Hình vẽ nét một người khách: người đàn ông đội mũ lưỡi trai, có ria mép, mặc áo khoác mở.'
+  zh: 客人（线条画）：戴帽子的男人，留着小胡子，外套敞开。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: hat
+  body: '10'
+  nose: '11'
+  brows: '07'
+  eyes: '05'
+  lips: '23'
+  beard: '06'
+sha256: fb9a6659186113d8400dc0ead0013518692dd8a6bf37f57c7c60a51004adf387
+retrieved: '2026-12-30'

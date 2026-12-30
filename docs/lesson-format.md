@@ -1,16 +1,16 @@
 # How to write a lesson
 
-A lesson is one Markdown file. The program in `press/` makes the PDF, the EPUB and the list of the sound tracks from it. The model for all lessons is [books/vi/en/01.md](../books/vi/en/01.md). Read it before you write.
+A lesson is one Markdown file. The program in `press/` makes the PDF, the EPUB and the list of the sound tracks from it. The model for all lessons is [books/vi/en/a1/01.md](../books/vi/en/a1/01.md). Read it before you write.
 
 ## The files
 
-- `books/<target>/<learner>/book.yaml`: the title, the people and the voices of the book.
-- `books/<target>/<learner>/NN.md`: unit NN.
-- `pictures/<target>/<name>.yaml` or `pictures/all/<name>.yaml`: the record of a picture, with the person who made it, the licence and the source.
-- `pictures/<target>/wanted.yaml`: the pictures that the lessons ask for. For each name one line about what the picture shows, and words to search with. The picture must be of the right country.
-- `audio/<target>/NN-NN.m4a`: the sound of a track. A program makes it. It is not in git.
+- `books/<target>/<learner>/<level>/book.yaml`: the title, the level, the people and the voices of the book.
+- `books/<target>/<learner>/<level>/NN.md`: unit NN.
+- `pictures/<target>/<name>.yaml` or `pictures/all/<name>.yaml`: the record of a drawing, with the person who made it, the licence and the source.
+- `pictures/<target>/wanted.yaml`: the people of the book, and the icons for things that one can see. The books have no photos.
+- `audio/<name of the book>/NN-NN.m4a`: the sound of a track. A program makes it. It is not in git.
 
-The versions of a unit for different learners have the same lines in the target language, the same blocks and the same order. Then they share one sound. Only the explanation, the notes and the translation change, and the explanation is for the learner of that version: a speaker of Vietnamese has other problems with English than a speaker of Chinese.
+The versions of a unit for different learners have the same dialogues and the same story, and a check compares them. The new words are the same too. The exercises, the pairs of sounds and the explanation are for the learner of that version: a speaker of Vietnamese has other problems with English than a speaker of Chinese.
 
 ## The head
 
@@ -19,17 +19,19 @@ The versions of a unit for different learners have the same lines in the target 
 unit: 1
 title: Chào em!
 subtitle: Say hello and say your name
-picture: opener-1
 goals:
   - greet a person who is older or younger than you
+covers: [a1-greet, a1-name]
 ---
 ```
+
+`covers` names what the unit teaches, with the short names from [levels/](../levels/README.md). `python -m press.levels` looks at it.
 
 `title` is in the target language. `subtitle` and `goals` are in the language of the learner. A goal is a thing that the learner can do.
 
 ## The text
 
-One paragraph is one line. `## skill: Title` starts a step of the unit, for example `## listen: Anna finds the coffee cart`. The skills are `listen`, `words`, `build`, `speak`, `read` and `write`. A step can have a photo in its head: `## listen: Title | name-of-picture`. `### Title` starts a small part.
+One paragraph is one line. `## skill: Title` starts a step of the unit, for example `## listen: Anna finds the coffee cart`. The skills are `listen`, `words`, `build`, `speak`, `read` and `write`. `### Title` starts a small part.
 
 | You write | You get |
 | --- | --- |
@@ -48,7 +50,8 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 
 | Block | One line in it | Use |
 | --- | --- | --- |
-| `first` | normal text | the look at the picture before the lesson |
+| `first` | normal text | one guess before unit 1 starts |
+| `recall` | `situation \| answer` | the start of each unit from unit 2: four questions about older units. The answers go into the key |
 | `talk Title` | `person: line \| meaning \| word = gloss; word = gloss` | a dialogue. The person is a key of `people` in `book.yaml`. Gloss each word that is new |
 | `words Title` | `word (reading) \| meaning \| example \| picture` | new words. The example has the target language between stars. The picture is the name of a record |
 | `big` | normal text | one idea in very large letters. The last line is small |
@@ -63,17 +66,16 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `say` | `word \| word` | pairs to say. A line without ` \| ` is the instruction |
 | `try` | an exercise | one to four questions at once after new things |
 | `exercise Title` | an exercise | the practice part |
-| `story Title \| meaning \| picture` | `sentence \| word = gloss; word = gloss` | the story of the unit |
-| `culture Title \| picture` | normal text | the page about life |
+| `story Title \| meaning` | `sentence \| word = gloss; word = gloss` | the story of the unit |
+| `culture Title` | normal text | the page about life |
 | `role` | the name of a card, then lines `- ` | two cards for two people who play the scene |
 | `real kind \| title` | `text \| second part` | a thing from life. The kind is `sign`, `menu`, `chat`, `ticket` or `note`. In a menu the second part is the price. In a chat a line with ` \| me` is from the reader |
 | `write Title` | normal text, `start: ...`, `lines: 4`, `= an example` | a text to write by hand. The example goes into the key |
 | `puzzle Title` | `word \| meaning` | a square of letters with 5 to 8 hidden words. The program makes the square. For Chinese and Japanese the words have two or more signs, or use kana |
 | `smile Title` | normal text | one funny true thing. At most one in a unit |
 | `task Title` | normal text | a thing to do with real people |
-| `can` | `I can ... \| example` | the check at the end |
+| `can` | `I can ... \| example` | the check at the end. The learner tries each line today, in 2 days and in 4 weeks. The examples go into the key |
 | `next` | normal text | one or two sentences about the next unit |
-| `picture name \| caption`, `pictures` | `name \| caption` in each line | pictures in the text |
 | `sources` | normal text | the sources of facts and forms |
 
 An exercise has an instruction, items `1. ...`, and answers `= 1. ...`. The program puts the answers in the key at the end of the book. `bank: a / b / c` gives words to choose from. `listen: a / b / c` gives the text that the voice says, one for each item. Each item has one answer that is right, or the key says that others are right too. Say why, if the reason is not clear.
@@ -82,33 +84,56 @@ An exercise has an instruction, items `1. ...`, and answers `= 1. ...`. The prog
 
 A unit has six steps, always in this order. Each step trains one skill, takes 10 to 20 minutes and is one or two pages. The learner can stop after each step. The map at the start of the unit shows the six titles, so a title says what happens and not what the grammar is.
 
-1. The head and `first`: what you learn to do, and one small thing to do with the photo.
-2. `## listen`: two sentences of story, the first `talk` with 5 to 8 lines, one `big` idea, and one exercise for the ear.
-3. `## words`: 12 to 16 new words in two or three groups, one `note` with a help that nobody tells you, one exercise, and a `puzzle` in each second unit.
-4. `## build`: at most two rules. Each one has a `pattern` (or `ladder`, `examples`, a table) and a few lines of explanation. One `mistake` that this learner makes. One exercise.
+1. The head, and `first` in unit 1 or `recall` from unit 2.
+2. `## listen`: one or two sentences of story, the first `talk` with 5 to 8 lines, and one exercise for the ear that asks what happens.
+3. `## words`: 10 to 14 new words in two or three groups, one exercise that asks for the words from the head, and a `puzzle` in each second unit.
+4. `## build`: one rule, and at most one small second rule. The examples come first (`pattern`, `ladder`, `examples`), then the rule in one line. One `mistake` that this learner makes. One exercise.
 5. `## speak`: the second scene, with something new that goes a little further. Then one or two sounds with `tones`, `pitch` or `say`, and `role` cards to play.
-6. `## read`: one `real` thing from life with two or three questions, and the `story` of 50 to 120 words with a small surprise at the end, and a `try`.
+6. `## read`: one `real` thing from life with two or three questions, and the `story` of 50 to 120 words with a small surprise at the end, and a `try`. One line asks the learner to read or say a known text again, faster.
 7. `## write`: write what you hear, a `real chat` or note as a model, and `write` for a short own text. In Chinese and Japanese also the `signs` of the unit.
 8. `culture`: one page about life, with facts that are true, and `sources` after it if the facts need them.
 9. `task`, `can` and `next`. The last line of `next` makes the reader want to know what happens.
 
 Not each unit has to look the same. Change the kind of exercise, the kind of `real` thing and the place of `smile`. One time in three units, one step has a surprise: a letter, a map, a recipe, a song that is free, a riddle.
 
-## Not too much
+## How people learn
 
-- 12 to 16 new words, at most two rules, one or two exercises in a step, five to seven exercises in a unit.
-- No paragraph has more than 60 words. No step has more than four paragraphs of explanation.
+The shape above follows what research says about learning. The numbers are our choice, and we test them with learners.
+
+- **Recall first.** The learner answers from memory before the page shows something. A unit starts with four questions about older units.
+- **Meaning before form.** The learner understands the scene first. Then come two or three examples, and after them the rule in one line.
+- **Little at a time.** One main pattern in a unit. A group of new words has at most seven words. Two new words that look or sound alike do not come in one unit, and a full set such as all colours does not come at one time.
+- **Meet it again.** Each new word comes at least three more times in its unit, in two or more kinds of block, and one time the learner must produce it. It comes again in the next unit and near the third unit after.
+- **Produce.** At least half of the exercises ask the learner to say or write something. Exercises with a choice come before them.
+- **Mix.** The first exercise after a new thing has only this thing. The last exercise of the unit mixes it with words and patterns of older units.
+- **Answer at once.** Each item has its answer in the key, with a short reason where a person asks why.
+- **Four parts.** A unit has understanding, producing, study of the language, and getting faster with known things, in about equal parts.
+- **Only pictures with a meaning.** A face shows who speaks. An icon shows a thing. Nothing is there only to decorate.
+
+## The budget of words
+
+The learner meets the language, does something with it, and gets one short tip. The numbers are words in the language of the learner. For Vietnamese they are 1.3 times larger. For Chinese a word counts as 1.5 signs.
+
+| Part | Most words |
+| --- | --- |
+| the unit without `sources` | 1,100 |
+| all text outside blocks | 150 |
+| one paragraph | 25 |
+| `first`, text before a `talk` | 25 and 20 |
+| `culture` | 60 |
+| `task` | 35 |
+| `next` | 15 |
+| `why` of a mistake, instruction of an exercise | 10 |
+
 - At least 95 of 100 words in a `talk` or a `story` are known or have a gloss.
-- An exercise has 3 to 6 items. The first one is so easy that nobody fails.
-- A unit is 14 to 18 pages with much white space.
+- An exercise has 3 to 6 items, and a unit has five to seven exercises. The first item is so easy that nobody fails.
 
 ## The quality
 
-- The learner has no teacher. If a person can ask "why?", the page answers it.
+- The learner has no teacher. If many people ask "why?", the page answers it in one line.
 - Give the scene first and the rule after it.
 - The people are the same in all units, and their story goes on. Something happens in each scene. No line is there only to show grammar.
 - A person who grew up with the language could say each line in this place, at this age and to this person.
-- Use a new word again in the unit, in the next unit and three units later.
 - Explain with the words of daily life. Name a grammar term once, and only if it helps to look something up.
 - Do not write that something is easy, simple or fun.
 - Do not promise a level of an examination.

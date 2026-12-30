@@ -1,0 +1,32 @@
+id: eo/face-ana-surprised
+file: face-ana-surprised.svg
+title: 'Notionists: Ana'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ana: a woman of about 30 with large black curls and an apron. The face is surprised.'
+  vi: 'Hình vẽ nét Ana: người phụ nữ khoảng 30 tuổi, tóc đen xoăn to, đeo tạp dề. Vẻ mặt ngạc nhiên.'
+  zh: Ana（线条画）：三十岁左右的女人，黑色大卷发，围着围裙。表情惊讶。
+people: 'no'
+language: eo
+role: face
+mood: surprised
+options:
+  hair: '20'
+  body: '14'
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: dfb9cb990ae9f79883ffdcc329b85b31ab921ef27e6aa3982fd73e3b7ce0e4e0
+retrieved: '2026-12-30'

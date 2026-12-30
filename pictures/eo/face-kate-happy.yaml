@@ -1,0 +1,32 @@
+id: eo/face-kate-happy
+file: face-kate-happy.svg
+title: 'Notionists: Kate'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Kate: a woman of about 30 with short light hair, a black jumper and an open jacket. The face is happy.'
+  vi: 'Hình vẽ nét Kate: người phụ nữ khoảng 30 tuổi, tóc ngắn sáng màu, áo len đen, áo khoác mở. Vẻ mặt vui.'
+  zh: Kate（线条画）：三十岁左右的女人，浅色短发，黑毛衣，外套敞开。表情高兴。
+people: 'no'
+language: eo
+role: face
+mood: happy
+options:
+  hair: '43'
+  body: 09
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 2e03390cc59716a4671f0c4275cf1b78e50b7d57d554cd4ef5efb20cd4e5e5f0
+retrieved: '2026-12-30'

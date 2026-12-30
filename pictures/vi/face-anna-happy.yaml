@@ -1,0 +1,32 @@
+id: vi/face-anna-happy
+file: face-anna-happy.svg
+title: 'Notionists: Anna'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Anna: a woman of about 30 with light hair to the shoulders and a jacket. The face is happy.'
+  vi: 'Hình vẽ nét Anna: người phụ nữ khoảng 30 tuổi, tóc sáng màu dài đến vai, mặc áo khoác. Vẻ mặt vui.'
+  zh: Anna（线条画）：三十岁左右的女人，浅色头发到肩膀，穿外套。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '58'
+  body: '16'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: d8ba06e21894371daa946668cd01af9a509ff85e558690a623dfe547434ddc07
+retrieved: '2026-12-30'

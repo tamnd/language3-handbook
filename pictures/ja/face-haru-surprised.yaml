@@ -1,0 +1,32 @@
+id: ja/face-haru-surprised
+file: face-haru-surprised.svg
+title: 'Notionists: Haru'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Haru: a young man with short black hair and a jacket with short sleeves. The face is surprised.'
+  vi: 'Hình vẽ nét Haru: chàng trai tóc đen ngắn, mặc áo khoác ngắn tay. Vẻ mặt ngạc nhiên.'
+  zh: Haru（线条画）：黑色短发的年轻男人，穿短袖外套。表情惊讶。
+people: 'no'
+language: ja
+role: face
+mood: surprised
+options:
+  hair: '56'
+  body: '13'
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 953030dbfd1e7c7a56b4d90e9908a2164f69e1e0308da4f2c2947243baaae67d
+retrieved: '2026-12-30'

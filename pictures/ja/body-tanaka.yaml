@@ -1,0 +1,32 @@
+id: ja/body-tanaka
+file: body-tanaka.svg
+title: 'Notionists: Mrs Tanaka'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 1334
+height: 1474
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mrs Tanaka: a woman of about 70 with white hair in a bun and a blouse.'
+  vi: 'Hình vẽ nét bà Tanaka: người phụ nữ khoảng 70 tuổi, tóc bạc búi sau đầu, mặc áo có cổ tròn.'
+  zh: 田中（线条画）：七十岁左右的女人，白发盘在脑后，穿圆领衬衫。
+people: 'no'
+language: ja
+role: body
+mood: normal
+options:
+  hair: '30'
+  body: '21'
+  nose: '07'
+  brows: '12'
+  eyes: '04'
+  lips: '03'
+sha256: cb6b0334bafe1ed28ad5bbc1deaea15ae25d194a82e1ab4015a211401fdda77d
+retrieved: '2026-12-30'

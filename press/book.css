@@ -1,98 +1,99 @@
-/* The same design as the PDF, for a page of any width. The reader keeps the control of the text size and of the dark theme, so no text colour and no page colour is set for normal text. */
+/* The same design as the PDF, for a page of any width: a white page, and colour only in icons, titles and lines. The reader keeps the control of the text size and of the dark theme, so normal text and the page have no colour here. */
 @font-face { font-family: "Sans3"; src: url(fonts/sans-400.ttf); font-weight: 400; }
 @font-face { font-family: "Sans3"; src: url(fonts/sans-700.ttf); font-weight: 700; }
 @font-face { font-family: "Title3"; src: url(fonts/title.ttf); font-weight: 700; }
 html { -epub-hyphens: none; hyphens: none; }
-body { font-family: Literata, Georgia, serif; line-height: 1.5; margin: 0 4%; }
-h1, h2 { font-family: Title3, Sans3, sans-serif; font-weight: 700; color: ACCENT; line-height: 1.12; text-align: left; }
-h1 { font-size: 2.3em; margin: .3em 0 .2em; }
-h2 { font-size: 1.55em; margin: 1.7em 0 .5em; page-break-after: avoid; break-after: avoid; }
-h3, h4 { font-family: Sans3, sans-serif; font-weight: 700; font-size: 1.08em; line-height: 1.3; margin: 1.5em 0 .5em; page-break-after: avoid; break-after: avoid; }
+body { font-family: Sans3, sans-serif; line-height: 1.5; margin: 0 4%; }
+h1, h2, h3, h4 { font-family: Title3, Sans3, sans-serif; font-weight: 700; color: ACCENT; line-height: 1.15; text-align: left; page-break-after: avoid; break-after: avoid; }
+h1 { font-size: 2.4em; margin: .2em 0 .2em; }
+h2 { font-size: 1.6em; margin: 1.6em 0 .5em; }
+h3 { font-size: 1.2em; margin: 1.6em 0 .5em; }
+h4 { font-size: 1.08em; margin: 0 0 .4em; }
 p { margin: 0 0 .8em; }
 ul, ol { margin: 0 0 1em; padding-left: 1.5em; }
 li { margin-bottom: .3em; }
 img { max-width: 100%; height: auto; display: block; }
 a { color: ACCENT; }
-.t { font-family: Sans3, sans-serif; font-weight: 700; }
+.t { font-weight: 700; }
 .line .t, .story .t { font-weight: 400; }
 .cover { margin: 0; padding: 0; text-align: center; }
 .cover img { height: 100%; margin: 0 auto; }
-.full { margin: 0 0 1em; }
-.unit, .lab, .who { font-family: Sans3, sans-serif; font-weight: 700; color: ACCENT; font-size: .78em; margin: 0; }
-.sub { font-family: Sans3, sans-serif; font-size: 1.1em; margin: 0 0 1.5em; }
-.goals { list-style: none; padding: 0; font-family: Sans3, sans-serif; font-size: 1.05em; }
-.lab { margin: 1.4em 0 .3em; }
+.m, .gloss, dd .x, .r { opacity: .72; }
+.unit, .lab, .who { font-weight: 700; color: ACCENT; font-size: .8em; margin: 0; }
+.sub { font-size: 1.1em; margin: 0 0 1.6em; }
+.lab { margin: 1.8em 0 .3em; font-size: 1em; }
+.goals { list-style: none; padding: 0; }
+.goals li { padding-left: 1.5em; text-indent: -1.5em; }
+.goals li::before { content: "\2713"; display: inline-block; width: 1.5em; text-indent: 0; font-weight: 700; color: ACCENT; }
+
+/* The six steps. A line with STRONG, INK, PALE or ON is written once for each skill. */
+.map { margin: 1.6em 0; }
+.map p { margin: 0; padding: .5em 0 .5em .8em; border-bottom: 1px solid rgba(128, 128, 128, .3); }
+.map a { text-decoration: none; color: inherit; }
+.map .SKILL { border-left: .5em solid STRONG; }
+.step { margin: 2.4em 0 1.4em; page-break-before: always; break-before: page; overflow: hidden; }
+.step .tile { float: left; width: 2.9em; height: 2.9em; margin: 0 .9em 0 0; }
+.step .icon { width: 2.1em; height: 2.1em; margin: .4em; }
+.step p { font-weight: 700; font-size: .85em; margin: 0; opacity: .72; }
+.step h2 { margin: .1em 0 0; font-size: 1.55em; }
+.SKILL .tile { background: STRONG; color: ON; }
+.SKILL h2, .SKILL h3, .SKILL h4, .SKILL dt, .SKILL .big, .SKILL .who, .SKILL .lab, .SKILL .sign, .SKILL .pattern .change { color: INK; }
+.SKILL .n { background: INK; color: #fff; }
+.SKILL .says, .SKILL .chat .mine > span { background: PALE; }
+.n { background: ACCENT; color: #fff; padding: .05em .45em; margin-right: .2em; }
+
+.recall { border-top: 1px solid rgba(128, 128, 128, .4); padding-top: 1em; margin: 1.8em 0; }
+.recall h4, .note h4, .smile h4, .panel h4 { color: #d14a00; }
 .line { margin: 0 0 .9em; page-break-inside: avoid; break-inside: avoid; }
 .line p, .story p { margin: 0; }
-.say3 { font-size: 1.2em; line-height: 1.4; }
-.gloss { font-family: Sans3, sans-serif; font-size: .78em; opacity: .72; line-height: 1.4; }
-.panel { background: TINT; padding: 1em 1.1em .5em; margin: 1.3em 0; }
-.panel > :first-child { margin-top: 0; }
-.panel h4 { margin: 0 0 .5em; }
-.turn { margin: 2.4em 0 1.6em; page-break-before: always; break-before: page; }
-.turn h2, .turn .lab { color: #12805c; margin-top: 0; }
-.big { font-family: Title3, Sans3, sans-serif; font-size: 1.8em; font-weight: 700; color: ACCENT; line-height: 1.25; margin: .8em 0 .2em; }
-.after { font-family: Sans3, sans-serif; }
+.line.other { margin-left: 14%; } .line:not(.other) { margin-right: 10%; }
+.story .line { margin-right: 0; }
+.face { float: left; width: 2.9em; height: 2.9em; background: #fff; border: 1px solid #161616; border-radius: 50%; margin: 0 .7em 0 0; }
+.big2 { width: 5em; height: 5em; margin-right: 1em; }
+.who2 { overflow: hidden; margin: 0 0 1.6em; page-break-inside: avoid; break-inside: avoid; } .who2 h3 { margin: .3em 0 .2em; }
+.says { padding: .5em .9em; overflow: hidden; }
+.line.p0 .says { background: rgba(128, 128, 128, .13); }
+.line.p0 .who { color: inherit; opacity: .72; }
+.say3 { font-size: 1.15em; line-height: 1.4; }
+.gloss { font-size: .8em; line-height: 1.4; } .line .face ~ .gloss { margin: .3em .9em 0 5em; }
+.meaning { margin: 1.3em 0; padding-left: 1em; border-left: 3px solid #ffd02e; } .meaning .lab { margin-top: 0; } .meaning p { margin: 0 0 .25em; font-size: .9em; }
+
 dl { margin: 0 0 1.2em; }
-dt { font-family: Sans3, sans-serif; font-weight: 700; font-size: 1.12em; margin-top: .8em; }
-dt .r, .r { font-weight: 400; font-size: .76em; opacity: .72; }
-dd { margin: 0; line-height: 1.35; }
-dd .x, .m { opacity: .76; font-size: .92em; }
-.sign { font-family: Sans3, sans-serif; font-size: 2.6em; font-weight: 400; color: ACCENT; line-height: 1.2; }
-table { border-collapse: separate; border-spacing: 2px; margin: 1em 0 1.3em; }
-td, th { padding: .3em .7em .3em 0; text-align: left; vertical-align: top; font-size: .95em; }
-th { font-family: Sans3, sans-serif; color: ACCENT; font-size: .85em; }
-.pattern td { padding: .25em .7em; font-family: Sans3, sans-serif; }
-
-.pattern .head td { font-weight: 700; font-size: 1.1em; padding: .5em .7em; }
-.pattern .g td { font-size: .72em; opacity: .75; }
-.ladder .rung { font-family: Sans3, sans-serif; font-weight: 700; background: ACCENT; color: #fff; padding: .5em .8em; }
-.no { text-decoration: line-through; opacity: .7; }
-.no::before { content: "\00D7\00A0\00A0"; color: #b3261e; }
-.yes::before { content: "\2713\00A0\00A0"; color: #08703a; }
-.no, .yes, .why { margin: 0 0 .2em; font-size: 1.05em; }
-.why { font-size: .92em; margin-bottom: 1.2em; }
-.tone { display: inline-block; width: 46%; margin: 0 3% 1.2em 0; vertical-align: top; }
-.tone svg { width: 100%; }
-.pairs { font-size: 1.15em; }
-.pairs li { margin-bottom: .4em; }
-.bank span { background: TINT; padding: .3em .6em; margin: 0 .3em .5em 0; display: inline-block; font-family: Sans3, sans-serif; font-weight: 700; }
-.pics div { display: inline-block; width: 46%; margin: 0 3% 1em 0; vertical-align: top; }
-.can { list-style: none; padding: 0; }
-.can li::before { content: "\2610\00A0\00A0"; }
-.hi { border-top: 2px solid ACCENT; } .fall { border-right: 2px solid ACCENT; } .mora { font-size: 1.2em; padding: 0 .1em; font-family: Sans3, sans-serif; }
-.credits { font-size: .82em; }
-audio { width: 100%; margin: .2em 0 1em; }
-figure { margin: 1.4em 0; } figcaption { font-size: .85em; opacity: .75; }
-
-/* The design stays quiet: grey fields, and one colour in each step. A line with STRONG, INK or PALE is written once for each skill. A field that sets its colour sets its text colour too, so it is good on a dark page. */
-.step { padding: .9em 1.1em .8em; margin: 2.4em 0 1.2em; page-break-before: always; break-before: page; }
-.step .icon { width: 2.6em; height: 2.6em; float: right; }
-.step p { font-family: Sans3, sans-serif; font-weight: 700; font-size: .85em; margin: 0; }
-.step h2 { color: inherit; margin: .2em 0 0; font-size: 1.6em; }
-.SKILL .step, .map .SKILL { background: STRONG; color: ON; }
-.map .SKILL a { color: ON; }
-.SKILL h3, .SKILL h4 { color: inherit; }
-.SKILL dt, .SKILL .big, .SKILL .who, .SKILL .lab, .SKILL .sign, .SKILL .pattern .change { color: INK; }
-.SKILL .n { background: INK; color: #fff; }
-.SKILL .pattern .head .change { background: INK; color: #fff; }
-.SKILL .says, .SKILL .card.p1, .SKILL .chat .mine > span, .SKILL .panel, .SKILL .bank span { background: PALE; }
-.map p { padding: .6em .9em; margin: 0 0 3px; font-family: Sans3, sans-serif; } .map a { text-decoration: none; }
-.n { background: ACCENT; color: #fff; padding: .05em .45em; }
-.line.other { margin-left: 18%; } .line:not(.other) { margin-right: 12%; }
-.says { padding: .6em .9em; }
-.line.p0 .says, .card { background: rgba(128, 128, 128, .13); }
-.line.p0 .who { color: inherit; opacity: .7; }
-.line .gloss { margin: .3em .9em 0; }
-.meaning { margin: 1.3em 0; } .meaning p { margin: 0 0 .25em; font-size: .92em; }
-.pattern .head td { background: rgba(128, 128, 128, .13); color: inherit; }
+dt { font-weight: 700; font-size: 1.12em; margin-top: 0; padding-top: .6em; border-top: 1px solid rgba(128, 128, 128, .3); }
+dt .r, h3 .r { font-weight: 400; font-size: .76em; font-family: Sans3, sans-serif; }
+dd { margin: 0 0 .6em; line-height: 1.35; }
+.pic { float: right; width: 2em; height: 2em; background: #fff; margin: 0 0 0 .8em; }
+.sign { font-size: 2.6em; line-height: 1.2; }
+table { border-collapse: collapse; margin: 1em 0 1.3em; }
+td, th { padding: .4em .9em .4em 0; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(128, 128, 128, .3); }
+th { font-size: .85em; opacity: .72; }
+.pattern td { border: 0; padding: .2em .9em .2em 0; }
+.pattern .head td { font-weight: 700; font-size: 1.15em; border-bottom: 2px solid currentColor; }
+.pattern .g td { font-size: .8em; opacity: .72; }
 .pattern .change { font-weight: 700; }
-.splash { margin: 1.6em 0; } .splash .big { margin: 0; font-size: 1.9em; } .splash .after { margin: .5em 0 0; }
-.note, .card { padding: 1em 1.1em .4em; margin: 1.3em 0; } .note { background: rgba(128, 128, 128, .13); } .smile { margin: 1.6em 0; } .note h4, .smile h4, .card h4 { margin: 0 0 .5em; }
-.real { padding: 1.1em 1.3em .7em; margin: 1.4em 0; font-family: Sans3, sans-serif; } .real h4 { margin: 0 0 .7em; } .real p { margin: 0 0 .5em; }
-.real.sign { background: #0b5cad; color: #fff; font-size: 1.3em; } .real.menu { background: #23201c; color: #fff6e3; } .real.menu h4 { color: #ffc21a; font-size: 1.4em; } .price { color: #ffc21a; } .real.note, .real.ticket { background: #fff0a8; color: #161616; } .real.note .price, .real.ticket .price { color: #161616; }
-.real.chat { background: rgba(128, 128, 128, .13); } .chat .mine { text-align: right; } .chat span span { font-weight: 400; } .chat .mine > span, .chat .yours > span { padding: .4em .7em; display: inline-block; } .chat .yours > span { background: rgba(255, 255, 255, .7); color: #161616; }
+.ladder .rung { font-weight: 700; color: ACCENT; }
+.can td, .can th { vertical-align: middle; } .can td + td, .can th + th { text-align: center; } .can td + td { font-size: 1.3em; line-height: 1; }
+.no, .yes, .why { margin: 0 0 .2em; }
+.no { text-decoration: line-through; opacity: .72; }
+.no::before { content: "\00D7\00A0\00A0"; color: #b3261e; } .yes::before { content: "\2713\00A0\00A0"; color: #08703a; }
+.why { font-size: .92em; margin-bottom: 1.2em; }
+.big { font-family: Title3, Sans3, sans-serif; font-size: 1.8em; font-weight: 700; color: ACCENT; line-height: 1.25; margin: 0; }
+.splash { margin: 1.6em 0; } .splash .after { margin: .5em 0 0; }
+.note { border-left: 3px solid #e8590c; padding-left: 1em; margin: 1.6em 0; } .smile, .panel { margin: 1.6em 0; }
+.card { border-top: 2px solid ACCENT; padding-top: .7em; margin: 1.3em 0; }
+.tone { display: inline-block; width: 46%; margin: 0 3% 1.2em 0; vertical-align: top; } .tone svg { width: 100%; }
+.pairs { list-style: none; padding: 0; font-size: 1.15em; }
+.bank span { border: 1px solid rgba(128, 128, 128, .6); padding: .2em .6em; margin: 0 .3em .5em 0; display: inline-block; font-weight: 700; }
+.hi { border-top: 2px solid ACCENT; } .fall { border-right: 2px solid ACCENT; } .mora { font-size: 1.2em; padding: 0 .1em; }
+.square td { width: 1.7em; padding: .25em 0; text-align: center; font-weight: 700; border: 1px solid rgba(128, 128, 128, .4); }
 .start { border-bottom: 1px solid #888; padding-bottom: 5em; }
-.square { border-spacing: 2px; } .square td { width: 1.7em; padding: .25em 0; text-align: center; background: rgba(128, 128, 128, .13); font-family: Sans3, sans-serif; font-weight: 700; }
-.life { margin-top: 2em; page-break-before: always; break-before: page; } .life h2 { color: #b04a00; }
-.tokey { font-size: .85em; }
+
+/* Real texts look like the real thing, so these have a colour. */
+.real { padding: 1.1em 1.3em .7em; margin: 1.4em 0; } .real h4 { margin: 0 0 .7em; color: inherit; } .real p { margin: 0 0 .5em; }
+.real.sign { background: #0b5cad; color: #fff; font-size: 1.3em; } .real.menu { background: #23201c; color: #fff6e3; } .real.menu h4 { color: #ffc21a; font-size: 1.4em; } .price { color: #ffc21a; }
+.real.note { background: #fff0a8; color: #161616; } .real.note .price { color: #161616; } .real.ticket { border: 1px solid #888; border-top: 1em solid #161616; } .real.ticket .price { color: inherit; font-weight: 700; }
+.real.chat { border: 1px solid #888; } .chat .mine { text-align: right; } .chat span span { font-weight: 400; } .chat .mine > span, .chat .yours > span { padding: .4em .7em; display: inline-block; } .chat .yours > span { background: rgba(128, 128, 128, .13); }
+.life { margin-top: 2em; page-break-before: always; break-before: page; } .life h2, .life .lab { color: #b04a00; }
+.turn { margin: 2.4em 0 1.6em; page-break-before: always; break-before: page; } .turn h2, .turn .lab { color: #0f7c78; } .turn h2, .life h2 { margin-top: 0; }
+.credits, .tokey { font-size: .85em; }
+audio { width: 100%; margin: .2em 0 1em; }
