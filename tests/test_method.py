@@ -92,8 +92,9 @@ def unit(n, **change):
 
 
 class Method(unittest.TestCase):
-    def book(self, *units, target="vi", learner="en"):
-        folder = pathlib.Path(self.enterContext(tempfile.TemporaryDirectory()))
+    def book(self, *units, target="vi", learner="en", folder=None):
+        folder = folder or pathlib.Path(self.enterContext(tempfile.TemporaryDirectory()))
+        folder.mkdir(exist_ok=True)
         (folder / "book.yaml").write_text(yaml.safe_dump({"name": "x", "target": target, "learner": learner, "title": "T", "subtitle": "S", "own_name": "V", "level": "A1", "people": {"an": {"name": "An", "voice": "f1"}}}))
         for n, text in enumerate(units, 1):
             (folder / f"{n:02}.md").write_text(text, encoding="utf-8")
@@ -107,6 +108,14 @@ class Method(unittest.TestCase):
         self.assertEqual(faults, [])
         self.assertEqual([x.partition("look: ")[2][:19] for x in look], ["not again in unit 2"])
         self.assertNotIn("trà", look[0])      # the recall of unit 2 uses it
+
+    def test_the_second_book_knows_the_words_of_the_first(self):
+        root = pathlib.Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.book(unit(1), folder=root / "a1")
+        again = unit(2).replace("unit: 2", "unit: 1").replace(RECALL, "first\nWho stands there?\n:::").replace("::: words Drinks\n", f"::: words Drinks\n{WORDS[1][0]} | thing | *Em muốn {WORDS[1][0]}.*\n")
+        look = method.report(self.book(again, folder=root / "a2"))[1]
+        self.has(look, f"{WORDS[1][0]} is not new; the book before has it")
+        self.assertEqual(sum("is not new" in x for x in look), 1)
 
     def test_the_start(self):
         self.has(method.report(self.book(unit(1, start=RECALL)))[0], "opens with first")
