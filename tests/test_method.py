@@ -166,6 +166,13 @@ class Method(unittest.TestCase):
         self.assertTrue(method.finder("-은, -는", "ko").search("이름은 마이예요."))
         self.assertFalse(method.finder("-은, -는", "ko").search("은행이에요."))
 
+    def test_a_noun_is_found_with_another_article(self):
+        for word, target, text in (("el limón", "es", "Quiero un limón."), ("el limón", "es", "Aquí está mi limón."), ("el niño, la niña", "es", "Es una niña."), ("un momento", "es", "¿Tiene el momento?"), ("the apple", "en", "I have an apple."), ("la domo", "eo", "Mi havas domon.")):
+            self.assertTrue(method.finder(word, target).search(text), word)
+        self.assertFalse(method.finder("el limón", "es").search("Quiero el pan."))
+        self.assertFalse(method.finder("el, la", "es").search("un limón"))
+        self.assertFalse(method.finder("a / an", "en").search("the apple"))
+
     def test_the_command(self):
         out = io.StringIO()
         with contextlib.redirect_stdout(out):
