@@ -1,0 +1,3 @@
+- Fixed: units 11 to 15 of the Vietnamese, English and Chinese course books after a second reading: one English story line without its object, one Vietnamese exercise that called the trunk of an elephant a nose, wrong or unclear answers, and unnatural sentences.
+- Changed: units 11, 12, 13 and 15 of the English course for Vietnamese speakers are shorter, and each unit now keeps to the limit for its length.
+- Changed: the plan of the Chinese course lists 14 words for units 1 and 2, as the units do.
