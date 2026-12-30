@@ -17,3 +17,4 @@ face-vendedor: {show: "a drawn man of 30, Mexican, wide smile, hair combed back,
 face-bueno: {show: "a drawn man of 40, Mexican, round face, short beard, a telephone at his ear, he looks puzzled", search: [drawing]}
 face-lucia: {show: "a drawn woman of 38, Mexican, shoulder-length dark hair, a light jacket, a telephone at her ear, a calm smile", search: [drawing]}
 face-chayo: {show: "a drawn woman of 74, Mexican, short white curls, a flowered dress, a fan in her hand, a friendly smile", search: [drawing]}
+face-empleada: {show: "a drawn woman of 29, Mexican, dark hair in a tight knot, a uniform jacket with a scarf, one eyebrow raised", search: [drawing]}
