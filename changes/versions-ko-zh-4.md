@@ -1,0 +1,1 @@
+- Changed: units 11, 12, 14 and 15 of the Korean course for Chinese speakers: *미역* is glossed as 裙带菜 and explained once, and the words from Chinese are checked in the Standard Korean Dictionary.
