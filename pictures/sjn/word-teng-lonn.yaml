@@ -1,0 +1,23 @@
+id: sjn/word-teng-lonn
+file: word-teng-lonn.svg
+title: 'Tengwar: lonn'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 154
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word lonn in tengwar.'
+  vi: 'Từ lonn viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 lonn。'
+people: 'no'
+language: sjn
+role: icon
+sha256: 2da5575dcc383e390d9f865768acb7d39bd430b8578e0d5bc388dce3ea3edd9f
+retrieved: '2026-12-31'
