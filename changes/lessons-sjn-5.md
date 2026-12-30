@@ -1,1 +1,2 @@
 - Added: units 16 to 20 of the first Sindarin book for English speakers. Somebody finds a blue pen, a letter hides a wish, and the reader can read words in tengwar.
+- Added: a plan for the second Sindarin book, `books/sjn/story-f2.md`: 20 units with their patterns, words and points of level F2.
