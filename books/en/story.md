@@ -1,0 +1,228 @@
+# The story of the first English book
+
+This is the plan of the 20 units of English, level A1. Every book that teaches English uses it. The learner's language changes, but the English lines, the people and the events stay the same.
+
+## Rules for the writer of a unit
+
+- American English in spelling, words and voices: diner, store, neighbor, pants, two fifty.
+- The new words below are the only words of the `words` blocks. A word stands in one unit only. Any other word that is not in a unit before gets a gloss on its line, at most two or three in a line. A word with a gloss is not learned: gloss it again when it comes back, until it stands in a list.
+- Grammar goes up to the pattern of the unit and no further. This book has no past, no future with *will* or *going to*, and no comparative. A form from a later unit is only allowed as a whole chunk with a gloss.
+- Only Linh, Ruth, Sam and Wei speak in `talk`, because only they have voices. All the other people speak in the `story`, which Ruth's voice reads.
+- An English line never needs the learner's mother tongue. A joke or a mistake that only works for one language goes into the explanation.
+- Two people who know each other talk in short lines. Use contractions in speech: I'm, it's, don't, there's.
+- A unit starts where the unit before stops. The line "End" says what the reader knows at the end, and `next` must point to the unit that follows. Do not tell a surprise before its unit.
+- The review units 6, 12, 18 and 20 have no new pattern. They use the patterns of all the units before.
+
+## The place
+
+Cedar Bend is a small invented town in Ohio. Ruth's Diner stands next to the bus station on First Street, across from the bank. It opens at 5:30 in the morning and closes at 3:00 in the afternoon, so it never serves dinner. This is important in units 9, 12 and 15. Bus number 9 starts at the station. The Cedar Bend Bus Company has its office behind the station. The story goes from the end of August (unit 1) to June (unit 20).
+
+## The people
+
+- **Linh Tran**, 31, from Da Nang in Vietnam, accountant at the bus company. She wants to speak without fear. Her fault: she says *yes* when she does not understand. Her secret: she had a small café of her own, and it closed.
+- **Ruth Miller**, 58, owner of the diner. She wants to see the ocean, which she has never seen. Her fault: she never asks for help. Her secret: a FOR SALE sign lies face down under the counter. She writes names wrong on the cups, because she writes what she hears and cannot find her glasses.
+- **Sam Reed**, 23, new cook, from Cleveland. He wants to cook like his grandmother. His fault: he says *sure* first and thinks later. His secret: he is not a cook.
+- **Wei Zhang**, 36, bus driver, from Chengdu in China. He wants a friend to eat with. His fault: he is always in a hurry and counts minutes. His secret: he sings when the bus is empty.
+- Only in stories: **Frank Hill**, about 60, polite, owner of Hill's Burgers, wants to buy the diner. **Karen Grant**, Linh's boss, from New York. **Bob**, the old cook, now has a small store with used clothes. **June**, Ruth's sister, lives by the ocean in Maine and sends a postcard each year. **Kofi**, the new nurse, from Ghana, comes in unit 20.
+
+## Jokes that come back
+
+Use each one a few times, never two in one scene: *the egg thing* (a word that you forgot plus *thing*), names on cups (LYNN, WAY), *No, I'm an accountant*, Wei's *four minutes*, and the soup that nobody orders.
+
+## The units
+
+### 1. Hi, I'm Linh.
+
+- Goal: greet a person, say your name and spell it.
+- Events: Linh orders her first coffee. Ruth understands *Lynn*, and Linh says *yes*. The next day she corrects it.
+- Patterns: I'm, I'm not, you're. What's your name? How do you spell that?
+- Words: hi, good morning, nice to meet you, bye, name, my, your, spell, new, please, thank you, sorry, again, yes, no.
+- Sound: names of the letters; final *m*. Real: sign on the door, note of Sam.
+- Surprise: Wei has been W-A-Y on his cup for two years and never said a word.
+- End: Linh says her name right and helps Wei with his.
+
+### 2. What do you do?
+
+- Goal: say where you are from and what you do.
+- Events: Linh's first day at work. She tells a woman at the counter that she is nervous. Sam cannot find *the egg thing*.
+- Patterns: a, an before a job; he's, she's.
+- Words: accountant, cook, bus driver, nurse, teacher, student, office, boss, where, from, first day, nervous, nice, thing.
+- Sound: final *s* in it's, he's. Real: ticket (form of the company), chat with Wei.
+- Surprise: the woman at the counter is Karen, the new boss, and she is nervous, too.
+- End: Linh asks if Sam is really a cook. Ruth says that he is new.
+
+### 3. For here or to go?
+
+- Goal: order food and drink.
+- Events: Ruth is away on Saturday. Sam burns the eggs, and Linh makes the sandwich for Wei in four minutes.
+- Patterns: Can I have ...? I'd like ...; a number and -s.
+- Words: coffee, tea, soup, egg, sandwich, milk, sugar, hot, iced, with, to go, anything else, how much, dollar. Also the numbers 1 to 12 and prices.
+- Sound: final *k*. Real: menu, note with the recipe.
+- Surprise: the polite man at table two leaves a note: he would like one more thing, the diner. His name is Frank Hill.
+- End: Ruth reads the note, says nothing and puts it into the lost-and-found box.
+
+### 4. Is this your phone?
+
+- Goal: talk about your things.
+- Events: a student looks for his phone, and the box of the diner has three. Linh and Ruth take out one thing after the other and ask whose it is. Ruth holds each thing far from her eyes.
+- Patterns: plural with -s and -es; this is, these are. *Is this your ...? Are these your ...?*
+- Words: phone, key, glasses, bag, umbrella, shoe, book, photo, box, this, these, old, red, lost.
+- Sound: the extra syllable in boxes, glasses. Real: sign on the box (LOST AND FOUND, a list of things).
+- Surprise: the red glasses at the bottom are Ruth's own, lost for a year. She puts them on, reads the cups and asks: "S-A-N? Who's San?"
+- End: Ruth can read again. Frank's note is still in the box, and Linh has seen it.
+
+### 5. Who's this?
+
+- Goal: say who is in your family.
+- Events: Ruth looks at the photos behind the counter with her glasses on and names her family for Linh. Sam talks about his grandmother. A postcard of June hangs there: blue water and a white house.
+- Patterns: my, your, his, her; 's (Ruth's sister). *Who's this?*
+- Words: family, mother, father, sister, brother, son, daughter, husband, wife, baby, grandmother, married, his, her, who.
+- Sound: stress on the first syllable and a weak second one: SIS-ter, HUS-band. Real: note (the postcard: "Dear Ruth, this is my new house. Love, your sister June").
+- Surprise: Linh shows photos on her phone. "This is my mother. She's in my café." "*Your* café?" Linh puts the phone away.
+- End: Sam and Ruth know that Linh had a café, but not why it closed. Nobody asks again before unit 11.
+
+### 6. Happy birthday, diner!
+
+- Goal: meet somebody at a party. Review of units 1 to 5.
+- Events: the diner is 30 years old, and there is a party after three o'clock. Linh wants to stand next to the coffee and say nothing. Wei gives her a plan: three people, one question each. She talks with a neighbor, a teacher and the polite man from table two.
+- Words: party, birthday, cake, music, friend, neighbor, year, happy, everybody, food, beautiful, great, welcome, see you later. Also the numbers 13 to 30.
+- Sound: the voice goes up in *And you?* and down in *Where are you from?* Real: ticket (Frank's business card).
+- Surprise: Frank says "I'm a cook, too." His card says: "Frank Hill. Hill's Burgers. 40 restaurants."
+- End: everybody likes Frank. Linh keeps the card and does not tell Ruth.
+
+### 7. There's a bank on the corner.
+
+- Goal: say what is in your street.
+- Events: Wei shows Linh the town in his break: twelve minutes, one street. Later she explains the street to Sam, who never leaves the kitchen. At the office a plan of First Street hangs on the wall.
+- Patterns: there's, there are, *Is there ...?*; next to, behind, between, across from.
+- Words: street, bank, park, library, school, store, bus station, house, corner, map, next to, behind, between, across from.
+- Sound: *th* and *t*: three and tree, thank and tank. Real: note (the plan as a list of the houses from left to right).
+- Surprise: on the plan there is a burger restaurant between the bus station and the store. There is no diner.
+- End: Linh shows Wei a photo of the plan. They agree to find out more before they tell Ruth.
+
+### 8. The first bus
+
+- Goal: tell the time and talk about your day.
+- Events: Linh cannot sleep and takes the first number 9 at 5:40. Wei tells her about his day minute by minute. Linh tells about hers, and it has no friends in it after six o'clock.
+- Patterns: I + verb (I get up, I start); at + time. *What time is it?*
+- Words: get up, breakfast, go to work, start, finish, lunch, go home, dinner, go to bed, early, late, evening, o'clock, sing. Also the numbers up to 59.
+- Sound: thirTEEN and THIRty. Real: ticket (timetable of bus 9).
+- Surprise: Linh falls asleep in the last row. Wei thinks that the bus is empty, and he sings, loud and very well.
+- End: Linh keeps his secret. Wei now has dinner with her on Thursdays.
+
+### 9. Where does Ruth go?
+
+- Goal: talk about the day of another person.
+- Events: each Tuesday at three Ruth leaves, takes a big bag and says nothing. Sam has one idea (a man) and Wei has another (a bank). Linh walks behind her down First Street.
+- Patterns: -s on the verb (she walks, she sits); does (*Where does she go? What does he do?*).
+- Words: every, Tuesday, afternoon, live, walk, leave, read, sit, ask, window, picture, ocean, quiet, alone. Teach the other days in a `say` block.
+- Sound: the end of asks, walks, sits, lives. Real: ticket (library slip: Ruth Miller, "The Big Blue Ocean", back by Tuesday).
+- Surprise: Ruth goes to the library. She sits at the window and looks at pictures of the ocean, the same book every week.
+- End: Linh knows where Ruth goes, but not why. She tells Sam: "She reads."
+
+### 10. How often do you eat the soup?
+
+- Goal: ask and answer about habits.
+- Events: Sam wants a better menu, so he writes six questions and asks each guest. Wei answers in one breath, because he has four minutes. Linh counts the answers: she is an accountant.
+- Patterns: Do you ...? Yes, I do. No, I don't. How often ...?
+- Words: always, often, sometimes, never, once, twice, week, eat, drink, buy, water, watch TV, question, answer.
+- Sound: *v* and *w*: vest and west, never, water. Real: note (the page with the questions and Linh's marks).
+- Surprise: thirty guests, one answer about the soup: never. Only one person writes "every day": Ruth.
+- End: the soup stays. Sam still does not say what is wrong with it.
+
+### 11. I don't like cooking.
+
+- Goal: say what you like and do not like.
+- Events: Sam burns the third pan this week. He tells Linh the truth, in steps: he likes food, he loves his grandmother's kitchen, he does not know how to cook. Linh gives a truth back: she loves her old café, and she doesn't like talking about it.
+- Patterns: I like, I don't like, she doesn't like; like + -ing.
+- Words: like, love, hate, know, tell, cooking, dancing, swimming, cheese, chicken, fish, burger, favorite, bad.
+- Sound: final *ng* in cooking, long, thing. Real: chat (Sam writes to Ruth: "Can we talk?").
+- Surprise: Sam says to Ruth: "I'm not a cook." Ruth drinks her coffee. "I know. The egg thing, Sam!" She has known since the first day.
+- End: Sam keeps his job. Linh teaches him from Monday on.
+
+### 12. Ruth's Dinner
+
+- Goal: interview a friend. Review of units 1 to 11.
+- Events: the town newspaper asks for a page about the diner. Linh does the interview. Ruth answers all the questions about eggs and none about herself, until Linh asks about Tuesdays.
+- Words: newspaper, interview, story, dream, want to, see, travel, town, city, people, place, money, why, because.
+- Sound: diner and dinner. Real: sign (the headline and the first lines of the page).
+- Surprise: Ruth's dream is to see the ocean. "Why don't you go?" "Who makes the coffee?" And the newspaper prints in big letters: RUTH'S DINNER.
+- End: the whole town now thinks that there is dinner at Ruth's. Nobody thinks about this before unit 15.
+
+### 13. Sam can't cook. Sam can bake.
+
+- Goal: say what you can do.
+- Events: a cooking lesson at 5 in the morning. Sam cannot cut an onion without tears, and Linh cannot stand next to him and be quiet. Wei tastes everything and gives numbers from one to ten.
+- Patterns: can, can't; *Can you ...?* Yes, I can.
+- Words: can, can't, bake, pie, cut, onion, potato, knife, oven, taste, drive, speak, slow, careful.
+- Sound: long *ee* and short *i*: eat and it, seat and sit. Real: menu (today's menu with one new line: Sam's pie, $3.50).
+- Surprise: Sam makes his grandmother's apple pie from memory, and it is the best thing in the diner. He never told anybody, because "it's only pie".
+- End: the pie is on the menu and sells out by ten o'clock.
+
+### 14. It's too big.
+
+- Goal: buy clothes.
+- Events: there is a town meeting about the plan of First Street, and Linh wants to speak there. She needs a jacket. In the store on the corner everything is too big, too long or too red. Sam comes with her and is no help.
+- Patterns: How much is ...? How much are ...?; too + a word.
+- Words: jacket, shirt, pants, dress, size, blue, black, big, small, long, expensive, try on, meeting, for sale.
+- Sound: the voice at the end: bag and back, cab and cap. Real: ticket (price tag with $60 and $40 crossed out, and $18).
+- Surprise: the man of the store is Bob, the old cook. "The diner? There's a sign under Ruth's counter. FOR SALE."
+- End: Linh has a blue jacket and a new question. At the meeting she says three sentences, and the town decides: Ruth must say yes or no to Frank. Tell this in two lines at the start of unit 15.
+
+### 15. What are you doing?
+
+- Goal: say what is happening now.
+- Events: it is six in the evening, it is raining, and a bus with forty visitors stands in front of the closed diner. They have read about RUTH'S DINNER. Sam phones Linh: "They're standing outside. They're looking at me."
+- Patterns: am, is, are + -ing. *What are you doing?*
+- Words: now, visitor, wait, stand, carry, wash, dishes, plate, clean, rain, run, laugh, busy, outside.
+- Sound: *What are you doing?* in one breath, with weak *are you*. Real: chat (Sam and Linh, minute by minute).
+- Surprise: Linh opens the kitchen door. A man in a good shirt is washing the dishes, and he is singing. It is Frank Hill. "Forty restaurants," he says, "and no dishes. I like dishes."
+- End: forty dinners, no soup left. Ruth is laughing and holding her back.
+
+### 16. Turn left at the bridge.
+
+- Goal: ask for directions and give them.
+- Events: Wei is ill at home, and a new driver has the number 9. She is lost and phones the office. Only Linh is there. Wei helps from his bed on the other phone. In the first talk Linh asks Wei for the way. In the second one Sam wants to bring soup to Wei, and Linh tells him the way. The call with the driver is the story.
+- Patterns: Turn ..., Go ..., Don't turn ...; at the bridge, on the left.
+- Words: excuse me, turn, left, right, go straight, traffic light, bridge, stop, block, sign, church, near, far, follow.
+- Sound: *l* and *r*: light and right, left, road. Real: sign (BRIDGE CLOSED, an arrow and TURN LEFT).
+- Surprise: the driver follows each word, and the bus with nineteen people stops in front of the diner. "Is this the hospital?" "No. But there's pie."
+- End: Linh notices that she spoke on the phone for ten minutes and did not say *yes* once without understanding.
+
+### 17. My back hurts.
+
+- Goal: say what hurts.
+- Events: Ruth cannot lift the coffee pot. She says that she is fine. Linh and Sam ask one question after the other until she sits down. Wei drives her to the doctor, and for once he does not count the minutes.
+- Patterns: I have a headache; my back hurts, my feet hurt.
+- Words: doctor, hurt, head, back, hand, foot, headache, sick, tired, medicine, rest, feel, better, beach.
+- Sound: the vowel of hurt, first, nurse, work. Real: note (from the doctor).
+- Surprise: the doctor's note does not name a medicine. "Rest. Two weeks. Go to the beach."
+- End: Ruth says that there is no beach in Ohio. Sam says: "Yes, there is."
+
+### 18. The practice ocean
+
+- Goal: plan a weekend. Review of units 1 to 17.
+- Events: the four friends plan a trip to Lake Erie at Cleveland. Everybody has a condition: the time, the weather, the food. Sam's grandmother waits there with lunch, and Sam brings his pie.
+- Words: weekend, tomorrow, plan, let's, lake, weather, sunny, cold, picnic, boat, bring, together, idea, maybe.
+- Sound: words that hold hands: *an idea*, *let's eat*, *good idea*. Real: chat (the group makes the plan).
+- Surprise: Ruth looks at the water for a long time. Then she takes the FOR SALE sign out of her big bag and puts it on the picnic table, between Linh and Sam. "I don't want to sell to Frank. I want to sell to you."
+- End: Linh says: "I'm an accountant." Wei says: "Good. A diner needs one."
+
+### 19. Dear Mr. Hill
+
+- Goal: write a short message and an email.
+- Events: Linh and Sam say yes. Now somebody must write to Frank Hill. Sam's text has eleven words and no capital letter. Linh writes the email three times, each time shorter and kinder.
+- Patterns: capital letters (names, days, I); the parts of an email: Subject, Dear ..., Thank you for ..., Sincerely.
+- Words: email, message, write, send, subject, dear, sincerely, offer, owner, sell, keep, soon, important, sure.
+- Sound: letters that nobody says: write, sign, know, answer. Real: note (two of them: Linh's email and Frank's answer).
+- Surprise: the answer comes after four minutes. "Dear Ms. Tran, I understand. Can I have one egg sandwich, please? To go. Sincerely, Frank Hill."
+- End: Ruth buys a bus ticket to Maine, one way.
+
+### 20. How do you spell that?
+
+- Goal: talk for five minutes with a visitor to your town. Review of the whole book.
+- Events: it is June and Ruth's Diner has new owners. Wei brings the new sign on his bus. Linh shows a visitor the street of unit 7: the bank, the park, the library with a book about the ocean. In the talk scenes Wei plays the visitor first, and then Ruth phones from the beach.
+- Words: visit, stay, show, remember, learn, language, accent, same, different, partner, postcard, summer, ready, proud.
+- Sound: say names slowly, with a small stop before and after them. Real: note (Ruth's postcard: "Dear Linh and Sam, the ocean is big. The coffee is bad. Love, Ruth").
+- Surprise: the new sign says LYNN & SAM'S DINER. Linh looks at it, laughs and keeps it. Then the new nurse comes in. "I'm Kofi." Sam writes COFFEE on the cup: "One coffee for Coffee!" Kofi is polite and says yes. Linh takes the pen: "Sorry. How do you spell that?"
+- End: the same counter, the same question as in unit 1, but now Linh asks it.
