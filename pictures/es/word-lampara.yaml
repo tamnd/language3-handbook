@@ -1,0 +1,23 @@
+id: es/word-lampara
+file: word-lampara.svg
+title: 'Phosphor: lamp'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a lamp.'
+  vi: 'Biểu tượng: một cái đèn.'
+  zh: 图标：一盏灯。
+people: 'no'
+language: es
+role: icon
+sha256: a7cbde288029177145ea5c2b2e4770a95a373d0b81dadef6cab593fd766f3421
+retrieved: '2026-12-30'

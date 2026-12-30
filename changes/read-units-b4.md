@@ -1,0 +1,1 @@
+- Fixed: Sindarin units 10 to 15 for English speakers. "You want" is now *anírol*, with the same end as *teithol* and *lastol*; *cenedril* has its strong part in the middle; one line kept a hard letter after a verb; and *Û*, not *Baw*, now says that a thing is not so.
