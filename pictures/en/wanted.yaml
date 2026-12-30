@@ -1,0 +1,14 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees, and `search` has words to search with. The place is a small town in Ohio, in the United States.
+cover: {show: a small American diner at the side of a street in the early morning with warm light in the windows, search: [American diner exterior morning, small town diner Ohio, diner at dawn]}
+opener-1: {show: the counter of a small American diner with stools and coffee cups in the morning, search: [diner counter stools, American diner interior counter, diner coffee morning]}
+story-1: {show: a white paper coffee cup on a counter with no brand on it, search: [paper coffee cup counter, takeaway coffee cup blank]}
+culture-1: {show: a server and a guest of different age who talk at the counter of an American diner, search: [diner waitress customer talking, American diner server counter]}
+opener-2: {show: a city bus at a stop in a small American town in the morning, search: [transit bus small town Ohio, city bus stop morning United States]}
+story-2: {show: two people side by side on stools at a diner counter, search: [diner counter two people coffee, sitting at diner counter]}
+culture-2: {show: two people who have just met talk and smile in an office or a cafe in the United States, search: [coworkers talking coffee break, small talk office]}
+cook: {show: a cook at the grill of a diner, search: [diner cook grill, short order cook]}
+bus-driver: {show: a bus driver at the wheel of a city bus, search: [bus driver at wheel, transit bus operator]}
+nurse: {show: a nurse at work, search: [nurse hospital portrait]}
+teacher: {show: a teacher in front of a class, search: [teacher classroom whiteboard]}
+student: {show: a student with books or a laptop, search: [student library books]}
+office: {show: a plain small office with desks, search: [small office desk interior]}
