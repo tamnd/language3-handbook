@@ -65,9 +65,9 @@ The cinema has one hall with 120 seats, a bar with four tables, a cabin above th
 | --- | --- | --- | --- |
 | **Wen**, 26, from Wenzhou, one year in Italy. Since today she sells the tickets of the Futuro. | to know why. She counts all: seats, coffees, seconds. | She says *Sì, sì* when she does not understand. | Her mother in Prato believes that she is the *direttrice*, the manager. |
 | **Vito**, 68, the barber of the town, retired on paper. | seat 7 of row G, and seat 8 beside it, for his hat | He never explains. "È una lunga storia", he says, and tells nothing. | He waits for the second half of a film since 1987, and for a friend. |
-| **Carmela**, 58, owner of the cinema and of its bar. | that somebody forbids her to sell | *Un attimo* means an hour. She cries at each film and says that it is an allergy. | She has not signed. The paper of the supermarket lies under the coffee machine. |
+| **Carmela Greco**, 58, owner of the cinema and of its bar. | that somebody forbids her to sell | *Un attimo* means an hour. She cries at each film and says that it is an allergy. | She has not signed. The paper of the supermarket lies under the coffee machine. |
 | **Nico**, 11, her nephew. He makes the popcorn. | to say how the film ends, first and loud | He cannot keep the end of a film. | He is afraid of the dark. That is why he wants to know the end. |
-| **Rocco**, 69, projectionist. In units 2 to 14 he is only a voice from the cabin and notes on a string. | to be right. "Io ho sempre ragione." | He is not always right, and he knows it. | He has the second half. He has not dared to look at it for 39 years. |
+| **Rocco Lorusso**, 69, projectionist. In units 2 to 14 he is only a voice from the cabin and notes on a string. | to be right. "Io ho sempre ragione." | He is not always right, and he knows it. | He has the second half. He has not dared to look at it for 39 years. |
 
 Small parts. If one of them must speak in a `talk`, add the person to `book.yaml`.
 
@@ -96,7 +96,7 @@ It is not lost. Rocco wanted to look at it first, alone, to be sure that he is r
 **The clues.** Do not explain them before their unit.
 
 - Unit 1: the date on the ticket. Nobody in the cinema is surprised.
-- Unit 2: Rocco asks through the tube: "C'è Vito?" Then he says nothing.
+- Unit 2: Rocco asks through the tube: "Vito è lì?" Then he says nothing.
 - Unit 3: Vito lets the tourist have any seat but 8.
 - Unit 4: Vito pays two coffees and drinks one. The other one gets cold on the bar.
 - Unit 5: he is 68 and Rocco is 69. Vito says it at once, without thinking.
@@ -161,14 +161,14 @@ It is not lost. Rocco wanted to look at it first, alone, to be sure that he is r
 - Happens: who is the man with the hat? Nico says a ghost, Carmela says a long story. Then a voice comes out of the wall: Rocco, up in the cabin, through an old speaking tube. "Chi è?" "Sono io." "Io chi?" He speaks too fast, and Wen says *Sì, sì*. That was a question.
 - Pattern: *Chi è? È Vito. È un amico?* Second small thing: *sei* for *tu*.
 - Words: *chi?, è, sei, io, lui, lei, un amico, un'amica, ma, forse, non capisco, come?, più piano*.
-- Sound: *è* and *e*, *lei* and *lui*. Real: names on a door phone. Culture: the ghosts of an Italian theatre, or the names on a door.
-- Surprise: Rocco asks: "È lì, Vito?" And then: nothing.
+- Sound: *è* and *e*, *lei* and *lui*. Real: names on a door phone. Culture: the family names Rossi, Russo and Lorusso (Rocco has the last one).
+- Surprise: Rocco asks: "Vito è lì?" And then: nothing.
 - Covers: a1-person, a1-repair, a1-question, a1-no-pronoun.
 
 ### 3. Il posto è mio
 
 - Goal: say what a thing is and whose it is, and excuse yourself.
-- Happens: a tourist sits in seat 7. Her ticket says *posto unico*, and so she sits on "the only seat". Wen must decide. 120 seats are free. Vito wants one, and one for his hat.
+- Happens: Ute, a tourist, sits in seat 7. Her ticket says *posto unico*, and so she sits on "the only seat". Wen must decide. 120 seats are free. Vito wants one, and one for his hat.
 - Pattern: *il mio posto, la mia borsa. Il posto è mio.* Second small thing: *Scusi, Lei è...?*
 - Words: *il posto, la sala, il cappello, la borsa, il telefono; mio / mia, tuo / tua, Suo / Sua, scusi, dov'è?, ecco, qui, libero, occupato*.
 - Sound: a double letter is long: *cappello, tutto, nonno*. Real: the old ticket. Culture: what *posto unico* means.
