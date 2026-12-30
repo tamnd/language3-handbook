@@ -228,9 +228,9 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - Happens: a hot afternoon after Santarém. All talk of music. Hải says: "I do not like music", and his foot moves with it. Jaqueline has a speaker, and three songs play at one time. The deck finds a rule: *a gente* listens to one song each.
 - Pattern: *Gosto de ..., gosto do ..., gosto da ...* Second small thing: *a gente gosta*.
 - Words: *gostar de, a gente, dançar, ouvir, ler, jogar dominó, o jogo, muito, pouco, triste, alegre, porque, também não, a voz*.
-- Sound: *o* and *a* melt with *de*. Real: a list of songs, invented. Culture: *carimbó* and *brega* of Pará.
+- Sound: *eu jogo* open, *o jogo* round. Real: a list of songs, invented. Culture: *carimbó* and *brega* of Pará.
 - On the river: *Égua!* for surprise, in Pará. The note says that it is a word of the region: in other places it can be a strong word. The reader from Belém must agree.
-- Surprise: "What a sad song on Wednesday", says one. "Sad? It was funny", says another. Hải writes: one of the two lies.
+- Surprise: Wednesday's song is sad, says one. It is cheerful, says another. "The voice is sad. The face is cheerful." "Whose face?" "Ah... of the moon." And all of them say: *A gente não sabe.*
 - Covers: a1-likes, a1-gostar, a1-too, a1-a-gente.
 
 ### 10. A família
@@ -239,9 +239,9 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - Happens: they show photos on the telephone. Seu Raimundo has one of a young woman with a pan, and Dona Socorro has the same photo without him. Hải shows the wedding of his sister. In his hand there is "a lantern".
 - Pattern: *Tenho uma irmã. Ela tem 30 anos.* Second small thing: *meu, minha, dele, dela*.
 - Words: *a família, a mãe, o pai, a irmã / o irmão, a filha / o filho, a avó / o avô, casado / casada, tenho, o ano, a foto, meu / minha, seu / sua, dele / dela, o bebê*.
-- Sound: *avó* and *avô*, open and closed. Real: a message of Hạnh. Culture: many names in one family.
+- Sound: *avó* and *avô*, open and closed. Real: a message of Hạnh. Culture: the surname of the mother and of the father.
 - In Portugal: *a minha irmã*, *o telemóvel*.
-- Surprise: Hạnh writes: *Você canta para o bebê?* Hải puts the telephone away.
+- Surprise: Hạnh writes: *Você canta para o bebê?* Hải puts the telephone away. And on the photo of Dona Socorro there is still a hand of the man: "Of the photographer", she says.
 - Covers: a1-tell-people, a1-ter, a1-possessive, a1-read-message.
 
 ### 11. Todo dia
