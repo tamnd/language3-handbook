@@ -1,0 +1,2 @@
+- Changed: Units 1 to 6 of the second Esperanto book for English speakers are shorter, and the test in unit 6 also asks older words. Dev has a voice of his own.
+- Added: Units 7 to 12 of the second Esperanto book for English speakers: a home where everything breaks, a recipe, a song, a green star, a walk in the fog and a letter from 1987.

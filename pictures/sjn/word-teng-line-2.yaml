@@ -1,0 +1,23 @@
+id: sjn/word-teng-line-2
+file: word-teng-line-2.svg
+title: 'Tengwar: Tirim in elin vi dhû.'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 715
+height: 359
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word Tirim in elin vi dhû. in tengwar.'
+  vi: 'Từ Tirim in elin vi dhû. viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 Tirim in elin vi dhû.。
+people: 'no'
+language: sjn
+role: line
+sha256: f2ddba79d7e488e5ffa8e711952bfe818d803141f9f7c8541eaacda470cc42a3
+retrieved: '2026-12-31'

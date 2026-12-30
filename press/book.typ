@@ -86,8 +86,8 @@
 
 // ---- The parts of a page
 
-// `chain` is the kind of a block that has many items, so `flow` knows where a cut is bad. `tail` is a last item that can stand alone.
-#let n(body, glue: false, gap: 5.6mm, parts: none, alone: false, chain: none, tail: false) = ((kind: "n", body: body, glue: glue, gap: gap, parts: parts, alone: alone, chain: chain, tail: tail),)
+// `chain` is the kind of a block that has many items, so `flow` knows where a cut is bad. `tail` is a last item that can stand alone. `large` is the same item for a page with much room.
+#let n(body, glue: false, gap: 5.6mm, parts: none, alone: false, chain: none, tail: false, large: none) = ((kind: "n", body: body, glue: glue, gap: gap, parts: parts, alone: alone, chain: chain, tail: tail, large: large),)
 // `hold` keeps a wide part on the page of the columns after it.
 #let w(body, glue: false, gap: 5.6mm, hold: false) = ((kind: "w", body: body, glue: glue, gap: gap, parts: none, alone: false, hold: hold),)
 #let a(body, glue: false, gap: 5.6mm) = ((kind: "a", body: body, glue: glue, gap: gap, parts: none, alone: false),)
@@ -138,10 +138,12 @@
     pending.push(x)
     if x.glue and i + 1 < list.len() and list.at(i + 1).kind != "step" { continue }
     let wide = pending.any(p => p.kind == "w")
-    let body = for (j, p) in pending.enumerate() { if j > 0 { v(p.gap, weak: false) }; block(spacing: 0pt, width: 100%, p.body) }
+    let set-all(of) = for (j, p) in pending.enumerate() { if j > 0 { v(p.gap, weak: false) }; block(spacing: 0pt, width: 100%, of(p)) }
+    let body = set-all(p => p.body)
     let (first, last) = (pending.first(), pending.last())
     let g = (kind: if wide { "w" } else { "n" }, body: body, gap: first.gap / 1mm, alone: last.alone, hold: last.at("hold", default: false), chain: last.at("chain", default: none), tail: last.at("tail", default: false), at: 0, of: 1, h: high(body, if wide { FULL } else { COL }))
     if g.alone { g.insert("wide", high(body, FULL)) }
+    if pending.any(p => p.at("large", default: none) != none) { let more = set-all(p => if p.at("large", default: none) != none { p.large } else { p.body }); g.insert("large", (body: more, h: high(more, COL))) }
     // The place of the group in its block.
     if g.chain != none and pending.len() == 1 and atoms.len() > 0 and atoms.last().chain == g.chain { g.at = atoms.last().at + 1 }
     pending = ()
@@ -229,9 +231,16 @@
   // 3. Put the parts on each page. A page with free space gets larger gaps, up to a limit.
   let last = path.len() - 1
   for (i, (y, segs)) in path.enumerate() {
+    // Signs are larger if all signs of the list are on this page and the page has room for them.
+    let runs = segs.filter(g => g.kind == "run")
+    let signs = runs.map(g => range(g.a, g.b)).flatten().filter(k => "large" in atoms.at(k))
+    let growth-of(a, b) = signs.filter(k => a <= k and k < b).map(k => atoms.at(k).large.h - atoms.at(k).h).sum(default: 0)
+    let growth = runs.map(g => calc.max(growth-of(g.a, g.k), growth-of(g.k, g.b))).sum(default: 0)
+    let large = signs.len() > 0 and signs.len() == atoms.at(signs.first()).of and y + growth < area - 10
+    if large { y += growth }
     let gaps(a, b) = range(a + 1, b).filter(k => atoms.at(k).gap > 0).len()
     let units = segs.map(g => if g.kind == "run" { calc.max(gaps(g.a, g.k), gaps(g.k, g.b)) } else { 0 }).sum(default: 0) + 2.5 * (segs.len() - 1)
-    let more = if units == 0 { 0 } else { calc.min(1.6, 0.8 * calc.max(0, area - y) / units) }
+    let more = if units == 0 { 0 } else { calc.min(if i == last and own != none { 1.6 } else { 3 }, 0.8 * calc.max(0, area - y) / units) }
     let out = (); let down = 0
     for (n, g) in segs.enumerate() {
       if n > 0 { down += 2.5 * more }
@@ -243,12 +252,12 @@
         for (x, a, b) in ((0mm, g.a, g.k), (COL + GUT, g.k, g.b)) {
           let at = top
           for k in range(a, b) {
-            let one = atoms.at(k)
+            let one = atoms.at(k); if large and k in signs { one += one.large }
             if k > a { at += one.gap * s + if one.gap > 0 { more } else { 0 } }
             out.push((x: x, y: at * 1mm, w: if g.b == g.a + 1 and one.alone { FULL } else { COL }, body: one.body))
             at += one.h
           }
-          grown = calc.max(grown, gaps(a, b) * more)
+          grown = calc.max(grown, gaps(a, b) * more + if large { growth-of(a, b) } else { 0 })
         }
         down += grown
       }
@@ -298,20 +307,7 @@
   conf.update(c => c + (running: running, steps: steps.map(x => x.skill), step: 0))
   page(margin: 0pt, footer: none, context {
     let c = accent.get()
-    let high = 158mm
-    place(top + left, dx: L, dy: 22mm, block(width: FULL, {
-      set par(leading: 0.28em, spacing: 0pt)
-      text(size: 11pt, weight: 700, fill: c, name)
-      v(5mm)
-      show heading: it => big-type(44pt, fill: c, it.body)
-      heading(level: 1, title)
-      v(5mm)
-      text(size: 14pt, weight: 600, subtitle)
-    }))
-    // The people stand on a line over the full page.
-    if people != () { place(top + left, dx: L, block(width: FULL, height: high, align(bottom + right, crowd-in(people, 78mm, FULL)))) }
-    place(top + left, dy: high, line(length: W, stroke: 1.2pt + ink))
-    place(top + left, dx: L, dy: high + 12mm, block(width: FULL, {
+    let below = {
       grid(columns: (COL, COL), column-gutter: GUT,
         {
           block(below: 3.4mm, big-type(14pt, fill: c, goals-label))
@@ -325,7 +321,22 @@
           }))
         })
       if first != none { v(5mm); first }
-    }))
+    }
+    let above = block(width: FULL, {
+      set par(leading: 0.28em, spacing: 0pt)
+      text(size: 11pt, weight: 700, fill: c, name)
+      v(5mm)
+      show heading: it => big-type(44pt, fill: c, it.body)
+      heading(level: 1, title)
+      v(5mm)
+      text(size: 14pt, weight: 600, subtitle)
+    })
+    // The people stand on a line over the full page. The line goes up if the part below it needs more room.
+    let high = calc.min(158mm, H - 12mm - 12mm - measure(block(width: FULL, below)).height)
+    place(top + left, dx: L, dy: 22mm, above)
+    if people != () { place(top + left, dx: L, block(width: FULL, height: high, align(bottom + right, crowd-in(people, calc.min(78mm, high - 28mm - measure(above).height), FULL)))) }
+    place(top + left, dy: high, line(length: W, stroke: 1.2pt + ink))
+    place(top + left, dx: L, dy: high + 12mm, block(width: FULL, below))
   })
 }
 #let first(head: [], body) = block(width: 100%, stroke: (top: 0.8pt + line-grey), inset: (top: 5mm), context grid(columns: (13mm, 1fr), icon("lightbulb-filament", orange, size: 9mm), { block(below: 2mm, big-type(12pt, fill: orange, head)); body }))
@@ -366,9 +377,9 @@
 // ---- Words
 
 #let wordhead(title, qr) = context block(width: 100%, spacing: 0pt, stroke: (bottom: 1.4pt + flat.get().at(0)), inset: (bottom: 2mm), headline(qr, big-type(13pt, fill: accent.get(), title)))
-#let wordrow(x) = context block(width: 100%, spacing: 0pt, breakable: false, inset: (y: 1.75mm), stroke: (bottom: 0.5pt + line-grey), grid(columns: (29%, 1fr) + if x.icon != none { (8mm,) }, column-gutter: 3mm,
+#let wordrow(x) = context block(width: 100%, spacing: 0pt, breakable: false, inset: (y: 1.75mm), stroke: (bottom: 0.5pt + line-grey), grid(columns: (29%, 1fr) + if x.icon != none and not x.wide { (8mm,) }, column-gutter: 3mm, row-gutter: 2.4mm,
   { set par(leading: 0.35em); text(size: 11pt, weight: 700, x.word); if x.reading != [] { linebreak(); text(size: 8pt, fill: quiet, x.reading) } },
-  { set par(leading: 0.42em, spacing: 0.5em); x.meaning; if x.example != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.example) } }, ..if x.icon != none { (align(horizon, image(x.icon, width: 8mm)),) }))
+  { set par(leading: 0.42em, spacing: 0.5em); x.meaning; if x.example != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.example) } }, ..if x.wide { (grid.cell(colspan: 2, align(center, image(x.icon, width: 100%, height: 15mm, fit: "contain"))),) } else if x.icon != none { (align(horizon, image(x.icon, width: 8mm)),) }))
 // A list in a column has one part for each word, so it can go on in the next column.
 #let wordrows(title: [], qr: none, items: ()) = (narrow(wordhead(title, qr), glue: true), ..items.map(x => narrow(wordrow(x), gap: 0mm, chain: "words"))).flatten()
 // ---- Boxes
@@ -488,7 +499,7 @@
 }
 // The end of a unit in one band: the task and the next unit at the left, and the check at the right.
 #let ending(task: [], can: [], next: []) = grid(columns: (1fr, 1fr), column-gutter: GUT, { task; v(5.6mm, weak: false); next }, can)
-#let plaintable(rows: ()) = context { set text(size: 9.2pt); set par(leading: 0.42em); let c = accent.get(); table(columns: rows.at(0).len(), stroke: (x, y) => (bottom: if y == 0 { 1.4pt + c } else { 0.5pt + line-grey }), inset: (left: 0mm, right: 4mm, y: 1.8mm), ..rows.enumerate().map(((i, r)) => r.map(x => if i == 0 { text(weight: 700, fill: c, x) } else { x })).flatten()) }
+#let plaintable(head: true, rows: ()) = context { set text(size: 9.2pt); set par(leading: 0.42em); let c = accent.get(); table(columns: rows.at(0).len(), stroke: (x, y) => (bottom: if head and y == 0 { 1.4pt + c } else { 0.5pt + line-grey }), inset: (left: 0mm, right: 4mm, y: 1.8mm), ..rows.enumerate().map(((i, r)) => r.map(x => if head and i == 0 { text(weight: 700, fill: c, x) } else { x })).flatten()) }
 
 // Japanese pitch: a line over the parts of the word that are high, and a step where the voice falls.
 #let pitch(qr: none, items: ()) = context {
@@ -513,9 +524,12 @@
 })
 
 // Characters. The sign is large, and beside it the sound, the meaning, a help for the memory and words with it.
-#let signs(items) = items.map(x => n(gap: 3.4mm, chain: "signs", context { let c = accent.get(); grid(columns: (19mm, 1fr), column-gutter: 3.4mm,
-  if x.small { small-sign(x.sign) } else { box(width: 19mm, height: 19mm, stroke: 0.6pt + line-grey, align(center + horizon, text(size: 38pt, top-edge: "bounds", bottom-edge: "bounds", x.sign))) },
-  { set par(leading: 0.42em, spacing: 0.55em); text(size: 11pt, weight: 700, x.reading); h(1.6mm); x.meaning; if x.about != [] { parbreak(); text(size: 8.8pt, fill: quiet, x.about) }; if x.more != [] { parbreak(); text(size: 9.6pt, weight: 600, x.more) } }) }))
+#let signs(items) = {
+  let one(x, size) = context grid(columns: (size, 1fr), column-gutter: 3.4mm,
+    if x.small { small-sign(x.sign) } else { box(width: size, height: size, stroke: 0.6pt + line-grey, align(center + horizon, text(size: size * 0.7, top-edge: "bounds", bottom-edge: "bounds", x.sign))) },
+    { set par(leading: 0.42em, spacing: 0.55em); text(size: 11pt, weight: 700, x.reading); h(1.6mm); x.meaning; if x.about != [] { parbreak(); text(size: 8.8pt, fill: quiet, x.about) }; if x.more != [] { parbreak(); text(size: 9.6pt, weight: 600, x.more) } })
+  items.map(x => n(gap: 3.4mm, chain: "signs", large: if not items.any(x => x.small) { one(x, 27mm) }, one(x, 19mm)))
+}
 #let sources(head: [], body) = { label(head); v(1.6mm, weak: false); set text(size: 7.9pt, fill: quiet); set par(leading: 0.45em, spacing: 0.6em); body }
 
 // Two cards for two people. Each one sees only one side.
@@ -554,13 +568,50 @@
 
 // ---- The front and the end of the book
 
-#let toc(units) = for x in units { link(label-of(x.unit, 1), context { let (c, on) = flat.get(); block(width: 100%, above: 0mm, below: 0mm, breakable: false, stroke: (bottom: 0.5pt + line-grey), {
-  let text-of = grid(columns: (1fr, 1.25fr), column-gutter: 6mm, align: horizon, { set par(leading: 0.35em); big-type(14.5pt, x.title); linebreak(); text(size: 9.4pt, fill: quiet, x.subtitle) }, { set par(leading: 0.4em); set text(size: 8.8pt); for g in x.goals { block(above: 0mm, below: 1.3mm, grid(columns: (4.4mm, 1fr), icon("check-fat", c, size: 2.8mm), g)) } })
-  let high = calc.max(20mm, measure(block(width: FULL - 20mm, text-of)).height + 6mm)
-    place(left + horizon, box(width: 12mm, height: 12mm, fill: c, align(center + horizon, big-type(17pt, fill: on, str(x.unit)))))
-  block(width: 100%, height: high, inset: (left: 18mm, right: 2mm), align(horizon, text-of))
-}) }) }
-#let cast(items: ()) = grid(columns: (1fr,) * 2, column-gutter: GUT, row-gutter: 6mm, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (24mm, 1fr), column-gutter: 4mm, box(width: 24mm, height: 24mm, clip: true, fill: if p.face != none { white } else { pale(c, 20%) }, stroke: 1pt + ink, radius: 50%, image(if p.face != none { p.face } else { "icons/person.svg" }, width: 24mm, height: 24mm, fit: "cover")), { set par(leading: 0.45em); big-type(15pt, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: 9.4pt, p.about) })) }))
+// A unit in the contents. `wide` is a line over the full page with the goals. The shorter forms stand in two columns, because the goals are also at the start of the unit.
+#let entry(x, form) = link(label-of(x.unit, 1), context {
+  let (c, on) = flat.get()
+  let f = (wide: (20mm, 12mm, 14.5pt, 9.4pt, 17pt), high: (22mm, 12mm, 14pt, 9.8pt, 16pt), pair: (18mm, 11mm, 13pt, 9.4pt, 15pt), tight: (12.8mm, 8.4mm, 12pt, 8.8pt, 12pt)).at(form)
+  let name = { set par(leading: 0.35em); big-type(f.at(2), x.title); linebreak(); text(size: f.at(3), fill: quiet, x.subtitle) }
+  let goals = { set par(leading: 0.4em); set text(size: 8.8pt); for g in x.goals { block(above: 0mm, below: 1.3mm, grid(columns: (4.4mm, 1fr), icon("check-fat", c, size: 2.8mm), g)) } }
+  let all = if form == "wide" { grid(columns: (1fr, 1.25fr), column-gutter: 6mm, align: horizon, name, goals) } else { name }
+  let (from, width) = (f.at(1) + if form == "tight" { 3.6mm } else { 5mm }, if form == "wide" { FULL } else { COL })
+  let high = calc.max(f.at(0), measure(block(width: width - from - 2mm, all)).height + f.at(0) * 0.25)
+  block(width: 100%, height: high, spacing: 0pt, stroke: (bottom: 0.5pt + line-grey), {
+    place(left + horizon, box(width: f.at(1), height: f.at(1), fill: c, align(center + horizon, big-type(f.at(4), fill: on, str(x.unit)))))
+    place(left + horizon, dx: from, block(width: width - from - 2mm, all))
+  })
+})
+#let toc(units, form) = if form == "wide" { for x in units { entry(x, form) } } else {
+  let k = calc.ceil(units.len() / 2)
+  grid(columns: (1fr, 1fr), column-gutter: GUT, ..range(units.len()).map(i => entry(units.at(if calc.even(i) { calc.quo(i, 2) } else { k + calc.quo(i, 2) }), form)))
+}
+// The people of the book. They are larger if they have a page of their own.
+#let cast(items, form: "small") = {
+  let (across, face, name, about, gap) = (one: (1, 48mm, 20pt, 12pt, 12mm), large: (2, 40mm, 16pt, 10.8pt, 20mm), middle: (2, 32mm, 16pt, 10.4pt, 10mm), small: (2, 24mm, 15pt, 9.4pt, 6mm)).at(form)
+  grid(columns: (1fr,) * across, column-gutter: GUT, row-gutter: gap, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (face, 1fr), column-gutter: 4mm, box(width: face, height: face, clip: true, fill: if p.face != none { white } else { pale(c, 20%) }, stroke: 1pt + ink, radius: 50%, image(if p.face != none { p.face } else { "icons/person.svg" }, width: face, height: face, fit: "cover")), { set par(leading: 0.45em); big-type(name, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: about, p.about) })) }))
+}
+// The contents and the people. They share one page if they have room there, and if not, the people have a page of their own. No list leaves a small rest for the next page.
+#let front(contents: [], people: [], units: (), items: ()) = context {
+  let part(title, body) = { block(spacing: 0pt, big-type(20pt, fill: accent.get(), title)); v(5mm, weak: false); block(spacing: 0pt, width: 100%, body) }
+  let fits(body) = measure(block(width: FULL, body)).height <= AREA - 1mm
+  let split(xs, k) = xs.chunks(calc.max(1, calc.ceil(xs.len() / k)))
+  // The first form that has room, on as few pages as possible.
+  let set-on-pages(title, xs, forms) = {
+    for k in range(1, xs.len() + 1) {
+      for form in forms {
+        let pages = split(xs, k).enumerate().map(((i, some)) => if i == 0 { part(title, form(some)) } else { form(some) })
+        if pages.all(fits) { return pages }
+      }
+    }
+    ()
+  }
+  for form in ("wide", "pair") {
+    let all = { part(contents, toc(units, form)); if items != () { v(10mm, weak: false); part(people, cast(items)) } }
+    if fits(all) { return all }
+  }
+  (set-on-pages(contents, units, ("wide", "high", "pair", "tight").map(form => some => toc(some, form))) + set-on-pages(people, items, (if items.len() < 5 { ("one",) } + ("large", "middle", "small")).map(form => some => cast(some, form: form)))).join(pagebreak())
+}
 #let part(body) = { show heading: it => context big-type(26pt, fill: accent.get(), it.body); block(below: 6mm, heading(level: 1, body)) }
 #let answers(title: [], items: ()) = block(breakable: false, above: 3.6mm, below: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
 #let wordlist(items: ()) = {

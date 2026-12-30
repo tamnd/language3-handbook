@@ -1,0 +1,23 @@
+id: sjn/word-teng-paenui
+file: word-teng-paenui.svg
+title: 'Tengwar: paenui'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 369
+height: 163
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word paenui in tengwar.'
+  vi: 'Từ paenui viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 paenui。
+people: 'no'
+language: sjn
+role: icon
+sha256: 2811c34a4a28c9f23f2c2db7b6e71052266cd4da558e92582bf395867b33c1d0
+retrieved: '2026-12-31'

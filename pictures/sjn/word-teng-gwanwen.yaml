@@ -1,0 +1,23 @@
+id: sjn/word-teng-gwanwen
+file: word-teng-gwanwen.svg
+title: 'Tengwar: gwanwen'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 591
+height: 162
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word gwanwen in tengwar.'
+  vi: 'Từ gwanwen viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 gwanwen。
+people: 'no'
+language: sjn
+role: icon
+sha256: d752d93af0fa4068a09e7d652c54955adfaffd3e66a209dbbe32c81a16172d01
+retrieved: '2026-12-31'

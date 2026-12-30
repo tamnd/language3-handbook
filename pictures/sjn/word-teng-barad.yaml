@@ -1,0 +1,23 @@
+id: sjn/word-teng-barad
+file: word-teng-barad.svg
+title: 'Tengwar: barad'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 352
+height: 162
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word barad in tengwar.'
+  vi: 'Từ barad viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 barad。
+people: 'no'
+language: sjn
+role: icon
+sha256: e71e208e17106d1a6bcd43d7866b2066c851e9fcfeefbd660a87ebed650baf66
+retrieved: '2026-12-31'
