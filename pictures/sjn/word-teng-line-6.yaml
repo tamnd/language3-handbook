@@ -1,0 +1,23 @@
+id: sjn/word-teng-line-6
+file: word-teng-line-6.svg
+title: 'Tengwar: Haer i aear, and i ven.'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 477
+height: 318
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word Haer i aear, and i ven. in tengwar.'
+  vi: 'Từ Haer i aear, and i ven. viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 Haer i aear, and i ven.。
+people: 'no'
+language: sjn
+role: line
+sha256: c569380a4b6fb74d3a4ce13fdff1a6e557ac758078597f06615c7e01a2f171f5
+retrieved: '2026-12-31'

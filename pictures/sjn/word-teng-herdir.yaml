@@ -1,0 +1,23 @@
+id: sjn/word-teng-herdir
+file: word-teng-herdir.svg
+title: 'Tengwar: herdir'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 363
+height: 175
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word herdir in tengwar.'
+  vi: 'Từ herdir viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 herdir。
+people: 'no'
+language: sjn
+role: icon
+sha256: 4ee3663bbab9c96eb925cf7c267fa0d13dafd3eb58f61b53afe1a4524773a1cb
+retrieved: '2026-12-31'

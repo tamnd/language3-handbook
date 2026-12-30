@@ -1,0 +1,23 @@
+id: sjn/word-teng-gwing
+file: word-teng-gwing.svg
+title: 'Tengwar: gwing'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 364
+height: 162
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word gwing in tengwar.'
+  vi: 'Từ gwing viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 gwing。
+people: 'no'
+language: sjn
+role: icon
+sha256: 5054b3a8290f7aacdd393a47fcbff077b7db35803faf6aaac57c5122ce82e5c1
+retrieved: '2026-12-31'

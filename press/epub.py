@@ -132,7 +132,8 @@ class Epub:
 
     def b_table(self, b, u):
         head, *rows = b.lines
-        return "<table><thead><tr>" + "".join(f"<th>{self.x(c)}</th>" for c in head) + "</tr></thead><tbody>" + "".join("<tr>" + "".join(f"<td>{self.x(c)}</td>" for c in r) + "</tr>" for r in rows) + "</tbody></table>"
+        top = "<thead><tr>" + "".join(f"<th>{self.x(c)}</th>" for c in head) + "</tr></thead>" if any(head) else ""       # a table without a head has a row of empty cells
+        return f"<table>{top}<tbody>" + "".join("<tr>" + "".join(f"<td>{self.x(c)}</td>" for c in r) + "</tr>" for r in rows) + "</tbody></table>"
 
     def lab(self, text):
         return f'<p class="lab">{self.x(text)}</p>'
@@ -215,7 +216,8 @@ class Epub:
         items = []
         for line in filter(str.strip, b.lines):
             word, reading, meaning, example, pic = self.book.word(line)
-            items.append(f"<dt>{self.drawing(pic, 'pic', '')}{self.t(word)}" + (f' <span class="r">{self.x(reading)}</span>' if reading else "") + f"</dt><dd>{self.x(meaning)}" + (f'<br/><span class="x">{self.x(example)}</span>' if example else "") + "</dd>")
+            wide = self.book.wide(pic)
+            items.append(f"<dt>{'' if wide else self.drawing(pic, 'pic', '')}{self.t(word)}" + (f' <span class="r">{self.x(reading)}</span>' if reading else "") + f"</dt><dd>{self.x(meaning)}" + (f'<br/><span class="x">{self.x(example)}</span>' if example else "") + (f"<br/>{self.drawing(pic, 'longpic', '')}" if wide else "") + "</dd>")
         return self.lab(b.title) + self.sound(b) + f'<dl>{"".join(items)}</dl>'
 
     def b_note(self, b, u):

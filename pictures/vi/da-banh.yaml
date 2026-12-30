@@ -1,0 +1,23 @@
+id: vi/da-banh
+file: da-banh.svg
+title: 'Phosphor: soccer-ball'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a football.'
+  vi: 'Biểu tượng: một quả bóng đá.'
+  zh: 图标：一个足球。
+people: 'no'
+language: vi
+role: icon
+sha256: aa7f09f21889cc3e50ca399ddbf4e93b0b8114e943f718bf9ec310b0e89ca8bf
+retrieved: '2026-12-30'
