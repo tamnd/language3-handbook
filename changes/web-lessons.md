@@ -1,0 +1,1 @@
+- Added: The command `python -m press.web` writes each unit of a course book as a JSON file for the online lessons. [docs/web-lessons.md](docs/web-lessons.md) describes the form.

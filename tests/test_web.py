@@ -1,0 +1,101 @@
+"""Tests of the JSON files for the online lessons."""
+
+import json
+import pathlib
+import tempfile
+import unittest
+
+from press import lesson, web
+from press.book import Book
+
+ROOT = pathlib.Path(__file__).parent.parent
+FOLDERS = sorted(x.parent for x in (ROOT / "books").rglob("book.yaml"))
+
+
+def one(text, learner="en"):
+    return web.block(lesson.blocks(text.split("\n"))[0], learner)
+
+
+def right(text, gaps=1, learner="en"):
+    return [["".join(x) for x in way] for way in web.answer(text, learner, gaps)["right"]]
+
+
+class Answers(unittest.TestCase):
+    def test_one_answer(self):
+        self.assertEqual(right("1. *anh*"), [["anh"]])
+        self.assertEqual(right("2. *Em tên gì?* A reason with *gì*."), [["Em tên gì?"]])
+
+    def test_more_answers(self):
+        self.assertEqual(right("1. *Chị tên là Hoa.* Also right: *Tên chị là Hoa.*"), [["Chị tên là Hoa."], ["Tên chị là Hoa."]])
+        self.assertEqual(right("1. *Fēlīx sum.* or *Mihi nōmen est Fēlīx.*"), [["Fēlīx sum."], ["Mihi nōmen est Fēlīx."]])
+        self.assertEqual(right("1. *a*. Cũng đúng: *an*.", learner="vi"), [["a"], ["an"]])
+
+    def test_an_answer_for_each_gap(self):
+        self.assertEqual(right("4. *a*, *She's*. *Woman* is a word.", 2), [["a", "She’s"]])
+        self.assertEqual(right("4. *a*.", 2), [])
+
+    def test_free_answer(self):
+        self.assertEqual(right("1. *Trà đá*, iced tea."), [["Trà đá"]])
+        self.assertEqual(right("2. Milk."), [])
+
+
+class Blocks(unittest.TestCase):
+    def test_spans(self):
+        self.assertEqual(web.spans("Say *{日本|にほん}* ___ **now**"), ["Say ", {"target": [{"ruby": ["日本", "にほん"]}]}, " ", {"blank": 3}, " ", {"strong": ["now"]}])
+
+    def test_talk(self):
+        b = one("::: talk Hello\nanna: Dạ! | Yes! | dạ = yes\n:::")
+        self.assertEqual(b["rows"], [{"who": "anna", "text": ["Dạ!"], "meaning": ["Yes!"], "glosses": [{"text": ["dạ"], "meaning": ["yes"]}]}])
+
+    def test_words(self):
+        b = one("::: words People\n你好 (nǐ hǎo) | hello | *你好！* | hello-1\n:::")
+        self.assertEqual(b["rows"], [{"text": ["你好"], "reading": ["nǐ hǎo"], "meaning": ["hello"], "example": [{"target": ["你好！"]}], "picture": "hello-1"}])
+
+    def test_pattern(self):
+        b = one("::: pattern\nEm | tên | gì?\nyou | name | what\n+ Em | tên | là Anna.\n+ Em\n:::")
+        self.assertEqual((b["parts"], b["meanings"]), ([["Em"], ["tên"], ["gì?"]], [["you"], ["name"], ["what"]]))
+        self.assertEqual(b["more"], [[["Em"], ["tên"], ["là Anna."]], [["Em"], [], []]])
+
+    def test_exercise(self):
+        b = one("::: exercise A\nChoose.\nlisten: x / y\nbank: a / b\n1. ___\n2. ___ c\n= 1. *a*\n= 2. *b*\n:::")
+        self.assertEqual(b["bank"], [["a"], ["b"]])
+        self.assertEqual([x["heard"] for x in b["items"]], [["x"], ["y"]])
+        self.assertEqual([x["answer"]["right"] for x in b["items"]], [[[["a"]]], [[["b"]]]])
+        self.assertEqual(b["text"][0]["rows"], [["Choose."]])
+
+    def test_real(self):
+        b = one("::: real chat | Lan\nChào!\nChào em! | me\n:::")
+        self.assertEqual((b["form"], b["title"], b["rows"]), ("chat", ["Lan"], [{"text": ["Chào!"]}, {"text": ["Chào em!"], "me": True}]))
+
+
+class Units(unittest.TestCase):
+    def test_all_units(self):
+        """Each block of each unit has a form, and its data can go into a file."""
+        for folder in FOLDERS:
+            book = Book(folder)
+            for x in book.lessons:
+                with self.subTest(x.path):
+                    data = web.unit(book, x)
+                    self.assertEqual(data, json.loads(json.dumps(data)))
+                    self.assertEqual([b["skill"] for b in data["blocks"] if b["kind"] == "step"], list(lesson.SKILLS))
+                    self.assertTrue(all(b["track"] in data["tracks"] for b in data["blocks"] if "track" in b))
+                    for b in data["blocks"]:
+                        if b["kind"] == "talk":
+                            self.assertEqual(len(b["rows"]), len(data["tracks"][b["track"]]["lines"]))
+
+    def test_sound(self):
+        book = Book(FOLDERS[0])
+        with tempfile.TemporaryDirectory() as folder:
+            book.audio = pathlib.Path(folder)
+            track = {"id": "01-01", "lines": [{"text": "a"}]}
+            self.assertIsNone(web.sound(book, track))
+            (book.audio / "01-01.m4a").write_bytes(b"")
+            times = book.audio / "01-01.json"
+            times.write_text(json.dumps({"cues": [{"text": "a", "start": 1, "end": 2}], "speakers": {"x": {"credit": "A voice"}}}))
+            self.assertEqual(web.sound(book, track), {"file": f"{book.target}/01-01.m4a", "times": [[1, 2]], "credit": ["A voice"]})
+            times.write_text(json.dumps({"cues": [{"text": "b", "start": 1, "end": 2}]}))
+            self.assertIsNone(web.sound(book, track))
+
+
+if __name__ == "__main__":
+    unittest.main()
