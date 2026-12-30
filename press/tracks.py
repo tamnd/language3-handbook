@@ -2,7 +2,7 @@
 
 import re
 
-from .lesson import fields, inline, plain, task_parts
+from .lesson import fields, inline, plain, song_parts, task_parts
 
 SITE = "https://language3.tamnd.com/listen"
 
@@ -40,6 +40,8 @@ def lines_of(block, book):
         return [(narrator, fields(x, 1)[0], 1.2) for x in rows]
     if block.kind == "story":
         return [(narrator, fields(x, 1)[0], 0.7) for x in rows]
+    if block.kind == "song":
+        return [(narrator, a, 0.9 if i + 1 < len(v) else 1.8) for v in song_parts(block.lines)[0] for i, (a, _) in enumerate(v)]
     if block.kind in ("exercise", "try"):
         return [(narrator, x, 2.5) for x in task_parts(block.lines)[4]]
     return []

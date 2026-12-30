@@ -3,7 +3,7 @@
 import pathlib
 import unittest
 
-from press import lesson, order, puzzle, tracks
+from press import check, lesson, order, puzzle, tracks
 from press.book import Book
 from press.typ import Writer
 
@@ -42,6 +42,37 @@ class Lesson(unittest.TestCase):
         self.assertEqual((table.kind, tracks.lines_of(table, book)), ("table", []))
 
 
+class Song(unittest.TestCase):
+    TEXT = ["::: song *Ad corvum* | At the raven", "corve, veni | raven, come", "corve, mane | raven, stay", "", "nox est | it is night", "by: Language 3.0, CC BY-SA 4.0", ":::"]
+
+    def faults(self, lines):
+        book = Book(ROOT / "books/vi/en/a1")
+        unit = book.lessons[0]
+        return [text for _, text in check.faults(book, lesson.Lesson(unit.path, unit.head, [*unit.blocks, *lesson.blocks(lines)]))]
+
+    def test_verses(self):
+        verses, by = lesson.song_parts(lesson.blocks(self.TEXT)[0].lines)
+        self.assertEqual(([len(v) for v in verses], verses[1], by), ([2, 1], [("nox est", "it is night")], "Language 3.0, CC BY-SA 4.0"))
+
+    def test_the_voice_waits_after_a_verse(self):
+        lines = tracks.lines_of(lesson.blocks(self.TEXT)[0], Book(ROOT / "books/vi/en/a1"))
+        self.assertEqual([(text, gap) for _, text, gap in lines], [("corve, veni", 0.9), ("corve, mane", 1.8), ("nox est", 1.8)])
+
+    def test_check(self):
+        self.assertEqual(self.faults(self.TEXT), [])
+        self.assertIn("a line of a song has its translation after it", self.faults([*self.TEXT[:1], "corve, veni", *self.TEXT[2:]]))
+        self.assertTrue(any("by:" in x for x in self.faults([*self.TEXT[:-2], ":::"])))
+        self.assertTrue(any("title" in x for x in self.faults(["::: song", *self.TEXT[1:]])))
+
+
+class Sign(unittest.TestCase):
+    def test_the_title_does_not_stand_two_times(self):
+        def title(head):
+            return lesson.real_parts(lesson.blocks([head, "QUÁN CHÚ BẢY", "HÔM NAY", ":::"])[0])[1]
+        self.assertEqual(title("::: real sign | Quán Chú Bảy"), "")
+        self.assertEqual(title("::: real sign | Over the door"), "Over the door")
+
+
 class Order(unittest.TestCase):
     """The list of all words has the order of a dictionary of its language."""
 
@@ -70,7 +101,7 @@ class Pages(unittest.TestCase):
         """A block that is a part of the pages must not stand inside a text, because then the reader sees its code."""
         for folder in sorted(x.parent for x in (ROOT / "books").glob("*/*/*/book.yaml")):
             text = Writer(Book(folder, ROOT / "pictures")).write()
-            for name in ("wordrows", "talk", "story", "step", "exercise"):
+            for name in ("wordrows", "talk", "story", "step", "exercise", "ending"):
                 self.assertNotIn(f"[{name}(", text, folder)
 
 

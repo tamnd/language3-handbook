@@ -116,7 +116,7 @@
 }
 
 // What it costs to cut a block: between the two columns of a page, between two pages, and more if fewer than two items stand alone.
-#let cuts = (talk: (3, 30, 12), words: (6, 40, 12), story: (1, 12, 6), signs: (1, 4, 4), parts: (0, 16, 0))
+#let cuts = (talk: (3, 30, 12), words: (6, 40, 12), story: (1, 12, 6), signs: (1, 4, 14), parts: (0, 16, 0))
 
 // Sets the parts of a unit on pages. It tries all good places for the end of a page and takes the way with few pages, equal pages, and few cuts in a block. The numbers in it are in mm.
 #let flow(unit: "", running: [], own: none, items) = context {
@@ -151,7 +151,7 @@
     let g = atoms.at(i)
     if g.kind == "step" { return 0 }
     if i > 0 and (atoms.at(i - 1).kind == "step" or atoms.at(i - 1).hold) { return 200 }
-    if g.chain == none or g.at == 0 { return if way == 0 { 0 } else { 6 } }
+    if g.chain == none or g.at == 0 { return if way == 0 { 0 } else if g.h < 14 { 30 } else { 6 } }      // a short remark stays on the page of the thing that it is about
     let c = cuts.at(g.chain)
     if g.tail { return if way == 0 { 0 } else { 25 } }
     c.at(way) + if calc.min(g.at, g.of - g.at) < 2 { c.at(2) * (1 + 2 * way) } else { 0 }
@@ -336,7 +336,8 @@
 // ---- A dialogue. Each line is a part, so the talk can go on in the second column.
 
 #let tint(i, c) = (soft, pale(c, 9%), rgb("#F8F6F1"), pale(c, 16%)).at(calc.rem(i, 4))
-#let face(p, i, c, size: 13mm, flip: false) = box(width: size, height: size, radius: 50%, clip: true, fill: if p.face != none { white } else { tint(i, c) }, stroke: 0.8pt + ink, if p.face != none { scale(x: if flip { -100% } else { 100% }, image(p.face, width: size, height: size, fit: "cover")) } else { align(center + horizon, big-type(size * 0.56, fill: if i == 0 { quiet } else { c }, p.initial)) })
+// A person without a drawing gets a quiet outline.
+#let face(p, i, c, size: 13mm, flip: false) = box(width: size, height: size, radius: 50%, clip: true, fill: if p.face != none { white } else { tint(i, c) }, stroke: 0.8pt + ink, scale(x: if flip { -100% } else { 100% }, image(if p.face != none { p.face } else { "icons/person.svg" }, width: size, height: size, fit: "cover")))
 #let glosses(xs) = { set text(size: 7.9pt); set par(leading: 0.45em); xs.map(x => box[#text(weight: 700, x.at(0)) #text(fill: quiet, x.at(1))]).join([#h(2.2mm) ]) }
 #let bubble(l, people, first) = context {
   let p = people.at(l.person); let i = l.person; let c = accent.get(); let left-side = i == first; let fill = tint(i, c)
@@ -459,6 +460,14 @@
   n(glue: true, headline(qr, context { set par(leading: 0.3em); big-type(18pt, fill: accent.get(), title); linebreak(); v(0.6mm); text(size: 9pt, fill: quiet, translation) }))
   for (i, p) in paras.enumerate() { n(gap: if i == 0 { 3.4mm } else { 3.2mm }, chain: "story", stack(spacing: 1.7mm, text(size: 11.3pt, { set par(leading: 0.56em); p.target }), ..if p.notes.len() > 0 { (glosses(p.notes),) })) }
 }
+// A song or a poem. Each line has its translation beside it, and there is air between the lines and between the verses.
+#let song(title: [], translation: [], qr: none, by: [], verses: ()) = {
+  block(spacing: 0pt, headline(qr, context { set par(leading: 0.3em); big-type(18pt, fill: accent.get(), title); linebreak(); v(0.6mm); text(size: 9pt, fill: quiet, translation) }))
+  set par(leading: 0.42em)
+  grid(columns: 2, column-gutter: 7mm, inset: (x, y) => (top: if y == 0 { 4.6mm } else { 3mm }), align: bottom,
+    ..verses.enumerate().map(((i, v)) => (if i > 0 { (grid.cell(colspan: 2, inset: 0mm, box(height: 2.4mm)),) } else { () }) + v.map(l => (text(size: 11.3pt, weight: 600, l.at(0)), text(size: 9pt, fill: quiet, l.at(1))))).flatten())
+  if by != [] { block(above: 4.6mm, below: 0mm, text(size: 7.9pt, fill: quiet, by)) }
+}
 #let can(head: [], about: [], times: (), items: ()) = context {
   let c = skills.task.at(0); let k = times.len()
   block(spacing: 0pt, big-type(13pt, fill: c, head)); block(above: 2.4mm, below: 1mm, text(size: 8.8pt, fill: quiet, about))
@@ -498,7 +507,12 @@
 #let real(kind: "sign", title: [], rows: ()) = align(center, {
   set par(leading: 0.42em, spacing: 0.6em)
   let line-of(r, size, ..more) = grid(columns: (1fr, auto), column-gutter: 3mm, text(size: size, weight: 600, r.at(0)), text(size: size, weight: 600, ..more, r.at(1, default: [])))
-  if kind == "sign" { for r in rows { block(above: 0mm, below: 2mm, fill: rgb("#0B5CAD"), inset: 1mm, block(stroke: 1pt + white, inset: (x: 7mm, y: 4mm), { set text(fill: white); text(size: 16pt, weight: 700, r.at(0)); if r.at(1, default: []) != [] { linebreak(); text(size: 10pt, r.at(1)) } })) } }
+  if kind == "sign" { block(fill: rgb("#0B5CAD"), inset: 1.2mm, block(stroke: 1pt + white, inset: (x: 7mm, top: 4.6mm, bottom: 5mm), {
+    set text(fill: white)
+    if title != [] { block(above: 0mm, below: 4mm, text(size: 8.8pt, title)) }
+    if rows.any(r => r.at(1, default: []) != []) { grid(columns: 2, column-gutter: 8mm, row-gutter: 3mm, align: (left + bottom, right + bottom), ..rows.map(r => if r.at(1) != [] { (text(size: 13pt, weight: 700, r.at(0)), text(size: 11pt, r.at(1))) } else { (grid.cell(colspan: 2, text(size: 13pt, weight: 700, r.at(0))),) }).flatten()) }
+    else { for (i, r) in rows.enumerate() { block(above: 0mm, below: if i + 1 < rows.len() { 3mm } else { 0mm }, text(size: if i == 0 { 16pt } else { 13pt }, weight: 700, r.at(0))) } }
+  })) }
   else if kind == "menu" { block(width: 78mm, fill: rgb("#26352F"), inset: 1.6mm, block(width: 100%, stroke: 0.8pt + rgb("#C9B27A"), inset: 5mm, align(left, { set text(fill: rgb("#fff6e3")); block(below: 4mm, big-type(17pt, fill: sun, title)); for r in rows { block(above: 0mm, below: 2.6mm, line-of(r, 11.4pt, fill: sun)) } }))) }
   else if kind == "chat" { context block(width: 74mm, radius: 4mm, fill: rgb("#20242A"), inset: (x: 1.8mm, y: 4mm), block(width: 100%, fill: soft, align(left, { block(width: 100%, spacing: 0pt, fill: white, inset: (x: 3.4mm, y: 2.6mm), text(size: 9.6pt, weight: 700, title)); block(width: 100%, inset: 3.4mm, { for r in rows { let mine = r.at(1, default: []) != []; align(if mine { right } else { left }, block(above: 0mm, below: 1.8mm, radius: 1.6mm, fill: if mine { accent.get() } else { white }, inset: (x: 3mm, y: 2.1mm), text(size: 10.4pt, weight: 500, fill: if mine { white } else { ink }, align(left, r.at(0))))) } }) }))) }
   else if kind == "ticket" { block(width: 80mm, fill: soft, align(left, { block(width: 100%, spacing: 0pt, fill: ink, inset: (x: 5mm, y: 3mm), text(size: 11.4pt, weight: 700, fill: white, title)); block(width: 100%, inset: (x: 5mm, y: 4.4mm), { for r in rows { block(above: 0mm, below: 2.2mm, line-of(r, 11pt)) } }) })) }
@@ -528,7 +542,7 @@
     place(left + horizon, box(width: 12mm, height: 12mm, fill: c, align(center + horizon, big-type(17pt, fill: on, str(x.unit)))))
   block(width: 100%, height: high, inset: (left: 18mm, right: 2mm), align(horizon, text-of))
 }) }) }
-#let cast(items: ()) = grid(columns: (1fr,) * 2, column-gutter: GUT, row-gutter: 6mm, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (24mm, 1fr), column-gutter: 4mm, box(width: 24mm, height: 24mm, clip: true, fill: if p.face != none { white } else { pale(c, 20%) }, stroke: 1pt + ink, radius: 50%, if p.face != none { image(p.face, width: 24mm, height: 24mm, fit: "cover") } else { align(center + horizon, big-type(30pt, fill: c, p.initial)) }), { set par(leading: 0.45em); big-type(15pt, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: 9.4pt, p.about) })) }))
+#let cast(items: ()) = grid(columns: (1fr,) * 2, column-gutter: GUT, row-gutter: 6mm, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (24mm, 1fr), column-gutter: 4mm, box(width: 24mm, height: 24mm, clip: true, fill: if p.face != none { white } else { pale(c, 20%) }, stroke: 1pt + ink, radius: 50%, image(if p.face != none { p.face } else { "icons/person.svg" }, width: 24mm, height: 24mm, fit: "cover")), { set par(leading: 0.45em); big-type(15pt, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: 9.4pt, p.about) })) }))
 #let part(body) = { show heading: it => context big-type(26pt, fill: accent.get(), it.body); block(below: 6mm, heading(level: 1, body)) }
 #let answers(title: [], items: ()) = block(breakable: false, above: 3.6mm, below: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
 #let wordlist(items: ()) = {

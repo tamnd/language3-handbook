@@ -9,7 +9,7 @@ import re
 import sys
 
 from .book import Book
-from .lesson import SKILLS, LessonError, fields, plain, task_parts, write_parts
+from .lesson import SKILLS, LessonError, fields, plain, song_parts, task_parts, write_parts
 from .puzzle import square
 
 REAL = ("sign", "menu", "chat", "ticket", "note")
@@ -86,6 +86,18 @@ def faults(book, lesson):
                 yield b.line, "an exercise has a title"
         elif b.kind == "real" and b.title not in REAL:
             yield b.line, "the kind is one of " + ", ".join(REAL)
+        elif b.kind == "song":
+            verses, by = song_parts(b.lines)
+            count = sum(map(len, verses))
+            if not b.title or not b.args:
+                yield b.line, "a song has a title and its translation"
+            if not 2 <= count <= 16:
+                yield b.line, f"{count} lines; a song has 2 to 16"
+            if not by:
+                yield b.line, "a song has a line by: with the maker and the licence, or the words public domain"
+            for n, x in rows:
+                if not x.startswith("by: ") and (len(x.split(" | ")) != 2 or not all(fields(x, 2))):
+                    yield n, "a line of a song has its translation after it"
         elif b.kind == "write" and not write_parts(b.lines)[2]:
             yield b.line, "a text to write has an example for the key"
         elif b.kind == "role" and sum(not x.startswith("- ") for _, x in rows) != 2:
@@ -111,7 +123,7 @@ def main(folders):
                 print(f"{lesson.path}:{line}: {message}")
                 count += 1
             unit = lesson.head["unit"]
-            said = [(t["kind"], x["speaker"], x["text"]) for t in book.tracks.values() if t["id"].startswith(f"{unit:02}-") and t["kind"] in ("talk", "story") for x in t["lines"]]
+            said = [(t["kind"], x["speaker"], x["text"]) for t in book.tracks.values() if t["id"].startswith(f"{unit:02}-") and t["kind"] in ("talk", "story", "song") for x in t["lines"]]
             other, first = sound.setdefault((book.target, folder.name, unit), (lesson.path, said))
             if first != said:
                 a, b = next(((a, b) for a, b in zip(first, said) if a != b), (f"{len(first)} lines", f"{len(said)} lines"))

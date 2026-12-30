@@ -6,7 +6,7 @@ import re
 
 import yaml
 
-BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story",
+BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story", "song",
           "culture", "task", "can", "next", "signs", "sources", "role", "real", "write", "puzzle", "smile"}
 SKILLS = ("listen", "words", "build", "speak", "read", "write")      # the steps of a unit
 QUOTES = {"en": "“”‘’", "vi": "“”‘’", "zh": "“”‘’"}
@@ -145,6 +145,28 @@ def write_parts(lines):
         else:
             text.append(line)
     return text, start, answer, n
+
+
+def real_parts(b):
+    """A thing from life: its kind, its title and its rows. The title goes away if the first line of a sign says the same."""
+    kind, title = b.title, b.args[0] if b.args else ""
+    rows = [fields(x, 2)[:2] for x in b.lines if x.strip()]
+    if kind == "sign" and rows and plain(title).lower() == plain(rows[0][0]).lower():
+        title = ""
+    return kind, title, rows
+
+
+def song_parts(lines):
+    """A song or a poem: the verses, each with its lines and their translations, and who made it. An empty line ends a verse."""
+    verses, by = [[]], ""
+    for line in lines:
+        if line.startswith("by: "):
+            by = line[4:]
+        elif line.strip():
+            verses[-1].append(tuple(fields(line, 2)[:2]))
+        elif verses[-1]:
+            verses.append([])
+    return [v for v in verses if v], by
 
 
 INLINE = re.compile(r"\*\*(?P<strong>.+?)\*\*|\*(?P<target>.+?)\*|`(?P<key>.+?)`|\[(?P<text>[^\]]+)\]\((?P<url>[^)]+)\)|\{(?P<base>[^|{}]+)\|(?P<ruby>[^{}]+)\}|(?P<blank>_{3,})|_(?P<em>[^_]+)_")

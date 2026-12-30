@@ -13,7 +13,7 @@ import unicodedata
 
 from . import lesson
 from .book import Book
-from .lesson import LessonError, fields, plain, task_parts, write_parts
+from .lesson import LessonError, fields, plain, song_parts, task_parts, write_parts
 
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
@@ -91,6 +91,8 @@ def spoken(b):
         return [("see", plain(fields(x.partition(": ")[2], 1)[0])) for x in rows]
     if b.kind in ("story", "examples", "ladder", "tones", "pitch", "signs"):
         return [("see", plain(fields(x, 1)[0])) for x in rows]
+    if b.kind == "song":
+        return [("see", plain(a)) for v in song_parts(b.lines)[0] for a, _ in v]
     if b.kind == "pattern":
         return [("see", plain(x.removeprefix("+ ").replace(" | ", " "))) for i, x in enumerate(rows) if i != 1]
     if b.kind == "real":
@@ -264,7 +266,7 @@ def check(book, unit, before):
     for b in blocks:
         if b.kind in ("picture", "pictures") or b.kind == "step" and len(b.args) > 1 or b.kind == "story" and len(b.args) > 1 or b.kind == "culture" and b.args:
             say(faults, b.line, "the units have no photos; take the picture away")
-        if b.kind in ("talk", "story", "words", "examples", "real", "table"):
+        if b.kind in ("talk", "story", "song", "words", "examples", "real", "table"):
             continue
         for i, x in enumerate([b.title, *b.lines]):
             text = TARGET.sub("", x) if isinstance(x, str) else ""

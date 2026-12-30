@@ -7,7 +7,7 @@ import re
 import uuid
 import zipfile
 
-from .lesson import blocks, changes, fields, glosses, inline, plain, task_parts, write_parts
+from .lesson import blocks, changes, fields, glosses, inline, plain, real_parts, song_parts, task_parts, write_parts
 from .puzzle import square
 from .tracks import SITE
 
@@ -99,6 +99,14 @@ class Epub:
         alt = self.book.record(name)[1].get("alt", {}).get(self.book.learner, "") if alt is None else alt
         return f'<img class="{kind}" src="{out}" alt="{e(alt)}"/>'
 
+    def face(self, who, kind="face"):
+        """The face of a person, or a quiet outline if there is no drawing of the person yet."""
+        found = self.drawing("face-" + who, kind, "")
+        if found:
+            return found
+        self.files["images/person.svg"] = (HERE / "icons" / "person.svg").read_bytes()
+        return f'<img class="{kind}" src="images/person.svg" alt=""/>'
+
     # Blocks
 
     def flow(self, lines, u):
@@ -158,7 +166,7 @@ class Epub:
             target, mean, notes = fields(rest, 3)[:3]
             name = self.x(self.book.people[who]["name"])
             side = "" if who == first else " other"
-            out.append(f'<div class="line p{people.index(who) % 6}{side}">{self.drawing("face-" + who, "face", "")}<div class="says"><p class="who">{name}</p><p class="say3">{self.t(target)}</p></div>{self.notes(notes)}</div>')
+            out.append(f'<div class="line p{people.index(who) % 6}{side}">{self.face(who)}<div class="says"><p class="who">{name}</p><p class="say3">{self.t(target)}</p></div>{self.notes(notes)}</div>')
             meaning.append(f"<p><strong>{name}</strong> {self.x(mean)}</p>")
         title = self.t(b.title) if b.args and b.args[0] == "target" else self.x(b.title)
         return f'<h3>{title}</h3>{self.sound(b)}{"".join(out)}<div class="meaning">{self.lab(self.labels["translation"])}{"".join(meaning)}</div>'
@@ -173,8 +181,7 @@ class Epub:
         return "".join(f'<div class="card p{i}"><h4>{self.x(a)}</h4>{self.flow(rest, u)}</div>' for i, (a, rest) in enumerate(cards))
 
     def b_real(self, b, u):
-        kind, title = (b.title, b.args[0]) if b.args else (b.title, "")
-        rows = [fields(x, 2)[:2] for x in b.lines if x.strip()]
+        kind, title, rows = real_parts(b)
         head = f"<h4>{self.t(title)}</h4>" if title else ""
         if kind == "chat":
             body = "".join(f'<p class="{"mine" if c else "yours"}"><span>{self.t(a)}</span></p>' for a, c in rows)
@@ -298,6 +305,11 @@ class Epub:
         paras = "".join(f'<div class="line"><p class="say3">{self.t(a)}</p>{self.notes(n)}</div>' for a, n in (fields(x, 2)[:2] for x in b.lines if x.strip()))
         return f'<h2 {self.lang}>{self.x(b.title)}</h2><p class="m">{self.x(translation)}</p>{self.sound(b)}<div class="story">{paras}</div>'
 
+    def b_song(self, b, u):
+        verses, by = song_parts(b.lines)
+        text = "".join('<div class="verse">' + "".join(f'<p>{self.t(a)}<br/><span class="m">{self.x(m)}</span></p>' for a, m in v) + "</div>" for v in verses)
+        return f'<h3 {self.lang}>{self.x(b.title)}</h3><p class="m">{self.x(b.args[0] if b.args else "")}</p>{self.sound(b)}<div class="song">{text}<p class="credits">{self.x(by)}</p></div>'
+
     def b_culture(self, b, u):
         return f"</div><div class=\"life\">{self.lab(self.labels['culture'])}<h2>{self.x(b.title)}</h2>{self.flow(b.lines, u)}"
 
@@ -317,7 +329,7 @@ class Epub:
         b, l = self.book, self.labels
         pages = [("cover", b.title, '<div class="cover"><img src="images/cover-page.jpg" alt="' + e(f"{b.own_name}. {b.title}") + '"/></div>', ' class="cover"')]
         self.files["images/cover-page.jpg"] = cover
-        people = "".join(f'<div class="who2">{self.drawing("face-" + k, "face big2")}<h3>{self.t(p["name"])} <span class="r">{p.get("age", "")}</span></h3><p>{self.x(p["about"])}</p></div>' for k, p in b.people.items() if p.get("about"))
+        people = "".join(f'<div class="who2">{self.face(k, "face big2")}<h3>{self.t(p["name"])} <span class="r">{p.get("age", "")}</span></h3><p>{self.x(p["about"])}</p></div>' for k, p in b.people.items() if p.get("about"))
         pages.append(("people", l["people"], f'<h1>{e(l["people"])}</h1>{people}', ""))
         for x in b.lessons:
             h = x.head
