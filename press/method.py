@@ -18,7 +18,7 @@ from .lesson import LessonError, fields, plain, task_parts, write_parts
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
 SIGNS = {"zh", "ja"}             # no spaces between the words
-ENDS = {"en", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
+ENDS = {"en", "es", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
 TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
 FASTER = {"en": r"fast|quick|minute|seconds|without (the|a) (page|book|text)|without looking|by heart|close the book", "vi": r"nhanh|một phút|không nhìn|không xem|gấp sách|giây|thuộc lòng",

@@ -159,7 +159,7 @@ class Method(unittest.TestCase):
         self.has(look, "speaks of a picture")
 
     def test_the_word_is_found_with_another_end(self):
-        for word, target, text in (("caseus", "la", "Da mihi caseum."), ("līber, lībera", "la", "Hilara lībera est."), ("a / an", "en", "It is an egg."), ("飲む", "ja", "お茶を飲みます。"), ("和", "zh", "茶和水")):
+        for word, target, text in (("caseus", "la", "Da mihi caseum."), ("līber, lībera", "la", "Hilara lībera est."), ("a / an", "en", "It is an egg."), ("nuevo", "es", "Soy nueva."), ("飲む", "ja", "お茶を飲みます。"), ("和", "zh", "茶和水")):
             self.assertTrue(method.finder(word, target).search(text), word)
         self.assertFalse(method.finder("an", "vi").search("Anh ăn bánh."))
 
