@@ -1,0 +1,1 @@
+- Added: units 11 to 15 of the first Sindarin book for English speakers. A bus becomes a ship, a note stays dry in the rain, and unit 10 is lighter.
