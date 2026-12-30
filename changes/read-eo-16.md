@@ -1,0 +1,2 @@
+- Fixed: Units 16 to 20 of the Esperanto course book for English speakers, after a second reading: the verb *kredi* with *al*, the right place of a word part, and a day in Rozo's diary on which the post office was closed.
+- Fixed: Unit 20 of the same book writes the chess move in English letters in the translation and explains two words of the story, and unit 19 no longer says that a comma always stands before *ke*.
