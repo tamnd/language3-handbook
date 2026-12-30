@@ -187,7 +187,7 @@ Day 8. Tacita has not talked for two days. Fēlīx tries to make her angry. A do
 - **New person:** *medicus*, a doctor of about 60, in one `talk`.
 - **Sound:** stress: *amīcus, medicus*; *habēre, legere*.
 - **Real:** note: the day of Tacita, scratched on a wall in short lines (ours).
-- **Surprise:** the doctor hears her name, looks wise, and says: *Tacita tacet. Nōmen atque ōmen!* He takes four asses for it. In the story the voice at the well is not the raven. It is Tacita.
+- **Surprise:** the doctor hears her name, looks wise, and says: *Tacita tacet. Nōmen atque ōmen!* He takes four coins for it. In the story the voice at the well is not the raven. It is Tacita.
 
 ### 10. *Ubi est epistula?* Say where something is
 
@@ -239,7 +239,7 @@ Day 17. Hilara gives Fēlīx a board with a list and says *Lege!* He says that i
 - **Pattern:** *possum, potes, potest, possumus, potestis, possunt*, *dēbeō* and *volō* with *-re*.
 - **Words:** possum, dēbeō, volō, legere, scrībere, natāre, currere, discō, doceō, littera, tabula, stilus, facilis, difficilis.
 - **Sound:** double consonants: *anus, annus*.
-- **Real:** an alphabet on a wall in Herculaneum without the S: ABCDEFGHIKLMNOPQRTV (EDR151948, CIL IV 10496). S is also the letter that Fēlīx finds difficult.
+- **Real:** an alphabet on a wall in Herculaneum without the S: ABCDEFGHIKLMNOPQRTV (EDR140130, CIL IV 10711). S is also the letter that Fēlīx finds difficult.
 - **Culture:** ivory letters as toys (Quintilian 1.1.26); *lapidarias litteras scio* (Petronius 58). We say honestly how little we know about how many people could read.
 - **Surprise:** he writes and reads his own name. Then he gives her the letter: *Potesne hanc epistulam legere?* *Nōn possum.* He gives her his own excuse from the morning: *Litterae nimis parvae sunt?* She takes it, and adds: *Sed tē docēre possum.*
 
