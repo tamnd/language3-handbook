@@ -14,3 +14,6 @@ word-billii: {show: "an icon: a cat", search: [icon]}
 word-kurtaa: {show: "an icon: a long shirt without a collar", search: [icon]}
 word-brash: {show: "an icon: a paintbrush", search: [icon]}
 word-mez: {show: "an icon: a table", search: [icon]}
+word-ghar: {show: "an icon: a house", search: [icon]}
+word-darvaazaa: {show: "an icon: a door", search: [icon]}
+word-pankhaa: {show: "an icon: a fan", search: [icon]}
