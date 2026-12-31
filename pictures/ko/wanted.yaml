@@ -108,3 +108,11 @@ word-gonghang: {show: "an icon: an airplane", search: [icon]}
 word-balpyo: {show: "an icon: a teacher in front of a board", search: [icon]}
 word-hwaginhaeyo: {show: "an icon: an eye", search: [icon]}
 word-bangmulgwan: {show: "an icon: an office building", search: [icon]}
+word-daribridge: {show: "an icon: a bridge", search: [icon]}
+word-baeship: {show: "an icon: a sailing boat", search: [icon]}
+word-hanggu: {show: "an icon: an anchor", search: [icon]}
+word-deullyeoyo: {show: "an icon: an ear", search: [icon]}
+word-gagyeok: {show: "an icon: coins", search: [icon]}
+word-sinmun: {show: "an icon: a newspaper", search: [icon]}
+word-jeogeoyo: {show: "an icon: a pencil", search: [icon]}
+word-hwasalpyo: {show: "an icon: a sign for the way", search: [icon]}
