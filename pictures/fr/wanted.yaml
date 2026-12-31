@@ -8,3 +8,11 @@ face-awa: {show: "a drawn woman of 34, Senegalese, dark skin, long thin braids t
 face-claes: {show: "a drawn man of 52, Belgian, round face, reddish beard, white apron over a jumper, a small cheese in one hand, waits patiently for somebody to count", search: [drawing]}
 face-haddad: {show: "a drawn man of 45, French, black hair with some grey, short beard, white pharmacist's coat, two pens in the pocket, he listens with his head a little to the side and does not quite believe what he hears", search: [drawing]}
 face-fanny: {show: "a drawn woman of 24, French, freckles, long red hair in one plait over the shoulder, yellow shirt, holds up one very ugly shoe with a polite smile", search: [drawing]}
+face-nadia: {show: "a drawn woman of 29, Belgian, black hair in a high knot, dark green jacket with a small badge without text, behind a desk with one bell, she has begun a sentence and nobody listens", search: [drawing]}
+face-samir: {show: "a drawn man of 41, French, short black hair, thin beard, dark blue jacket and cap of a train conductor, a torch in one hand and a single shoe in the other", search: [drawing]}
+face-aissatou: {show: "a drawn woman of 61, Senegalese, dark skin, yellow and blue headscarf, large glasses, very close to the camera of her telephone, behind her a refrigerator with a postcard", search: [drawing]}
+face-odile: {show: "a drawn woman of 67, French, white hair cut very short, red scarf, white gloves, wipes a book that is already clean", search: [drawing]}
+face-felix: {show: "a drawn man of 35, French, untidy blond hair, scarf of a football supporter without text, a tower of dirty books in his arms, laughs", search: [drawing]}
+face-rochat: {show: "a drawn woman of 80, Swiss, white hair in a neat bun, grey cardigan with a brooch, an old telephone at her ear, behind her a wall of numbered boxes", search: [drawing]}
+face-bruno: {show: "a drawn man of 50, French, shiny black hair, white shirt open at the neck, a red accordion, eyes shut, a very wide smile", search: [drawing]}
+face-meteo: {show: "a drawn woman of 40, French, brown skin, short black hair, headphones, in front of a radio microphone, a wet umbrella over her arm", search: [drawing]}

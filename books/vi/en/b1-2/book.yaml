@@ -1,0 +1,33 @@
+name: vi-from-en-b1-2
+target: vi
+learner: en
+level: B1
+own_name: Tiếng Việt
+title: Vietnamese for English speakers
+subtitle: What do you think?
+state: draft
+cover: cover
+people:
+  anna: {name: Anna, age: 30, voice: f1, about: "She came from England and stayed. For a year she has said that anything is fine. She has promised an answer, and she is afraid of it."}
+  tu: {name: Cô Tư, age: 56, voice: f3, about: "She sells bread in front of the house where she was born. She asks everybody where they go. Now she does not ask Anna, and it is very quiet."}
+  minh: {name: Minh, age: 40, voice: m1, about: "The coffee shop is his. He writes down each cup that nobody pays, and then he pours the next one. As a boy he wanted to drive a train."}
+  hanh: {name: Chị Hạnh, age: 38, voice: f1, about: "She is married to Minh. She drinks water these days, not coffee. Everybody sees why, except one man."}
+  khoa: {name: Khoa, age: 36, voice: m2, about: "He is the engineer who measures the alley. He says only what is on the paper, and he says it slowly."}
+  hoa: {name: Hoa, age: 35, voice: f3, about: "She has a timetable for everything, also for feelings. She wants the wider alley at nine o'clock."}
+  ben: {name: Ben, age: 22, voice: m1, about: "He came from Canada and forgot to go home. He is always ready to help, and that is how things go wrong."}
+  hai: {name: Bác Hai, age: 60, voice: m1, about: "The oldest brother of cô Tư. He speaks as they do in the north, says little, and is right. Only he calls her Kim."}
+  ba: {name: Bác Ba, age: 58, voice: m2, about: "The second brother lives in Huế with a hundred clocks. All of them are late, so that his guests stay longer."}
+  ut: {name: Cô Út, age: 46, voice: f3, about: "The youngest of the four. She laughs first and loudest, and she tells the sad things last."}
+  lan: {name: Lan, age: 17, voice: f2}
+  bay: {name: Chú Bảy, voice: m1}
+  lanh: {name: Bà Lành, age: 70, voice: f3}
+  phuc: {name: Phúc, age: 20, voice: m1}
+  nv: {name: Nhân viên, voice: m2}
+  loa: {name: Loa, voice: f2}
+  banam: {name: Bà Năm, age: 70, voice: f3, about: "The mother of Minh. She sees everything, and she tells it to the soup."}
+  basau: {name: Bà Sáu, age: 78, voice: f2, about: "The mother of Hạnh. She was forty when Hạnh was born, and all said that it was too late."}
+  tram: {name: Trâm, age: 26, voice: f2, about: "She has rented a room in the alley for four years. She draws the box that the form has forgotten."}
+  quyen: {name: Cô Quyên, age: 51, voice: f2, about: "She sits at desk seven, between a hundred thousand files. She has read more letters than anybody, and she tells nobody what is in them."}
+  leo: {name: Leo, age: 8, voice: f2, about: "The grandson of cô Tư lives in Australia. He learned his Vietnamese from Anna on the phone, and now he gives her advice in it."}
+  thu: {name: Chị Thu, age: 44, voice: f3, about: "She sells clothes at the mouth of the alley. She asks the question that all have forgotten: what do we eat for those two months?"}
+  sau: {name: Chú Sáu, age: 50, voice: m2, about: "He sells fish and says little. Nobody has ever waited until he was ready. Ben waits, for four minutes."}

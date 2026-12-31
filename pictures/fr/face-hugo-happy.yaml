@@ -1,0 +1,32 @@
+id: fr/face-hugo-happy
+file: face-hugo-happy.svg
+title: 'Notionists: Hugo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hugo: a young man of about 18 with short black curls, a dark jumper and a backpack. The face is happy.'
+  vi: 'Hình vẽ nét Hugo: chàng trai khoảng 18 tuổi, tóc đen xoăn ngắn, mặc áo len sẫm màu, đeo ba lô. Vẻ mặt vui.'
+  zh: Hugo（线条画）：十八岁左右的小伙子，黑色短卷发，穿深色毛衣，背着背包。表情高兴。
+people: 'no'
+language: fr
+role: face
+mood: happy
+options:
+  hair: '40'
+  body: '04'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: f680e06e16279df6e63ad124565c82834e267de6fe193c52e7bb818304d1a477
+retrieved: '2026-12-31'
