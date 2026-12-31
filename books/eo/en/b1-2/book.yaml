@@ -1,0 +1,21 @@
+name: eo-from-en-b1-2
+target: eo
+learner: en
+level: B1
+own_name: Esperanto
+title: Esperanto for English speakers
+subtitle: The first page
+state: draft
+cover: cover
+about: "Each unit asks one small question and answers it, so you can read it alone. This book goes on after the story of the third one. Read that one first if you do not want to know its end now. The club, the novel and the people are our invention."
+people:
+  walter: {name: Walter, age: 80, voice: m4, about: "He wrote a novel in 1978 and waited for fifty years behind a wall. He is quick at work and slow with words. He still waits until somebody asks him."}
+  edith: {name: Edith, age: 85, voice: f4, about: "She led the Esperanto club of Leeds for 58 years. Now she edits a novel. She sees each wrong letter, and not always what the sentence says."}
+  kate: {name: Kate, age: 31, voice: f1, about: "A dentist from Leeds. She says yes before the question ends."}
+  dev: {name: Dev, age: 35, voice: m3, about: "The colleague of Kate. He asks simple questions, and they are the best ones. He breaks what he repairs."}
+  helen: {name: Helen, age: 59, voice: f2, about: "The mother of Kate. She sells shoes, and now a novel too. She can sell anything."}
+  priya: {name: Priya, age: 39, voice: f3, about: "She leads the nursery with the green door and forty children. She learns Esperanto one word at a time."}
+  marek: {name: Marek, age: 47, voice: m2, about: "He has a small hotel in Białystok and a large voice. In each book he looks for the bad man."}
+  rozo: {name: Rozo, age: 74, voice: f4, about: "She lives in Potsdam and has quarrelled with Petro for sixty years. She wants a flat of her own, but only next to his."}
+  lena: {name: Lena, age: 61, voice: f3, about: "She learned Esperanto late, letter by letter. Now she stands between two people who do not understand each other."}
+  kofi: {name: Kofi, age: 36, voice: m1, about: "He comes from Lomé and lives in Leeds. He has a podcast, and he waits until people say more than they wanted to say."}
