@@ -23,3 +23,6 @@ people:
   maestra: {name: La maestra Ríos, age: 39, voice: f3, about: "Cô Nora dạy lồng tiếng. Ba mươi năm cô dùng giọng của người khác. Giờ cô đến lớp với giọng của mình, và cả lớp đi tìm thuốc ho."}
   ximena: {name: Ximena, age: 20, voice: f1, about: "Học trò của cô Nora. Em nghe một từ là biết người ta đang giấu gì, trừ khi người ta là cô giáo."}
   iker: {name: Iker, age: 21, voice: m2, about: "Học trò của cô Nora. Câu hỏi nào không nên hỏi thì Iker hỏi trước."}
+  chayo: {name: Chayo, age: 74, voice: f3, about: "Bà từng là cô giáo ở Veracruz. Mái nhà bà dột từ mùa mưa năm ngoái, và bà vẫn đợi."}
+  lautaro: {name: Lautaro, age: 40, voice: m2, about: "Thợ làm bánh ở Buenos Aires. Anh gọi điện rất hay, và cái bánh trong lò biết điều đó."}
+  rocio: {name: Rocío, age: 41, voice: f1, about: "Diễn viên ở Madrid. Chị chung nhà với một diễn viên khác và một chồng bát chưa rửa."}
