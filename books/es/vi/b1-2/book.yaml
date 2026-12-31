@@ -1,0 +1,21 @@
+name: es-from-vi-b1-2
+target: es
+learner: vi
+level: B1
+own_name: Español
+title: Tiếng Tây Ban Nha cho người Việt
+subtitle: "Câu hỏi ấy là gì?"
+state: draft
+cover: cover
+# The voices speak the Spanish of Mexico City, also Hà. In Spain some sounds and words are different: the notes "En España" say which.
+narrator: ofelia
+about: "Sách này dạy tiếng Tây Ban Nha của Thành phố Mexico. Mỗi bài có một dòng ghi điều khác ở Tây Ban Nha. Đây là cuốn thứ tư, và chuyện bắt đầu đúng buổi tối cuốn trước khép lại. Lời hướng dẫn viết bằng tiếng Tây Ban Nha dễ, chỉ chỗ nào cần mới có tiếng Việt. Khu Santa María la Ribera là có thật. Phố Mango, đài phát thanh và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  ha: {name: Hà, age: 28, voice: f2, about: "Chị là kỹ thuật viên âm thanh, quê ở Huế. Tháng Tám này chị về nước. Lần này chị nói sớm, sớm đến nỗi không ai kịp hỏi."}
+  abril: {name: Abril, age: 23, voice: f1, about: "Em lồng tiếng và làm chương trình lúc tám giờ. Chương trình nào cũng cần một câu đố, còn câu đố nào em cũng muốn đem phát sóng."}
+  fermin: {name: Fermín, age: 69, voice: m1, about: "Bác là chủ tiệm sửa đồ, bây giờ chung quầy với bà Ofelia. Máy hỏng thì bác sửa ngay. Việc gì làm bác sợ thì để mai."}
+  ofelia: {name: Ofelia, age: 72, voice: f3, about: "Bà bán giấy bút, và là Giọng nói của đài. Bà nhớ mọi câu hỏi bà từng hỏi. Bà đang đợi xem có ai khác nhớ không."}
+  nacho: {name: Don Nacho, age: 52, voice: m3, about: "Chú gác đài ban đêm và thuộc cả nghìn hai trăm cuốn băng bằng tay. Hỏi gì chú đáp nấy. Chưa ai hỏi thì chú để yên."}
+  beto: {name: Beto, age: 41, voice: m2, about: "Anh có quầy taco ở góc phố. Tin gì cũng ghé quầy của anh trước, ăn hai cái taco rồi mới đi tiếp."}
+  memo: {name: Memo, age: 42, voice: m2, about: "Anh lái xe thu mua đồ cũ. Anh ít nói. Nhưng chuyện nghe từ người khác thì anh kể rất chắc chắn."}
+  nina: {name: Luz María, age: 8, voice: f1, about: "Cô bé có cây bút chì đỏ và một bệnh khó chữa: thấy gì nói nấy."}
