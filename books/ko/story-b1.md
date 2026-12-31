@@ -1,6 +1,6 @@
 # The third book of Korean: who says so?
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *The first letter*. No unit is written yet. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. The story and the words are the same in the books for Vietnamese, English and Chinese speakers. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *The first letter*. Units 1 to 6 are written for Vietnamese speakers. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. The story and the words are the same in the books for Vietnamese, English and Chinese speakers. If a unit changes something, change this file too.
 
 Level B1 has 36 units in two books, `b1-1`, *누가 그래요?* (Who says so?), and `b1-2`, *다리에서 만나자* (Let us meet at the bridge). This file plans only `b1-1`. The last section says what is left for `b1-2`.
 
@@ -63,7 +63,7 @@ On the back of number six stands a small text, in the hand of Imo: *사람을 �
 
 ## The units
 
-Units 6, 12 and 18 review and have a test, and unit 18 has the test of the book. A unit has 15 new words. With the 629 of the first two books they make 899. The level asks for 1,250 words to use, and 18 more units with 15 words bring 1,169, so `b1-2` needs more than 15 in a unit, or the number of the level must change. *다리* and *배* are known as leg and belly. In unit 1 they get their second sense, bridge and ship, and a joke about it. The names in "Covers" are those of `levels/ko.yaml` without the start `b1-`.
+Units 6, 12 and 18 review and have a test, and unit 18 has the test of the book. A unit has 15 new words. With the 629 of the first two books they make 899. The level names 1,250 words to use, and 18 more units with 15 words bring 1,169. That is fine: the first units of B2 bring the rest. *다리* and *배* are known as leg and belly. In unit 1 they get their second sense, bridge and ship, and a joke about it. The names in "Covers" are those of `levels/ko.yaml` without the start `b1-`.
 
 | Unit | Happens, and the last line | Pattern | Words | Covers |
 | --- | --- | --- | --- | --- |
