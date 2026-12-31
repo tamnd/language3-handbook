@@ -27,3 +27,4 @@ people:
   marilda: {name: Marilda, age: 50, voice: f1, about: "Cô trực điện thoại ở cảng Vigia. Tàu nào cô cũng biết, và biết cả ai ngủ trên đó."}
   vera: {name: Vera, age: 41, voice: f1, about: "Chị chỉ huy sáu lính cứu hoả ở Belém. Nồi cháy thì chị thấy nhiều rồi, và lần nào chị cũng hỏi trong nồi có món gì."}
   jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "Cô là y tá rồi, trên một con tàu y tế. Điện thoại của cô vẫn có hai trăm bài hát buồn, và cô vừa làm vừa ngân nga."}
+  jonas: {name: Jonas, age: 36, voice: m2, about: "Anh bán tàu cũ ở cảng Belém. Chiếc nào cũng gần như mới, và chiếc nào cũng có một lỗi nhỏ. Bảo hành của anh hết hạn ở cửa ra."}
