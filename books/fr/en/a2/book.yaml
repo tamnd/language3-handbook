@@ -19,3 +19,4 @@ people:
   awa: {name: Awa, age: 34, voice: f4, about: "She comes from Dakar and brings the post. She says what she sees, one time. Then it is your problem."}
   claes: {name: Monsieur Claes, age: 52, voice: m3, about: "He is from Brussels and sells cheese at the market. He has a card that nobody else has."}
   haddad: {name: Monsieur Haddad, age: 45, voice: m3, about: "His pharmacy is at number 8. He knows many friends of friends."}
+  fanny: {name: Fanny, age: 24, voice: f4, about: "She sells shoes near the port. She is never rude about them. When a pair is ugly, she calls it interesting."}
