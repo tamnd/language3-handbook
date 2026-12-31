@@ -1,0 +1,1 @@
+- Added: A drawing of Seu Alcides for the Portuguese books, and icons for 37 more words of the Hindi, Japanese and Korean books.

@@ -1,0 +1,22 @@
+id: hi/word-suii
+file: word-suii.svg
+title: 'Drawing: needle'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a needle with thread.'
+  vi: 'Biểu tượng: cây kim xỏ chỉ.'
+  zh: 图标：穿着线的针。
+people: 'no'
+language: hi
+role: icon
+sha256: beee4e931de4e3f4e6f6cf6a1668645645e7996969936d0ff5e552d4cae5d9a0
+retrieved: '2026-12-31'
