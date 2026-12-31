@@ -1,1 +1,0 @@
-- Added: English for Vietnamese speakers, the second B1 book, units 7 to 12: a night in a snowed-in airport, a café with a bus on its sign, a list behind the counter, the woman whose name was always wrong, a piece of bread at a back door, and a fight about a stove.
