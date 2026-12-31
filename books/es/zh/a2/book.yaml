@@ -32,3 +32,4 @@ people:
   perico: {name: Capitán, age: 40, voice: f2, about: "院子里的鹦鹉。它有十一种嗓音，每一种都觉得自己有理。"}
   lautaro: {name: Lautaro, age: 40, voice: m2, about: "布宜诺斯艾利斯的面包师，Ene 的老同学。他什么都记得，除了炉子里的面包。"}
   marisol: {name: Marisol, age: 45, voice: f3, about: "Abril 的妈妈。她给整条街做饭，什么像杯子，她就拿什么当杯子。"}
+  doctora: {name: La doctora, age: 36, voice: f1, about: "Fermín 的医生。病人她治得好，Ofelia 的嗓门她还没治好。"}
