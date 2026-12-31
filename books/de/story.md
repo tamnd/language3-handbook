@@ -8,7 +8,7 @@ This is the plan of the 20 units of German, level A1. Every book that teaches Ge
 
 The book teaches the standard German of Germany, as people speak it at work and at the counter. It writes the German of a normal message. Leipzig is the place, not the standard. The German of Austria and of Switzerland is as correct as this one.
 
-- **Du and Sie.** Both stand in the first talk. Jana, Emil and Ionuț say *du* to all people of the bakery, and Mai says *du* back. Herr Kowalski says *Sie* to every person and *du* to his dough. Mai says *Sie* to him and to Frau Schulz. In unit 20 Frau Schulz says *Wir sagen du* to Herr Kowalski after 34 years, and this is the event of the page.
+- **Du and Sie.** Both stand in the first talk. Jana, Emil and Ionuț say *du* to all people of the bakery, and Mai says *du* back. Herr Kowalski says *Sie* to every person and *du* to his dough. Mai says *Sie* to him and to Frau Schulz. In unit 7 she also says *Sie* to Amara, because she plays a form with three questions for each client. After that they say *du*. In unit 20 Frau Schulz says *Wir sagen du* to Herr Kowalski after 34 years, and this is the event of the page.
 - **Mai is Frau Mai.** Herr Kowalski takes *Mai* for a family name. Nobody corrects him before the form of unit 6. He then says *Frau Nguyen* for one line, and both like *Frau Mai* more.
 - **The verb in second place.** A sentence has chairs. The verb sits on chair two, always, and any other piece may sit on chair one. All pattern tables of statements show it: the verb is the second column. Unit 3 gives the rule. Units 1 and 2 only have lines that follow it.
 - **The past.** *War* and *hatte*, and eight pieces of the Perfekt, learned whole: *ich habe geschlafen, ich habe gesehen, ich habe gesagt, ich habe gelernt, ich habe gebacken, ich habe gehört, ich bin gekommen, ich habe vergessen*. No rule for them. The past begins in A2.
@@ -131,7 +131,7 @@ She does not want to be asked, and she wants somebody to ask. So she cuts a sign
 | the loaf is cold when the others are warm | It is from yesterday. | It is the first of the night. | 2, 4 |
 | ■ on the loaf | ■ is *das*, so it is *das Brot*. Of course. | *das Haus* | 2 |
 | ▲ on the loaf, from unit 7 | "Die Brot? Falsch!" says Emil. | *die Tür* | 7 |
-| a new word on the shopping list: *Salz!* | Jana wrote it. She did not. | The baker of the night has used the last salt. | 4 |
+| a new word on the shopping list: *Salz!* | Jana wrote it. She did not. | The baker of the night has used the last salt. The dough of the forty loaves is from the evening before, with salt in it. | 4 |
 | she has the new price ready in her hand | Nobody asks. Mai only wonders how new the board is. | The board was written in the evening. She passed it at night. | 5 |
 | an old form: *Schulz, H.*, 15 years | Many people are called Schulz. | It is hers, from her first day. | 6 |
 | flour on the sleeve of Frau Schulz | She has baked a cake at home. | She has baked. Not a cake, and not at home. | 3, 9 |
