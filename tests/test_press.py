@@ -218,6 +218,7 @@ class Script(unittest.TestCase):
                 root = pathlib.Path(t)
                 shutil.copytree(ROOT / "press/icons", root / "icons")
                 shutil.copy(ROOT / "press/book.typ", root)
+                shutil.copy(ROOT / "press/strokes.typ", root)
                 (root / "main.typ").write_text(Writer(book).write(), encoding="utf-8")
                 self.assertGreater(len(typst.compile(root / "main.typ", ignore_system_fonts=True)), 10000)
                 Epub(book).write(root / "x.epub", b"", lambda text: {})
