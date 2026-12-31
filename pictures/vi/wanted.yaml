@@ -3,9 +3,39 @@ face-minh: {show: a drawn man of 40 with a kind face, search: [drawing]}
 face-anna: {show: a drawn woman of 29, search: [drawing]}
 face-lan: {show: a drawn girl of 16 in a school shirt, search: [drawing]}
 face-tu: {show: "a drawn woman of 55 with short hair and a flowered shirt, who smiles", search: [drawing]}
+face-khoa: {show: "a drawn man of 36 with glasses and a neat shirt, who holds a measuring tape", search: [drawing]}
+face-thao: {show: "a drawn woman of 27 with long hair in a tail, who holds a microphone", search: [drawing]}
+face-hai: {show: "a drawn man of 60, thin, with short grey hair and a warm shirt, who smiles a little", search: [drawing]}
+face-ba: {show: "a drawn man of 58, round and cheerful, with a wrist watch that he does not look at", search: [drawing]}
+face-lanh: {show: "a drawn woman of 70 with a scarf and a basket on her knees, who sings", search: [drawing]}
+face-phuc: {show: "a drawn man of 20 with short hair and a guitar", search: [drawing]}
+face-banam: {show: "a drawn woman of 70 in a purple blouse, who looks at the ceiling", search: [drawing]}
+face-basau: {show: "a drawn woman of 78 with white hair and a mango in her hand, who laughs", search: [drawing]}
+face-tram: {show: "a drawn woman of 26 with short hair and a pen behind her ear", search: [drawing]}
+face-quyen: {show: "a drawn woman of 51 with glasses on a string and a neat blouse, who looks up from a file", search: [drawing]}
+face-taixe: {show: "a drawn man of 30 with a cap, who looks out of the window of his car", search: [drawing]}
+face-chin: {show: "a drawn woman of 66 with grey hair and a red hat, who smiles", search: [drawing]}
+face-tam: {show: "a drawn man of 40 with a farmer's hat and a sunburnt face", search: [drawing]}
+face-motam: {show: "a drawn woman of 38 with a scarf round her neck, who looks sure of herself", search: [drawing]}
+face-dung: {show: "a drawn woman of 50 with a neat jacket, who holds a sheet of paper", search: [drawing]}
+face-tongdai: {show: "a drawn woman with a headset, who looks at a screen", search: [drawing]}
+face-bacsi: {show: "a drawn woman of 45 in a white coat, who looks strict and kind", search: [drawing]}
+face-thay: {show: "a drawn man of 45 with glasses and a short-sleeved shirt, a teacher, who looks strict and friendly", search: [drawing]}
 tra: {show: a glass of Vietnamese iced tea, search: [trà đá, Vietnam iced tea glass]}
 sua-dac: {show: thick sweet milk that runs from a can or a spoon, search: [sữa đặc, sweetened condensed milk]}
 da: {show: ice cubes or crushed ice in a glass, search: [ice cubes glass, nước đá]}
 duong: {show: white or brown sugar in a bowl, search: [sugar bowl, đường]}
 banh-mi: {show: one filled bánh mì, search: [bánh mì Sài Gòn, bánh mì thịt]}
 ly: {show: an empty glass as street cafés in Vietnam use it, search: [ly thuỷ tinh, drinking glass Vietnam]}
+tu-lanh-tren-ban: {show: "a small fridge on a table in a room with water on the floor", search: [flood kitchen fridge table, tủ lạnh ngập nước]}
+quat-giua-hai-ban: {show: "one standing fan between two café tables", search: [standing fan café tables, quạt cây quán cà phê]}
+vit-tren-bang: {show: "a duck that stands on an old wooden board in the mud of a river bank", search: [duck mud river, vịt bờ sông]}
+pha-nho: {show: "a small river ferry with people and motorbikes in the Mekong delta", search: [phà miền Tây, Mekong ferry small]}
+bang-ca-qua-ban: {show: "six people lift a stretcher over two café tables in a narrow alley at night", search: [drawing]}
+xe-lua-dau-hoi: {show: "a drawing by a pupil: a man in an old train engine, and the smoke is a question mark", search: [drawing]}
+bao-banh-mi-cau-hoi: {show: "a paper bag with a bánh mì, and a handwritten question with a large question mark on it", search: [drawing]}
+trau-tren-duong-ray: {show: "a buffalo that stands on the rails at night in the light of a train", search: [drawing]}
+to-lich-bac-ba: {show: "the back of a page of a tear-off calendar with a list of jobs by hand, all crossed out but the last one", search: [drawing]}
+o-nguoi-thue-nha: {show: "an office form with two printed boxes and a third one drawn by hand", search: [drawing]}
+dem-chin-ngon-tay: {show: "a man at a table for Tết who holds up nine fingers and looks surprised", search: [drawing]}
+to-don-cu: {show: "an old yellow sheet with handwriting, a signature and one more line that nobody can read, in a thin dusty file", search: [drawing]}

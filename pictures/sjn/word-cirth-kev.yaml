@@ -1,0 +1,23 @@
+id: sjn/word-cirth-kev
+file: word-cirth-kev.svg
+title: 'Cirth: Kev was here'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the runes, values of the Angerthas'
+changes: None
+width: 524
+height: 270
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The words Kev was here in cirth.'
+  vi: 'Các từ Kev was here viết bằng chữ cirth.'
+  zh: '用奇尔斯文字写的 Kev was here。'
+people: 'no'
+language: sjn
+role: line
+sha256: 1dd955e2db21772b5db3e93871631bc0b64ba7e97233265cd0e4493eb9ac0caa
+retrieved: '2026-12-31'

@@ -1,0 +1,23 @@
+id: sjn/word-teng-dartho
+file: word-teng-dartho.svg
+title: 'Tengwar: dartho'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 327
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word dartho in tengwar.'
+  vi: 'Từ dartho viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 dartho。
+people: 'no'
+language: sjn
+role: icon
+sha256: 89b1471c91a45a3845c0b8a80c62a66fb92e3e414cda1ba093bc83823cba42d7
+retrieved: '2026-12-31'

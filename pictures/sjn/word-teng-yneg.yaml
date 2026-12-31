@@ -1,0 +1,23 @@
+id: sjn/word-teng-yneg
+file: word-teng-yneg.svg
+title: 'Tengwar: yneg'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 161
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word yneg in tengwar.'
+  vi: 'Từ yneg viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 yneg。
+people: 'no'
+language: sjn
+role: icon
+sha256: 687c600b8f4fcc647004ed24e73eb3e1114ecb13f7cee0e1760c6c28b2dec9cf
+retrieved: '2026-12-31'

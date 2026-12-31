@@ -1,0 +1,280 @@
+# Hindi. We found no official examination with CEFR levels, so f1 to f4 are our own levels. f1 is near A1, f2 is near A2, f3 is near B1 and f4 is near B2
+# The languages with f-levels: levels/README.md. f3 and f4 are a plan. From f3 only people write the books, and they add points before the first unit
+# How to read this file: levels/README.md. The lines are ours. They copy no list of an examination.
+# The order of the points is our own plan. Sources: Basic Hindi (Rajiv Ranjan, Michigan State University Libraries), and Wikipedia, Hindustani grammar
+target: hi
+highest: f4
+levels:
+  f1:
+    name: "first level"
+    size: {books: 1, units: 20, words: {use: 235, know: 500}}
+    beside: []
+    can:
+      listen:
+        f1-hear-slow: "Follow a slow, clear voice that speaks about names, things and places near you."
+        f1-hear-numbers: "Catch a price, an hour or a number."
+        f1-hear-request: "Do what a short polite request or a direction asks."
+      read:
+        f1-read-sign: "Read a shop sign aloud, letter by letter, and find the word that you need."
+        f1-read-menu: "Choose from a short menu or a price list."
+        f1-read-message: "Understand a short message: who, when and where."
+        f1-read-story: "Follow a very short story with a gloss for each new word."
+      talk:
+        f1-greet: "Say hello, ask how a person is, and answer."
+        f1-name: "Say your name and ask for a name with respect."
+        f1-ask-thing: "Ask what a thing is and whose it is."
+        f1-order: "Order food and drink, and say how much sugar."
+        f1-buy: "Ask for a price, understand it, and ask for a lower one."
+        f1-ask-where: "Ask where a thing, a person or a place is."
+        f1-way: "Ask the way and follow a short answer."
+        f1-clock: "Ask and say the hour, and say today, tomorrow and later."
+        f1-likes: "Say what you like, and ask the other person."
+        f1-invite: "Invite a person, congratulate, and say yes or no."
+        f1-ill: "Say what hurts, and ask for a doctor or medicine."
+        f1-repair: "Say that you do not understand, and ask for it again."
+      tell:
+        f1-tell-self: "Say in a few sentences who you are, what you do and what you learn."
+        f1-tell-family: "Say who is in your family."
+        f1-tell-day: "Say what you do every day."
+        f1-tell-thing: "Say what a thing is like: its size, its colour, and if it is good."
+        f1-tell-place: "Say what is where in a room, a shop or a street."
+      write:
+        f1-write-sign: "Write a label or a shop sign by hand in the letters of Hindi."
+        f1-write-note: "Write a note of three or four short sentences."
+        f1-write-name: "Write your own name in the letters of Hindi."
+    points:
+      f1-verb-last: "The verb stands last: मेरा नाम तारा है।"
+      f1-hun-hai: "हूँ for I, है for one, हैं for many and for a person with respect."
+      f1-kya: "क्या for what, at the place of the answer, and क्या in front of a yes or no question."
+      f1-voice: "A question with the voice alone: यह आम है?"
+      f1-gender: "Each thing is masculine or feminine, and मेरा or मेरी, अच्छा or अच्छी shows it."
+      f1-ka-ki: "का and की for of: नैना की दुकान।"
+      f1-place: "में and पर stand after the place."
+      f1-word-order: "The known thing first, the new thing before the verb."
+      f1-chahie: "मुझे ... चाहिए for a wish: to me is wanted."
+      f1-plural: "More than one: केला, केले; रोटी, रोटियाँ।"
+      f1-numbers: "Numbers for prices and hours."
+      f1-kaun: "कौन, किसका, कहाँ, कब, कितना, क्यों।"
+      f1-oblique: "The ending -ा becomes -े before a small word: कमरा, कमरे में।"
+      f1-polite-order: "A polite request with -इए: आइए, देखिए, रुकिए।"
+      f1-habit: "What a person does every day: मैं काम करता हूँ, मैं काम करती हूँ।"
+      f1-have: "I have, without a verb for it: मेरे दो भाई हैं, मेरे पास पैसे हैं।"
+      f1-pasand: "मुझे ... पसंद है for a thing that you like."
+      f1-want-do: "मैं ... चाहता हूँ with the name of an action."
+      f1-can: "Can: पढ़ सकना।"
+      f1-now: "What happens now: बारिश हो रही है।"
+      f1-tha: "था, थी, थे for was and were."
+      f1-join: "और, लेकिन, क्योंकि, फिर and भी to join."
+    topics:
+      - "greeting and names"
+      - "fruit, tea and snacks"
+      - "things in a shop"
+      - "prices"
+      - "rooms and houses"
+      - "looks and clothes"
+      - "hours and days"
+      - "daily work"
+      - "school and letters"
+      - "family and weddings"
+      - "songs and poems"
+      - "the way"
+      - "body and health"
+      - "weather"
+      - "plans and telephone"
+      - "colours"
+    sound:
+      - "vowels through the nose"
+      - "p, t, k without a puff and ph, th, kh with one"
+      - "e and ai, o and au"
+      - "t and d at the teeth, ṭ and ḍ further back"
+      - "gh, dh and bh"
+      - "ṛ in the middle of a word"
+      - "the short a that nobody says"
+    script:
+      - "all letters of Devanagari by unit 10, a few in each unit"
+      - "the vowel signs, the dots, and the most frequent joined consonants"
+      - "write a sign by hand, with the headline last"
+  f2:
+    name: "second level"
+    size: {books: 1, units: 24, words: {use: 560, know: 1100}}
+    beside: []
+    can:
+      listen:
+        f2-hear-talk: "Follow a talk about daily things between two people who speak clearly."
+        f2-hear-announce: "Catch the main point of an announcement."
+      read:
+        f2-read-notice: "Read a notice, a ticket and a form."
+        f2-read-story: "Read a story of one page with a little help."
+      talk:
+        f2-talk-plan: "Make a plan with others, change it and say sorry."
+        f2-talk-need: "Say what you must do and what you need."
+        f2-talk-friend: "Speak with a friend with तुम."
+        f2-talk-problem: "Say that something is broken or lost, and ask for help."
+      tell:
+        f2-tell-past: "Tell what happened yesterday or on a journey."
+        f2-tell-future: "Say what you will do."
+        f2-tell-compare: "Compare two things or two places."
+      write:
+        f2-write-message: "Write a message to a friend and a polite note to a stranger."
+        f2-write-story: "Write a few connected sentences about something that happened."
+    points:
+      f2-future: "The future: जाऊँगा, जाऊँगी।"
+      f2-past: "The past without ने: मैं गया, मैं गई।"
+      f2-ne: "The past with ने, where the verb follows the thing: मैंने चाय पी।"
+      f2-ko: "को for the person who gets, and for the person who is acted on."
+      f2-must: "मुझे जाना है, मुझे जाना पड़ता है, मुझे जाना चाहिए।"
+      f2-tum: "तुम and its forms."
+      f2-was-doing: "What a person did for some time or often: जाता था, जा रहा था।"
+      f2-compare: "Compare with से: यह उससे अच्छा है।"
+      f2-kar: "First one thing, then the next: खाकर।"
+      f2-jo: "जो and वह in pairs."
+      f2-agar: "अगर and तो for if."
+      f2-let: "Let and give leave: जाने देना।"
+    topics:
+      - "trains and journeys"
+      - "home and repairs"
+      - "work and office"
+      - "food and recipes"
+      - "feasts"
+      - "health"
+      - "friends and phone"
+      - "films and cricket"
+    sound:
+      - "long consonants: पता, पत्ता"
+      - "speed and the words that become short in speech"
+    script:
+      - "read common joined consonants without a stop"
+      - "handwritten notes"
+  f3:
+    name: "third level"
+    size: {books: 2, units: 36, words: {use: 1200, know: 2500}}
+    beside: []
+    can:
+      listen:
+        f3-hear-talk: "Follow the main points of a clear talk about work, a family or a plan."
+        f3-hear-media: "Follow a film scene, a song or a short report about things that you know."
+      read:
+        f3-read-office: "Read a form, a notice or a letter of an office, and find out what to do."
+        f3-read-story: "Read a story of some pages, and follow the people and their feelings."
+      talk:
+        f3-office: "Explain at a counter what you need, and ask again until it is clear."
+        f3-discuss: "Join a talk about daily life without preparing it, and say if you agree."
+        f3-solve: "Complain politely and find an answer together."
+      tell:
+        f3-tell-story: "Tell what happened, in order, and what you felt."
+        f3-tell-reasons: "Give reasons for a view or a plan."
+      write:
+        f3-write-letter: "Write a simple application or a letter to an office."
+        f3-write-text: "Write a clear text of one page about something that you know."
+      mediate:
+        f3-pass-on: "Tell another person in simple words what a notice or a letter says."
+        f3-between: "Help two people who have no common language in a daily situation."
+    points:
+      f3-two-verbs: "Two verbs as one: कर दिया, खा लिया, आ गया।"
+      f3-chukna: "Already done, and managed to do: कर चुका, कर पाया।"
+      f3-may: "What may be or should be: शायद वह आए। मैं चाहता हूँ कि आप आएँ।"
+      f3-presume: "What you suppose: वह घर पर होगा।"
+      f3-if-not: "What did not happen: अगर मैं जानता, तो बताता।"
+      f3-reported: "What another person said, in the person's own words after कि।"
+      f3-pairs: "More pairs like जो and वह: जब and तब, जहाँ and वहाँ, जितना and उतना, जैसा and वैसा।"
+      f3-participle: "A verb as a description: चलते हुए, लिखा हुआ बोर्ड।"
+      f3-passive: "The passive: बोर्ड लिखा गया।"
+      f3-causative: "Become, make, have made: बनना, बनाना, बनवाना।"
+      f3-seem: "How it seems: मुझे लगता है कि..."
+      f3-stress: "ही and तो for weight: यही, मैं तो।"
+      f3-office-words: "Words of offices from Sanskrit, and the parts that come back in them."
+      f3-persian-words: "Words from Persian and Arabic in songs and courts, and the parts that come back in them: दुकानदार, बेरोज़गार।"
+    topics:
+      - "offices and papers"
+      - "work"
+      - "house and property"
+      - "songs and films"
+      - "health"
+      - "family and marriage"
+      - "journeys in India"
+      - "history of a city in stories"
+      - "Hindi and Urdu in one street"
+    sound:
+      - "speed close to normal talk"
+      - "the short words that speech swallows"
+    texts:
+      - "form"
+      - "letter to an office"
+      - "song"
+      - "story"
+      - "interview"
+  f4:
+    name: "fourth level"
+    size: {books: 2, units: 36, words: {use: 1900, know: 4000}}
+    beside: []
+    can:
+      listen:
+        f4-hear-news: "Understand most news and reports in the standard language."
+        f4-hear-argument: "Follow a longer talk with reasons for and against."
+      read:
+        f4-read-views: "Read articles about questions of today, and see the position of the writer."
+        f4-read-prose: "Read short stories of today and of the last hundred years."
+      talk:
+        f4-debate: "Hold a view in a discussion, answer the other side, and stay polite."
+        f4-talk-free: "Talk freely with a person who grew up with Hindi, also about a new subject."
+      tell:
+        f4-tell-talk: "Give a talk with a clear plan about a subject that you studied."
+        f4-tell-view: "Explain a question and weigh the answers."
+      write:
+        f4-write-essay: "Write an essay or a report with reasons for and against."
+        f4-write-tone: "Write a letter in the right tone for the person who reads it."
+      mediate:
+        f4-sum-up: "Sum up two texts that do not agree, and keep the views apart."
+        f4-explain: "Explain a difficult text in simple Hindi."
+    points:
+      f4-news-style: "The style of news: के अनुसार, द्वारा, and the passive."
+      f4-although: "हालाँकि and यद्यपि, with फिर भी and तथापि।"
+      f4-even-if: "चाहे and भले ही for even if and no matter."
+      f4-not-only: "न केवल with बल्कि, and न with न।"
+      f4-therefore: "Links of a written text: अतः, इसलिए, इसके अलावा।"
+      f4-shades: "The finer second verbs: बोल उठा, कह बैठा, मार डाला।"
+      f4-tones: "One thing in two tones: ज़रूरत and आवश्यकता, and when each one fits."
+      f4-build-words: "Words built from Sanskrit parts: अ-, सु-, -ता, -इक।"
+      f4-persian-plurals: "Plurals that came with their words: हालात, काग़ज़ात।"
+      f4-echo: "Words two times and words with an echo: धीरे-धीरे, चाय-वाय।"
+      f4-word-order: "Move a word for weight, and what the listener then hears."
+      f4-idioms: "Fixed expressions, many with parts of the body."
+    topics:
+      - "news"
+      - "signs, scripts and languages"
+      - "crafts and machines"
+      - "city and village"
+      - "education"
+      - "literature"
+      - "film"
+      - "science in daily life"
+    texts:
+      - "news article"
+      - "short story"
+      - "essay"
+      - "debate"
+      - "interview"
+# The words of the first book, unit by unit. both: a word of everyday Hindi and of everyday Urdu. hindi: Urdu mostly has another word. urdu: mostly in Urdu; f1 has none.
+# The marks come from the Urdu spelling and the origin in Wiktionary. An Urdu spelling alone is no proof of use, so a reader who knows both must check them.
+words:
+  f1:
+    1: {both: [जी, हाँ, नहीं, मैं, हूँ, मेरा, आपका, नाम, है, क्या, यह, आम, नाना], hindi: [नमस्ते]}
+    2: {both: [चाय, पानी, दूध, चीनी, दुकान, गरम, अच्छा, बहुत, और, भी, शुक्रिया, ठीक है]}
+    3: {both: [में, पर, कहाँ, यहाँ, बोर्ड, ब्रश, रंग, मेज़, कान, कपड़ा, कुरता, बिल्ली]}
+    4: {both: [मुझे, चाहिए, समोसा, चटनी, एक, दो, तीन, दस, लीजिए, बस, लेकिन, वह]}
+    5: {both: [कितना, रुपये, चार, पाँच, बीस, पचास, सौ, महँगा, सस्ता, केला, टमाटर, प्याज़, किलो, कम]}
+    6: {both: [घर, कमरा, छत, दरवाज़ा, खिड़की, पंखा, बकरी, कौन, किसका, बड़ा, छोटा, ऊपर, नीचे, आइए]}
+    7: {both: [बाल, लंबा, नया, पुराना, मूँछ, काला, सफ़ेद, थोड़ा, ज़्यादा, नाई], hindi: [सुंदर]}
+    8: {both: [आज, कल, बजे, सुबह, शाम, रात, दिन, अब, कब, बाद में, दर्ज़ी, वक़्त]}
+    9: {both: [करना, काम, जाना, आना, पीना, खाना, गाना, सुनना, बोलना, रोज़, हिंदी, अंग्रेज़ी]}
+    10: {both: [पढ़ना, लिखना, सीखना, किताब, बच्चा, स्कूल, सही, ग़लत, क्यों, क्योंकि, मतलब, देखिए], hindi: [अक्षर]}
+    11: {both: [माँ, भाई, बहन, बेटी, शादी, बधाई, दोस्त, हमारा, के पास, फ़ोटो, साल], hindi: [पिता, परिवार]}
+    12: {both: [पसंद, शेर, ग़ज़ल, दिल, मज़ा, आवाज़, फिर, सब, कुछ, गीत, सुनाइए]}
+    13: {both: [सोना (gold), सोना (sleep), चाँदी, अंगूठी, चाहना, ख़रीदना, बेचना, पैसे, मना, देना, लेना]}
+    14: {both: [पहले, दाएँ, बाएँ, सीधा, रास्ता, गली, पास, दूर, रिक्शा, जाइए, रुकिए, तक, से]}
+    15: {both: [हाथ, सिर, आँख, दर्द, डॉक्टर, दवा, बीमार, थका, सकना, अस्पताल, आराम]}
+    16: {both: [गरमी, बारिश, बिजली, ठंडा, अभी, बैठना, लस्सी, बर्फ़, धूप, हवा, इंतज़ार]}
+    17: {both: [मेला, मैला, फ़ोन, मिलना, टिकट, साथ, भूलना, याद, देर, जल्दी, माफ़]}
+    18: {both: [लाल, नीला, हरा, पीला, फूल, सुई, धागा, मछली, उर्दू, दोनों]}
+    19: {both: [था, सवाल, जवाब, पता, बात, चिट्ठी, सच, हमेशा, अकेला, सामने]}
+    20: {both: [दूल्हा, दुल्हन, दावत, मिठाई, हार, नाचना, मुबारक, लोग, ख़ुश, छाता, वाह]}
