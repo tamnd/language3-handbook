@@ -211,16 +211,16 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{住所|じゅうしょ}, {名前|なまえ}, {書|か}いてください, {高|たか}い, {百|ひゃく}, {千|せん}*, dates of unit 12.
 - Surprise: The sum is large, but Mrs Tanaka laughs. *{字|じ}が{小|ちい}さいですね。* She held the letter upside down. She has not read a letter for two years.
 
-### 15. {閉|し}めることにしました
+### 15. {閉|し}めることにしました (written)
 
 - Scene: October. It gets cold and dark earlier. Mrs Tanaka tells the guests, between two jokes, that the bath closes on 31 December.
 - Pattern: *...くなります, ...になります, ...ことにします.*
-- Words: *なります, {秋|あき}, {涼|すず}しい, {暖|あたた}かい, {変|か}わります, だんだん, {急|きゅう}な, {残念|ざんねん}, {最後|さいご}, {続|つづ}けます, やめます, {気持|きも}ち, {決心|けっしん}, {葉|は}, {落|お}ち{葉|ば}*
+- Words: *なります, {涼|すず}しい, {暖|あたた}かい, {変|か}わります, だんだん, {忙|いそが}しい, {冗談|じょうだん}, {最後|さいご}, {続|つづ}けます, やめます, {気持|きも}ち, {決心|けっしん}, {葉|は}, {落|お}ち{葉|ば}*
 - Kanji: 心元冬 | 秋寒暖決始終変
 - Points: a2-naru-suru. Goals: a2-feelings.
 - Text and sound: a notice on the door. The pause before bad news.
 - Back from A1: *{寒|さむ}い, {冬|ふゆ}, {春|はる}, {閉|し}めます, {古|ふる}い, {大丈夫|だいじょうぶ}です, {何|なに}も{言|い}いません*.
-- Surprise: Nobody says a word, and then everybody pays twice. She gives each coin back.
+- Surprise: Nobody says a word, and then everybody pays twice. She gives each coin back, and everybody buys two bottles of milk.
 
 ### 16. {辛|から}すぎます
 

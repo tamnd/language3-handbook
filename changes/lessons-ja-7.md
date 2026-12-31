@@ -1,1 +1,1 @@
-- Added: units 13 and 14 of the second Japanese book for English speakers, level A2. A storm comes, and the chimney waits for the morning. A letter comes, and somebody holds it upside down.
+- Added: units 13 to 15 of the second Japanese book for English speakers, level A2. A storm comes, and the chimney waits for the morning. A letter comes, and somebody holds it upside down. In October Mrs Tanaka tells two jokes, and nobody laughs at the second.
