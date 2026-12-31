@@ -25,3 +25,5 @@ people:
   valdir: {name: Valdir, age: 47, voice: m1, about: "Anh bán giày ở Belém. Anh không bao giờ nói đôi giày không vừa. Anh nói bàn chân này đặc biệt."}
   benedito: {name: Seu Benedito, age: 66, voice: m1, about: "Ông đánh cá ở Vigia. Ông kể chuyện rất hay, và chuyện nào cũng ngủ gật giữa chừng."}
   marilda: {name: Marilda, age: 50, voice: f1, about: "Cô trực điện thoại ở cảng Vigia. Tàu nào cô cũng biết, và biết cả ai ngủ trên đó."}
+  vera: {name: Vera, age: 41, voice: f1, about: "Chị chỉ huy sáu lính cứu hoả ở Belém. Nồi cháy thì chị thấy nhiều rồi, và lần nào chị cũng hỏi trong nồi có món gì."}
+  jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "Cô là y tá rồi, trên một con tàu y tế. Điện thoại của cô vẫn có hai trăm bài hát buồn, và cô vừa làm vừa ngân nga."}
