@@ -44,7 +44,7 @@ Do not explain them before unit 22.
 - From the first book: a red glove of 5 December 1987 with *R.* in it. All read Rosa, then Rocco. It was Rosa. And the 87th ticket, of Carmela's father.
 - Unit 1: the scissors have a *V* on them. Vito is not in the room.
 - Unit 2: the hand in the film is a left hand. Carmela drops a cup. From now on she does all with her right hand, and there are fewer cups each day.
-- Unit 4: Vito tells how life was in 1987. *Carmela andava a Lecce ogni giovedì. Tornava sempre contenta.* From a school for accounts.
+- Unit 4: Vito tells how life was in 1987. *Ogni giovedì andava a scuola a Lecce. E tornava sempre contenta.* It was a school for accounts, he thinks.
 - Unit 5: at the shop in Lecce Carmela signs with her left hand, for one second.
 - Unit 7: Wen measures the red curtain. The left side hangs five centimetres lower. It has always been so.
 - Unit 9: Carmela sleeps in the train and says in her sleep: *Il caffè è pronto, signor conte.* All think that she dreams of the bar.
@@ -102,6 +102,17 @@ The story runs from Saturday 2 January to Tuesday 9 February. The cinema is clos
 | **23. Due parole** | The evening before. Carmela must speak to the hall for one minute. She practises before the cat, and he goes to sleep on her paper. Vito and Rocco glue eleven seconds and argue about each one. *È venuta in cabina*, says Vito. *Ma non per te.* *Lo so*, says Rocco. *Però era un bel guanto.* | *prima di parlare, dopo il film, quindi, alla fine* | il discorso, prima di, dopo, quindi, alla fine, incollare, la prova, emozionato, dimenticare, il microfono, la frase, breve, tremare, salutare | tell-talk, join, potrei |
 | **24. L'hanno vista tutti** (review) | Carnival. See "The end". | the whole book | lo spettacolo, i coriandoli, riconoscere, l'applauso, la gioia, il bacio, lo spettatore, il copione, la pagina, invecchiare, abbracciare, la prima, girare un film, il ricordo | read-story, write-describe, tell-compare, hear-video |
 
+## Lines that stay the same
+
+These lines are in units 1 to 6. Other units and other versions lean on them, so keep the Italian word for word.
+
+- Unit 1: *Io ho sempre pulito*, says Carmela about the first night of the year. The scissors carry a small letter, and nobody looks at it.
+- Unit 2: *È caduta.* *Da sola.* The hand in the film is a left hand. There were 24 cups, and now there are 21.
+- Unit 3: *Nessuno ha riso!* and *Io non ho ancora detto niente!*, both of Nico. Nine Rosas, two of them blonde. Carmela's *Un attimo* began on Saturday 2 January.
+- Unit 4: *Ogni giovedì andava a scuola a Lecce.* *E tornava sempre contenta.* *Che cosa è successo?* *Eh. Era bello.* The coal is *per il segreto di quest'anno*. Her father: *Ora mio padre non c'è più.* One more cup falls, *da sola*.
+- Unit 5: *Uno lo perdo sempre.* *Da quando?* *Da una sera di dicembre.* The gloves are red. She signs with the left hand. Wen writes *guanti* in her notebook. The coat is the one with the letter in unit 12.
+- Unit 6: *Sono morto in trentadue film.* *Il nome non lo ricordo. Ma una donna ha riso!* The poster *CHI L'HA VISTA?* gives the bar, and one hangs in the bus to Bari.
+
 ## What must be in it
 
 - **Topics**: last weekend and trips 1, 8, 9 and 21, childhood and memories 4 and 22, shopping and changing 5, hotel, bank and post 8 and 20, trains and buses 8 and 9, food and recipes 10, health and advice 14, school and work 12 and 15, the home and problems in it 19, films and music 2, 11 and 24, feasts and invitations 4, 12, 17, 21 and 24, phone calls and voice messages 6 and 7, nature and weather 17, people and character 11, 13 and 18, rules in public places 20.
@@ -140,7 +151,7 @@ Read a source for each of these, and name it in the unit. The first four have on
 
 - Nobody who grew up with Italian has read this plan. Look first at the lines of the count, at *un attimino*, which some people do not like, and at *Digli di sì*.
 - A reader with a family from Wenzhou in Prato must read units 12 and 21.
-- The first book says in unit 18 that the last ticket is of Carmela's father. It does not say that he is dead. Unit 4 must say it in one quiet sentence.
+- The first book says in unit 18 that the last ticket is of Carmela's father. It does not say that he is dead. Unit 4 now says it in one quiet sentence: *Ora mio padre non c'è più.*
 - The first book never says with which hand Carmela works. Look again in the pictures before one of them shows the wrong hand.
 - One search on the web found no actor with the name Aldo Neri. For the director Vela and the hotel we made no search. Look before printing.
 - The words of the table are a first choice. A script compared them with the lists of the first book, and only the forms were compared.
