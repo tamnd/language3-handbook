@@ -45,3 +45,6 @@ word-phuul: {show: "an icon: a flower", search: [icon]}
 word-suii: {show: "an icon: a needle with thread", search: [icon]}
 word-machhlii: {show: "an icon: a fish", search: [icon]}
 word-chhaataa: {show: "an icon: an umbrella", search: [icon]}
+face-pinku: {show: "a drawn man of 30, Indian, neat short hair, thick glasses pushed up on his head, ink spots on a light blue shirt, a wide polite smile, a roll of paper under each arm", search: [drawing]}
+face-daakiyaa: {show: "a drawn man of 50, Indian, grey moustache, a khaki uniform and cap, a full shoulder bag, a fan of letters in one hand, in a hurry", search: [drawing]}
+face-station: {show: "a drawn grey loudspeaker on a pole above a railway platform, with sound lines", search: [drawing]}
