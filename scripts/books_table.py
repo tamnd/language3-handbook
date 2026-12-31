@@ -37,9 +37,9 @@ def links(name, label):
 
 
 def label(level):
-    """The level as a reader knows it: b1-2 is B1, part 2."""
+    """The level as a reader knows it: b1-2 is B1, book 2."""
     name, _, part = level.partition("-")
-    return name.upper() + (f", part {part}" if part else "")
+    return name.upper() + (f", book {part}" if part else "")
 
 
 def books(root):
@@ -51,21 +51,17 @@ def books(root):
     return out
 
 
-def table(root, readme):
+def table(root):
     found = books(root)
     unknown = {t for t, _ in found} - set(NAMES)
     if unknown:
         raise SystemExit(f"books_table: give a name to {', '.join(sorted(unknown))} in scripts/books_table.py")
-    # A pair with no folder keeps the link to the book of the first form.
-    first = set(re.findall(r"/(\w+)-from-(\w+)\.pdf", readme)) - set(found)
     rows = []
     for target, name in NAMES.items():
         cells = []
         for learner in LEARNERS:
             pair = f"{target}-from-{learner}"
             cell = [links(f"{pair}-{level}", label(level)) for level in found.get((target, learner), [])]
-            if (target, learner) in first:
-                cell = [links(pair, "First form")]
             cells.append("<br>".join(cell))
         if any(cells):
             rows.append("| " + " | ".join([name, *cells]) + " |\n")
@@ -78,7 +74,7 @@ def main():
     place = re.compile(re.escape(HEAD.partition("\n")[0]) + r"\n(?:\|.*\n)*")
     if not place.search(old):
         raise SystemExit("books_table: README.md has no table of the course books")
-    text = table(ROOT, old)
+    text = table(ROOT)
     new = place.sub(lambda _: text, old, count=1)
     if new == old:
         print("books_table: the table is right")

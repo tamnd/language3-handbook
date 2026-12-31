@@ -1,0 +1,3 @@
+- Added: The cover of each course book has the name of the author, Duc-Tam Nguyen. The PDF and the EPUB have it in their data too.
+- Changed: The covers are new. The name of the language is as wide as the page, and the people of the book stand in front of a disc: one at A1, two at A2 and three at B1. A level with two books shows the number of the book.
+- Removed: The old books that had no level, Japanese and Esperanto for Vietnamese speakers. New books for these two pairs are in work.

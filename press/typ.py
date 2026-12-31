@@ -5,6 +5,7 @@ import re
 
 import segno
 
+from .book import AUTHOR
 from .lesson import blocks, changes, closed, fields, glosses, inline, pattern_rows, plain, plain_parts, real_parts, short_answers, small, song_parts, task_parts, write_parts
 from .puzzle import square
 from .script import TALL
@@ -335,9 +336,10 @@ class Writer:
 
     def cover(self):
         b = self.book
-        return (f'#import "book.typ": *\n#show: book.with(lang: {s(b.learner)}, {f'target: {s(b.target)}, ' if b.target in TALL else ''}title: {s(b.title)}, author: "Language 3.0", color: rgb({s(b.colour)}))\n'
+        many = {"A1": 1, "F1": 1, "A2": 2, "F2": 2}.get(b.level, 3)
+        return (f'#import "book.typ": *\n#show: book.with(lang: {s(b.learner)}, {f'target: {s(b.target)}, ' if b.target in TALL else ''}title: {s(b.full_title)}, author: {s(AUTHOR)}, color: rgb({s(b.colour)}))\n'
                 f"#cover(name: {self.target(b.own_name)}, title: {self.x(b.title)}, subtitle: {self.x(b.subtitle)}, "
-                f"level: {s(b.level)}, people: {self.crowd(list(b.people)[:3])}, color: rgb({s(b.colour)}), size: {b.head.get('cover_size', 78)}pt)")
+                f"level: {s(b.level)}, volume: {s(b.volume)}, author: {s(AUTHOR)}, people: {self.crowd(list(b.people)[:many])}, color: rgb({s(b.colour)}))")
 
     def write(self):
         b, l = self.book, self.labels

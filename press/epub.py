@@ -7,6 +7,7 @@ import re
 import uuid
 import zipfile
 
+from .book import AUTHOR
 from .lesson import blocks, changes, closed, fields, glosses, inline, pattern_rows, plain, real_parts, small, song_parts, task_parts, write_parts
 from .puzzle import square
 from .script import TALL
@@ -337,7 +338,7 @@ class Epub:
     def write(self, out, cover, fonts):
         """`cover` is the first page of the PDF as JPEG. `fonts` gives a small font with the signs that the text has."""
         b, l = self.book, self.labels
-        pages = [("cover", b.title, '<div class="cover"><img src="images/cover-page.jpg" alt="' + e(f"{b.own_name}. {b.title}") + '"/></div>', ' class="cover"')]
+        pages = [("cover", b.title, '<div class="cover"><img src="images/cover-page.jpg" alt="' + e(f"{b.full_title}. {AUTHOR}") + '"/></div>', ' class="cover"')]
         self.files["images/cover-page.jpg"] = cover
         people = "".join(f'<div class="who2">{self.face(k, "face big2")}<h3>{self.t(p["name"])} <span class="r">{p.get("age", "")}</span></h3><p>{self.x(p["about"])}</p></div>' for k, p in b.people.items() if p.get("about"))
         pages.append(("people", l["people"], f'<h1>{e(l["people"])}</h1>{people}', ""))
@@ -374,7 +375,7 @@ class Epub:
         items = "".join(f'<item id="{ids[n]}" href="{n}" media-type="{MEDIA[n.rsplit(".", 1)[1]]}"' + (' properties="nav"' if n == "nav.xhtml" else ' properties="cover-image"' if n == "images/cover-page.jpg" else ' properties="svg"' if n.endswith("xhtml") and b"<svg" in files[n] else "") + "/>" for n in files)
         spine = "".join(f'<itemref idref="{ids[n + ".xhtml"]}"/>' for n, *_ in pages[:1]) + f'<itemref idref="{ids["nav.xhtml"]}"/>' + "".join(f'<itemref idref="{ids[n + ".xhtml"]}"/>' for n, *_ in pages[1:])
         uid = uuid.uuid5(uuid.NAMESPACE_URL, f"{SITE}/{b.name}")
-        meta = (f'<dc:identifier id="uid">urn:uuid:{uid}</dc:identifier><dc:title>{e(b.own_name)}. {e(b.title)}</dc:title><dc:language>{b.learner}</dc:language><dc:language>{b.target}</dc:language><dc:creator>Language 3.0</dc:creator>'
+        meta = (f'<dc:identifier id="uid">urn:uuid:{uid}</dc:identifier><dc:title>{e(b.full_title)}</dc:title><dc:language>{b.learner}</dc:language><dc:language>{b.target}</dc:language><dc:creator>{AUTHOR}</dc:creator>'
                 f'<dc:rights>CC BY-SA 4.0</dc:rights><meta property="dcterms:modified">{b.date or "2026-01-01"}T00:00:00Z</meta><meta property="schema:accessMode">textual</meta><meta property="schema:accessMode">visual</meta>'
                 '<meta property="schema:accessModeSufficient">textual</meta><meta property="schema:accessibilityFeature">tableOfContents</meta><meta property="schema:accessibilityFeature">alternativeText</meta><meta property="schema:accessibilityHazard">none</meta>')
         opf = f'<?xml version="1.0" encoding="utf-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="{b.learner}"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">{meta}</metadata><manifest>{items}</manifest><spine>{spine}</spine></package>'

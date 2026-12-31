@@ -7,7 +7,6 @@ title: 中国人学拉丁语
 subtitle: 奥斯提亚的小酒馆
 state: draft
 cover: cover
-cover_size: 60
 people:
   felix: {name: Fēlīx, age: 23, voice: m1, about: "他从西班牙的Gādēs来，只带着一个包、一封信。名字的意思是“走运”，人却总是倒霉。"}
   tacita: {name: Tacita, age: 20, voice: f1, about: "她是酒馆里的奴隶，攒着每一个铜板，想给自己赎身。名字的意思是“不出声”，嘴却从早说到晚。"}

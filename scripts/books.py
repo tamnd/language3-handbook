@@ -51,15 +51,6 @@ def books(data, courses):
         target = folder.parts[1]
         shared = ["press", "scripts/fonts.py", "uv.lock", "pictures/all", f"pictures/{target}", f"audio/{name}"]
         out[name] = (key([folder, *shared]), [sys.executable, "-m", "press", str(folder)])
-    # A pair with no written lessons gets a book that the program makes from the course data.
-    written = {name.rpartition("-")[0] for name in out}
-    subprocess.run([*LHB, "--root", str(data), "join", "--out", "build/pairs"], check=True, stdout=subprocess.DEVNULL)
-    for file in sorted(pathlib.Path("build/pairs").glob("*.json")):
-        pair = file.stem
-        target, learner = pair.split("-from-")
-        if pair not in written:
-            text, labels = pathlib.Path("languages") / target / learner, f"labels/{learner}.yaml"
-            out[pair] = (key([labels, text, "uv.lock"], courses), [*tool, pair, "--labels", labels, *(["--text", str(text)] if text.is_dir() else [])])
     return out
 
 
