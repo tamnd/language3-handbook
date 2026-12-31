@@ -1,8 +1,8 @@
 # The third book of Esperanto: the last chapter
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *The second ticket*. No unit is written yet. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *The second ticket*. All 18 units are written, and the table shows their real words. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
 
-Level B1 has 36 units in two books, `b1-1` and `b1-2`. This file plans only `b1-1`. The last section says what is left for `b1-2`.
+Level B1 has 36 units in two books, `b1-1` and `b1-2`. This file plans only `b1-1`. The plan of the second book is in [story-b1-2.md](story-b1-2.md).
 
 ## The question of the book
 
@@ -14,7 +14,7 @@ In the first book somebody hid the truth on purpose. In the second one somebody 
 
 ## The two readers
 
-The quick reader sees the name in unit 2 and enjoys sixteen units in which Kate does not. The slow reader finds it with Lena in unit 17. Both must have fun. So no unit says "Do you see it?", and no question in the book asks who the author is after unit 2. The narrator writes *la najbaro* in each unit from 3 to 16, in a sentence that is about something else.
+The quick reader sees the name in unit 2 and enjoys sixteen units in which Kate does not. The slow reader finds it with Lena in unit 17. Both must have fun. So each unit also has a small question of its own and answers it, and it ends with an end of its own. The small question is the title of `listen`, and the story or the real text gives the answer. No unit says "Do you see it?", and no question in the book asks who the author is after unit 2. The narrator writes *la najbaro* in each unit from 3 to 16, in a sentence that is about something else.
 
 ## The people
 
@@ -26,6 +26,7 @@ The quick reader sees the name in unit 2 and enjoys sixteen units in which Kate 
 - **Kofi**, 35, makes a podcast and reads one chapter in each episode. Fault: he loves a good story more than a true one.
 - **Petro**, 67, and **Rozo**, 73, still play and quarrel. Rozo wants a flat of her own, but only next door. **Lena**, about 60, has less than two years of Esperanto. She reads each word letter by letter and is ashamed of it. This solves the riddle.
 - **Ana** gets three thousand books for a café with nine tables. **Mei** plans the transport and is on time for the first time. **Marek** reads all bad men in the podcast.
+- **Iara**, 51, teaches in Brazil and speaks in unit 9 only. **The man from Lyon**, who has no name of his own, is in unit 10 and sends one line in unit 12.
 - **Priya**, 38, new, buys the house for a nursery with forty children. She has good reasons and a loud laugh. She is not the enemy, and she speaks no Esperanto.
 
 ## The novel in the novel
@@ -44,7 +45,50 @@ In this book: the cover (1), the name (2), the wall and the plant (3), a new lis
 
 ## The end
 
-The last evening of June, Leeds. The house is empty. Edith, Kate and all the others sit on boxes. Next to the door is the wall. The neighbour stands outside with six typed pages, for the first time in fifty years on this side of the street, and everybody inside hears that he is there. Kate wants to open. Edith holds her back: "Li mem devas fari tion." Nobody says a word for a whole minute. Then he knocks. He reads chapter 12 aloud, and at the first funny line they laugh, and he looks up, and he sees their faces. Afterwards Kate asks the question that she has not asked for two years: "Kiel vi nomiĝas?" The old man laughs. "Fine," he says. "Walter."
+The last evening of June, Leeds. The house is empty. Edith, Kate and all the others sit on boxes. Next to the door is the wall. The neighbour stands outside with six typed pages, for the first time in fifty years on this side of the street, and everybody inside hears that he is there. Kate wants to open. Edith holds her back: "Li mem devas fari tion." Nobody says a word for a whole minute. Then he knocks. He reads chapter 12 aloud, and at the first funny line they laugh, and he looks up, and he sees their faces. Edith says her four words, "Ĝi estis tre bona", and knocks three times on the wall. She laughed about the snow in Togo. Afterwards Kate asks the question that she has not asked for two years: "Kiel vi nomiĝas?" The old man laughs. "Fine," he says. "Walter."
+
+## The small question of each unit
+
+| Unit | Small question | Its own end |
+| --- | --- | --- |
+| 1 | *Kiom da homoj venos?* | Three. Edith writes it down as a record. |
+| 2 | *Ĉu la romano havas finon?* | "Ĉapitro 12." and an empty sheet. |
+| 3 | *Kiam Kate dormos?* | At ten past nine, next to a patient, who reads the text himself. |
+| 4 | *Kiom da vortoj diros Edith?* | Five, and then forty minutes without a microphone. "I did not say how long." |
+| 5 | *Kie oni sekigas kvarcent librojn?* | Between shoes, in a fridge, in the cellar of the neighbour. The insurance pays only for water from above, and Dev repairs the pump. |
+| 6 | *Kion oni neniam donacu?* | A clock, a present from the left hand, a wish before the day. Dev gets a clock, and it is silent after five minutes. |
+
+| 7 | *Kiu timas pli?* | The dentist. Lena knows three words of English, and at the end she needs only one: "Tea?" |
+| 8 | *Kion oni aŭdas kun fermitaj okuloj?* | The market, the sea and the rain of Lomé. "He has never been in Togo," says Kofi, "but he has heard it." |
+| 9 | *Kial la supo brulis?* | The cook listened to the podcast. The club votes two to two, so Kofi asks the author on the air to call him. Thousands hear it, but not the kitchen of Ana: since the soup, podcasts are forbidden there. |
+| 10 | *Kiom kostas la lasta ĉapitro?* | Five hundred euros, then forty, then nothing. The false author only wants to know how it ends. |
+| 11 | *Kiu vorto estas sub la kafo?* | *Muro.* A hundred people guess it, but only the sender knows what stands in pale letters on the back: "Tri ovoj. Verda inko." They ask him who he is. "I have said it already. Look at the first page." On the first page stands Karlo, so they think that he is called Karlo. Kate tells it to the neighbour. "Bela nomo," he says. |
+| 12 | *Kiu fino gajnos?* | The recipe. Edith counts the ends twice. One is missing: the true one. |
+| 13 | *Kion la kunveno decidis?* | Three people write it down, and there are three decisions. On one thing all agree: the door will be green. |
+| 14 | *Kio okazis la 14-an de februaro 1979?* | They read, they laughed until eleven, and somebody knocked on the wall. Helen puts the report into the box and writes "old paper" on it. |
+| 15 | *Ĉu ili venos ĝustatempe?* | Yes, for the first time, and nobody is there yet. |
+| 16 | *Por kiu libro estas la malplena loko?* | On the shelf with A there is room for one thin book. "For one that has not come yet," says the cook. |
+| 17 | *Kiu legas la lastan paĝon?* | Lena, and it is the cover. |
+| 18 | *Kiu frapas?* | "Walter." |
+
+## The long voice
+
+From unit 7 on each unit has one longer voice, about twice as long as a normal talk. One person speaks alone, and it stands in `listen`. For this a unit has one exercise less: the new words and the pattern share one.
+
+| Unit | Who speaks, and what it is |
+| --- | --- |
+| 7 | Lena, a message by voice to Petro in the middle of the night |
+| 8 | Kofi reads chapter 4 on the radio |
+| 9 | A teacher from Brazil, a comment by voice |
+| 10 | The false author, a message with three mistakes |
+| 11 | Kofi reads page 88, and one word is missing |
+| 12 | Kofi, the programme with the nineteen ends |
+| 13 | Kate opens the meeting |
+| 14 | Helen reads the report of 1979 aloud |
+| 15 | Dev, a message from the ship |
+| 16 | Kate gives her talk on the novel |
+| 17 | Rozo reads chapter 11 |
+| 18 | Walter reads chapter 12 |
 
 ## The units
 
@@ -58,18 +102,22 @@ Units 6, 12 and 18 review, and unit 18 has the test of the book. A unit has 14 n
 | **4. Ŝi diris, ke ŝi ne parolos** | Kofi interviews Edith for his podcast. She gives five answers of one word. Then he switches the microphone off, and she talks for forty minutes. Kofi wants to read the novel on the air. Kate says yes for everybody. Edith: "I said that I would not speak. I did not say how long." | reported speech keeps the time of the speaker: *Ŝi diris, ke ŝi venos* | podkasto, epizodo, aŭskultanto, demando, respondo, komento, sono, citas, mencias, publikigas, abonas, konfesas, detalo, laŭdas | reported, interview, hear-media |
 | **5. Akvo en la kelo** | November, a week of rain. The cellar of the club is under water, and four hundred books are wet. They hang in the shoe shop, they lie in the fridge of Kate, and she complains to three offices by telephone. Dev repairs the pump. Then the water is on the first floor too. | parts as words: *ebla, ilo, ree, iĝi, emo* | kelo, inundo, pumpilo, malseka, frostigas, konservas, damaĝo, asekuro, plendas, kompanio, solvo, flustras, ebla, ree | whole-parts, solve, hear-talk |
 | **6. La tago de la libro** (review) | 15 December, the birthday of Zamenhof. Everybody gives a book to somebody. Mei, Kofi and Lena compare what one never gives as a present at home. Edith plays the piano, and at the end she waits a moment. "In the old days the neighbour applauded through the wall," she says. Kate: "How nice." | units 1 to 5 | tradicio, festas, kandelo, piano, melodio, saluto, malpermesata, superstiĉo, simbolo, respekto, prapatro, envolvas, bondeziro, kortuŝa | discuss, tell-reasons, write-text |
-| **7. Dento sen lingvo** | January. Lena visits Kate, and a tooth begins to hurt. Kate is ill, so her boss must do it, and he speaks no Esperanto. Kate stands between them with a red nose. He is more afraid than Lena is. In the end Lena holds his hand. | free order for weight: *La dentiston mi ne timas. La borilon mi timas.* | borilo, injekto, dolorigas, ŝvelas, gingivo, kuraĝigas, trankviligas, klarigas, tradukisto, gesto, mieno, miskomprenas, konsentas, fido | cases-free, between, solve |
-| **8. Neĝo en Togo** | Chapter four: Karlo stands in deep snow in Lomé. A hundred listeners write, and Kofi laughs for a day. Then he hears it again with closed eyes: the market, the sea, the rain on the roof. All sounds are right. "This author has never been in Togo," he says, "but he has heard it." | the six participles as nouns: *skribinto, aŭskultanto, legoto* | klimato, sezono, varmego, marbordo, merkato, ondo, kurtonda, ricevilo, imagas, realo, eraras, sudo, nordo, skribinto | participles, read-facts, hear-media |
+| **7. Dento sen lingvo** | January. Lena visits Kate, and a tooth begins to hurt. Kate is ill, so her boss must do it, and he speaks no Esperanto. Kate stands between them with a red nose. He is more afraid than Lena is. In the end Lena holds his hand. | free order for weight: *La dentiston mi ne timas. La borilon mi timas.* | borilo, injekto, dolorigas, ŝvelas, gingivo, kuraĝigas, trankviligas, klarigas, tradukisto, gesto, mieno, miskomprenas, konsentas, fidas | cases-free, between, solve |
+| **8. Neĝo en Togo** | Chapter four: Karlo stands in deep snow in Lomé. A hundred listeners write, and Kofi laughs for a day. Then he hears it again with closed eyes: the market, the sea, the rain on the roof. All sounds are right. "This author has never been in Togo," he says, "but he has heard it." | the six participles as nouns: *skribinto, aŭskultanto, invitito*. A noun of this kind is a person: a thing to be read is *legotaĵo*, not *legoto* | klimato, sezono, vetero, varmego, marbordo, palmo, bazaro, ondo, kurtondo, ricevilo, stacio, imagas, sudo, nordo | participles, read-facts, hear-media |
 | **9. Ĉu oni rajtas?** | A teacher in Brazil writes an article: may one publish a book when nobody has asked the author? He is right, and Kofi is right too. The club splits in two, and the club has four members. In Białystok the soup burns for the first time. | *estas -ata*, and *de* for the doer | rajto, permeso, artikolo, argumento, kontraŭ, vidpunkto, posedas, respondecas, publika, privata, kritikas, defendas, aliflanke, justa | passive, read-view, discuss |
-| **10. Sinjoro Ajbaro el Liono** | A man writes that he is N. Ajbaro. For five hundred euros he will send chapter 12. Kate says "Jes!" and has the money ready. Dev asks him three questions by video. The third one: which word is under the coffee stain on page 88? The man has to go, his soup is boiling. | reported questions and wishes: *demandis, ĉu; petis, ke* | asertas, pruvo, trompas, fidas, dubas, falsa, vera, konto, postulas, sinceraj, estimata, suspektas, makulo, identeco | reported, write-mail, interview |
-| **11. Paĝo okdek ok** | An email without a name: "The word is *muro*." It came at four in the morning. Only the author can know it, and he is listening. Kofi, Mei and Dev collect what they know on one wall. Everything on it is right, and they draw the wrong line. | *-inte*: *Leginte la mesaĝon, li silentis* | sendinto, spuro, indico, malkovras, konkludas, hazardo, kunligas, observas, horzono, noktomezo, pruvas, verŝajna, spionas, solvas | adverb-participle, pass-on, tell-story |
-| **12. Dek naŭ finoj** (review) | The listeners write their own chapter 12. In one Karlo marries, in one the train falls into the sea, and one is a recipe. A night of reading, a vote, and an argument about what an end must do. Nineteen come. Edith counts them twice. "One is missing," she says. | units 7 to 11 | konkurso, voĉdonas, rolo, premio, tragedia, komedia, versio, fantazio, intrigo, geedziĝas, limdato, juĝo, stilo, feliĉe | write-text, read-view, group |
-| **13. La lasta kunveno** | March. Priya buys the house. She wants children, noise and a green door. The meeting has six points and eleven people, and for the first time Kate must lead one. She says again what was decided, and three people decided something else. The books go to Białystok, to be read. | *-ota*: *libroj legotaj, vendotaj, donacotaj* | tagordo, propono, decido, plimulto, malplimulto, prokrastas, resumas, buĝeto, infanvartejo, heredas, interkonsento, sciigas, laŭvice, enmetas | group, participles, pass-on, write-mail |
-| **14. Protokolo de 1979** | Kate and Helen pack fifty years of reports. "14 February 1979. A manuscript was read. We laughed until eleven. The neighbour knocked on the wall again." Helen reads it aloud and puts it into the box. The reader has it on the page. | parts, second time: *-an-, -estr-, -ism-, -obl-, -op-* | jardeko, arkivo, manuskripto, noto, protokolo, fondas, aniĝas, eksiĝas, generacio, etoso, ĥoro, eksmoda, registro, polvo | whole-parts, read-facts, tell-story |
-| **15. Unu kamioneto, tri mil libroj** | May. Dev drives, Mei has a timetable, and Kate has a list for the customs officer: who wrote them, what are they worth, are they to be sold? A ship, a flat tyre, and a farmer who takes one book as his pay. They arrive on time. Mei cries. | *je* and prepositions, second time; *-ota* on a form | kamioneto, ŝarĝas, doganisto, deklaras, formularo, ŝipo, haveno, pneŭo, rado, garaĝo, ĉefvojo, ĉirkaŭvojo, ondas, kampo | travel, je-prepositions, solve |
-| **16. Bretoj por Bjalistoko** | The neighbour builds shelves for three thousand books and orders them by author. He is very quick. Kate gives a talk about the novel and answers questions. "The author is dead, or he is hiding," she says. In the kitchen a plate falls. Ana gives her a recipe to take home. It is written in green. | free order, second time: *La supon li kuiris, la bretojn li konstruis* | breto, konstruas, martelo, najlo, tabulo, segas, alfabeto, ordigas, etikedo, kaŝiĝas, paliĝas, evidenta, neatendita, verkas | cases-free, tell-talk, hear-talk |
-| **17. Litero post litero** | An evening with chapter 11: a door, laughter, a raised hand. Each reads one page. Lena is last and reads the cover, letter by letter: "N, a, j... na-jba-ro." Nobody breathes. The kitchen is empty. His lamp is gone, and so is his mattress. Kate calls Edith. "But we laughed because it was so good," says Edith. | the long story: all times and participles together | silabo, laŭlitere, honto, hontas, malaperas, miskompreno, moko, malespero, adiaŭas, ĉagreno, spiras, singardema, sojlo, levas | read-story, tell-story, between |
-| **18. Fine** (review, test) | The last evening of June, an empty house in Leeds, one wall, one door. See "The end". The last page asks the reader for a chapter 12 of his or her own. | the whole book | malplena, ĉirkaŭas, genuo, kuraĝo, aprobas, pardonpetas, memfido, daŭrigo, publikigo, ŝildo, nomiĝas, ekrigardas, finfine, verkisto | read-story, tell-reasons, write-text, tell-talk |
+| **10. Sinjoro Ajbaro el Liono** | A man writes that he is N. Ajbaro. For five hundred euros he will send chapter 12. Kate says "Jes!" and has the money ready. Dev asks him three questions by video. The third one: which word is under the coffee stain on page 88? The man has to go, his soup is boiling. | reported questions and wishes: *demandis, ĉu; petis, ke* | asertas, pruvo, trompas, mensogas, dubas, falsa, sincera, suspektas, postulas, konto, ĝiras, makulo, identeco | reported, write-mail, interview |
+| **11. Paĝo okdek ok** | An email without a name: "The word is *muro*." It came at four in the morning. Only the author can know it, and he is listening. Kofi, Mei and Dev collect what they know on one wall. Everything on it is right, and they draw the wrong line. | *-inte*: *Leginte la mesaĝon, li silentis* | spuro, malkovras, hazardo, kunligas, observas, horzono, spiono, frapas, glaso, fadeno, logika, konfuzas, nevidebla, haltas | adverb-participle, pass-on, tell-story |
+| **12. Dek naŭ finoj** (review) | The listeners write their own chapter 12. In one Karlo marries, in one the train falls into the sea, and one is a recipe. A night of reading, a vote, and an argument about what an end must do. Nineteen come. Edith counts them twice. "One is missing," she says. | units 7 to 11 | konkurso, voĉdonas, rolo, premio, tragedia, komedia, versio, fantazio, intrigo, limdato, stilo, poento, venkinto, elpensas | write-text, read-view, group |
+| **13. La lasta kunveno** | March. Priya buys the house. She wants children, noise and a green door. The meeting has six points and twelve hands, because two of them are Edith's, and for the first time Kate must lead one. She says again what was decided, and three people decided something else. The books go to Białystok, to be read. | *-ota*: *libroj legotaj, vendotaj, donacotaj* | tagordo, laŭvice, propono, decido, plimulto, malplimulto, resumas, infanvartejo, buĝeto, heredas, interkonsento, prokrastas, sciigas, enmetas | group, participles, pass-on, write-mail |
+| **14. Protokolo de 1979** | Kate and Helen pack fifty years of reports. "14 February 1979. A manuscript was read. We laughed until eleven. The neighbour knocked on the wall again." Helen reads it aloud and puts it into the box. The reader has it on the page. | parts, second time: *-an-, -estr-, -ism-, -obl-, -op-* | arkivo, protokolo, manuskripto, registro, noto, polvo, jardeko, generacio, ĥoro, etoso, eksmoda, fondas, aniĝas, eksiĝas | whole-parts, read-facts, tell-story |
+| **15. Unu kamioneto, tri mil libroj** | May. Dev drives, Mei has a timetable, and Kate has a list for the customs officer: who wrote them, what are they worth, are they to be sold? A ship, a flat tyre, and a farmer who takes one book as his pay. The van also carries an old radio for the neighbour. They arrive on time, and nobody is there. Mei cries. | *je* and prepositions, second time; *-ota* on a form | kamioneto, ŝarĝas, stiras, ŝipo, haveno, doganisto, deklaras, formularo, aŭtovojo, ĉirkaŭvojo, rado, pneŭo, garaĝo, kampo | travel, je-prepositions, solve |
+| **16. Bretoj por Bjalistoko** | The neighbour builds shelves for three thousand books and orders them by author. He is very quick. Kate gives a talk about the novel and answers questions. "The author is dead, or he is hiding," she says. In the kitchen a plate falls. Shelf A has a gap of two fingers between Adams and Andersen. Ana gives her a recipe to take home. It is written in green. | free order, second time: *La supon li kuiris, la bretojn li konstruis* | breto, tabulo, najlo, martelo, segas, konstruas, larĝa, alfabeto, ordigas, etikedo, verkas, paliĝas, evidenta, neatendita | cases-free, tell-talk, hear-talk |
+| **17. Litero post litero** | An evening with chapter 11: a door, laughter, a raised hand. Each reads one page. Lena is last and reads the cover, letter by letter: "N, a, j... na-jba-ro." Nobody breathes. The kitchen is empty. His lamp is gone, and so is his mattress. A sheet in green ink says goodbye and "mi hontas". Kate calls Edith. "But we laughed because it was so good," says Edith. | the long story: all times and participles together | sojlo, levas, spiras, singardema, hontas, mokas, malespero, silabo, laŭlitere, malaperas, adiaŭas, ĉagreno, miskompreno | read-story, tell-story, adverb-participle |
+| **18. Fine** (review, test) | The last evening of June, an empty house in Leeds, one wall, one door. See "The end". The scene in front of the door stands in `listen`, and Walter reads in `speak`. The last page asks the reader for a chapter 12 of his or her own. | the whole book | kuraĝo, memfido, aprobas, pardonpetas, genuo, ekrigardas, nomiĝas, verkisto, ŝildo, ĉirkaŭas, daŭrigo, finfine | read-story, tell-reasons, write-text, tell-talk |
+
+## Words that must come back
+
+The words of units 1 to 5 that came back late are answers in units 7 to 9. These words of units 7 to 12 have not come back since their unit, so they should be answers in units 13 to 15: *injekto, trankviligas, kuraĝigas, klarigas, fidas, sezono, klimato, stacio, sudo, nordo, bazaro, imagas*. *Tradukisto, kunligas, observas, malkovras* and *glaso* can come with them.
 
 ## What must be in it
 
@@ -83,19 +131,22 @@ Units 6, 12 and 18 review, and unit 18 has the test of the book. A unit has 14 n
 
 ## Voices
 
-Edith takes the voice f4 and is never in one talk with Rozo. Priya takes f3 and is never in one talk with Mei or Lena. The neighbour needs a male voice for unit 18 only. Two of the three male voices have two people already, so ask for a fourth one.
+Edith takes the voice f4 and is never in one talk with Rozo. Iara has f3 and the man from Lyon has m1, so she is never with Mei or Lena, and he is never with Kofi or Petro. Priya takes f3 and is never in one talk with Mei or Lena. The neighbour speaks in unit 18 only. For now he has the voice m2, which Marek and the patient of unit 3 have too. A fourth male voice would be better for him: he is 79, and the last line of the book is his.
 
 ## To check before writing
 
-- The club, its house, Edith, Priya and the novel are invented. Do not use the name of a real club in Leeds, and look first which ones there are.
-- Radio Warsaw: the Wikipedia article [Pola Radio](https://eo.wikipedia.org/wiki/Pola_Radio) says that its Esperanto programme ran from the 1950s, on medium and short waves until January 2007, and ended on 31 January 2011. Find a second source, and find out if one could hear it in England in the 1970s.
-- 15 December as the day of the Esperanto book: [Zamenhofa Tago](https://eo.wikipedia.org/wiki/Zamenhofa_Tago).
-- How one saves a wet book, and if freezing is right. Ask a page of a library, not a blog.
+- The club, its house, Edith, Priya and the novel are invented. A real Esperanto group existed in Leeds, so write only "the club".
+- A real author, who came to Britain after the Second World War, used the family name *Najbaro* as a pen name. Our N. Ajbaro is invented and has nothing to do with him. No unit mentions him, and no person of the book gets his first name.
+- 14 February 1979 is a date of the story and not a fact. No culture note may use it.
+- The radio is checked for unit 4: Polish Radio began in Esperanto on 4 April 1959 ([Libera Folio](https://www.liberafolio.org/arkivo/www.liberafolio.org/2011/la-cefa-voco-de-esperantujo-rememoras.html)) and ended on 31 January 2011 ([Pola Radio](https://eo.wikipedia.org/wiki/Pola_Radio)). No source says how well one heard it in England in the 1970s, so a culture note must not say it.
+- 15 December as the day of the book is in the first book, unit 8. Unit 6 here has the party of December 1878 from a letter of Zamenhof.
+- Wet books are checked for unit 5 with the guide of the National Park Service of the USA. It says that one can freeze them.
+- The three customs of unit 6 are words of the people in a talk. The clock in China has good sources. The right hand in Togo has weaker ones. The birthday wish in Germany has only one blog.
 - Customs papers for used books from England to Poland, the ships in May, and the way for a van. The units must not give advice on law.
 - The rights in a text without a known author. Unit 9 gives opinions and no law.
 - The climate and the sounds of Lomé. Kofi is from Togo, so a mistake in unit 8 would be a bad one.
-- Each word in the table against ReVo, above all *infanvartejo, kurtonda, laŭvice, ĉirkaŭvojo* and *memfido*. Only a few of them are checked. A word of the table that a unit does not need can go.
+- Each word in the table against ReVo. Units 1 to 12 are checked. All 168 words are there, some only inside another article (*voĉdono* in *voĉo*). For unit 8 ReVo has *bazaro* for a market with stalls, *merkato* only for trade, and *kurtondo* for a short wave. ReVo gives *planto* first as the act of planting, but it uses the word for a plant in other articles. The words of units 13 to 18 are checked too. ReVo has no *ĉefvojo*, so unit 15 has *aŭtovojo*. A word of the table that a unit does not need can go.
 
 ## What is left for the second book
 
-`b1-2` has units 19 to 36 and no plan yet. Open threads: Rozo wants a flat next door to Petro, and Lena lives above him. Kofi has not been home for two years, and there is no snow. *Fine* gets a cover and must be sold. Walter has never spoken in front of more than nine tables. A journey to Togo would give the unit points `travel`, customs and environment a second time.
+The plan of `b1-2` is in [story-b1-2.md](story-b1-2.md). It takes up these threads: Rozo wants a flat next door to Petro, Kofi has not been home for two years, *Fine* has no cover and must be sold, and Walter has never spoken in front of more than nine tables.

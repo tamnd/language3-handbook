@@ -1,1 +1,0 @@
-- Added: units 16 to 20 of the Esperanto course for Chinese speakers: the card that never came, the past and the future compared with Chinese, a congress at a lake, words built from small parts, a letter of four sentences, and the last move with a test of A1. The course has all its 20 units now.
