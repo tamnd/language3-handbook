@@ -1,0 +1,32 @@
+id: fr/face-nadia-happy
+file: face-nadia-happy.svg
+title: 'Notionists: Nadia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nadia: a woman of about 29 with black hair in a high knot and an open dark waistcoat. The face is happy.'
+  vi: 'Hình vẽ nét Nadia: cô gái khoảng 29 tuổi, tóc đen búi cao, mặc áo ghi lê sẫm màu. Vẻ mặt vui.'
+  zh: Nadia（线条画）：二十九岁左右的女人，黑发高高盘起，穿深色马甲。表情高兴。
+people: 'no'
+language: fr
+role: face
+mood: happy
+options:
+  hair: '48'
+  body: '17'
+  nose: '04'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 038499a13d7ae0a6dd9c190f1c9eaa48689dcd2162e0a01c987eddd0df1ce5ca
+retrieved: '2026-12-31'
