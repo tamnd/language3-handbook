@@ -20,4 +20,10 @@ people:
   kofi: {name: Kofi, age: 35, voice: m3, about: "护士，加纳人。八月他有一场考试，所以喝完一杯咖啡、等下一杯的时候，他就在吧台上复习。"}
   frank: {name: Frank, voice: m3}
   nora: {name: Nora, voice: f1}
+  doctor: {name: The doctor, voice: m3}
+  theo: {name: Theo, voice: m3}
+  bell: {name: Mrs. Bell, voice: f1}
+  hart: {name: Mr. Hart, voice: m2}
+  hien: {name: Mrs. Hiền, voice: f1}
   app: {name: The app, voice: m3}
+  officer: {name: The officer, voice: m2}

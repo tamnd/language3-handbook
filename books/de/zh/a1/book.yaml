@@ -17,4 +17,5 @@ people:
   jana: {name: Jana, age: 41, voice: f2, about: "面包店的老板。当面不敢说的话，她就写在牌子上。她有很多牌子。"}
   amara: {name: Amara, age: 33, voice: f3, about: "护士，尼日利亚埃努古人，总上夜班。你的早上是她的晚上。随便哪把椅子，她都能睡着。"}
   ionut: {name: Ionuț, age: 52, voice: m2, about: "建筑工人，罗马尼亚锡比乌人。他来买十二个小面包，看见什么松了就修，没人请他也修。"}
+  emil: {name: Emil, age: 8, voice: m3, about: "Jana 的儿子。谁把 der、die、das 说错了，他马上纠正，而且每次都对。"}
   schulz: {name: Frau Schulz, age: 79, voice: f4, about: "邻居。她说“老样子”，还以为人人都知道老样子是什么。"}

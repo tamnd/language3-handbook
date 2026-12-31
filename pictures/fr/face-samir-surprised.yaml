@@ -1,0 +1,33 @@
+id: fr/face-samir-surprised
+file: face-samir-surprised.svg
+title: 'Notionists: Samir'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Samir: a man of about 41 with the cap of a train conductor, a short black beard and a tie. The face is surprised.'
+  vi: 'Hình vẽ nét Samir: người đàn ông khoảng 41 tuổi, đội mũ nhân viên tàu, râu đen ngắn, thắt cà vạt. Vẻ mặt ngạc nhiên.'
+  zh: Samir（线条画）：四十一岁左右的男人，戴列车员帽子，短黑胡子，系领带。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '05'
+  body: '20'
+  nose: '10'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '12'
+sha256: cf3d2eb756311154890552e26f1be764012f9dae36bb2f3be7707498ea4fff95
+retrieved: '2026-12-31'

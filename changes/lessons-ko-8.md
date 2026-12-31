@@ -1,2 +1,0 @@
-- Added: Korean A2 for Vietnamese speakers, units 19 to 24. The storm brings the first letter to light, Noah's list of things to do grows in another hand, Nana sings on television, the mother of Mai comes for the harvest feast, Mai reads a book to its last page, and Imo reads the letter aloud. The book has all its 24 units now, and unit 24 tests the whole level.
-- Added: The plan of the first Korean B1 book, 18 units, in `books/ko/story-b1.md`.

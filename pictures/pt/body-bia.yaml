@@ -1,0 +1,33 @@
+id: pt/body-bia
+file: body-bia.svg
+title: 'Notionists: Bia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 1261
+height: 1308
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bia: a girl of about 9 with dark curls in two puffs and a hooded jumper with a pattern.'
+  vi: 'Hình vẽ nét Bia: bé gái khoảng 9 tuổi, tóc xoăn sẫm màu buộc hai bên, mặc áo có mũ và hoa văn.'
+  zh: Bia（线条画）：九岁左右的女孩，深色卷发扎成两个圆球，穿有花纹的连帽衫。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '59'
+  body: '24'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+  gesture: pointLongArm
+sha256: 5c04db7b5cb21a764124ba5359c1f62184b02417e8aa8db676f2010a5caa8d7e
+retrieved: '2026-12-31'

@@ -226,6 +226,12 @@ class Script(unittest.TestCase):
                     self.assertIn('<ruby><span class="base">', z.read("book/unit-01.xhtml").decode())
             self.assertIn(font, OWN[target].values())
 
+    def test_a_mark_stays_at_its_word_and_not_at_the_end_of_a_wide_reading(self):
+        parts = [("ruby", ("है", "hai")), ("text", "। "), ("ruby", ("ये", "ye")), ("text", " वह")]
+        self.assertEqual(lesson.closed(parts), [("ruby", ("है", "hai", "।")), ("text", " "), ("ruby", ("ये", "ye")), ("text", " वह")])
+        self.assertIn(', after: "', Writer(Book(ROOT / "tests/books/hi/en/a1")).write())
+        self.assertNotIn(', after: "', Writer(Book(ROOT / "books/ja/en/a1")).write())
+
 
 class Pages(unittest.TestCase):
     def test_no_code_goes_into_the_text(self):
