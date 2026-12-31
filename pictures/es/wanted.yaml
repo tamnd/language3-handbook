@@ -23,3 +23,4 @@ face-recepcion: {show: "a drawn man of 33, Mexican, combed hair that the wind ha
 face-dueno: {show: "a drawn man of 66, Mexican, straw hat, grey moustache, white guayabera shirt, a mango in his hand", search: [drawing]}
 face-perico: {show: "a drawn green parrot with a yellow head, one wing half open, very proud, head only and shoulders", search: [drawing]}
 face-lautaro: {show: "a drawn man of 40, Argentine, thick dark hair, short stubble, white baker's cap, flour on his cheek, a telephone at his ear", search: [drawing]}
+face-doctora: {show: "a drawn woman of 36, Mexican, short dark hair, white coat, a stethoscope around her neck, a patient smile", search: [drawing]}

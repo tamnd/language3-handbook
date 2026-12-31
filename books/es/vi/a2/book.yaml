@@ -32,3 +32,4 @@ people:
   perico: {name: Capitán, age: 40, voice: f2, about: "Con vẹt trong sân. Nó có mười một giọng, và giọng nào cũng có lý."}
   lautaro: {name: Lautaro, age: 40, voice: m2, about: "Thợ làm bánh ở Buenos Aires, bạn cũ của Ene. Anh nhớ mọi thứ, trừ cái bánh trong lò."}
   marisol: {name: Marisol, age: 45, voice: f3, about: "Mẹ của Abril. Cô nấu cho cả phố, và dùng mọi thứ trông giống cái tách."}
+  doctora: {name: La doctora, age: 36, voice: f1, about: "Bác sĩ của bác Fermín. Bệnh nhân thì cô chữa được. Giọng bà Ofelia thì chưa."}
