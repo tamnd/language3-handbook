@@ -1,1 +1,1 @@
-- Added: The second Korean B1 book for Vietnamese speakers has begun, *다리에서 만나자*. In unit 1 an old voice asks for the small shoe, for a friend, and a ship's horn swallows the beginning of her sentence.
+- Added: The second Korean B1 book for Vietnamese speakers has begun, *다리에서 만나자*. In unit 1 an old voice asks for the small shoe, for a friend, and a ship's horn swallows the beginning of her sentence. In unit 2 five people have heard the same call and tell five stories, and 태오 eats noodles in twelve shops.
