@@ -7,3 +7,4 @@ face-hugo: {show: "a drawn man of 18, French, dark brown skin, short curls, bicy
 face-awa: {show: "a drawn woman of 34, Senegalese, dark skin, long thin braids tied back, dark blue jacket of the post, a full bag of letters, one eyebrow up", search: [drawing]}
 face-claes: {show: "a drawn man of 52, Belgian, round face, reddish beard, white apron over a jumper, a small cheese in one hand, waits patiently for somebody to count", search: [drawing]}
 face-haddad: {show: "a drawn man of 45, French, black hair with some grey, short beard, white pharmacist's coat, two pens in the pocket, he listens with his head a little to the side and does not quite believe what he hears", search: [drawing]}
+face-fanny: {show: "a drawn woman of 24, French, freckles, long red hair in one plait over the shoulder, yellow shirt, holds up one very ugly shoe with a polite smile", search: [drawing]}
