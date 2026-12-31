@@ -1,0 +1,32 @@
+id: es/face-lautaro-happy
+file: face-lautaro-happy.svg
+title: 'Notionists: Lautaro'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron; own drawing of a short beard; own drawing of a paper cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lautaro: a baker of about 40 with thick dark hair, stubble, a paper cap and a telephone in his hand. The face is happy.'
+  vi: 'Hình vẽ nét Lautaro: thợ làm bánh khoảng 40 tuổi, tóc sẫm màu dày, râu lún phún, đội mũ giấy, cầm điện thoại. Vẻ mặt vui.'
+  zh: Lautaro（线条画）：四十岁左右的面包师，浓密的深色头发，有胡茬，戴纸帽，手里拿着电话。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '16'
+  body: '14'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 2711f4dae1694e5fbb32f7705cae522afdde070f013c8f04a840cdfe807b6f84
+retrieved: '2026-12-31'

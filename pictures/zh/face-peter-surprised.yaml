@@ -1,0 +1,33 @@
+id: zh/face-peter-surprised
+file: face-peter-surprised.svg
+title: 'Notionists: Peter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Peter: a man of about 58 with short white hair, a white beard and a jacket, who does not understand a word. The face is surprised.'
+  vi: 'Hình vẽ nét Peter: người đàn ông khoảng 58 tuổi, tóc bạc ngắn, râu bạc, mặc áo khoác, không hiểu câu nào. Vẻ mặt ngạc nhiên.'
+  zh: 彼得（线条画）：五十八岁左右的男人，白色短发，白胡子，穿外套，一句话也听不懂。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '54'
+  body: 09
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: adfff7aee91c34d3ca332f347091ef447fa270449ba8e448bf837fe7c81027be
+retrieved: '2026-12-31'

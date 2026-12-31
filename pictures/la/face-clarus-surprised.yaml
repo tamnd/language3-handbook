@@ -1,0 +1,33 @@
+id: la/face-clarus-surprised
+file: face-clarus-surprised.svg
+title: 'Notionists: Clārus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Clārus: a man of about 44 with a short beard and a scarf round his throat, who has lost his voice. The face is surprised.'
+  vi: 'Hình vẽ nét Clārus: người đàn ông khoảng 44 tuổi, râu ngắn, quàng khăn quanh cổ, bị mất tiếng. Vẻ mặt ngạc nhiên.'
+  zh: Clārus（线条画）：四十四岁左右的男人，短胡子，喉咙上围着围巾，嗓子哑了。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '19'
+  body: '12'
+  nose: '03'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: 08
+sha256: 83933832bf31920b364d4414a64c634ae94cd475b57b75adc86bbebd31541da7
+retrieved: '2026-12-31'
