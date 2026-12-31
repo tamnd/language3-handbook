@@ -13,3 +13,4 @@ face-hanh: {show: "a drawn woman of 30, Vietnamese, long black hair in a loose p
 face-danilo: {show: "a drawn man of 33, Brazilian, light brown skin, short curly hair, round glasses, a red pen in his shirt pocket, a baby's cloth over his shoulder, a tired and happy smile", search: [drawing]}
 face-iracema: {show: "a drawn woman of 50, Brazilian, brown skin, short hair dyed red, big earrings, behind the glass of a ticket window, chin on her hand, a patient look", search: [drawing]}
 face-edson: {show: "a drawn man of 38, Brazilian, dark brown skin, shaved head, light blue shirt of a bus driver, both hands on a big wheel, eyes fixed on the road, very calm", search: [drawing]}
+face-graca: {show: "a drawn woman of 72, Brazilian, light brown skin, white hair in a bun with a pencil in it, work apron with blue and green paint, a hammer in her hand, narrow eyes that measure you", search: [drawing]}
