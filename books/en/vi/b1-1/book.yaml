@@ -20,4 +20,5 @@ people:
   kofi: {name: Kofi, age: 35, voice: m3, about: "Anh là y tá, quê ở Ghana. Tháng Tám anh có một kỳ thi, nên anh ôn bài ngay ở quầy, giữa hai ly cà phê."}
   frank: {name: Frank, voice: m3}
   nora: {name: Nora, voice: f1}
+  doctor: {name: The doctor, voice: m3}
   app: {name: The app, voice: m3}
