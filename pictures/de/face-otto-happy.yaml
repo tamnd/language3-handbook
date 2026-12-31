@@ -1,0 +1,33 @@
+id: de/face-otto-happy
+file: face-otto-happy.svg
+title: 'Notionists: Herr Otto'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Herr Otto: an old man with short grey hair, a white moustache and a waistcoat, who raises a finger and knows better. The face is happy.'
+  vi: 'Hình vẽ nét Herr Otto: ông cụ tóc bạc ngắn, ria mép bạc, mặc áo gi lê, giơ một ngón tay, cái gì cũng biết rõ hơn. Vẻ mặt vui.'
+  zh: Herr Otto（线条画）：灰色短发、白胡子的老先生，穿马甲，竖着一根手指，什么都比别人懂。表情高兴。
+people: 'no'
+language: de
+role: face
+mood: happy
+options:
+  hair: '55'
+  body: '17'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '10'
+sha256: d5bdea0f7646bba51486ee09bde56646f3b7dba63182178e660f4cab3de0d92e
+retrieved: '2026-12-31'

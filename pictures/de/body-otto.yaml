@@ -1,0 +1,34 @@
+id: de/body-otto
+file: body-otto.svg
+title: 'Notionists: Herr Otto'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age
+width: 1610
+height: 1433
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Herr Otto: an old man with short grey hair, a white moustache and a waistcoat, who raises a finger and knows better.'
+  vi: 'Hình vẽ nét Herr Otto: ông cụ tóc bạc ngắn, ria mép bạc, mặc áo gi lê, giơ một ngón tay, cái gì cũng biết rõ hơn.'
+  zh: Herr Otto（线条画）：灰色短发、白胡子的老先生，穿马甲，竖着一根手指，什么都比别人懂。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '55'
+  body: '17'
+  nose: '19'
+  brows: 08
+  eyes: '05'
+  lips: '22'
+  beard: '10'
+  gesture: pointLongArm
+sha256: 4be286fbaf5353234e631a8f766e9295bd23daa9be6eb884f8d91c75ee48af09
+retrieved: '2026-12-31'

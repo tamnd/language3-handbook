@@ -5,3 +5,4 @@
 - Added: Drawings of people of the Chinese books: the manager.
 - Added: Drawings of people of the Esperanto books: Ama.
 - Added: Drawings of people of the Spanish books: Tere and the architect.
+- Added: Drawings of people of the German books: Frau Berger, Herr Otto, the landlord and the voice on the phone.
