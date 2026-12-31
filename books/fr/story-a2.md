@@ -1,0 +1,162 @@
+# The story of the second French book: Le passé composé
+
+This is the plan for level A2: 24 units, for a reader who has finished the first book. The place, the kind of French, the rules of the sound and the way in which the people speak stay as in `story.md`. If you must change something, change this file too.
+
+*Composer* is what a printer does with letters: he takes them one by one and makes a word of them. *Le passé composé* is also the name of the tense that this book teaches. So the title says both: the grammar, and a past that somebody has set in lead and never printed.
+
+## The question of the book
+
+The first book ended on Sunday 21 June, and now there is a line on the door: *FERMÉ LE LUNDI*. On the first closed Monday Vy cannot stay at home. She cleans under the old press and finds a page of lead, tied with a string. She turns it round and reads:
+
+> GRAND BAL DU 14 JUILLET
+> 5, RUE DE LA VIRGULE
+> JOSETTE CHANTE
+> PAUL ET HENRI JOUENT
+> CHANSONS DE ▢▢▢▢▢▢
+> ENTRÉE : UN MOT GENTIL
+
+The page is forty-one years old, as the photo of unit 10. It was never printed. In line five there is no name, only six empty places. Somebody took the letters out. **Who had a name of six letters, and why does nobody say it?**
+
+In the first book a letter without a sound had written to the shop. In this one a name is not spoken. Josette decided it long ago, and the whole street has got used to it: *Ici, on ne dit pas ce nom.*
+
+The truth: the photo had a fourth person, the one who took it and wrote on its back *Et un ami*. She is Simone, now 64. She set letters at the shop and wrote the songs of the four. On 13 July of that year she told Josette that she had a place in Montréal and did not know if she should go. She waited for one word, *Reste*. Josette was sad, and said what she always says: *C'est pas grave ! Tout va bien !* Simone heard that it did not matter. She took the six letters of her name out of the page, put them into her pocket and left. Without the name the page could not be printed, and there was no ball.
+
+The first book was about people who write and do not say it. This one is about people who say how it was, and not what happened. That is also its grammar. *On était jeunes, il faisait beau, on dansait*, says Josette for ten units. *Et qu'est-ce qui s'est passé ?*, asks Vy.
+
+## The people
+
+| Person | Wants | Fault | Does not say |
+| --- | --- | --- | --- |
+| **Vy**, 26. She has the post now. | to print the page as it should have been | She believed everything. Now she believes nothing without two witnesses, not even the weather. | She tells her father in Huế on the telephone that all is well. In truth she has forgotten how the house smells, and she is homesick. |
+| **Josette**, 63 | that nobody asks about the page | She tells how things were. When Vy asks what happened, she changes the tense and the subject. | the name, and what she said on 13 July |
+| **Riri**, 71. He uses seven words a day now, and the street finds him talkative. | to play the song before the person who wrote it | He answers the exact question, and not one word more. | He has promised Josette not to say the name. He keeps the promise, and he does not lie. |
+| **Hélène**, 38 | a ball in front of her café | She has learned to listen. Now she repeats everything correctly, and this is worse. | One of the cards lies under the short leg of a table. She has looked at it for years. |
+| **Hugo**, 18 | to go away for some time, and that somebody asks him to come back | He is on time since June, and he tells everybody so. | He has a place at a school for printers in Brussels. He tells his grandmother in unit 15. |
+| **Simone**, 64, in Montréal | to hear one word | She waits until the others understand. | that she kept the six letters |
+
+Small parts: *Awa*, *Monsieur Claes* and *Monsieur Haddad* stay as they are. New: *Aïssatou*, 61, the mother of Awa, in Dakar, who sees everything on the screen of the telephone. *Madame Rochat*, 80, in Lausanne, once a client, who says *huitante* and has never thrown a paper away. *Fanny*, 24, sells shoes and says *intéressant* when a thing is ugly (units 5 and 6). *Madame Fabre*, 50, from the town hall, who says *nous* and means herself.
+
+**Paul** was the husband of Josette. He died nine years ago. Josette tells it in one quiet sentence in unit 4. Nobody makes a joke on that page.
+
+## The eight cards
+
+In the first eight summers a card came to the shop from Montréal, each time in July. On the back were the address and one printed letter, and nothing more. Josette understood nothing, or said so, and gave the cards away: *C'est joli, prenez !* So they are in eight places now. Each has a postmark with the year.
+
+| Letter | Where | Unit | Year of the card |
+| --- | --- | --- | --- |
+| N | at Hélène's, under the short leg of table two | 5 | 1 |
+| M | with Monsieur Claes in Brussels, as a sign beside a cheese | 8 | 3 |
+| E | with Aïssatou in Dakar, on the refrigerator | 10 | 5 |
+| M | at the book market, between two pages of a novel | 11 | 4 |
+| M | with Madame Rochat in Lausanne, in a box with the number 88 | 13 | 6 |
+| O | in the pharmacy, behind the scales | 14 | 2 |
+| O | in the case of the accordion, under the cloth | 16 | 7 |
+| I | in Josette's bag. She kept the last one. | 22 | 8 |
+
+With seven letters Hugo finds the solution in unit 16: *MON MÔME*, "my kid". So Josette has a child that nobody knows. Hélène repeats it correctly to everybody. In unit 18 the street brings small clothes, for a person who would be about forty.
+
+**The answer is NOMME-MOI, "say my name".** It appears when the eighth card is there and Vy puts them in order by the year. And there is a second answer in the same letters. Simone had only the six letters that she took, so she could print only with these: N, O, M, E, I. One letter never came, because she did not need it: S. Six letters, six empty places: SIMONE.
+
+Do not explain this before unit 22. The reader can find *nomme-moi* in unit 21, when all but one letter is on the table, and the name at the same time.
+
+## The song
+
+It is the old song that Riri plays at six in the morning, and of which Vy sang one line badly on 21 June. Simone wrote it. Nobody knows the last line, so each time the song stops in the air. The text is ours.
+
+> Il y a cent portes dans ma rue,
+> Et pas une qui m'attend.
+> Je suis passée, tu ne m'as pas vue.
+> *Dis mon nom, j'ai tout mon temps.*
+
+So the hundred doors of the first book were not only an invitation. Riri quoted the song in his letter, and Josette did not hear it. He says so in unit 22, with one of his seven words: *Enfin.*
+
+Line 1 comes in unit 3, line 2 in unit 9, line 3 in unit 16, and line 4 in unit 24, from Simone.
+
+## The clues
+
+- In unit 1 Riri makes one proof of the page and puts it into an envelope. Vy asks what he is doing. *J'écris une lettre.* All laugh, because they think of the first book.
+- In unit 3 Awa says: *Riri m'a donné une lettre pour le Canada.* Hélène is speaking at the same time. Vy writes down what Hélène says.
+- The back of the photo and the proof of the song have the same hand. Vy has both in her drawer from unit 3 on.
+- Whenever Josette speaks in the past, she says *on*. In units 2, 4 and 9 she counts the plates, the chairs and the bicycles of that summer. It is always four.
+- In unit 15 Hugo tells her that he has a place in Brussels. She says: *C'est pas grave ! Tout va bien !* Vy sees his face. It is the same day in July, forty-one years later.
+
+## The end
+
+Tuesday 14 July. The firemen of the city have their ball, and rue de la Virgule has its own, with lamps between the windows. Riri's left hand is still bad. So he plays the right side of the accordion and Vy the left, on one chair and a half. On the wall hangs the page, printed at last, with six white places in line five. Vy did not want to fill them herself.
+
+At nine Hugo comes with his bicycle, on time. On the luggage rack sits a woman of 64 with a small bag. She got a proof of the page by post two weeks ago, and nothing was written on it. She understood.
+
+Josette has prepared a long sentence. She does not say it. *C'est grave*, she says. *C'était grave. Reste.* Simone takes six pieces of lead out of her pocket and goes to the press. She sets her name in the old page with her own hands and prints one sheet. It announces a ball that has begun an hour ago. Then she sings the last line.
+
+Does she stay? *Jusqu'à lundi*, she says. On Monday the shop is closed, so nobody can say when that is.
+
+Hugo goes to Brussels in September. This time Josette says the right word, and it is a different one: *Reviens.*
+
+For the third book: in Simone's bag lies a seventh piece of lead. It is a letter that nobody in the shop knows, from an alphabet that nobody can name.
+
+## The units
+
+The story runs from Monday 22 June to Tuesday 14 July. Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a unit. These 336 words and the 255 of the lists of the first book make 591. The numbers and the twelve months of the first book bring them to about 620. The names in "Covers" are those of `levels/fr.yaml` without the start `a2-`.
+
+| Unit | Happens, and the last line | Pattern | Words | Covers |
+| --- | --- | --- | --- | --- |
+| **1. Fermé le lundi** | Monday 22 June. All tell what they did yesterday after the music, and all tell it differently. Vy has cleaned a shop that is closed, and found the page. *Tu as trouvé quoi ?*, asks Riri. He knows. | *j'ai trouvé, on a dansé* | hier, dernier, passer, dormir, oublier, nettoyer, compter, le plomb, la ficelle, une ligne, le bal, gentil, une épreuve, si | past-avoir, small-talk, hear-topic |
+| **2. Elle est partie** | They look at the photo again. Three people are in it. Who held the camera? Josette counts the plates of that day: four. *Quelqu'un est parti*, says Riri. *Partie*, says Vy. *Avec un E ?* He looks at the ceiling. | *je suis allé, elle est partie* | je suis allé, arriver, sortir, monter, descendre, revenir, tomber, un appareil photo, une ombre, un témoin, une assiette, le plafond, un escalier | past-etre, past-agree, tell-past |
+| **3. Vous avez vu quoi ?** | Vy asks the street with a notebook and three kinds of question, one for each kind of person. She gets eleven answers and line 1 of the song. Awa has seen a letter for Canada. Nobody listens. | *Tu as vu quoi ? Qu'est-ce que tu as vu ? Qu'avez-vous vu ?* | vu, lu, bu, eu, fait, pris, mis, un carnet, une réponse, la vérité, mentir, exact, je me rappelle, une fois | past-participles, question-forms, experience |
+| **4. On dansait** | Josette tells how it was, and she tells it well: the heat, the lamps, the dress that was too short. After an hour Vy has six pages and not one thing that happened. | *il y avait, on dansait, j'étais* | l'été, une robe, une lampe, un vélo, le bruit, le quartier, à l'époque, court, pauvre, heureux, rire, l'enfance, une moustache, mort | past-picture, tell-life, hear-topic |
+| **5. Je la prends** | A ball needs shoes. Vy wants to change a pair that she has worn for one evening. *Je les ai portées à la maison.* Hélène's table two does not stand straight any more, because Vy has found what lay under it: a card, a stamp from Canada and an N. Now one of the spoilt shoes stands there. | *je le prends, je l'ai vue* | une chaussure, une paire, acheter, essayer, porter, échanger, la pointure, la taille, serré, le ticket, rembourser, le pied, une carte postale, un timbre | obj-le-la, shop |
+| **6. Allô ? Allô ?** (review) | The telephone of the shop rings all day. Hugo writes notes for the others, short and correct, and each one can be read in two ways. *Une dame a appelé. Elle rappelle. Peut-être.* The lady is Fanny, who has found Vy's notebook. *Une carte. M.* is not a monsieur: Monsieur Claes has a card, too. | units 1 to 5 | sonner, appeler, rappeler, raccrocher, occupé, laisser, un message, un instant, ne quittez pas, noter, épeler, peut-être, chez, un magasin | phone, write-note, read-story |
+| **7. On y va ?** | The card of Monsieur Claes is in Brussels. They plan the trip: four people, one timetable and Hugo, who arrives two hours too early for everything. | *on y va, j'y pense* | le train, le billet, la gare, le quai, l'horaire, le départ, l'arrivée, le retour, la correspondance, réserver, une place, la valise, direct, en avance | y, plan, read-find, hear-way |
+| **8. Chambre nonante-deux** | Brussels. The room has the number 92, and Vy looks for it on the ninth floor. The M stands beside a cheese. Monsieur Claes gives it back, and for once he speaks French French: *quatre-vingt-douze*. He finds it long. | *septante, nonante, huitante*; *nous restons* to read | l'hôtel, la chambre, l'étage, l'ascenseur, la réception, le lit, la douche, la serviette, une nuit, le petit-déjeuner, compris, signer, le quartier, la grand-place | numbers-elsewhere, service, hear-way |
+| **9. Je dormais quand le train s'est arrêté** | The train stops between two fields. In the dark somebody has taken the wrong bag, and it is Hugo. Josette hums line 2 and does not notice it. | *je dormais quand le train s'est arrêté* | s'arrêter, la panne, l'annonce, le retard, perdre, voler, le champ, soudain, pendant que, le voyageur, le contrôleur, l'objet trouvé, dehors, repartir | two-pasts, problem, hear-announcement, tell-past |
+| **10. J'en prends deux** | Hélène tries dishes for the ball. The recipe comes from Aïssatou, by video. She sees that there are too many onions, and Hélène says that there are none. Behind Aïssatou, on the refrigerator, hangs an E. | *j'en veux, il en faut trois* | la recette, l'oignon, l'huile, le sel, le poivre, le riz, couper, mélanger, ajouter, une cuillère, une casserole, goûter, une tranche, le frigo | en, read-rules, hear-video |
+| **11. Le plus vieux livre** | Sunday at the book market. Vy and Hugo compare two sellers, two prices and two novels. The worse novel has the better page: a card with an M is in it. | *plus que, aussi que, meilleur, le plus* | plus, moins, aussi, meilleur, mieux, pire, le marché, le roman, léger, propre, sale, le vendeur, la même chose, le prix | compare, tell-compare, write-describe, opinion |
+| **12. Cher papa** (review) | Vy writes to Huế about the train, the cheese and the cards, six pages. *Tout va bien*, she writes at the end. She reads it aloud and hears whose sentence it is. She does not send the letter. | units 7 to 11 | cher, embrasser, une enveloppe, manquer, le pays, l'odeur, d'abord, ensuite, enfin, la mer, l'avion, raconter, le début, déchirer | read-letter, write-past, join, read-story |
+| **13. Je lui ai écrit** | Who else got a card? Vy writes to old clients, and one rings up: Madame Rochat from Lausanne, *huitante ans*. She reads out all that is in her box 88. It takes the whole unit. The last thing is an M. | *je lui écris, elle m'a répondu* | répondre, envoyer, recevoir, offrir, prêter, rendre, demander, expliquer, remercier, poli, la boîte aux lettres, un colis, de rien, garder | obj-lui, phone, small-talk |
+| **14. N'y touchez pas !** | The drawer falls on Riri's hand. Monsieur Haddad gives him a cream, a label with nine rules and an O from behind the scales. Riri may not play for two weeks. The ball is in six days. | *Asseyez-vous ! N'y touchez pas !* | la main, le doigt, la jambe, blessé, le docteur, la crème, le médicament, une fois par jour, avant, bouger, s'asseoir, la notice, guérir, interdit | command, read-rules, pronoun-place |
+| **15. J'attends depuis un mois** | Hugo has been carrying a letter from Brussels for a month. He tells his grandmother at last. *C'est pas grave ! Tout va bien !* He says that he must go and work. He arrives too early. | *depuis, il y a, pendant* | l'école, le diplôme, le métier, l'avenir, réussir, choisir, le loyer, gagner, la rentrée, un stage, fier, triste, déçu, seulement | since, tell-plan, feelings |
+| **16. Elle commence à jouer** | Vy tries to learn the accordion from a video, slowly and very loudly. The cat moves out. Under the cloth of the case lies an O, and line 3. Hugo has the solution: *MON MÔME*. | *je commence à, j'essaie de, j'arrête de*; *lentement, mal, vite* | commencer, essayer, arrêter, continuer, réussir à, facilement, doucement, sérieusement, le bouton, respirer, la note, le voisin, un secret, un enfant | perifrasis, adverb, hear-video |
+| **17. S'il pleut** | The plan of the ball in one page and all that can go wrong in four. The voice of the weather says that there will be a storm. Vy asks for a second weather. | *je fermerai, on verra*; *s'il pleut, on danse dedans* | l'orage, le nuage, le vent, le ciel, prévoir, la météo, si, dedans, une ampoule, installer, prêt, sinon, la semaine prochaine, promettre | future, if, plan, hear-announcement |
+| **18. Mon môme** (review) | The whole street knows about the secret child. Presents come: a cap, a very small guitar, a tax form for him. Josette laughs until she needs a chair. Then she stops laughing, and nobody asks why. | units 13 to 17 | un cadeau, un bébé, grandir, la surprise, se marier, le mariage, une casquette, emballer, une rumeur, croire, deviner, bizarre, se tromper, s'excuser | read-story, feelings, write-letter, small-talk |
+| **19. Celui qui coule** | Water comes through the ceiling of the shop. It is the flat above, the one that belongs to nobody. Vy looks for a room at the same time, reads eleven advertisements and learns that *calme* means above a bar. | *l'homme qui, la porte que, la rue où*; *celui-ci, lequel* | une fuite, le tuyau, le plombier, réparer, le mur, l'appartement, le propriétaire, le balcon, calme, meublé, l'annonce, libre, les charges, le toit | relative, which, problem, read-find |
+| **20. Je viens de payer** | Three days before the ball Josette is in the bank, Hélène in the kitchen and Hugo on a ladder. All ring Vy at once and say what they are doing. Nobody is doing what he says. | *je viens de, je suis en train de* | la banque, le compte, retirer, l'argent, la carte bancaire, le guichet, l'échelle, accrocher, prévenir, presque, déjà, se dépêcher, le reçu, la monnaie | venir-de, en-train, service, phone |
+| **21. Plus personne** | The town hall says no. A ball needs a form, and the form needs a name for each line. Madame Fabre writes *nous regrettons*. Vy asks all the neighbours to sign. She does not find one who says no. | *ne plus, ne personne, pas encore*; *chaque, plusieurs*; *nous avons* | la mairie, l'autorisation, le règlement, la signature, chaque, plusieurs, quelques, regretter, refuser, accepter, le voisinage, la musique forte, jusque, personne | negative, all, nous, read-rules |
+| **22. Il faut que tu le dises** | Monday 13 July, closed. Seven cards are on the table. Josette takes the eighth out of her bag. Vy puts them in order. For the first time in forty-one years Josette says the name. Then she tells what happened, and every verb is in the *passé composé*. | *il faut que tu y ailles*; *moi, toi, elle, eux* | le tampon, l'ordre, la poche, avouer, la faute, comprendre, se taire, pleurer, embrasser, l'amitié, ensemble, sans elle, pardonner, enfin | wish-que, strong, feelings, tell-compare |
+| **23. Je voudrais dire une chose** | The night before the ball. Josette practises a short speech, and all correct it. Vy writes a second letter to her father, and this one says how she is. Riri says that his letter arrived two weeks ago. *Quelle lettre ?* | *je voudrais, tu pourrais, on devrait* | un discours, le public, le titre, présenter, corriger, la phrase, nerveux, le trou de mémoire, franchement, le mal du pays, sincère, signer, une promesse, le courage | wish, tell-talk, write-letter, opinion |
+| **24. Nomme-moi** (review) | The ball. See "The end". | the whole book | l'orchestre, la piste, applaudir, la foule, le feu d'artifice, la place vide, reconnaître, vieillir, pareil, le lendemain, la joie, un pas de danse, la dernière ligne, reviens | read-story, write-describe, tell-life, experience |
+
+## What must be in it
+
+- **Topics**: the weekend and trips 1 and 7 to 9, childhood and youth 4, clothes and shopping 5 and 11, hotel 8, post 13, bank 20, transport 7 and 9, food and recipes 10, health 14, school and work 15, problems at home 19, films, music and sport 16, feasts 18 and 24, phone calls 6, 13 and 20, weather 17, people and character 4, 11 and 18, rules in public places 14 and 21.
+- **Sport** has no unit of its own. In unit 6 a call comes in the middle of a match, and in unit 11 the two sellers speak about it. No name of a real club.
+- **Texts**: email 5 and 15, a letter by hand 12 and 23, timetable 7, recipe 10, advertisement 11 and 19, label of a medicine 14, form of the town hall 21, story of one page 6, 12, 18 and 24.
+- **Sound**: *j'ai* and *je*, *mangé* and *mangeais* 1 and 4, joins with *est, ont, ils* 2 and 3, the *e* that goes in quick speech 6 and 13, *plus* with and without its *s* 11 and 21, *en* and *on* 10, the three *o* of *nomme, dôme, mon* 16.
+- **Script**: *é, er, ez, ait* 1, 4 and 20, the end of *partie, partis, parties* 2, *a* and *à*, *ou* and *où* 7 and 19, *se* and *ce* 18, a dictation of known words in each review.
+- **French elsewhere**, for the ear only: *septante, nonante* 7 to 9, *huitante* 13, the noon meal *dîner* 8, and from Simone in 24 *bonjour* to go away, *magasiner* and *la fin de semaine*. The reader knows these from the first book. Awa's mother speaks as a careful teacher does. Nobody laughs at an accent. They laugh at the onions.
+- **The past**: tell the events of the first book again in units 1, 2 and 9, now in the past. The reader knows them, so only the form is new. Good ones are the key that nobody needed (unit 2), the four chairs (unit 8) and the poster round the fish (unit 11).
+- **The lost ne**: Josette, Hugo and Hélène drop it when they speak. Madame Fabre never does. The learner writes it.
+- **Tu and vous**: Vy says *vous* to Riri until unit 22. He has said *tu* to her since the first book. When the name is on the table, he says *Dis-moi tu.* It costs him three words of his seven.
+- Words that look like English ones get a line when they lie: *rester, une location, un propriétaire, sensible, actuellement*.
+
+## Before you write
+
+Read a source for each of these, and name it in the unit. Most have none yet.
+
+- *Composer* in the sense of the printers: Wiktionnaire, [composer](https://fr.wiktionary.org/wiki/composer) has it. How long a page of lead can lie, and how one ties it, needs one more source.
+- The balls of 13 and 14 July: Wikipédia, [Bal des pompiers](https://fr.wikipedia.org/wiki/Bal_des_pompiers). What a street in France must ask the town hall before a ball is not checked.
+- *Huitante* is at home in the cantons of Vaud, Valais and Fribourg: Wiktionnaire, [huitante](https://fr.wiktionary.org/wiki/huitante). *Môme* for a child: Wiktionnaire, [môme](https://fr.wiktionary.org/wiki/m%C3%B4me). It can also have a rude old sense, for a young woman, so the unit must use it for a child only.
+- The way from Marseille to Brussels by train, how long it takes and where one changes.
+- How long a letter takes from Marseille to Montréal, and how the postmarks of Canada show the year.
+- A dish from Dakar with onions, and who says that it is one.
+- The label of a real cream: which rules stand on it. Give no advice of our own.
+- The school in Brussels: a real way to learn the trade of a printer there.
+- The French of Montréal for the few lines of Simone. She came from Marseille at 23, so she can have both.
+
+## Not checked
+
+- The six letters of SIMONE give N, O, M, M, E, M, O, I, and MON MÔME uses seven of these eight, without the I. We counted this by hand. The hat of *môme* is not on the cards, and Hugo says that capitals do not need one. The unit must say that good printers set it.
+- With only one M in her pocket Simone could still print three cards with M, because each card has one letter.
+- Nobody who grew up with French has read this plan. The song and the lines of Josette in unit 22 need a reader first, because everything hangs on them.
+- A person from Québec must read the lines of Simone, one from Lausanne those of Madame Rochat, and one from Dakar those of Aïssatou.
+- The first book does not say that Paul is dead. If its text changes, look here again.
+- The words of the table are a first choice. Count them against the first book before you write a unit.
