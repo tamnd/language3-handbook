@@ -1,0 +1,23 @@
+id: it/word-pizza
+file: word-pizza.svg
+title: 'Phosphor: pizza'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a piece of pizza.'
+  vi: 'Biểu tượng: một miếng pizza.'
+  zh: 图标：一块披萨。
+people: 'no'
+language: it
+role: icon
+sha256: 7a58e1567a85b3ee050bac6f60d7932d5baf855da364cc80ca5b94e8821ffbee
+retrieved: '2026-12-30'
