@@ -1,0 +1,32 @@
+id: en/face-officer-happy
+file: face-officer-happy.svg
+title: 'Notionists: the officer'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a name tag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the officer: a security officer with short black hair, a shirt with a tie and a name tag, who raises one hand. The face is happy.'
+  vi: 'Hình vẽ nét nhân viên an ninh: nhân viên an ninh tóc đen ngắn, mặc áo sơ mi có cà vạt, đeo bảng tên, giơ một tay. Vẻ mặt vui.'
+  zh: 安检员（线条画）：黑色短发的安检员，穿衬衫，系领带，别着名牌，举起一只手。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '55'
+  body: '20'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: d03fe232c48f4ff1aa6b3e336e57233297755cda0b833956571c8b5211e4e54b
+retrieved: '2026-12-31'

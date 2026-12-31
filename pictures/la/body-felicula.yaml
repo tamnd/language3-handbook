@@ -1,0 +1,32 @@
+id: la/body-felicula
+file: body-felicula.svg
+title: 'Notionists: Fēlīcula'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a veil
+width: 1346
+height: 1520
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Fēlīcula: a bride of about 18 with a veil, who laughs.'
+  vi: 'Hình vẽ nét Fēlīcula: cô dâu khoảng 18 tuổi, đội khăn voan, đang cười.'
+  zh: Fēlīcula（线条画）：十八岁左右的新娘，披着头纱，笑着。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '04'
+  body: tunic
+  nose: '13'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 38be2867fb505338084a9f69486914832c9a84c90b06eb6762d0427b3dfd9b62
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: es/face-vendedor-surprised
+file: face-vendedor-surprised.svg
+title: 'Notionists: El vendedor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a measuring tape
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of El vendedor: a man of about 30 with hair combed back, a tape measure round his neck and a wide smile. The face is surprised.'
+  vi: 'Hình vẽ nét El vendedor: người đàn ông khoảng 30 tuổi, tóc chải ngược, đeo thước dây quanh cổ, cười tươi. Vẻ mặt ngạc nhiên.'
+  zh: El vendedor（线条画）：三十岁左右的男人，头发向后梳，脖子上挂着软尺，笑容满面。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '54'
+  body: '14'
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 975c794e738cde8bf1cb6cf24985dcc328cb1faf813e158d5dcafa18565df4c9
+retrieved: '2026-12-31'

@@ -1,0 +1,23 @@
+id: vi/face-loa-surprised
+file: face-loa-surprised.svg
+title: 'Drawing: a loudspeaker'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a loudspeaker: a loudspeaker on a pole, with waves of sound. The face is surprised.'
+  vi: 'Hình vẽ nét cái loa: cái loa trên cột, đang phát ra tiếng. Vẻ mặt ngạc nhiên.'
+  zh: 广播喇叭（线条画）：柱子上的喇叭，正发出声音。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+sha256: 83cd5fd1937230d3a54b8bcae880ceb458fa3c114adcbe79d723914bc55a8db1
+retrieved: '2026-12-31'
