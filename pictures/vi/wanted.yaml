@@ -27,22 +27,4 @@ da: {show: ice cubes or crushed ice in a glass, search: [ice cubes glass, nướ
 duong: {show: white or brown sugar in a bowl, search: [sugar bowl, đường]}
 banh-mi: {show: one filled bánh mì, search: [bánh mì Sài Gòn, bánh mì thịt]}
 ly: {show: an empty glass as street cafés in Vietnam use it, search: [ly thuỷ tinh, drinking glass Vietnam]}
-tu-lanh-tren-ban: {show: "a small fridge on a table in a room with water on the floor", search: [flood kitchen fridge table, tủ lạnh ngập nước]}
-quat-giua-hai-ban: {show: "one standing fan between two café tables", search: [standing fan café tables, quạt cây quán cà phê]}
-vit-tren-bang: {show: "a duck that stands on an old wooden board in the mud of a river bank", search: [duck mud river, vịt bờ sông]}
-pha-nho: {show: "a small river ferry with people and motorbikes in the Mekong delta", search: [phà miền Tây, Mekong ferry small]}
-bang-ca-qua-ban: {show: "six people lift a stretcher over two café tables in a narrow alley at night", search: [drawing]}
-xe-lua-dau-hoi: {show: "a drawing by a pupil: a man in an old train engine, and the smoke is a question mark", search: [drawing]}
-bao-banh-mi-cau-hoi: {show: "a paper bag with a bánh mì, and a handwritten question with a large question mark on it", search: [drawing]}
-trau-tren-duong-ray: {show: "a buffalo that stands on the rails at night in the light of a train", search: [drawing]}
-to-lich-bac-ba: {show: "the back of a page of a tear-off calendar with a list of jobs by hand, all crossed out but the last one", search: [drawing]}
-o-nguoi-thue-nha: {show: "an office form with two printed boxes and a third one drawn by hand", search: [drawing]}
-dem-chin-ngon-tay: {show: "a man at a table for Tết who holds up nine fingers and looks surprised", search: [drawing]}
-to-don-cu: {show: "an old yellow sheet with handwriting, a signature and one more line that nobody can read, in a thin dusty file", search: [drawing]}
-dua-leo-khong-phai-hanh: {show: "a woman at a bread stand who cuts a cucumber and wipes her eyes, and a young woman beside her with an old sheet of paper", search: [drawing]}
-muoi-hai-o-banh-mi: {show: "a tall man with glasses who carries twelve loaves in his arms and leaves a pack of tissues on a bread stand", search: [drawing]}
 face-thu: {show: "a drawn woman of 44 with a measuring tape round her neck and a shirt over her arm", search: [drawing]}
-bon-muoi-phan: {show: "a man with glasses and a woman stand under a big old tree in the evening, with a measuring tape between them", search: [drawing]}
-thu-am-trong-tu-ao: {show: "two men sit in a wardrobe between shirts with a microphone, one speaks and one listens", search: [drawing]}
-ly-do-thu-tu: {show: "a sheet of paper on the wall of a café with four reasons, the fourth in very large letters, and under it a drawn train engine with two people in it", search: [drawing]}
-mot-cai-ghe-con-lai: {show: "a hall with one man who still sits on a chair between empty chairs, and a crowd on the left that holds its breath", search: [drawing]}

@@ -1,3 +1,5 @@
 - Added: Icons for snow, a view, miso soup, a present, sun and wind in the Japanese books.
 - Fixed: The ribbon touches the plait in the drawings of the Hindi teacher, Hạnh and the seller of the Portuguese books.
 - Added: Drawings of people of the Italian and Japanese books: the count, the shop assistant, the hotel porter and Yui.
+- Changed: In unit 7 of Sindarin F1 for English and Vietnamese speakers, one exercise asks who speaks on the slate and not in the picture.
+- Removed: 18 scenes in the list of wanted pictures for Vietnamese. No unit uses them.
