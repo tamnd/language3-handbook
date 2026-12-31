@@ -1,0 +1,32 @@
+id: es/body-doctora
+file: body-doctora.svg
+title: 'Notionists: La doctora'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope
+width: 1413
+height: 1407
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of La doctora: a woman of about 36 with short dark hair, a white coat and a stethoscope.'
+  vi: 'Hình vẽ nét La doctora: người phụ nữ khoảng 36 tuổi, tóc sẫm màu ngắn, mặc áo choàng trắng, đeo ống nghe.'
+  zh: La doctora（线条画）：三十六岁左右的女人，深色短发，穿白大褂，戴着听诊器。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '24'
+  body: '16'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 4d2efd35957a1bdb3bf465c8ea5bfea078e2deffe11cd40872a775c6a281538b
+retrieved: '2026-12-31'
