@@ -297,10 +297,10 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 14. Ein langes Wort
 
 - Goal: cut a long word, say what a thing is for.
-- Happens: Tuesday. Emil has homework: the longest word of the street. Mai opens her notebook for the first time in front of other people. They cut words the whole morning. Ionuț gives Jana a bunch of new keys with labels. The loaf of today has all three signs in a row: ■ ▲ ●.
+- Happens: Tuesday. Emil has homework: the longest word of the street. Mai opens her notebook for the first time in front of other people. They cut words the whole morning. Ionuț brings four new keys for the old lock: Jana, Mai, Herr Kowalski, Emil. On his list the house door has five, and number 5 has no name. The loaf of today has all three signs in a row: ■ ▲ ●.
 - Pattern: *Das ist der Schlüssel für die Tür. / Ohne den Schlüssel geht es nicht.* Second small thing: read a long word from its end.
 - Words: *das Haus, die Haustür, der Haustürschlüssel, das Wort, lang, kurz, für, ohne, ich suche, ich finde, die Frage, die Antwort, das Heft*.
-- Sound: one strong part in a long word, the first one. Real: the labels on the keys. Culture: a real long word with its source.
+- Sound: one strong part in a long word, the first one. Real: the list of the keys. Culture: a real long word with its source.
 - Gute Frage: he is not asked. He says it alone, to the loaf.
 - Surprise: Mai lays three slips of paper on the table: *Haus, Tür, Schlüssel*. She does not see it yet. The reader can.
 - Covers: a1-long-words, a1-fuer-ohne, a1-tell-thing.
@@ -309,11 +309,11 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 
 - Goal: say where a person or a thing is.
 - Happens: the night to Wednesday 17 September. Mai, Amara and Ionuț want to watch at half past two. Ionuț comes at half past three. Amara sleeps behind the cupboard. So Mai is alone when the house door opens. A small woman hangs up her coat without light, takes the bowl from the corner and says to the dough: *Na, du? Wie geht's?*
-- Pattern: *Die Schüssel steht in der Ecke. / Mai sitzt hinter dem Schrank.* The groups are learned whole. Second small thing: *Wo ist ... ?* and *Hier!*
+- Pattern: *Die Schüssel steht in der Ecke. / Mai sitzt unter dem Tisch.* The groups are learned whole. Second small thing: *im* and *am*.
 - Words: *in, auf, unter, hinter, neben, der Schrank, die Ecke, das Fenster, dunkel, leise, ich sehe, ich warte, allein*.
-- Sound: *s* before a vowel, and *leise* said softly. Real: the drawing of the bakehouse with six places. Culture: rest at night, *Nachtruhe*.
+- Sound: *s* before a vowel, and *leise* said softly. Real: the plan for the night with six places. Culture: rest at night, *Nachtruhe*.
 - Gute Frage: Mai asks him in the morning: *Wissen Sie das?* He says *Ja.* It is the first answer.
-- Surprise: Mai has seen who it is, and tells nobody.
+- Surprise: Mai has seen who it is, and tells nobody. Amara asks, and now Mai says *Gute Frage!*
 - Covers: a1-place, a1-tell-place, a1-hear-place.
 
 ### 16. Geradeaus
