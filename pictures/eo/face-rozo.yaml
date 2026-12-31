@@ -1,0 +1,32 @@
+id: eo/face-rozo
+file: face-rozo.svg
+title: 'Notionists: Rozo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Rozo: a woman of about 72 with white curls and a scarf, who laughs.'
+  vi: 'Hình vẽ nét Rozo: người phụ nữ khoảng 72 tuổi, tóc bạc xoăn, quàng khăn, đang cười.'
+  zh: Rozo（线条画）：七十二岁左右的女人，白色卷发，围着围巾，在笑。
+people: 'no'
+language: eo
+role: face
+mood: normal
+options:
+  hair: '34'
+  body: '12'
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '25'
+sha256: 4ebc80e6d9affb56b6a48baa7e2cb9899d77a91d067b2751392d42bb58822bfb
+retrieved: '2026-12-31'

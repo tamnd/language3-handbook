@@ -1,0 +1,32 @@
+id: pt/face-iracema
+file: face-iracema.svg
+title: 'Notionists: Iracema'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an earring
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Iracema: a woman of about 50 with short dark hair, a big earring and a scarf.'
+  vi: 'Hình vẽ nét Iracema: người phụ nữ khoảng 50 tuổi, tóc sẫm màu ngắn, đeo khuyên tai to, quàng khăn.'
+  zh: Iracema（线条画）：五十岁左右的女人，深色短发，戴大耳环，围着围巾。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '43'
+  body: '12'
+  nose: '05'
+  brows: 09
+  eyes: '04'
+  lips: '24'
+sha256: 63fdd387afb2d0039153cecd6ff7286f2cc7d33842995b0411021b659affead8
+retrieved: '2026-12-31'

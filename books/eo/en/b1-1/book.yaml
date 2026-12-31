@@ -23,4 +23,5 @@ people:
   najbaro: {name: La najbaro, age: 79, voice: m2, about: "The old neighbour of Kate. Since the summer he has cooked in the café of Ana. He waits until somebody asks him."}
   iara: {name: Iara, age: 51, voice: f3, about: "She teaches in Brazil and listens to the podcast of Kofi. She says what she thinks, also to people whom she likes."}
   viro: {name: La viro, age: 45, voice: m1, about: "A man from Lyon who says that he is N. Ajbaro. He sells lamps and cannot sleep before he knows the end."}
+  priya: {name: Priya, age: 38, voice: f3, about: "She buys the house of the club for a nursery with forty children. She has good reasons and a loud laugh. She speaks one word of Esperanto."}
   paciento: {name: Paciento, voice: m2}

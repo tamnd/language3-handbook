@@ -4,7 +4,6 @@ face-anna: {show: a drawn woman of 29, search: [drawing]}
 face-lan: {show: a drawn girl of 16 in a school shirt, search: [drawing]}
 face-tu: {show: "a drawn woman of 55 with short hair and a flowered shirt, who smiles", search: [drawing]}
 face-khoa: {show: "a drawn man of 36 with glasses and a neat shirt, who holds a measuring tape", search: [drawing]}
-face-thao: {show: "a drawn woman of 27 with long hair in a tail, who holds a microphone", search: [drawing]}
 face-hai: {show: "a drawn man of 60, thin, with short grey hair and a warm shirt, who smiles a little", search: [drawing]}
 face-ba: {show: "a drawn man of 58, round and cheerful, with a wrist watch that he does not look at", search: [drawing]}
 face-lanh: {show: "a drawn woman of 70 with a scarf and a basket on her knees, who sings", search: [drawing]}
@@ -52,11 +51,10 @@ cho-dang-thi: {show: "a small black dog with a handwritten board round its neck,
 ba-tren-mai-nha: {show: "a man on a roof at dawn who shouts with both hands at his mouth, and a girl with a bicycle in the alley below", search: [drawing]}
 con-muc-phong-van: {show: "a small black dog with a microphone in its mouth, in front of a cat that looks bored", search: [drawing]}
 phu-de-sai: {show: "a television in a coffee shop, a young woman on the screen, and in the crowd before it a woman who holds her hair", search: [drawing]}
-face-thao: {show: "a young woman of 27 with a camera bag and a microphone, who waits with patience", search: [portrait]}
 chiec-xe-dau-tien: {show: "an ambulance at night in a narrow alley between lit windows, and a woman close against a wall who waves it in", search: [drawing]}
 hai-chiec-giay: {show: "a man in one black and one white shoe who holds a coffee machine in a cloth bag", search: [drawing]}
 cat-bang: {show: "an old man who cuts a ribbon in an alley with a very serious face, a tree behind him", search: [drawing]}
 tay-nho-gio-len: {show: "a crowd on chairs in an alley, and in the middle the small raised hand of a boy", search: [drawing]}
 met-va-con-duong: {show: "a woman at a door in the evening with a sleeping baby in her arms, and in front of them an alley four metres wide", search: [drawing]}
 coi-tau: {show: "a man in the cab of a train who pulls the horn with his eyes closed, a girl with a letter on the platform", search: [drawing]}
-face-dung: {show: "a train driver of about 55 in a cap, who leans out of a small window", search: [portrait]}
+face-lai: {show: "a train driver of about 55 in a cap, who leans out of a small window", search: [portrait]}

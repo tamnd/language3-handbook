@@ -1,0 +1,22 @@
+id: vi/duong
+file: duong.svg
+title: 'Drawing: sugar-bowl'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a bowl with cubes of sugar.'
+  vi: 'Biểu tượng: một hũ đường viên.'
+  zh: 图标：一碗方糖。
+people: 'no'
+language: vi
+role: icon
+sha256: da5f1ddd65b357089be01b7e51545e4f807a5937d48fb4341e8c3d2cba4171e0
+retrieved: '2026-12-31'

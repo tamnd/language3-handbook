@@ -1,0 +1,32 @@
+id: en/face-june-happy
+file: face-june-happy.svg
+title: 'Notionists: June'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of June: a woman of about 62 with straight white hair and a blouse. The face is happy.'
+  vi: 'Hình vẽ nét June: người phụ nữ khoảng 62 tuổi, tóc bạc thẳng, mặc áo sơ mi. Vẻ mặt vui.'
+  zh: June（线条画）：六十二岁左右的女人，白色直发，穿衬衫。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '10'
+  body: '21'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 663f9a3998111bca8e13460a67e32bdd23ff4e16b772b6c078113a8548e9f321
+retrieved: '2026-12-31'

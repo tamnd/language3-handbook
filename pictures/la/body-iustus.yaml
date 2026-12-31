@@ -1,0 +1,33 @@
+id: la/body-iustus
+file: body-iustus.svg
+title: 'Notionists: Iūstus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 1744
+height: 1456
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Iūstus: a thin man of about 35 with short dark hair, who lifts both hands and is afraid.'
+  vi: 'Hình vẽ nét Iūstus: người đàn ông gầy khoảng 35 tuổi, tóc sẫm màu ngắn, giơ hai tay, sợ hãi.'
+  zh: Iūstus（线条画）：三十五岁左右的瘦男人，深色短发，举着双手，很害怕。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '56'
+  body: tunic
+  nose: '02'
+  brows: '06'
+  eyes: '05'
+  lips: '13'
+  gesture: waveLongArms
+sha256: 8ed4e9210dde066ac405d122386c2fb9af887603ba76c572d1db9385a2633586
+retrieved: '2026-12-31'

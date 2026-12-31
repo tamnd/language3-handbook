@@ -1,0 +1,32 @@
+id: vi/face-tam-happy
+file: face-tam-happy.svg
+title: 'Notionists: Cậu Tám'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a scarf; own drawing of a hat of leaves
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cậu Tám: a farmer of about 40 with a hat of leaves and a striped cloth round his neck. The face is happy.'
+  vi: 'Hình vẽ nét Cậu Tám: người nông dân khoảng 40 tuổi, đội nón lá, quàng khăn rằn. Vẻ mặt vui.'
+  zh: Cậu Tám（线条画）：四十岁左右的农民，戴斗笠，脖子上围着格子布。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '06'
+  body: '21'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 7f6fa12b6da1d5c24bdf540a5d2ce89473188ee1511f9fdef3c8b6e88b33b1b1
+retrieved: '2026-12-31'
