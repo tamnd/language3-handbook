@@ -330,12 +330,12 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 17. Vierzig
 
 - Goal: say what hurts, understand a doctor's question, wish a person well.
-- Happens: Friday 19 September. Jana counts 40. The number is right. Nobody is glad. At seven nobody says *Wie immer, bitte*. Is Frau Schulz ill? Amara goes to her, comes back and says *Sie ist nicht krank. Sie ist traurig.*
+- Happens: Friday 19 September. Jana counts 40. The number is right. Nobody is glad. At seven nobody says *Wie immer, bitte*. Is Frau Schulz ill? Amara goes to her, asks what a nurse asks, comes back and says *Sie ist nicht krank. Sie ist traurig.*
 - Pattern: *Der Kopf tut mir weh. / Was tut dir weh?* Second small thing: *mir, dir, Ihnen* in ready pieces.
 - Words: *krank, gesund, der Kopf, der Bauch, der Rücken, das Fieber, es tut weh, der Arzt / die Ärztin, die Apotheke, traurig, ich bleibe, zu Hause, Gute Besserung*.
-- Sound: *pf* in *Kopf*. Real: the page of a pharmacy with its times at night. Culture: *Gute Besserung*, and the pharmacy that is open at night.
-- Gute Frage: Jana asks him why there are only 40. He takes his coat and goes out.
-- Surprise: he has left the bowl in the corner, as on every day. In the morning the dough is still in it.
+- Sound: *pf* in *Kopf*. Real: the page of a pharmacy with its times at night. Long word: *das Krankenhaus*, for Mai a house that is ill. Culture: the pharmacy that is open at night.
+- Gute Frage: Jana asks him where number 41 is. He takes his coat and goes out.
+- Surprise: he left the bowl in the corner on Thursday, as on every day. On Friday the dough is still in it.
 - Covers: a1-wehtun, a1-mir-dir, a1-ill, a1-hear-request.
 
 ### 18. Sonntag um zehn
