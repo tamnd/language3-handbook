@@ -47,3 +47,6 @@ word-fuyu: {show: "an icon: a snowflake", search: [icon]}
 word-uta: {show: "an icon: music notes", search: [icon]}
 word-ryouri: {show: "an icon: a pot", search: [icon]}
 word-inu: {show: "an icon: a dog", search: [icon]}
+word-ame: {show: "an icon: a cloud with rain", search: [icon]}
+word-denwa: {show: "an icon: a telephone", search: [icon]}
+word-hikouki: {show: "an icon: an airplane", search: [icon]}

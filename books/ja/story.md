@@ -83,11 +83,11 @@ Each small thing is a person, and the key is the name. The book never explains i
 | 13 | *{火|か} {水|みず} {土|ど}* to write, *{金|きん} {今|いま}* to read |
 | 14 | *{人|ひと} {手|て}* to write, *{好|す} {春|はる} {書|か} {読|よ}* to read |
 | 15 | *{大|おお} {小|ちい} {古|ふる}* to write, *{新|あたら} {高|たか} {安|やす}* to read |
-| 16 | *{昨|さく} {朝|あさ} {昼|ひる} {夜|よる} {店|みせ} {休|やす} {雨|あめ} {天|てん}* |
-| 17 | *{紙|かみ} {写|しゃ} {真|しん} {待|ま} {言|い} {持|も} {名|な} {前|まえ}* |
-| 18 | *{男|おとこ} {女|おんな} {田|た} {私|わたし} {青|あお} {赤|あか} {白|しろ} {色|いろ}* |
-| 19 | *{目|め} {耳|みみ} {足|あし} {頭|あたま} {体|からだ} {薬|くすり} {医|い} {者|しゃ}* |
-| 20 | *{母|はは} {馬|うま} {英|えい} {語|ご} {国|くに} {円|えん} {湯|ゆ} {友|とも}* |
+| 16 | *{休|やす} {雨|あめ} {天|てん} {店|みせ}* to write, *{昨|さく} {朝|あさ} {昼|ひる} {夜|よる}* to read |
+| 17 | *{名|な} {前|まえ} {言|い} {少|すこ}* to write, *{待|ま} {開|あ} {紙|かみ}* to read |
+| 18 | *{田|た} {男|おとこ} {女|おんな} {白|しろ}* to write, *{私|わたし} {青|あお} {赤|あか} {色|いろ}* to read |
+| 19 | *{目|め} {耳|みみ} {足|あし} {体|からだ}* to write, *{頭|あたま} {薬|くすり} {医|い} {者|しゃ}* to read |
+| 20 | *{母|はは} {友|とも} {円|えん} {国|くに}* to write, *{馬|うま} {英|えい} {語|ご} {湯|ゆ}* to read |
 
 ## The units
 
@@ -240,15 +240,15 @@ Each small thing is a person, and the key is the name. The book never explains i
 - Comes back: *{大|おお}きい, {小|ちい}さい, {高|たか}い, {安|やす}い, {熱|あつ}い, {冷|つめ}たい, {上手|じょうず}, {下手|へた}, {好|す}き, {嫌|きら}い, じゃありません, {壁|かべ}*.
 - Surprise: Emma writes the names beside the small things: turtle, crane, blossom, bear. Three people are missing: Mr Mori, Mrs Tanaka and Emma. The reader can find Mr Mori (three trees), Emma does not. Mrs Tanaka calls the picture very old, and Emma shows her a new blossom. Then the boiler is silent, and the water is not hot.
 
-### 16. お{湯|ゆ}は{冷|つめ}たかったです
+### 16. お{湯|ゆ}は{冷|つめ}たかったです (written)
 
-- Goal: say what you did.
-- Happens: The boiler broke. *お{湯|ゆ}*, "hot water", was cold, and Mr Kameda stayed in it until the end, because he had paid. Everybody tells the evening in another way.
-- Pattern: *...ました, ...ませんでした. ...でした. ...かったです.*
-- Words: *{昨日|きのう}, {先週|せんしゅう}, {雨|あめ}, {楽|たの}しい, {壊|こわ}れます, {直|なお}します, {休|やす}み, {電話|でんわ}, {飛行機|ひこうき}, {困|こま}ります, {早|はや}い, {遅|おそ}い, {何|なに}も, よかった*.
-- Sound: small *っ* again: *でした, でっした; {来|き}て, {切|き}って*, and *かった*. Real: sign (closed today, *{本日|ほんじつ}{休|やす}み*). Culture: how many bathhouses there were and are in Tokyo (needs a source).
-- Comes back: the verbs of unit 9, the adjectives of unit 15, *{大丈夫|だいじょうぶ}, {何時|なんじ}*.
-- Surprise: Over the mountain flies a small aeroplane. Haru sees it when he cleans, and sits down on the wet floor. She knows.
+- Goal: say what you did, and how it was.
+- Happens: The boiler broke, and the bath is closed. *お{湯|ゆ}*, "hot water", was cold, and Mr Kameda stayed in it until eleven, because he had paid. Everybody tells the evening in another way.
+- Pattern: *...ました, ...ませんでした.* Small: *...かったです, ...でした.* *もう, まだです* as words.
+- Words: *{昨日|きのう}, {先週|せんしゅう}, {天気|てんき}, {雨|あめ}, もう, まだ, {何|なに}も, {電話|でんわ}, {飛行機|ひこうき}, {入|はい}ります, {壊|こわ}れます, {直|なお}します, {楽|たの}しい, ほしい*.
+- Sound: the quiet *し* of *しました* and the small *っ* of *かった*. Real: note (a card from Kyoto that comes after its writer). Culture: how many bathhouses there were and are in Tokyo.
+- Comes back: *{駅|えき}, {店|みせ}, {次|つぎ}*, the verbs of unit 9, the adjectives of unit 15, *{大丈夫|だいじょうぶ}, {何時|なんじ}*.
+- Surprise: Over the mountain flies a small aeroplane. Haru sees it when he cleans, and sits down on the wet floor. She knows. The man of the boiler wants ten people to help, and for the first time Mrs Tanaka does not say *{大丈夫|だいじょうぶ}です*.
 
 ### 17. {手伝|てつだ}ってください
 
