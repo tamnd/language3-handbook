@@ -14,3 +14,8 @@ people:
   naina: {name: नैना, age: 66, voice: f3, about: "She has the shop opposite and sews white flowers on white cloth. She says *ठीक है*, \"all right\", to everything, also when nothing is right."}
   bablu: {name: बबलू, age: 24, voice: m1, about: "He makes the tea. He is always the first with the news, and often he is too early: it is not true yet."}
   munna: {name: मुन्ना, age: 45, voice: m3, about: "He sells mangoes. When he hears a question, he thinks that it is about mangoes."}
+  samosa: {name: समोसे वाला, age: 50, voice: m3, about: "He sells samosas, two for 20 rupees. The oil is loud and the street is loud. He hears the bigger number."}
+  naai: {name: नाई, age: 40, voice: m3, about: "The barber. He has one chair, one mirror and very fast hands. He hears *थोड़ा*, \"a little\", and thinks that it is an order."}
+  darzii: {name: दर्ज़ी, age: 60, voice: m3, about: "The tailor. He never says no. He says \"tomorrow\", and he has a board for it."}
+  teacher: {name: टीचर, age: 35, voice: f2, about: "She has the music school. She sings all day, and since this week she also cooks."}
+  bachchaa: {name: बच्चा, age: 8, voice: f3, about: "A child in the first class. The child knows all letters and corrects Tara."}
