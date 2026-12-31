@@ -1,0 +1,23 @@
+id: sjn/word-teng-fuin
+file: word-teng-fuin.svg
+title: 'Tengwar: fuin'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 306
+height: 131
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word fuin in tengwar.'
+  vi: 'Từ fuin viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 fuin。
+people: 'no'
+language: sjn
+role: icon
+sha256: 6a517f71e42ad84941ee6d9eb7adb19069a2071bf0840789dd5a3fff73445424
+retrieved: '2026-12-31'

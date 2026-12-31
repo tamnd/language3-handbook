@@ -1,0 +1,21 @@
+name: fr-from-en-a1
+target: fr
+learner: en
+level: A1
+own_name: Français
+title: French for English speakers
+subtitle: Who ordered a hundred doors?
+state: draft
+cover: cover
+# The voices speak the French of France. Josette has the sound of Marseille, Awa that of Dakar, Monsieur Claes that of Brussels. The notes "Elsewhere" and "In Marseille" say what is different.
+narrator: helene
+about: "This book teaches the French that people speak in France today. Notes say what is different in Marseille, and in Belgium, Switzerland and Québec. Le Panier, the old quarter of Marseille, is real, and so is the music festival of 21 June. The print shop, the café, their street and all people are invented."
+people:
+  vy: {name: Vy, age: 26, voice: f1, about: "She comes from Huế in Vietnam and loves metal letters. She believes everything that is written, and at first she says every letter of it. Today is her first day."}
+  josette: {name: Josette, age: 63, voice: f3, about: "The print shop is hers. When a thing is bad, she says that it is not bad. When all is well, she says it too fast."}
+  riri: {name: Riri, age: 71, voice: m1, about: "He sets the letters. He says three words a day, and he never lies. Nobody asks him anything."}
+  helene: {name: Hélène, age: 38, voice: f2, about: "Her café is opposite the shop. She knows all news of the street, and she hears half of it."}
+  hugo: {name: Hugo, age: 18, voice: m2, about: "Josette's grandson brings the orders by bicycle. He is late, and it is never his fault."}
+  awa: {name: Awa, age: 34, voice: f4, about: "She comes from Dakar and brings the post. She knows every door of the quarter, also the ones that are not there."}
+  claes: {name: Monsieur Claes, age: 52, voice: m3, about: "He is from Brussels, sells cheese at the market, and is a client of the shop. He gives a price two times when he must."}
+  haddad: {name: Monsieur Haddad, age: 45, voice: m3, about: "His pharmacy is at number 8. Many people come to him for a friend who is ill, and he knows these friends well."}

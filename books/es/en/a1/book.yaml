@@ -1,0 +1,25 @@
+name: es-from-en-a1
+target: es
+learner: en
+level: A1
+own_name: Español
+title: Spanish for English speakers
+subtitle: The box in the repair shop
+state: draft
+cover: cover
+# The voices speak the Spanish of Mexico City, also Hà. In Spain some sounds and words are different: the notes "In Spain" say which.
+narrator: ofelia
+about: "This book teaches the Spanish of Mexico City, because Mexico has the most speakers. Each unit has one line about what is different in Spain. The quarter Santa María la Ribera, its park and the iron pavilion in it are real. Mango Street, the repair shop, the people and the radio programme are invented."
+people:
+  ha: {name: Hà, age: 27, voice: f2, about: "She is a sound technician from Huế in Vietnam, and she collects the noises of the city. She cannot leave a box closed. One voice is never in her recordings."}
+  fermin: {name: Fermín, age: 68, voice: m1, about: "The repair shop is his. He talks to the machines, and they all have names. He never says \"I don't know\". He says \"casi\", almost. Under his counter stands a box."}
+  abril: {name: Abril, age: 22, voice: f1, about: "She brings the repaired things to the customers by bicycle, and she improves each message on the way. She wants a voice that people remember. There is one test that she does not talk about."}
+  ofelia: {name: Ofelia, age: 71, voice: f3, about: "She sells paper and pencils next door, and corrects the signs of the whole street in red. She says usted to everybody, also to her cat. And she only whispers."}
+  reyes: {name: Señora Reyes, age: 44, voice: f1, about: "She sells fruit at the market. Everybody leaves her stall with a bag, also the people who only asked the way."}
+  beto: {name: Beto, age: 41, voice: m2, about: "He has the taco stall on the corner. He asks everybody the same question, and waits to see if they are sorry."}
+  senor: {name: Un señor, age: 50, voice: m2, about: "A customer. He is sure that the red lamp is his."}
+  nina: {name: Luz María, age: 7, voice: f1, about: "She speaks faster than her bike."}
+  marisol: {name: Marisol, age: 45, voice: f3, about: "Abril's mother. In her kitchen nobody may be hungry, and nobody may go home early."}
+  memo: {name: Memo, age: 42, voice: m2, about: "He drives the truck that buys old things. Its loudspeaker talks all day, so he says little."}
+  grande: {name: Señor Grande, age: 55, voice: m2, about: "His name means big. He is not big. His voice is."}
+  nacho: {name: Nacho, age: 52, voice: m1, about: "He knows the whole quarter by ear. From your steps he can tell who you are, and if you are happy today."}

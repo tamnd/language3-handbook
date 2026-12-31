@@ -1,0 +1,23 @@
+id: sjn/word-teng-line-8
+file: word-teng-line-8.svg
+title: 'Tengwar: Telir cîr yneg na lond.'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 714
+height: 356
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word Telir cîr yneg na lond. in tengwar.'
+  vi: 'Từ Telir cîr yneg na lond. viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 Telir cîr yneg na lond.。
+people: 'no'
+language: sjn
+role: line
+sha256: 5b84c452db4e0cf14d08a68a1998207f3a59d0c1d578ba71fd0e86015391e6ed
+retrieved: '2026-12-31'

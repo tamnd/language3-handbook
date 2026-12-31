@@ -1,0 +1,32 @@
+id: zh/face-passer
+file: face-passer.svg
+title: 'Notionists: a woman on the street'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a woman on the street: a woman with long black hair, a hair band and a jacket.'
+  vi: 'Hình vẽ nét người qua đường: người phụ nữ tóc đen dài, cài bờm, mặc áo khoác.'
+  zh: 路人（线条画）：黑色长发的女人，戴发箍，穿外套。
+people: 'no'
+language: zh
+role: face
+mood: normal
+options:
+  hair: 08
+  body: '07'
+  nose: '17'
+  brows: '10'
+  eyes: '05'
+  lips: '13'
+sha256: 4d625dfacb5607eb07ff0c77e7557ad63027fb6fefe16f5e6ff09033ffb68ec8
+retrieved: '2026-12-31'

@@ -7,13 +7,21 @@ import re
 import uuid
 import zipfile
 
-from .lesson import blocks, changes, fields, glosses, inline, plain, task_parts, write_parts
+from .lesson import blocks, changes, closed, fields, glosses, inline, pattern_rows, plain, real_parts, small, song_parts, task_parts, write_parts
 from .puzzle import square
+from .script import TALL
 from .tracks import SITE
 
 HEAD = '<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="{0}" xml:lang="{0}"><head><title>{1}</title><link rel="stylesheet" href="book.css"/></head><body{3}>{2}</body></html>'
 MEDIA = {"jpg": "image/jpeg", "png": "image/png", "svg": "image/svg+xml", "m4a": "audio/mp4", "ttf": "font/ttf", "css": "text/css", "xhtml": "application/xhtml+xml"}
 HERE = pathlib.Path(__file__).parent
+# The fonts of a script that the other books do not need, and the room for its lines.
+OWN = {"hi": {"own-400.ttf": "NotoSansDevanagari-Regular.ttf", "own-700.ttf": "NotoSansDevanagari-Bold.ttf"}, "km": {"own-400.ttf": "NotoSansKhmer-Regular.ttf", "own-700.ttf": "NotoSansKhmer-Bold.ttf"}}
+OWN_CSS = """@font-face { font-family: "Own3"; src: url(fonts/own-400.ttf); font-weight: 400; }
+@font-face { font-family: "Own3"; src: url(fonts/own-700.ttf); font-weight: 700; }
+:lang(hi) { line-height: 1.6; } :lang(km) { line-height: 1.8; }
+ruby .base { display: inline-block; line-height: 1.6; } :lang(km) ruby .base { line-height: 1.7; } ruby rt { padding: 0 .3em; } .line .who:has(+ p ruby) { padding-bottom: 1em; }
+"""
 ICONS = {"listen": "ear", "words": "cards-three", "build": "puzzle-piece", "speak": "chats-circle", "read": "book-open-text", "write": "pencil-line"}
 e = html.escape
 
@@ -48,7 +56,7 @@ class Epub:
 
     def parts(self, parts):
         out = []
-        for kind, v in parts:
+        for kind, v in closed(parts) if self.book.target in TALL else parts:
             if kind == "text":
                 out.append(e(v, False))
             elif kind == "target":
@@ -60,7 +68,8 @@ class Epub:
             elif kind == "link":
                 out.append(f'<a href="{e(v[1])}">{e(v[0], False)}</a>')
             elif kind == "ruby":
-                out.append(f"<ruby>{e(v[0])}<rt>{e(v[1])}</rt></ruby>")
+                base = f'<span class="base">{e("".join((v[0], *v[2:])))}</span>' if self.book.target in OWN else e(v[0])      # one box: a reader does not pull a mark off its letter
+                out.append(f"<ruby>{base}<rt>{e(v[1])}</rt></ruby>")
             elif kind == "blank":
                 out.append("_" * max(6, v))
         return "".join(out)
@@ -99,6 +108,14 @@ class Epub:
         alt = self.book.record(name)[1].get("alt", {}).get(self.book.learner, "") if alt is None else alt
         return f'<img class="{kind}" src="{out}" alt="{e(alt)}"/>'
 
+    def face(self, who, kind="face"):
+        """The face of a person, or a quiet outline if there is no drawing of the person yet."""
+        found = self.drawing("face-" + who, kind, "")
+        if found:
+            return found
+        self.files["images/person.svg"] = (HERE / "icons" / "person.svg").read_bytes()
+        return f'<img class="{kind}" src="images/person.svg" alt=""/>'
+
     # Blocks
 
     def flow(self, lines, u):
@@ -124,7 +141,8 @@ class Epub:
 
     def b_table(self, b, u):
         head, *rows = b.lines
-        return "<table><thead><tr>" + "".join(f"<th>{self.x(c)}</th>" for c in head) + "</tr></thead><tbody>" + "".join("<tr>" + "".join(f"<td>{self.x(c)}</td>" for c in r) + "</tr>" for r in rows) + "</tbody></table>"
+        top = "<thead><tr>" + "".join(f"<th>{self.x(c)}</th>" for c in head) + "</tr></thead>" if any(head) else ""       # a table without a head has a row of empty cells
+        return f"<table>{top}<tbody>" + "".join("<tr>" + "".join(f"<td>{self.x(c)}</td>" for c in r) + "</tr>" for r in rows) + "</tbody></table>"
 
     def lab(self, text):
         return f'<p class="lab">{self.x(text)}</p>'
@@ -158,7 +176,7 @@ class Epub:
             target, mean, notes = fields(rest, 3)[:3]
             name = self.x(self.book.people[who]["name"])
             side = "" if who == first else " other"
-            out.append(f'<div class="line p{people.index(who) % 6}{side}">{self.drawing("face-" + who, "face", "")}<div class="says"><p class="who">{name}</p><p class="say3">{self.t(target)}</p></div>{self.notes(notes)}</div>')
+            out.append(f'<div class="line p{people.index(who) % 6}{side}">{self.face(who)}<div class="says"><p class="who">{name}</p><p class="say3">{self.t(target)}</p></div>{self.notes(notes)}</div>')
             meaning.append(f"<p><strong>{name}</strong> {self.x(mean)}</p>")
         title = self.t(b.title) if b.args and b.args[0] == "target" else self.x(b.title)
         return f'<h3>{title}</h3>{self.sound(b)}{"".join(out)}<div class="meaning">{self.lab(self.labels["translation"])}{"".join(meaning)}</div>'
@@ -173,8 +191,7 @@ class Epub:
         return "".join(f'<div class="card p{i}"><h4>{self.x(a)}</h4>{self.flow(rest, u)}</div>' for i, (a, rest) in enumerate(cards))
 
     def b_real(self, b, u):
-        kind, title = (b.title, b.args[0]) if b.args else (b.title, "")
-        rows = [fields(x, 2)[:2] for x in b.lines if x.strip()]
+        kind, title, rows = real_parts(b)
         head = f"<h4>{self.t(title)}</h4>" if title else ""
         if kind == "chat":
             body = "".join(f'<p class="{"mine" if c else "yours"}"><span>{self.t(a)}</span></p>' for a, c in rows)
@@ -208,7 +225,8 @@ class Epub:
         items = []
         for line in filter(str.strip, b.lines):
             word, reading, meaning, example, pic = self.book.word(line)
-            items.append(f"<dt>{self.drawing(pic, 'pic', '')}{self.t(word)}" + (f' <span class="r">{self.x(reading)}</span>' if reading else "") + f"</dt><dd>{self.x(meaning)}" + (f'<br/><span class="x">{self.x(example)}</span>' if example else "") + "</dd>")
+            wide = self.book.wide(pic)
+            items.append(f"<dt>{'' if wide else self.drawing(pic, 'pic', '')}{self.t(word)}" + (f' <span class="r">{self.x(reading)}</span>' if reading else "") + f"</dt><dd>{self.x(meaning)}" + (f'<br/><span class="x">{self.x(example)}</span>' if example else "") + (f"<br/>{self.drawing(pic, 'longpic', '')}" if wide else "") + "</dd>")
         return self.lab(b.title) + self.sound(b) + f'<dl>{"".join(items)}</dl>'
 
     def b_note(self, b, u):
@@ -243,9 +261,7 @@ class Epub:
         return f'<h3><span class="n">{self.count}</span> {self.x(b.title)}</h3>{self.sound(b)}{self.tasks(b, u, b.title)}'
 
     def b_pattern(self, b, u):
-        rows = [[x.strip() for x in line.lstrip("+ ").split(" | ")] for line in b.lines if line.strip()]
-        n = len(rows[0])
-        rows = [r + [""] * (n - len(r)) for r in rows]
+        rows = pattern_rows(b.lines)
         change = changes(rows)
         out = []
         for i, r in enumerate(rows):
@@ -286,7 +302,8 @@ class Epub:
         out = []
         for line in filter(str.strip, b.lines):
             sign, reading, meaning, about, more = fields(line, 5)[:5]
-            out.append(f'<div class="line"><p class="sign" {self.lang}>{self.x(sign)}</p><p><strong>{self.x(reading)}</strong> {self.x(meaning)}</p>' + (f'<p class="m">{self.x(about)}</p>' if about else "") + (f"<p>{self.t(more)}</p>" if more else "") + "</div>")
+            word, _, means = more.partition(" = ")
+            out.append(f'<div class="line"><p class="sign{" small" if small(sign) else ""}" {self.lang}>{self.x(sign)}</p><p><strong>{self.x(reading)}</strong> {self.x(meaning)}</p>' + (f'<p class="m">{self.x(about)}</p>' if about else "") + (f"<p>{self.t(word)}{' = ' + self.x(means) if means else ''}</p>" if word else "") + "</div>")
         return (self.lab(b.title) if b.title else "") + "".join(out)
 
     def b_say(self, b, u):
@@ -297,6 +314,11 @@ class Epub:
         translation = b.args[0] if b.args else ""
         paras = "".join(f'<div class="line"><p class="say3">{self.t(a)}</p>{self.notes(n)}</div>' for a, n in (fields(x, 2)[:2] for x in b.lines if x.strip()))
         return f'<h2 {self.lang}>{self.x(b.title)}</h2><p class="m">{self.x(translation)}</p>{self.sound(b)}<div class="story">{paras}</div>'
+
+    def b_song(self, b, u):
+        verses, by = song_parts(b.lines)
+        text = "".join('<div class="verse">' + "".join(f'<p>{self.t(a)}<br/><span class="m">{self.x(m)}</span></p>' for a, m in v) + "</div>" for v in verses)
+        return f'<h3 {self.lang}>{self.x(b.title)}</h3><p class="m">{self.x(b.args[0] if b.args else "")}</p>{self.sound(b)}<div class="song">{text}<p class="credits">{self.x(by)}</p></div>'
 
     def b_culture(self, b, u):
         return f"</div><div class=\"life\">{self.lab(self.labels['culture'])}<h2>{self.x(b.title)}</h2>{self.flow(b.lines, u)}"
@@ -317,7 +339,7 @@ class Epub:
         b, l = self.book, self.labels
         pages = [("cover", b.title, '<div class="cover"><img src="images/cover-page.jpg" alt="' + e(f"{b.own_name}. {b.title}") + '"/></div>', ' class="cover"')]
         self.files["images/cover-page.jpg"] = cover
-        people = "".join(f'<div class="who2">{self.drawing("face-" + k, "face big2")}<h3>{self.t(p["name"])} <span class="r">{p.get("age", "")}</span></h3><p>{self.x(p["about"])}</p></div>' for k, p in b.people.items() if p.get("about"))
+        people = "".join(f'<div class="who2">{self.face(k, "face big2")}<h3>{self.t(p["name"])} <span class="r">{p.get("age", "")}</span></h3><p>{self.x(p["about"])}</p></div>' for k, p in b.people.items() if p.get("about"))
         pages.append(("people", l["people"], f'<h1>{e(l["people"])}</h1>{people}', ""))
         for x in b.lessons:
             h = x.head
@@ -334,7 +356,7 @@ class Epub:
                 last = u
             key.append(f'<h3 id="k{n}"><a href="unit-{u:02}.xhtml#q{n}">{self.x(title)}</a></h3><ol>' + "".join(f"<li>{self.x(re.sub('^[0-9]+[.] ', '', a))}</li>" for a in answers) + "</ol>")
         pages.append(("key", l["key"], "".join(key), ""))
-        words = "".join(f"<dt>{self.t(w)}" + (f' <span class="r">{self.x(r)}</span>' if r else "") + f'</dt><dd>{self.x(m)} <a href="unit-{u:02}.xhtml">{u}</a></dd>' for w, r, m, u in b.wordlist())
+        words = "".join(f"<dt>{self.t(w)}" + (f' <span class="r">{self.x(r)}</span>' if r else "") + "</dt><dd>" + "; ".join(f'{self.x(m)} <a href="unit-{u:02}.xhtml">{u}</a>' for m, u in ms) + "</dd>" for w, r, ms in b.wordlist())
         pages.append(("words", l["allwords"], f'<h1>{e(l["allwords"])}</h1><p>{self.x(l["wordlist_about"])}</p><dl>{words}</dl>', ""))
         credits = f'<h2>{e(l["pictures"])}</h2><div class="credits">' + "".join(f"<p>{self.x(c)}</p>" for c in b.credits()) + "</div>" if b.used else ""
         pages.append(("about", l["about"], f'<h1>{e(l["about"])}</h1>' + "".join(f"<p>{self.x(x)}</p>" for x in b.about()) + credits, ""))
@@ -343,6 +365,8 @@ class Epub:
         nav = "".join(f'<li><a href="{n}.xhtml">{e(title)}</a></li>' for n, title, _, _ in pages[1:])
         files["nav.xhtml"] = HEAD.format(b.learner, e(l["contents"]), f'<nav epub:type="toc" id="toc"><h1>{e(l["contents"])}</h1><ol>{nav}</ol></nav>', "").encode()
         css = (HERE / "book.css").read_text(encoding="utf-8")
+        if b.target in OWN:
+            css = css.replace("Sans3, sans-serif", "Sans3, Own3, sans-serif") + OWN_CSS
         files["book.css"] = skill_lines(css).replace("ACCENT", b.colour).replace("TINT", mix(b.colour, .1)).encode()
         text = "".join(re.sub(r"<[^>]+>", "", p[2]) for p in pages) + "".join(p[1] for p in pages)
         files |= {f"fonts/{n}": data for n, data in fonts(text).items()} | self.files

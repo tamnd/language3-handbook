@@ -1,0 +1,32 @@
+id: en/face-kofi
+file: face-kofi.svg
+title: 'Notionists: Kofi'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Kofi: a man of about 30 with very short black hair, the shirt of a nurse and a stethoscope.'
+  vi: 'Hình vẽ nét Kofi: người đàn ông khoảng 30 tuổi, tóc đen cắt sát, mặc áo y tá, đeo ống nghe.'
+  zh: Kofi（线条画）：三十岁左右的男人，黑发剪得很短，穿护士服，挂着听诊器。
+people: 'no'
+language: en
+role: face
+mood: normal
+options:
+  hair: '60'
+  body: '13'
+  nose: '20'
+  brows: '07'
+  eyes: '05'
+  lips: '14'
+sha256: 127abfe58037733dcb10f401aea5a01c54d4c33e34f22e8fed9a4c524aee0f02
+retrieved: '2026-12-31'

@@ -1,0 +1,18 @@
+name: en-from-zh-a1
+target: en
+learner: zh
+level: A1
+own_name: English
+title: 写给中文读者的英语
+subtitle: 美国小镇上的一杯咖啡
+state: draft
+cover: cover
+# The voices speak American English (General American), also for Linh and Wei. The spelling is American too.
+english: en-US
+narrator: ruth
+about: "本书教美国英语：拼写、音标和所有人物的录音都是美国的。Cedar Bend 小镇和书里的人物都是虚构的。"
+people:
+  linh: {name: Linh, age: 31, voice: f2, about: "会计，刚从越南岘港来。她想大大方方地和人聊天，可是没听懂也说 yes。她和一家咖啡馆有一段往事，还没对谁说过。"}
+  ruth: {name: Ruth, age: 58, voice: f1, about: "车站旁那家小餐馆的老板。每张脸她都记得，每个名字她都写错。她从不求人。柜台下面有一块牌子，字朝下扣着。"}
+  sam: {name: Sam, age: 23, voice: m1, about: "新来的厨师，想做出奶奶的味道。他什么都先答应，然后才想。厨房里常有一股煳味。"}
+  wei: {name: Wei, age: 36, voice: m2, about: "九路公交车司机，成都人。他想找个人一起吃早饭，可是永远只有四分钟。车上没人的时候，他会做一件谁也不知道的事。"}

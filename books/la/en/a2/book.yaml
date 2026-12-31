@@ -1,0 +1,30 @@
+name: la-from-en-a2
+target: la
+learner: en
+level: A2
+own_name: Lingua Latīna
+title: Latin for English speakers
+subtitle: A pot with a name
+state: draft
+cover: cover
+cover_size: 60
+people:
+  felix: {name: Fēlīx, age: 23, voice: m1, about: "He comes from Gades in Hispania and works in the tavern. He learned to read this summer, and now he reads everything, aloud."}
+  tacita: {name: Tacita, age: 20, voice: f1, about: "She was a slave in the tavern until yesterday. Her name means silent, and she talks all day. She does not know where she was born."}
+  hilara: {name: Hilara, age: 45, voice: f2, about: "The tavern is hers. Her name means cheerful. She has laughed once, and she has something to say that she does not say."}
+  albus: {name: Albus, age: 9, voice: m1, about: "He is a raven, and he repeats what he hears at the worst moment. His name means white. He is black."}
+  verus: {name: Vērus, age: 30, voice: m2, about: "He is the brother of Fēlīx and sells oil. His name means true. He has paid his debts, and he likes to talk about the weather."}
+  lentulus: {name: Lentulus, age: 11, voice: m1, about: "He is a boy from the streets of Rome, and he knows them all. His name means rather slow. Nobody talks faster."}
+  festus: {name: Fēstus, age: 52, voice: m2, about: "He keeps an inn in Rome. His name means merry. His rooms are full of mice, and he doesn't sleep at night."}
+  argus: {name: Argus, age: 35, voice: m1, about: "He guards the clothes at the baths. He has the name of a giant with a hundred eyes. He has two, and both are closed."}
+  clemens: {name: Clēmēns, age: 48, voice: m2, about: "He is a schoolmaster in Rome. His name means mild. You hear him in the next street."}
+  prudens: {name: Prūdēns, age: 8, voice: m1, about: "He goes to school. His name means sensible. He answers first, and he thinks later."}
+  valens: {name: Valēns, age: 55, voice: m2, about: "He was a soldier for twenty-five years. His name means strong and well. He has had a cold for twenty years."}
+  pulcher: {name: Pulcher, age: 41, voice: m1, about: "He sells clothes in the market of Neapolis. His name means handsome. He tells everybody that they are, and he starts with himself."}
+  tranquillus: {name: Tranquillus, age: 63, voice: m2, about: "He is in the theatre every day. His name means calm. He knows each play, and he tells you the end."}
+  firmus: {name: Firmus, age: 38, voice: m1, about: "He mends carts below Mount Vesuvius. His name means solid. Everything that he mends breaks again, and he is never sad about it."}
+  clarus: {name: Clārus, age: 44, voice: m2, about: "The crier of Neāpolis. His name means loud and clear, and he has lost his voice. He whispers, and the whole town comes, because he whispers about money."}
+  rufus: {name: Rūfus, age: 47, voice: m1, about: "A potter in Puteolī, and the father of Prūdēns. His name means red-haired, and he is bald. He likes the dead: they are quiet neighbours."}
+  iuvenalis: {name: Iuvenālis, age: 80, voice: m2, about: "The oldest potter in Puteolī. His name means young. He brings flowers to a stone, and he has hidden a letter for ten years."}
+  mater: {name: Māter, age: 40, voice: f3, about: "The mother of Tacita is called Tacita, too: silent. In twenty years nobody in her street has finished a sentence. She made a pot once, and she wrote her name on it."}
+  serenus: {name: Serēnus, age: 50, voice: m2, about: "The helmsman of the last ship. His name means clear sky. He has been afraid of storms for thirty years, and he has never seen one."}

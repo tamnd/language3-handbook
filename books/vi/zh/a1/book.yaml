@@ -1,0 +1,27 @@
+name: vi-from-zh-a1
+target: vi
+learner: zh
+level: A1
+own_name: Tiếng Việt
+title: 写给中文读者的越南语
+subtitle: 在西贡开口说第一句话
+state: draft
+cover: cover
+people:
+  minh: {name: Minh, age: 40, voice: m1, about: "在巷口推车卖咖啡。他想要一间有屋顶的小店，可是白送出去的咖啡太多了。"}
+  anna: {name: Anna, age: 29, voice: f1, about: "三个月前从英国来，上班只说英语。现在她想和街坊聊天。听不懂的时候，她就说“是”。"}
+  lan: {name: Lan, age: 16, voice: f2, about: "Minh 的女儿。放学后来车上帮忙，谁说错了她都要纠正，什么也逃不过她的眼睛。"}
+  tu: {name: Cô Tư, age: 55, voice: f3, about: "在咖啡车对面卖面包。她什么都问，也什么都往外说。"}
+  hoa: {name: Hoa, age: 35, voice: f3, about: "Anna 的房东。永远在赶时间，咖啡现在就要。"}
+  bich: {name: Bích, voice: f2}
+  ut: {name: Cô Út, voice: f3}
+  sau: {name: Chú Sáu, voice: m2}
+  xe: {name: Tài xế, voice: m2}
+  bay: {name: Chú Bảy, voice: m1}
+  nam: {name: Nam, age: 24, voice: m2}
+  mai: {name: Chị Mai, voice: f2}
+  duoc: {name: Chị bán thuốc, voice: f2}
+  khach: {name: Du khách, voice: m1}
+  hanh: {name: Chị Hạnh, age: 38, voice: f1}
+  leo: {name: Leo, age: 6, voice: f2}
+  ben: {name: Ben, voice: m1}

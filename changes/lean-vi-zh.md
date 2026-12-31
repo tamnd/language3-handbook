@@ -1,1 +1,0 @@
-- Changed: Units 1 to 3 of the Vietnamese and the Chinese course book for speakers of English are shorter. The story stays, units 2 and 3 start with old words, and more exercises ask you to speak from memory.

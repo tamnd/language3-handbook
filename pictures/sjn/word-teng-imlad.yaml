@@ -1,0 +1,23 @@
+id: sjn/word-teng-imlad
+file: word-teng-imlad.svg
+title: 'Tengwar: imlad'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 367
+height: 162
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word imlad in tengwar.'
+  vi: 'Từ imlad viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 imlad。
+people: 'no'
+language: sjn
+role: icon
+sha256: 2e6735cd22ad538d80220cab19ee70bfbe3030c2468ff0ff172da5d16c48d5d7
+retrieved: '2026-12-31'

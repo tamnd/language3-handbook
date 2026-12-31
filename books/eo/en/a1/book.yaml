@@ -12,3 +12,5 @@ people:
   kate: {name: Kate, age: 29, voice: f1, about: "A dentist from Leeds with five old cards from the desk of her grandfather. She wants to know who wrote them. She says yes before she understands."}
   ana: {name: Ana, age: 31, voice: f2, about: "She comes from Brazil and has a café in Białystok. The Esperanto club meets there. She forgets no face and no order."}
   mei: {name: Mei, age: 26, voice: f3, about: "She comes from China and travels through Europe by train. With the others she speaks only Esperanto. She is always late."}
+  marek: {name: Marek, age: 45, voice: m2, about: "He comes to the Esperanto club and has a small hotel in Białystok, with one bathroom. He writes strict rules, and he sings."}
+  rozo: {name: Rozo, age: 72, voice: f4, about: "She lives in Potsdam. She laughs at once, and she always has a chess board with her."}

@@ -1,0 +1,23 @@
+id: sjn/word-teng-gwaith
+file: word-teng-gwaith.svg
+title: 'Tengwar: gwaith'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 386
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word gwaith in tengwar.'
+  vi: 'Từ gwaith viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 gwaith。
+people: 'no'
+language: sjn
+role: icon
+sha256: 88225bc265af1a2bedd275f1c609880d8c5677b97e87db8c302bc40daa6b73c1
+retrieved: '2026-12-31'

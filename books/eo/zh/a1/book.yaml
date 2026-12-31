@@ -1,0 +1,16 @@
+name: eo-from-zh-a1
+target: eo
+learner: zh
+level: A1
+own_name: Esperanto
+title: 写给中文读者的世界语书
+subtitle: 寄给杰克的卡片
+state: draft
+cover: cover
+people:
+  petro: {name: 彼得罗, age: 66, voice: m1, about: "*Petro*。退休邮递员。家里有张空床，免费招待说世界语的客人。他想有人作伴，又爱挑所有人的错。"}
+  kate: {name: 凯特, age: 29, voice: f1, about: "*Kate*。英国利兹的牙医。外公的书桌里留下五张旧卡片，她想知道是谁写的。话还没听懂，她就先点头。"}
+  ana: {name: 安娜, age: 31, voice: f2, about: "*Ana*。巴西人，在比亚韦斯托克开咖啡馆，世界语俱乐部就在店里聚会。谁来过，点过什么，她都忘不了。"}
+  mei: {name: 小梅, age: 26, voice: f3, about: "*Mei*。中国人，坐火车游欧洲，跟大家只说世界语。她总是迟到。"}
+  marek: {name: 马雷克, age: 45, voice: m2, about: "*Marek*。世界语俱乐部的人，在比亚韦斯托克开一家小旅馆，只有一间浴室。他定的规矩很严，还爱唱歌。"}
+  rozo: {name: 罗佐, age: 72, voice: f4, about: "*Rozo*。住在波茨坦。她说笑就笑，走到哪儿都带着一副棋。"}
