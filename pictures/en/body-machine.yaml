@@ -1,0 +1,23 @@
+id: en/body-machine
+file: body-machine.svg
+title: 'Drawing: the machine'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 528
+height: 1088
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the machine: a check-in machine at an airport with a face on its screen and a ticket that comes out.'
+  vi: 'Hình vẽ nét máy đổi vé: máy làm thủ tục ở sân bay, màn hình có khuôn mặt, đang nhả ra một tấm vé.'
+  zh: 自助机（线条画）：机场的自助值机，屏幕上有一张脸，正吐出一张机票。
+people: 'no'
+language: en
+role: body
+mood: normal
+sha256: b78bf06c1d446ba424dffdfbf1f22daa595d71c30f267cbdb2ab481d375de3a8
+retrieved: '2026-12-31'
