@@ -1,1 +1,1 @@
-- Added: Unit 1 of the third Esperanto book for English speakers, *The last chapter* (level B1): a meeting with forty chairs and three people, a house for sale, and one box.
+- Added: Units 1 and 2 of the third Esperanto book for English speakers, *The last chapter* (level B1): a meeting with forty chairs and three people, and a novel with a blank last page.
