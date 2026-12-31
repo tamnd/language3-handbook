@@ -18,7 +18,9 @@ people:
   ruth: {name: Ruth, age: 61, voice: f1, about: "Bà nghĩ gì nói nấy với cả hai phía, rồi mời cả hai ăn bánh. Bà vẫn viết sai tên mọi người."}
   kofi: {name: Kofi, age: 36, voice: m3, about: "Anh là y tá ở bệnh viện lớn, quê ở Ghana. Năm nay anh thi quốc tịch, và cả quán học thi cùng anh."}
   dana: {name: Dana, age: 41, voice: f3, about: "Chị đại diện cho công ty muốn xây. Chị thân thiện, nhanh trí và gần như luôn nói thật. Gặp câu hỏi hay, chị khen nó hay rồi nói sang chuyện khác."}
-  hazel: {name: Hazel, age: 52, voice: f1, about: "Bốn năm nay ai cũng gọi chị là con gái ông Dale. Chị giữ nông trại, sổ sách và con dê Gloria. Chị muốn bán đất."}
+  hazel: {name: Hazel, age: 52, voice: f1, about: "Bao năm nay ai cũng gọi chị là con gái ông Dale. Chị giữ nông trại, sổ sách và con dê Gloria. Chị muốn bán đất."}
   frank: {name: Frank, voice: m3}
   nora: {name: Nora, voice: f1}
   bell: {name: Mrs. Bell, voice: f1}
+  dale: {name: Dale, voice: m2}
+  daughter: {name: "Dale's daughter", voice: f1}

@@ -32,7 +32,7 @@ In all three levels Linh tells the night when her first café closed in the same
 
 - **Linh**, 34, accountant and owner. She has a voice, and no vote. She must learn to say one thing and to stay in the room when somebody doesn't like it.
 - **Dana Cole**, 41, speaks for the company. She is warm, quick and honest, but for one thing: when a question is good, she says that it is a good question, and goes on. She grew up on a farm that was sold when she was twelve. She says it in unit 14, and not to win. Her voice is f3, so she and Karen never speak in one talk.
-- **Hazel Green**, 52. For four years everybody has called her "Dale's daughter", also our books. Linh asks for her name in unit 2. She runs the farm, has a goat named Gloria, weighs everything, and wants to sell. She will run for mayor.
+- **Hazel Green**, 52. For years everybody has called her "Dale's daughter", also our books. Linh asks for her name in unit 2. She runs the farm, has a goat named Gloria, weighs everything, and wants to sell. She will run for mayor.
 - **Dale Green**, 80, sits in his truck and looks at his field. He says "Do what you want", and he means the opposite.
 - **Mayor Dunn**, 70, has been mayor for twenty-four years because he never says no. When there's a conflict, he is at the dentist.
 - **Mrs. Bell**, 87, runs for mayor, too. **Nora**, 11, prints the school newspaper and asks the question that everybody avoids. **Frank** is quiet. **Theo** will have to drive the builders.
