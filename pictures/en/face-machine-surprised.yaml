@@ -1,0 +1,23 @@
+id: en/face-machine-surprised
+file: face-machine-surprised.svg
+title: 'Drawing: the machine'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the machine: a check-in machine at an airport with a face on its screen and a ticket that comes out. The face is surprised.'
+  vi: 'Hình vẽ nét máy đổi vé: máy làm thủ tục ở sân bay, màn hình có khuôn mặt, đang nhả ra một tấm vé. Vẻ mặt ngạc nhiên.'
+  zh: 自助机（线条画）：机场的自助值机，屏幕上有一张脸，正吐出一张机票。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+sha256: b88a1d2020abf0fd4a6e7869309f75ea4b1be36bfef25859dc73f434e78640d8
+retrieved: '2026-12-31'

@@ -1,0 +1,42 @@
+name: pt-from-en-a2
+target: pt
+learner: en
+level: A2
+own_name: Português
+title: Portuguese for English speakers
+subtitle: Where is the boat?
+state: draft
+cover: cover
+cover_size: 60
+# The voices speak the Portuguese of Brazil, as in Belém. Duarte (units 16 to 18) speaks the Portuguese of Lisbon.
+narrator: nazare
+about: "This book teaches the Portuguese of Brazil, as people speak it in the north. Notes say what is different in Portugal. Belém, Abaetetuba, Vigia, Marajó and Breves are real. The boats, the yard, the shops, the timetables and all people are invented."
+people:
+  hai: {name: Hải, age: 28, voice: m2, about: "He is a mechanic from Cần Thơ in Vietnam. He lives with his sister in Belém now. He has learned to ask for help, and he asks for everything, also for the time, below a clock."}
+  bia: {name: Bia, age: 9, voice: f1, about: "She has a new notebook, Case 2, and wants real proof this time. She writes the end first and looks for the facts later."}
+  raimundo: {name: Raimundo, age: 70, voice: m1, about: "He was a river pilot. He says that his first boat lies on the bottom of the river. Each time he tells of that night, the waves grow by one metre."}
+  socorro: {name: Socorro, age: 63, voice: f3, about: "She cooks, and she counts exactly. She has waited twenty years for one question, and she will not say which."}
+  nazare: {name: Nazaré, age: 31, voice: f2, about: "She is the mother of Bia and a singer. She says yes to each concert, also to the opening of a supermarket."}
+  hanh: {name: Hạnh, age: 30, voice: f2, about: "She is the sister of Hải. Her baby is one month old, and her kitchen is full of guests who do not go home."}
+  danilo: {name: Danilo, age: 33, voice: m2, about: "He is the husband of Hạnh and teaches Portuguese. For him everything is small: a little coffee, a little minute. It is never a minute."}
+  iracema: {name: Iracema, age: 50, voice: f2, about: "She sells tickets in the bus station of Belém. She knows all the towns of Pará by their prices."}
+  edson: {name: Edson, age: 38, voice: m1, about: "He drives the bus to Abaetetuba. He has never lost his calm, and he has never had Seu Raimundo behind him before."}
+  graca: {name: Dona Graça, age: 72, voice: f3, about: "She has a boatyard in Abaetetuba. She remembers each boat, and no person."}
+  nonato: {name: Seu Nonato, age: 55, voice: m1, about: "He sells ice cream in Belém, forty kinds. He rings a bell at each order, and nobody has ever asked him why."}
+  valdir: {name: Valdir, age: 47, voice: m1, about: "He sells shoes in Belém. He never says that a shoe does not fit. He says that the foot is special."}
+  benedito: {name: Seu Benedito, age: 66, voice: m1, about: "He is a fisherman in Vigia. He tells good stories, and he falls asleep in the middle of each one."}
+  marilda: {name: Marilda, age: 50, voice: f1, about: "She answers the telephone in the port of Vigia. She knows every boat, and who sleeps on it."}
+  vera: {name: Vera, age: 41, voice: f1, about: "She leads six firefighters in Belém. She has seen many burnt pots, and she always asks what was in them."}
+  jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "She is a nurse now, on a boat of the health service. She still has two hundred sad songs on her phone, and she hums them when she works."}
+  jonas: {name: Jonas, age: 36, voice: m2, about: "He sells old boats at the port of Belém. Each one is nearly new, and each one has a small fault. His guarantee ends at the exit."}
+  dalva: {name: Dalva, age: 58, voice: f1, about: "She speaks through the loudspeaker of the port. Nobody has ever heard one of her sentences to the end."}
+  # The voice of Duarte is the Portuguese of Lisbon, not of Brazil.
+  duarte: {name: Duarte, age: 45, voice: m1, about: "He is from Lisbon and has a restaurant on a beach of Marajó. His first one stood on a boat. Now he wants a floor that does not lean."}
+  tadeu: {name: Tadeu, age: 29, voice: m2, about: "He is the waiter of Duarte. He brings what he hears, and never asks if it makes sense. He travels with a blue blanket."}
+  alcides: {name: Seu Alcides, age: 74, voice: m1, about: "He lives alone at the other end of Belém. He sold his boat ten years ago, and never took the advertisement down. People come, and there is cake."}
+  duda: {name: Duda, age: 9, voice: f1, about: "She carries a small wooden boat in the biggest crowd of Pará, and does not drop it. She answers each question once, and does not wait for the noise to stop."}
+  vizinho: {name: Vizinho, age: 60, voice: m1, about: "He lives above Bia. He has not slept well since she got a notebook."}
+  celia: {name: Professora Célia, age: 49, voice: f2, about: "She is the teacher of Bia. She has a clock, and she uses it. She has never been on a river."}
+  caio: {name: Caio, age: 10, voice: f1, about: "He sits in the first row. He asks what the others only think."}
+  lia: {name: Professora Lia, age: 38, voice: f2, about: "She is the teacher of the village near Breves. Her pupils come by boat, and she waits when it rains."}
+  davi: {name: Davi, age: 22, voice: m2, about: "He steers the school boat. He was two years old when its first name was painted over."}

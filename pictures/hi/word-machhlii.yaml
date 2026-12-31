@@ -1,6 +1,6 @@
 id: hi/word-machhlii
 file: word-machhlii.svg
-title: 'Phosphor: fish'
+title: 'Phosphor: fish-simple'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
 licence: MIT
@@ -19,5 +19,5 @@ alt:
 people: 'no'
 language: hi
 role: icon
-sha256: 17b04ffebcab4d083fc555bfb0c5a86efaf8868f84ff585b27a1aa1716f8ec51
+sha256: bb2e2b46c45526530c4ed33321d0519e8524d2d4674c56a5e5b28dd0f457f0ce
 retrieved: '2026-12-31'
