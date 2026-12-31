@@ -8,3 +8,4 @@
 - Added: Drawings of people of the German books: Frau Berger, Herr Otto, the landlord and the voice on the phone.
 - Added: Drawings of people of the English books: the librarian.
 - Added: Drawings of people of the Portuguese books: Davi and Professora Lia.
+- Added: Drawings of people of the Korean books: 금희.
