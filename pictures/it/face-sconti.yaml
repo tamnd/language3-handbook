@@ -1,0 +1,32 @@
+id: it/face-sconti
+file: face-sconti.svg
+title: 'Notionists: Sconti'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a measuring tape
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Sconti: a man of about 45 with short dark hair, a shirt with a tie and a measuring tape around his neck.'
+  vi: 'Hình vẽ nét Sconti: người đàn ông khoảng 45 tuổi, tóc sẫm ngắn, mặc áo sơ mi thắt cà vạt, vắt thước dây quanh cổ.'
+  zh: Sconti（线条画）：四十五岁左右的男人，深色短发，穿衬衫系领带，脖子上挂着卷尺。
+people: 'no'
+language: it
+role: face
+mood: normal
+options:
+  hair: '54'
+  body: '20'
+  nose: '12'
+  brows: '04'
+  eyes: '05'
+  lips: '03'
+sha256: f9be6f95c39154de04fb6a1f6b18413cbdfd30e90c32e3bacf65fb5b8e694f6e
+retrieved: '2026-12-31'

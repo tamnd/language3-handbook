@@ -1,0 +1,32 @@
+id: it/face-carmela-happy
+file: face-carmela-happy.svg
+title: 'Notionists: Carmela'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an earring; own drawing of a white strand; own drawing of a cloth
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Carmela: a woman of about 58 with dark waves and a white strand, a large earring and a cloth over her shoulder. The face is happy.'
+  vi: 'Hình vẽ nét Carmela: người phụ nữ khoảng 58 tuổi, tóc sẫm gợn sóng có một lọn bạc, đeo khuyên tai to, vắt khăn trên vai. Vẻ mặt vui.'
+  zh: Carmela（线条画）：五十八岁左右的女人，深色波浪发里有一缕白发，戴大耳环，肩上搭着一块布。表情高兴。
+people: 'no'
+language: it
+role: face
+mood: happy
+options:
+  hair: '37'
+  body: '21'
+  nose: '04'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 81eba38c104536af61c65033271d68a85025a1088248dc13cacab9a2a36d8a91
+retrieved: '2026-12-31'

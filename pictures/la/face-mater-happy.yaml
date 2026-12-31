@@ -1,0 +1,32 @@
+id: la/face-mater-happy
+file: face-mater-happy.svg
+title: 'Notionists: the mother of Tacita'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the mother of Tacita: a woman of about 45 with black hair in a knot and a plain tunic, who talks with both hands. The face is happy.'
+  vi: 'Hình vẽ nét mẹ của Tacita: người phụ nữ khoảng 45 tuổi, tóc đen búi cao, mặc áo dài La Mã đơn giản, nói chuyện bằng cả hai tay. Vẻ mặt vui.'
+  zh: Tacita 的妈妈（线条画）：四十五岁左右的女人，黑发盘起，穿朴素的古罗马长衣，说话时挥着双手。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '29'
+  body: tunic
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: b518fa65c4103b6c7fd0d3fa0ef6cd85172cf1158696ae3fb45cd9a3dbaca000
+retrieved: '2026-12-31'

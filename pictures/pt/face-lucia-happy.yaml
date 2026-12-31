@@ -1,0 +1,32 @@
+id: pt/face-lucia-happy
+file: face-lucia-happy.svg
+title: 'Notionists: Dona Lúcia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dona Lúcia: a woman of about 58 with long grey hair and a dark raincoat, who smiles a little. The face is happy.'
+  vi: 'Hình vẽ nét Dona Lúcia: người phụ nữ khoảng 58 tuổi, tóc hoa râm búi cao, mặc áo mưa sẫm màu, cười mỉm. Vẻ mặt vui.'
+  zh: Dona Lúcia（线条画）：五十八岁左右的女人，灰白头发盘起，穿深色雨衣，微微笑着。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '29'
+  body: 08
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: c73bc2b94036fc5c2d5c8d9beb076c4dd4d4bfb1fc293eea0edcf2680896a0af
+retrieved: '2026-12-31'
