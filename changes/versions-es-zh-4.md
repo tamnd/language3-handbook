@@ -1,0 +1,3 @@
+- Changed: units 16 to 20 of the Spanish course for English and Vietnamese speakers are shorter. The first long dialogue of unit 17 and the dialogue and story of unit 18 lost one or two lines, and the last checklist of unit 20 has only the points that its test leaves out.
+- Fixed: unit 16 for Vietnamese speakers now says how people in Spain take the metro; the old note had a source that did not name Spain.
+- Added: units 16 to 20 of the Spanish course for Chinese speakers: the way to a house, pains and advice, plans and invitations, help and what we do not know, and the last evening with a test of A1. The course has all its 20 units now.

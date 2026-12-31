@@ -3,6 +3,8 @@ face-minh: {show: a drawn man of 40 with a kind face, search: [drawing]}
 face-anna: {show: a drawn woman of 29, search: [drawing]}
 face-lan: {show: a drawn girl of 16 in a school shirt, search: [drawing]}
 face-tu: {show: "a drawn woman of 55 with short hair and a flowered shirt, who smiles", search: [drawing]}
+face-khoa: {show: "a drawn man of 36 with glasses and a neat shirt, who holds a measuring tape", search: [drawing]}
+face-thao: {show: "a drawn woman of 27 with long hair in a tail, who holds a microphone", search: [drawing]}
 tra: {show: a glass of Vietnamese iced tea, search: [trà đá, Vietnam iced tea glass]}
 sua-dac: {show: thick sweet milk that runs from a can or a spoon, search: [sữa đặc, sweetened condensed milk]}
 da: {show: ice cubes or crushed ice in a glass, search: [ice cubes glass, nước đá]}
