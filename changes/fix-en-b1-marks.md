@@ -1,0 +1,1 @@
+- Fixed: English A2 and B1 for Vietnamese and Chinese speakers: ten links with brackets in the address, as the one of the cat Stubbs, and two bold sentences that ended in the wrong place.
