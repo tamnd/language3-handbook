@@ -1,1 +1,1 @@
-- Added: Unit 1 of the second Korean course book for Chinese speakers: a tin with twenty-nine letters, and the first one is lost.
+- Added: Units 1 and 2 of the second Korean course book for Chinese speakers: a tin with twenty-nine letters, and a cup that costs a hundred won for each polite word.
