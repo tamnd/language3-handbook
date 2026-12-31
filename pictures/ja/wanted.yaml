@@ -66,3 +66,4 @@ word-nimotsu: {show: "an icon: a suitcase", search: [icon]}
 word-yuki: {show: "an icon: a snowflake", search: [icon]}
 word-keshiki: {show: "an icon: mountains and the sun", search: [icon]}
 word-misoshiru: {show: "an icon: a hot bowl of soup", search: [icon]}
+word-omiyage: {show: "an icon: a present", search: [icon]}

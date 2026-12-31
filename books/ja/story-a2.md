@@ -112,7 +112,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *できます, {歌|うた}, {上手|じょうず}, {天気|てんき}, {写真|しゃしん}, {何|なに}も*.
 - Surprise: On the way home Ruth sleeps on the wrong side of the train, and the mountain stands in the window behind her, for one minute. Emma has no time to wake her, so she draws it on the ticket. The station man of unit 4 sees the drawing at the gate: *……{右|みぎ}でしたね。* In the guest book the writer knows where the snow lies on a picture that only the women see. It is the first clue.
 
-### 6. また{来|く}るね (review)
+### 6. また{来|く}るね (review) (written)
 
 - Scene: Middle of May. Ruth flies home. The last evening at the desk, small talk with everybody, and thanks.
 - Pattern: units 1 to 5 together. No new rule.
@@ -121,7 +121,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Points: none new. Goals: a2-hear-announcement, a2-write-letter.
 - Text and sound: an announcement at the airport; a card of thanks. The melody of a goodbye among friends.
 - Back from A1: *{空港|くうこう}, {着|つ}きます, また, {初|はじ}めて, うれしい, {寂|さび}しい*.
-- Surprise: At the gate Ruth says one whole sentence, slow and right: *この{人|ひと}は、{私|わたし}の{娘|むすめ}です。{手伝|てつだ}ってください。* Mrs Tanaka answers with *はい*, and means it.
+- Surprise: At the gate Ruth says one whole sentence, slow and right: *この{人|ひと}は、{私|わたし}の{娘|むすめ}です。{手伝|てつだ}ってください。* Mrs Tanaka answers with *はい*, and means it. The next night Emma finds the sums of May on the empty chair, with a red question mark beside the coffee milk. Mrs Tanaka cannot read the small letters. On the phone Emma asks when the bank starts, and Ruth does not say *はい*.
 
 ### 7. {走|はし}ってはいけません
 
