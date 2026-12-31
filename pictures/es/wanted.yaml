@@ -22,3 +22,7 @@ face-conductor: {show: "a drawn man of 45, Mexican, broad face, short moustache,
 face-recepcion: {show: "a drawn man of 33, Mexican, combed hair that the wind has pulled to one side, white shirt, a small bow tie, a tired smile", search: [drawing]}
 face-dueno: {show: "a drawn man of 66, Mexican, straw hat, grey moustache, white guayabera shirt, a mango in his hand", search: [drawing]}
 face-perico: {show: "a drawn green parrot with a yellow head, one wing half open, very proud, head only and shoulders", search: [drawing]}
+face-lautaro: {show: "a drawn man of 40, Argentine, thick dark hair, short stubble, white baker's cap, flour on his cheek, a telephone at his ear", search: [drawing]}
+face-doctora: {show: "a drawn woman of 36, Mexican, short dark hair, white coat, a stethoscope around her neck, a patient smile", search: [drawing]}
+face-rocio: {show: "a drawn woman of 41, Spanish, long dark hair pinned up in a hurry, big stage make-up on her eyes, a scarf, a telephone at her ear", search: [drawing]}
+face-maestra: {show: "a drawn woman of 39, Mexican, straight dark hair to the chin, narrow glasses, dark jacket, a pencil in her hand, a serious look", search: [drawing]}
