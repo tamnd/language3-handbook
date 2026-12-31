@@ -1,0 +1,33 @@
+id: vi/face-khoa-happy
+file: face-khoa-happy.svg
+title: 'Notionists: Khoa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a measuring tape; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Khoa: a man of about 36 with neat black hair, glasses and a shirt, with a measuring tape round his neck. The face is happy.'
+  vi: 'Hình vẽ nét Khoa: người đàn ông khoảng 36 tuổi, tóc đen gọn gàng, đeo kính, mặc áo sơ mi, đeo thước dây. Vẻ mặt vui.'
+  zh: Khoa（线条画）：三十六岁左右的男人，黑发整齐，戴眼镜，穿衬衫，脖子上挂着卷尺。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '18'
+  body: '14'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: 08
+sha256: 1a672c5ec961f409547c39fd534e03d296f0936be4845c1f1e3683173933460e
+retrieved: '2026-12-31'

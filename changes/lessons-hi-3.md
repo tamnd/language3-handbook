@@ -1,0 +1,2 @@
+- Added: Units 11 to 20 of the first Hindi book for English speakers, with sixteen new pictures for words. The book is complete. Unit 20 has a test of the whole book.
+- Added: A plan of the second Hindi book, `books/hi/story-f2.md`.
