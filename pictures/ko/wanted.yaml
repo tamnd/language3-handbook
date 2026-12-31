@@ -102,3 +102,6 @@ word-서명: {show: "an icon: a pencil", search: [icon]}
 word-멋있어요: {show: "an icon: a star", search: [icon]}
 word-화면: {show: "an icon: a television", search: [icon]}
 word-상: {show: "an icon: a present", search: [icon]}
+word-한복: {show: "an icon: a dress", search: [icon]}
+word-보름달: {show: "an icon: the moon", search: [icon]}
+word-공항: {show: "an icon: an airplane", search: [icon]}
