@@ -1,0 +1,2 @@
+- Changed: In units 7, 8 and 9 of the second Korean course (A2) for Vietnamese speakers the story comes first and stands on one page. Two exercises of unit 8 are small puzzles now.
+- Fixed: Unit 2 of the same course says *5호에 새로 이사 왔어요*. Unit 5 has a source for the reading of the clothing size 66, and unit 10 has a source for the house numbers and says that the rule is for large roads.
