@@ -161,6 +161,17 @@ Opened in December 2026 and January 2027. All people, the company and the number
 - **The comma**: "The builder, who erects very fine houses, ..." and the same without commas are the pair of an old grammar ([English relative clauses](https://en.wikipedia.org/wiki/English_relative_clauses)). Unit 5.
 - **To open before the writing**: what the owner of an empty mill pays (15), how a contract for the rights of a story looks (20, 23), money in children's sport (28), a line under a film and its length (32).
 
+## Set in units 1 to 6
+
+- **The time**: unit 1 is in August. The report comes on a Friday, unit 4 is the Tuesday after it, unit 5 begins on a Wednesday, and the debate of unit 6 is on the Thursday of the next week, in the library, with 84 people.
+- **The plan**: a building in the big field by the river, because the electricity is already there. Up to 300 builders for two years, then a staff of approximately 30 (page 187, a footnote). Up to 300,000 gallons of water a day, most of it used again; new pipes stand on page 104. The report has 212 pages. Dana wrote the footnotes, and she read the report before it was shortened. She has told this only to Linh, and in unit 6 to the whole library.
+- **The farm**: 90 acres, bought by Hazel's grandfather with a loan; potatoes, once corn, too. In eight years it has made a profit twice, and it has lost money for six years. Three loans. Dale knows about the third one since Wei let it slip (unit 4). He slept in the truck for a month as a hint. He doesn't want to sell, Hazel still does, and both have now said it. The town doesn't know about the loans, so nobody says it in public.
+- **The diner**: 300 bowls with WELCOME, BUILDERS! in blue. They can't be returned, and from unit 6 on everybody eats from them. The people for the building sit near the kitchen, the people against it at the window.
+- **Who can't vote**: Linh, Kofi and five more people at the counter. We have not said if Wei can.
+- **Linh** has the moderator's bell in her bag. "I'm neutral," she said to Nora, and Nora's answer (a gear) comes back in unit 17.
+- **Frank** has said "not everything opens" (unit 1), and he dropped his spoon at "an empty building" (unit 6). Linh wrote down: nothing empty here.
+- **Mrs. Bell** sits at the window and is counted as an opponent. She has not said what she thinks.
+
 ## Not to do
 
 - No joke about a farmer, about old people who can't use a phone, or about the English of anybody. Mrs. Hiền knows more about the Constitution than Sam, and that is the joke.
