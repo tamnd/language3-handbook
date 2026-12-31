@@ -1,1 +1,2 @@
-- Added: Josette hears the first *tu* of Riri in unit 14 of the first French book.
+- Added: unit 16 of the first French book for English speakers.
+- Changed: Josette hears the first *tu* of Riri in unit 14.

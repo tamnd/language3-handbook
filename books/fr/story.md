@@ -278,11 +278,11 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 16. À gauche, à droite
 
 - Goal: ask for the way, follow it, tell others what to do.
-- Happens: Thursday 18 June. Vy brings forty menus to a restaurant. Awa explains the way in two steps, Hugo in eleven. Vy trusts what is written and pushes a door that says *TIREZ*.
-- Pattern: *Allez tout droit. Tournez à gauche.* Second small thing: *je vais au restaurant, à la poste, à l'école*.
-- Words: *aller, à gauche, à droite, tout droit, tourner, pousser, tirer, entrer, le restaurant, la place, le port, loin, près, une affiche*.
-- Sound: *droite, trois, moi*. Real: signs on doors. Culture: stairs in Le Panier in place of streets.
-- Riri: *Tout droit.* The door is opposite.
+- Happens: Thursday 18 June. Vy brings forty menus, a bag of ten kilos, to a restaurant at the port. Awa explains the way in two steps, Hugo in eleven, and one of them is a cat. Hugo has written his way down, so Vy takes it, and line eleven brings her back to the shop. At the restaurant she pushes a door that says *TIREZ*, because the bag is before her eyes. Monsieur Claes opens it. He goes to school, with twenty kilos of cheese.
+- Pattern: *Allez tout droit. Tournez à gauche.* Second small thing: *je vais au restaurant, à la poste, à l'école*. To a friend: *tourne, va, tire*.
+- Words: *je vais, à gauche, à droite, tout droit, tourner, pousser, tirer, entrer, le restaurant, la place, le port, loin, près, une affiche*.
+- Sound: *tout droit, à droite*: the *t* wakes up. Real: the door of the restaurant. Culture: the montée des Accoules, a street that is partly a stair.
+- Riri: *Tout droit.* He stands in the door of the shop when Vy comes back. It is one step in place of eleven.
 - Surprise: on the place hangs a poster: *Fête de la musique. Le 21 juin, à 21 h.* Vy reads it aloud two times and does not know why.
 - Covers: a1-way, a1-aller, a1-au-du, a1-imperative, a1-read-sign.
 
