@@ -1,0 +1,23 @@
+id: hi/word-raat
+file: word-raat.svg
+title: 'Phosphor: moon-stars'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: the moon and stars.'
+  vi: 'Biểu tượng: trăng và sao.'
+  zh: 图标：月亮和星星。
+people: 'no'
+language: hi
+role: icon
+sha256: a87d9314c9313a719a3297985a9d8cd1c4aa4602490b9286d8caf5bec82c466d
+retrieved: '2026-12-31'
