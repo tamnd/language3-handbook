@@ -20,4 +20,5 @@ people:
   seonsaeng: {name: 선생님, age: 31, voice: f2, about: "Cô giáo Seo Jiwoo dạy cả lớp của Mai lẫn lớp của dì. Cô thấy hết, và không nói gì, vì đã lỡ hứa."}
   uisa: {name: 의사, age: 52, voice: m2, about: "Bác sĩ ở phòng khám gần nhà. Câu đầu tiên của ông nghe như hỏi đường, và Noah đã trả lời y như vậy."}
   gwan: {name: 관광객, age: 34, voice: m1, about: "Khách du lịch từ một tỉnh không có biển. Anh ghi lại từng chữ người ta chỉ, kể cả chữ “ăn”."}
+  jigwon: {name: 직원, age: 33, voice: f2, about: "Nhân viên ngân hàng. Chị hỏi đúng câu mà ông bác sĩ từng hỏi, và lần này Noah trả lời được một nửa."}
   munyeong: {name: 문영, age: 80, voice: m2, about: "Ông Munyeong học chữ cùng lớp với dì. Ông luôn đội mũ, và túi áo lúc nào cũng có kẹo. Từ ông đọc nhanh nhất là “bệnh viện”."}

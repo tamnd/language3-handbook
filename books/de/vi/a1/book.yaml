@@ -1,0 +1,20 @@
+name: de-from-vi-a1
+target: de
+learner: vi
+level: A1
+own_name: Deutsch
+title: Tiếng Đức cho người Việt
+subtitle: Ai nướng ổ bánh thứ bốn mươi mốt?
+colour: "#5A4A42"
+state: draft
+cover: cover
+# The voices speak the standard German of Germany. Herr Kowalski has a little Polish in his r, Amara and Ionuț the sound of their first languages.
+narrator: jana
+about: "Sách này dạy tiếng Đức chuẩn của nước Đức, như người ta nói ở chỗ làm và ở quầy hàng. Các ghi chú cho biết ở nơi khác, ở Áo và ở Thuỵ Sĩ người ta nói khác thế nào. Lindenau, ở phía tây thành phố Leipzig, là có thật. Tiệm bánh, phố Mondgasse và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  mai: {name: Mai, age: 24, voice: f1, about: "Mai quê ở Hải Phòng và muốn làm thợ bánh. Gặp từ dài, Mai không hỏi: Mai cắt nó ra rồi đoán. Hôm nay là ngày đầu tiên đi làm."}
+  kowalski: {name: Herr Kowalski, age: 64, voice: m1, about: "Bác thợ cả, người Poznań, Ba Lan. Với người thì bác giữ lễ, với bột thì bác dịu dàng. Biết câu trả lời mà không muốn nói, bác khen: câu hỏi hay."}
+  jana: {name: Jana, age: 41, voice: f2, about: "Chị là chủ tiệm bánh. Điều gì không dám nói thẳng, chị viết lên một tấm biển. Chị có rất nhiều biển."}
+  amara: {name: Amara, age: 33, voice: f3, about: "Cô y tá người Enugu, Nigeria, luôn làm ca đêm. Buổi sáng của mọi người là buổi tối của cô. Ghế nào cô cũng ngủ được."}
+  ionut: {name: Ionuț, age: 52, voice: m2, about: "Chú thợ xây người Sibiu, Romania. Chú đến mua mười hai cái bánh, và thấy cái gì lung lay là sửa, dù không ai nhờ."}
+  schulz: {name: Frau Schulz, age: 79, voice: f4, about: "Bà hàng xóm. Bà nói \"như mọi khi nhé\", và tin rằng ai cũng biết mọi khi là thế nào."}
