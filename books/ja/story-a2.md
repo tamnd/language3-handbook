@@ -244,7 +244,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *から, どうして, {秘密|ひみつ}, {約束|やくそく}, {忘|わす}れます, {知|し}っています, でも*.
 - Surprise: Haru writes a letter of three pages, does not send it, and sends one line: *{僕|ぼく}も、{大丈夫|だいじょうぶ}じゃない。*
 
-### 18. {町|まち}の{集|あつ}まり (review)
+### 18. {町|まち}の{集|あつ}まり (review) (written)
 
 - Scene: The street meets in the lobby. Emma has two minutes to say what she thinks, and she has prepared them for a week.
 - Pattern: units 13 to 17 together. No new rule.

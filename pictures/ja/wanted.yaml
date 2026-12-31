@@ -85,3 +85,5 @@ word-ha: {show: "an icon: a leaf", search: [icon]}
 word-yasai: {show: "an icon: a carrot", search: [icon]}
 word-tamago: {show: "an icon: an egg", search: [icon]}
 word-nabe: {show: "an icon: a hot pot", search: [icon]}
+word-happyou: {show: "an icon: a teacher in front of a board", search: [icon]}
+word-hakushu: {show: "an icon: a hand", search: [icon]}
