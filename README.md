@@ -84,6 +84,7 @@ Each part of a book keeps its own licence. The first page of each book names the
 | --- | --- |
 | The new course books in `books/` | CC BY-SA 4.0 ([books/LICENSE](books/LICENSE)) |
 | The icons in `press/icons/` | MIT, from [Phosphor](https://phosphoricons.com) ([press/icons/LICENSE](press/icons/LICENSE)). The outline `person.svg` is a part of the programs |
+| The drawings and icons in `pictures/` | The record beside each picture gives its licence. The people are from Notionists (CC0), and the icons are from Phosphor (MIT), [Lucide](https://lucide.dev) (ISC) and [Tabler](https://tabler.io/icons) (MIT). Our own drawings are CC0. The licence texts are in the files `pictures/LICENCE-*.txt` |
 | The books in `general/`, the chapters in `languages/` except `languages/sjn/`, and the figures | CC BY-NC-SA 4.0 ([LICENSE](LICENSE)) |
 | The chapters in `languages/sjn/` | CC BY-SA 4.0, with limits ([languages/sjn/LICENSE](languages/sjn/LICENSE)) |
 | The course in a course book: the units, the key and the other parts that come from [language3-courses](https://github.com/tamnd/language3-courses) | CC BY-SA 4.0 ([LICENSE of language3-courses](https://github.com/tamnd/language3-courses/blob/main/LICENSE)) |

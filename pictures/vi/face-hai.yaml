@@ -1,0 +1,33 @@
+id: vi/face-hai
+file: face-hai.svg
+title: 'Notionists: anh Hai'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of anh Hai: a man of about 60 with white hair, glasses and a light jacket.'
+  vi: 'Hình vẽ nét anh Hai: người đàn ông khoảng 60 tuổi, tóc bạc, đeo kính, mặc áo khoác sáng màu.'
+  zh: anh Hai（线条画）：六十岁左右的男人，白头发，戴眼镜，穿浅色外套。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '35'
+  body: '07'
+  nose: '02'
+  brows: 08
+  eyes: '05'
+  lips: '21'
+  glasses: 08
+sha256: e0a6c4e00ef776cce23a9b59ec96a0b86658af50cf8491ffc7e8d629f15f360a
+retrieved: '2026-12-31'
