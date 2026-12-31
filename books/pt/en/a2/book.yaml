@@ -28,3 +28,4 @@ people:
   marilda: {name: Marilda, age: 50, voice: f1, about: "She answers the telephone in the port of Vigia. She knows every boat, and who sleeps on it."}
   vera: {name: Vera, age: 41, voice: f1, about: "She leads six firefighters in Belém. She has seen many burnt pots, and she always asks what was in them."}
   jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "She is a nurse now, on a boat of the health service. She still has two hundred sad songs on her phone, and she hums them when she works."}
+  jonas: {name: Jonas, age: 36, voice: m2, about: "He sells old boats at the port of Belém. Each one is nearly new, and each one has a small fault. His guarantee ends at the exit."}
