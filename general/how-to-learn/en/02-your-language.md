@@ -221,7 +221,7 @@ The letters hang from a line, like washing. Each one has its sound, and it mostl
 | *यह क्या है?* | What is this? | yah kyā hai
 | *ठीक है।* | OK. | ṭhīk hai
 | *मुझे पानी चाहिए।* | I want water. | mujhe pānī chāhie
-| *एक चाय, कितने रुपये?* | One tea, how many rupees? | ek chāy, kitne rupaye
+| *चार केले, कितने रुपये?* | Four bananas, how many rupees? | chār kele, kitne rupaye
 | *मेरी चाय कहाँ है?* | Where is my tea? | merī chāy kahāṁ hai
 | *बस, शुक्रिया!* | Enough, thank you! | bas, shukriyā
 | *बहुत अच्छा!* | Very good! | bahut achchhā

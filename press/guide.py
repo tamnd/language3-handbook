@@ -28,7 +28,7 @@ import zipfile
 
 import yaml
 
-from .book import COLOURS
+from .book import AUTHOR, COLOURS
 from .epub import HEAD, MEDIA, OWN, OWN_CSS, mix
 from .lesson import fields, inline, plain
 from .tracks import SITE
@@ -249,11 +249,11 @@ class Typ:
     def cover(self):
         g = self.g
         people = "(" + "".join(s(self.picture(k)) + ", " for k in g.head["cover"]) + ")"
-        return f"#cover(people: {people}, name: {s(g.title)}, title: {s(g.head['subtitle'])}, subtitle: {s(g.head['about'])}, color: rgb(\"#0F7C78\"), size: {g.head.get('size', 62)}pt)"
+        return f"#cover(people: {people}, name: {s(g.title)}, title: {s(g.head['subtitle'])}, subtitle: {s(g.head['about'])}, author: {s(AUTHOR)}, color: rgb(\"#0F7C78\"))"
 
     def write(self):
         g = self.g
-        return "\n".join(['#import "guide.typ": *', f"#show: setup.with(lang: {s(g.lang)}, title: {s(g.title)}, author: \"Language 3.0\")", self.cover(), *map(self.sheet, g.pages)])
+        return "\n".join(['#import "guide.typ": *', f"#show: setup.with(lang: {s(g.lang)}, title: {s(g.title)}, author: {s(AUTHOR)})", self.cover(), *map(self.sheet, g.pages)])
 
     def alone(self, page, b):
         """One drawing on a page of its own size, for the EPUB."""
@@ -392,7 +392,7 @@ class Web:
 
     def write(self, out, cover, drawings, fonts):
         g = self.g
-        pages = [("cover", g.title, f'<div class="cover"><img src="images/cover-page.jpg" alt="{e(g.title)}"/></div>', ' class="cover"')]
+        pages = [("cover", g.title, f'<div class="cover"><img src="images/cover-page.jpg" alt="{e(f"{g.title}. {AUTHOR}")}"/></div>', ' class="cover"')]
         pages += [(p.id, plain(p.title), self.sheet(p), "") for p in g.pages]
         about = "".join(f"<p>{self.x(x)}</p>" for x in (f"{g.labels['edition']} {g.edition or '0'}, {g.date}" if g.date else "", g.head["licence"]) if x)
         pages[-1] = (*pages[-1][:2], pages[-1][2] + f'<div class="credits">{about}</div>', "")
@@ -416,7 +416,7 @@ def pack(out, g, order, files):
     special = {"nav.xhtml": ' properties="nav"', "images/cover-page.jpg": ' properties="cover-image"'}
     items = "".join(f'<item id="{ids[n]}" href="{n}" media-type="{MEDIA[n.rsplit(".", 1)[1]]}"' + special.get(n, ' properties="svg"' if n.endswith("xhtml") and b"<svg" in files[n] else "") + "/>" for n in files)
     spine = "".join(f'<itemref idref="{ids[n + ".xhtml"]}"/>' for n in (order[0], "nav", *order[1:]))
-    meta = (f'<dc:identifier id="uid">urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, f"{SITE}/{g.name}")}</dc:identifier><dc:title>{e(g.title)}</dc:title><dc:language>{g.lang}</dc:language><dc:creator>Language 3.0</dc:creator>'
+    meta = (f'<dc:identifier id="uid">urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, f"{SITE}/{g.name}")}</dc:identifier><dc:title>{e(g.title)}</dc:title><dc:language>{g.lang}</dc:language><dc:creator>{AUTHOR}</dc:creator>'
             f'<dc:rights>{e(plain(g.head["licence"]))}</dc:rights><meta property="dcterms:modified">{g.date or "2026-01-01"}T00:00:00Z</meta><meta property="schema:accessMode">textual</meta><meta property="schema:accessMode">visual</meta>'
             '<meta property="schema:accessModeSufficient">textual</meta><meta property="schema:accessibilityFeature">tableOfContents</meta><meta property="schema:accessibilityFeature">alternativeText</meta><meta property="schema:accessibilityHazard">none</meta>')
     opf = f'<?xml version="1.0" encoding="utf-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="{g.lang}"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">{meta}</metadata><manifest>{items}</manifest><spine>{spine}</spine></package>'

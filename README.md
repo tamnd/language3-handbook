@@ -8,7 +8,7 @@ Language 3.0 is a free and open way to learn a language. It has a path of small 
 
 | Book | Language of the text | Newest release | State |
 | --- | --- | --- | --- |
-| [How to learn a language](general/how-to-learn/en/01-start.md) | English | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-en.pdf) | Draft, ten chapters |
+| [How to learn a language](general/how-to-learn/en/01-your-head.md) | English | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-en.pdf) | Draft, ten chapters |
 | [Cách học một ngôn ngữ](general/how-to-learn/vi/01-start.md) | Vietnamese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-vi.pdf) | Draft, ten chapters |
 | [怎样学习一门语言](general/how-to-learn/zh/01-start.md) | Chinese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-zh.pdf) | Draft, ten chapters |
 
@@ -47,7 +47,7 @@ A book has one of three states. A `draft` is new text. A `checked` book has pass
 - `languages/<target>/<source>/` has the chapters about one language, in the language of the reader. For example, `languages/ja/vi/` is about Japanese and is written in Vietnamese. Now each language has some draft chapters about its sounds and its writing, and each language except Sindarin has a first grammar chapter. They stand at the start of the course book. The Sindarin chapters also explain how the first sound of a word changes.
 - `labels/<language>.yaml` has the words that a book itself needs, as "Contents" and "Key".
 
-The folder of a book has the file `book.yaml` with the title and the state, and one Markdown file for each chapter: `01-start.md`, `02-what-works.md`. To add a language of the reader, add a folder with its code and a file in `labels/`. No program changes.
+The folder of a book has the file `book.yaml` with the title and the state, and one Markdown file for each chapter: `01-start.md`, `02-what-works.md`. The English book "How to learn a language" has a new form with drawings and experiments, and the program `press/guide.py` makes it. The first lines of this program show the format. To add a language of the reader, add a folder with its code and a file in `labels/`. No program changes.
 
 ## How the books are made
 
