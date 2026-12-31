@@ -1,0 +1,33 @@
+id: fr/face-vy-surprised
+file: face-vy-surprised.svg
+title: 'Notionists: Vy'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Vy: a woman of about 26 with black hair to the chin, round glasses and an apron. The face is surprised.'
+  vi: 'Hình vẽ nét Vy: cô gái khoảng 26 tuổi, tóc đen ngang cằm, đeo kính tròn, mặc tạp dề. Vẻ mặt ngạc nhiên.'
+  zh: Vy（线条画）：二十六岁左右的女人，黑发到下巴，戴圆眼镜，围着围裙。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '43'
+  body: '14'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 064344a6b1686ba62ea3e5f68c7b22ff70dc9870d37bd7bf5f75d3c8fa839cb3
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: pt/face-valdir-surprised
+file: face-valdir-surprised.svg
+title: 'Notionists: Valdir'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Valdir: a man of about 47 with combed black hair and a tie, who smiles. The face is surprised.'
+  vi: 'Hình vẽ nét Valdir: người đàn ông khoảng 47 tuổi, tóc đen chải gọn, thắt cà vạt, đang cười. Vẻ mặt ngạc nhiên.'
+  zh: Valdir（线条画）：四十七岁左右的男人，黑发梳得整齐，系领带，微笑着。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '19'
+  body: '20'
+  nose: '10'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: d2a937098964ccecdb9c83c4872d52deef086feea4412da603041f980e8dfd72
+retrieved: '2026-12-31'

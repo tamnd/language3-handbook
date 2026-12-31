@@ -23,5 +23,7 @@ people:
   doctor: {name: The doctor, voice: m3}
   theo: {name: Theo, voice: m3}
   bell: {name: Mrs. Bell, voice: f1}
+  hien: {name: Mrs. Hiền, voice: f1}
   hart: {name: Mr. Hart, voice: m2}
+  officer: {name: The officer, voice: m2}
   app: {name: The app, voice: m3}

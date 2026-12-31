@@ -1,0 +1,32 @@
+id: es/face-grande
+file: face-grande.svg
+title: 'Notionists: Señor Grande'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; drawn in another size; own drawing of the head; own lines of age; own drawing of a bow tie
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Señor Grande: a small man of about 55 with a bald head and a bow tie.'
+  vi: 'Hình vẽ nét Señor Grande: người đàn ông nhỏ người khoảng 55 tuổi, đầu hói, thắt nơ.'
+  zh: Señor Grande（线条画）：五十五岁左右的小个子男人，秃头，系着领结。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: bald
+  body: '21'
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '22'
+sha256: c4ba710d1790789a7b1dc87eea3787ac46a8cf20e895251a0459e549798085eb
+retrieved: '2026-12-31'
