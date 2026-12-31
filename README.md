@@ -14,7 +14,7 @@ Language 3.0 is a free and open way to learn a language. It has a path of small 
 
 There is a course book for each pair of languages that has a folder in `books/`. All course books are drafts.
 
-Each book is for one level, from A1 up, and its name ends with the level, as `vi-from-en-a1`. Each unit has six short steps: listen, words, build, speak, read and write. The people of the book are the same in all units, and their story goes on. The script `scripts/books_table.py` makes this table from the folder `books/`.
+Each book is for one level, from A1 up, and its name ends with the level, as `vi-from-en-a1`. Each unit has six short steps: listen, words, build, speak, read and write. The people of the book are the same in all units, and their story goes on. Each release makes this table new, so a book that is not in a release yet is not in the table.
 
 | Course | For English speakers | For Vietnamese speakers | For Chinese speakers |
 | --- | --- | --- | --- |

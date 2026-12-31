@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Write the table of the course books in README.md. The table comes from the folder books/, so each new book gets its links.
+A release writes the table, because the links go to the files of the latest release. A pull request does not change the table.
 
 usage: python3 scripts/books_table.py [--check]
+With --check the script only looks if each language has a name.
 """
 
 import pathlib
@@ -76,10 +78,10 @@ def main():
         raise SystemExit("books_table: README.md has no table of the course books")
     text = table(ROOT)
     new = place.sub(lambda _: text, old, count=1)
-    if new == old:
+    if "--check" in sys.argv[1:]:
+        print("books_table: each language has a name")
+    elif new == old:
         print("books_table: the table is right")
-    elif "--check" in sys.argv[1:]:
-        raise SystemExit("books_table: the table in README.md is old. Run python3 scripts/books_table.py")
     else:
         file.write_text(new, encoding="utf-8")
         print("books_table: wrote the table")
