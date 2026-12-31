@@ -26,3 +26,4 @@ people:
   vy: {name: Vy, voice: f1}
   hien: {name: Mrs. Hiền, voice: f1}
   tourist: {name: The tourist, voice: f3}
+  librarian: {name: The librarian, voice: f3}
