@@ -28,5 +28,10 @@ face-shaayar: {show: "a drawn man of 55, Indian, long grey hair, a black waistco
 face-sunaar: {show: "a drawn man of 50, Indian, neat grey hair, a small magnifying glass in one eye, a tiny ring between two fingers", search: [drawing]}
 face-rikshaa1: {show: "a drawn man of 40, Indian, thin, a checked cloth round his neck, one hand points forward: after you", search: [drawing]}
 face-rikshaa2: {show: "a drawn man of 45, Indian, short beard, a small cap, one hand on his heart and one hand points forward: after you", search: [drawing]}
+face-doctor: {show: "a drawn woman of 45, Indian, short hair, a white coat, a stethoscope, a pen that writes very fast", search: [drawing]}
 word-photo: {show: "an icon: a picture in a frame", search: [icon]}
 word-dil: {show: "an icon: a heart", search: [icon]}
+word-haath: {show: "an icon: a hand", search: [icon]}
+word-aankh: {show: "an icon: an eye", search: [icon]}
+word-davaa: {show: "an icon: a pill", search: [icon]}
+word-aspataal: {show: "an icon: a hospital", search: [icon]}

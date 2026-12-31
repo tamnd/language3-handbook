@@ -24,3 +24,4 @@ people:
   sunaar: {name: सुनार, age: 50, voice: m3, about: "The jeweller. He sells rings, and he cannot keep a secret."}
   rikshaa1: {name: रिक्शा वाला, age: 40, voice: m3, about: "He drives a rickshaw. He is so polite that he never arrives."}
   rikshaa2: {name: दूसरा रिक्शा वाला, age: 45, voice: m2, about: "He drives the other rickshaw. He is more polite."}
+  doctor: {name: डॉक्टर, age: 45, voice: f2, about: "She is a good doctor. Nobody can read what she writes."}
