@@ -17,7 +17,7 @@ from .book import Book
 from .lesson import LessonError
 
 FILES = pathlib.Path(__file__).parent.parent / "levels"
-LEVEL = re.compile(r"([abcf][12])(-\d+)?")
+LEVEL = re.compile(r"([abc][12]|f[1-4])(-\d+)?")
 HAN = re.compile(r"[\u3400-\u9fff]")
 
 
@@ -51,19 +51,32 @@ def parts(folder):
     return tuple(sorted(x.parent for x in folder.parent.glob(f"{m[1]}-*/book.yaml"))) if m and m[2] else (folder,)
 
 
+def earlier(folder):
+    """The books that the reader finished before this one: a1 before a2, and b1-1 before b1-2."""
+    folder = pathlib.Path(folder)
+    if not LEVEL.fullmatch(folder.name):
+        return []
+    return sorted(x.parent for x in folder.parent.glob("*/book.yaml") if LEVEL.fullmatch(x.parent.name) and x.parent.name < folder.name)
+
+
 def clean(word):
     return re.sub(r" \(.*\)$", "", lesson.plain(word)).strip().lower()
 
 
-def counts(books):
-    """The words of the word lists, the words with a gloss on top of them, and the signs. The words to know are a rough count."""
+def found_in(books):
+    """The words of the word lists, the words with a gloss, the signs to write, and all signs, each as a set."""
     use = {clean(w[0]) for b in books for w in b.wordlist()}
     blocks = [x for b in books for u in b.lessons for x in u.blocks]
     glossed = {clean(word) for b in blocks if b.kind in ("talk", "story") for x in b.lines if " | " in x
                for word, _ in lesson.glosses(lesson.fields(x, 1)[-1]) if word}
     write = {c for b in blocks if b.kind in ("signs", "strokes") for x in b.lines if not x.startswith(("word: ", "hand: ")) for c in HAN.findall(lesson.plain(lesson.fields(x, 1)[0]))}
-    return {"words to use": len(use), "words to know": len(use | glossed), "signs to write": len(write),
-            "signs to read": len(write | set(HAN.findall("".join(use | glossed))))}
+    return use, use | glossed, write, write | set(HAN.findall("".join(use | glossed)))
+
+
+def counts(books, before=()):
+    """How many words and signs the books bring. What a book before them already has does not count again. The words to know are a rough count."""
+    new = (now - old for now, old in zip(found_in(books), found_in(before)))
+    return dict(zip(("words to use", "words to know", "signs to write", "signs to read"), map(len, new)))
 
 
 def compare(books, levels=None):
@@ -90,7 +103,7 @@ def compare(books, levels=None):
     missing = [k for k in want if k not in found]
     if len(units) >= full:
         faults += [f"{books[0].folder}: no unit covers {k}: {want[k]}" for k in missing]
-    have = counts(books)
+    have = counts(books, [b for b in map(Book, earlier(books[0].folder)) if level_of(b) != name])
     lines = [f"{' and '.join(str(b.folder) for b in books)}: level {name}, {len(units)} of {full} units, {len(want) - len(missing)} of {len(want)} points, "
              + ", ".join(f"{have[k]} of {n} {k}" for k, n in size(levels, name).items())]
     more = [("covered", [f"{k} ({', '.join(map(str, found[k]))})" for k in want if k in found]), ("missing", missing),

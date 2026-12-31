@@ -92,9 +92,10 @@ def unit(n, **change):
 
 
 class Method(unittest.TestCase):
-    def book(self, *units, target="vi", learner="en"):
-        folder = pathlib.Path(self.enterContext(tempfile.TemporaryDirectory()))
-        (folder / "book.yaml").write_text(yaml.safe_dump({"name": "x", "target": target, "learner": learner, "title": "T", "subtitle": "S", "own_name": "V", "level": "A1", "people": {"an": {"name": "An", "voice": "f1"}}}))
+    def book(self, *units, target="vi", learner="en", level="A1", folder=None):
+        folder = folder or pathlib.Path(self.enterContext(tempfile.TemporaryDirectory()))
+        folder.mkdir(exist_ok=True)
+        (folder / "book.yaml").write_text(yaml.safe_dump({"name": "x", "target": target, "learner": learner, "title": "T", "subtitle": "S", "own_name": "V", "level": level, "people": {"an": {"name": "An", "voice": "f1"}}}))
         for n, text in enumerate(units, 1):
             (folder / f"{n:02}.md").write_text(text, encoding="utf-8")
         return Book(folder)
@@ -108,8 +109,21 @@ class Method(unittest.TestCase):
         self.assertEqual([x.partition("look: ")[2][:19] for x in look], ["not again in unit 2"])
         self.assertNotIn("trà", look[0])      # the recall of unit 2 uses it
 
+    def test_the_second_book_knows_the_words_of_the_first(self):
+        root = pathlib.Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.book(unit(1), folder=root / "a1")
+        again = unit(2).replace("unit: 2", "unit: 1").replace(RECALL, "first\nWho stands there?\n:::").replace("::: words Drinks\n", f"::: words Drinks\n{WORDS[1][0]} | thing | *Em muốn {WORDS[1][0]}.*\n")
+        look = method.report(self.book(again, folder=root / "a2"))[1]
+        self.has(look, f"{WORDS[1][0]} is not new; the book before has it")
+        self.assertEqual(sum("is not new" in x for x in look), 1)
+
     def test_the_start(self):
         self.has(method.report(self.book(unit(1, start=RECALL)))[0], "opens with first")
+        both = "first\nWho stands there?\n:::\n\n::: " + RECALL
+        self.has(method.report(self.book(unit(1, start=both)))[0], "only from level A2")
+        faults = method.report(self.book(unit(1, start=both), level="A2"))[0]
+        self.assertNotIn("recall", str(faults))
+        self.assertNotIn("opens with", str(faults))
         long = RECALL.replace("Ask again.", "You stand at the stall in the rain and you want to ask one more time.")
         faults = method.report(self.book(unit(1), unit(2, start=long.replace("Ask for tea. | *Em muốn sữa.*\n", ""))))[0]
         self.has(faults, "four lines")
@@ -127,6 +141,19 @@ class Method(unittest.TestCase):
         faults = method.report(self.book(unit(1, words=many)))[0]
         self.has(faults, "8 new words; a unit")
         self.has(faults, "8 words in one group")
+
+    def test_a_higher_level_has_more_words(self):
+        fifteen = "\n".join(f"w{i} | thing | *Em muốn w{i}.*" for i in range(15))
+        book = self.book(unit(1, words=fifteen))
+        self.has(method.report(book)[0], "15 new words; a unit has 10 to 14")
+        book.level = "A2"
+        self.assertFalse([x for x in method.report(book)[0] if "a unit has" in x])
+
+    def test_level_b1_has_up_to_18_words(self):
+        for number, fits in ((18, True), (19, False)):
+            book = self.book(unit(1, words="\n".join(f"w{i} | thing | *Em muốn w{i}.*" for i in range(number))))
+            book.level = "B1"
+            self.assertEqual(not [x for x in method.report(book)[0] if "a unit has" in x], fits)
 
     def test_words_that_do_not_come_again(self):
         faults, look = method.report(self.book(unit(1, story="Minh có trà.", items="1. Ask.\n= 1. *Em muốn sữa.*").replace(" | *Em muốn ghế.*", "")))
@@ -159,9 +186,26 @@ class Method(unittest.TestCase):
         self.has(look, "speaks of a picture")
 
     def test_the_word_is_found_with_another_end(self):
-        for word, target, text in (("caseus", "la", "Da mihi caseum."), ("līber, lībera", "la", "Hilara lībera est."), ("a / an", "en", "It is an egg."), ("飲む", "ja", "お茶を飲みます。"), ("和", "zh", "茶和水")):
+        for word, target, text in (("caseus", "la", "Da mihi caseum."), ("līber, lībera", "la", "Hilara lībera est."), ("a / an", "en", "It is an egg."), ("nuevo", "es", "Soy nueva."), ("novo", "pt", "Ela é nova."), ("o pão", "pt", "Eu quero pão."), ("a rede", "pt", "Estou na rede."), ("vert", "fr", "La porte est verte."), ("l'eau", "fr", "Un verre d'eau, s'il vous plaît."), ("nuovo", "it", "Sono nuova."), ("come ti chiami?", "it", "Ciao! Come ti chiami?"), ("¿cómo te llamas?", "es", "¿Cómo te llamas?"), ("飲む", "ja", "お茶を飲みます。"), ("和", "zh", "茶和水"), ("학생", "ko", "저는 학생이에요."),
+                                   ("लड़का", "hi", "दो लड़के हैं।"), ("लड़की", "hi", "तीन लड़कियाँ"), ("अच्छा", "hi", "अच्छी चाय"), ("किताब", "hi", "मेरी किताबें"), ("पढ़ना", "hi", "मैं पढ़ता हूँ।"), ("पढ़ना", "hi", "वह पढ़ेगी"), ("करना", "hi", "क्या किया?"),
+                                   ("जाना", "hi", "वह गई।"), ("काम करना", "hi", "मैं काम करूँगा"), ("होना", "hi", "वे हैं"), ("तुम", "hi", "तुम!"), ("ចង់\u200bបាន", "km", "ខ្ញុំ\u200bចង់បាន\u200bតែ។"), ("ផ្ទះបាយ", "km", "នៅ\u200bផ្ទះ\u200bបាយ"), ("ធំ", "km", "ធំៗ")):
             self.assertTrue(method.finder(word, target).search(text), word)
         self.assertFalse(method.finder("an", "vi").search("Anh ăn bánh."))
+        self.assertFalse(method.finder("이", "ko").search("아이"))
+        for word, target, text in (("काला", "hi", "यह काल है"), ("है", "hi", "हैरान"), ("कल", "hi", "कला"), ("क्या", "hi", "क्यों"), ("जाना", "hi", "वह जानता है"), ("ក", "km", "កា"), ("បាន", "km", "ចង់បាន")):
+            self.assertFalse(method.finder(word, target).search(text), word)
+        self.assertTrue(method.finder("-은, -는", "ko").search("이름은 마이예요."))
+        self.assertFalse(method.finder("-은, -는", "ko").search("은행이에요."))
+
+    def test_a_noun_is_found_with_another_article(self):
+        for word, target, text in (("el limón", "es", "Quiero un limón."), ("el limón", "es", "Aquí está mi limón."), ("el niño, la niña", "es", "Es una niña."), ("un momento", "es", "¿Tiene el momento?"), ("le livre", "fr", "C'est un livre."), ("une amie", "fr", "Voilà l'amie de Vy."), ("du pain", "fr", "Où est le pain ?"), ("the apple", "en", "I have an apple."), ("il libro", "it", "Ho un libro."), ("lo studente", "it", "Sono uno studente."), ("l'amico", "it", "È un amico."), ("l’amica", "it", "Dove sono le amiche?"), ("un'amica", "it", "Ecco l'amica di Wen."), ("la domo", "eo", "Mi havas domon.")):
+            self.assertTrue(method.finder(word, target).search(text), word)
+        self.assertFalse(method.finder("el limón", "es").search("Quiero el pan."))
+        self.assertFalse(method.finder("el, la", "es").search("un limón"))
+        self.assertFalse(method.finder("l'amico", "it").search("Ecco l'acqua."))
+        self.assertFalse(method.finder("il libro", "it").search("Ecco il cappello."))
+        self.assertFalse(method.finder("le café", "fr").search("Le thé, s'il vous plaît."))
+        self.assertFalse(method.finder("a / an", "en").search("the apple"))
 
     def test_the_command(self):
         out = io.StringIO()

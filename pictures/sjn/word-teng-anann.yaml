@@ -1,0 +1,23 @@
+id: sjn/word-teng-anann
+file: word-teng-anann.svg
+title: 'Tengwar: anann'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 127
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word anann in tengwar.'
+  vi: 'Từ anann viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 anann。
+people: 'no'
+language: sjn
+role: icon
+sha256: 290a3c2fcf2917bbdf6057e473ad8ee6f3108ed8edbc6ae84cbcca9608574849
+retrieved: '2026-12-31'

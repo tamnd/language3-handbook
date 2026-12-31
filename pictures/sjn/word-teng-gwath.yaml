@@ -1,0 +1,23 @@
+id: sjn/word-teng-gwath
+file: word-teng-gwath.svg
+title: 'Tengwar: gwath'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 308
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word gwath in tengwar.'
+  vi: 'Từ gwath viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 gwath。
+people: 'no'
+language: sjn
+role: icon
+sha256: e88207265f0fba41f2eb175f425f7a3874ad88c5efe5c6c91a71b1d7b6739602
+retrieved: '2026-12-31'

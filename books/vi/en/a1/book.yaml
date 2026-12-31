@@ -12,3 +12,16 @@ people:
   anna: {name: Anna, age: 29, voice: f1, about: "She came from England three months ago and works in English. Now she wants to talk with her street. When she does not understand, she says yes."}
   lan: {name: Lan, age: 16, voice: f2, about: "She is the daughter of Minh. She helps at the cart after school, corrects everybody and sees everything."}
   tu: {name: Cô Tư, age: 55, voice: f3, about: "She sells bread from a stand opposite the cart. She asks everything, and she tells everything."}
+  hoa: {name: Hoa, age: 35, voice: f3, about: "She is the landlady of Anna. She is always in a hurry, and she wants her coffee now."}
+  bich: {name: Bích, voice: f2}
+  ut: {name: Cô Út, voice: f3}
+  sau: {name: Chú Sáu, voice: m2}
+  xe: {name: Tài xế, voice: m2}
+  bay: {name: Chú Bảy, voice: m1}
+  nam: {name: Nam, age: 24, voice: m2}
+  mai: {name: Chị Mai, voice: f2}
+  duoc: {name: Chị bán thuốc, voice: f2}
+  khach: {name: Du khách, voice: m1}
+  hanh: {name: Chị Hạnh, age: 38, voice: f1}
+  leo: {name: Leo, age: 6, voice: f2}
+  ben: {name: Ben, voice: m1}

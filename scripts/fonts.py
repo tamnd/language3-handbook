@@ -16,6 +16,12 @@ SOURCES = {
     "SourceSans3-Italic.ttf": (GOOGLE + "sourcesans3/SourceSans3-Italic%5Bwght%5D.ttf", "39e3ab05ccd7cb94907c31005bb5bec1d5432f0b096a2b782976e217a540eb6c"),
     "Baloo2.ttf": (GOOGLE + "baloo2/Baloo2%5Bwght%5D.ttf", "d47a6852548059b1db49a1319d06d499d546c3fa2237cf9eee9c43c8abb025c2"),
     "PlaypenSans.ttf": (GOOGLE + "playpensans/PlaypenSans%5Bwght%5D.ttf", "e083f9da8be210e08ea982ab510894641aab37590e70620d6db73f8de881ec4a"),
+    "NotoSansKR.ttf": (GOOGLE + "notosanskr/NotoSansKR%5Bwght%5D.ttf", "194018e6b2b293a7964f037b25c0249ce1418bc9ab3c971060a03aa57861e252"),
+    "PoorStory-Regular.ttf": (GOOGLE + "poorstory/PoorStory-Regular.ttf", "831ab87f7b5463f9cd83ac249bf386816f3a478f1d226427c88cac907adb7ee2"),
+    "NotoSansDevanagari.ttf": (GOOGLE + "notosansdevanagari/NotoSansDevanagari%5Bwdth,wght%5D.ttf", "14ec4af41f27482216d1c2229f417ff9b1425e1babb014e57d1d40d03229853e"),
+    "PlaypenSansDeva.ttf": (GOOGLE + "playpensansdeva/PlaypenSansDeva%5Bwght%5D.ttf", "741156a0ea70b12b150625cd715c34f0a921db5f7dd2bceb37043e59764ae3ea"),
+    "NotoSansKhmer.ttf": (GOOGLE + "notosanskhmer/NotoSansKhmer%5Bwdth,wght%5D.ttf", "f37a8431a0c5d5ed2f81a767417546aca576a81fb7eff9c924d46aecf828f2ca"),
+    "Fasthand-Regular.ttf": (GOOGLE + "fasthand/Fasthand-Regular.ttf", "f4a151d4d01ab2daf53e67904efd2b943c17ac7b7351de4e6ee7bda7697b0a13"),
     "KleeOne-Regular.ttf": (GOOGLE + "kleeone/KleeOne-Regular.ttf", "bf4063f030cc2ae6adf0a11424a1888e5c0eb4438f1f6d02f52294af868e9b3a"),
     "KleeOne-SemiBold.ttf": (GOOGLE + "kleeone/KleeOne-SemiBold.ttf", "b031ec426c23ca1143ef1f7d58bee7a79efe119ed654152f121c922202b303fd"),
     "LongCang-Regular.ttf": (GOOGLE + "longcang/LongCang-Regular.ttf", "e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc"),
@@ -27,6 +33,10 @@ STYLES = (
     ("Source Sans 3", "SourceSans3", ((400, "Regular"), (500, "Medium"), (600, "SemiBold"), (700, "Bold"), (400, "Italic"), (700, "Bold Italic"))),
     ("Baloo 2", "Baloo2", ((800, "ExtraBold"),)),
     ("Playpen Sans", "PlaypenSans", ((400, "Regular"), (500, "Medium"), (700, "Bold"))),
+    ("Noto Sans KR", "NotoSansKR", ((400, "Regular"), (700, "Bold"), (800, "ExtraBold"))),
+    ("Noto Sans Devanagari", "NotoSansDevanagari", ((400, "Regular"), (700, "Bold"))),
+    ("Playpen Sans Deva", "PlaypenSansDeva", ((400, "Regular"), (500, "Medium"), (700, "Bold"))),
+    ("Noto Sans Khmer", "NotoSansKhmer", ((400, "Regular"), (700, "Bold"), (800, "ExtraBold"))),
 )
 AXES = ("STAT", "fvar", "avar")
 
@@ -44,11 +54,12 @@ def fetch(name, folder):
     return path
 
 
-def fixed(source, out, family, style, weight, italic=False, **axes):
+def fixed(source, out, family, style, weight, italic=False):
     """One fixed style of a variable font, with its own family name, because Typst does not read the axes."""
     from fontTools.ttLib import TTFont
     from fontTools.varLib import instancer
-    font = instancer.instantiateVariableFont(TTFont(source, recalcTimestamp=False), {"wght": weight, **axes})
+    font = TTFont(source, recalcTimestamp=False)
+    font = instancer.instantiateVariableFont(font, {"wght": weight} | {a.axisTag: 100 for a in font["fvar"].axes if a.axisTag == "wdth"})      # 100 is the normal width
     names = font["name"]
     for r in list(names.names):
         if r.nameID in (1, 2, 3, 4, 6, 16, 17, 21, 22, 25):
@@ -75,7 +86,7 @@ def main(folder):
     with concurrent.futures.ThreadPoolExecutor() as pool:
         paths = dict(zip(SOURCES, pool.map(fetch, SOURCES, [source] * len(SOURCES))))
     for name, path in paths.items():
-        if name.startswith(("KleeOne", "LXGW", "LongCang", "ZenKurenaido")):
+        if name.startswith(("KleeOne", "LXGW", "PoorStory", "Fasthand", "LongCang", "ZenKurenaido")):
             (folder / name).write_bytes(path.read_bytes())
     with concurrent.futures.ProcessPoolExecutor(3) as pool:
         jobs = []

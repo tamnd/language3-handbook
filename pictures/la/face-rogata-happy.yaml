@@ -1,0 +1,32 @@
+id: la/face-rogata-happy
+file: face-rogata-happy.svg
+title: 'Notionists: Rogata'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Rogata: a woman of about 50 with large black curls and a cloak over one shoulder. The face is happy.'
+  vi: 'Hình vẽ nét Rogata: người phụ nữ khoảng 50 tuổi, tóc đen xoăn to, khoác áo choàng qua một vai. Vẻ mặt vui.'
+  zh: Rogata（线条画）：五十岁左右的女人，黑色大卷发，一边肩上披着披风。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '20'
+  body: tunic-mantle
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: ee27167f70886322dd195c5122019226a1ceb41c29b502a7b2b5a15434e6dddf
+retrieved: '2026-12-31'

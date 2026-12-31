@@ -1,0 +1,33 @@
+id: es/face-beto-happy
+file: face-beto-happy.svg
+title: 'Notionists: Beto'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Beto: a man of about 41 with a paper hat, a black beard and an apron. The face is happy.'
+  vi: 'Hình vẽ nét Beto: người đàn ông khoảng 41 tuổi, đội mũ giấy, râu đen, đeo tạp dề. Vẻ mặt vui.'
+  zh: Beto（线条画）：四十一岁左右的男人，戴纸帽，留黑胡子，围着围裙。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '14'
+  body: '11'
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '02'
+sha256: 440192fda022f9a37b5a6ffe62ce42ac2ece691151b8a158cf3d0f4f4cd204db
+retrieved: '2026-12-31'

@@ -1,0 +1,22 @@
+name: eo-from-zh-a2
+target: eo
+learner: zh
+level: A2
+own_name: Esperanto
+title: 写给中文读者的世界语书
+subtitle: 第二张车票
+state: draft
+cover: cover
+people:
+  kate: {name: 凯特, age: 29, voice: f1, about: "*Kate*。英国利兹的牙医。为了看懂五张旧卡片，她学了世界语。现在客人可以住她家，她答应得还是太快。"}
+  helen: {name: 海伦, age: 57, voice: f2, about: "*Helen*。凯特的妈妈，卖鞋的。一听世界语她就笑。不想谈的事，她就说不记得了。"}
+  petro: {name: 彼得罗, age: 66, voice: m1, about: "*Petro*。比亚韦斯托克的退休邮递员。去波茨坦看姐姐，说好住一个星期，到现在还没走。谁说错了他都要改。"}
+  rozo: {name: 罗佐, age: 72, voice: f4, about: "*Rozo*。住在波茨坦，写信跟人下棋。她说笑就笑，就是不爱等。"}
+  kofi: {name: 科菲, age: 34, voice: m1, about: "*Kofi*。多哥人，在一家小小的网络电台工作。最好的问题，他总在最糟的时候问。"}
+  mei: {name: 小梅, age: 26, voice: f3, about: "*Mei*。中国人，现在在克拉科夫工作。以前她总是迟到，现在总是到得太早。"}
+  marek: {name: 马雷克, age: 45, voice: m2, about: "*Marek*。在比亚韦斯托克开一家小旅馆，只有一间浴室。他想站上真正的舞台唱歌。"}
+  ana: {name: 安娜, age: 31, voice: f2, about: "*Ana*。巴西人，在比亚韦斯托克开咖啡馆。她爱替别人拿主意，多半拿得不错。"}
+  dev: {name: 德夫, voice: m3}
+  paciento: {name: 病人, voice: m2}
+  zofia: {name: 佐菲娅, voice: f4}
+  lena: {name: 莱娜, voice: f3}

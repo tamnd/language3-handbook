@@ -1,0 +1,27 @@
+name: en-from-vi-b1-1
+target: en
+learner: vi
+level: B1
+own_name: English
+title: Tiếng Anh cho người Việt
+subtitle: "Mẹ tôi vừa nói gì?"
+state: draft
+cover: cover
+# The voices speak American English (General American), also for Linh and Wei. The spelling is American too.
+english: en-US
+narrator: ruth
+about: "Sách này dạy tiếng Anh Mỹ: chính tả Mỹ, phiên âm Mỹ và giọng đọc Mỹ cho mọi nhân vật. Thị trấn Cedar Bend và các nhân vật là do chúng tôi nghĩ ra. Đây là cuốn thứ ba. Từ cuốn này, lời hướng dẫn viết bằng tiếng Anh dễ, chỉ chỗ nào cần mới có tiếng Việt."
+people:
+  linh: {name: Linh, age: 33, voice: f2, about: "Chị là kế toán, chủ quán, và từ hôm qua là người phiên dịch cho mẹ. Chị muốn mọi người quý nhau, nên câu nào khó nghe thì chị dịch cho ngọt."}
+  sam: {name: Sam, age: 25, voice: m1, about: "Cậu nấu ăn và là chủ quán cùng với Linh. Trong bếp giờ có ba người nấu, và cậu muốn món súp của mình là ngon nhất."}
+  wei: {name: Wei, age: 38, voice: m2, about: "Anh lái xe buýt số 9 và hát trên xe. Anh có một hộp sơn, và một ý mà chưa ai biết."}
+  ruth: {name: Ruth, age: 60, voice: f1, about: "Bà bỏ biển về lại căn phòng cũ trên lầu quán. Bà không già. Ai nói khác thì bà rót cà phê cho người đó."}
+  karen: {name: Karen, age: 46, voice: f3, about: "Chị là sếp của Linh, đến từ New York. Chị thuộc mọi điều luật, và giấu một chuyện về chính mình."}
+  kofi: {name: Kofi, age: 35, voice: m3, about: "Anh là y tá, quê ở Ghana. Tháng Tám anh có một kỳ thi, nên anh ôn bài ngay ở quầy, giữa hai ly cà phê."}
+  frank: {name: Frank, voice: m3}
+  nora: {name: Nora, voice: f1}
+  doctor: {name: The doctor, voice: m3}
+  theo: {name: Theo, voice: m3}
+  bell: {name: Mrs. Bell, voice: f1}
+  hart: {name: Mr. Hart, voice: m2}
+  app: {name: The app, voice: m3}

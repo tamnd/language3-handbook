@@ -1,0 +1,32 @@
+id: zh/face-susan-surprised
+file: face-susan-surprised.svg
+title: 'Notionists: Susan'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Susan: a woman of about 58 with light hair to the shoulders and a scarf. The face is surprised.'
+  vi: 'Hình vẽ nét Susan: người phụ nữ khoảng 58 tuổi, tóc sáng màu dài đến vai, quàng khăn. Vẻ mặt ngạc nhiên.'
+  zh: 苏珊（线条画）：五十八岁左右的女人，浅色头发到肩膀，围着围巾。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '58'
+  body: '12'
+  nose: '01'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 98d5240daf18350477d2d97391cb17d7a9855e487f696448636493d7acf080ca
+retrieved: '2026-12-31'

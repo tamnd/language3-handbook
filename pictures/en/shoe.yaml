@@ -1,0 +1,23 @@
+id: en/shoe
+file: shoe.svg
+title: 'Phosphor: sneaker'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a sports shoe.'
+  vi: 'Biểu tượng: một chiếc giày thể thao.'
+  zh: 图标：一只运动鞋。
+people: 'no'
+language: en
+role: icon
+sha256: 520a770bf75acd253aec291732917bf1957e0c1482556ff7c589bcb7572625ce
+retrieved: '2026-12-30'

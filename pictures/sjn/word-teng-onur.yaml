@@ -1,0 +1,23 @@
+id: sjn/word-teng-onur
+file: word-teng-onur.svg
+title: 'Tengwar: onur'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 115
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word onur in tengwar.'
+  vi: 'Từ onur viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 onur。
+people: 'no'
+language: sjn
+role: icon
+sha256: bf06e8d0c30fdfd3fa7c7a9d86e839f4418a44ec031b1f90a366e596ca8ac2e9
+retrieved: '2026-12-31'

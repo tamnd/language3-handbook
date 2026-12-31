@@ -1,0 +1,33 @@
+id: zh/body-susan
+file: body-susan.svg
+title: 'Notionists: Susan'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 1584
+height: 1445
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Susan: a woman of about 58 with light hair to the shoulders and a scarf.'
+  vi: 'Hình vẽ nét Susan: người phụ nữ khoảng 58 tuổi, tóc sáng màu dài đến vai, quàng khăn.'
+  zh: 苏珊（线条画）：五十八岁左右的女人，浅色头发到肩膀，围着围巾。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '58'
+  body: '12'
+  nose: '01'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  gesture: waveLongArm
+sha256: 731032593033db898cd5bc459cae8253102c7512c3a13613fe23b70ebcbcc815
+retrieved: '2026-12-31'
