@@ -1,0 +1,23 @@
+id: sjn/word-teng-ista
+file: word-teng-ista.svg
+title: 'Tengwar: ista'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 162
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word ista in tengwar.'
+  vi: 'Từ ista viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 ista。'
+people: 'no'
+language: sjn
+role: icon
+sha256: 3e5206cc3916a9d0ff2b4dad90b051a9ccf15f4461daab9d0e24bd3cc59b6094
+retrieved: '2026-12-31'

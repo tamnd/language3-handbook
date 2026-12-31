@@ -2,17 +2,20 @@
 
 import json
 import pathlib
+import re
 import shutil
 import tempfile
+import unicodedata
 import unittest
+import zipfile
 
 import typst
 import yaml
 
-from press import check, lesson, order, puzzle, tracks
+from press import check, lesson, order, puzzle, script, tracks
 from press.__main__ import cause_first
 from press.book import Book
-from press.epub import Epub
+from press.epub import OWN, Epub
 from press.typ import Writer
 
 ROOT = pathlib.Path(__file__).parent.parent
@@ -48,6 +51,24 @@ class Lesson(unittest.TestCase):
         book = Book(ROOT / "books/vi/en/a1")
         table = lesson.blocks(["| a | b |", "| --- | --- |", "| c | d |"])[0]
         self.assertEqual((table.kind, tracks.lines_of(table, book)), ("table", []))
+
+    def test_a_table_can_have_empty_cells(self):
+        """An empty cell in the corner keeps its column, and a head with only empty cells is no head."""
+        rows = lambda *lines: lesson.blocks([lines[0], "| --- | --- | --- |", *lines[1:]])[0].lines
+        self.assertEqual(rows("| | he | she |", "| near | hic | haec |"), [["", "he", "she"], ["near", "hic", "haec"]])
+        self.assertEqual(rows("|| he | she |", "| near | hic ||", "| far |"), [["", "he", "she"], ["near", "hic", ""], ["far", "", ""]])
+        self.assertEqual(rows("| | | |", "| 1 | 2 | 3 |"), [["", "", ""], ["1", "2", "3"]])
+        book = Book(ROOT / "books/vi/en/a1")
+        plain, headed = (lesson.blocks([x, "| --- | --- |", "| 1 | 2 |"])[0] for x in ("| | |", "| | b |"))
+        self.assertEqual([Writer(book).b_table(x, 1).startswith("#plaintable(head: true") for x in (plain, headed)], [False, True])
+        self.assertEqual(["<thead>" in Epub(book).b_table(x, 1) for x in (plain, headed)], [False, True])
+
+    def test_a_line_after_the_sounds_stays_with_them(self):
+        """In Korean unit 6, the line about two sounds stood alone at the left, over the cards to play."""
+        book = Book(ROOT / "books/vi/en/a1")
+        parts = lambda *lines: [x.endswith("glue: true)") for x in re.split(r" \+ (?=[nwa]\()", Writer(book).items(lesson.blocks(lines), 1))]
+        self.assertEqual(parts("::: say", "a | b", ":::", "About a.", "::: role", "You", "- Ask.", ":::"), [True, False, False])
+        self.assertEqual(parts("Now play it.", "::: role", "You", "- Ask.", ":::"), [True, False])
 
 
 class Song(unittest.TestCase):
@@ -136,10 +157,14 @@ class Order(unittest.TestCase):
             "la": "amīcus an ānulus aqua fīcus fūr salvē salvēte",
             "sjn": "adan ionn sardh sell sûl û ú-chenion",
             "es": "año árbol nada niño noche ñu ojo",
+            "fr": "un_ami la_baguette ça le_café c'est_ça la_clé l'eau l'école une_lettre le_livre un_nœud non l'œuf l'ordre où une_page du_pain",
             "pt": "a_água amigo a_avó o_avô cá o_café a_irmã_mais_velha o_irmão a_mãe não o_nariz o_pão o_pau a_rede tu",
             "it": "l'acqua un'amica l'amico il_biglietto il_caffè c'è chi la_città gli_gnocchi i_guanti il_libro lo_zio",
+            "de": "der_Apfel arbeiten backen die_Bäckerei das_Brot die_Straße der_Teig die_Tür eine_Zeitung zu",
             "ko": "가 가나 각 까 나 물 사과 우유",
             "en": "bus_driver bye my Sunday to_go",
+            "hi": "अंक अच्छा आप एक कंबल कमल कल काम किताब की क्या क्षमा खाना ज़रा जल जाना हंस हँस",
+            "km": "កង កា កាហ្វេ កុំ កំពង់ កាំ កោះ ក្បាល ខ្ញុំ គាត់ ឆ្នាំ តែ ទឹក ភ្នំ រឿង ឫស លក់ សៀវភៅ ឡាន អរគុណ អាយុ ឥឡូវ ឯណា អ្នក",
             "ja": "ありがとう いいえ {絵|え} {鍵|かぎ} かさ {学校|がっこう} コーヒー この タオル {誰|だれ} {日本|にほん} はい",
         }.items():
             words = [x.replace("_", " ") for x in words.split()]
@@ -151,6 +176,61 @@ class Order(unittest.TestCase):
 
     def test_the_sound_does_not_change_the_order(self):
         self.assertLess(order.key("ionn", "yon", "sjn"), order.key("sardh", "*th* of this", "sjn"))
+
+
+class Script(unittest.TestCase):
+    """Hindi and Khmer. One written sign is often two to five signs in the file."""
+
+    def test_whole_signs(self):
+        for text, signs in {"हिन्दी": "हि न्दी", "विद्यार्थी": "वि द्या र्थी", "हूँ": "हूँ", "ज़रूर": "ज़ रू र", "क्षत्रिय": "क्ष त्रि य", "ऑफ़िस": "ऑ फ़ि स", "ខ្ញុំ": "ខ្ញុំ", "ស្ត្រី": "ស្ត្រី", "ដារ៉ា": "ដា រ៉ា",
+                            "សៀវភៅ": "សៀ វ ភៅ", "ប៉ុន្តែ": "ប៉ុ ន្តែ", "ភាសា\u200bខ្មែរ": "ភា សា ខ្មែ រ", "bạn": "b ạ n"}.items():
+            self.assertEqual(script.clusters(text), unicodedata.normalize("NFC", signs).split(), text)
+
+    def test_puzzle(self):
+        self.assertEqual(puzzle.letters("नमस्ते!"), ["न", "म", "स्ते"])
+        self.assertEqual(puzzle.letters("តែ\u200bមួយ"), ["តែ", "មួ", "យ"])
+        self.assertIn("ស្ត្រី", [c for r in puzzle.square(["ស្ត្រី\u200bម្នាក់", "ភាសា"])[0] for c in r])
+        with self.assertRaisesRegex(ValueError, "have one: ស្ត្រី$"):
+            puzzle.square(["ស្ត្រី", "ភាសា"])
+
+    def test_the_breaks_do_not_count(self):
+        self.assertEqual(lesson.plain("*ចង់\u200bបាន*"), "ចង់បាន")
+        self.assertEqual(lesson.plain("*ចង់\u200bបាន*", breaks=True), "ចង់\u200bបាន")
+        self.assertEqual(tracks.spoken("{ខ្ញុំ|khnhom}\u200b{ទៅ|tŏu}។", "km"), {"text": "ខ្ញុំទៅ។"})
+        self.assertEqual(tracks.spoken("{नमस्ते|namaste}!", "hi"), {"text": "नमस्ते!"})
+
+    def test_a_vowel_sign_is_a_change(self):
+        self.assertEqual(lesson.changes([["अच्छा", "है"], ["good", "is"], ["अच्छी", "है"]]), [True, False])
+
+    def test_typing(self):
+        for target, good in (("hi", "नमस्ते! {मैं|maiṁ} हूँ। | *-ा* अँग्रेज़ी, ऑफ़िस, रु॰"), ("km", "ខ្ញុំ\u200bទៅ\u200bផ្សារ។ {ទឹក|tœ̆k}\u200b{មួយ|muŏy} *-ា* ញ៉ាំ, ស្ត្រី, ធំៗ, ប៉ុន្តែ, ពណ៌")):
+            self.assertEqual(script.faults(good, target), [], target)
+        for target, text, part in (("hi", "न ा", "no consonant"), ("hi", "अाप", "one letter"), ("hi", "चाय है|", "ends with ।"), ("km", "ក ា", "no consonant"), ("km", "បេី", "one sign each"), ("km", "ខ្ញំុ", "after the vowel"),
+                                   ("km", "ក \u200bខ", "a break"), ("km", "ក\u200b\u200bខ", "a break"), ("km", "ទៅ\u200b។", "a break"), ("km", "ខ្ញុំចង់ទៅផ្សារជាមួយអ្នក", "without a break")):
+            self.assertTrue(any(part in x for x in script.faults(text, target)), (text, script.faults(text, target)))
+
+    def test_the_books(self):
+        """Each block of the two small books goes into the PDF and into the EPUB. The faults are only about the size of the unit."""
+        for target, font in (("hi", "NotoSansDevanagari-Regular.ttf"), ("km", "NotoSansKhmer-Regular.ttf")):
+            book = Book(ROOT / f"tests/books/{target}/en/a1")
+            self.assertEqual([x for _, x in check.faults(book, book.lessons[0]) if "exercises; a unit has" not in x], [])
+            with tempfile.TemporaryDirectory() as t:
+                root = pathlib.Path(t)
+                shutil.copytree(ROOT / "press/icons", root / "icons")
+                shutil.copy(ROOT / "press/book.typ", root)
+                (root / "main.typ").write_text(Writer(book).write(), encoding="utf-8")
+                self.assertGreater(len(typst.compile(root / "main.typ", ignore_system_fonts=True)), 10000)
+                Epub(book).write(root / "x.epub", b"", lambda text: {})
+                with zipfile.ZipFile(root / "x.epub") as z:
+                    self.assertIn("Own3", z.read("book/book.css").decode())
+                    self.assertIn('<ruby><span class="base">', z.read("book/unit-01.xhtml").decode())
+            self.assertIn(font, OWN[target].values())
+
+    def test_a_mark_stays_at_its_word_and_not_at_the_end_of_a_wide_reading(self):
+        parts = [("ruby", ("है", "hai")), ("text", "। "), ("ruby", ("ये", "ye")), ("text", " वह")]
+        self.assertEqual(lesson.closed(parts), [("ruby", ("है", "hai", "।")), ("text", " "), ("ruby", ("ये", "ye")), ("text", " वह")])
+        self.assertIn(', after: "', Writer(Book(ROOT / "tests/books/hi/en/a1")).write())
+        self.assertNotIn(', after: "', Writer(Book(ROOT / "books/ja/en/a1")).write())
 
 
 class Pages(unittest.TestCase):
@@ -223,6 +303,22 @@ class Pages(unittest.TestCase):
         chain = [f"part({a}) + part(60, chain: \"talk\") + part(60, chain: \"talk\") + part({b}, alone: true) + w(block(height: 40mm))" for a in range(20, 220, 60) for b in (60, 120)]
         self.assertLessEqual(max(self.pages(*chain)), 3)
 
+    def test_a_long_talk_goes_on_in_the_next_column_and_on_the_next_page(self):
+        """A talk of 16 to 34 lines is higher than one column, and it can start at each height of the page."""
+        text = "#let line(i) = (person: calc.rem(i, 2), target: [When I was twenty-four, I opened my own café. It was full every day.#context [#metadata((i, here().page(), here().position().x / 1mm, here().position().y / 1mm)) <x>]], notes: ())\n"
+        cases = [(before, n) for before in (0, 90, 170, 230) for n in (6, 16, 20, 34)]
+        talk = "talk(title: [The first café], people: ((n: 0, name: [Linh], face: none), (n: 1, name: [Sam], face: none)), lines: range({}).map(line), translation: [{}]).flatten()"
+        code = "".join(f"#flow(step(unit: {i}, n: 1, name: [Listen], title: [Rain]) + w(block(height: {before}mm, width: 100%)) + {talk.format(n, 'It was full every day. ' * 40)} + n(block(height: 30mm)))\n#pagebreak()\n" for i, (before, n) in enumerate(cases))
+        at = self.typst(text + code)
+        for before, n in cases:
+            lines, at = at[:n], at[n:]
+            self.assertEqual([x[0] for x in lines], list(range(n)))
+            place = [(page, x > 105, y) for _, page, x, y in lines]
+            self.assertEqual(place, sorted(place), (before, n))         # down the left column, down the right column, then the next page
+            self.assertLess(max(y for *_, y in lines), 280, (before, n))
+            self.assertLessEqual(lines[-1][1] - lines[0][1], 1 if n < 30 else 2, (before, n))
+        self.assertEqual(at, [])
+
     def test_the_last_step_leaves_the_second_column_empty(self):
         """The last units of a book end with a long check of oneself."""
         last = lambda *more: "part(60) + part(60) + step(unit: 0, n: 2, name: [Task], title: [Check]) + " + " + ".join(more)
@@ -247,6 +343,32 @@ class Puzzle(unittest.TestCase):
 
     def test_same_words_same_square(self):
         self.assertEqual(puzzle.square(["anh", "chị"]), puzzle.square(["anh", "chị"]))
+
+
+class Quotes(unittest.TestCase):
+    def test_a_word_that_starts_with_an_apostrophe(self):
+        """A cell of a pattern in the second English book is only 'm going to. It is not a quote, so the sign does not open."""
+        for text, good in (("'m going to", "’m going to"), ("*'ll*, *'s* and *'m*.", "’ll, ’s and ’m."), ("Tell 'em, 'cause it's late.", "Tell ’em, ’cause it’s late."), ("('Tis the '90s)", "(’Tis the ’90s)"),
+                           ("'Where's the bus?'", "‘Where’s the bus?’"), ("*'Some tea?'*", "‘Some tea?’"), ("The word 'cause' and the letter 's'.", "The word ‘cause’ and the letter ‘s’."), ("\"'Hola', he says.\"", "“‘Hola’, he says.”")):
+            self.assertEqual(lesson.plain(text), good)
+
+    def test_the_pdf_and_the_epub(self):
+        book = Book(ROOT / "books/en/vi/a2")
+        block = lesson.blocks(["::: pattern", "I | 'm going to | paint", "a | b | c", ":::"])[0]
+        for writer in (Writer(book), Epub(book)):
+            text = str(writer.b_pattern(block, 9))
+            self.assertIn("’m going to", text)
+            self.assertNotIn("‘", text)
+
+
+class Say(unittest.TestCase):
+    def test_a_line_without_a_pair(self):
+        """In Sindarin unit 17 a song stood in this block, and its lines became one paragraph."""
+        book = Book(ROOT / "books/vi/en/a1")
+        unit = book.lessons[0]
+        for lines, faults in ((["Say both.", "ba | bà"], 0), (["ba | bà"], 0), (["ba | bà", "Say both."], 1), (["Say both.", "ba|bà", "ma | mà"], 1), (["one, two", "three, four"], 1)):
+            blocks = lesson.blocks(["::: say", *lines, ":::"])
+            self.assertEqual(sum("a pair" in x for _, x in check.faults(book, lesson.Lesson(unit.path, unit.head, [*unit.blocks, *blocks]))), faults, lines)
 
 
 class Tracks(unittest.TestCase):

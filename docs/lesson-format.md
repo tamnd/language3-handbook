@@ -1,6 +1,6 @@
 # How to write a lesson
 
-A lesson is one Markdown file. The program in `press/` makes the PDF, the EPUB and the list of the sound tracks from it. The model for all lessons is [books/vi/en/a1/01.md](../books/vi/en/a1/01.md). Read it before you write.
+A lesson is one Markdown file. The program in `press/` makes the PDF, the EPUB and the list of the sound tracks from it. The model for all lessons is [books/vi/en/a1/01.md](../books/vi/en/a1/01.md). Read it before you write. For Hindi and Khmer, read [hindi-and-khmer.md](hindi-and-khmer.md) too.
 
 ## The files
 
@@ -63,7 +63,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `tones` | `word \| meaning \| name \| heights` | tones. The heights are 1 to 5 in time, such as `3 1 4` |
 | `pitch` | `word \| meaning \| parts with spaces \| H and L` | the pitch of a Japanese word, such as `はし \| bridge \| は し が \| LHL` |
 | `signs Title` | `sign \| reading \| meaning \| help for the memory \| words with it` | Chinese characters and kanji |
-| `say` | `word \| word` | pairs to say. A line without ` \| ` is the instruction |
+| `say` | `word \| word` | pairs to say. Only the first line can have no ` \| `: it is the instruction |
 | `try` | an exercise | one to four questions at once after new things |
 | `exercise Title` | an exercise | the practice part |
 | `story Title \| meaning` | `sentence \| word = gloss; word = gloss` | the story of the unit |
@@ -72,7 +72,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `role` | the name of a card, then lines `- ` | two cards for two people who play the scene |
 | `real kind \| title` | `text \| second part` | a thing from life. The kind is `sign`, `menu`, `chat`, `ticket` or `note`. In a menu the second part is the price. In a chat a line with ` \| me` is from the reader. A sign is one panel: the title stands small above the lines, and it goes away if the first line says the same |
 | `write Title` | normal text, `start: ...`, `lines: 4`, `= an example` | a text to write by hand. The example goes into the key |
-| `puzzle Title` | `word \| meaning` | a square of letters with 5 to 8 hidden words. The program makes the square. For Chinese and Japanese the words have two or more signs, or use kana |
+| `puzzle Title` | `word \| meaning` | a square of letters with 5 to 8 hidden words. The program makes the square. For Chinese and Japanese the words have two or more signs, or use kana. In Hindi and Khmer a square has one whole written sign |
 | `smile Title` | normal text | one funny true thing. At most one in a unit |
 | `task Title` | normal text | a thing to do with real people |
 | `can` | `I can ... \| example` | the check at the end. The learner tries each line today, in 2 days and in 4 weeks. The examples go into the key |

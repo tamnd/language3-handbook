@@ -9,7 +9,7 @@ from . import lesson, order
 from .tracks import tracks
 
 HERE = pathlib.Path(__file__).parent
-COLOURS = {"vi": "#0A6C63", "en": "#1455C0", "es": "#8A6A00", "pt": "#8230A4", "it": "#4F6B00", "zh": "#C3272B", "ja": "#2F3E8F", "ko": "#9A4A1C", "eo": "#23802A", "la": "#7A2250", "sjn": "#4C6272"}
+COLOURS = {"vi": "#0A6C63", "en": "#1455C0", "es": "#8A6A00", "fr": "#0F5E8C", "pt": "#8230A4", "it": "#4F6B00", "zh": "#C3272B", "ja": "#2F3E8F", "ko": "#9A4A1C", "eo": "#23802A", "la": "#7A2250", "sjn": "#4C6272", "hi": "#B3400E", "km": "#A3195B", "de": "#5A4A42"}
 TAGS = {"zh": "zh", "sjn": "en"}
 
 
