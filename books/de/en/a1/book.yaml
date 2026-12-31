@@ -1,0 +1,21 @@
+name: de-from-en-a1
+target: de
+learner: en
+level: A1
+own_name: Deutsch
+title: German for English speakers
+subtitle: Who bakes the forty-first loaf?
+colour: "#5A4A42"
+state: draft
+cover: cover
+# The voices speak the standard German of Germany. Herr Kowalski has a little Polish in his r, Amara and Ionuț the sound of their first languages.
+narrator: jana
+about: "This book teaches the standard German of Germany, as people speak it at work and at the counter. Notes say what is different in other places, and in Austria and Switzerland. Lindenau, in the west of Leipzig, is real. The bakery, Mondgasse and all people are invented."
+people:
+  mai: {name: Mai, age: 24, voice: f1, about: "She comes from Hải Phòng in Vietnam and wants to be a baker. She never asks: she cuts long words in pieces and guesses. Today is her first day."}
+  kowalski: {name: Herr Kowalski, age: 64, voice: m1, about: "The master baker, from Poznań in Poland. He is formal with people and tender with dough. When he knows an answer and will not give it, he says: good question."}
+  jana: {name: Jana, age: 41, voice: f2, about: "The bakery is hers. What she does not dare to say to a person, she writes on a sign. She has many signs."}
+  amara: {name: Amara, age: 33, voice: f3, about: "A nurse from Enugu in Nigeria, always on nights. Your morning is her evening, and she can sleep on any chair."}
+  ionut: {name: Ionuț, age: 52, voice: m2, about: "A builder from Sibiu in Romania. He comes for twelve rolls and repairs what is loose, also when nobody has asked him."}
+  emil: {name: Emil, age: 8, voice: m3, about: "Jana's son. He corrects each wrong article, and he is right."}
+  schulz: {name: Frau Schulz, age: 79, voice: f4, about: "The neighbour. She says 'as always, please' and thinks that all people know what that is."}

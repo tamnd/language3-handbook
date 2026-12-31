@@ -75,7 +75,7 @@ Small parts. If one of them must speak in a `talk`, add the person to `book.yaml
 
 - **Hugo**, 18, the grandson of Josette, brings the orders by bicycle. He is always late, and each excuse is better than the last. He writes messages.
 - **Awa**, 34, from Dakar, brings the post. She knows every door of the quarter. *Cette porte n'existe pas*, she says, and she is nearly right.
-- Monsieur Claes from Brussels, a client who sells cheese at the market (unit 11), and the voice of the pharmacy (unit 17) have one page each.
+- Monsieur Claes from Brussels, a client who sells cheese at the market (unit 11), and Monsieur Haddad of the pharmacy (unit 17) have few lines. Monsieur Claes comes back in units 16 and 20.
 
 **Riri never lies.** All clues lie open. When somebody asks him, he answers with the truth, and nobody hears it. In unit 8 he says *Pas ce soir*, and Hélène answers: no coffee tonight, then. Nobody asks how he knows.
 
@@ -246,7 +246,7 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 
 - Goal: say what people do, and what we do together.
 - Happens: Monday 15 June. Vy sets Hélène's menu by hand. One R has no foot, *comme sur l'affiche du poisson*. *Le poisson a une affiche ?*, asks Hélène. Vy shows Hugo the letter, the poster and the R: the three are the same. They go through everybody. The cat has no hands, and Riri does not talk.
-- Pattern: *je cherche, tu cherches, il cherche, on cherche, ils cherchent*: one sound, five ways to write it. Second small thing: *on* for we.
+- Pattern: *je cherche, tu cherches, il cherche, on cherche, ils cherchent*: one sound, three ways to write it (*-e, -es, -ent*). Second small thing: *on* for we.
 - Words: *chercher, trouver, travailler, regarder, parler, on, cassé / cassée, finir, un mot, une machine, le même / la même, quelqu'un, ensemble*.
 - Sound: the end *-ent* is silent. Real: the first proof of the menu, with *poison* and *désert*. Culture: a type case, and why capitals stand above.
 - Riri: *Bonne lettre. Non.* He takes the R out of her hand and puts it back. Vy asks if he looks for an R on her page. *Non*, he says, and it is true: he looks for his own letter, and does not find it in *Josette, Ugo, Élène*.
@@ -260,7 +260,7 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 - Pattern: *Je peux, je dois, il faut* with a verb. Second small thing: whole pieces of the past, *j'ai dit oui, je n'ai pas compris*.
 - Words: *je peux, vous pouvez, je dois, il faut, jouer, la musique, l'accordéon, apprendre, j'ai dit, j'ai compris, la question, vrai / vraie, une chanson*.
 - Sound: *je joue, je cherche*. Real: a poster for a lesson. Culture: the accordion got its patent in Vienna.
-- Riri: *Donne.* He takes the accordion and looks at it for a long time. Elsewhere: *je ne sais pas* in Belgium.
+- Riri: *Donne.* It is his first *tu*, and Josette says so: it is for the accordion. He takes the accordion and looks at it for a long time. Elsewhere: *je ne sais pas* in Belgium.
 - Surprise: Josette laughs until she must sit. *Et moi, je ne sais pas parler lentement !* *On se dit tu ?*, she says, and Vy has understood the question. From here Vy and Josette say *tu*. Who plays on Sunday? Nobody asks Riri.
 - Covers: a1-can, a1-past-pieces, a1-tell-self.
 
@@ -278,57 +278,58 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 16. À gauche, à droite
 
 - Goal: ask for the way, follow it, tell others what to do.
-- Happens: Thursday 18 June. Vy brings forty menus to a restaurant. Awa explains the way in two steps, Hugo in eleven. Vy trusts what is written and pushes a door that says *TIREZ*.
-- Pattern: *Allez tout droit. Tournez à gauche.* Second small thing: *je vais au restaurant, à la poste, à l'école*.
-- Words: *aller, à gauche, à droite, tout droit, tourner, pousser, tirer, entrer, le restaurant, la place, le port, loin, près, une affiche*.
-- Sound: *droite, trois, moi*. Real: signs on doors. Culture: stairs in Le Panier in place of streets.
-- Riri: *Tout droit.* The door is opposite.
+- Happens: Thursday 18 June. Vy brings forty menus, a bag of ten kilos, to a restaurant at the port. Awa explains the way in two steps, Hugo in eleven, and one of them is a cat. Hugo has written his way down, so Vy takes it, and line eleven brings her back to the shop. At the restaurant she pushes a door that says *TIREZ*, because the bag is before her eyes. Monsieur Claes opens it. He goes to school, with twenty kilos of cheese.
+- Pattern: *Allez tout droit. Tournez à gauche.* Second small thing: *je vais au restaurant, à la poste, à l'école*. To a friend: *tourne, va, tire*.
+- Words: *je vais, à gauche, à droite, tout droit, tourner, pousser, tirer, entrer, le restaurant, la place, le port, loin, près, une affiche*.
+- Sound: *tout droit, à droite*: the *t* wakes up. Real: the door of the restaurant. Culture: the montée des Accoules, a street that is partly a stair.
+- Riri: *Tout droit.* He stands in the door of the shop when Vy comes back. It is one step in place of eleven.
 - Surprise: on the place hangs a poster: *Fête de la musique. Le 21 juin, à 21 h.* Vy reads it aloud two times and does not know why.
 - Covers: a1-way, a1-aller, a1-au-du, a1-imperative, a1-read-sign.
 
 ### 17. Tout va bien
 
 - Goal: say what hurts, ask for help, speak about the weather.
-- Happens: Friday. Thirty-six degrees. Josette holds her head and says *Tout va bien*. Vy, who believed all that is said, does not believe it any more.
+- Happens: Friday. Thirty-six degrees. Josette holds her head and says *Tout va bien*. Vy, who believed all that is said, does not believe it any more. She asks *C'est vrai ?*, as Josette asked her on Tuesday. Hugo has pain in three places and cannot work. At the pharmacy, number 8, Vy asks for help *pour une amie*, and Monsieur Haddad does not believe that there is a friend. How many coffees does she drink? *Quatre cent douze.*
 - Pattern: *J'ai mal à la tête.* Second small thing: *très, trop, beaucoup de*.
-- Words: *avoir mal, la tête, le dos, le ventre, malade, fatigué / fatiguée, la pharmacie, il fait chaud, il pleut, le soleil, très, trop, beaucoup, se reposer*.
-- Sound: *mal, malade* and *chaud, trop*. Real: a sign of the pharmacy. Culture: the green cross, and what a pharmacy does.
+- Words: *j'ai mal, la tête, le dos, le ventre, malade, fatigué / fatiguée, la pharmacie, il fait chaud, il pleut, le soleil, très, trop, beaucoup, se reposer*.
+- Sound: *chaud, dos, trop, beau*: one sound, four ways to write it. Real: a sign of the pharmacy. Culture: the green cross, which was once red.
 - Riri: *De l'eau.* He brings it before somebody asks.
-- Surprise: Josette asks for the pills in the drawer. The one drawer. In it lies the sign: FERMÉ, 30 JUIN.
+- Surprise: Josette asks for the pills in the drawer. The one drawer, and she forgets what lies under them: the sign FERMÉ, 30 JUIN. Vy finds the pills and says only *Je trouve*. She has pain, and not in her head.
 - Covers: a1-ill, a1-avoir-mal, a1-weather, a1-tres-beaucoup.
 
 ### 18. Le vingt et un
 
 - Goal: say the date and the months, make a plan, invite.
-- Happens: Saturday 20 June. Vy says nothing about the sign for one night. Then she makes a list of small words: *à* 21 heures, *le* 21 juin. LE 21. It is tomorrow, and there is not one door.
+- Happens: Saturday 20 June. Vy says nothing about the sign for one night. Then she writes two sentences: *Je viens à 21 heures. Je viens le 21 juin.* LE 21. It is tomorrow, and there is not one door. Josette says *C'est grave !* for the first time, and Hugo writes down the date. Vy wants to print all night and to invite the street. Awa asks whose birthday it is. *D'une porte !*
 - Pattern: *On va imprimer cent portes.* Second small thing: *le 21 juin, en juin*.
-- Words: *la date, le mois, janvier, juin, juillet, l'anniversaire, le week-end, demain, une fête, inviter, imprimer, d'accord, une idée, dimanche*.
-- Sound: *juin, juillet, huit*. Real: the invitation. Culture: the Fête de la musique. Elsewhere: *la fin de semaine*.
-- Riri: *Oui. Demain.* For the first time today somebody has asked him.
+- Words: *la date, le mois, janvier, juin, juillet, l'anniversaire, le week-end, une fête, inviter, imprimer, d'accord, une idée, avec plaisir, dimanche*.
+- Sound: the twelve months in one breath. Real: Hugo's invitation, for a friend or a cat. Culture: *Fête de la musique* sounds as *faites de la musique*. Elsewhere: *la fin de semaine*.
+- Riri: *Oui. Demain.* Vy asks him at last.
 - Surprise: all read the line again. LE 21. And then a space. And then H. "Riri", says Vy, "a space, is it a mistake?" He looks at her. *Jamais.*
 - Covers: a1-futur-proche, a1-invite, a1-write-message.
 
 ### 19. Avec un H
 
 - Goal: say why, and tell a short story in order.
-- Happens: the same night. The press runs. H is a person. Hélène? She has an H, one only does not hear it. No. Hugo? No. "Riri. C'est quoi, votre nom ?" *Henri. Avec un H.* And then he speaks for a whole page.
-- Pattern: *parce que, donc, alors, mais*. Second small thing: all verbs with *on*.
-- Words: *parce que, donc, alors, pourquoi, écrire, dire, fermer, la vie, seul / seule, une histoire, peur, ouvert / ouverte, rester*.
-- Sound: the *h* has no sound, but it is there. Real: Vy's list of names, with the letters that were missing. Culture: *portes ouvertes*, the day when a shop shows itself.
+- Happens: the same night. The press runs. H is a person. Hélène? She has an H, one only does not hear it. No: she talks too much. Hugo? He has two euros, and the letter had fifty. *Riri, c'est un petit nom. C'est quoi, votre nom ?* *Henri. Avec un H.* And then he speaks for a whole page. He says *tu* to Josette, after forty years, and Vy says *vous* to him to the end.
+- Pattern: *parce que, donc, alors, mais*. Second small thing: *parce qu'il*.
+- Words: *parce que, donc, alors, pourquoi, écrire, dire, fermer, la vie, seul / seule, une histoire, j'ai peur, ouvert / ouverte, rester*.
+- Sound: the *h* has no sound, but it is there. Real: Vy's list of names, with the letters that were missing. Culture: *portes ouvertes*, the day when a closed place lets everybody in.
 - Riri: all words that he has saved.
-- Surprise: "You could have asked me", he says. "I was there the whole time." Josette takes the sign FERMÉ out of the drawer and does not know where to put it.
+- Surprise: *Je réponds toujours. Il faut poser la question. Je suis là, sur ma chaise, tous les jours.* Josette takes the sign FERMÉ out of the drawer, looks for a place for it, and finds none. Vy counts door number one hundred.
 - Covers: a1-join, a1-hear-slow, a1-read-story.
 
 ### 20. C'est la vie (review)
 
 - Goal: tell who you are, who your friends are and what you like.
-- Happens: Sunday 21 June. A hundred people come through the door with a door in the hand, everybody one time. Riri plays, Vy sings one line, badly. Hélène reads her notebook aloud, Josette pays the first coffee of 412. A hundred people order cards, menus, posters.
+- Happens: Sunday 21 June. A hundred people come through the door with a door in the hand, everybody one time. Awa's door exists. Hugo is on time and wants to go home. Riri plays, Vy sings one line, badly. Hélène reads her notebook aloud, Josette asks why she has said nothing, and pays the first coffee of 412. Hugo writes ninety-nine orders.
 - Pattern: all units. The learner writes a page about himself or herself, and says it.
-- Words: *bienvenue, ouvrir, danser, chanter, le monde, une carte, content / contente, ensemble, toi, à bientôt, la fin, un verre, plus tard*.
-- Sound: the voice of a whole sentence. Real: the sign, with one new line. Culture: what people say at the end of a feast.
-- Riri: he plays. He has used all his words.
-- Surprise: Vy prints a second line under FERMÉ: *LE LUNDI*. « C'est la vie », says Josette. « Non », says Riri. « C'est Vy. »
-- Covers: a1-tell-self, a1-write-self, a1-tell-people, a1-read-story.
+- Words: *bienvenue, tout le monde, ouvrir, danser, chanter, une carte, un verre, content / contente, toi, plus tard, la fin, à bientôt*.
+- Sound: *un verre, vert* and *cent portes, sans porte*: only the eye knows. Real: the sign, with one new line. Culture: *c'est la vie* in English and in French. The test has three parts and fourteen questions, and three lists "I can" stand at the end.
+- Riri: he plays, and then *Non. C'est Vy.*
+- Surprise: Vy cuts the date off the sign and prints a second line under FERMÉ: *LE LUNDI*. Josette asks if she stays. *Oui*, and this time Vy has understood the question. « C'est la vie », says Josette. « Non », says Riri. « C'est Vy. »
+- Covers: a1-tell-self, a1-write-self, a1-tell-people, a1-read-story, a1-write-form.
+- After it: the second book starts on the first closed Monday, with a page of lead that nobody has printed (`story-a2.md`).
 
 ## Not checked
 
@@ -336,7 +337,6 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 - A person from Huế must check the name and the job of Vy, and a person from Dakar the lines of Awa. We say nothing about greetings in Senegal before that.
 - We did not check that no *rue de la Virgule* exists in Marseille.
 - A handle on the left inside is on the right outside. The drawing must show it so.
-- The accordion, the market and the stairs need a source in the unit that uses them.
 - The forms of Belgium, Switzerland and Québec come from the French Wiktionary. A reader from each place must check them.
 - *Vidal* and the other family names are common names. We have not looked for a real print shop with this name. This must be done before the book is printed.
 

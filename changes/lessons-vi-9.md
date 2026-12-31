@@ -1,3 +1,0 @@
-- Added: Units 19 to 24 of the second Vietnamese course book for English speakers, with the test at the end. The book is complete: a letter for a job, a final on a screen that stops, a lost boy, a bed that does not go up the stairs, a talk without its paper, and a picture with four people.
-- Added: The plan of the story for level B1 of Vietnamese, two books with 36 units.
-- Changed: Units 13 to 18 of the same book follow the corrections of a second reader.

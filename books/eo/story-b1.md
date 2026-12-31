@@ -1,6 +1,6 @@
 # The third book of Esperanto: the last chapter
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *The second ticket*. No unit is written yet. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *The second ticket*. Units 1 to 6 are written. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
 
 Level B1 has 36 units in two books, `b1-1` and `b1-2`. This file plans only `b1-1`. The last section says what is left for `b1-2`.
 
@@ -14,7 +14,7 @@ In the first book somebody hid the truth on purpose. In the second one somebody 
 
 ## The two readers
 
-The quick reader sees the name in unit 2 and enjoys sixteen units in which Kate does not. The slow reader finds it with Lena in unit 17. Both must have fun. So no unit says "Do you see it?", and no question in the book asks who the author is after unit 2. The narrator writes *la najbaro* in each unit from 3 to 16, in a sentence that is about something else.
+The quick reader sees the name in unit 2 and enjoys sixteen units in which Kate does not. The slow reader finds it with Lena in unit 17. Both must have fun. So each unit also has a small question of its own and answers it, and it ends with an end of its own. The small question is the title of `listen`, and the story or the real text gives the answer. No unit says "Do you see it?", and no question in the book asks who the author is after unit 2. The narrator writes *la najbaro* in each unit from 3 to 16, in a sentence that is about something else.
 
 ## The people
 
@@ -45,6 +45,19 @@ In this book: the cover (1), the name (2), the wall and the plant (3), a new lis
 ## The end
 
 The last evening of June, Leeds. The house is empty. Edith, Kate and all the others sit on boxes. Next to the door is the wall. The neighbour stands outside with six typed pages, for the first time in fifty years on this side of the street, and everybody inside hears that he is there. Kate wants to open. Edith holds her back: "Li mem devas fari tion." Nobody says a word for a whole minute. Then he knocks. He reads chapter 12 aloud, and at the first funny line they laugh, and he looks up, and he sees their faces. Afterwards Kate asks the question that she has not asked for two years: "Kiel vi nomiĝas?" The old man laughs. "Fine," he says. "Walter."
+
+## Small questions of units 1 to 6
+
+| Unit | Small question | Its own end |
+| --- | --- | --- |
+| 1 | *Kiom da homoj venos?* | Three. Edith writes it down as a record. |
+| 2 | *Ĉu la romano havas finon?* | "Ĉapitro 12." and an empty sheet. |
+| 3 | *Kiam Kate dormos?* | At ten past nine, next to a patient, who reads the text himself. |
+| 4 | *Kiom da vortoj diros Edith?* | Five, and then forty minutes without a microphone. "I did not say how long." |
+| 5 | *Kie oni sekigas kvarcent librojn?* | Between shoes, in a fridge, in the cellar of the neighbour. The insurance pays only for water from above, and Dev repairs the pump. |
+| 6 | *Kion oni neniam donacu?* | A clock, a present from the left hand, a wish before the day. Dev gets a clock, and it is silent after five minutes. |
+
+Units 7 to 18 need the same two things before they are written.
 
 ## The units
 
@@ -83,18 +96,21 @@ Units 6, 12 and 18 review, and unit 18 has the test of the book. A unit has 14 n
 
 ## Voices
 
-Edith takes the voice f4 and is never in one talk with Rozo. Priya takes f3 and is never in one talk with Mei or Lena. The neighbour needs a male voice for unit 18 only. Two of the three male voices have two people already, so ask for a fourth one.
+Edith takes the voice f4 and is never in one talk with Rozo. Priya takes f3 and is never in one talk with Mei or Lena. The neighbour speaks in unit 18 only. For now he has the voice m2, which Marek and the patient of unit 3 have too. A fourth male voice would be better for him: he is 79, and the last line of the book is his.
 
 ## To check before writing
 
-- The club, its house, Edith, Priya and the novel are invented. Do not use the name of a real club in Leeds, and look first which ones there are.
-- Radio Warsaw: the Wikipedia article [Pola Radio](https://eo.wikipedia.org/wiki/Pola_Radio) says that its Esperanto programme ran from the 1950s, on medium and short waves until January 2007, and ended on 31 January 2011. Find a second source, and find out if one could hear it in England in the 1970s.
-- 15 December as the day of the Esperanto book: [Zamenhofa Tago](https://eo.wikipedia.org/wiki/Zamenhofa_Tago).
-- How one saves a wet book, and if freezing is right. Ask a page of a library, not a blog.
+- The club, its house, Edith, Priya and the novel are invented. A real Esperanto group existed in Leeds, so write only "the club".
+- *Bruno Najbaro* is the pen name of a real author, who came from Latvia to Britain after the Second World War. Our N. Ajbaro is invented and has nothing to do with him. Do not mix the two. A culture note in unit 17 or 18 could name him.
+- 14 February 1979 is a date of the story and not a fact. No culture note may use it.
+- The radio is checked for unit 4: Polish Radio began in Esperanto on 4 April 1959 ([Libera Folio](https://www.liberafolio.org/arkivo/www.liberafolio.org/2011/la-cefa-voco-de-esperantujo-rememoras.html)) and ended on 31 January 2011 ([Pola Radio](https://eo.wikipedia.org/wiki/Pola_Radio)). No source says how well one heard it in England in the 1970s, so a culture note must not say it.
+- 15 December as the day of the book is in the first book, unit 8. Unit 6 here has the party of December 1878 from a letter of Zamenhof.
+- Wet books are checked for unit 5 with the guide of the National Park Service of the USA. It says that one can freeze them.
+- The three customs of unit 6 are words of the people in a talk. The clock in China has good sources. The right hand in Togo has weaker ones. The birthday wish in Germany has only one blog.
 - Customs papers for used books from England to Poland, the ships in May, and the way for a van. The units must not give advice on law.
 - The rights in a text without a known author. Unit 9 gives opinions and no law.
 - The climate and the sounds of Lomé. Kofi is from Togo, so a mistake in unit 8 would be a bad one.
-- Each word in the table against ReVo, above all *infanvartejo, kurtonda, laŭvice, ĉirkaŭvojo* and *memfido*. Only a few of them are checked. A word of the table that a unit does not need can go.
+- Each word in the table against ReVo. Units 1 to 6 are checked, and all 84 are there. ReVo gives *planto* first as the act of planting, but it uses the word for a plant in other articles. For units 7 to 18 look above all at *infanvartejo, kurtonda, laŭvice, ĉirkaŭvojo* and *memfido*. A word of the table that a unit does not need can go.
 
 ## What is left for the second book
 
