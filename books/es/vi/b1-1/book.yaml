@@ -19,3 +19,5 @@ people:
   nacho: {name: Don Nacho, age: 52, voice: m3, about: "Chú ở cách tiệm mấy con phố. Tối nào chú cũng ăn ở quầy của Beto. Hỏi gì chú đáp nấy, không thừa một chữ."}
   mostrador: {name: La empleada, age: 34, voice: f1, about: "Nhân viên ở quầy hành lý. Cô cân mọi thứ, kể cả lời chúc."}
   pasajero: {name: El pasajero, age: 55, voice: m2, about: "Ông ngồi cạnh Hà mười bốn tiếng. Ông say máy bay từ lúc máy bay còn đứng."}
+  memo: {name: Memo, age: 42, voice: m2, about: "Anh lái xe thu mua đồ cũ. Anh ít nói. Nhưng chuyện nghe từ người khác thì anh kể rất chắc chắn."}
+  marisol: {name: Marisol, age: 45, voice: f3, about: "Mẹ của Abril. Cô nấu cho cả phố. Cô bảo cô không bao giờ nói quá, và cô nói câu ấy hơi nhiều."}
