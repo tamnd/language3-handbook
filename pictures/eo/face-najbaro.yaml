@@ -1,0 +1,33 @@
+id: eo/face-najbaro
+file: face-najbaro.svg
+title: 'Notionists: La najbaro'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the head; own lines of age; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of La najbaro: a man of about 79 with a bald head, a white moustache, a shirt and an apron.'
+  vi: 'Hình vẽ nét Ông hàng xóm: ông cụ khoảng 79 tuổi, đầu hói, ria mép bạc, mặc áo sơ mi và tạp dề.'
+  zh: 邻居（线条画）：七十九岁左右的老人，秃头，白色小胡子，穿衬衫，围着围裙。
+people: 'no'
+language: eo
+role: face
+mood: normal
+options:
+  hair: bald
+  body: '14'
+  nose: '19'
+  brows: '12'
+  eyes: '04'
+  lips: '22'
+  beard: '10'
+sha256: c303f4b3fffafe64ae2a391bbf4e51a8d6f16f9fda45177ff0846ff7e4989ac9
+retrieved: '2026-12-31'

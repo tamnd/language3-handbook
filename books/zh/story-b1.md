@@ -1,6 +1,6 @@
 # The story of level B1
 
-This is the plan for level B1: 36 units in two books, for a reader who has finished *The note on the door*. The rules of [story.md](story.md) stay valid, and so does all that [story-a2.md](story-a2.md) has fixed. Units 1 to 6 are written, and their facts stand below. If you must change something, change this file too.
+This is the plan for level B1: 36 units in two books, for a reader who has finished *The note on the door*. The rules of [story.md](story.md) stay valid, and so does all that [story-a2.md](story-a2.md) has fixed. Units 1 to 12 are written, and their facts stand below. If you must change something, change this file too.
 
 The books are `b1-1`, *还*, units 1 to 18, and `b1-2`, *请客* (I invite you), units 19 to 36. The first title is one sign with two readings. As *hái* it means "still", and as *huán* it means "to give back". In book 2 吴奶奶 wrote on her map 我的船还在: my boat is still there.
 
@@ -100,6 +100,15 @@ A real text grows from 400 signs to about 1,000. The first units still read a pa
 - **Unit 4, 4 and 7 February:** the boat has been on the river for 62 years. The notice asks for the papers by 31 July, and the office answers three days after it has them. The proof was lost in the high water of 1994. The office takes a photo of the young 吴奶奶 with a pot, but it wants the signature of her landlord. She stops smiling at the word 房东.
 - **Unit 5:** Xiaomei has seen the landlord once, when he helped with the chair and had a red face. He is 方东, and his firm is 东方小公司. The contract is from 2013, and the rent never went up. He ordered the wrong part three times, and the fourth time he read the number first. On the back of the paper with 54 bowls stands 东东.
 - **Unit 6, Saturday, 12 February:** his parents worked overtime in a factory. The first bowl was in December 1988 and the last one in the spring of 1989, when the family moved. He said "I have eaten" and his belly was loud. He has come to the house many times and always turned back on the third floor. She knew him by the signature on the contract, puts all 54 red envelopes back into his bag and invites him for Sunday, 13 February. Xiaomei says 你 to him from now on.
+
+## Facts of units 7 to 12
+
+- **Unit 7, Saturday, 19 February:** Lin Mei brings 40 questions. 吴奶奶 carried a piece of wood on her back as a child and fell into the river three times, the third time on purpose. She rowed to school at seven. The teacher said that her writing was too small, so she wrote bigger and bigger, and that is why her notes have one sign. At ten the family moved ashore, and her mother could not sleep because the ground did not move. At twenty she bought an old boat. She started the recorder herself: two hours and forty minutes.
+- **Unit 8, Friday, 3 March:** the video has 500,000 viewers and brings eleven men who say that they are 阿海. None is. In March 1979 the pot fell into the river. 阿海 jumped after it, ate his noodles without soup, and promised to come back for the soup. He does not go online. His granddaughter asks for him: 锅还在吗？ The answer: 在。汤也在。 A firm in Shenzhen that sells instant noodles invites 阿明 to sign, and it would take an actor for 阿海.
+- **Unit 9, 17 to 21 March:** the father and Wang stay two days longer than planned. The father gives the umbrella to a lost child. The boatman was fifteen when he and his father went to Guangzhou to sell rice and lost their money. They ate two bowls. He could not write, so he drew the hill beside his home. The father says 我答应过一个人，要来看它, and Wang does not ask who. The boatman says 五十年.
+- **Unit 10, Saturday, 25 March:** the teacher is 63 and has been at the school for 42 years. In 1983 he forgot his dictionary on the boat before the examination in Guangzhou, and the sign that he could not write was 忘. 吴奶奶 wrote into it: 考上了没有？字典在我这里，别急。 The twelve children send her five eggs. 小雨, 8, does not want to go to a school in the city.
+- **Unit 11, Saturday, 1 April:** Peter is allergic to peanuts, and Susan wrote a card for him in Chinese. She stays in England. He eats three bowls because he was taught to leave nothing, and 吴奶奶 fills each empty bowl because she was taught that too. His drawing hangs on the wall beside the menu and not in the iron box: 他不欠我。他是客人。
+- **Unit 12, Saturday, 8 April:** Xiaolan finds paper 108 below the chair of the cat. Everybody guesses. Wang does not say 不对 today. The father asks three times when the train goes, reads the paper aloud without his glasses, and takes two bowls with him, because he goes to the grave of the mother on the next day. Xiaomei notices nothing. 吴奶奶 puts the paper into her own pocket, so she has it until units 18 and 34. Nobody has looked at its back.
 
 ## What must be in it
 

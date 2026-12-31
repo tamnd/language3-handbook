@@ -1,0 +1,33 @@
+id: zh/face-teacher-surprised
+file: face-teacher-surprised.svg
+title: 'Notionists: the teacher'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the teacher: a man with neat black hair, glasses and a light jacket, who raises one finger. The face is surprised.'
+  vi: 'Hình vẽ nét thầy giáo: người đàn ông tóc đen gọn gàng, đeo kính, mặc áo khoác sáng màu, giơ một ngón tay. Vẻ mặt ngạc nhiên.'
+  zh: 老师（线条画）：黑发整齐的男人，戴眼镜，穿浅色外套，竖着一根手指。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '18'
+  body: '07'
+  nose: '10'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: 08
+sha256: e98b3c3307f672a40c570302be6893f4009a517766d459e06dc41892245991bd
+retrieved: '2026-12-31'
