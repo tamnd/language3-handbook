@@ -22,3 +22,4 @@ people:
   afsar: {name: अफ़सर, age: 57, voice: m2, about: "He sits at the desk of an office, and in two lines. He loves forms in three copies, and sweets even more."}
   director: {name: डायरेक्टर, age: 45, voice: f2, about: "She makes films about old streets, and she says *कट!* also at lunch."}
   hero: {name: हीरो, age: 32, voice: m3, about: "Everybody knows his face. He is afraid of only one thing, and it hangs above the street."}
+  sunaar: {name: सुनार, age: 50, voice: m3, about: "The jeweller. He has the most beautiful window of the street, and it breaks."}
