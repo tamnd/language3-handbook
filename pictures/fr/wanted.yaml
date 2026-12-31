@@ -4,3 +4,4 @@ face-josette: {show: "a drawn woman of 63, French, short grey curls, glasses on 
 face-riri: {show: "a drawn man of 71, French, thin, white moustache, flat blue work jacket, fingers black with ink, lips shut, eyes that laugh", search: [drawing]}
 face-helene: {show: "a drawn woman of 38, French, brown hair tied up in a hurry, striped apron, a tray with four coffees, mouth open in the middle of a sentence", search: [drawing]}
 face-hugo: {show: "a drawn man of 18, French, dark brown skin, short curls, bicycle helmet under his arm, large delivery bag, looks at his watch and is surprised", search: [drawing]}
+face-awa: {show: "a drawn woman of 34, Senegalese, dark skin, long thin braids tied back, dark blue jacket of the post, a full bag of letters, one eyebrow up", search: [drawing]}
