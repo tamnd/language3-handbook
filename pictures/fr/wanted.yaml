@@ -23,4 +23,4 @@ face-simone: {show: "a drawn woman of 64, French, short silver hair, a red scarf
 face-ines: {show: "a drawn woman of 31, French, brown curly hair in a loose knot, headphones round her neck, green jacket, holds a round microphone out to somebody and looks at her watch", search: [drawing]}
 face-roumestan: {show: "a drawn man of 58, French, grey moustache, light summer hat, bow tie, linen jacket with glasses in the breast pocket, one finger up, a drop of water falls on the hat", search: [drawing]}
 face-perrin: {show: "a drawn woman of 44, French, light brown hair in a plait round her head, grey work coat, a magnifying glass on a ribbon, looks for a long time at something very small in her palm", search: [drawing]}
-face-morin: {show: "a drawn woman of 49, French, dark skin, very short grey hair, white coat, a pen behind the ear and one in the hand, she is drawing something in the air", search: [drawing]}
+face-lormel: {show: "a drawn woman of 49, French, dark skin, very short grey hair, white coat, a pen behind the ear and one in the hand, she is drawing something in the air", search: [drawing]}
