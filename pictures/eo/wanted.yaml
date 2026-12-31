@@ -80,3 +80,5 @@ word-instruisto: {show: "an icon: a teacher at a board", search: [icon]}
 word-donaco: {show: "an icon: a present", search: [icon]}
 word-tosto: {show: "an icon: a glass of wine", search: [icon]}
 word-klubo: {show: "an icon: three people", search: [icon]}
+word-lanterno: {show: "an icon: a lamp", search: [icon]}
+word-planto: {show: "an icon: a leaf", search: [icon]}
