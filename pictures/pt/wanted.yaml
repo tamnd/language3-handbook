@@ -25,3 +25,4 @@ face-duarte: {show: "a drawn man of 45, Portuguese, light skin, short dark beard
 face-tadeu: {show: "a drawn man of 29, Brazilian, dark brown skin, short curls, black apron, two full plates in his hands, a folded blue blanket over his shoulder, a proud smile", search: [drawing]}
 face-alcides: {show: "a drawn man of 74, Brazilian, brown skin, white hair with a neat parting, a buttoned checked shirt, a coffee pot in one hand and a plate with cake in the other, hopeful eyes", search: [drawing]}
 face-duda: {show: "a drawn girl of 9, Brazilian, dark brown skin, two thick plaits with blue ribbons, a small white wooden boat on her head, chin up, a serious look", search: [drawing]}
+face-vizinho: {show: "a drawn man of 60, Brazilian, light brown skin, grey stubble, striped pyjamas, hair on end, one fist out of a window, half awake", search: [drawing]}
