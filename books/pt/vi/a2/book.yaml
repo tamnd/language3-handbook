@@ -33,3 +33,4 @@ people:
   tadeu: {name: Tadeu, age: 29, voice: m2, about: "Anh phục vụ trong nhà hàng của Duarte. Nghe thấy gì anh bưng ra nấy, và không bao giờ hỏi như thế có lý không. Đi đâu anh cũng mang theo một cái chăn xanh."}
   alcides: {name: Seu Alcides, age: 74, voice: m1, about: "Ông sống một mình ở đầu bên kia của Belém. Ông bán tàu đã mười năm mà không gỡ tin rao. Nhờ thế nhà có khách, và có bánh ngọt."}
   duda: {name: Duda, age: 9, voice: f1, about: "Em bưng một con tàu gỗ nhỏ đi giữa đám đông lớn nhất bang Pará mà không làm rơi. Câu nào em cũng trả lời một lần, và không đợi hết ồn."}
+  vizinho: {name: Vizinho, age: 60, voice: m1, about: "Bác hàng xóm ở tầng trên nhà Bia. Từ ngày Bia có quyển sổ, bác chưa đêm nào ngủ ngon."}
