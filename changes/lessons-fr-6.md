@@ -1,1 +1,1 @@
-- Added: units 7 to 10 of the second French book for English speakers.
+- Added: units 7 to 11 of the second French book for English speakers.

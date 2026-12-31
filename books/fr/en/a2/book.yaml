@@ -23,3 +23,5 @@ people:
   nadia: {name: Nadia, age: 29, voice: f4, about: "She works at the reception of a hotel in Brussels, at night. She says each number one time, and it is right."}
   samir: {name: Samir, age: 41, voice: m3, about: "He is the conductor of the night train. He has a list for lost things, and he has never seen it empty."}
   aissatou: {name: Aïssatou, age: 61, voice: f3, about: "She is Awa's mother and lives in Dakar. She was a teacher. On the screen of her telephone she sees everything, also what you hide."}
+  odile: {name: Odile, age: 67, voice: f3, about: "She sells old books at the market. They are cleaner than those of Félix. She says so to each client."}
+  felix: {name: Félix, age: 35, voice: m3, about: "He sells old books beside Odile, for less. He has read the bad ones two times."}
