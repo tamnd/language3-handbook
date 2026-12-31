@@ -1,0 +1,2 @@
+- Added: Units 13 to 16 of the second Sindarin course book for English speakers: name an action and miss it, read a verse and a king's letter, and see why two forms of one word can both be right.
+- Changed: Units 1 and 7 to 12 of this book: forms, sounds and notes are corrected after a second reading, and units 7, 8, 9 and 11 are shorter. Unit 11 teaches the plural of *dôr* as one form.

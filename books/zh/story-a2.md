@@ -1,6 +1,6 @@
 # The note on the door: the plan of book 2
 
-Units 1 to 18 are written, and the table says what is in them. Units 19 to 24 are a plan. The rules of [story.md](story.md) stay, and so do the people.
+Units 1 to 24 are written, and the table says what is in them. The rules of [story.md](story.md) stay, and so do the people.
 
 ## The story
 
@@ -10,9 +10,9 @@ In the second week a note hangs on her door. It has one sign: 少. No name. More
 
 At home the others go on. The father and Wang travel through the south by train and find fault with each noodle shop. Tom and Xiaolan have seen three films, and nobody asks them about it, except Auntie Chen. Susan writes emails from England, and her Chinese is soon better than Tom's. She is the friend who learns together with the reader.
 
-In the middle (unit 12) Xiaomei wants to give up. A note comes with her lost purse: 别走. In unit 20 she tells her sister the truth, and she learns that everybody knew it: 阿明 is the son of Auntie Chen. In unit 21 she goes up to the fourth floor. There lives **吴奶奶 (81)**, who cooked on a boat on the river for forty years. The lift has been broken since spring, and she cannot walk down. 阿明 brings her food each day. He hangs up her notes, and he promised not to tell. She has never sat in the shop, and she has never had a hot bowl from it.
+In the middle (unit 12) Xiaomei wants to give up. A note comes with her lost purse: 别走. In unit 20 she tells her sister the truth, and she learns that everybody knew it. In unit 21 she goes up to the fourth floor. There lives **吴奶奶 (81)**, who cooked on a boat on the river for forty years. The lift has been broken since spring, and she cannot walk down. 阿明 brings her food each day. He hangs up her notes, and he promised not to tell. She has never sat in the shop, and she has never had a hot bowl from it.
 
-The end is the evening before the Spring Festival. Everybody comes to Guangzhou, and they carry a chair down the stairs, with 吴奶奶 on it. The chair is the red one from Wang. It came by post, and 阿明 brought it from the post office on his bicycle, for once in time. She sits at a table with the others, eats her first hot bowl and writes the last note. It has one sign: 好.
+The end is the evening before the Spring Festival. Everybody comes to Guangzhou, and four of them carry a chair down the stairs, with 吴奶奶 on it. The chair is the red one from Wang. It came by post, and 阿明 brought it from the post office on his bicycle, for once in time. She sits at a table with the others, eats her first hot bowl and writes the last note. It has one sign: 好.
 
 **The notes, in order:** 少 (4), 先等，再放 (8), 别走 (12), 又咸了 (16), 好一点了 (20), 好 (24). The reader can find the writer from unit 11 on: in the storm the light on the fourth floor is on, and the lift does not work.
 
@@ -24,11 +24,11 @@ The end is the evening before the Spring Festival. Everybody comes to Guangzhou,
 
 **Checked:** New Year's Day of the lunar year is Wednesday, 26 January 2028, so unit 24 plays on Tuesday, 25 January ([Hong Kong Observatory](https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2028e.txt)). On a high-speed train, one thing may have 130 cm in total (length, width and height together) and 20 kg, on other trains 160 cm ([12306](https://www.12306.cn/en/faq.html)). The red chair is larger than that. So nobody takes it on a train.
 
-**To check before writing:** the food of the river boats in Guangzhou, the lines of the trains, and each phrase in Cantonese. People in Guangzhou speak it every day. The book shows at most one phrase in a unit, with a gloss and a source.
+**Cantonese:** people in Guangzhou speak it every day. The book shows at most one phrase in a unit, with a gloss and a source.
 
 ## The size
 
-Units 1 to 6 have 14 new words, units 7 to 12 have 15, unit 13 is a lighter one with 11, units 14 to 18 have 14, and units 19 to 24 have 15. Each unit has 7 signs to write. This book then has 345 words to use, and the check asks for 340. With the 267 words of book 1 it makes 612, and 326 signs to write. Level A2 names 620 and 320, so eight more words can go into units 19 to 24. The units 6, 12, 18 and 24 are reviews with a small test. A `real` text grows from a note to a page of 300 to 500 signs.
+Units 1 to 6 have 14 new words, units 7 to 12 have 15, unit 13 is a lighter one with 11, units 14 to 18 have 14, and units 19 to 24 have 15. Each unit has 7 signs to write. This book then has 345 words to use, and the check asks for 340. With the 267 words of book 1 it makes 612, and 326 signs to write. Level A2 names 620 and 320, and the check accepts both numbers. The units 6, 12, 18 and 24 are reviews with a small test. A `real` text grows from a note to a page of 300 to 500 signs.
 
 ## Facts of units 1 to 6
 
@@ -53,13 +53,24 @@ Units 1 to 6 have 14 new words, units 7 to 12 have 15, unit 13 is a lighter one 
 ## Facts of units 13 to 18
 
 - **The money:** late in October Xiaomei asks a bank for 5,000 yuan. The answer comes in two weeks. She wrote 李小兰 as the person to ask, and on the next day the bank called Xiaolan. So Xiaolan knows it since then. Unit 20 must say what the bank answered.
-- **The fridge:** the landlord took it away for repair, with her identity card in it. 阿明 brought the card, and he was in time.
+- **The fridge:** a repair man took it away, with her identity card in it. The landlord still never comes himself. 阿明 brought the card, and he was in time.
 - **The parcel:** Xiaolan sent sour bamboo shoots made at home. The guests got them in the soup, and that is the salt of the fourth note.
 - **The two old men:** in November the father wrote "gui" in his phone, wanted Guilin and bought tickets to Guiyang. Wang said three times that it was wrong. In a shop in Guiyang the father said that his daughter cooks better than he does. "Don't tell her." Wang knows it.
 - **The evening of the stories:** 对面老板 said that he had never been in her shop. She found out that he came in August, and since then they are nearly friends. 阿明 told of a friend who cooked on a boat for forty years and eats the noodles each day: "They are a bit cold." The others did not believe it at first.
 - **The fourth note:** 又咸了. Xiaomei hung up eight notes of her own. The house answered them, and below one there is a question mark on paper that smells of tea. She said sorry on the door.
 - **The bad line:** Xiaomei understood that Tom had left, and Xiaolan that the shop was closed. Tom had only gone the wrong way, and Xiaomei had closed the window. She ended the chat with 没事.
 - **Tom in Guangzhou:** December. Xiaolan sent him to look. He saw the empty shop at eleven in the morning and promised nothing, but he did not tell. The street won 1:0. The shoe shop owner was the coach, 对面老板 made the goal, Xiaomei gave him the ball, and Tom's head saved the last one. Somebody clapped on the fourth floor, and Xiaomei saw only the cat.
+
+## Facts of units 19 to 24
+
+- **The four descriptions:** each person who saw the writer of the notes describes somebody else. 阿明 says that he has never seen her, and then he describes her too well.
+- **The truth:** unit 20, December. The bank had asked Xiaolan: "Do you believe your sister?" She said that the photo was false and the noodles were real, so Xiaomei got the money. The fifth note, 好一点了, hangs there on the next morning. Xiaolan has "one important thing" and keeps it for the New Year.
+- **吴奶奶:** her name is 吴月花. She was 40 in a newspaper of 1986, and she had cooked on her boat for twenty years then. The door on the fourth floor must be pulled. From the shop to her room it is 54 steps, and she has not come down since April. She does not want the hot bowl upstairs. She wants it in the shop, with everybody.
+- **The letters:** 8 January 2028. The house is 老船街十五号. Her answer has a map: the red place is her boat, and nobody goes there. The friends who wrote letters to her are dead.
+- **The red chair:** Wang sent it by post, and the father wrote the address, so it went to Guiyang first. 阿明 put it on his bicycle and walked beside it.
+- **The guests:** Xiaolan and Tom come on 22 January, the father and Wang on the 23rd, Susan by plane on the same day, Lin Mei and Auntie Chen on the 24th. They sleep on the third and the fifth floor.
+- **The last evening:** Tom, 阿明, 对面老板 and the landlord carry the chair. The landlord comes for the first time. He is not tall and has glasses, and on 26 January the lift works. Tom tells a story of an Englishman who knows only the word 好. Xiaolan asked him to marry her in December, and he understood it. Wang finds no mistake. 吴奶奶 gives the pen back and writes 好.
+- **Open for level B1:** the wedding, the boat with the red place on the map, and what is in it.
 
 **Pinyin:** a word has pinyin only in the first two units that use it, with book 1 and book 2 counted together. Signs, menus, tickets, chats and notes have none.
 
@@ -89,5 +100,5 @@ Units 1 to 6 have 14 new words, units 7 to 12 have 15, unit 13 is a lighter one 
 | 20. 我有事 | Xiaomei tells her sister the truth. Her sister knew it for months: 阿明 is the son of Auntie Chen. | 虽然……但是, 不过 | 虽然 但是 不过 原来 明白 帮助 解释 勇敢 重要 事情 当然 一定 原谅 后来 真话 | 虽 然 但 情 重 当 原 | a2-although-but, a2-tell-past |
 | 21. 四楼 | She goes up. The door is open, the pot of the shop is easy to smell, and a bowl from the shop stands on the table. It is cold. | 上来, 下去, 拿过来 | 上来 下来 过来 进去 楼梯 推 拉 扶 步 抱 花 瓶子 关心 年纪 故乡 | 推 拉 步 花 抱 关 梯 | a2-direction, a2-write-past |
 | 22. 亲爱的奶奶 | Xiaomei writes her first letter by hand. The answer is long, and it has a map of the river. | 每……都; 谁都, 什么都 | 每 感谢 亲爱 地址 信封 邮票 抱歉 收 身边 重新 永远 世界 生活 幸福 日记 | 感 谢 址 封 世 界 活 | a2-each-all, a2-write-letter |
-| 23. 快过年了 | Seven people want to come, and there are two beds. Everybody has a plan, and no two fit. | 左右, 差不多, 一两个 | 左右 差不多 过年 春节 打扫 红包 新年 放假 亲戚 计划 准备 提前 团圆 灯笼 对联 | 春 节 准 备 包 差 团 | a2-about, a2-tell-plan, a2-small-talk |
-| 24. 好 | The evening before the festival. The red chair comes down the stairs. Tom gives a short talk in Chinese, and nobody corrects it, not even Wang. The last note. Review. | all | 年夜饭 恭喜 讲 笑话 表演 举 成功 感动 梦 未来 拥抱 自己 终于 全家 从前 | 恭 讲 举 成 功 梦 己 | a2-read-story, a2-tell-talk |
+| 23. 快过年了 | Seven people want to come, and there are two beds. Everybody has a plan, and only one fits: the red chair. | 左右, 差不多, 一两个 | 左右 差不多 过年 春节 打扫 红包 新年 放假 亲戚 计划 准备 提前 团圆 灯笼 对联 | 春 节 准 备 包 差 团 | a2-about, a2-tell-plan, a2-small-talk |
+| 24. 好 | The evening before the festival. The red chair comes down the stairs, and the landlord helps. Tom gives a short talk in Chinese, and nobody corrects it, not even Wang. The last note. Review of the level. | 终于, 自己 | 年夜饭 恭喜 讲 笑话 表演 举 成功 感动 梦 未来 拥抱 自己 终于 全家 从前 | 恭 讲 举 成 功 梦 己 | a2-read-story, a2-tell-talk |

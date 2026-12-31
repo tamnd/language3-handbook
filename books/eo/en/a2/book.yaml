@@ -18,3 +18,5 @@ people:
   ana: {name: Ana, age: 31, voice: f2, about: "She comes from Brazil and has a café in Białystok. She decides for others, mostly well."}
   dev: {name: Dev, voice: m3}
   paciento: {name: Paciento, voice: m2}
+  zofia: {name: Zofia, voice: f4}
+  lena: {name: Lena, voice: f3}

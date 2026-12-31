@@ -1,0 +1,23 @@
+id: sjn/word-teng-las
+file: word-teng-las.svg
+title: 'Tengwar: las'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 152
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word las in tengwar.'
+  vi: 'Từ las viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 las。
+people: 'no'
+language: sjn
+role: icon
+sha256: 51a4b8adaad97abf1282571d54d8f75d4783bd723b8f006f6db3c7aa936d50b0
+retrieved: '2026-12-31'

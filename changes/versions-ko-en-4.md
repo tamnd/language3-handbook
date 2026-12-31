@@ -1,2 +1,0 @@
-- Added: Units 16 to 20 of the Korean course for English speakers. The book is complete.
-- Fixed: Units 11 to 15 of the Korean course for English speakers: lines of a second reading.
