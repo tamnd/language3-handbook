@@ -1,1 +1,1 @@
-- Added: unit 13 of the second German book for English speakers, *Zu wenig Salz* (A2).
+- Added: units 13 to 14 of the second German book for English speakers, *Zu wenig Salz* (A2).
