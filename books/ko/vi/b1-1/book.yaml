@@ -19,3 +19,5 @@ people:
   eunju: {name: 은주, age: 55, voice: f4, about: "Con gái của dì, viết sách ở Seoul. Chị vừa hỏi mẹ một chuyện lớn qua điện thoại. Chị chỉ hỏi một lần."}
   seonsaeng: {name: 선생님, age: 31, voice: f2, about: "Cô giáo Seo Jiwoo lo tờ báo của khu phố. Cô cần phóng viên, và để tới phút cuối mới nói chuyện lương."}
   munyeong: {name: 문영, age: 80, voice: m2, about: "Ông Munyeong đội mũ, túi áo có kẹo. Người ta tới phỏng vấn ông, và ra về khi đã kể hết đời mình."}
+  bujang: {name: 부장님, age: 51, voice: m2, about: "Trưởng phòng của Nana ở công ty tàu biển. Ông không bao giờ nói thẳng mình muốn gì. Ông chỉ nói về thời tiết."}
+  choe: {name: 최 대리, age: 34, voice: f4, about: "Đồng nghiệp ngồi cạnh Nana. Sếp nói nửa câu, chị đã đứng dậy đi mở cửa sổ."}
