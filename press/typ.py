@@ -5,7 +5,7 @@ import re
 
 import segno
 
-from .lesson import blocks, changes, fields, glosses, inline, pattern_rows, plain, plain_parts, real_parts, short_answers, small, song_parts, task_parts, write_parts
+from .lesson import blocks, changes, closed, fields, glosses, inline, pattern_rows, plain, plain_parts, real_parts, short_answers, small, song_parts, task_parts, write_parts
 from .puzzle import square
 from .script import TALL
 
@@ -35,6 +35,7 @@ class Writer:
 
     def parts(self, parts):
         out = []
+        parts = closed(parts) if self.book.target in TALL else parts
         for i, (kind, v) in enumerate(parts):
             if i and parts[i - 1][0] == "blank" and re.match(r"[.,;:!?)。，！？、।॥។៕]", plain_parts([(kind, v)])):
                 out.append("#sym.wj;")      # a gap and the mark after it stay on one line
@@ -51,7 +52,7 @@ class Writer:
             elif kind == "link":
                 out.append(f"#link({s(v[1])})[#{s(v[0])};]")
             elif kind == "ruby":
-                out.append(f"#rb({s(v[0])}, {s(v[1])})")
+                out.append(f"#rb({s(v[0])}, {s(v[1])}{f', after: {s(v[2])}' if v[2:] else ''})")
             elif kind == "blank":
                 out.append(f"#blank({v})")
         return "".join(out)

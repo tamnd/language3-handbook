@@ -1,0 +1,33 @@
+id: en/face-bob-happy
+file: face-bob-happy.svg
+title: 'Notionists: Bob'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; beard white with a black line; own drawing of the head; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bob: a bald man of about 65 with a white moustache and a shirt with a pattern. The face is happy.'
+  vi: 'Hình vẽ nét Bob: người đàn ông hói khoảng 65 tuổi, ria mép bạc, mặc áo có hoa văn. Vẻ mặt vui.'
+  zh: Bob（线条画）：六十五岁左右的秃头男人，白胡子，穿有花纹的衬衫。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: bald
+  body: '22'
+  nose: '20'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  beard: '10'
+sha256: 6145058c71a6facc556ad93c8cbb1c6975fb8f8cc22be04be06f05085b6dd321
+retrieved: '2026-12-31'

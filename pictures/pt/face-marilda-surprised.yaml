@@ -1,0 +1,33 @@
+id: pt/face-marilda-surprised
+file: face-marilda-surprised.svg
+title: 'Notionists: Marilda'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Marilda: a woman of about 50 with dark curls, large glasses and a telephone in her hand. The face is surprised.'
+  vi: 'Hình vẽ nét Marilda: người phụ nữ khoảng 50 tuổi, tóc xoăn sẫm màu, đeo kính to, cầm điện thoại. Vẻ mặt ngạc nhiên.'
+  zh: Marilda（线条画）：五十岁左右的女人，深色卷发，戴大眼镜，手里拿着电话。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '20'
+  body: '25'
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '03'
+sha256: 40098f65570fb89a0a1ab05b5801d566b6ec6c2d0fdcee039ed6d7d5a6143c4c
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: pt/face-vera
+file: face-vera.svg
+title: 'Notionists: Vera'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Vera: a woman of about 41 with black hair in a bun and a dark uniform jacket.'
+  vi: 'Hình vẽ nét Vera: người phụ nữ khoảng 41 tuổi, tóc đen búi sau đầu, mặc áo đồng phục sẫm màu.'
+  zh: Vera（线条画）：四十一岁左右的女人，黑发盘在脑后，穿深色制服外套。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '30'
+  body: '06'
+  nose: '05'
+  brows: '04'
+  eyes: '05'
+  lips: '23'
+sha256: ce322e1d89a2cc7814b100333c7d04557c76a352338ab1243e7be2b007335155
+retrieved: '2026-12-31'

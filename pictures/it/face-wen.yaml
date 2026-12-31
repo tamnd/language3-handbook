@@ -1,0 +1,33 @@
+id: it/face-wen
+file: face-wen.svg
+title: 'Notionists: Wen'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a badge; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Wen: a woman of about 26 with a short black ponytail, round glasses and a dark jacket with a badge.'
+  vi: 'Hình vẽ nét Wen: cô gái khoảng 26 tuổi, tóc đen buộc đuôi ngựa ngắn, đeo kính tròn, mặc áo khoác sẫm màu có bảng tên.'
+  zh: Wen（线条画）：二十六岁左右的女人，黑发扎成短马尾，戴圆眼镜，穿深色外套，别着名牌。
+people: 'no'
+language: it
+role: face
+mood: normal
+options:
+  hair: '39'
+  body: 08
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '13'
+  glasses: '11'
+sha256: 62d667854e8513b23bc9d04486add2e62694d086358369165188a7811db0529a
+retrieved: '2026-12-31'
