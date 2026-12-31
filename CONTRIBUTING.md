@@ -22,8 +22,6 @@ By opening a pull request you confirm that the work is your own, and you give it
 - The chapters in `languages/sjn/`: CC BY-SA 4.0, with the limits in [languages/sjn/LICENSE](languages/sjn/LICENSE).
 - The programs: the MIT licence ([LICENSE-CODE](LICENSE-CODE)).
 
-The units in the course books of the first form are not in this repository. They come from [language3-courses](https://github.com/tamnd/language3-courses) and are under CC BY-SA 4.0. Correct them there.
-
 ## Rules for text
 
 - Use short sentences. Give each word one meaning. Use the active voice.
