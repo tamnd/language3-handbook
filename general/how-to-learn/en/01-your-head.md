@@ -1,22 +1,21 @@
 === front start
-# Before you start
+# Tonight, with a pen
 
-> Read this book in one evening. Use it tomorrow morning.
+> You read this book in one evening. This is what you do in it.
 
-It is short, because your time is better spent with the language. Take a pen. On most pages you find a small experiment. Do it before you read on: it takes one or two minutes, and it explains more than we can.
-
-::: signs
-- [^kim] | A small number is the ground of a sentence. It leads to a study in the list at the end.
-- (~) | This pencil is our own view. No study stands behind it. You can choose something else.
-
-We read the published summary of each study, and not the full text. A summary leaves things out, so we can be wrong. Many of the studies were done with students in classes. You are perhaps an adult who learns alone after work. Take our advice as a good first plan, and change what does not fit you.
-
-No teacher and no native speaker has checked this book or our course books yet. When you find a mistake, please tell us.
-
-The people in the drawings live in our course books. They learn languages too, and they make all the mistakes for you.
-:::
+!deeds: Five tiles with a word in each. chó: hear how a coffee becomes a dog. poŝo: read a word that nobody told you. mal: make new words from old ones. neko: learn five words, and find them again. 나라: write your first word of Korean.
+| notice | chó | Hear how a coffee becomes a dog.
+| understand | poŝo | Read a word that nobody told you.
+| understand | mal- | Make new words from old ones.
+| remember | neko | Learn five words, and find them again.
+| again | 나라 | Write a word of Korean.
 
 !contents
+
+::: signs
+- [^kim] | A small number leads to a study, [[sources]].
+- (~) | A pencil is our own view. No study stands behind it.
+:::
 
 === idea parts vi
 # What is in a cup of coffee?
@@ -27,7 +26,7 @@ The people in the drawings live in our course books. They learn languages too, a
 | sounds | Sounds | Each syllable has a tune. | cho : 3.6 3.6 ; em : 3.6 3.6 ; một : 2 1 ; ly : 3.6 3.6 ; cà : 2 1 ; phê : 3.6 3.6
 | words | Words | One of them you know already. | give ; me ; one ; glass ; coffee
 | patterns | Patterns | Change the end, and you order tea. | *Cho em một ly* | *cà phê* | *trà*
-| people | People | Anna calls herself *em*, "younger one". Minh is older than she is. | anna ; minh
+| people | People | Anna calls herself *em*, "younger one", and Minh *anh*, "older brother". | anna ; minh
 
 A language is sounds, words, patterns and people. Learn only words, and nobody understands your sounds. Learn only rules, and you know everything about the coffee but you do not get one.
 
@@ -86,6 +85,36 @@ Before you knew about the tune, it was only noise. Now you wait for it. Ear trai
 
 ::: tonight
 Take one pair of sounds that are hard for you. Listen, choose, look. Stop after ten minutes, and take the same pair again on another day.
+:::
+
+=== notice listen
+# Where does one word end?
+
+> On paper there are spaces between the words. In your ear there are none.
+
+::: try Say them fast
+Read each pair aloud, as you speak every day. Then say one of the two to a friend. Can your friend tell which one it was?
+
+!twins: Three pairs of English words that sound almost the same: an ice man and a nice man, some others and some mothers, it swings and its wings.
+| an ice man | a nice man
+| some others | some mothers
+| it swings | its wings
+:::
+
+::: why Speech is one long word
+In your own language, your head cuts the sound for you. In a new language it cannot do this yet, so ten words sound like one. A text shows you where to cut. In 49 experiments, people who watched with captions in the new language learned more new words than people who had no captions.[^kurokawa]
+
+Speak along with the voice too, up and down like a song. In a course of 12 weeks, only the learners who practised rhythm and melody became easier to understand when they told a story.[^derwing]
+:::
+
+::: tonight
+One minute of a dialogue, four times. Then stop.
+
+!passes: Four steps with a sign above each. 1, listen, without the text. 2, listen and read. 3, look up three words. 4, listen again without the text, and speak along.
+| ear | Listen | No text. Who speaks, and where?
+| ear book-open-text | Listen and read | Where are the cuts?
+| magnifying-glass | Look up | Three words, and no more.
+| ear speaker-high | Speak along | No text again.
 :::
 
 === understand words eo
@@ -150,7 +179,7 @@ Take one sentence from your lesson. Read its rule one time. Then change one word
 | word-mizu
 | word-kasa
 
-Write what you can. Give the hard ones ten more seconds. Then look [[steps]].
+Write what you can on the first line. Give the hard ones ten more seconds. Then look [[steps]]. The second line is for tomorrow.
 :::
 
 ::: why The search is the exercise
@@ -186,4 +215,109 @@ Many people are afraid of it.[^teimouri] Make the step smaller. Speak alone firs
 
 ::: tonight
 Learn five sentences that you can use at once: hello, thank you, I do not understand, please say it again, and "How do you say this?". Say each one until you do not have to think.
+:::
+
+=== use correct
+# Yesterday I eated two breakfasts
+
+> Anna tells you a story, and there is a mistake in it. What do you say?
+
+::: try Choose your answer
+@anna: Yesterday I eated two breakfasts!
+
+!stories: Two ways to answer Anna. In A you say the correct sentence. In B you ask, and Anna finds the correct word herself.
+| Answer A | "Oh, you *ate* two breakfasts. Why two?"
+| Answer B | "You what? Say it again." She thinks. "I ... *ate* two breakfasts!"
+
+Both are kind. Which one helps her more?
+= On average, B. She finds the word in her own head.
+:::
+
+::: why Mend it yourself
+Both answers help. But in studies of lessons, it helped more when the teacher made the students look for the correct form.[^lyster] It is the same thing as with the five Japanese words. The search is the exercise.
+
+Corrections in writing work too, and the effect stays.[^brown] Your helper can sit on the other side of the world. In 14 older studies, a chat in real time was about as good as a talk in one room.[^ziegler]
+
+A mistake is an address. It tells you where the next lesson lives.(~)
+:::
+
+::: tonight
+Write five sentences about your day. Send them to one person, and ask: "Which are my two biggest mistakes?" Put the two on your list [[mistakes]].
+:::
+
+=== again again ja
+# Hello again, little word
+
+> Every new word goes away a little. You choose the day when you meet it again.
+
+::: try The five, from the other side
+!recall: The five Japanese words, hon, kasa, mizu, neko and kagi, with an empty line below each for the meaning in English.
+| hon
+| kasa
+| mizu
+| neko
+| kagi
+
+What do they mean? This is your third time with them, and it cost you ten seconds.
+= Book, umbrella, water, cat, key.
+:::
+
+::: why Come back before it is gone
+!curve: A drawing of the idea. A dashed line falls fast from today: this is a word that you never meet again. The other line goes up again at each review, and after each one it falls more slowly.
+| today | after 2 days | after a month | later | you come back | you never come back
+
+This is a drawing of the idea, and nobody measured these lines. The numbers are here: in 22 studies, learners knew about 60 of 100 words right after they had learned them, and later about 39.[^webb20] And in 48 experiments, practice with days between was better than the same practice in one piece.[^kim]
+
+How many days? To know a thing for a week, come back after about two days. To know it for a year, come back after three to five weeks. This comes from a large study with facts, and not with words.[^cepeda]
+:::
+
+::: tonight
+Write two dates beside your new words: the day after tomorrow, and this day next month. On these days, cover the words and say them.
+:::
+
+=== idea distance
+# How far is it?
+
+> Some languages live next door. Some live behind the mountains. You can walk to both.
+
+::: try Find the cat
+!letters: The word for cat in eight languages: gato, chat, Katze, gatto, mèo, 猫, 고양이 and बिल्ली.
+| gato | Spanish
+| Katze | German
+| chat | French
+| gatto | Italian
+| mèo | Vietnamese
+| 猫 | Chinese
+| 고양이 | Korean
+| बिल्ली | Hindi
+
+Which of these could you guess? Each guess is an hour that somebody else has to work for.
+:::
+
+!scale: Hours of class that diplomats of the United States needed. Spanish, French, Italian and Portuguese: 600 to 750. German: 900. Vietnamese and Hindi: 1,100. Chinese, Japanese and Korean: 2,200.
+| Spanish, French, Italian, Portuguese | 600 | 750
+| German | 900 | 900
+| Vietnamese, Hindi | 1100 | 1100
+| Chinese, Japanese, Korean | 2200 | 2200
+
+These are hours of class for American diplomats, in small groups, and they learned three or four more hours each day at home.[^fsi] The numbers are old, so read them as a map. We know no such number for Esperanto, Latin or Sindarin.
+
+::: why Your first language carries a part of the bag
+A study looked at 50,000 people who learned Dutch. Their first languages explained 9 to 22 percent of the differences between them.[^schepens] That is a lot, and most of the bag is still yours. Fifteen minutes a day make 91 hours in a year. So ask a smaller question than "When am I ready?" Ask: "What can I do next month?"
+:::
+
+=== idea letgo
+# Five things to leave at home
+
+> You have a long way to go, so pack light. Which of these sentences have you said?
+
+!myths: Five sentences that people say about themselves, and an answer to each.
+| "I learn with my eyes." | Perhaps you like pictures more. But a review of the research found almost no good evidence that people learn more when the lesson fits their style.[^pashler] Take your eyes, your ears and your mouth.
+| "I am too old." | Researchers looked at data from about two thirds of a million people. They found no age at which the door closes for everybody.[^slik]
+| "I have no talent." | People differ, and a test can show it. But the same tests say little about how well you will learn words.[^lis] Words are open to everybody who comes back.
+| "My app is enough." | It is a good start. 54 people with an app got better in 12 weeks, in words, grammar and speaking.[^loewen] In another study, more minutes in an app went together with better writing, but not with better speaking.[^sudina] So talk to people too.
+| "The computer can say it for me." | It can. In a school test in mathematics, students with a chat program did 48 percent better in practice. Then the program was taken away, and they did 17 percent worse than students who never had it.[^bastani] Ask it for a hint, and find the answer yourself.
+
+::: tonight
+Write your own sentence, the one that stops you, on a piece of paper. Put it in this book, at the last page. Read it again in one year.
 :::

@@ -12,6 +12,10 @@ labels:
   try: Try it
   why: Why
   tonight: Tonight
+  easy: The gift
+  hard: The hard point
+  say: Say it
+  week: Week one
   key: Answers
   answer: "The answer is on page {n}."
   page: "on page {n}"

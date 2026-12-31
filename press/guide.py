@@ -7,7 +7,7 @@ A folder has book.yaml and some Markdown files. The format is small:
     === KIND ID [LANGUAGE]       a new page, for example `=== notice notice vi`. *x* on this page is a word of LANGUAGE
     # Title                      the title of the page
     > Lead                       one or two larger sentences below it
-    ::: try Title                a part with a sign at the left: try, why, tonight. `signs` is a small table. Text that stands alone needs no part
+    ::: try Title                a part with a sign at the left: try, why, tonight, say, week. `easy` and `hard` stand beside each other, the gift and the hard point of a language. `signs` is a small table. Text that stands alone needs no part
     !drawing: What it shows      a drawing of guide.typ, with the text for people who do not see it. Its lines follow: `| one cell | the next cell`
     @anna: What she says         a person of the course books
     = Answer                     an answer. It goes to the answers at the end
@@ -35,9 +35,9 @@ from .tracks import SITE
 
 HERE = pathlib.Path(__file__).parent
 MARKS = re.compile(r"\[\^(?P<note>[\w, ]+)\]|(?P<our>\(~\))|\[\[(?P<page>[\w-]+)\]\]")
-PARTS = ("try", "why", "tonight", "signs")
+PARTS = ("try", "why", "tonight", "easy", "hard", "say", "week", "signs")
 # These lists of lines are text and not a drawing, so the EPUB writes them as text.
-TEXTS = ("contents", "answers", "sources", "stories", "pairs", "week")
+TEXTS = ("contents", "answers", "sources", "stories", "pairs", "week", "myths", "sentences", "days", "grid", "lines", "stand")
 e = html.escape
 
 
@@ -153,8 +153,11 @@ class Typ:
         self.g, self.page = guide, None
 
     def inline(self, text):
+        return self.parts(inline(text))
+
+    def parts(self, parts):
         out = []
-        for kind, v in inline(text):
+        for kind, v in parts:
             if kind == "text":
                 out.append("#" + s(v) + ";")
             elif kind == "target":
@@ -168,9 +171,6 @@ class Typ:
             elif kind == "blank":
                 out.append(f"#blank({v})")
         return "".join(out)
-
-    def parts(self, parts):
-        return "".join("#" + s(v) + ";" if k == "text" else self.inline(plain(v)) if isinstance(v, str) else self.parts(v) for k, v in parts)
 
     def x(self, text):
         out, at = [], 0
@@ -223,9 +223,14 @@ class Typ:
 
     def sheet(self, p):
         self.page = p
-        out = []
+        out, half = [], []
         for kind, title, xs in p.parts:
             body = ", ".join(self.block(b) for b in xs if b[0] != "answer")
+            if kind in ("easy", "hard"):
+                half.append(f"({s(kind)}, {s(self.g.labels[kind])}, {self.x(title)}, ({body},))")
+                if kind == "hard":
+                    out.append(f"  halves({', '.join(half)})")
+                continue
             if kind == "draw":
                 out.append(f"  (if {s(xs[0][1])} in full {{ full-row }} else {{ plain-row }})({body})")
             elif kind == "text":
@@ -355,6 +360,21 @@ class Web:
     def t_week(self, rows):
         return "".join(f'<p>{" ".join(self.x(d) for d in xs)}<br/>______ {self.x(rows[1][0])}</p>' for xs in (rows[0], rows[0][::-1]))
 
+    def t_sentences(self, rows):
+        tag = f'class="t" {self.tag(self.page.lang)}'
+        return '<table><tbody>' + "".join(f"<tr><td><span {tag}><strong>{self.x(r[0].strip('*'))}</strong></span>" + (f"<br/><em>{self.x(r[2])}</em>" if len(r) > 2 else "") + f"</td><td>{self.x(r[1])}</td></tr>" for r in rows) + "</tbody></table>"
+
+    def t_days(self, rows):
+        return "".join(f"<p><strong>{self.x(a)}</strong> {self.x(b)}</p>" for a, b in rows)
+
+    t_myths = t_stand = t_days
+
+    def t_grid(self, rows):
+        return "<ol>" + "".join(f"<li>{self.x(b)}</li>" for _, b in rows) + "</ol>"
+
+    def t_lines(self, rows):
+        return self.table(rows)
+
     def sheet(self, p):
         self.page = p
         icon, step = LOOK[p.kind]
@@ -365,7 +385,7 @@ class Web:
             if kind == "signs":
                 rows = [b[1] for b in xs if b[0] == "list"][0]
                 body = "<table><tbody>" + "".join(f"<tr><td>{self.x(a)}</td><td>{self.x(b)}</td></tr>" for a, b in (fields(r, 2)[:2] for r in rows)) + "</tbody></table>" + "".join(self.block(b) for b in xs if b[0] != "list")
-            elif kind in ("try", "why", "tonight"):
+            elif kind not in ("draw", "text"):
                 body = f'<p class="lab">{e(self.g.labels[kind])}</p>' + (f"<h2>{self.x(title)}</h2>" if title else "") + body
             out.append(f'<div class="{kind}">{body}</div>')
         return "".join(out)
@@ -445,6 +465,9 @@ def make(folder, a):
             raise SystemExit(f"{g.name}: {cause_first(error.diagnostic)}")
 
     build("main.typ", typ.write(), output=a.out / f"{g.name}.pdf", timestamp=0)
+    ends = [x["value"] for x in yaml.safe_load(typst.query(root / "main.typ", "<over>", **given))]
+    if long := [f"{id} by {x:.1f} mm" for id, x in ends if x > 0]:
+        raise SystemExit(f"{g.name}: too long are {', '.join(long)}")
     found = [x["value"] for x in yaml.safe_load(typst.query(root / "main.typ", "<at>", **given))]
     for n, (id, at) in enumerate(found, 2):      # the cover is page 1
         if at != n:
