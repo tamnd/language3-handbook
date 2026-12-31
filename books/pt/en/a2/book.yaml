@@ -30,3 +30,6 @@ people:
   jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "She is a nurse now, on a boat of the health service. She still has two hundred sad songs on her phone, and she hums them when she works."}
   jonas: {name: Jonas, age: 36, voice: m2, about: "He sells old boats at the port of Belém. Each one is nearly new, and each one has a small fault. His guarantee ends at the exit."}
   dalva: {name: Dalva, age: 58, voice: f1, about: "She speaks through the loudspeaker of the port. Nobody has ever heard one of her sentences to the end."}
+  # The voice of Duarte is the Portuguese of Lisbon, not of Brazil.
+  duarte: {name: Duarte, age: 45, voice: m1, about: "He is from Lisbon and has a restaurant on a beach of Marajó. His first one stood on a boat. Now he wants a floor that does not lean."}
+  tadeu: {name: Tadeu, age: 29, voice: m2, about: "He is the waiter of Duarte. He brings what he hears, and never asks if it makes sense. He travels with a blue blanket."}
