@@ -1,0 +1,3 @@
+- Added: Units 13 to 18 of the first Latin course book of level B1 for English speakers, "The old name": a bookseller in Vienna sells books and can't stand readers, a boy called Second pays the debt and runs off without the answer, at night nobody may look back at the mule, an old woman at Lugdunum says a word that Hilara understands without help, the guest who still owes for the wine says her old name, and on 1 August one page of the book is still empty.
+- Added: The plan of the second B1 book of Latin, "The last page", with 18 units, new words and the points that each unit covers.
+- Changed: Units 1 to 6 of the first Latin course book of level B1 have the corrections of a second reading, and longer sentences in the stories of units 2 and 4.
