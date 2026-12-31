@@ -59,3 +59,5 @@ word-uma: {show: "an icon: the head of a horse", search: [icon]}
 word-umi: {show: "an icon: waves", search: [icon]}
 word-shima: {show: "an icon: an island with a palm tree", search: [icon]}
 word-tori: {show: "an icon: a bird", search: [icon]}
+word-tegami: {show: "an icon: a letter", search: [icon]}
+word-isu: {show: "an icon: a chair", search: [icon]}

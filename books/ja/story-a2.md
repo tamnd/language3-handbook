@@ -79,7 +79,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{好|す}き, {嫌|きら}い, {壁|かべ}, {怖|こわ}い, おもしろい, より, いいです*.
 - Surprise: Mr Mori says *{海|うみ}*. Mrs Tanaka takes the list from the wall and says that there will be no picture. At night, when she cleans the men's bath, Emma finds a small blue spot at the bottom right of the white wall: the sea was once begun there.
 
-### 3. ヨークから{来|き}た{手紙|てがみ}
+### 3. ヨークから{来|き}た{手紙|てがみ} (written)
 
 - Scene: A letter on paper from Haru. He describes the house, the room and the family, and each thing in the room asks a question about Emma.
 - Pattern: a sentence before a thing: *はるが{書|か}いた{手紙|てがみ}, エマが{使|つか}っていた{机|つくえ}*.
