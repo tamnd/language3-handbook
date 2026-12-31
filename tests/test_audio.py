@@ -40,12 +40,14 @@ class Audio(unittest.TestCase):
     def test_the_file_of_this_repository(self):
         names = {x.parent.relative_to(ROOT / "books").parts for x in (ROOT / "books").rglob("book.yaml")}
         for name in audio.read(ROOT / "audio.toml"):
-            target, _, learner, level = name.split("-")
+            target, _, learner, level = name.split("-", 3)
             self.assertIn((target, learner, level), names)
 
     def test_faults(self):
         good = {"file": f"{NAME}-{'a' * 12}.tar.gz", "sha256": "a" * 64}
         self.assertEqual(audio.faults({NAME: good}), [])
+        part = "la-from-en-b1-1"        # a level can have more than one book
+        self.assertEqual(audio.faults({part: {**good, "file": f"{part}-{'a' * 12}.tar.gz"}}), [])
         for name, book in [
             ("..", good),
             (NAME, {"file": good["file"]}),

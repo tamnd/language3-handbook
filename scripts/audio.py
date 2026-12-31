@@ -24,7 +24,7 @@ def faults(books):
     """What is wrong in audio.toml."""
     out = []
     for name, book in books.items():
-        if not re.fullmatch(r"[a-z]+-from-[a-z]+-[a-z]\d", name):
+        if not re.fullmatch(r"[a-z]+-from-[a-z]+-[a-z]\d(-\d+)?", name):
             out.append(f"{name} is not the name of a book")
         if not isinstance(book, dict) or set(book) != {"file", "sha256"}:
             out.append(f"{name} needs file and sha256, and nothing else")

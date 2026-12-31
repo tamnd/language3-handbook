@@ -7,7 +7,7 @@ uv run python -m press.web books/vi/en --out build/web
 uv run python -m press.web books --out build/web
 ```
 
-The second command does it for all books. The file of unit 1 of the first Vietnamese book for speakers of English is `build/web/vi-from-en-a1/01.json`. The name of the folder comes from `target`, `learner` and `level` in `book.yaml`, and not from the place of the folder. `--pictures` and `--audio` give the folders with the pictures and the sound.
+The second command does it for all books. The file of unit 1 of the first Vietnamese book for speakers of English is `build/web/vi-from-en-a1/01.json`. The name of the folder is the `name` in `book.yaml`. For a book whose name has no level, it comes from `target`, `learner` and `level`. `--pictures` and `--audio` give the folders with the pictures and the sound.
 
 The files have no HTML, and they say nothing about the look. The app language3-app makes the exercises and the pages from them.
 
@@ -31,7 +31,7 @@ Lines of a talk or a story, new words and parts of a pattern are always in the t
 | Key | Value |
 | --- | --- |
 | `form` | the number of this form, 1 now. It changes when an old reader cannot read a new file |
-| `book` | `name`, `target`, `learner`, `level` in small letters, `tag` for the attribute `lang`, `own_name`, `title`, `subtitle`, `state` |
+| `book` | `name`, `target`, `learner`, `level` as in the address (`a1`, or `b1-1` when a level has more than one book), `tag` for the attribute `lang`, `own_name`, `title`, `subtitle`, `state` |
 | `unit`, `title`, `subtitle`, `goals`, `picture` | the head of the unit |
 | `people` | for each person of the book the `name`, and `about` and `age` when the book has them |
 | `blocks` | the blocks of the unit in their order |
@@ -50,6 +50,7 @@ Each block has a `kind`. It can have a `title` and a `track`. The kinds are the 
 | `p`, `ul`, `ol`, `big` | `rows`: a list of texts |
 | `table` | `rows`: lists of texts |
 | `talk` | `rows` with `who`, `text`, `meaning` and `glosses`. A gloss has `text` and `meaning` |
+| `song` | `meaning` of the title, `verses`, each with its lines (`text`, `meaning`), and `by` |
 | `story` | `meaning` of the title, `picture`, `rows` with `text` and `glosses` |
 | `words` | `rows` with `text`, `reading`, `meaning`, `example` and `picture` |
 | `pattern` | `parts`, `meanings`, `more` with one list for each line below, and `change`: for each part, if another word can stand there |

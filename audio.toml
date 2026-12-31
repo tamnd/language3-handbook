@@ -1,6 +1,21 @@
-# The sound of each book. The files are in the release with the tag "audio", and not in git. docs/audio.md describes them.
-# A book that is not here has no sound. An entry looks like this:
-#
-# [vi-from-en-a1]
-# file = "vi-from-en-a1-0123456789ab.tar.gz"
-# sha256 = "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+# The sound of the books. The files are in the release with the tag `audio`, and not in git. docs/audio.md describes them. A book that is not here has no sound.
+
+[eo-from-en-a1]
+file = "eo-from-en-a1-eddcae6b759c.tar.gz"
+sha256 = "eddcae6b759cb64e36867b1c1316b0c565d7e20bd8463560b455ad1356e0fdd8"
+
+[eo-from-zh-a1]
+file = "eo-from-zh-a1-8f3d24c5407b.tar.gz"
+sha256 = "8f3d24c5407b7b0314ff6a1998dc4aaf47d6335e0bbf6d1c000521132a65513c"
+
+[la-from-en-a1]
+file = "la-from-en-a1-e19a790e666f.tar.gz"
+sha256 = "e19a790e666f153176c7574751f22bd18fc5df8d46f09ac20b84d6b2982d2d5b"
+
+[la-from-vi-a1]
+file = "la-from-vi-a1-fb783009cfdc.tar.gz"
+sha256 = "fb783009cfdcc575541dc722cb7dbd16bcaf0804adbf7eddaf6052c2a8567f23"
+
+[la-from-zh-a1]
+file = "la-from-zh-a1-79d1e4cc23d8.tar.gz"
+sha256 = "79d1e4cc23d873d63893f23832ab1a38a7dae4fd40a5d4df1332d29db4262554"

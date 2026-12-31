@@ -56,6 +56,15 @@ class Blocks(unittest.TestCase):
         self.assertEqual((b["parts"], b["meanings"]), ([["Em"], ["tên"], ["gì?"]], [["you"], ["name"], ["what"]]))
         self.assertEqual(b["more"], [[["Em"], ["tên"], ["là Anna."]], [["Em"], [], []]])
 
+    def test_a_pattern_with_an_empty_part(self):
+        b = one("::: pattern\n | come | ti chiami?\n | how | you call yourself\n+ e | come | ti chiami?\n:::")
+        self.assertEqual((b["parts"], b["more"][0][0]), ([[], ["come"], ["ti chiami?"]], ["e"]))
+
+    def test_song(self):
+        b = web.block(lesson.Block("song", "Min", ["One"], ["min, tâd | one, two", "", "neder | nine", "by: Language3"]), "en")
+        self.assertEqual((b["title"], b["meaning"], b["by"]), (["Min"], ["One"], ["Language3"]))
+        self.assertEqual(b["verses"], [[{"text": ["min, tâd"], "meaning": ["one, two"]}], [{"text": ["neder"], "meaning": ["nine"]}]])
+
     def test_exercise(self):
         b = one("::: exercise A\nChoose.\nlisten: x / y\nbank: a / b\n1. ___\n2. ___ c\n= 1. *a*\n= 2. *b*\n:::")
         self.assertEqual(b["bank"], [["a"], ["b"]])

@@ -104,8 +104,8 @@ def words(b, learner):
 
 
 def pattern(b, learner):
-    parts = [[x.strip() for x in re.sub(r"^\+ *", "", line).split(" | ")] for line in rows(b.lines)]
-    n = len(parts[0])
+    parts = [[x.strip() for x in re.split(r"(?:^|\s)\|(?=\s|$)", line.strip().removeprefix("+").strip())] for line in rows(b.lines)]     # a part can be empty, also the first one
+    n = max(map(len, parts))
     parts = [x + [""] * (n - len(x)) for x in parts]
     return {"parts": [spans(x) for x in parts[0]], "meanings": [spans(x) for x in (parts + [[""] * n])[1]], "more": [[spans(x) for x in y] for y in parts[2:]], "change": changes(parts)}
 
@@ -163,6 +163,19 @@ def story(b, learner):
     return {"meaning": spans(meaning), "picture": picture, "rows": [{"text": spans(a), "glosses": gloss(g)} for a, g in (fields(x, 2)[:2] for x in rows(b.lines))]}
 
 
+def song(b, learner):
+    """The verses, each with its lines, and who made it. An empty line ends a verse."""
+    verses, by = [[]], []
+    for line in b.lines:
+        if line.startswith("by: "):
+            by = spans(line[4:])
+        elif line.strip():
+            verses[-1].append(dict(zip(("text", "meaning"), map(spans, fields(line, 2)[:2]))))
+        else:
+            verses.append([])
+    return {"meaning": spans((b.args + [""])[0]), "verses": [v for v in verses if v], "by": by}
+
+
 def picture(b, learner):
     lines = [(b.title, (b.args + [""])[0])] if b.kind == "picture" else [fields(x, 2)[:2] for x in rows(b.lines)]
     return {"rows": [{"picture": name, "caption": spans(text)} for name, text in lines]}
@@ -182,7 +195,7 @@ def inner(b, learner):
 
 MAKE = {
     "step": step, "talk": lambda b, learner: {"rows": [person(x) for x in rows(b.lines)]}, "words": words, "pattern": pattern, "mistake": mistake, "say": say, "role": role,
-    "real": real, "write": write, "puzzle": puzzle, "tones": heights, "pitch": heights, "story": story, "picture": picture, "pictures": picture, "try": exercise, "exercise": exercise,
+    "real": real, "write": write, "puzzle": puzzle, "tones": heights, "pitch": heights, "story": story, "song": song, "picture": picture, "pictures": picture, "try": exercise, "exercise": exercise,
     "ladder": table(("text", "meaning", "note")), "examples": table(("text", "meaning")), "signs": table(("text", "reading", "meaning", "about", "words")), "can": table(("goal", "text")), "recall": table(("text", "answer")),
     "p": lines_of_text, "ul": lines_of_text, "ol": lines_of_text, "table": lines_of_text, "big": lambda b, learner: {"rows": [spans(x) for x in rows(b.lines)]},
 }
@@ -236,13 +249,19 @@ def sound(book, track):
     return out
 
 
+def level(book):
+    """The level in the address of a book: a1, or b1-1 when a level has more than one book. The name of the book has it."""
+    m = re.fullmatch(r"[a-z]+-from-[a-z]+-([a-z]\d(?:-\d+)?)", book.name)
+    return m[1] if m else str(book.level).lower()
+
+
 def unit(book, lesson):
     """One unit as data."""
     found = tracks(lesson, book)        # it also gives each block its number
     head, learner = lesson.head, book.learner
     out = {
         "form": FORM,
-        "book": {"name": book.name, "target": book.target, "learner": learner, "level": str(book.level).lower(), "tag": TAGS.get(book.target, book.target), "own_name": book.own_name, "title": book.title, "subtitle": book.subtitle, "state": book.head.get("state", "")},
+        "book": {"name": book.name, "target": book.target, "learner": learner, "level": level(book), "tag": TAGS.get(book.target, book.target), "own_name": book.own_name, "title": book.title, "subtitle": book.subtitle, "state": book.head.get("state", "")},
         "unit": head["unit"], "title": spans(head["title"]), "subtitle": spans(head["subtitle"]), "goals": [spans(x) for x in head["goals"]], "picture": head.get("picture", ""),
         "people": {k: {"name": spans(p["name"])} | ({"about": spans(p["about"])} if p.get("about") else {}) | ({"age": p["age"]} if p.get("age") else {}) for k, p in book.people.items()},
         "blocks": [block(b, learner) for b in lesson.blocks],
@@ -267,7 +286,7 @@ def main():
         p.error("no book.yaml in " + ", ".join(map(str, a.folder)))
     for folder in folders:
         book = Book(folder, a.pictures, a.audio)
-        out = a.out / f"{book.target}-from-{book.learner}-{str(book.level).lower()}"
+        out = a.out / f"{book.target}-from-{book.learner}-{level(book)}"
         out.mkdir(parents=True, exist_ok=True)
         for lesson in book.lessons:
             path = out / f"{lesson.head['unit']:02}.json"
