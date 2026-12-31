@@ -25,3 +25,4 @@ face-serenus: {show: "a drawn man of 50 at a steering oar who looks up at the sk
 face-gratus: {show: "a drawn man of 60 with a sour face who holds five book rolls close to his chest", search: [drawing]}
 face-secundus: {show: "a drawn boy of 12 with short hair and a letter bag, already half out of the picture", search: [drawing]}
 face-severa: {show: "a drawn very old woman of 80 with white hair and few teeth, who laughs", search: [drawing]}
+face-fortis: {show: "a drawn man of 50 with a grey beard, narrow shoulders and ink on his fingers, tired and glad", search: [drawing]}

@@ -28,3 +28,4 @@ people:
   gratus: {name: Grātus, age: 60, voice: m1, about: "He makes and sells books in Vienna. His name means pleasant. He loves books, and so he can't stand people who touch them."}
   secundus: {name: Secundus, age: 12, voice: f3, about: "He carries letters between Vienna and Lugdunum. His name means second. He has never been second."}
   severa: {name: Sevēra, age: 80, voice: f3, about: "She sits by the river at Lugdunum and speaks the old language of Gaul. Her name means stern. She laughs at everything."}
+  fortis: {name: Fortis, age: 50, voice: m1, about: "He is the traveller, and a copyist. His name means brave. He has been running since December."}
