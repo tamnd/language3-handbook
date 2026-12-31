@@ -33,3 +33,4 @@ people:
   lautaro: {name: Lautaro, age: 40, voice: m2, about: "Thợ làm bánh ở Buenos Aires, bạn cũ của Ene. Anh nhớ mọi thứ, trừ cái bánh trong lò."}
   marisol: {name: Marisol, age: 45, voice: f3, about: "Mẹ của Abril. Cô nấu cho cả phố, và dùng mọi thứ trông giống cái tách."}
   doctora: {name: La doctora, age: 36, voice: f1, about: "Bác sĩ của bác Fermín. Bệnh nhân thì cô chữa được. Giọng bà Ofelia thì chưa."}
+  rocio: {name: Rocío, age: 41, voice: f1, about: "Diễn viên ở Madrid. Chị ăn tối lúc nửa đêm, và thấy thế là sớm."}
