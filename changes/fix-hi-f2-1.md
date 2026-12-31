@@ -1,1 +1,1 @@
-- Fixed: The second Hindi book for English speakers, units 1 to 8, after a second reading of units 1 to 6: the river before Kanpur is the Ganga, the rules for *-ए* and *-गे*, the date on the bill, and exercises with two right answers.
+- Fixed: The second Hindi book for English speakers, units 1 to 12, after a second reading: the river before Kanpur is the Ganga, the cat stands by the wall on the photo, the rules for *-ए*, *-गे* and *ने*, the date on the bill, and exercises with two right answers.
