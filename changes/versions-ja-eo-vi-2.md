@@ -1,1 +1,1 @@
-- Added: Japanese for Vietnamese speakers, units 4 to 10, and Esperanto for Vietnamese speakers, units 4 to 6. The dialogues are the same as in the English versions, and the explanations, exercises and culture notes are written for a Vietnamese learner.
+- Added: Japanese for Vietnamese speakers, units 4 to 10, and Esperanto for Vietnamese speakers, units 4 to 10. The dialogues are the same as in the English versions, and the explanations, exercises and culture notes are written for a Vietnamese learner.
