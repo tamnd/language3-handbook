@@ -13,11 +13,11 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Icon: the wind.'
+  en: 'Icon: wind.'
   vi: 'Biểu tượng: gió.'
   zh: 图标：风。
 people: 'no'
 language: hi
 role: icon
-sha256: dd221a9698655fcd410a24cc0ccf0dc696c2adb4646b50bc81ac409654bc8401
+sha256: 82a84fdf7c291c7ecf48b5d2463a076a0b1b10cf0e9ea7829020bf8c4d669095
 retrieved: '2026-12-31'
