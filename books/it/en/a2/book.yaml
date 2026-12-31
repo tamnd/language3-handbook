@@ -20,3 +20,4 @@ people:
   farmacista: {name: La farmacista, age: 41, voice: f4, about: "She works at the chemist's on the square. Her sister is not Rosa. She says so each day now."}
   commessa: {name: La commessa, age: 30, voice: f4, about: "She sells coats in Lecce. She knows a manager when she sees one, and says so only when asked."}
   conte: {name: Il conte, age: 84, voice: m3, about: "Aldo Neri, actor. He died in thirty-two films, and he remembers each death. Names he does not remember."}
+  portiere: {name: Il portiere, age: 52, voice: m1, about: "He keeps the keys of a small hotel in Bari. He asks everybody for a document, and he has never lost a key."}
