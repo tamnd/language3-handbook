@@ -29,3 +29,4 @@ people:
   tram: {name: Trâm, age: 26, voice: f2, about: "She has rented a room in the alley for four years. She draws the box that the form has forgotten."}
   quyen: {name: Cô Quyên, age: 51, voice: f2, about: "She sits at desk seven, between a hundred thousand files. She has read more letters than anybody, and she tells nobody what is in them."}
   leo: {name: Leo, age: 8, voice: f2, about: "The grandson of cô Tư lives in Australia. He learned his Vietnamese from Anna on the phone, and now he gives her advice in it."}
+  thu: {name: Chị Thu, age: 44, voice: f3, about: "She sells clothes at the mouth of the alley. She asks the question that all have forgotten: what do we eat for those two months?"}
