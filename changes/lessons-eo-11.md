@@ -1,0 +1,1 @@
+- Added: Unit 7 of the third Esperanto book for English speakers, *The last chapter* (level B1): a dentist who is more afraid than his patient. From here on each unit has one longer voice to hear.
