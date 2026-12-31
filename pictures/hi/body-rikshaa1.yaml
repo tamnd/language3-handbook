@@ -1,0 +1,34 @@
+id: hi/body-rikshaa1
+file: body-rikshaa1.svg
+title: 'Notionists: रिक्शा वाला'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a scarf
+width: 1581
+height: 1378
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of रिक्शा वाला: a thin man of about 40 with black hair, a moustache and a striped cloth round his neck, who shows the way.'
+  vi: 'Hình vẽ nét रिक्शा वाला (người lái xe kéo): người đàn ông gầy khoảng 40 tuổi, tóc đen, có ria mép, quàng khăn sọc, giơ tay mời đi trước.'
+  zh: रिक्शा वाला（车夫）（线条画）：四十岁左右的瘦男人，黑头发，有小胡子，脖子上围着条纹布，伸手请别人先走。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '15'
+  body: '14'
+  nose: '16'
+  brows: '06'
+  eyes: '05'
+  lips: '22'
+  beard: 09
+  gesture: waveLongArm
+sha256: ab5010e8fa3ef61659151fc0645d19cbc3f5f67c2f52715b0599811a3f576b36
+retrieved: '2026-12-31'

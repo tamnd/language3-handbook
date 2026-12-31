@@ -1,0 +1,33 @@
+id: es/face-conductor-surprised
+file: face-conductor-surprised.svg
+title: 'Notionists: El conductor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of El conductor: a driver of about 45 with a cap, a black moustache and a tie. The face is surprised.'
+  vi: 'Hình vẽ nét El conductor: tài xế khoảng 45 tuổi, đội mũ, ria mép đen, thắt cà vạt. Vẻ mặt ngạc nhiên.'
+  zh: El conductor（线条画）：四十五岁左右的司机，戴帽子，黑色小胡子，系着领带。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '05'
+  body: '20'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: 148438f30ab781c135aa90dd4b21567f9db5a873b4cce15d15f6de27a8678e01
+retrieved: '2026-12-31'

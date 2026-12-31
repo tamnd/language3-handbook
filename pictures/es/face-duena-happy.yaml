@@ -1,0 +1,33 @@
+id: es/face-duena-happy
+file: face-duena-happy.svg
+title: 'Notionists: La dueña'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cord; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of La dueña: a woman of about 48 with short dark hair, reading glasses on a cord and a jacket, who does not understand. The face is happy.'
+  vi: 'Hình vẽ nét La dueña: người phụ nữ khoảng 48 tuổi, tóc sẫm màu ngắn, đeo kính đọc sách có dây, mặc áo khoác, vẻ mặt bối rối. Vẻ mặt vui.'
+  zh: La dueña（线条画）：四十八岁左右的女人，深色短发，戴挂绳老花镜，穿外套，一脸困惑。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '11'
+  body: '16'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '11'
+sha256: dadd4250f28df106e3f1818e4a0902acc8047c3f50c1384ff7eee02443dd1c1d
+retrieved: '2026-12-31'

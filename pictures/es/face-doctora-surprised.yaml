@@ -1,0 +1,32 @@
+id: es/face-doctora-surprised
+file: face-doctora-surprised.svg
+title: 'Notionists: La doctora'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of La doctora: a woman of about 36 with short dark hair, a white coat and a stethoscope. The face is surprised.'
+  vi: 'Hình vẽ nét La doctora: người phụ nữ khoảng 36 tuổi, tóc sẫm màu ngắn, mặc áo choàng trắng, đeo ống nghe. Vẻ mặt ngạc nhiên.'
+  zh: La doctora（线条画）：三十六岁左右的女人，深色短发，穿白大褂，戴着听诊器。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '24'
+  body: '16'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: ddc3d703287c3ef48b5c82920c0ef3c7db57f03a792c4ceb085bcc1dc36d4d09
+retrieved: '2026-12-31'

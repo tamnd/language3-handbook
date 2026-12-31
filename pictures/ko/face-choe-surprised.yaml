@@ -1,0 +1,32 @@
+id: ko/face-choe-surprised
+file: face-choe-surprised.svg
+title: 'Notionists: 최 대리'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 최 대리: a woman of about 34 with long straight black hair, a dark waistcoat, who gets up quickly. The face is surprised.'
+  vi: 'Hình vẽ nét 최 대리: người phụ nữ khoảng 34 tuổi, tóc đen dài thẳng, mặc áo gi lê sẫm màu, nhanh nhẹn đứng dậy. Vẻ mặt ngạc nhiên.'
+  zh: 최 대리（崔代理）（线条画）：三十四岁左右的女人，又长又直的黑发，穿深色马甲，动作很快。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+options:
+  hair: '41'
+  body: '06'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 64251804857c35fb16a7b4a26d3fe7cc4f84a85a4d200bccfd3c8d6e8f998978
+retrieved: '2026-12-31'
