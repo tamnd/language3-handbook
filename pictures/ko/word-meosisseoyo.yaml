@@ -1,6 +1,6 @@
-id: ko/word-서명
-file: word-서명.svg
-title: 'Phosphor: pencil-simple'
+id: ko/word-meosisseoyo
+file: word-meosisseoyo.svg
+title: 'Phosphor: star'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
 licence: MIT
@@ -13,11 +13,11 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Icon: a pencil.'
-  vi: 'Biểu tượng: một cây bút chì.'
-  zh: 图标：一支铅笔。
+  en: 'Icon: a star.'
+  vi: 'Biểu tượng: một ngôi sao.'
+  zh: 图标：一颗星星。
 people: 'no'
 language: ko
 role: icon
-sha256: ebfe86f65d4e037c660c76fb63c363b147ce6fa9aee42ec38cbe53f1df66bb1a
+sha256: 5e2270bc9114d18bdde2ba8feadf62ad9e616618cf8608113e4e88d9653ac1c4
 retrieved: '2026-12-30'

@@ -96,15 +96,15 @@ word-choinjong: {show: "an icon: a bell", search: [icon]}
 word-taepung: {show: "an icon: wind", search: [icon]}
 word-cheongso: {show: "an icon: a broom", search: [icon]}
 face-jigwon: {show: "a drawn woman of 33, Korean, neat short hair, a dark blue office jacket, a rubber finger cap, a patient smile", search: [drawing]}
-word-목록: {show: "an icon: a notebook", search: [icon]}
-word-계좌: {show: "an icon: a bank", search: [icon]}
-word-서명: {show: "an icon: a pencil", search: [icon]}
-word-멋있어요: {show: "an icon: a star", search: [icon]}
-word-화면: {show: "an icon: a television", search: [icon]}
-word-상: {show: "an icon: a present", search: [icon]}
-word-한복: {show: "an icon: a dress", search: [icon]}
-word-보름달: {show: "an icon: the moon", search: [icon]}
-word-공항: {show: "an icon: an airplane", search: [icon]}
-word-발표: {show: "an icon: a teacher in front of a board", search: [icon]}
-word-확인해요: {show: "an icon: an eye", search: [icon]}
-word-박물관: {show: "an icon: an office building", search: [icon]}
+word-mongnok: {show: "an icon: a notebook", search: [icon]}
+word-gyejwa: {show: "an icon: a bank", search: [icon]}
+word-seomyeong: {show: "an icon: a pencil", search: [icon]}
+word-meosisseoyo: {show: "an icon: a star", search: [icon]}
+word-hwamyeon: {show: "an icon: a television", search: [icon]}
+word-sang: {show: "an icon: a present", search: [icon]}
+word-hanbok: {show: "an icon: a dress", search: [icon]}
+word-boreumdal: {show: "an icon: the moon", search: [icon]}
+word-gonghang: {show: "an icon: an airplane", search: [icon]}
+word-balpyo: {show: "an icon: a teacher in front of a board", search: [icon]}
+word-hwaginhaeyo: {show: "an icon: an eye", search: [icon]}
+word-bangmulgwan: {show: "an icon: an office building", search: [icon]}

@@ -1,6 +1,6 @@
-id: ko/word-멋있어요
-file: word-멋있어요.svg
-title: 'Phosphor: star'
+id: ko/word-hwamyeon
+file: word-hwamyeon.svg
+title: 'Phosphor: television'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
 licence: MIT
@@ -13,11 +13,11 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Icon: a star.'
-  vi: 'Biểu tượng: một ngôi sao.'
-  zh: 图标：一颗星星。
+  en: 'Icon: a television.'
+  vi: 'Biểu tượng: một cái ti vi.'
+  zh: 图标：一台电视机。
 people: 'no'
 language: ko
 role: icon
-sha256: 5e2270bc9114d18bdde2ba8feadf62ad9e616618cf8608113e4e88d9653ac1c4
+sha256: 06c18910ae5faf2c1afe92b9767640d1c30667f5872ec96e6759e432af624e0c
 retrieved: '2026-12-30'

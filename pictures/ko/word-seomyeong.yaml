@@ -1,6 +1,6 @@
-id: ko/word-상
-file: word-상.svg
-title: 'Phosphor: gift'
+id: ko/word-seomyeong
+file: word-seomyeong.svg
+title: 'Phosphor: pencil-simple'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
 licence: MIT
@@ -13,11 +13,11 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Icon: a present.'
-  vi: 'Biểu tượng: một món quà.'
-  zh: 图标：一份礼物。
+  en: 'Icon: a pencil.'
+  vi: 'Biểu tượng: một cây bút chì.'
+  zh: 图标：一支铅笔。
 people: 'no'
 language: ko
 role: icon
-sha256: 2fd0affbab805681d9b5683107024173af740518549c040c7df7328e0dfff6c4
+sha256: ebfe86f65d4e037c660c76fb63c363b147ce6fa9aee42ec38cbe53f1df66bb1a
 retrieved: '2026-12-30'

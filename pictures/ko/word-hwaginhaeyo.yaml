@@ -1,6 +1,6 @@
-id: ko/word-박물관
-file: word-박물관.svg
-title: 'Phosphor: building-office'
+id: ko/word-hwaginhaeyo
+file: word-hwaginhaeyo.svg
+title: 'Phosphor: eye'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
 licence: MIT
@@ -13,11 +13,11 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Icon: an office building.'
-  vi: 'Biểu tượng: tòa nhà văn phòng.'
-  zh: 图标：办公楼。
+  en: 'Icon: an eye.'
+  vi: 'Biểu tượng: một con mắt.'
+  zh: 图标：一只眼睛。
 people: 'no'
 language: ko
 role: icon
-sha256: aad0a3d3ca2990d50c7283aa8e5e1cc7cca3c20863a4d1e4c5a0c984fcf26364
+sha256: f8e727302e7db69eeddff2f63b2f90cee7269dda09a8ed4dc1e5b28871876dd1
 retrieved: '2026-12-30'

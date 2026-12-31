@@ -1,6 +1,6 @@
-id: ko/word-발표
-file: word-발표.svg
-title: 'Phosphor: chalkboard-teacher'
+id: ko/word-bangmulgwan
+file: word-bangmulgwan.svg
+title: 'Phosphor: building-office'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
 licence: MIT
@@ -13,11 +13,11 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Icon: a teacher in front of a board.'
-  vi: 'Biểu tượng: giáo viên đứng trước bảng.'
-  zh: 图标：黑板前的老师。
+  en: 'Icon: an office building.'
+  vi: 'Biểu tượng: tòa nhà văn phòng.'
+  zh: 图标：办公楼。
 people: 'no'
 language: ko
 role: icon
-sha256: 485e5a156b5519be2e2a26b73428db8806ad4f27b63975273f399a3371a97b25
+sha256: aad0a3d3ca2990d50c7283aa8e5e1cc7cca3c20863a4d1e4c5a0c984fcf26364
 retrieved: '2026-12-30'

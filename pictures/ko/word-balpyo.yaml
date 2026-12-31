@@ -1,6 +1,6 @@
-id: ko/word-한복
-file: word-한복.svg
-title: 'Phosphor: dress'
+id: ko/word-balpyo
+file: word-balpyo.svg
+title: 'Phosphor: chalkboard-teacher'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
 licence: MIT
@@ -13,11 +13,11 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Icon: a dress.'
-  vi: 'Biểu tượng: một cái váy liền.'
-  zh: 图标：一条连衣裙。
+  en: 'Icon: a teacher in front of a board.'
+  vi: 'Biểu tượng: giáo viên đứng trước bảng.'
+  zh: 图标：黑板前的老师。
 people: 'no'
 language: ko
 role: icon
-sha256: c5b2e06b77d2a0863a93ef95d58080f466d22407aaaa695b431fdddac410bace
+sha256: 485e5a156b5519be2e2a26b73428db8806ad4f27b63975273f399a3371a97b25
 retrieved: '2026-12-30'
