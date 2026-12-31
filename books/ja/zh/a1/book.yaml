@@ -7,6 +7,9 @@ title: 写给中文读者的日语书
 subtitle: 隔壁的澡堂
 state: draft
 cover: cover
+charts:
+  - {kind: hiragana, title: 平假名表, about: "小数字标出每一笔的起点和先后。括号里的音属于旧字，现在只在名字里见到。"}
+  - {kind: katakana, title: 片假名表, about: "小数字标出每一笔的起点和先后。括号里的音属于旧字，现在只在名字里见到。"}
 people:
   emma: {name: 艾玛, age: 29, voice: f1, about: "*エマ*。给童书画插图，住在东京一家澡堂隔壁，自己家的浴室坏了。听不懂的时候，她也说 *はい*（是）。她跟妈妈说过，自己会日语。"}
   haru: {name: Haru, age: 22, voice: m1, about: "*はる*。白天上学，晚上在澡堂帮忙。他想去很远的地方待一年，在家里却开不了口。"}
