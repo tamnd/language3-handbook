@@ -97,7 +97,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: vowels through the nose. Real: the board of the cart. Culture: painters of signs, and one speech with two scripts.
 - Surprise: The old board has a fish with a red *मे* in it.
 
-### 2. मेरी? मेरी! (written)
+### 2. मेरा? मेरी! (written)
 
 - Goal: say whose it is and if it is good, and thank for tea.
 - Happens: The stall of Bablu gets the name *मेरी चाय*, "My Tea". Tara says *मेरा चाय*, the street corrects her with *मेरी चाय!*, and she thinks that everybody wants her tea.

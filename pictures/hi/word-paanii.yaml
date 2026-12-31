@@ -1,5 +1,5 @@
-id: all/icon-drop
-file: icon-drop.svg
+id: hi/word-paanii
+file: word-paanii.svg
 title: 'Phosphor: drop'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
@@ -17,7 +17,7 @@ alt:
   vi: 'Biểu tượng: một giọt nước.'
   zh: 图标：一滴水。
 people: 'no'
-language: all
+language: hi
 role: icon
 sha256: b11e93210829284188088a8808b6b1a330c0921f79a28ec62240da53a4f30612
 retrieved: '2026-12-30'

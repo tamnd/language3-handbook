@@ -1,5 +1,5 @@
-id: all/icon-ear
-file: icon-ear.svg
+id: hi/word-kaan
+file: word-kaan.svg
 title: 'Phosphor: ear'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
@@ -17,7 +17,7 @@ alt:
   vi: 'Biểu tượng: một cái tai.'
   zh: 图标：一只耳朵。
 people: 'no'
-language: all
+language: hi
 role: icon
 sha256: a0bb11dddd7f34055f98e7f92ad83abe00a977d1f49499f6227da1a40558bb63
 retrieved: '2026-12-30'

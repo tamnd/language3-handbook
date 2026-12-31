@@ -1,5 +1,5 @@
-id: all/icon-coffee
-file: icon-coffee.svg
+id: hi/word-chaay
+file: word-chaay.svg
 title: 'Phosphor: coffee'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
@@ -17,7 +17,7 @@ alt:
   vi: 'Biểu tượng: một tách cà phê nóng.'
   zh: 图标：一杯热咖啡。
 people: 'no'
-language: all
+language: hi
 role: icon
 sha256: 398a56c88e8652c2f7b41ee33af715fabaf19d6da4fe758fffee84cff49f5db5
 retrieved: '2026-12-30'

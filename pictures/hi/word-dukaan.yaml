@@ -1,5 +1,5 @@
-id: all/icon-storefront
-file: icon-storefront.svg
+id: hi/word-dukaan
+file: word-dukaan.svg
 title: 'Phosphor: storefront'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
@@ -17,7 +17,7 @@ alt:
   vi: 'Biểu tượng: một cửa hàng nhỏ.'
   zh: 图标：一家小商店。
 people: 'no'
-language: all
+language: hi
 role: icon
 sha256: 5b5e70e9b76f083e6c914cb15fff547280b0f1dd8efee85cbb170a43e4fadb30
 retrieved: '2026-12-30'

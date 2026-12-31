@@ -1,5 +1,5 @@
-id: all/icon-cat
-file: icon-cat.svg
+id: hi/word-billii
+file: word-billii.svg
 title: 'Phosphor: cat'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
@@ -17,7 +17,7 @@ alt:
   vi: 'Biểu tượng: mặt mèo.'
   zh: 图标：猫脸。
 people: 'no'
-language: all
+language: hi
 role: icon
 sha256: 6109fa6973c1be69bb00b144547c583c7241b163573969855aea6ac68e08cc19
 retrieved: '2026-12-30'
