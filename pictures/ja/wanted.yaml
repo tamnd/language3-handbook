@@ -50,3 +50,4 @@ word-inu: {show: "an icon: a dog", search: [icon]}
 word-ame: {show: "an icon: a cloud with rain", search: [icon]}
 word-denwa: {show: "an icon: a telephone", search: [icon]}
 word-hikouki: {show: "an icon: an airplane", search: [icon]}
+word-te: {show: "an icon: a hand", search: [icon]}
