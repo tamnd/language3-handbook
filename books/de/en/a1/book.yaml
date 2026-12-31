@@ -17,4 +17,5 @@ people:
   jana: {name: Jana, age: 41, voice: f2, about: "The bakery is hers. What she does not dare to say to a person, she writes on a sign. She has many signs."}
   amara: {name: Amara, age: 33, voice: f3, about: "A nurse from Enugu in Nigeria, always on nights. Your morning is her evening, and she can sleep on any chair."}
   ionut: {name: Ionuț, age: 52, voice: m2, about: "A builder from Sibiu in Romania. He comes for twelve rolls and repairs what is loose, also when nobody has asked him."}
+  emil: {name: Emil, age: 8, voice: m3, about: "Jana's son. He corrects each wrong article, and he is right."}
   schulz: {name: Frau Schulz, age: 79, voice: f4, about: "The neighbour. She says 'as always, please' and thinks that all people know what that is."}

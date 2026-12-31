@@ -1,0 +1,1 @@
+- Added: units 7 to 10 of the first German book, for English speakers.
