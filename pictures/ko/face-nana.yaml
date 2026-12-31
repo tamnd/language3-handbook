@@ -1,0 +1,32 @@
+id: ko/face-nana
+file: face-nana.svg
+title: 'Notionists: Nana'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nana: a woman of about 25 with straight black hair to the chin and a shirt with two pens in the pocket.'
+  vi: 'Hình vẽ nét Nana: cô gái khoảng 25 tuổi, tóc đen thẳng ngang cằm, áo sơ mi có hai cây bút trong túi.'
+  zh: Nana（线条画）：二十五岁左右的女人，黑色直发到下巴，衬衫口袋里有两支笔。
+people: 'no'
+language: ko
+role: face
+mood: normal
+options:
+  hair: '43'
+  body: '25'
+  nose: '17'
+  brows: 09
+  eyes: '05'
+  lips: '21'
+sha256: 10485b0fa0927d36037a60eff4d038dbf7941e8d860c8ae5748715f5bfc1ad88
+retrieved: '2026-12-31'

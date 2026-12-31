@@ -1,0 +1,23 @@
+id: sjn/word-teng-card
+file: word-teng-card.svg
+title: 'Tengwar: Pedo mellon a minno'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 371
+height: 447
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word Pedo mellon a minno in tengwar.'
+  vi: 'Từ Pedo mellon a minno viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 Pedo mellon a minno。
+people: 'no'
+language: sjn
+role: icon
+sha256: cf7b22282044c4b986f9adfcd5c2525df0131ae6ad7973b5a9bf9a3310332121
+retrieved: '2026-12-31'

@@ -1,0 +1,23 @@
+id: sjn/word-teng-brui
+file: word-teng-brui.svg
+title: 'Tengwar: brui'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 163
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word brui in tengwar.'
+  vi: 'Từ brui viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 brui。
+people: 'no'
+language: sjn
+role: icon
+sha256: 04e2370ea93b6bd7efd4273a0efc541af9ff77ef37286d3cc87865f5479c0c7a
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: ko/face-fixer
+file: face-fixer.svg
+title: 'Notionists: the man who repairs the window'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the man who repairs the window: a man of about 55 with a cap and a black waistcoat over a T-shirt.'
+  vi: 'Hình vẽ nét chú thợ sửa cửa sổ: người đàn ông khoảng 55 tuổi, đội mũ lưỡi trai, mặc áo ghi lê đen ngoài áo thun.'
+  zh: 修窗户的师傅（线条画）：五十五岁左右的男人，戴帽子，T恤外面穿黑色背心。
+people: 'no'
+language: ko
+role: face
+mood: normal
+options:
+  hair: hat
+  body: '06'
+  nose: '18'
+  brows: 08
+  eyes: '04'
+  lips: '21'
+sha256: 96d046fd87f571bca50bec353f62baf301ae633327bdfe5b510b613bcaccb031
+retrieved: '2026-12-31'

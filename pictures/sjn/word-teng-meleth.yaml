@@ -1,0 +1,23 @@
+id: sjn/word-teng-meleth
+file: word-teng-meleth.svg
+title: 'Tengwar: meleth'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 315
+height: 157
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word meleth in tengwar.'
+  vi: 'Từ meleth viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 meleth。
+people: 'no'
+language: sjn
+role: icon
+sha256: 79a70bae15a8dbb13a9f4898cb38c2a88c8aa5b8f4a9fdd27a32e9f5a3cc967f
+retrieved: '2026-12-31'

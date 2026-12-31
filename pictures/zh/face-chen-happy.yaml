@@ -1,0 +1,32 @@
+id: zh/face-chen-happy
+file: face-chen-happy.svg
+title: 'Notionists: Auntie Chen'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Auntie Chen: a woman of about 60 with grey curls and a blouse with flowers. The face is happy.'
+  vi: 'Hình vẽ nét cô Trần: người phụ nữ khoảng 60 tuổi, tóc bạc xoăn, mặc áo có hoa. Vẻ mặt vui.'
+  zh: 陈阿姨（线条画）：六十岁左右的女人，灰白色卷发，穿花衬衫。表情高兴。
+people: 'no'
+language: zh
+role: face
+mood: happy
+options:
+  hair: '20'
+  body: '15'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 31d4e1e4780ac5f7d5f758f07c3bafc833c607a8c3b6430a762b26dfe319a229
+retrieved: '2026-12-30'

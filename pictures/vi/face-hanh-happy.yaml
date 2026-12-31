@@ -1,0 +1,32 @@
+id: vi/face-hanh-happy
+file: face-hanh-happy.svg
+title: 'Notionists: Hạnh'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hạnh: a woman of about 38 with black hair tied at the back and an apron. The face is happy.'
+  vi: 'Hình vẽ nét chị Hạnh: người phụ nữ khoảng 38 tuổi, tóc đen buộc sau gáy, đeo tạp dề. Vẻ mặt vui.'
+  zh: Hạnh（线条画）：三十八岁左右的女人，黑发扎在脑后，围着围裙。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '39'
+  body: '21'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 20ac65749a6cba5e797fa6b137b0b542beb8e7f3dc4f367142f84fc8f790f1e5
+retrieved: '2026-12-31'

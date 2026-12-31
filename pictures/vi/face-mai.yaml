@@ -1,0 +1,32 @@
+id: vi/face-mai
+file: face-mai.svg
+title: 'Notionists: Mai'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mai: a woman of about 30 with a high black ponytail and an open jacket.'
+  vi: 'Hình vẽ nét chị Mai: người phụ nữ khoảng 30 tuổi, tóc đen buộc cao, áo khoác mở.'
+  zh: Mai（线条画）：三十岁左右的女人，黑发高高扎成马尾，外套敞开。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '47'
+  body: '10'
+  nose: '16'
+  brows: '10'
+  eyes: '05'
+  lips: '21'
+sha256: 36062dfd6ab249819170390ce4da4318b32de184d7d45588b84fc08f642cc07b
+retrieved: '2026-12-31'

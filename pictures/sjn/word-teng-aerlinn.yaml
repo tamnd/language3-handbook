@@ -1,0 +1,23 @@
+id: sjn/word-teng-aerlinn
+file: word-teng-aerlinn.svg
+title: 'Tengwar: aerlinn'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 356
+height: 152
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word aerlinn in tengwar.'
+  vi: 'Từ aerlinn viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 aerlinn。
+people: 'no'
+language: sjn
+role: icon
+sha256: e76041bd3c817bd779abf084b47b268fe40f7f4a5b10ed430982cea33f4713fb
+retrieved: '2026-12-31'

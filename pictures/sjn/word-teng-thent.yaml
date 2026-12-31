@@ -1,0 +1,23 @@
+id: sjn/word-teng-thent
+file: word-teng-thent.svg
+title: 'Tengwar: thent'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word thent in tengwar.'
+  vi: 'Từ thent viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 thent。
+people: 'no'
+language: sjn
+role: icon
+sha256: d6819c7581cfe3d5dae96ebe083c59cfe049b06c4a06d78baa12cdeb9392e199
+retrieved: '2026-12-31'

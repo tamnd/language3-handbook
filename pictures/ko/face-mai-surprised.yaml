@@ -1,0 +1,32 @@
+id: ko/face-mai-surprised
+file: face-mai-surprised.svg
+title: 'Notionists: Mai'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mai: a woman of about 23 with long black hair and a hooded jumper. The face is surprised.'
+  vi: 'Hình vẽ nét Mai: cô gái khoảng 23 tuổi, tóc đen dài, mặc áo có mũ. Vẻ mặt ngạc nhiên.'
+  zh: Mai（线条画）：二十三岁左右的女人，黑色长发，穿连帽衫。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+options:
+  hair: '28'
+  body: '23'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 93c18fbe9f95422eb0cf8023c6d3a66f4279de199fc480e2a38999eee2843681
+retrieved: '2026-12-31'

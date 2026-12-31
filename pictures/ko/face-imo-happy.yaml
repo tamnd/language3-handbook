@@ -1,0 +1,32 @@
+id: ko/face-imo-happy
+file: face-imo-happy.svg
+title: 'Notionists: the owner of the house'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of glasses on the hair
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the owner of the house: a woman of about 74 with short white curls, glasses pushed up on her hair and a blouse with flowers. The face is happy.'
+  vi: 'Hình vẽ nét bà chủ nhà: người phụ nữ khoảng 74 tuổi, tóc bạc xoăn ngắn, kính đẩy lên tóc, mặc áo có hoa. Vẻ mặt vui.'
+  zh: 房东阿姨（线条画）：七十四岁左右的女人，白色短卷发，眼镜推在头上，穿花衬衫。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '22'
+  body: '15'
+  nose: '02'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: 754721b2bdcf0afc16073039323ba84f752dfa1e48433282ca181f6095a28b68
+retrieved: '2026-12-31'

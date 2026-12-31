@@ -7,9 +7,9 @@ licence: CC0 1.0
 licence_url: https://creativecommons.org/publicdomain/zero/1.0/
 made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
 made_with_url: https://github.com/dicebear/dicebear
-changes: Parts put together, cut to size; hair white with a black line
-width: 1581
-height: 1500
+changes: Parts put together, cut to size; hair white with a black line; smaller body and a lower face for a child; drawn in another size
+width: 1333
+height: 1358
 focus:
 - 0.5
 - 0.5
@@ -29,5 +29,5 @@ options:
   eyes: '05'
   lips: '14'
   gesture: waveLongArm
-sha256: bcc5be6f48f77a972a455e4d8cbae1dd567255c61e3bffd0738d2d165e16c244
-retrieved: '2026-12-30'
+sha256: 3e1e2178bd2216782322eb8ecf3b9647ca74a5f663f44ed3702ecf1fb02df2d9
+retrieved: '2026-12-31'

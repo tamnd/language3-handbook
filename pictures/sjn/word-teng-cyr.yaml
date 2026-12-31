@@ -1,0 +1,23 @@
+id: sjn/word-teng-cyr
+file: word-teng-cyr.svg
+title: 'Tengwar: cŷr'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 146
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word cŷr in tengwar.'
+  vi: 'Từ cŷr viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 cŷr。'
+people: 'no'
+language: sjn
+role: icon
+sha256: cec1c4f61b2cc96153bbd135d026dd758c0e8940423ddfc44deef7c72907e379
+retrieved: '2026-12-31'

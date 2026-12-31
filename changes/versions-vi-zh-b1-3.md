@@ -1,0 +1,1 @@
+- Added: Units 13 to 18 of the third Vietnamese course book for Chinese speakers: three minutes that a stretcher lost, a bill of twenty-eight million, a girl who wants to paint, a feast for a grandfather, a meeting without a vote and a gate that stays.

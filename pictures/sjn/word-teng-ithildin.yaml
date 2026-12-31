@@ -1,0 +1,23 @@
+id: sjn/word-teng-ithildin
+file: word-teng-ithildin.svg
+title: 'Tengwar: ithildin'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, mode of Beleriand'
+changes: None
+width: 471
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word ithildin in tengwar.'
+  vi: 'Từ ithildin viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 ithildin。
+people: 'no'
+language: sjn
+role: icon
+sha256: 903bd0a2ae9c77343591678ece5d10c6f320e2e06b16ef53b824c3fbc7ddd101
+retrieved: '2026-12-31'
