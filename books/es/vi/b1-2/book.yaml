@@ -19,3 +19,4 @@ people:
   beto: {name: Beto, age: 41, voice: m2, about: "Anh có quầy taco ở góc phố. Tin gì cũng ghé quầy của anh trước, ăn hai cái taco rồi mới đi tiếp."}
   memo: {name: Memo, age: 42, voice: m2, about: "Anh lái xe thu mua đồ cũ. Anh ít nói. Nhưng chuyện nghe từ người khác thì anh kể rất chắc chắn."}
   nina: {name: Luz María, age: 8, voice: f1, about: "Cô bé có cây bút chì đỏ và một bệnh khó chữa: thấy gì nói nấy."}
+  cinta: {name: La cinta, voice: m1, about: "Cuốn băng thứ một nghìn hai trăm. Nó dài bốn giây và biết đúng một từ."}
