@@ -1,0 +1,1 @@
+- Added: unit 7 of the second German book for English speakers, *Zu wenig Salz* (A2).

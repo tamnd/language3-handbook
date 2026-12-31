@@ -21,3 +21,4 @@ people:
   emil: {name: Emil, age: 8, voice: m3, about: "Jana's son. He knows each article, and this time it does not help."}
   kunde: {name: Kunde, voice: m1, about: "A customer. He is polite, and thirsty."}
   kundin: {name: Kundin, voice: f3, about: "A customer. She finds everything interesting."}
+  vermieter: {name: Vermieter, voice: m2, about: "A man with a room to let. He says that the room is quiet."}
