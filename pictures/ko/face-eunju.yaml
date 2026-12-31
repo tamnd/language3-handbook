@@ -1,0 +1,33 @@
+id: ko/face-eunju
+file: face-eunju.svg
+title: 'Notionists: 은주'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a cord; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 은주: a woman of about 55 with short grey hair, glasses on a cord and a shirt.'
+  vi: 'Hình vẽ nét 은주: người phụ nữ khoảng 55 tuổi, tóc ngắn hoa râm, đeo kính có dây, mặc áo sơ mi.'
+  zh: 은주（线条画）：五十五岁左右的女人，灰白短发，戴挂绳眼镜，穿衬衫。
+people: 'no'
+language: ko
+role: face
+mood: normal
+options:
+  hair: '11'
+  body: '14'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  glasses: 08
+sha256: 2f87be189fb43a7f814079f63cbbf42d5b23d01b3e1b51c1ac20f5dd914bdf29
+retrieved: '2026-12-31'

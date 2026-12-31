@@ -1,0 +1,32 @@
+id: es/face-paz-happy
+file: face-paz-happy.svg
+title: 'Notionists: Señora Paz'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a necklace
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Señora Paz: a woman of about 63 with grey hair in a neat bun and a pearl necklace, who is tired of noise. The face is happy.'
+  vi: 'Hình vẽ nét Señora Paz: người phụ nữ khoảng 63 tuổi, tóc bạc búi gọn, đeo chuỗi ngọc trai, mệt mỏi vì tiếng ồn. Vẻ mặt vui.'
+  zh: Señora Paz（线条画）：六十三岁左右的女人，花白头发整齐地盘起，戴珍珠项链，受够了噪音。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '30'
+  body: '21'
+  nose: '17'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: ff84cc3a8fcb44b3f4122b7d30e666d9c3d0dff2afe58007f84489085bab469d
+retrieved: '2026-12-31'

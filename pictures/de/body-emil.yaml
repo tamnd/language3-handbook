@@ -1,0 +1,33 @@
+id: de/body-emil
+file: body-emil.svg
+title: 'Notionists: Emil'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; smaller body and a lower face for a child; drawn in another size; own drawing of freckles
+width: 1261
+height: 1204
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Emil: a boy of about 8 with untidy light hair and a school backpack, who raises one finger.'
+  vi: 'Hình vẽ nét Emil: cậu bé khoảng 8 tuổi, tóc sáng màu bù xù, đeo cặp sách, giơ một ngón tay.'
+  zh: Emil（线条画）：八岁左右的男孩，浅色头发乱蓬蓬的，背着书包，竖着一根手指。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '42'
+  body: '01'
+  nose: '13'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+  gesture: pointLongArm
+sha256: 0c373525aac76c42c59c44a97a394f3bbb6c1ba9159c16dac4082be3a0d9886b
+retrieved: '2026-12-31'

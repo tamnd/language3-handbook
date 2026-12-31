@@ -1,0 +1,32 @@
+id: fr/face-costa-surprised
+file: face-costa-surprised.svg
+title: 'Notionists: Madame Costa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a wrench
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Madame Costa: a plumber of about 45 with a black ponytail and a large wrench. The face is surprised.'
+  vi: 'Hình vẽ nét bà Costa: người phụ nữ thợ ống nước khoảng 45 tuổi, tóc đen buộc đuôi ngựa, cầm cờ lê lớn. Vẻ mặt ngạc nhiên.'
+  zh: 科斯塔女士（线条画）：四十五岁左右的女水管工，黑色马尾，拿着大扳手。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '39'
+  body: '13'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 4ac6b1f11e55170ba1667f1d7f2ca51a9b669a6e3eb45f4d64c27923db2660c4
+retrieved: '2026-12-31'
