@@ -1,0 +1,32 @@
+id: vi/face-giamdoc-happy
+file: face-giamdoc-happy.svg
+title: 'Notionists: the director'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the director: a woman with black hair to the shoulders, a dark jacket and an open face. The face is happy.'
+  vi: 'Hình vẽ nét giám đốc: người phụ nữ tóc đen ngang vai, mặc áo khoác sẫm màu, nét mặt cởi mở. Vẻ mặt vui.'
+  zh: 经理（线条画）：黑发到肩膀的女人，穿深色外套，神情爽朗。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '10'
+  body: 08
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 4f6dbe86ec3bf39b00bd6892bdeeca5ce5998019136ad7988299a8717bba1e0c
+retrieved: '2026-12-31'

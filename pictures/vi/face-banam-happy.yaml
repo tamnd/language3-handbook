@@ -1,0 +1,32 @@
+id: vi/face-banam-happy
+file: face-banam-happy.svg
+title: 'Notionists: Bà Năm'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bà Năm: a woman of about 70 with grey hair in a knot and a patterned blouse, who sees everything. The face is happy.'
+  vi: 'Hình vẽ nét Bà Năm: bà cụ khoảng 70 tuổi, tóc bạc búi sau gáy, mặc áo bà ba có họa tiết, cái gì cũng thấy. Vẻ mặt vui.'
+  zh: Bà Năm（线条画）：七十岁左右的老太太，花白头发盘在脑后，穿花纹上衣，什么都看在眼里。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '30'
+  body: '22'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: e43ec0e400b46d51f0634d15a19af6d0adafbdb22a244fda9c488bd6a3895063
+retrieved: '2026-12-31'

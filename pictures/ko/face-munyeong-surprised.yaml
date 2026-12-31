@@ -1,0 +1,33 @@
+id: ko/face-munyeong-surprised
+file: face-munyeong-surprised.svg
+title: 'Notionists: 문영'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a hat; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 문영: a man of about 80 with a hat, white hair, glasses and a jacket, who smiles. The face is surprised.'
+  vi: 'Hình vẽ nét 문영: ông cụ khoảng 80 tuổi, đội mũ, tóc bạc, đeo kính, mặc áo khoác, đang cười. Vẻ mặt ngạc nhiên.'
+  zh: 문영（线条画）：八十岁左右的老爷爷，戴帽子，白头发，戴眼镜，穿外套，笑眯眯的。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+options:
+  hair: '05'
+  body: '05'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 6ec900b64f5f2889c9f0c309c10accea25ba441630391fb46ef01a9011449bd7
+retrieved: '2026-12-31'

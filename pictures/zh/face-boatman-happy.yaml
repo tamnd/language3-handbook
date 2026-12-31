@@ -1,0 +1,33 @@
+id: zh/face-boatman-happy
+file: face-boatman-happy.svg
+title: 'Notionists: the boatman'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a rope; own drawing of a hat of leaves
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the boatman: a man with a hat of leaves, a grey moustache and a rope over his shoulder. The face is happy.'
+  vi: 'Hình vẽ nét ông lái thuyền: người đàn ông đội nón lá, ria mép bạc, vác dây thừng trên vai. Vẻ mặt vui.'
+  zh: 船老大（线条画）：戴斗笠的男人，花白的小胡子，肩上挎着绳子。表情高兴。
+people: 'no'
+language: zh
+role: face
+mood: happy
+options:
+  hair: '05'
+  body: '13'
+  nose: '19'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  beard: '10'
+sha256: 85951402e60b42c8913ef9101362624bb1e9d6178b74518c202a4cbfc464b1a0
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: ja/body-sensei
+file: body-sensei.svg
+title: 'Notionists: the doctor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a stethoscope; own drawing of a mask
+width: 1413
+height: 1413
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the doctor: a doctor of about 78 with white hair, a white coat, a stethoscope and a mask.'
+  vi: 'Hình vẽ nét bác sĩ: bác sĩ khoảng 78 tuổi, tóc bạc, mặc áo choàng trắng, đeo ống nghe và khẩu trang.'
+  zh: 医生（线条画）：七十八岁左右的医生，白头发，穿白大褂，戴着听诊器和口罩。
+people: 'no'
+language: ja
+role: body
+mood: normal
+options:
+  hair: '06'
+  body: '16'
+  nose: '18'
+  brows: '12'
+  eyes: '04'
+  lips: '22'
+sha256: 431382cc7083ca698c666b1c4ae6707c38b1cb897aa9fda83d19282342b7771a
+retrieved: '2026-12-31'

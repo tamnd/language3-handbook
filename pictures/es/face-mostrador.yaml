@@ -1,0 +1,32 @@
+id: es/face-mostrador
+file: face-mostrador.svg
+title: 'Notionists: La empleada'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a small scarf
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of La empleada: a woman of about 34 with a smooth ponytail, a shirt and a small scarf, who smiles politely.'
+  vi: 'Hình vẽ nét La empleada: người phụ nữ khoảng 34 tuổi, tóc buộc đuôi ngựa mượt, mặc áo sơ mi, thắt khăn nhỏ, cười lịch sự.'
+  zh: La empleada（线条画）：三十四岁左右的女人，头发扎成光滑的马尾，穿衬衫，系着小丝巾，礼貌地微笑。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: '47'
+  body: '14'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: f815692bd43cf05ac9d3f090a6b66883cce50d0df9bd472730374bcb4781fd71
+retrieved: '2026-12-31'

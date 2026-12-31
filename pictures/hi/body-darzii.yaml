@@ -1,0 +1,33 @@
+id: hi/body-darzii
+file: body-darzii.svg
+title: 'Notionists: दर्ज़ी'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of glasses on the hair; own drawing of a measuring tape
+width: 1352
+height: 1479
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of दर्ज़ी: a man of about 60 with grey hair, a grey beard, glasses on his forehead and a tape measure round his neck.'
+  vi: 'Hình vẽ nét दर्ज़ी (thợ may): người đàn ông khoảng 60 tuổi, tóc và râu bạc, kính đẩy lên trán, đeo thước dây quanh cổ.'
+  zh: दर्ज़ी（裁缝）（线条画）：六十岁左右的男人，头发胡子花白，眼镜推在额头上，脖子上挂着软尺。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '13'
+  body: '14'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  beard: '02'
+sha256: 4b554a502025d36e774e1255056bfa8f233bde87fb593ec296a40fab4cb960fd
+retrieved: '2026-12-31'
