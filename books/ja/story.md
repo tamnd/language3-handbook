@@ -49,11 +49,11 @@ Each small thing is a person, and the key is the name. The book never explains i
 
 ## Who speaks how
 
-- Emma uses *です* and *ます* with everybody. From unit 13 she uses the plain form with Haru, and with nobody else.
-- Haru uses *です* and *ます* with Emma until unit 13, then the plain form. To his grandmother he always speaks plainly and says *ばあちゃん*. To guests he is polite.
-- Mrs Tanaka uses *です* and *ます* with *ね* and *よ* with guests and with Emma, and speaks plainly to Haru. She says *エマさん* until the end.
+- Emma uses *です* and *ます* with everybody in the first book. From unit 13 she hears short words (*うん, ううん*) and says them to Haru. Whole sentences in the plain form begin in the second book.
+- Haru uses *です* and *ます* with Emma, with guests and, from unit 13, in whole sentences to his grandmother too. A beginner has only this form. He calls her *おばあちゃん* (in unit 2 *ばあちゃん*).
+- Mrs Tanaka uses *です* and *ます* with *ね* and *よ* with guests, with Emma and with Haru. Short words to Haru can be plain (*{大丈夫|だいじょうぶ}？*). She says *エマさん* until the end.
 - Mr Mori speaks in pieces: *どうも。 ……{水|みず}。 ……ねこ。* His whole sentences are rare, so each one is an event: units 3, 10, 17 and 20.
-- All use the family name and *さん*, but *エマさん* and *はるさん*. In plain speech from unit 13 it is *はる* and *エマ*. Nobody says *あなた*.
+- All use the family name and *さん*, but *エマさん* and *はるさん*. It stays so to the end of the book. Nobody says *あなた*.
 - Before unit 13 a plain form can stand in a line of Haru to his grandmother, with a gloss and no rule.
 
 ## The language
@@ -83,11 +83,11 @@ Each small thing is a person, and the key is the name. The book never explains i
 | 13 | *{火|か} {水|みず} {土|ど}* to write, *{金|きん} {今|いま}* to read |
 | 14 | *{人|ひと} {手|て}* to write, *{好|す} {春|はる} {書|か} {読|よ}* to read |
 | 15 | *{大|おお} {小|ちい} {古|ふる}* to write, *{新|あたら} {高|たか} {安|やす}* to read |
-| 16 | *{昨|さく} {朝|あさ} {昼|ひる} {夜|よる} {店|みせ} {休|やす} {雨|あめ} {天|てん}* |
-| 17 | *{紙|かみ} {写|しゃ} {真|しん} {待|ま} {言|い} {持|も} {名|な} {前|まえ}* |
-| 18 | *{男|おとこ} {女|おんな} {田|た} {私|わたし} {青|あお} {赤|あか} {白|しろ} {色|いろ}* |
-| 19 | *{目|め} {耳|みみ} {足|あし} {頭|あたま} {体|からだ} {薬|くすり} {医|い} {者|しゃ}* |
-| 20 | *{母|はは} {馬|うま} {英|えい} {語|ご} {国|くに} {円|えん} {湯|ゆ} {友|とも}* |
+| 16 | *{休|やす} {雨|あめ} {天|てん} {店|みせ}* to write, *{昨|さく} {朝|あさ} {昼|ひる} {夜|よる}* to read |
+| 17 | *{名|な} {前|まえ} {言|い} {少|すこ}* to write, *{待|ま} {開|あ} {紙|かみ}* to read |
+| 18 | *{田|た} {男|おとこ} {女|おんな} {白|しろ}* to write, *{私|わたし} {青|あお} {赤|あか} {色|いろ}* to read |
+| 19 | *{目|め} {耳|みみ} {足|あし} {体|からだ}* to write, *{頭|あたま} {薬|くすり} {医|い} {者|しゃ}* to read |
+| 20 | *{母|はは} {友|とも} {円|えん} {国|くに}* to write, *{馬|うま} {英|えい} {語|ご} {湯|ゆ}* to read |
 
 ## The units
 
@@ -240,52 +240,52 @@ Each small thing is a person, and the key is the name. The book never explains i
 - Comes back: *{大|おお}きい, {小|ちい}さい, {高|たか}い, {安|やす}い, {熱|あつ}い, {冷|つめ}たい, {上手|じょうず}, {下手|へた}, {好|す}き, {嫌|きら}い, じゃありません, {壁|かべ}*.
 - Surprise: Emma writes the names beside the small things: turtle, crane, blossom, bear. Three people are missing: Mr Mori, Mrs Tanaka and Emma. The reader can find Mr Mori (three trees), Emma does not. Mrs Tanaka calls the picture very old, and Emma shows her a new blossom. Then the boiler is silent, and the water is not hot.
 
-### 16. お{湯|ゆ}は{冷|つめ}たかったです
+### 16. お{湯|ゆ}は{冷|つめ}たかったです (written)
 
-- Goal: say what you did.
-- Happens: The boiler broke. *お{湯|ゆ}*, "hot water", was cold, and Mr Kameda stayed in it until the end, because he had paid. Everybody tells the evening in another way.
-- Pattern: *...ました, ...ませんでした. ...でした. ...かったです.*
-- Words: *{昨日|きのう}, {先週|せんしゅう}, {雨|あめ}, {楽|たの}しい, {壊|こわ}れます, {直|なお}します, {休|やす}み, {電話|でんわ}, {飛行機|ひこうき}, {困|こま}ります, {早|はや}い, {遅|おそ}い, {何|なに}も, よかった*.
-- Sound: small *っ* again: *でした, でっした; {来|き}て, {切|き}って*, and *かった*. Real: sign (closed today, *{本日|ほんじつ}{休|やす}み*). Culture: how many bathhouses there were and are in Tokyo (needs a source).
-- Comes back: the verbs of unit 9, the adjectives of unit 15, *{大丈夫|だいじょうぶ}, {何時|なんじ}*.
-- Surprise: Over the mountain flies a small aeroplane. Haru sees it when he cleans, and sits down on the wet floor. She knows.
+- Goal: say what you did, and how it was.
+- Happens: The boiler broke, and the bath is closed. *お{湯|ゆ}*, "hot water", was cold, and Mr Kameda stayed in it until eleven, because he had paid. Everybody tells the evening in another way.
+- Pattern: *...ました, ...ませんでした.* Small: *...かったです, ...でした.* *もう, まだです* as words.
+- Words: *{昨日|きのう}, {先週|せんしゅう}, {天気|てんき}, {雨|あめ}, もう, まだ, {何|なに}も, {電話|でんわ}, {飛行機|ひこうき}, {入|はい}ります, {壊|こわ}れます, {直|なお}します, {楽|たの}しい, ほしい*.
+- Sound: the quiet *し* of *しました* and the small *っ* of *かった*. Real: note (a card from Kyoto that comes after its writer). Culture: how many bathhouses there were and are in Tokyo.
+- Comes back: *{駅|えき}, {店|みせ}, {次|つぎ}*, the verbs of unit 9, the adjectives of unit 15, *{大丈夫|だいじょうぶ}, {何時|なんじ}*.
+- Surprise: Over the mountain flies a small aeroplane. Haru sees it when he cleans, and sits down on the wet floor. She knows. The man of the boiler wants ten people to help, and for the first time Mrs Tanaka does not say *{大丈夫|だいじょうぶ}です*.
 
-### 17. {手伝|てつだ}ってください
+### 17. {手伝|てつだ}ってください (written)
 
-- Goal: ask for a favour.
-- Happens: Mrs Tanaka stands in the door of Emma and says a sentence that nobody ever heard from her: *{手伝|てつだ}ってください。* The street carries wood, cleans the pipes and paints the lockers. The roe of Mrs Tsuruta comes back as a snack. *もう{少|すこ}しどうですか。 いいです。* Emma thinks *いいです* is "good", and gives him more.
-- Pattern: *...てください. ...てもいいですか.*
-- Words: *{待|ま}ちます, {持|も}ちます, {貸|か}します, {撮|と}ります, {開|あ}けます, {閉|し}めます, {教|おし}えます, {使|つか}います, {入|はい}ります, {紙|かみ}, {重|おも}い, {手|て}, ここ, {少|すこ}し*.
-- Sound: *て* and *で* at the end of the form: *{待|ま}って, {読|よ}んで*. Real: note (who does what, on the door). Culture: neighbours, and the board that goes from house to house.
-- Comes back: *{手伝|てつだ}います, お{願|ねが}いします, {写真|しゃしん}, {直|なお}します, {壁|かべ}*.
-- Surprise: The paint of the sky comes off the wall. Mr Mori says his longest sentence: *{空|そら}を{描|か}いてください、エマさん。{私|わたし}の{手|て}は、もうだめです。* Emma gets her large picture.
+- Goal: ask for a favour, and say no to more.
+- Happens: Mrs Tanaka stands in the door of Emma and says a sentence that nobody ever heard from her: *{手伝|てつだ}ってください。* The street works for the boiler: Mr Kumada carries the door, Mrs Tsuruta gives orders, Mr Kameda waits and drinks tea. *もう{少|すこ}しどうですか。 いいです。* Emma thinks *いいです* is "good", and gives Mr Mori more roe.
+- Pattern: *...てください.* Small: two *て* forms in a row. (*...てもいいですか* comes in A2.)
+- Words: *{待|ま}ちます, {開|あ}けます, {閉|し}めます, {使|つか}います, {教|おし}えます, {貸|か}します, {言|い}います, {手|て}, {紙|かみ}, {枚|まい}, {重|おも}い, {少|すこ}し, みんな, いいです*. (*{持|も}ちます* only with a gloss: it looks like *{待|ま}ちます*. It is learned in unit 20.)
+- Sound: small *っ* and *ん* in the form: *{待|ま}って, {読|よ}んで*. Real: note (who does what). Culture: the board that goes from house to house.
+- Comes back: *{駅|えき}, {次|つぎ}, ここ, {手伝|てつだ}います, {直|なお}します, {壁|かべ}, {静|しず}か*.
+- Surprise: A piece of the sky comes off the wall and lies in the hand of Emma. Mr Mori says his longest sentence: *エマさん。{空|そら}を{描|か}いてください。{私|わたし}の{手|て}は、もうだめです。* Emma gets her large picture, and her *はい* is a true one.
 
-### 18. {何|なに}をしていますか
+### 18. {何|なに}をしていますか (written)
 
-- Goal: say what you are doing now.
-- Happens: Emma forgot her telephone. At one at night she opens the door to the bath, and Mrs Tanaka stands in the empty tub with a brush in her hand. *{何|なに}をしていますか。 ……{掃除|そうじ}をしています。* Paint drops from the brush.
-- Pattern: *...ています. ...ていません.*
-- Words: *{塗|ぬ}ります, {色|いろ}, {青|あお}い, {赤|あか}い, {白|しろ}い, {黒|くろ}い, {笑|わら}います, {立|た}ちます, {電気|でんき}, {音|おと}, {知|し}っています, {忘|わす}れます, {寂|さび}しい, みんな*.
-- Sound: *n* before a vowel: *きんえん* (no smoking), *きねん* (memory of a day). Real: chat (what is each one doing now). Culture: signs of what is not allowed, *{禁煙|きんえん}*.
-- Comes back: *{壁|かべ}, {猫|ねこ}* and all the things on the wall, *{夜|よる}, {一時|いちじ}, {秘密|ひみつ}, どうして*.
-- Surprise: *{山|やま}は{寂|さび}しいですから。* The mountain was lonely, so she gave it company. *{森|もり}さんに{言|い}わないでください。* But Mr Mori has known since unit 10. And Haru stands in the door with his forms. *{知|し}っていますよ*, says his grandmother. *{飛行機|ひこうき}、{見|み}ましたか。* She has already signed.
+- Goal: say what you are doing now, and describe a person.
+- Happens: Emma forgot her telephone. At one at night she opens the door to the bath, and Mrs Tanaka stands there with a brush. *{何|なに}をしていますか。 ……{掃除|そうじ}をしています。* It is a blue cleaning.
+- Pattern: *...ています*, for now and for what lasts (*{住|す}んでいます, {着|き}ています, {知|し}っています*).
+- Words: *{色|いろ}, {青|あお}い, {赤|あか}い, {白|しろ}い, {黒|くろ}い, {長|なが}い, {髪|かみ}, {住|す}んでいます, {着|き}ています, {知|し}っています, {笑|わら}います, {忘|わす}れます, {寂|さび}しい, どれ*.
+- Sound: *n* before a vowel: *さんえん, さんねん; きんえん, きねん*. Real: chat (what is each one doing now). Culture: signs of what is not allowed, *{禁煙|きんえん}*. Task: the Japanese keyboard of the telephone.
+- Comes back: *{駅|えき}, {店|みせ}, {空|そら}, {飛行機|ひこうき}, {紙|かみ}, {夜|よる}, どうして*.
+- Surprise: *{山|やま}は、{一人|ひとり}です。……{寂|さび}しいですから。* The mountain was lonely, so she gave it company. *{森|もり}さんに、{言|い}わないでください。* And Haru stands in the door with his forms. *{知|し}っていますよ*, says his grandmother: he speaks English in his sleep. She signs with the brush, and the paper is blue. The next morning a rice field with one person is on the wall.
 
-### 19. はなが{痛|いた}いです
+### 19. はなが{痛|いた}いです (written)
 
 - Goal: see a doctor.
-- Happens: Two days before her mother comes, Emma has a fever. In the form she writes *{花|はな}が{痛|いた}いです*: "my flower hurts". The right sign is *{鼻|はな}*. The doctor asks, she answers, and she knows the voice from somewhere.
-- Pattern: *... が{痛|いた}いです. ...たほうがいいです.*
-- Words: *{頭|あたま}, おなか, のど, {鼻|はな}, {背中|せなか}, {痛|いた}い, {熱|ねつ}, {風邪|かぜ}, {薬|くすり}, {休|やす}みます, {早|はや}く, {医者|いしゃ}, {暖|あたた}かい, お{大事|だいじ}に*.
-- Sound: pitch: *{花|はな}が* falls after *な*, *{鼻|はな}が* does not. Real: note (the paper that a new patient fills in). Culture: what to take to a doctor in Japan.
-- Comes back: *{病院|びょういん}* and *{美容院|びよういん}, {寝|ね}ます, {飲|の}みます, {明日|あした}, {大丈夫|だいじょうぶ}*.
-- Surprise: The doctor puts his small towel on his head. *{亀田|かめだ}さん！* He forbids her the bath for two days. *でも、{先生|せんせい}……* And tomorrow her mother lands.
+- Happens: On 27 March, one day before her mother comes, Emma has a fever. In the form she writes *{花|はな}が{痛|いた}いです*: "my flower hurts". The right sign is *{鼻|はな}*. The doctor asks, she answers, and she knows the voice from somewhere.
+- Pattern: *... が{痛|いた}いです.* Small: *... より ... のほうが ...*.
+- Words: *{頭|あたま}, {目|め}, {鼻|はな}, のど, おなか, {痛|いた}い, {熱|ねつ}, {風邪|かぜ}, {薬|くすり}, {病院|びょういん}, {医者|いしゃ}, {住所|じゅうしょ}, {休|やす}みます, お{大事|だいじ}に*.
+- Sound: pitch: *{花|はな}が* falls after *な*, *{鼻|はな}が* does not. Real: sign (the form that a new patient fills in). Culture: *{病院|びょういん}* and the small practice, and who gets *お{大事|だいじ}に*.
+- Comes back: *{寝|ね}ます, {飲|の}みます, {明日|あした}, {空|そら}, {寒|さむ}い, はくしょん*, the cold bath of unit 16.
+- Surprise: From the window Emma sees how the doctor puts a small towel on his head. *はい。{亀田|かめだ}です。* The whole street knows of the flower: Mr Mori sends some, *この{花|はな}は、{痛|いた}くないです*. And the mother writes: *{明日|あした}、{着|つ}きます！{日本語|にほんご}で{話|はな}しましょう！*
 
-### 20. そちらは{男湯|おとこゆ}です！ (review)
+### 20. そちらは{男湯|おとこゆ}です！ (review, written)
 
-- Goal: tell a friend about your week.
-- Happens: End of March. Emma is well again, and she comes with her mother. She walks to the red curtain on the right, as always. *すみません！そちらは{男湯|おとこゆ}です！* calls Haru. For one day Mrs Tanaka has changed the sides. Mr Mori is behind the curtain, alone with his mountain. When he comes out, he says a whole sentence, and it is thanks. Then Emma tells the week to Haru, who flies in the morning.
-- Pattern: all of the book.
-- Words: *{空港|くうこう}, {着|つ}きます, {家族|かぞく}, {初|はじ}めて, {最後|さいご}, {馬|うま}, うれしい, {見|み}せます, また, {一年|いちねん}, {行|い}ってきます, {行|い}ってらっしゃい*.
-- Sound: read one page aloud with everything. Real: note (the guest book: now the reader writes a whole page). Culture: bathhouses that change the sides, and the words at the door.
-- Comes back: *すみません, {絵馬|えま}, どうも, ちょっと, {大丈夫|だいじょうぶ}*, coffee milk, two bottles.
-- Surprise: Mrs Tanaka asks the mother something very fast. The mother smiles and says *はい！* And on the wall, beside the cat, stands a small horse with a pencil behind its ear. Its line shakes a little. Only one hand in the street draws like that.
+- Goal: tell about yourself and your family, and read a story to its end.
+- Happens: 28 March. Emma is well again, and she comes with her mother. She walks to the curtain on the right, as always. *すみません！そちらは{男湯|おとこゆ}です！* calls Haru. For one day Mrs Tanaka has changed the sides. Mr Mori is behind the curtain with his mountain, for the first time in 45 years. When he comes out, he says whole sentences, and the last one is thanks. He knew all the time.
+- Pattern: all of the book, one verb in seven forms.
+- Words: *{家族|かぞく}, {兄|あに}, {姉|あね}, {写真|しゃしん}, {馬|うま}, {空港|くうこう}, {着|つ}きます, {持|も}ちます, {初|はじ}めて, うれしい, また, {行|い}ってきます, {行|い}ってらっしゃい*.
+- Sound: read the last page aloud, once for each person. Real: note (the guest book: then the reader writes a whole page). Check: 20 points for the whole level, and the key names the unit of each point. Culture: bathhouses that change the sides, and the words at the door.
+- Comes back: *すみません, {絵馬|えま}, {大丈夫|だいじょうぶ}, {駅|えき}, {次|つぎ}*, and all that was on the wall.
+- Surprise: Mrs Tanaka asks the mother something very fast. The mother says *はい！* and understood nothing. The next morning Haru leaves, and his grandmother says *{大丈夫|だいじょうぶ}じゃありません！* On the wall, beside the cat, stands a small horse with a pencil behind its ear. Its line shakes a little. Haru calls from the airport and asks what unit 15 asked: *みんな、いますか。* Now nobody is missing.

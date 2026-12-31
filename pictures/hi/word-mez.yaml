@@ -1,0 +1,22 @@
+id: hi/word-mez
+file: word-mez.svg
+title: 'Drawing: table'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a table.'
+  vi: 'Biểu tượng: một cái bàn.'
+  zh: 图标：一张桌子。
+people: 'no'
+language: hi
+role: icon
+sha256: ab21a3b488d6b50f741ea4ff0717caa296f49dcf51ba5fdfa25745b33a137b85
+retrieved: '2026-12-31'
