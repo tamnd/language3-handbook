@@ -24,3 +24,5 @@ people:
   bell: {name: Mrs. Bell, voice: f1}
   dale: {name: Dale, voice: m2}
   daughter: {name: "Dale's daughter", voice: f1}
+  mayor: {name: Mayor Dunn, voice: m3}
+  karen: {name: Karen, voice: f3}
