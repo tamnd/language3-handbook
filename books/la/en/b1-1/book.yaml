@@ -25,3 +25,4 @@ people:
   modestus: {name: Modestus, age: 40, voice: m2, about: "He is a customs officer at Arelate. His name means modest. He says himself that nobody is more modest."}
   quietus: {name: Quiētus, age: 50, voice: m1, about: "He has a house at Arelate. His name means quiet. The house isn't, and so he sleeps elsewhere."}
   paula: {name: Paula, age: 40, voice: f1, about: "She has a boat on the Rhône. Her name means small. Nobody on the river is larger, and when the wind stops, she pulls the boat herself."}
+  gratus: {name: Grātus, age: 60, voice: m1, about: "He makes and sells books in Vienna. His name means pleasant. He loves books, and so he can't stand people who touch them."}
