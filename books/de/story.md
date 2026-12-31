@@ -352,10 +352,10 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 19. Warum?
 
 - Goal: ask why, say why, follow a short story from start to end.
-- Happens: Saturday evening. Mai and Jana ring at number 9. Frau Schulz opens in an apron. Mai asks the question that she has not asked for three weeks: *Warum?* And Frau Schulz tells. She was 15. She painted the signs. She wakes up at two. *Ich habe es gesagt. In Brot.*
+- Happens: Saturday evening. Mai and Jana ring at number 9. Frau Schulz opens in an apron. Mai asks the question that she has not asked for three weeks: *Warum?* And Frau Schulz tells. She was 15. She painted the signs for Herr Kowalski, who learned German with bread. She wakes up at two. *Ich habe es gesagt. In Brot.* She thinks that the sign is for her, and Jana says that it is not. To the invitation she says *Vielleicht*.
 - Pattern: *Warum backen Sie? / Ich backe, denn ich bin wach.* Second small thing: *und, aber, denn* change nothing. *Dann* and *früher* sit on chair one.
 - Words: *warum, denn, aber, früher, erzählen, die Geschichte, das Leben, die Leute, ich habe gesagt, ich habe gelernt, vergessen, wach, der Mensch*.
-- Sound: a whole story in one breath for each sentence. Real: a page of her old notebook. Culture: an apprentice in 1960 or so, with a source.
+- Sound: *sch* and *ch* side by side, and a story with one breath for each sentence. Real: a page of her old notebook. The page is her German for *Herr K.*, with the three signs. Culture: *Lehrling* and *Azubi*.
 - Gute Frage: she says it, and laughs. *Das sagt er immer. Das ist von mir.*
 - Surprise: she lays the old key on the table. *Er passt nicht mehr.* Nobody has tried.
 - Covers: a1-join, a1-past-pieces, a1-read-story, a1-hear-slow.
