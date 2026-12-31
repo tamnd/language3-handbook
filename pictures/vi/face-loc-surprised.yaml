@@ -1,0 +1,33 @@
+id: vi/face-loc-surprised
+file: face-loc-surprised.svg
+title: 'Notionists: Chú Lộc'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; beard white with a black line; own lines of age; own drawing of dust; own drawing of a safety helmet
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Chú Lộc: a builder of about 52 with a helmet, a grey moustache and dust on his shirt. The face is surprised.'
+  vi: 'Hình vẽ nét Chú Lộc: người thợ xây khoảng 52 tuổi, đội mũ bảo hộ, ria mép hoa râm, áo dính bụi. Vẻ mặt ngạc nhiên.'
+  zh: Chú Lộc（线条画）：五十二岁左右的建筑工人，戴安全帽，花白小胡子，衬衫上有灰尘。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '16'
+  body: '13'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: f674a5edfdd3d3599a46f78c35041ca03535610973acb56dc4acb4d3646bfdba
+retrieved: '2026-12-31'

@@ -14,10 +14,10 @@ focus:
 - 0.5
 alt:
   en: 'Icon: a hospital.'
-  vi: 'Biểu tượng: một bệnh viện.'
-  zh: 图标：一家医院。
+  vi: 'Biểu tượng: bệnh viện.'
+  zh: 图标：医院。
 people: 'no'
 language: hi
 role: icon
-sha256: f8fabc7326525fefc0dec50b2c2a425ba3ed63e4a6056aff8964e67ca3f3de54
+sha256: 0d73ef1bbdc7aaac644d2a24693490d919a1faf3c8672f05e13437c5985ead14
 retrieved: '2026-12-31'
