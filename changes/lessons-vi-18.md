@@ -1,2 +1,3 @@
 - Added: Unit 7 of the first Vietnamese B2 book for English speakers: *dù ... vẫn*, *thế mà*, the news on the radio, a small essay with two sides, and rain that falls on one table.
 - Added: Unit 8 of the first Vietnamese B2 book for English speakers: the fixed parts of an official letter, a man who answers his own complaints, and a boy who asks what time "soon" is.
+- Added: Unit 9 of the first Vietnamese B2 book for English speakers: *không chỉ ... mà còn*, a contest between an interpreter and a machine, and two versions of clause twelve that rent two different things.
