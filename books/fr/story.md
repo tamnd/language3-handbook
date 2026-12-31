@@ -304,19 +304,19 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 - Pattern: *On va imprimer cent portes.* Second small thing: *le 21 juin, en juin*.
 - Words: *la date, le mois, janvier, juin, juillet, l'anniversaire, le week-end, une fête, inviter, imprimer, d'accord, une idée, avec plaisir, dimanche*.
 - Sound: the twelve months in one breath. Real: Hugo's invitation, for a friend or a cat. Culture: *Fête de la musique* sounds as *faites de la musique*. Elsewhere: *la fin de semaine*.
-- Riri: *Oui. Demain.* Vy asks him, the first time that somebody does.
+- Riri: *Oui. Demain.* Vy asks him at last.
 - Surprise: all read the line again. LE 21. And then a space. And then H. "Riri", says Vy, "a space, is it a mistake?" He looks at her. *Jamais.*
 - Covers: a1-futur-proche, a1-invite, a1-write-message.
 
 ### 19. Avec un H
 
 - Goal: say why, and tell a short story in order.
-- Happens: the same night. The press runs. H is a person. Hélène? She has an H, one only does not hear it. No. Hugo? No. "Riri. C'est quoi, votre nom ?" *Henri. Avec un H.* And then he speaks for a whole page.
-- Pattern: *parce que, donc, alors, mais*. Second small thing: all verbs with *on*.
-- Words: *parce que, donc, alors, pourquoi, écrire, dire, fermer, la vie, seul / seule, une histoire, peur, ouvert / ouverte, rester*.
-- Sound: the *h* has no sound, but it is there. Real: Vy's list of names, with the letters that were missing. Culture: *portes ouvertes*, the day when a shop shows itself.
+- Happens: the same night. The press runs. H is a person. Hélène? She has an H, one only does not hear it. No: she talks too much. Hugo? He has two euros, and the letter had fifty. *Riri, c'est un petit nom. C'est quoi, votre nom ?* *Henri. Avec un H.* And then he speaks for a whole page. He says *tu* to Josette, after forty years, and Vy says *vous* to him to the end.
+- Pattern: *parce que, donc, alors, mais*. Second small thing: *parce qu'il*.
+- Words: *parce que, donc, alors, pourquoi, écrire, dire, fermer, la vie, seul / seule, une histoire, j'ai peur, ouvert / ouverte, rester*.
+- Sound: the *h* has no sound, but it is there. Real: Vy's list of names, with the letters that were missing. Culture: *portes ouvertes*, the day when a closed place lets everybody in.
 - Riri: all words that he has saved.
-- Surprise: "You could have asked me", he says. "I was there the whole time." Josette takes the sign FERMÉ out of the drawer and does not know where to put it.
+- Surprise: *Je réponds toujours. Il faut poser la question. Je suis là, sur ma chaise, tous les jours.* Josette takes the sign FERMÉ out of the drawer, looks for a place for it, and finds none. Vy counts door number one hundred.
 - Covers: a1-join, a1-hear-slow, a1-read-story.
 
 ### 20. C'est la vie (review)
