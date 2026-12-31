@@ -1,0 +1,32 @@
+id: la/face-iustus-happy
+file: face-iustus-happy.svg
+title: 'Notionists: Iūstus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Iūstus: a thin man of about 35 with short dark hair, who lifts both hands and is afraid. The face is happy.'
+  vi: 'Hình vẽ nét Iūstus: người đàn ông gầy khoảng 35 tuổi, tóc sẫm màu ngắn, giơ hai tay, sợ hãi. Vẻ mặt vui.'
+  zh: Iūstus（线条画）：三十五岁左右的瘦男人，深色短发，举着双手，很害怕。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '56'
+  body: tunic
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 0cedf4590ec27a0a2f289f92609a68c3df0a2df47e52f011ff5aeefa1b820660
+retrieved: '2026-12-31'

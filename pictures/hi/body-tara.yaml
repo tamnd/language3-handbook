@@ -1,0 +1,33 @@
+id: hi/body-tara
+file: body-tara.svg
+title: 'Notionists: तारा'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stain
+width: 1581
+height: 1520
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of तारा: a woman of about 22 with short dark curls and a hooded jumper with a stain of paint, who points and is very sure.'
+  vi: 'Hình vẽ nét तारा Tara: cô gái khoảng 22 tuổi, tóc sẫm màu xoăn ngắn, mặc áo có mũ dính sơn, giơ ngón tay, rất tự tin.'
+  zh: तारा（塔拉）（线条画）：二十二岁左右的女人，深色短卷发，穿沾了颜料的连帽衫，竖着手指，很有把握的样子。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '20'
+  body: '23'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+  gesture: pointLongArm
+sha256: ca5dae5b556d0c4ce70db5e52d738e09284d8d63da3f085fdc726eaf47167027
+retrieved: '2026-12-31'
