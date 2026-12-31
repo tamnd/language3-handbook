@@ -1,0 +1,23 @@
+id: sjn/word-teng-istol
+file: word-teng-istol.svg
+title: 'Tengwar: istol'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, mode of Beleriand'
+changes: None
+width: 347
+height: 165
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word istol in tengwar.'
+  vi: 'Từ istol viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 istol。
+people: 'no'
+language: sjn
+role: icon
+sha256: 4b0a2253cd579cebd5ada5a5938548c27cd94bc95f5410c79b28c0d858cf331e
+retrieved: '2026-12-31'

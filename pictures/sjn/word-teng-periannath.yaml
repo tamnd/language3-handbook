@@ -1,0 +1,23 @@
+id: sjn/word-teng-periannath
+file: word-teng-periannath.svg
+title: 'Tengwar: periannath'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 406
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word periannath in tengwar.'
+  vi: 'Từ periannath viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 periannath。
+people: 'no'
+language: sjn
+role: icon
+sha256: 14bf5ffa16d7c17147074e8d8d83b569797cf17b930a990fa13e8263bffe9039
+retrieved: '2026-12-31'

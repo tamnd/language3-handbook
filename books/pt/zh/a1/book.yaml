@@ -1,0 +1,22 @@
+name: pt-from-zh-a1
+target: pt
+learner: zh
+level: A1
+own_name: Português
+title: 写给中文读者的葡萄牙语
+subtitle: 船上谁在唱歌？
+state: draft
+cover: cover
+# The voices speak the Portuguese of Brazil, as in Manaus and Belém. Hải speaks it too. The notes "在葡萄牙" and "在河上" say what is different.
+narrator: nazare
+about: "本书教巴西的葡萄牙语，照巴西北部的说法。“在葡萄牙”说说那边哪里不同，“在河上”讲这一带自己的说法。亚马孙河、沿岸的城市和从马瑙斯到贝伦的航线都是真的。Esperança II 号客船、开船时间、船上的厨房和人物是虚构的。"
+people:
+  hai: {name: Hải, age: 28, voice: m2, about: "机修工，专修船上的发动机，越南芹苴人。河上的事他样样懂，这是他自己说的。他在船上从来不睡觉，这也是他自己说的。星期一，他必须到贝伦。"}
+  bia: {name: Bia, age: 9, voice: f1, about: "跟妈妈一起坐船，把全船的人都记进本子。什么秘密到了她那儿，都没守住过一个小时。"}
+  raimundo: {name: Raimundo, age: 70, voice: m1, about: "当年在河上开船，到现在还要告诉河水该往哪儿流。这一趟他是乘客。有一条船，他绝口不提。"}
+  socorro: {name: Socorro, age: 63, voice: f3, about: "给全船人做饭。她从来不说自己生气了。看看你盘子里的鱼有多大，就明白了。"}
+  nazare: {name: Nazaré, age: 31, voice: f2, about: "Bia 的妈妈。夜里也戴着墨镜，为什么，她不说。"}
+  rosa: {name: Dona Rosa, age: 60, voice: f3, about: "在 Santarém 的港口卖面包。在她看来，世上哪儿都离河不远。"}
+  zeca: {name: Zeca, age: 45, voice: m2, about: "在 Santarém 弹吉他。他不唱歌，邻居们很感激。"}
+  jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "在 Santarém 学护理。她手机里有两百首歌，差不多每首里都有人哭。"}
+  vendedora: {name: A vendedora, age: 40, voice: f2, about: "Marlene 在 Juruti 用长杆卖午饭。饿肚子的人她见多了，一口气要十二盒的，只有一个。"}

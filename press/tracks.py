@@ -2,13 +2,17 @@
 
 import re
 
-from .lesson import fields, inline, plain, task_parts
+from .lesson import fields, inline, plain, song_parts, task_parts
+from .script import TALL
 
 SITE = "https://language3.tamnd.com/listen"
+OWN_SOUND = {"ko", *TALL}      # the signs say their sound, and the reading above them in Latin letters is only for the eye
 
 
-def spoken(text):
-    """The text for the voice, and the reading if the text has one: `{日本|にほん}` gives 日本 and にほん."""
+def spoken(text, target=""):
+    """The text for the voice, and the reading if the text has one: `{日本|にほん}` gives 日本 and にほん. Hangul, Devanagari and Khmer give only themselves."""
+    if target in OWN_SOUND:
+        return {"text": re.sub(r"(?<!\S)-(?=\w)", "", plain(text))}      # `-에` in a word list is only 에
     reading = "".join(v[1] if k == "ruby" else plain_one(k, v) for k, v in inline(text))
     text = plain(text)
     return {"text": text} if reading == text else {"text": text, "reading": reading}
@@ -40,6 +44,8 @@ def lines_of(block, book):
         return [(narrator, fields(x, 1)[0], 1.2) for x in rows]
     if block.kind == "story":
         return [(narrator, fields(x, 1)[0], 0.7) for x in rows]
+    if block.kind == "song":
+        return [(narrator, a, 0.9 if i + 1 < len(v) else 1.8) for v in song_parts(block.lines)[0] for i, (a, _) in enumerate(v)]
     if block.kind in ("exercise", "try"):
         return [(narrator, x, 2.5) for x in task_parts(block.lines)[4]]
     return []
@@ -55,5 +61,5 @@ def tracks(lesson, book):
             unit = lesson.head["unit"]
             block.track = f"{unit:02}-{n:02}"
             out.append({"id": block.track, "kind": block.kind, "title": plain(block.title), "url": f"{SITE}/{book.name}/{unit}/#{n}",
-                        "lines": [{"speaker": who, "voice": book.people[who]["voice"], "gap": gap, **spoken(text)} for who, text, gap in lines]})
+                        "lines": [{"speaker": who, "voice": book.people[who]["voice"], "gap": gap, **spoken(text, book.target)} for who, text, gap in lines]})
     return out

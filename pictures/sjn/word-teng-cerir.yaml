@@ -1,0 +1,23 @@
+id: sjn/word-teng-cerir
+file: word-teng-cerir.svg
+title: 'Tengwar: cerir'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 161
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word cerir in tengwar.'
+  vi: 'Từ cerir viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 cerir。
+people: 'no'
+language: sjn
+role: icon
+sha256: 76d2a87fe45c77185cdcbe6335dab5d81886514c1f549100120180ac968af21d
+retrieved: '2026-12-31'

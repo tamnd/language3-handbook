@@ -1,0 +1,14 @@
+# This book is only for the tests of the press. It shows Khmer in each block. Do not copy its texts into a course.
+name: test-km
+target: km
+learner: en
+level: A1
+own_name: ភាសា​ខ្មែរ
+title: Khmer for the tests
+subtitle: Each block one time
+state: draft
+cover_size: 60
+narrator: sokha
+people:
+  sokha: {name: សុខា, age: 24, voice: f1, about: "Sokha reads *ខ្ញុំ* with one consonant below the other."}
+  dara: {name: ដារ៉ា, age: 30, voice: m1, about: "Dara sells *តែ* and *កាហ្វេ* at the market."}

@@ -1,0 +1,23 @@
+id: sjn/word-teng-enchui
+file: word-teng-enchui.svg
+title: 'Tengwar: enchui'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 131
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word enchui in tengwar.'
+  vi: 'Từ enchui viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 enchui。
+people: 'no'
+language: sjn
+role: icon
+sha256: 8bdde7073cb70b517a808c6ceb2b4e567aa5b96e01c3db909a5f25693a8bca5b
+retrieved: '2026-12-31'

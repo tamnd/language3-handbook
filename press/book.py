@@ -5,11 +5,11 @@ import re
 
 import yaml
 
-from . import lesson
+from . import lesson, order
 from .tracks import tracks
 
 HERE = pathlib.Path(__file__).parent
-COLOURS = {"vi": "#0A6C63", "en": "#1455C0", "zh": "#C3272B", "ja": "#2F3E8F", "eo": "#23802A", "la": "#7A2250", "sjn": "#4C6272"}
+COLOURS = {"vi": "#0A6C63", "en": "#1455C0", "es": "#8A6A00", "fr": "#0F5E8C", "pt": "#8230A4", "it": "#4F6B00", "zh": "#C3272B", "ja": "#2F3E8F", "ko": "#9A4A1C", "eo": "#23802A", "la": "#7A2250", "sjn": "#4C6272", "hi": "#B3400E", "km": "#A3195B", "de": "#5A4A42"}
 TAGS = {"zh": "zh", "sjn": "en"}
 
 
@@ -20,8 +20,9 @@ class Book:
         h = self.head
         self.name, self.target, self.learner = h["name"], h["target"], h["learner"]
         self.title, self.subtitle, self.own_name, self.level, self.people = h["title"], h["subtitle"], h["own_name"], h["level"], h["people"]
-        self.colour, self.tag = COLOURS[self.target], TAGS.get(self.target, self.target)
-        self.labels = yaml.safe_load((HERE / "labels.yaml").read_text(encoding="utf-8"))[self.learner]
+        self.colour, self.tag = COLOURS.get(self.target, "#3F5566"), TAGS.get(self.target, self.target)
+        labels = yaml.safe_load((HERE / "labels.yaml").read_text(encoding="utf-8"))
+        self.labels = labels[self.learner] | {"own": labels["own"][self.learner]}
         self.lessons = [lesson.read(p) for p in sorted(self.folder.glob("[0-9][0-9].md"))]
         self.pictures, self.used = pathlib.Path(pictures), []
         self.audio = pathlib.Path(audio) / self.name
@@ -35,6 +36,10 @@ class Book:
             if path.exists():
                 return folder, yaml.safe_load(path.read_text(encoding="utf-8"))
         return None
+
+    def wide(self, name):
+        """A picture of a whole line, with `role: line`, is too small beside a word: it stands below it."""
+        return bool(name) and (self.record(name) or ("", {}))[1].get("role") == "line"
 
     def picture(self, name):
         found = self.record(name) if name else None
@@ -56,16 +61,17 @@ class Book:
         return (m[1], m[2], meaning, example, pic) if m else (word, "", meaning, example, pic)
 
     def wordlist(self):
-        seen, out = set(), []
+        """Each new word with its reading and its meanings, and the unit of each meaning."""
+        seen = {}
         for x in self.lessons:
             for b in x.blocks:
                 if b.kind == "words":
                     for line in filter(str.strip, b.lines):
                         word, reading, meaning, _, _ = self.word(line)
-                        if lesson.plain(word) not in seen:
-                            seen.add(lesson.plain(word))
-                            out.append((word, reading, meaning, x.head["unit"]))
-        return sorted(out, key=lambda x: (x[1] or lesson.plain(x[0])).lower())
+                        meanings = seen.setdefault((lesson.plain(word), lesson.plain(reading)), (word, reading, []))[2]
+                        if meaning not in [m for m, _ in meanings]:
+                            meanings.append((meaning, x.head["unit"]))
+        return sorted(seen.values(), key=lambda x: order.key(x[0], x[1], self.target))
 
     def about(self):
         l = self.labels

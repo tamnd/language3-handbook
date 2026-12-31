@@ -1,0 +1,23 @@
+id: sjn/word-teng-mell
+file: word-teng-mell.svg
+title: 'Tengwar: mell'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 145
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word mell in tengwar.'
+  vi: 'Từ mell viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 mell。
+people: 'no'
+language: sjn
+role: icon
+sha256: b4e48db20c6bad2c55482743ece68e9be7186b080552cf1208a95b6957f06242
+retrieved: '2026-12-31'

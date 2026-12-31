@@ -1,0 +1,23 @@
+id: sjn/word-teng-aen
+file: word-teng-aen.svg
+title: 'Tengwar: aen'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 113
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word aen in tengwar.'
+  vi: 'Từ aen viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 aen。
+people: 'no'
+language: sjn
+role: icon
+sha256: 5b489aeadb1cf16c370d6d9b21131101087a5305231cef1fcd8f82a04d44b033
+retrieved: '2026-12-31'

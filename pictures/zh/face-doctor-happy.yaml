@@ -1,0 +1,32 @@
+id: zh/face-doctor-happy
+file: face-doctor-happy.svg
+title: 'Notionists: the doctor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the doctor: a woman with black hair tied at the back, a white coat and a stethoscope. The face is happy.'
+  vi: 'Hình vẽ nét bác sĩ: người phụ nữ tóc đen buộc sau gáy, mặc áo khoác trắng, đeo ống nghe. Vẻ mặt vui.'
+  zh: 医生（线条画）：黑发扎在脑后的女人，穿白大褂，挂着听诊器。表情高兴。
+people: 'no'
+language: zh
+role: face
+mood: happy
+options:
+  hair: '39'
+  body: '16'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 5f263399b009cb4ef379f76269807ab9b966620d013c8d5cb0c561875a1b0e14
+retrieved: '2026-12-31'

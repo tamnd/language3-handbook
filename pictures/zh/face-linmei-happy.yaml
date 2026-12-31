@@ -1,0 +1,32 @@
+id: zh/face-linmei-happy
+file: face-linmei-happy.svg
+title: 'Notionists: Lin Mei'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lin Mei: a woman of about 26 with long black waves and a backpack. The face is happy.'
+  vi: 'Hình vẽ nét Lâm Mỹ: cô gái khoảng 26 tuổi, tóc đen dài gợn sóng, đeo ba lô. Vẻ mặt vui.'
+  zh: 林美（线条画）：二十六岁左右的女人，黑色长卷发，背着背包。表情高兴。
+people: 'no'
+language: zh
+role: face
+mood: happy
+options:
+  hair: '37'
+  body: '01'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: a445f63456068112787ba999a9f002492c0dafed66e65ca9a1866c20e27b28f3
+retrieved: '2026-12-31'
