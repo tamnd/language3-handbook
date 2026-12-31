@@ -1,0 +1,2 @@
+- Fixed: Korean A2 for Vietnamese speakers, units 13 to 18, after a second reading: the number of Noah's room, the Sino-Vietnamese reading of 승강장, two answers in the key of unit 17, the portions of the recipe in unit 14, and some Korean sentences that were not natural.
+- Changed: Unit 17 names a second newspaper page for the fonts of Chilgok. The recall lines of units 19, 21, 22 and 24 bring back food words of unit 14.

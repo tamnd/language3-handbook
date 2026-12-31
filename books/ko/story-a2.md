@@ -1,6 +1,6 @@
 # The second book of Korean: the first letter
 
-This is the plan of level A2: 24 units for a reader who has finished the first book. Units 1 to 18 are written for Vietnamese speakers, the rest is a plan. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same in the books for Vietnamese, English and Chinese speakers. If a unit changes something, change this file too.
+This is the plan of level A2: 24 units for a reader who has finished the first book. All 24 units are written for Vietnamese speakers. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same in the books for Vietnamese, English and Chinese speakers. If a unit changes something, change this file too.
 
 ## The question of the book
 
@@ -23,7 +23,7 @@ There is a second truth. The daughter became a writer of schoolbooks, for people
 - **우유**, the cat of unit 15 of the first book. Imo named it, so the sentence *우유가 없어요* has two meanings now. It always sleeps under the family photo.
 - *사장님*, 66, owns the bakery. He says little, and one sentence of his is enough. Voice m2, never in one scene with 태오.
 - *점원*, voice m1, sells the dress in unit 5 and roast chicken on the telephone in unit 6. Never in one scene with Noah.
-- *서지우*, the teacher, knows who wrote the schoolbook and promised to say nothing. *문영*, 80, learns with Imo in unit 17 and asks her for a dance in unit 22: voice m2, never in one scene with 태오. The mother of Mai comes to Busan in unit 22 and sees the sea.
+- *서지우*, the teacher, knows who wrote the schoolbook and promised to say nothing. *문영*, 80, learns with Imo in unit 17 and asks her for a dance in unit 22: voice m2, never in one scene with 태오. The mother of Mai comes to Busan in unit 22 and sees the sea. *직원*, 33, works at the bank in unit 20: voice f2, never in one scene with Nana.
 
 ## Who speaks how
 
@@ -35,18 +35,18 @@ There is a second truth. The daughter became a writer of schoolbooks, for people
 
 ## The end
 
-The ninth of October, the day of Hangul, in the hall of the welfare centre. 은주 has come because the teacher asked her to speak about her books. Imo goes to the front first, with an envelope that is still closed. She found it a month ago and did not open it: *은주하고 같이 읽을 거예요.* She reads it aloud, slowly, and each word once:
+The ninth of October, the day of Hangul, in the hall of the welfare centre. The teacher has asked Mai to speak about "the book of my life", and 은주 comes as the author. Mai speaks first and says who wrote the book. Imo hears it for the first time. 은주 wants to explain, but Imo stands up: *내가 먼저 읽을 거야!* She opens the envelope that she found in the storm. She reads aloud, slowly, and each word once:
 
-> 엄마, 저는 서울에 잘 왔어요.
+> 엄마, 저는 서울에 잘 도착했어요.
 > 엄마가 글을 모르는 거 알아요. 괜찮아요.
 > 부끄러워하지 마세요. 제가 가르쳐 드릴게요.
-> 이 편지를 읽으면 전화해 주세요. "읽었어." 이 말만 해 주세요.
-> 그러면 제가 바로 내려갈게요.
+> 이 편지는 옆집 사람하고 읽어도 돼요. 읽은 후에 전화해 주세요.
+> "읽었어." 한마디만 해 주세요. 그러면 제가 바로 내려갈게요.
 > 은주
 
-Imo folds the paper. She looks at the first row and says one word, and this time she says it once: *읽었어.*
+은주 says *엄마...*, and Imo says one word, and this time she says it once: *읽었어.*
 
-Noah stays. On the rules of the house, below the last number, stands a new line in pencil: *노아는 가면 안 돼.*
+Noah stays. In the evening a new rule stands on the fridge in pencil: *42번. 노아는 가면 안 돼.* Nana thinks that Imo wrote it, and Imo did not. Everybody looks at Noah. "아... 규칙이니까."
 
 **Clues for the reader:** the family photo hangs crooked (1), it does not close at the back (8), Mai describes it and calls the frame "thick" (9), the cat sleeps under it (3 and 13), Imo says that nobody may touch it (17), it falls in the storm (19). For the book: the teacher turns red when Mai praises it (7), one letter of 은주 says "I write small books with big letters" (12), the last page is torn at the corner (17).
 
@@ -86,11 +86,11 @@ Units 6, 12, 18 and 24 review and have a test. A unit has 15 new words. With the
 | **16. 서울에 가기로 했어요** | They plan a surprise for 은주: five people, one day, 29 letters in a bag. "제가 할게요!" says everybody, and nobody books. Five seats are left, all at the window, in five cars. 태오 has booked five rooms for a trip of one day. Imo shouts *출발* at four in the morning, a week too early. | *기로 했어요, (으)려고 해요*; *(으)ㄹ게요* | 계획, 예약해요, 숙소, 출발, 도착, 왕복, 자리, 창가, 방학, 휴가, 며칠, 짐, 챙겨요, 비용, 정해요 | plans, eulgeyo, plan |
 | **17. 웃으면서 배워요** | Imo helps *문영*, 80, who sits beside her in class. They look up *듣다* and *들다* and find out that *들어요* has two faces. The last page of the schoolbook is torn, and "nobody reads the last page". Imo says once that nobody may touch the family photo. | *(으)ㄹ 때, (으)면서*; verbs that change | 취미, 사전, 단어, 문장, 발음, 외워요, 물어봐요, 대답해요, 쉬워요, 어려워요, 틀려요, 맞아요, 도서관, 교과서, 찢어져요 | eul-ttae, irregular, read-find |
 | **18. 엄마, 어디예요?** (review) | They stand before a closed door in Seoul. 은주 has gone to Busan for a surprise. The two trains passed each other. 태오 has known it since nine: he sent a voice message of three minutes, to both sides. Then mother and daughter both say "제가 갈게요", hang up, and the trains pass each other again. At home the pot is still warm: potatoes. The key was in its old place. At midnight a voice message of 은주 comes, and she laughs for three minutes. | units 13 to 17 | 승강장, 안내, 방송, 놓쳐요, 갈아타요, 출구, 층, 고향, 초인종, 마중, 엇갈려요, 자정, 결국, 하필, 메뉴 | hear-announcement, experience, write-past |
-| **19. 태풍이 올 것 같아요** | The storm. The light goes out, the photo falls, and the glass breaks. Behind the photo is an envelope. Imo puts it into her pocket: "은주하고 같이 읽을 거야." | *(으)ㄹ 것 같아요* | 태풍, 경보, 위험해요, 안전해요, 대피해요, 정전, 촛불, 유리, 깨져요, 강해요, 문자, 청소해요, 피해, 흔들려요, 주머니 | geot-gatda, hear-announcement, write-past |
-| **20. 할 일이 하나밖에 없어요** | Noah has a list of things to do before he leaves. Every day something new stands on it, and it is not his writing. | *할 일*; *만, 밖에* | 목록, 비자, 연장해요, 계약, 계좌, 신청서, 서명, 도장, 남아요, 결정해요, 송별회, 버려요, 정리해요, 빈방, 이별 | relative-future, only, service |
-| **21. 노래하기 쉬워요** | Nana sings on television. The house watches and has five opinions. The words of the song are sentences from the second letter. | *기 쉬워요, 기 때문에* | 무대, 가수, 결과, 상, 떨려요, 응원해요, 의견, 찬성해요, 반대해요, 훌륭해요, 멋있어요, 가사, 방송국, 화면, 심사 | gi, hear-video, opinion |
-| **22. 추석에 오신 손님** | The mother of Mai arrives for the feast. She and Imo have no common language and talk for three hours. In the evening she stands at the window of room 4 and telephones home. | *드시다, 말씀, 댁, 드리다*; *마다, 씩* | 추석, 명절, 송편, 댁, 말씀, 드려요, 모셔요, 공항, 한복, 보름달, 소원, 친척, 모여요, 빚어요, 마다 | honorific-more, every, tell-compare |
-| **23. 마지막 쪽** | Rehearsal for the day of Hangul. Mai shall speak about "the book of my life" and reads the schoolbook to the end. On the last page, half torn: *글: ...은주.* She does not guess. She reads it again. | *추워졌어요, 하게 됐어요* | 발표, 마지막, 쪽, 작가, 제목, 소개해요, 주제, 변해요, 익숙해요, 자신, 용기, 덕분, 긴장해요, 확인해요, 한글날 | eojida, tell-talk, plan |
+| **19. 태풍이 올 것 같아요** | The storm. The light goes out, the photo falls, and the glass breaks. Behind the photo is an envelope. Imo puts it into her pocket. The envelope has no number, so it is the first one. In her pocket is a sweet, she says, and nobody believes it. | *(으)ㄹ 것 같아요* | 태풍, 경보, 위험해요, 안전해요, 대피해요, 정전, 촛불, 유리, 깨져요, 강해요, 문자, 청소해요, 피해, 흔들려요, 주머니 | geot-gatda, hear-announcement, write-past |
+| **20. 할 일이 하나밖에 없어요** | Noah has a list of things to do before he leaves. Every day something new stands on it, and it is not his writing. At the bank Imo signs with her own seal. What he gives away comes back the next morning. Line 12, from Nana: "결정해요. 비자 연장? 이별?" He writes under it: "아..." | *할 일*; *만, 밖에* | 목록, 비자, 연장해요, 계약, 계좌, 신청서, 서명, 도장, 남아요, 결정해요, 송별회, 버려요, 정리해요, 빈방, 이별 | relative-future, only, service |
+| **21. 노래하기 쉬워요** | Nana sings on television. The house watches and has five opinions. The words of the song are sentences from the second letter, and 은주 knows them at once. The points give 95. Nana adds them again before the whole country: 91. So the third prize, a rice cooker, goes to a child of eleven. | *기 쉬워요, 기 때문에* | 무대, 가수, 결과, 상, 떨려요, 응원해요, 의견, 찬성해요, 반대해요, 훌륭해요, 멋있어요, 가사, 방송국, 화면, 심사 | gi, hear-video, opinion |
+| **22. 추석에 오신 손님** | The mother of Mai arrives for the feast. She and Imo have no common language and talk for three hours. She says "네네" too, and Imo hears for the first time how it sounds. At night she stands at the window of room 4 and telephones home: "이번에는 글자가 없어요!" She always knew that the sea of the last winter was a poster. Letter 32: 은주 will come on the ninth of October. | *드시다, 말씀, 댁, 드리다*; *마다, 씩* | 추석, 명절, 송편, 댁, 말씀, 드려요, 모셔요, 공항, 한복, 보름달, 소원, 친척, 모여요, 빚어요, 마다 | honorific-more, every, tell-compare |
+| **23. 마지막 쪽** | Rehearsal for the day of Hangul. Mai shall speak about "the book of my life" and reads the schoolbook to the end. On the last page, half torn: *이 책을 엄마께 드려요. 글: ...은주.* She does not guess. She reads it again, takes out letter 21, and compares. | *추워졌어요, 하게 됐어요* | 발표, 마지막, 쪽, 작가, 제목, 소개해요, 주제, 변해요, 익숙해요, 자신, 용기, 덕분, 긴장해요, 확인해요, 한글날 | eojida, tell-talk, plan |
 | **24. 읽었어** (review) | The hall, the envelope, one word. See "The end". | the whole book | 글, 한마디, 뜯어요, 껴안아요, 드디어, 사실, 기억해요, 평생, 전시회, 끝, 시작해요, 박물관, 세종대왕, 접어요, 알아봐요 | read-story, write-letter, feelings, tell-talk |
 
 ## What must be in it
@@ -103,4 +103,4 @@ Units 6, 12, 18 and 24 review and have a test. A unit has 15 new words. With the
 
 ## To check before writing
 
-Open a source for each fact: the permission that a foreign student needs for part-time work, the size *66* on clothes, the flower of the eighth of May and its short form in letters, the opening hours and the rules of a lost property office, the way of a letter to Busan, the time of the rains and of the storms on the south coast, the warnings of the weather office and their exact words, the trains between Busan and Seoul and the place where two of them pass, the visa and the papers of a teacher, the food of the harvest feast, the ninth of October, and who writes the schoolbooks for late learners. The feast of the harvest moves each year: do not write a date, and keep it before the ninth of October. The letter in "The end" was written for this plan. Read it again with a grammar in the hand before unit 24, and use only patterns that the book has taught.
+Open a source for each fact: the permission that a foreign student needs for part-time work, the size *66* on clothes, the flower of the eighth of May and its short form in letters, the opening hours and the rules of a lost property office, the way of a letter to Busan, the time of the rains and of the storms on the south coast, the warnings of the weather office and their exact words, the trains between Busan and Seoul and the place where two of them pass, the visa and the papers of a teacher, the food of the harvest feast, the ninth of October, and who writes the schoolbooks for late learners. The feast of the harvest moves each year: do not write a date, and keep it before the ninth of October. The letter in "The end" was written for this plan. Unit 24 changed it, so that it has only patterns of the book. The letter above is the one of the unit.
