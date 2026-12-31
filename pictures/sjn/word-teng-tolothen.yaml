@@ -1,0 +1,23 @@
+id: sjn/word-teng-tolothen
+file: word-teng-tolothen.svg
+title: 'Tengwar: tolothen'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 394
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word tolothen in tengwar.'
+  vi: 'Từ tolothen viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 tolothen。'
+people: 'no'
+language: sjn
+role: icon
+sha256: 45dee7415e7afead1e564ba9c6f9910ea54f8cabd5dc8ac7f1413910807063a6
+retrieved: '2026-12-31'
