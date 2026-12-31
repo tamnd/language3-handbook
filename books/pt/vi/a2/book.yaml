@@ -36,3 +36,5 @@ people:
   vizinho: {name: Vizinho, age: 60, voice: m1, about: "Bác hàng xóm ở tầng trên nhà Bia. Từ ngày Bia có quyển sổ, bác chưa đêm nào ngủ ngon."}
   celia: {name: Professora Célia, age: 49, voice: f2, about: "Cô giáo của Bia. Cô có một cái đồng hồ, và dùng đến nó. Cô chưa đi sông bao giờ."}
   caio: {name: Caio, age: 10, voice: f1, about: "Em ngồi bàn đầu. Người khác chỉ nghĩ trong đầu, còn em thì hỏi."}
+  lia: {name: Professora Lia, age: 38, voice: f2, about: "Cô giáo ở một ngôi làng gần Breves. Học trò đến lớp bằng tàu. Trời mưa thì cô đợi."}
+  davi: {name: Davi, age: 22, voice: m2, about: "Anh lái tàu chở học sinh. Khi người ta sơn đè lên cái tên đầu tiên của nó, anh mới hai tuổi."}
