@@ -20,3 +20,4 @@ people:
   zeca: {name: Zeca, age: 45, voice: m2, about: "Anh chơi đàn ghi ta ở Santarém. Anh không hát, và hàng xóm rất biết ơn anh vì điều đó."}
   jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "Cô học làm y tá ở Santarém. Điện thoại của cô có hai trăm bài hát, và gần như bài nào cũng có người khóc."}
   vendedora: {name: A vendedora, age: 40, voice: f2, about: "Chị Marlene bán cơm trưa ở Juruti bằng cây sào. Chị gặp nhiều người đói, nhưng chỉ có một người đòi mười hai hộp."}
+  lucia: {name: Dona Lúcia, age: 58, voice: f3, about: "Bà bán phô mai ở Almeirim, trên một chiếc xuồng, lúc năm giờ sáng. Bà bán kèm tin tức trên sông, tin thì không lấy tiền."}
