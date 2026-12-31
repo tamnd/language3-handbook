@@ -1,0 +1,1 @@
+- Added: Unit 7 of the second Vietnamese B1 book for English speakers: ask for advice "for a friend", *thà ... còn hơn*, and four ways to say a hard thing.
