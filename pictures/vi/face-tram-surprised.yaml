@@ -1,0 +1,32 @@
+id: vi/face-tram-surprised
+file: face-tram-surprised.svg
+title: 'Notionists: Trâm'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Trâm: a woman of about 26 with short black hair, a hooded jumper and a pencil behind her ear. The face is surprised.'
+  vi: 'Hình vẽ nét Trâm: cô gái khoảng 26 tuổi, tóc đen ngắn, mặc áo có mũ, bút chì cài sau tai. Vẻ mặt ngạc nhiên.'
+  zh: Trâm（线条画）：二十六岁左右的女人，黑色短发，穿连帽衫，耳后夹着铅笔。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '43'
+  body: '23'
+  nose: '13'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 06738a815332b6ad37789b20310bcd1ad6a3fa492463ed9cf5fa1818b6c8b26d
+retrieved: '2026-12-31'

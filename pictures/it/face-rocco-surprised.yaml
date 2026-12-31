@@ -1,0 +1,32 @@
+id: it/face-rocco-surprised
+file: face-rocco-surprised.svg
+title: 'Notionists: Rocco'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Rocco: a man of about 69 with thick grey hair that is cut badly, strong brows and a shirt. The face is surprised.'
+  vi: 'Hình vẽ nét Rocco: người đàn ông khoảng 69 tuổi, tóc bạc dày cắt lởm chởm, lông mày rậm, mặc áo sơ mi. Vẻ mặt ngạc nhiên.'
+  zh: Rocco（线条画）：六十九岁左右的男人，浓密的灰白头发剪得参差不齐，粗眉毛，穿衬衫。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: '52'
+  body: '25'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: ee9a047fbcc4246b5706d1f10b7eae1b8855f288cd52d01d93d2b7e9be08622a
+retrieved: '2026-12-31'

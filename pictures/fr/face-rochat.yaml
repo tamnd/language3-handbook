@@ -1,0 +1,33 @@
+id: fr/face-rochat
+file: face-rochat.svg
+title: 'Notionists: Madame Rochat'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a brooch; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Madame Rochat: a woman of about 80 with white hair in a neat bun, a cardigan and a brooch.'
+  vi: 'Hình vẽ nét Madame Rochat: bà cụ khoảng 80 tuổi, tóc bạc búi gọn, mặc áo len khoác, cài trâm.'
+  zh: Madame Rochat（线条画）：八十岁左右的老太太，白发整齐地盘起，穿开襟毛衣，别着胸针。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: '30'
+  body: '07'
+  nose: '17'
+  brows: '12'
+  eyes: '04'
+  lips: '22'
+  glasses: '03'
+sha256: 0441b863a7652e90ffaf624a1778bc0c215d5df8ee6545e56815ce563506444e
+retrieved: '2026-12-31'

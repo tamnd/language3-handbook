@@ -1,0 +1,32 @@
+id: la/face-gratus
+file: face-gratus.svg
+title: 'Notionists: Grātus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age; own drawing of book rolls
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Grātus: a man of about 60 with grey hair and a sour face, who holds five book rolls.'
+  vi: 'Hình vẽ nét Grātus: người đàn ông khoảng 60 tuổi, tóc hoa râm, mặt nhăn nhó, ôm năm cuộn sách.'
+  zh: Grātus（线条画）：六十岁左右的男人，头发花白，板着脸，抱着五卷书。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '19'
+  body: tunic-mantle
+  nose: '10'
+  brows: '07'
+  eyes: '05'
+  lips: '24'
+sha256: db0c1be450a7fc85125d3c81eac57a621970e32013ad05dea4efae68fcd9393e
+retrieved: '2026-12-31'

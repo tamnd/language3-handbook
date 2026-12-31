@@ -1,0 +1,32 @@
+id: en/face-hien-happy
+file: face-hien-happy.svg
+title: 'Notionists: Mrs. Hiền'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mrs. Hiền: a woman of about 60 with dark hair in a knot, a flowered blouse and an apron, who laughs. The face is happy.'
+  vi: 'Hình vẽ nét bà Hiền: người phụ nữ khoảng 60 tuổi, tóc sẫm màu búi sau gáy, mặc áo hoa và tạp dề, đang cười. Vẻ mặt vui.'
+  zh: 贤阿姨（线条画）：六十岁左右的女人，深色头发盘在脑后，穿花上衣，围着围裙，笑着。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '30'
+  body: '15'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 5f60ca1638e7d902ff9f1e4355774c3af37e33bbac0a525fc5f2eb93f687f877
+retrieved: '2026-12-31'

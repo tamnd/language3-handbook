@@ -1,0 +1,33 @@
+id: la/body-serenus
+file: body-serenus.svg
+title: 'Notionists: Serēnus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age
+width: 1346
+height: 1465
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Serēnus: a man of about 50 with grey hair, a short grey beard and a cloak, who looks at the sky with worry.'
+  vi: 'Hình vẽ nét Serēnus: người đàn ông khoảng 50 tuổi, tóc hoa râm, râu ngắn bạc, khoác áo choàng, lo lắng nhìn trời.'
+  zh: Serēnus（线条画）：五十岁左右的男人，头发花白，短白胡子，披着斗篷，担心地看着天空。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '05'
+  body: cloak
+  nose: '19'
+  brows: '06'
+  eyes: '05'
+  lips: '03'
+  beard: '02'
+sha256: 9b65359255a158c11696d080083ddc3e106fb50bbda43e897ce9b1d92eb59d40
+retrieved: '2026-12-31'

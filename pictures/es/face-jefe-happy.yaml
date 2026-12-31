@@ -1,0 +1,32 @@
+id: es/face-jefe-happy
+file: face-jefe-happy.svg
+title: 'Notionists: Señor Luna'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of headphones
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Señor Luna: a man of about 58 with silver hair, a jumper and big headphones round his neck, who raises a finger for silence. The face is happy.'
+  vi: 'Hình vẽ nét Señor Luna: người đàn ông khoảng 58 tuổi, tóc bạc, mặc áo len, đeo tai nghe to quanh cổ, giơ ngón tay xin im lặng. Vẻ mặt vui.'
+  zh: Señor Luna（线条画）：五十八岁左右的男人，银发，穿毛衣，脖子上挂着大耳机，竖起手指请大家安静。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '19'
+  body: '23'
+  nose: '10'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 71b0bc5d67b6102b292efff9d62ab903a59083ada3f886617603de6e5a8fadd3
+retrieved: '2026-12-31'

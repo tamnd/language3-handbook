@@ -1,0 +1,33 @@
+id: la/face-fortis-happy
+file: face-fortis-happy.svg
+title: 'Notionists: Fortis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age; own drawing of a bag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Fortis: a man of about 50 with untidy grey hair, a grey beard, a tunic and a bag, tired and glad. The face is happy.'
+  vi: 'Hình vẽ nét Fortis: người đàn ông khoảng 50 tuổi, tóc hoa râm bù xù, râu bạc, mặc áo tunica, đeo túi, mệt mà vui. Vẻ mặt vui.'
+  zh: Fortis（线条画）：五十岁左右的男人，花白头发乱蓬蓬的，灰白胡子，穿长衫，背着包，又累又高兴。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '52'
+  body: tunic
+  nose: '20'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  beard: '02'
+sha256: 98ccbcca830eae18a43569afa5123d58b3576dbd1279bd587bedef37b7ce050b
+retrieved: '2026-12-31'
