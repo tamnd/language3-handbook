@@ -319,11 +319,11 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 16. Geradeaus
 
 - Goal: ask for the way, understand it, tell a person what to do.
-- Happens: Thursday 18 September. Mai brings bread to Amara's hospital and gets lost with 20 loaves. Everybody helps her, each in another direction. When she comes back, the new door is in. Ionuț says *Die Tür ist neu. Das Schloss ist alt.* All look at the colour. On the door hangs *Kein Zutritt!* Across the street an old neighbour stands still, and goes home.
-- Pattern: *Gehen Sie geradeaus! / Geh links! / Ich komme zum Bahnhof.* Second small thing: *zum* and *zur*, *mit dem Bus*.
+- Happens: Thursday 18 September. Mai brings bread to Amara's hospital and gets lost with 20 loaves. Everybody helps her, each in another direction. She meets Frau Schulz at the stop, who tells her the right way and asks if there are not twenty-one loaves. When she comes back, the new door is in. Ionuț says *Die Tür ist neu. Das Schloss ist alt.* All look at the colour. It is blue. On the door hangs *Kein Zutritt!* Across the street an old neighbour stands still, and goes home.
+- Pattern: *Gehen Sie geradeaus! / Geh links! / Kommt alle!* Second small thing: *zum* and *zur*, *mit dem Bus*.
 - Words: *links, rechts, geradeaus, der Weg, die Haltestelle, der Bahnhof, der Bus, zu Fuß, gehen, fahren, weit, Entschuldigung*.
-- Sound: *r* once more: *rechts, geradeaus*. Real: the note with the way that three people have written. Culture: tickets for the tram.
-- Gute Frage: whether the old keys still work.
+- Sound: *r* once more: *rechts, geradeaus*. Real: the note with the way that four people have written. Culture: a paper ticket needs a stamp.
+- Gute Frage: whether the keys are wrong now.
 - Surprise: nobody hears Ionuț, not even Mai.
 - Covers: a1-imperative, a1-to-place, a1-way, a1-with-dative.
 
