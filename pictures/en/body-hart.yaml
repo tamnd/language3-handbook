@@ -1,0 +1,33 @@
+id: en/body-hart
+file: body-hart.svg
+title: 'Notionists: Mr. Hart'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sheet of paper; brows moved up
+width: 1352
+height: 1421
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr. Hart: a man from the city office with thin hair combed to the side, a black tie and a sheet of paper.'
+  vi: 'Hình vẽ nét ông Hart: người đàn ông của tòa thị chính, tóc chải lệch, thắt cà vạt đen, cầm tờ giấy.'
+  zh: 哈特先生（线条画）：市政府的男人，头发梳向一边，系黑领带，拿着一张纸。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '19'
+  body: '20'
+  nose: '10'
+  brows: '07'
+  eyes: '05'
+  lips: '21'
+  glasses: 08
+sha256: a45fb28e68e89475b9456345c0245c4e36c6b30a213eca0206104bc07e29e96d
+retrieved: '2026-12-31'

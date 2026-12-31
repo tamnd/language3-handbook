@@ -1,0 +1,32 @@
+id: en/face-host
+file: face-host.svg
+title: 'Notionists: the host'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones; own drawing of a microphone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the host: a man with smooth dark hair, headphones and a microphone, who is nice to everybody.'
+  vi: 'Hình vẽ nét người dẫn chương trình: người đàn ông tóc sẫm màu chải mượt, đeo tai nghe, nói trước micro, tử tế với mọi người.'
+  zh: 主持人（线条画）：深色头发梳得光滑的男人，戴耳机，对着话筒，对谁都很客气。
+people: 'no'
+language: en
+role: face
+mood: normal
+options:
+  hair: '54'
+  body: '17'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: eafcc1525f2ef6f4575c3f045b53449281849ac217ee7fa24d11589a0d672d73
+retrieved: '2026-12-31'

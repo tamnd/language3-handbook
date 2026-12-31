@@ -1,0 +1,32 @@
+id: vi/face-chin-surprised
+file: face-chin-surprised.svg
+title: 'Notionists: Bà Chín'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a hat
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bà Chín: a woman of about 70 with grey hair, a hat and a flowered blouse, who smiles. The face is surprised.'
+  vi: 'Hình vẽ nét Bà Chín: bà cụ khoảng 70 tuổi, tóc bạc, đội mũ, mặc áo hoa, đang cười. Vẻ mặt ngạc nhiên.'
+  zh: Bà Chín（线条画）：七十岁左右的女人，头发花白，戴帽子，穿花上衣，面带笑容。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '43'
+  body: '15'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 96e094d2ac0cf394f82dd902bd300cd5b49854dec8a6f3c8bb6c164b81db93ac
+retrieved: '2026-12-31'
