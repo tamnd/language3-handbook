@@ -1,1 +1,1 @@
-- Added: Unit 7 of the first Latin course book of level B1 for English speakers, "The old name": the guest left by the window, and his tracks lead to a closed gate.
+- Added: Units 7 and 8 of the first Latin course book of level B1 for English speakers, "The old name": the guest left by the window, his tracks lead to a closed gate, and a rumour runs in front of Hilara.
