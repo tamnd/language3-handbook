@@ -107,14 +107,21 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a un
 
 ## Before you write
 
-Read a source for each of these, and name it in the unit. The units 1 to 6 have their sources. The rest has none yet.
+Read a source for each of these, and name it in the unit. The units 1 to 12 have their sources. The rest has none yet.
 
-- The words *renta, boleto, plomero* and their pairs in Spain.
-- How long the bus from Mexico City to Veracruz takes, and what the north wind there is called.
+- The words *renta* and *plomero* and their pairs in Spain.
 - The Spanish of Buenos Aires and of Seville. (The lost *s* of Veracruz has its source in unit 6.) Seville says *vosotros* less than Madrid does, and it has its own *s*. If the source says that Rocío would say *ustedes*, let her come from Madrid.
-- The age that a parrot can reach, and which birds one may keep in Mexico.
 - A Mexican dessert with coconut.
 - The way from the first test to work in dubbing in Mexico: whether a school or a studio decides.
+
+## What the units 7 to 12 fixed
+
+- The girl had one toy, a pencil. She wrote an N on everything, so the street called her *Ene*. The family left at night and said goodbye to nobody.
+- The house in Veracruz is blue and has two floors. It stands opposite the house of Chayo. The owner comes each morning with a mango for *Capitán*, and nobody lives there.
+- In unit 9 the driver stopped the bus because he heard the bell of the toaster. Only Hà knows it, from her tape. She has told nobody.
+- In unit 10, at nine minutes past twelve, Hà hears *¡Llegas tarde!* in the wind and answers: *Sí. Perdón.*
+- In unit 12 Hà gives the envelope a kiss when nobody looks. This is a clue to the answer of the riddle. Do not explain it.
+- Beto's cap stayed in the sea.
 
 ## Not checked
 
