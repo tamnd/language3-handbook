@@ -131,6 +131,9 @@ She does not want to be asked, and she wants somebody to ask. So she cuts a sign
 | the loaf is cold when the others are warm | It is from yesterday. | It is the first of the night. | 2, 4 |
 | ■ on the loaf | ■ is *das*, so it is *das Brot*. Of course. | *das Haus* | 2 |
 | ▲ on the loaf, from unit 7 | "Die Brot? Falsch!" says Emil. | *die Tür* | 7 |
+| a new word on the shopping list: *Salz!* | Jana wrote it. She did not. | The baker of the night has used the last salt. | 4 |
+| she has the new price ready in her hand | Nobody asks. Mai only wonders how new the board is. | The board was written in the evening. She passed it at night. | 5 |
+| an old form: *Schulz, H.*, 15 years | Many people are called Schulz. | It is hers, from her first day. | 6 |
 | flour on the sleeve of Frau Schulz | She has baked a cake at home. | She has baked. Not a cake, and not at home. | 3, 9 |
 | she knows that the oven coughs before it starts | All old people know old ovens. | It is her oven. | 9 |
 | the photo on the wall: a young woman with a key in her hand | the grandmother of Jana | Frau Schulz, at 24 | 10 |
@@ -182,34 +185,34 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 4. Haben wir Milch?
 
 - Goal: ask with the verb first, say what is there and what is not, say that you did not understand.
-- Happens: Thursday. Jana sends Mai to the shop with a list and says it very fast. Mai says *ja* to all and understands *Ei*: one egg. She comes back with one egg for a bakery. She learns *Wie bitte?*, the most useful line of the book.
+- Happens: Thursday. Jana sends Mai to the shop with a list and says it very fast. Mai says *ja* to all and understands *Ei*: one egg. She comes back with one egg for a bakery: *Bäcker... Ei!* She learns *Wie bitte?*, the most useful line of the book. Jana writes her an *Einkaufszettel*, and in the night it gets one line more.
 - Pattern: *Haben wir Milch? / Ja, wir haben Milch. / Nein, wir haben keine Milch.* Second small thing: *ein, eine* and *kein, keine* go with the sign: ● *ein*, ▲ *eine*, ■ *ein*.
 - Words: *das Mehl, die Milch, der Zucker, die Butter, das Ei, das Salz, ich habe / wir haben, wir brauchen, ein / eine, kein / keine, noch, Wie bitte?, ich verstehe nicht*.
 - Sound: *ei* and *ie*. Real: the shopping list. Culture: *Wie bitte?* and *Was?*.
 - Gute Frage: why the loaf is cold when it is from today.
-- Surprise: at night somebody has used salt, and has written it on the list, in an old hand: *Salz!*
+- Surprise: the salt is gone, and on the list is a word that Jana did not write, in an old handwriting: *Salz!*
 - Covers: a1-question, a1-ein-kein, a1-haben, a1-repair.
 
 ### 5. Einundvierzig
 
 - Goal: count, ask for a price, pay.
-- Happens: Friday. Ionuț wants *zwölf Brötchen*, and Mai packs *zwanzig*. Jana says *einundvierzig*, Mai hears one and forty and writes 14. So the count is right for once: 14, and Jana calls the supplier. Then both count aloud together.
+- Happens: Friday. Ionuț wants *zwölf Brötchen*, and Mai packs *zwanzig*. Jana counts *einundvierzig*, Mai hears one and forty and writes 14. For a moment Jana believes that they have 14 loaves. The prices are new: on Thursday evening Jana writes on the board that a loaf costs 3,20 € from Friday. It was 3,00 €.
 - Pattern: *Was kostet das Brot? / Das kostet drei Euro zwanzig.* Second small thing: one thing and more: *ein Brot, zwei Brote, zwölf Brötchen*.
 - Words: *eins, zwei, drei, zwölf, zwanzig, vierzig, wie viel, das kostet, der Euro, das Geld, das Stück, die Tüte, zusammen*.
-- Sound: *z* and *zw*. Real: the price board. Culture: the small number comes first, and people write phone numbers down as they hear them.
+- Sound: *z* and *zw*. Real: the price board. Culture: the small number came first in English too, *four and twenty blackbirds*, and the bag in Austria.
 - Gute Frage: who bakes the last one, *Nummer einundvierzig*. From here the loaf has a name.
-- Surprise: Frau Schulz pays three euros twenty. She has it in her hand before Mai says the price.
+- Surprise: Frau Schulz pays three euros twenty. She has it ready before Mai says the price, and the price is from this morning.
 - Covers: a1-numbers, a1-plural, a1-hear-numbers, a1-buy.
 
 ### 6. Name, Vorname (review)
 
 - Goal: fill in a form, say your age, your street and your phone number.
-- Happens: Saturday. A form for Mai. *Name: Nguyen. Vorname: Mai.* Herr Kowalski puts on his glasses. All week he has said *Frau Vorname*. Then Jana fills in her part, and her name is Voss. *Und Lindner?* The name was over the door, and she did not dare.
+- Happens: Saturday. A form for Mai. *Name: Nguyen. Vorname: Mai.* Herr Kowalski puts on his glasses. All week he has said *Frau Vorname*. Mai says that *Frau Mai* is fine. Then Jana signs, and her name is Voss. *Und Lindner?* The name was over the door, and she did not dare.
 - Pattern: *Ich bin 24 Jahre alt. / Sind Sie Frau Lindner? / Wir sind eine Bäckerei.* Second small thing: all of *sein*.
 - Words: *der Name, der Vorname, die Straße, die Nummer, das Telefon, das Formular, das Jahr, wie alt, wohnen, die Stadt, null, fünf, sechs*.
 - Sound: a long and a short vowel, and *ß*. Real: the form. Culture: which name comes first in Vietnam, and which one in Germany.
 - Gute Frage: how old the oven is.
-- Surprise: on an old form in the drawer stands *Schulz, H.*, and Jana lays it back. *Schulz* is one of the most common names in Germany.
+- Surprise: on a very old form in the drawer stands *Schulz, H.*, 15 years, and Jana lays it back. *Schulz* is one of the most common names in Germany. Mai asks Frau Schulz for her first name. The answer is *Wie immer, bitte.*
 - Covers: a1-sein, a1-person, a1-write-form.
 
 ### 7. Wer sind Sie?
