@@ -1,0 +1,23 @@
+id: hi/body-station
+file: body-station.svg
+title: 'Drawing: the station voice'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 703
+height: 1072
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the station voice: a loudspeaker on a pole, with waves of sound.'
+  vi: 'Hình vẽ nét loa nhà ga: chiếc loa trên cột, đang phát ra tiếng.'
+  zh: 车站广播（线条画）：柱子上的喇叭，正在发出声音。
+people: 'no'
+language: hi
+role: body
+mood: normal
+sha256: 8a7328c14b114d4671c3437b8421012b0f61a2d4a4330403ad147543c672d98b
+retrieved: '2026-12-31'

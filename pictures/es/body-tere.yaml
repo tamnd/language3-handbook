@@ -1,0 +1,34 @@
+id: es/body-tere
+file: body-tere.svg
+title: 'Notionists: Tere'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a cord; brows moved up
+width: 1584
+height: 1427
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Tere: a woman of about 49 with short dark hair and glasses on a cord, who raises a finger.'
+  vi: 'Hình vẽ nét Tere: người phụ nữ khoảng 49 tuổi, tóc sẫm màu ngắn, đeo kính có dây, giơ một ngón tay.'
+  zh: Tere（线条画）：四十九岁左右的女人，深色短发，戴挂绳眼镜，竖着一根手指。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '04'
+  body: '13'
+  nose: '05'
+  brows: '04'
+  eyes: '05'
+  lips: '22'
+  glasses: 08
+  gesture: pointLongArm
+sha256: e4c9f89562988668f22fe806efd31b1a686787b972e8ea804778c8ec78c843de
+retrieved: '2026-12-31'
