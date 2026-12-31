@@ -1,0 +1,34 @@
+id: vi/body-la
+file: body-la.svg
+title: 'Notionists: a man on the telephone'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; brows moved up
+width: 1340
+height: 1424
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a man on the telephone: a man with a cap, glasses and a light jacket, who holds a telephone.'
+  vi: 'Hình vẽ nét người lạ: người đàn ông đội mũ, đeo kính, mặc áo khoác sáng màu, cầm điện thoại.'
+  zh: 打电话的人（线条画）：戴帽子和眼镜、穿浅色外套的男人，手里拿着电话。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: hat
+  body: '07'
+  nose: '02'
+  brows: 08
+  eyes: '05'
+  lips: '21'
+  glasses: 08
+  gesture: handPhone
+sha256: 4b8fb396555f4fc1d0bc1fb10d3c5082a762207423e380d5c0dbc1fb2e91bafd
+retrieved: '2026-12-31'

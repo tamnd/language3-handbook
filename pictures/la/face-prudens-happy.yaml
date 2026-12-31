@@ -1,0 +1,32 @@
+id: la/face-prudens-happy
+file: face-prudens-happy.svg
+title: 'Notionists: Prudens'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of the clothes
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Prudens: a boy of about 8 with smooth black hair and a tunic with two stripes. The face is happy.'
+  vi: 'Hình vẽ nét Prudens: cậu bé khoảng 8 tuổi, tóc đen mượt, mặc áo dài La Mã có hai sọc. Vẻ mặt vui.'
+  zh: Prudens（线条画）：八岁左右的男孩，黑发整齐，穿有两条竖纹的古罗马长衣。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '25'
+  body: tunic-clavi
+  nose: '14'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: fe286f1ed195cfeb90baee3bee8fe5fff58a8824f00c539c42f758303d8594f2
+retrieved: '2026-12-31'

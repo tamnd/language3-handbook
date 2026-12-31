@@ -1,0 +1,23 @@
+name: de-from-en-a2
+target: de
+learner: en
+level: A2
+own_name: Deutsch
+title: German for English speakers
+subtitle: How much is as always?
+colour: "#5A4A42"
+state: draft
+cover: cover
+# The voices speak the standard German of Germany. Herr Kowalski has a little Polish in his r, Amara and Ionuț the sound of their first languages.
+narrator: jana
+about: "This book teaches the standard German of Germany, as people speak it at work and at the counter. Notes say what is different in other places, and in Austria and Switzerland. Lindenau, in the west of Leipzig, is real. The bakery, Mondgasse and all people are invented."
+people:
+  mai: {name: Mai, age: 24, voice: f1, about: "She comes from Hải Phòng in Vietnam and learns to bake at night. She asks now, but only when she is not sure. She is very often sure."}
+  schulz: {name: Frau Schulz, age: 79, voice: f4, about: "Helga. She was a baker for 50 years and still wakes up at two. She never says that a thing is good. She says what is missing."}
+  kowalski: {name: Herr Kowalski, age: 64, voice: m1, about: "The master baker, from Poznań in Poland. He has given up 'good question'. Now he answers everything, exactly what you asked and nothing more."}
+  jana: {name: Jana, age: 41, voice: f2, about: "The bakery is hers. She cannot say no, and she cannot say that something tastes bad."}
+  amara: {name: Amara, age: 33, voice: f3, about: "A nurse from Enugu in Nigeria, still on nights. She can sleep on any chair, and in any train."}
+  ionut: {name: Ionuț, age: 52, voice: m2, about: "A builder from Sibiu in Romania. He is an hour late, because he never leaves a person who is still speaking."}
+  emil: {name: Emil, age: 8, voice: m3, about: "Jana's son. He knows each article, and this time it does not help."}
+  kunde: {name: Kunde, voice: m1, about: "A customer. He is polite, and thirsty."}
+  kundin: {name: Kundin, voice: f3, about: "A customer. She finds everything interesting."}

@@ -1,0 +1,22 @@
+id: vi/ao-dai
+file: ao-dai.svg
+title: 'Drawing: ao-dai'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an áo dài, the long dress of Vietnam.'
+  vi: 'Biểu tượng: một chiếc áo dài.'
+  zh: 图标：一件奥黛，越南的长衣。
+people: 'no'
+language: vi
+role: icon
+sha256: 59fe6f02e4c7b2188d109a15ae8577a405ba14eb3c691bbaaf109838ed67a4b7
+retrieved: '2026-12-31'

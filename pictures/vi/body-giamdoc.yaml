@@ -1,0 +1,32 @@
+id: vi/body-giamdoc
+file: body-giamdoc.svg
+title: 'Notionists: the director'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring
+width: 1311
+height: 1439
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the director: a woman with black hair to the shoulders, a dark jacket and an open face.'
+  vi: 'Hình vẽ nét giám đốc: người phụ nữ tóc đen ngang vai, mặc áo khoác sẫm màu, nét mặt cởi mở.'
+  zh: 经理（线条画）：黑发到肩膀的女人，穿深色外套，神情爽朗。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '10'
+  body: 08
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+sha256: d690d83c5416569f3ea15ab6cdb861df5b6d01283c453951840242cc484c7df7
+retrieved: '2026-12-31'

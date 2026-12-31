@@ -1,0 +1,33 @@
+id: en/face-hart-surprised
+file: face-hart-surprised.svg
+title: 'Notionists: Mr. Hart'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sheet of paper; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr. Hart: a man from the city office with thin hair combed to the side, a black tie and a sheet of paper. The face is surprised.'
+  vi: 'Hình vẽ nét ông Hart: người đàn ông của tòa thị chính, tóc chải lệch, thắt cà vạt đen, cầm tờ giấy. Vẻ mặt ngạc nhiên.'
+  zh: 哈特先生（线条画）：市政府的男人，头发梳向一边，系黑领带，拿着一张纸。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '19'
+  body: '20'
+  nose: '10'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: 08
+sha256: d739fb7bee2b947afccbb0ab71c98ed4071de432d2e5560241cd42c6f32cf887
+retrieved: '2026-12-31'

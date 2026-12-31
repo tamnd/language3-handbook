@@ -1,0 +1,33 @@
+id: la/body-praeco
+file: body-praeco.svg
+title: 'Notionists: the crier'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 1575
+height: 1372
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the crier: a man with very short black hair and a tunic with a strap, who calls out loud.'
+  vi: 'Hình vẽ nét người rao tin: người đàn ông tóc đen rất ngắn, mặc áo dài La Mã, đeo dây chéo vai, đang rao to.'
+  zh: 传令员（线条画）：黑发剪得很短的男人，穿古罗马长衣，斜挎一条带子，正在大声喊。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '60'
+  body: tunic-strap
+  nose: '18'
+  brows: '07'
+  eyes: '05'
+  lips: '25'
+  gesture: waveLongArm
+sha256: 1536a9401b68abeddabf36f83956c378af3e7a5acfa69c9660b45b03534ab7be
+retrieved: '2026-12-31'

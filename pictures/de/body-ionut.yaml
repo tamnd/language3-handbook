@@ -1,0 +1,34 @@
+id: de/body-ionut
+file: body-ionut.svg
+title: 'Notionists: Ionuț'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a small cap
+width: 1610
+height: 1491
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ionuț: a man of about 52 with a black moustache, a cap and a work jacket, who raises a finger and talks.'
+  vi: 'Hình vẽ nét Ionuț: người đàn ông khoảng 52 tuổi, ria mép đen, đội mũ, mặc áo khoác lao động, giơ ngón tay nói chuyện.'
+  zh: Ionuț（线条画）：五十二岁左右的男人，黑色小胡子，戴帽子，穿工作外套，竖着手指说话。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '60'
+  body: '16'
+  nose: '19'
+  brows: 08
+  eyes: '05'
+  lips: '25'
+  beard: '10'
+  gesture: pointLongArm
+sha256: a0f9712767dd3a51497d0e9b7cae4aeb7d00b2e0599a846d62db0231a3ef4ebd
+retrieved: '2026-12-31'

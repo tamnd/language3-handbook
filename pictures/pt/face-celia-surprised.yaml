@@ -1,0 +1,33 @@
+id: pt/face-celia-surprised
+file: face-celia-surprised.svg
+title: 'Notionists: Professora Célia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an earring; own drawing of an alarm clock; own drawing of a cord; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Professora Célia: a teacher of about 49 with short grey curls, round glasses on a cord and a clock. The face is surprised.'
+  vi: 'Hình vẽ nét cô giáo Célia: cô giáo khoảng 49 tuổi, tóc xoăn ngắn hoa râm, đeo kính tròn có dây, cầm đồng hồ. Vẻ mặt ngạc nhiên.'
+  zh: 塞莉亚老师（线条画）：四十九岁左右的女老师，花白短卷发，戴挂绳圆眼镜，拿着一个钟。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '33'
+  body: '07'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 27742be9840f4461217c9259f4701ec62b4946fac6bb502776663ef768f1b0ab
+retrieved: '2026-12-31'

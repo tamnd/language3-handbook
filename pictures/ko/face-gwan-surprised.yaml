@@ -1,0 +1,32 @@
+id: ko/face-gwan-surprised
+file: face-gwan-surprised.svg
+title: 'Notionists: 관광객'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a hat
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 관광객: a man of about 34 with a sun hat and a backpack, who has lost his way. The face is surprised.'
+  vi: 'Hình vẽ nét 관광객: người đàn ông khoảng 34 tuổi, đội mũ rộng vành, đeo ba lô, bị lạc đường. Vẻ mặt ngạc nhiên.'
+  zh: 관광객（线条画）：三十四岁左右的男人，戴遮阳帽，背着背包，迷了路。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+options:
+  hair: '05'
+  body: '03'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: befc83f33899f972a2d4ae314d62a5ec5068233d84de06f6e6080832e7e3a18c
+retrieved: '2026-12-31'

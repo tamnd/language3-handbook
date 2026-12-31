@@ -27,3 +27,9 @@ people:
   passer: {name: 路人 lùrén, voice: f3}
   window: {name: 窗口 chuāngkǒu, voice: f3}
   guest: {name: 客人 kèrén, voice: m2}
+  host: {name: 民宿老板 mínsù lǎobǎn, voice: f3}
+  boatman: {name: 船老大 chuánlǎodà, voice: m2}
+  teacher: {name: 老师 lǎoshī, voice: m2}
+  peter: {name: 彼得 Bǐdé, age: 58, voice: m2, about: "The brother of Susan. He speaks no Chinese, and he does not know that an empty bowl is a question."}
+  doctor: {name: 陈医生 Chén yīshēng, voice: f1}
+  manager: {name: 经理 jīnglǐ, voice: f2}

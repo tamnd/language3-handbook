@@ -1,0 +1,32 @@
+id: en/face-nora-happy
+file: face-nora-happy.svg
+title: 'Notionists: Nora'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nora: a schoolgirl of about 11 with a dark ponytail, a hooded jumper and a pencil behind her ear, who writes the news. The face is happy.'
+  vi: 'Hình vẽ nét Nora: cô bé khoảng 11 tuổi, tóc sẫm màu buộc đuôi ngựa, mặc áo có mũ, bút chì cài sau tai, đang viết báo. Vẻ mặt vui.'
+  zh: Nora（线条画）：十一岁左右的女学生，深色马尾，穿连帽衫，耳后夹着铅笔，正在写新闻。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '39'
+  body: '23'
+  nose: '13'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 9bfd121d781d3288c24d8b74140143aed9ae380bc564bc38786d6aac2c3775d4
+retrieved: '2026-12-31'

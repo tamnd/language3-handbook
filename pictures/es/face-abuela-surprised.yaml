@@ -1,0 +1,32 @@
+id: es/face-abuela-surprised
+file: face-abuela-surprised.svg
+title: 'Notionists: La abuela'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the eyes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of La abuela: a woman of about 81 with white hair in a small knot, a dark waistcoat and amused eyes. The face is surprised.'
+  vi: 'Hình vẽ nét Bà ngoại: bà cụ khoảng 81 tuổi, tóc bạc búi nhỏ, mặc áo gi lê sẫm màu, ánh mắt vui. Vẻ mặt ngạc nhiên.'
+  zh: 外婆（线条画）：八十一岁左右的老太太，白发盘成小髻，穿深色马甲，眼神带笑。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '29'
+  body: '06'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 05d147fec83dc6185bb123d2002e7477ea40ced752f8943b6c6f1872964d53f6
+retrieved: '2026-12-31'
