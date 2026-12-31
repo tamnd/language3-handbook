@@ -1,0 +1,32 @@
+id: la/face-festus-surprised
+file: face-festus-surprised.svg
+title: 'Notionists: Festus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Festus: a bald man of about 52 with a sad face and a plain tunic. The face is surprised.'
+  vi: 'Hình vẽ nét Festus: người đàn ông hói khoảng 52 tuổi, vẻ mặt buồn, mặc áo dài La Mã đơn giản. Vẻ mặt ngạc nhiên.'
+  zh: Festus（线条画）：五十二岁左右的秃头男人，表情忧愁，穿朴素的古罗马长衣。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: bald
+  body: tunic
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: f80aa81d03a2f936ffd5450fba144e805662825aa2dc263214b9c4ea463c380f
+retrieved: '2026-12-31'

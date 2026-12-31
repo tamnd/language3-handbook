@@ -1,0 +1,32 @@
+id: ko/face-jeomwon-surprised
+file: face-jeomwon-surprised.svg
+title: 'Notionists: 점원'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a measuring tape
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 점원: a man of about 38 with neat black hair, a white shirt with a tie and a tape measure round his neck, who smiles. The face is surprised.'
+  vi: 'Hình vẽ nét 점원: người đàn ông khoảng 38 tuổi, tóc đen gọn gàng, mặc áo sơ mi thắt cà vạt, đeo thước dây quanh cổ, cười tươi. Vẻ mặt ngạc nhiên.'
+  zh: 점원（线条画）：三十八岁左右的男人，黑发整齐，穿衬衫系领带，脖子上挂着软尺，笑容满面。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+options:
+  hair: '18'
+  body: '19'
+  nose: '03'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 49899c39043c1ec6e7f745f27926b99071c837e2fd1d4c71761c520f75112132
+retrieved: '2026-12-31'

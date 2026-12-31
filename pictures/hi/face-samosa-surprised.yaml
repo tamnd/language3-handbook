@@ -1,0 +1,33 @@
+id: hi/face-samosa-surprised
+file: face-samosa-surprised.svg
+title: 'Notionists: समोसे वाला'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of an apron; own drawing of a spoon
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of समोसे वाला: a man of about 50 with little hair, a moustache, a white shirt, an apron and a big spoon. The face is surprised.'
+  vi: 'Hình vẽ nét समोसे वाला (người bán samosa): người đàn ông khoảng 50 tuổi, đầu hói, có ria mép, mặc áo trắng, tạp dề, cầm muôi lớn. Vẻ mặt ngạc nhiên.'
+  zh: समोसे वाला（卖萨莫萨的人）（线条画）：五十岁左右的男人，秃头，有小胡子，穿白衣服，围着围裙，拿着大勺子。表情惊讶。
+people: 'no'
+language: hi
+role: face
+mood: surprised
+options:
+  hair: bald
+  body: '21'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '07'
+sha256: dcb345976c212e9862a8d8ccb2bf61b61f0d32261b8bd1f1258fab701d501099
+retrieved: '2026-12-31'

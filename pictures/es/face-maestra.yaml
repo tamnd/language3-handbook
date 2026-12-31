@@ -1,0 +1,33 @@
+id: es/face-maestra
+file: face-maestra.svg
+title: 'Notionists: La maestra Ríos'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of La maestra Ríos: a woman of about 39 with straight dark hair, narrow glasses and a dark jacket, who raises one finger.'
+  vi: 'Hình vẽ nét La maestra Ríos: người phụ nữ khoảng 39 tuổi, tóc sẫm màu thẳng, đeo kính hẹp, mặc áo khoác sẫm màu, giơ một ngón tay.'
+  zh: La maestra Ríos（线条画）：三十九岁左右的女人，深色直发，戴窄框眼镜，穿深色外套，竖着一根手指。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: '10'
+  body: 08
+  nose: '16'
+  brows: '07'
+  eyes: '05'
+  lips: '21'
+  glasses: 08
+sha256: cb8cbd18cfaaab871286304839c2d4ec565d7b3c006dcb21e617e932ecc341f5
+retrieved: '2026-12-31'

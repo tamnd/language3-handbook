@@ -1,0 +1,32 @@
+id: en/face-mother-happy
+file: face-mother-happy.svg
+title: 'Notionists: the mother of Linh'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the mother of Linh: a woman of about 58 with black hair in a bun and a scarf. The face is happy.'
+  vi: 'Hình vẽ nét mẹ của Linh: người phụ nữ khoảng 58 tuổi, tóc đen búi sau đầu, quàng khăn. Vẻ mặt vui.'
+  zh: Linh 的妈妈（线条画）：五十八岁左右的女人，黑发盘在脑后，围着围巾。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '30'
+  body: '12'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 95f90978e6fa70f5001c0d5cf09a5dcd3a027c402693e12ca909dd65cb545fb3
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: hi/body-munna
+file: body-munna.svg
+title: 'Notionists: मुन्ना'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a basket of fruit
+width: 1340
+height: 1456
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of मुन्ना: a man of about 45 with a round face, short hair and a patterned shirt, behind a basket of mangoes.'
+  vi: 'Hình vẽ nét मुन्ना Munna: người đàn ông khoảng 45 tuổi, mặt tròn, tóc ngắn, mặc áo có họa tiết, trước mặt là giỏ xoài.'
+  zh: मुन्ना（蒙纳）（线条画）：四十五岁左右的男人，圆脸，短发，穿花纹衬衫，面前有一篮芒果。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '05'
+  body: '22'
+  nose: '04'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: a32fe92ac4fff4367ef192a7551242e29773353097f88e654e8a309e207a7063
+retrieved: '2026-12-31'

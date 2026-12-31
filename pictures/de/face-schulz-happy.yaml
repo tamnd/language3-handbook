@@ -1,0 +1,32 @@
+id: de/face-schulz-happy
+file: face-schulz-happy.svg
+title: 'Notionists: Frau Schulz'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; drawn in another size; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Frau Schulz: a small woman of about 79 with short white hair and a dark coat, who looks straight at you. The face is happy.'
+  vi: 'Hình vẽ nét Frau Schulz: bà cụ nhỏ người khoảng 79 tuổi, tóc bạc ngắn, mặc áo khoác sẫm màu, nhìn thẳng vào người đối diện. Vẻ mặt vui.'
+  zh: Frau Schulz（线条画）：七十九岁左右的小个子老太太，白色短发，穿深色大衣，直直地看着人。表情高兴。
+people: 'no'
+language: de
+role: face
+mood: happy
+options:
+  hair: '11'
+  body: 08
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: c416020694050b801bd189b678a6f9e5686006af4490701735c7563d60371811
+retrieved: '2026-12-31'

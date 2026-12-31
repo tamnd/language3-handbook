@@ -1,0 +1,33 @@
+id: zh/face-peter
+file: face-peter.svg
+title: 'Notionists: Peter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Peter: a man of about 58 with short white hair, a white beard and a jacket, who does not understand a word.'
+  vi: 'Hình vẽ nét Peter: người đàn ông khoảng 58 tuổi, tóc bạc ngắn, râu bạc, mặc áo khoác, không hiểu câu nào.'
+  zh: 彼得（线条画）：五十八岁左右的男人，白色短发，白胡子，穿外套，一句话也听不懂。
+people: 'no'
+language: zh
+role: face
+mood: normal
+options:
+  hair: '54'
+  body: 09
+  nose: '20'
+  brows: '06'
+  eyes: '05'
+  lips: '22'
+  beard: '02'
+sha256: 063d236a935f0b66f658ae7886a12f3709be44d7affdc5e391cc16123fbe1eee
+retrieved: '2026-12-31'
