@@ -49,3 +49,4 @@ face-pinku: {show: "a drawn man of 30, Indian, neat short hair, thick glasses pu
 face-daakiyaa: {show: "a drawn man of 50, Indian, grey moustache, a khaki uniform and cap, a full shoulder bag, a fan of letters in one hand, in a hurry", search: [drawing]}
 face-station: {show: "a drawn grey loudspeaker on a pole above a railway platform, with sound lines", search: [drawing]}
 face-plumber: {show: "a drawn man of 58, Indian, thin, grey stubble, a checked shirt, an empty tool bag on his shoulder and an empty bucket in his hand, a calm smile", search: [drawing]}
+face-afsar: {show: "a drawn man of 57, Indian, thin grey hair, reading glasses low on his nose, a grey waistcoat, a pen behind his ear, a high pile of papers before him", search: [drawing]}
