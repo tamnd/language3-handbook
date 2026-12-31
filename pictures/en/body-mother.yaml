@@ -1,0 +1,33 @@
+id: en/body-mother
+file: body-mother.svg
+title: 'Notionists: the mother of Linh'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 1584
+height: 1468
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the mother of Linh: a woman of about 58 with black hair in a bun and a scarf.'
+  vi: 'Hình vẽ nét mẹ của Linh: người phụ nữ khoảng 58 tuổi, tóc đen búi sau đầu, quàng khăn.'
+  zh: Linh 的妈妈（线条画）：五十八岁左右的女人，黑发盘在脑后，围着围巾。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '30'
+  body: '12'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '03'
+  gesture: waveLongArm
+sha256: 60d079de492ef27bc64481b8048a276f10228be399c49e94e93fe9297c7efd80
+retrieved: '2026-12-31'

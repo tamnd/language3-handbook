@@ -1,0 +1,23 @@
+id: sjn/word-teng-bereth
+file: word-teng-bereth.svg
+title: 'Tengwar: bereth'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word bereth in tengwar.'
+  vi: 'Từ bereth viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 bereth。
+people: 'no'
+language: sjn
+role: icon
+sha256: 1500e220a99dad8633bfb07f34e5c457be9b0f81353f2178176d3673da480c49
+retrieved: '2026-12-31'

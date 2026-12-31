@@ -1,0 +1,32 @@
+id: fr/face-helene-surprised
+file: face-helene-surprised.svg
+title: 'Notionists: Hélène'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hélène: a woman of about 38 with dark hair tied up in a hurry and an apron, who talks with both hands. The face is surprised.'
+  vi: 'Hình vẽ nét Hélène: người phụ nữ khoảng 38 tuổi, tóc sẫm màu búi vội, mặc tạp dề, nói chuyện bằng cả hai tay. Vẻ mặt ngạc nhiên.'
+  zh: Hélène（线条画）：三十八岁左右的女人，深色头发随手盘起，围着围裙，说话时挥着双手。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '57'
+  body: '21'
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: acc3b353273a41cba6a1e114b094ebca2e1d50c466dce44072deb24cb8ca7b8c
+retrieved: '2026-12-31'

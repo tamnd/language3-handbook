@@ -1,0 +1,32 @@
+id: en/face-kofi-surprised
+file: face-kofi-surprised.svg
+title: 'Notionists: Kofi'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Kofi: a man of about 30 with very short black hair, the shirt of a nurse and a stethoscope. The face is surprised.'
+  vi: 'Hình vẽ nét Kofi: người đàn ông khoảng 30 tuổi, tóc đen cắt sát, mặc áo y tá, đeo ống nghe. Vẻ mặt ngạc nhiên.'
+  zh: Kofi（线条画）：三十岁左右的男人，黑发剪得很短，穿护士服，挂着听诊器。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '60'
+  body: '13'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 92138e878f892cd643742903bdaa81eae397122d1d8ccfef50cea4e03635a9b8
+retrieved: '2026-12-31'

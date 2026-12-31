@@ -1,0 +1,30 @@
+name: vi-from-en-a2
+target: vi
+learner: en
+level: A2
+own_name: Tiếng Việt
+title: Vietnamese for English speakers
+subtitle: A letter for Kim
+state: draft
+cover: cover
+people:
+  anna: {name: Anna, age: 29, voice: f1, about: "She came from England and stays in the alley one more year. Now she translates for others, and makes each sentence nicer than it was."}
+  minh: {name: Minh, age: 40, voice: m1, about: "He has a small coffee shop in Hẻm 45 at last. He still gives too much coffee away."}
+  lan: {name: Lan, age: 16, voice: f2, about: "She is the daughter of Minh. She wants to draw, she corrects everybody, and she counts the money."}
+  tu: {name: Cô Tư, age: 56, voice: f3, about: "She sells bread in front of the shop. She asks everything and tells everything. Now there is one thing that she does not tell."}
+  ben: {name: Ben, age: 22, voice: m1, about: "He came from Canada some weeks ago. He says yes to everything, in Vietnamese, and then he finds out what it was."}
+  hanh: {name: Chị Hạnh, age: 38, voice: f1}
+  hoa: {name: Hoa, age: 35, voice: f3}
+  nam: {name: Nam, age: 24, voice: m2}
+  bich: {name: Bích, voice: f2}
+  leo: {name: Leo, age: 7, voice: f2}
+  ut: {name: Cô Út, age: 46, voice: f3}
+  sue: {name: Sue, age: 55, voice: f1}
+  la: {name: Người lạ, voice: m2}
+  quay: {name: Nhân viên, voice: f2}
+  bacsi: {name: Bác sĩ, voice: f2}
+  ba: {name: Bác Ba, age: 58, voice: m2}
+  hai: {name: Bác Hai, age: 60, voice: m1}
+  giamdoc: {name: Giám đốc, voice: f1}
+  congan: {name: Công an, voice: m1}
+  loa: {name: Loa, voice: f2}

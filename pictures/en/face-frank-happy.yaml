@@ -1,0 +1,33 @@
+id: en/face-frank-happy
+file: face-frank-happy.svg
+title: 'Notionists: Frank'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Frank: a man of about 60 with white hair, a white moustache, a shirt and a light tie. The face is happy.'
+  vi: 'Hình vẽ nét Frank: người đàn ông khoảng 60 tuổi, tóc bạc, ria mép bạc, áo sơ mi, cà vạt sáng màu. Vẻ mặt vui.'
+  zh: Frank（线条画）：六十岁左右的男人，白头发，白胡子，穿衬衫，系浅色领带。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '35'
+  body: '19'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '10'
+sha256: c126a15c8b14dc8d50ce17c6629fcc898684d134850c52675621133fb8891c5b
+retrieved: '2026-12-31'

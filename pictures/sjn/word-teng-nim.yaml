@@ -1,0 +1,23 @@
+id: sjn/word-teng-nim
+file: word-teng-nim.svg
+title: 'Tengwar: nim'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 100
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word nim in tengwar.'
+  vi: 'Từ nim viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 nim。'
+people: 'no'
+language: sjn
+role: icon
+sha256: be19a559236e3027af89d00c145f4f2797d3b0f0b889bde47af8166baed149d3
+retrieved: '2026-12-31'

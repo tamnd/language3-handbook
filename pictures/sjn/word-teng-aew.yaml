@@ -1,0 +1,23 @@
+id: sjn/word-teng-aew
+file: word-teng-aew.svg
+title: 'Tengwar: aew'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 113
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word aew in tengwar.'
+  vi: 'Từ aew viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 aew。
+people: 'no'
+language: sjn
+role: icon
+sha256: 8e6ad65cbb37810d64d330c7b7515b95ef2b860ae6b7c7ea718d65f2c7eaa0fa
+retrieved: '2026-12-31'

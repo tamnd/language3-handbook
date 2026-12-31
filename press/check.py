@@ -9,8 +9,9 @@ import re
 import sys
 
 from .book import Book
-from .lesson import SKILLS, LessonError, fields, plain, task_parts, write_parts
+from .lesson import FIRST_LEVELS, SKILLS, LessonError, fields, plain, song_parts, task_parts, write_parts
 from .puzzle import square
+from .script import TALL, faults as typing
 
 REAL = ("sign", "menu", "chat", "ticket", "note")
 EVERY = ("talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
@@ -32,6 +33,8 @@ def faults(book, lesson):
     start = "first" if lesson.head["unit"] == 1 else "recall"
     if kinds[start] != 1:
         yield 1, f"the unit starts with one block {start}"
+    if start == "first" and kinds["recall"] > (book.level not in FIRST_LEVELS):
+        yield 1, "unit 1 has a block recall only from level A2, and only one"
     if [b.args[0] for b in lesson.steps()] != list(SKILLS):
         yield 1, "a unit has the steps " + ", ".join(SKILLS) + " in this order"
     new = sum(1 for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip())
@@ -39,6 +42,9 @@ def faults(book, lesson):
         yield 1, f"{new} new words; a unit has 12 to 16"
     if not 4 <= kinds["exercise"] <= 8:
         yield 1, f"{kinds['exercise']} exercises; a unit has five to seven"
+    if book.target in TALL:
+        lines = [(1, str(lesson.head.get("title", "")))] + [(b.line + i, y) for b in lesson.blocks for i, x in enumerate([" ".join([b.title, *b.args]), *b.lines]) for y in (x if isinstance(x, list) else [x])]
+        yield from ((n, message) for n, x in lines for message in typing(x, book.target))
     for b in lesson.blocks:
         rows = [(b.line + i, x) for i, x in enumerate(b.lines, 1) if isinstance(x, str) and x.strip()]
         if b.kind == "talk":
@@ -65,6 +71,10 @@ def faults(book, lesson):
         elif b.kind == "mistake":
             if sorted(x.split(": ")[0] for _, x in rows) != ["no", "why", "yes"]:
                 yield b.line, "a mistake has the lines no, yes and why"
+        elif b.kind == "say":
+            for n, x in rows[1:] if len(rows) > 1 else rows:
+                if " | " not in x:
+                    yield n, "this line is not a pair, `word | word`, so it goes into the text above; only the first line can be an instruction"
         elif b.kind == "tones":
             for n, x in rows:
                 if not re.fullmatch(r"[1-5](\.\d)?( [1-5](\.\d)?)+", fields(x, 4)[3]):
@@ -76,9 +86,9 @@ def faults(book, lesson):
                     yield n, "each part of the word has one H or L"
         elif b.kind in ("try", "exercise"):
             _, items, answers, _, heard = task_parts(b.lines)
-            if answers and len(answers) != len(items):
-                yield b.line, f"{len(items)} items and {len(answers)} answers"
-            if heard and len(heard) != len(items):
+            if answers and len(answers) != len(items or heard):
+                yield b.line, f"{len(items or heard)} items and {len(answers)} answers"
+            if heard and items and len(heard) != len(items):
                 yield b.line, f"{len(items)} items and {len(heard)} texts to listen to"
             if b.kind == "exercise" and not answers:
                 yield b.line, "an exercise has answers"
@@ -86,6 +96,18 @@ def faults(book, lesson):
                 yield b.line, "an exercise has a title"
         elif b.kind == "real" and b.title not in REAL:
             yield b.line, "the kind is one of " + ", ".join(REAL)
+        elif b.kind == "song":
+            verses, by = song_parts(b.lines)
+            count = sum(map(len, verses))
+            if not b.title or not b.args:
+                yield b.line, "a song has a title and its translation"
+            if not 2 <= count <= 16:
+                yield b.line, f"{count} lines; a song has 2 to 16"
+            if not by:
+                yield b.line, "a song has a line by: with the maker and the licence, or the words public domain"
+            for n, x in rows:
+                if not x.startswith("by: ") and (len(x.split(" | ")) != 2 or not all(fields(x, 2))):
+                    yield n, "a line of a song has its translation after it"
         elif b.kind == "write" and not write_parts(b.lines)[2]:
             yield b.line, "a text to write has an example for the key"
         elif b.kind == "role" and sum(not x.startswith("- ") for _, x in rows) != 2:
@@ -111,7 +133,7 @@ def main(folders):
                 print(f"{lesson.path}:{line}: {message}")
                 count += 1
             unit = lesson.head["unit"]
-            said = [(t["kind"], x["speaker"], x["text"]) for t in book.tracks.values() if t["id"].startswith(f"{unit:02}-") and t["kind"] in ("talk", "story") for x in t["lines"]]
+            said = [(t["kind"], x["speaker"], x["text"]) for t in book.tracks.values() if t["id"].startswith(f"{unit:02}-") and t["kind"] in ("talk", "story", "song") for x in t["lines"]]
             other, first = sound.setdefault((book.target, folder.name, unit), (lesson.path, said))
             if first != said:
                 a, b = next(((a, b) for a, b in zip(first, said) if a != b), (f"{len(first)} lines", f"{len(said)} lines"))

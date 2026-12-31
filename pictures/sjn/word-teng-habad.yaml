@@ -1,0 +1,23 @@
+id: sjn/word-teng-habad
+file: word-teng-habad.svg
+title: 'Tengwar: habad'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 352
+height: 175
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word habad in tengwar.'
+  vi: 'Từ habad viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 habad。
+people: 'no'
+language: sjn
+role: icon
+sha256: d47a5d51483119d30671fc2405ee62937e36d8c16454303cb7e22553fc0b7b7c
+retrieved: '2026-12-31'

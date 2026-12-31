@@ -1,0 +1,23 @@
+id: sjn/word-teng-malt
+file: word-teng-malt.svg
+title: 'Tengwar: malt'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 313
+height: 168
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word malt in tengwar.'
+  vi: 'Từ malt viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 malt。'
+people: 'no'
+language: sjn
+role: icon
+sha256: b3833c22a915499bb3476da4ffb8355a79fdb9aeba0ed8fdcfc5cf3d8878d8ab
+retrieved: '2026-12-31'

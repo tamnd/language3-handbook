@@ -1,0 +1,23 @@
+id: sjn/word-teng-glass
+file: word-teng-glass.svg
+title: 'Tengwar: glass'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word glass in tengwar.'
+  vi: 'Từ glass viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 glass。
+people: 'no'
+language: sjn
+role: icon
+sha256: bcc2b8dbebc5ca145ee2657bc2e6951b13774bbe01ff150299694ac881a06b9f
+retrieved: '2026-12-31'

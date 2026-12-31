@@ -1,0 +1,32 @@
+id: vi/face-bich-surprised
+file: face-bich-surprised.svg
+title: 'Notionists: Bích'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a hat
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bích: a woman of about 40 with a wide sun hat, black hair and a blouse with short sleeves. The face is surprised.'
+  vi: 'Hình vẽ nét chị Bích: người phụ nữ khoảng 40 tuổi, đội mũ rộng vành, tóc đen, mặc áo cổ bẻ ngắn tay. Vẻ mặt ngạc nhiên.'
+  zh: Bích（线条画）：四十岁左右的女人，戴宽边遮阳帽，黑头发，穿翻领短袖上衣。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '02'
+  body: '13'
+  nose: '07'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: b5b04e59650b2165f80b58f5d98df3d0be3467485fabe8cc52374ca00297d690
+retrieved: '2026-12-31'

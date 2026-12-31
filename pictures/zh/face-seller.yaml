@@ -1,0 +1,32 @@
+id: zh/face-seller
+file: face-seller.svg
+title: 'Notionists: the woman who keeps the shop'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the woman who keeps the shop: a woman of about 50 with black hair in a high knot and a waistcoat.'
+  vi: 'Hình vẽ nét bà chủ hàng: người phụ nữ khoảng 50 tuổi, tóc đen búi cao, mặc áo ghi lê.'
+  zh: 女老板（线条画）：五十岁左右的女人，黑发高高盘起，穿背心。
+people: 'no'
+language: zh
+role: face
+mood: normal
+options:
+  hair: '48'
+  body: '05'
+  nose: '11'
+  brows: '05'
+  eyes: '05'
+  lips: '14'
+sha256: aee28b8990c5ef7ac7b64e76e818fc4fad190a900ac228c2b44122d5a7dd2bb0
+retrieved: '2026-12-31'

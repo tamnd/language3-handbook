@@ -1,0 +1,33 @@
+id: pt/body-zeca
+file: body-zeca.svg
+title: 'Notionists: Zeca'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a guitar
+width: 1413
+height: 1352
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Zeca: a man of about 45 with black waves to the shoulders, a thin moustache, a shirt with a pattern and a guitar.'
+  vi: 'Hình vẽ nét Zeca: người đàn ông khoảng 45 tuổi, tóc đen gợn sóng ngang vai, ria mép mỏng, mặc áo hoa văn, ôm đàn ghi ta.'
+  zh: Zeca（线条画）：四十五岁左右的男人，黑色波浪发到肩膀，留着细胡子，穿花衬衫，抱着吉他。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '36'
+  body: '22'
+  nose: '12'
+  brows: '07'
+  eyes: '05'
+  lips: '22'
+  beard: '05'
+sha256: 3a1de905a9d67d78fc4812f01269131144162b012e768ba3f9c5a3f8c1b433c2
+retrieved: '2026-12-31'

@@ -1,0 +1,23 @@
+id: sjn/word-teng-nelui
+file: word-teng-nelui.svg
+title: 'Tengwar: nelui'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 305
+height: 145
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word nelui in tengwar.'
+  vi: 'Từ nelui viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 nelui。
+people: 'no'
+language: sjn
+role: icon
+sha256: 72684467103c32a60a775375c4861d904ef05a43d9a66b411de3312d4bab1a3d
+retrieved: '2026-12-31'

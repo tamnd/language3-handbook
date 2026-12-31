@@ -1,0 +1,23 @@
+id: sjn/word-teng-nordh
+file: word-teng-nordh.svg
+title: 'Tengwar: nordh'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 345
+height: 169
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word nordh in tengwar.'
+  vi: 'Từ nordh viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 nordh。'
+people: 'no'
+language: sjn
+role: icon
+sha256: 690b299712da7b4aaf36c0f2a2b39794e877fa15fa93cfc309601b4ca6939fd8
+retrieved: '2026-12-31'
