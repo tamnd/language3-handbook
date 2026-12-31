@@ -1,0 +1,15 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees.
+face-tara: {show: "a drawn woman of 22, British of Indian family, short curly dark hair, a bit of red paint on her cheek, very sure of herself", search: [drawing]}
+face-nana: {show: "a drawn man of 73, Indian, thin, with a large white moustache and a thin paintbrush behind his ear", search: [drawing]}
+face-naina: {show: "a drawn woman of 66, Indian, grey hair in a loose knot, glasses low on her nose, a needle in her hand, a very small smile", search: [drawing]}
+face-bablu: {show: "a drawn man of 24, Indian, thick black hair, thin beard, a tea towel over his shoulder, his mouth open because he has news", search: [drawing]}
+face-munna: {show: "a drawn man of 45, Indian, round face, short hair, a checked shirt, a mango in each hand", search: [drawing]}
+word-aam: {show: "an icon: a mango", search: [icon]}
+word-chaay: {show: "an icon: a small glass of hot tea", search: [icon]}
+word-paanii: {show: "an icon: a drop of water", search: [icon]}
+word-dukaan: {show: "an icon: a small shop", search: [icon]}
+word-kaan: {show: "an icon: an ear", search: [icon]}
+word-billii: {show: "an icon: a cat", search: [icon]}
+word-kurtaa: {show: "an icon: a long shirt without a collar", search: [icon]}
+word-brash: {show: "an icon: a paintbrush", search: [icon]}
+word-mez: {show: "an icon: a table", search: [icon]}
