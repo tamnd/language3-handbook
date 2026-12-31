@@ -134,16 +134,16 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *てください, {使|つか}います, {熱|あつ}い, {子|こ}ども, {犬|いぬ}, {靴|くつ}, {禁煙|きんえん}*.
 - Surprise: One child asks why the wall of the men is empty. Nobody can answer, and Mr Mori goes home without his coffee milk. At night a rule number seven stands on the paper, in pencil, and the signs shake a little: *まだ、{聞|き}いてはいけません。* The child is *ゆい*, 5. She comes again.
 
-### 8. {雨|あめ}が{降|ふ}ったら
+### 8. {雨|あめ}が{降|ふ}ったら (written)
 
 - Scene: The rainy season. Emma and the children plan a day at the river. Each message has a new "if". It rains, and it rains into the boiler room too.
 - Pattern: *...たら.* Only to understand: *...ば, ...と, ...なら*.
-- Words: *{降|ふ}ります, {止|や}みます, {晴|は}れます, {風|かぜ}, {梅雨|つゆ}, {川|かわ}, {外|そと}, {弁当|べんとう}, {急|いそ}ぎます, もし, {中止|ちゅうし}, {多|おお}い, {少|すく}ない, {気温|きおん}, {濡|ぬ}れます*
+- Words: *{降|ふ}ります, {止|や}みます, {晴|は}れます, {風|かぜ}, {梅雨|つゆ}, {川|かわ}, {外|そと}, {弁当|べんとう}, {急|いそ}ぎます, もし, {中止|ちゅうし}, {多|おお}い, {少|すく}ない, {濡|ぬ}れます*
 - Kanji: 川外気 | 降風晴度多急
 - Points: a2-tara-ba. Goals: a2-write-note.
 - Text and sound: weather report and a note from a phone call. *たら* holds the voice up: more comes.
 - Back from A1: *{雨|あめ}, {天気|てんき}, かさ, {明日|あした}, {日曜日|にちようび}, {待|ま}ちます, {度|ど}*.
-- Surprise: The day at the river becomes a day in the lobby. The children draw what they would have seen, and one draws the wall of the men, full of fish.
+- Surprise: The day at the river becomes a day in the lobby. The children draw what they would have seen, and one draws the wall of the men, full of fish. Mrs Tanaka puts it into the drawer where the paper with the red question mark lies.
 
 ### 9. {海|うみ}へ{行|い}ったことがありますか
 
