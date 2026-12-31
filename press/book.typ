@@ -126,7 +126,7 @@
     place(bottom + left, dy: -2mm, block(width: 12.6mm, height: 12.6mm, fill: k.at(0), align(center + horizon, icon(k.at(3), k.at(2), size: 9mm))))
     place(bottom + left, dx: 17mm, dy: -2mm, block(width: FULL - 17mm, height: 12.6mm, align(horizon, {
       text(size: 8.6pt, weight: 700, fill: quiet, if s.n > 0 [#s.n #h(0.6mm) #s.name] else { s.name })
-      v(2mm)
+      v(2.6mm)
       big-type(19pt, fill: k.at(1), s.title)
     })))
   })
@@ -411,8 +411,13 @@
 // ---- Words
 
 #let wordhead(title, qr) = context block(width: 100%, spacing: 0pt, stroke: (bottom: 1.4pt + flat.get().at(0)), inset: (bottom: 2mm), headline(qr, big-type(13pt, fill: accent.get(), title)))
+// A word that is too long for its column is smaller, so that it does not touch its meaning.
+#let headword(x) = {
+  let sized(size) = { text(size: size, weight: 700, x.word); if x.reading != [] { linebreak(); text(size: 8pt, fill: quiet, x.reading) } }
+  if x.long == "" { sized(11pt) } else { layout(room => sized(11pt * calc.min(1, room.width / measure(text(size: 11pt, weight: 700, x.long)).width))) }
+}
 #let wordrow(x) = context block(width: 100%, spacing: 0pt, breakable: false, inset: (y: 1.75mm), stroke: (bottom: 0.5pt + line-grey), grid(columns: (29%, 1fr) + if x.icon != none and not x.wide { (8mm,) }, column-gutter: 3mm, row-gutter: 2.4mm,
-  { set par(leading: 0.35em); text(size: 11pt, weight: 700, x.word); if x.reading != [] { linebreak(); text(size: 8pt, fill: quiet, x.reading) } },
+  { set par(leading: 0.35em); headword(x) },
   { set par(leading: 0.42em, spacing: 0.5em); x.meaning; if x.example != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.example) } }, ..if x.wide { (grid.cell(colspan: 2, align(center, image(x.icon, width: 100%, height: 15mm, fit: "contain"))),) } else if x.icon != none { (align(horizon, image(x.icon, width: 8mm)),) }))
 // A list in a column has one part for each word, so it can go on in the next column.
 #let wordrows(title: [], qr: none, items: ()) = (narrow(wordhead(title, qr), glue: true), ..items.map(x => narrow(wordrow(x), gap: 0mm, chain: "words"))).flatten()
