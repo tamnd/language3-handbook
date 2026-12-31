@@ -1,0 +1,23 @@
+id: hi/word-darvaazaa
+file: word-darvaazaa.svg
+title: 'Phosphor: door'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a door.'
+  vi: 'Biểu tượng: cánh cửa.'
+  zh: 图标：门。
+people: 'no'
+language: hi
+role: icon
+sha256: 7b04bccfa75d52069a67150e601fa96053cdc02d9f61e7c439a7a7151755d8ba
+retrieved: '2026-12-31'

@@ -1,2 +1,0 @@
-- Added: Units 1 to 3 of the third Vietnamese course book for Chinese speakers: a man with a tape measure, a letter from the rain in England and a reporter with a voice from Huế.
-- Changed: Units 1 to 3 of the first Vietnamese B1 book for English speakers follow the corrections of a second reader. Unit 3 has questions on the radio report before the reader sees its text.

@@ -115,7 +115,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: *-े* and *-ै*. Real: a price list with *चिकन*. Culture: white thread on white cloth.
 - Surprise: Naina hears "Nana's shop" and says *ठीक है*, and nobody corrects the board for one night.
 
-### 4. दो या दस?
+### 4. दो या दस? (written)
 
 - Goal: order food and say how many.
 - Happens: The samosa man needs a sign with a number, "2 for 20". Bablu shouts the order through the noise, *दो*, and *दस* come. Everybody eats.
@@ -124,7 +124,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: *त* and *ट*. Real: the paper bag with the order. Culture: *बस*, "enough", and how to stop a kind host.
 - Surprise: Red *ए*. *मे, रा, का, ए*: the message is not *मेरा* and a name.
 
-### 5. बीस? तीस!
+### 5. बीस? तीस! (written)
 
 - Goal: ask a price and ask for less.
 - Happens: Munna sells vegetables now. Tara haggles in the wrong direction. He says 20, she says 30, and he is too honest to take it.
@@ -133,7 +133,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: *कम* and *काम*. Real: price tags. Culture: the free green chillies or coriander on top. Look for a source.
 - Surprise: Tara adds a zero for beauty: tomatoes for 200. The queue disappears.
 
-### 6. कमरा ख़ाली है (review)
+### 6. कमरा ख़ाली है (review) (written)
 
 - Goal: show a person round a house.
 - Happens: Nana lets a room, and the board says *कमरा ख़ाली है*, "room free". The first guest who comes in is a goat.
@@ -142,7 +142,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: *ड़*. Real: the board for the room. Culture: the roof as a second room in summer.
 - Surprise: The room is newly painted and has two chairs. For whom? *बाद में।*
 
-### 7. थोड़ा, थोड़ा!
+### 7. थोड़ा, थोड़ा! (written)
 
 - Goal: say what a person or a thing looks like.
 - Happens: At the barber. Nana says *थोड़ा*, "a little". The barber hears it as an order and takes half of the moustache.
@@ -151,7 +151,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: *थ, ध*. Real: the price list of the barber. Culture: the barber in the open air.
 - Surprise: The barber sees white flowers on the back of the kurta. *बहुत सुंदर*, he says. Nana asks *क्या?* and gets no answer.
 
-### 8. आज नक़द, कल उधार
+### 8. आज नक़द, कल उधार (written)
 
 - Goal: say when.
 - Happens: The tailor wants the sign "today cash, tomorrow on credit". Tara comes each day and waits for tomorrow.
@@ -160,7 +160,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: *क़, ख़* and how many people say them as *क, ख*. Real: the sign, and opening hours. Culture: the joke of this sign.
 - Surprise: The tailor makes a wedding suit for a small man with a moustache. Bablu hears only "wedding" and tells everybody that Tara marries.
 
-### 9. गाना या खाना?
+### 9. गाना या खाना? (written)
 
 - Goal: say what you do each day.
 - Happens: The music school wants *गाना*, "singing". Tara gives the first letter another line, and people come with plates for *खाना*, "food".
@@ -169,7 +169,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: *क, ख, ग, घ*. Real: a timetable of lessons. Culture: a teacher and the word *जी*.
 - Surprise: The teacher cooks. The school has more pupils than before.
 
-### 10. अ से...
+### 10. अ से... (written)
 
 - Goal: say what you can and cannot read, and ask why.
 - Happens: The school needs the alphabet on its wall. Tara must write all letters from her head, with 30 children behind her. She reads them. Then she tells Nana the truth. He says *पता है*, "I know", and he has known it since *मेरा चाय*.
@@ -276,4 +276,4 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 
 ## Not checked
 
-No native speaker has read this plan or a unit. A reader of Hindi must look at the jokes in units 1 to 20, the way Nana and Naina speak, and *पेंटर साहब*. A second person who reads Hindi and Urdu must look at the marks in `levels/hi.yaml` and write the line of Naina. These lines of the plan have no opened source yet: the free chillies (unit 5), the roof in summer (unit 6), the barber in the open air (unit 7), the sign of unit 8, *भाई* for strangers (unit 11), *वाह वाह* (unit 12), the story of *पहले आप* (unit 14).
+No native speaker has read this plan or a unit. A reader of Hindi must look at the jokes in units 1 to 20, the way Nana and Naina speak, and *पेंटर साहब*. A second person who reads Hindi and Urdu must look at the marks in `levels/hi.yaml` and write the line of Naina. The units 5 to 10 name the sources of their culture lines. These lines of the plan have no opened source yet: *भाई* for strangers (unit 11), *वाह वाह* (unit 12), the story of *पहले आप* (unit 14).
