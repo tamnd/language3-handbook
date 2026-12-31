@@ -1,0 +1,1 @@
+- Added: Unit 1 of the second Korean course book for Chinese speakers: a tin with twenty-nine letters, and the first one is lost.
