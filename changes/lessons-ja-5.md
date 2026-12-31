@@ -1,0 +1,2 @@
+- Added: units 16 to 20 of the Japanese course for English speakers. The level A1 is complete: 20 units, with a check of the whole level at the end.
+- Added: the plan of A2 for Japanese, 24 units, in `books/ja/story-a2.md`.
