@@ -4,3 +4,4 @@
 - Added: Unit 16 of the second Vietnamese B1 book for English speakers: a night told with *vừa ... thì*, *đúng lúc đó* and *bỗng*, and a call to 115.
 - Added: Unit 17 of the second Vietnamese B1 book for English speakers: a talk of five minutes with a plan, a close and a question, with *cả ... lẫn* and *tóm lại*.
 - Added: Unit 18 of the second Vietnamese B1 book for English speakers: a name, the test of B1 in four parts, and a list of what the book has taught.
+- Added: The plan of level B2 of Vietnamese: 36 units in two books, who carries whose words, the texts, and the sources that we opened.
