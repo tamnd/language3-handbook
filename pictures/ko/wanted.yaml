@@ -107,3 +107,4 @@ word-보름달: {show: "an icon: the moon", search: [icon]}
 word-공항: {show: "an icon: an airplane", search: [icon]}
 word-발표: {show: "an icon: a teacher in front of a board", search: [icon]}
 word-확인해요: {show: "an icon: an eye", search: [icon]}
+word-박물관: {show: "an icon: an office building", search: [icon]}
