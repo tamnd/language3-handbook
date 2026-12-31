@@ -105,3 +105,5 @@ word-상: {show: "an icon: a present", search: [icon]}
 word-한복: {show: "an icon: a dress", search: [icon]}
 word-보름달: {show: "an icon: the moon", search: [icon]}
 word-공항: {show: "an icon: an airplane", search: [icon]}
+word-발표: {show: "an icon: a teacher in front of a board", search: [icon]}
+word-확인해요: {show: "an icon: an eye", search: [icon]}
