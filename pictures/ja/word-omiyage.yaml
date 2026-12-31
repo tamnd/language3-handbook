@@ -1,0 +1,23 @@
+id: ja/word-omiyage
+file: word-omiyage.svg
+title: 'Phosphor: gift'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a present.'
+  vi: 'Biểu tượng: một món quà.'
+  zh: 图标：一份礼物。
+people: 'no'
+language: ja
+role: icon
+sha256: 2fd0affbab805681d9b5683107024173af740518549c040c7df7328e0dfff6c4
+retrieved: '2026-12-31'

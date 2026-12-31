@@ -1,0 +1,23 @@
+id: ja/word-keshiki
+file: word-keshiki.svg
+title: 'Phosphor: mountains'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: mountains and the sun.'
+  vi: 'Biểu tượng: núi và mặt trời.'
+  zh: 图标：山和太阳。
+people: 'no'
+language: ja
+role: icon
+sha256: a5e22e5a3167f10d47c9d5c6e8af70a08663e45e5a8791825be68a57a426c0e9
+retrieved: '2026-12-31'

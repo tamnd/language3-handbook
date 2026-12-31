@@ -1,0 +1,3 @@
+- Added: Icons for snow, a view, miso soup, a present, sun and wind in the Japanese books.
+- Fixed: The ribbon touches the plait in the drawings of the Hindi teacher, Hạnh and the seller of the Portuguese books.
+- Added: Drawings of people of the Italian and Japanese books: the count, the shop assistant, the hotel porter and Yui.
