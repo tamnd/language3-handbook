@@ -151,6 +151,13 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 | 1 | *Piacere, Bene!* *No, non Bene. Wen!* *Bene, bene!* The badge: *BENE*. *Ho già un biglietto.* *Cinque dicembre... 1987?!* *È Vito.* |
 | 2 | *Forse è un fantasma italiano.* *È una lunga storia.* *Chi è? Sono io. Io chi?* *Vito è qui.* *È un segreto... Come? Io? Io non sono qui. Ciao!* *Grazie. Non capisco. R.* |
 | 3 | *Ma... la sala è vuota!* *È occupato. Da chi? Dal mio cappello.* *Il Suo cappello ha un posto?!* *Buonasera, cappello!* *Ora il posto sette è libero, e anche il posto otto.* *Non c'è.* |
+| 4 | *Quant'è? Due euro e venti. Il bar?!* *Due caffè, signorina Bene.* *Uno con, uno senza.* *Dammi del tu!* *Un attimo!* The paper: *VENDITA*. |
+| 5 | *Quarantotto. Zia! Hai cinquantotto anni!* *Quasi dodici!* *Sessantanove.* *Rocco è vecchio. Io sono giovane.* *16 + 1.* *Un bel nome.* |
+| 6 | *Sono... in ufficio.* *Sono la direttrice.* *Wen! La lampada!* *È... la radio.* *Un buon segreto costa un popcorn.* *Sì! "The end"!* *Brava! Vengo a vedere!* |
+| 7 | *C'è una coda sul mio cappello.* *Quale gatto? Qui non ci sono gatti!* *Quattro. Uno è mio.* *Miao.* |
+| 8 | *No... Quello rosso! È il Suo? No. Ma è bello!* *Io non ci sono!* *È la radio!* *Un guanto? Rosso? Non è mio.* *Chi dice rosso?* |
+| 9 | *Uno con, uno senza.* *Lei chi? Rosa! Chi è Rosa?* Wen: *È una lunga storia.* *E domani? Domani è il sei.* |
+| 10 | *È divertente. Ma alla fine lui...* *Allora... buonasera.* *Non lo so. Io lo so!* *Preferisco il primo tempo.* *Da solo non mi piace. E insieme a chi?* *Neanche uno.* |
 
 ## The units
 
@@ -221,7 +228,7 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 ### 7. C'è un gatto in sala
 
 - Goal: say what there is, and where.
-- Happens: something black moves in row C. All look under all seats and find eleven things and no cat. The cat sits at the ticket desk, on Wen's chair, and looks as if he sells the tickets.
+- Happens: something black moves in row C. All look under all seats and find eleven things (3 umbrellas, 2 phones, a bag, a sandwich, 4 hats) and no cat. The cat sits at the ticket desk, on Wen's chair, and looks as if he sells the tickets.
 - Pattern: *C'è un gatto. Ci sono tre ombrelli.* Second small thing: *sotto, sopra, accanto a*.
 - Words: *c'è, ci sono, il gatto, la sedia, il tavolo, l'ombrello, sotto, sopra, accanto a, davanti a, dietro, nero / nera, piccolo / piccola, grande*.
 - Sound: words with the weight early: *tavolo, piccolo, telefono*. Real: a plan of the hall. Culture: a town with cats that belong to all, and the law about them.
@@ -231,17 +238,17 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 ### 8. I guanti rossi
 
 - Goal: say what a thing is like, and ask for it.
-- Happens: the box of lost things: 14 umbrellas, 9 single gloves, one set of teeth. A woman wants "the black umbrella". There are twelve. The engineer finds his own metre in the box: how long has he been coming here?
+- Happens: Saturday, five o'clock. The box of lost things: 12 black umbrellas and a red one, 9 single gloves, one set of teeth. A lady wants her black umbrella. She takes the red one, which is not hers. The engineer finds his own metre in the box, with the date 9 October. So he has been coming here since October.
 - Pattern: *i guanti rossi, gli ombrelli neri, le sciarpe*. Second small thing: *questo* and *quello*.
-- Words: *i guanti, gli occhiali, la sciarpa, la chiave, il colore, rosso, giallo, bianco, verde, blu, nuovo, questo, quello, di chi?*
+- Words: *i guanti, gli occhiali, la sciarpa, la chiave, il colore, rosso, giallo, bianco, verde, nuovo, questo, quello, di chi?, la scatola*. *Blu* waits: four new colours are enough.
 - Sound: *sc* in *sciarpa* and *scala*, *ch* in *chiave*. Real: labels on the box. Culture: no purple in an Italian theatre.
-- Surprise: one glove is of 1987, and it has a name inside: *R.*
+- Surprise: one red glove is of 1987, and it has a letter inside: *R.* Nico says: Rosa! That is the false trail for units 9 to 16. Rocco says that the red glove is not his, and nobody has told him the colour.
 - Covers: a1-articles-plural, a1-agree, a1-this-that, a1-tell-thing.
 
 ### 9. Cinque dicembre
 
 - Goal: ask and say the time, the day and the date.
-- Happens: Saturday, 5 December. Today is the day on the ticket. Vito comes at a quarter to nine, as always, but with a tie, and he brings two coffees in paper cups. At 21.40 the first half ends. He does not stand up. He looks at the door for four minutes.
+- Happens: Saturday, 5 December. Today is the day on the ticket. Vito comes at a quarter to nine, as always, but with a tie, and he brings two coffees in paper cups. At 21.40 the first half ends. He does not stand up. He looks at the door for four minutes. Wen asks whether "she" comes, and Vito asks: "Lei chi?"
 - Pattern: *Sono le nove. È l'una. Alle nove e un quarto.* Second small thing: *il cinque dicembre*.
 - Words: *l'ora, che ore sono?, alle, e mezza, un quarto, oggi, domani, il giorno, il mese, lunedì, sabato, dicembre, presto, tardi*. The other days and months are one set to understand.
 - Sound: *le ore, le otto*: words that flow together. Real: the programme of the week. Culture: 13 December, Santa Lucia, and the fair in Lecce.
@@ -257,7 +264,7 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 - Words: *mi piace, mi piacciono, ti, Le, il film, la musica, il finale, triste, noioso, divertente, anche, neanche, preferisco, insieme*.
 - Sound: *-cio* in *piaccio* and the double *c*. Real: a page of the guest book. Culture: the interval in the middle of a film.
 - Tonight: *La vita è bella*.
-- Surprise: "Non lo so." 39 years of films, and he has never seen how one ends.
+- Surprise: "Non lo so." 39 years of films, twelve thousand evenings, and he has never seen how one ends.
 - Covers: a1-piacere, a1-likes, a1-too.
 
 ### 11. La giornata di Vito
