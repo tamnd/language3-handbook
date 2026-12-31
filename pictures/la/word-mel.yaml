@@ -1,0 +1,22 @@
+id: la/word-mel
+file: word-mel.svg
+title: 'Drawing: honey-jar'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a jar of honey.'
+  vi: 'Biểu tượng: một hũ mật ong.'
+  zh: 图标：一罐蜂蜜。
+people: 'no'
+language: la
+role: icon
+sha256: c0d859396503a9601d37b3631a1f7e7d9bce6f92674df6818997be0ab6ece9a4
+retrieved: '2026-12-31'

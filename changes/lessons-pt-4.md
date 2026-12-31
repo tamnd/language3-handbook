@@ -1,3 +1,1 @@
-- Changed: units 4 to 10 of the first Portuguese book for English and for Vietnamese speakers, after a second reading: the way in unit 7 can be followed, and Bia keeps saying *tu* to Hải after unit 6. In the English version five exercises have one clear answer, and several sound hints are better.
-- Changed: in units 11 to 20 of the English version Bia says *tu* to Hải too.
 - Added: units 1 to 6 of the second Portuguese book for English speakers, *Where is the boat?*: the past in one word, the ticket and the way, how things were, *já* and *ainda não*, comparing, and the telephone.

@@ -1,0 +1,33 @@
+id: pt/face-danilo
+file: face-danilo.svg
+title: 'Notionists: Danilo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cloth; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Danilo: a man of about 33 with short curls, round glasses, a shirt with pens and a cloth over his shoulder.'
+  vi: 'Hình vẽ nét Danilo: người đàn ông khoảng 33 tuổi, tóc xoăn ngắn, đeo kính tròn, áo sơ mi cài bút, vắt khăn trên vai.'
+  zh: Danilo（线条画）：三十三岁左右的男人，短卷发，戴圆眼镜，衬衫口袋插着笔，肩上搭着布。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '31'
+  body: '25'
+  nose: '18'
+  brows: '06'
+  eyes: '05'
+  lips: '22'
+  glasses: '11'
+sha256: 9c26649a474e1daac946ec90b63eb82d4aabbeb2a45ea2c8f6619d70bc46fc48
+retrieved: '2026-12-31'

@@ -1,0 +1,21 @@
+name: de-from-zh-a1
+target: de
+learner: zh
+level: A1
+own_name: Deutsch
+title: 写给中文读者的德语
+subtitle: 第四十一个面包是谁烤的？
+colour: "#5A4A42"
+state: draft
+cover: cover
+# The voices speak the standard German of Germany. Herr Kowalski has a little Polish in his r, Amara and Ionuț the sound of their first languages.
+narrator: jana
+about: "本书教德国的标准德语，就是人们上班时、在柜台前说的那种。别的地方，还有奥地利和瑞士，说法不同的，书里会提一句。莱比锡西边的 Lindenau 是真的。面包店、月亮巷和书里的人物是虚构的。"
+people:
+  mai: {name: Mai, age: 24, voice: f1, about: "越南海防人，想当面包师。碰到长词她从来不问，自己切成几块，再猜。今天是她上班第一天。"}
+  kowalski: {name: Herr Kowalski, age: 64, voice: m1, about: "面包师傅，波兰波兹南人。对人客气，对面团温柔。他知道答案又不想说的时候，就说：问得好。"}
+  jana: {name: Jana, age: 41, voice: f2, about: "面包店的老板。当面不敢说的话，她就写在牌子上。她有很多牌子。"}
+  amara: {name: Amara, age: 33, voice: f3, about: "护士，尼日利亚埃努古人，总上夜班。你的早上是她的晚上。随便哪把椅子，她都能睡着。"}
+  ionut: {name: Ionuț, age: 52, voice: m2, about: "建筑工人，罗马尼亚锡比乌人。他来买十二个小面包，看见什么松了就修，没人请他也修。"}
+  emil: {name: Emil, age: 8, voice: m3, about: "Jana 的儿子。谁把 der、die、das 说错了，他马上纠正，而且每次都对。"}
+  schulz: {name: Frau Schulz, age: 79, voice: f4, about: "邻居。她说“老样子”，还以为人人都知道老样子是什么。"}

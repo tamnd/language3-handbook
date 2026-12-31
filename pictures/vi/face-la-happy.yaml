@@ -1,0 +1,33 @@
+id: vi/face-la-happy
+file: face-la-happy.svg
+title: 'Notionists: a man on the telephone'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a man on the telephone: a man with a cap, glasses and a light jacket, who holds a telephone. The face is happy.'
+  vi: 'Hình vẽ nét người lạ: người đàn ông đội mũ, đeo kính, mặc áo khoác sáng màu, cầm điện thoại. Vẻ mặt vui.'
+  zh: 打电话的人（线条画）：戴帽子和眼镜、穿浅色外套的男人，手里拿着电话。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: hat
+  body: '07'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: 08
+sha256: 08b885e7153423f42a9c29fcc1efe837b8974cc8984fddf35119fae96fb4823e
+retrieved: '2026-12-31'

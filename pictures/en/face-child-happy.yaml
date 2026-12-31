@@ -1,0 +1,32 @@
+id: en/face-child-happy
+file: face-child-happy.svg
+title: 'Notionists: a child'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a child: a girl of about 7 with two knots of black hair and a backpack. The face is happy.'
+  vi: 'Hình vẽ nét một em bé: bé gái khoảng 7 tuổi, tóc đen búi hai bên, đeo ba lô. Vẻ mặt vui.'
+  zh: 一个孩子（线条画）：七岁左右的小女孩，黑发扎成两个小圆髻，背着书包。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '59'
+  body: '01'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 59cd0c988c9892f7994518940a3c025503b7ca1293e7674f3393d0c2589696d5
+retrieved: '2026-12-31'

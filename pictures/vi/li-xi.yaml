@@ -1,0 +1,22 @@
+id: vi/li-xi
+file: li-xi.svg
+title: 'Drawing: li-xi'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an envelope for lucky money.'
+  vi: 'Biểu tượng: một bao lì xì.'
+  zh: 图标：一个红包。
+people: 'no'
+language: vi
+role: icon
+sha256: 13fe99f724d5b0cfa6da0892fc353239763b70bdf6de17c073eba33d17fa8b55
+retrieved: '2026-12-31'
