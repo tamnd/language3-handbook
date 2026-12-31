@@ -1,1 +1,1 @@
-- Added: units 1 to 12 of the second Italian book for English speakers.
+- Added: units 1 to 18 of the second Italian book for English speakers.
