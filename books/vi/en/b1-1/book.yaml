@@ -29,4 +29,5 @@ people:
   dung: {name: Cô Dung, age: 50, voice: f1}
   tongdai: {name: Tổng đài, voice: f2}
   bacsi: {name: Bác sĩ, voice: f2}
+  thay: {name: Thầy Phong, age: 45, voice: m2}
   loa: {name: Loa, voice: f2}

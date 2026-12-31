@@ -13,6 +13,7 @@ face-motam: {show: "a drawn woman of 38 with a scarf round her neck, who looks s
 face-dung: {show: "a drawn woman of 50 with a neat jacket, who holds a sheet of paper", search: [drawing]}
 face-tongdai: {show: "a drawn woman with a headset, who looks at a screen", search: [drawing]}
 face-bacsi: {show: "a drawn woman of 45 in a white coat, who looks strict and kind", search: [drawing]}
+face-thay: {show: "a drawn man of 45 with glasses and a short-sleeved shirt, a teacher, who looks strict and friendly", search: [drawing]}
 tra: {show: a glass of Vietnamese iced tea, search: [trà đá, Vietnam iced tea glass]}
 sua-dac: {show: thick sweet milk that runs from a can or a spoon, search: [sữa đặc, sweetened condensed milk]}
 da: {show: ice cubes or crushed ice in a glass, search: [ice cubes glass, nước đá]}
@@ -24,3 +25,4 @@ quat-giua-hai-ban: {show: "one standing fan between two café tables", search: [
 vit-tren-bang: {show: "a duck that stands on an old wooden board in the mud of a river bank", search: [duck mud river, vịt bờ sông]}
 pha-nho: {show: "a small river ferry with people and motorbikes in the Mekong delta", search: [phà miền Tây, Mekong ferry small]}
 bang-ca-qua-ban: {show: "six people lift a stretcher over two café tables in a narrow alley at night", search: [drawing]}
+xe-lua-dau-hoi: {show: "a drawing by a pupil: a man in an old train engine, and the smoke is a question mark", search: [drawing]}
