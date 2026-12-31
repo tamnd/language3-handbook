@@ -1,0 +1,22 @@
+name: pt-from-zh-a2
+target: pt
+learner: zh
+level: A2
+own_name: Português
+title: 写给中文读者的葡萄牙语
+subtitle: 船去哪儿了？
+state: draft
+cover: cover
+# The voices speak the Portuguese of Brazil, as in Belém. Duarte (units 16 to 18) speaks the Portuguese of Lisbon. The notes "在葡萄牙" and "在河上" say what is different.
+narrator: nazare
+about: "本书教巴西的葡萄牙语，照巴西北部的说法。“在葡萄牙”说说那边哪里不同。这是第二本，故事从星期一晚上讲起，A1 里的那条船当天早上刚到贝伦。贝伦、Abaetetuba 和 Vigia 是真的。船、船厂、店铺、车次时间和人物是虚构的。"
+people:
+  hai: {name: Hải, age: 28, voice: m2, about: "机修工，越南芹苴人，现在住在贝伦的姐姐家。他学会了开口求人，从此什么都问，站在大钟底下也要问几点。"}
+  bia: {name: Bia, age: 9, voice: f1, about: "换了新本子，二号案件，这回要真凭实据。她先写结局，再去找事实。"}
+  raimundo: {name: Raimundo, age: 70, voice: m1, about: "当年在河上开船。他说自己的头一条船沉在河底。那一夜他每讲一遍，浪就高一米。"}
+  socorro: {name: Socorro, age: 63, voice: f3, about: "她做饭，也数数，从来没数错过。有一句问话，她等了二十年。是哪一句，她不说。"}
+  nazare: {name: Nazaré, age: 31, voice: f2, about: "Bia 的妈妈，歌手。谁请她唱她都答应，超市开张也去。"}
+  hanh: {name: Hạnh, age: 30, voice: f2, about: "Hải 的姐姐。宝宝刚满月，厨房里坐满了不肯回家的客人。"}
+  danilo: {name: Danilo, age: 33, voice: m2, about: "Hạnh 的丈夫，教葡语。在他嘴里什么都小：一小杯咖啡，一小会儿。他的一小会儿，从来不小。"}
+  iracema: {name: Iracema, age: 50, voice: f2, about: "在贝伦汽车站卖票。Pará 州的城镇她全认识，按票价记的。"}
+  edson: {name: Edson, age: 38, voice: m1, about: "开去 Abaetetuba 的大巴。他从来没发过火，也从来没让 Raimundo 大爷坐在背后过。"}

@@ -1,0 +1,1 @@
+- Added: units 1 to 8 of the second Portuguese book for Chinese speakers.
