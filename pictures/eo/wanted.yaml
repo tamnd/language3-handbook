@@ -51,3 +51,24 @@ word-pantalono: {show: "an icon: trousers", search: [icon]}
 word-strumpo: {show: "an icon: a sock", search: [icon]}
 word-telefono: {show: "an icon: a telephone", search: [icon]}
 word-horlogo: {show: "an icon: a clock", search: [icon]}
+word-forno: {show: "an icon: an oven", search: [icon]}
+word-legomo: {show: "an icon: a carrot", search: [icon]}
+word-frukto: {show: "an icon: two cherries", search: [icon]}
+word-ovo: {show: "an icon: an egg", search: [icon]}
+word-poto: {show: "an icon: a cooking pot", search: [icon]}
+word-kanto: {show: "an icon: music notes", search: [icon]}
+word-monto: {show: "an icon: mountains", search: [icon]}
+word-ponto: {show: "an icon: a bridge", search: [icon]}
+word-arbo: {show: "an icon: a tree", search: [icon]}
+word-vento: {show: "an icon: wind", search: [icon]}
+word-nego: {show: "an icon: a snowflake", search: [icon]}
+word-birdo: {show: "an icon: a bird", search: [icon]}
+word-mapo: {show: "an icon: a folded map", search: [icon]}
+word-koverto: {show: "an icon: an envelope", search: [icon]}
+word-kuracisto: {show: "an icon: a stethoscope", search: [icon]}
+word-radio: {show: "an icon: a radio", search: [icon]}
+word-novajo: {show: "an icon: a newspaper", search: [icon]}
+word-bildo: {show: "an icon: a picture", search: [icon]}
+word-foto: {show: "an icon: a camera", search: [icon]}
+word-aero: {show: "an icon: wind", search: [icon]}
+word-saketo: {show: "an icon: a small bag", search: [icon]}

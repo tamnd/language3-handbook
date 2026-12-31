@@ -4,6 +4,7 @@ import re
 import unicodedata
 
 from .lesson import inline, plain
+from .script import TALL, sounds
 
 VI = {c: i for i, c in enumerate("aăâbcdđeêfghijklmnoôơpqrstuưvwxyz")}
 VI_TONES = {c: i for i, c in enumerate("\u0300\u0309\u0303\u0301\u0323", 1)}      # huyền, hỏi, ngã, sắc, nặng
@@ -12,6 +13,12 @@ ES = {c: i for i, c in enumerate("abcdefghijklmnñopqrstuvwxyz")}
 ZH_TONES = {c: i for i, c in enumerate("\u0304\u0301\u030c\u0300", 1)}
 SYLLABLE = re.compile(r"(?:[zcs]h|[bpmfdtnlgkhjqxrzcsyw])?[aeiouvê]+(?:(?:ng|n|r)(?![aeiouvê]))?|[a-zê]+")      # v is ü
 VOWELS = {v: row for v, row in zip("あいうえお", ("あかさたなはまやらわ", "いきしちにひみり", "うくすつぬふむゆる", "えけせてねへめれ", "おこそとのほもよろを"))}
+HI_MARKS = {"\u0902": 1, "\u0901": 2, "\u093c": 3}      # ं, ँ and the dot below
+KM = {c: i for i, c in enumerate("កខគឃងចឆជឈញដឋឌឍណតថទធនបផពភមយរឫឬលឭឮវឝឞសហឡអ")}
+KM_VOWELS = ["\u17b6", *map(chr, range(0x17b7, 0x17c6)), "\u17bb\u17c6", "\u17c6", "\u17b6\u17c6", "\u17c7", "\u17b7\u17c7", "\u17bb\u17c7", "\u17c1\u17c7", "\u17c4\u17c7", "\u17d2"]      # the consonant below comes after all vowels
+KM |= {v: len(KM) + i for i, v in enumerate(KM_VOWELS)}
+KM_PARTS = re.compile("|".join(sorted(KM, key=len, reverse=True)) + "|.", re.S)
+KM_ALONE = str.maketrans({"ឣ": "អ", "ឤ": "អា", "ឥ": "អិ", "ឦ": "អី", "ឧ": "អុ", "ឨ": "អុក", "ឩ": "អូ", "ឪ": "អូវ", "ឯ": "អែ", "ឰ": "អៃ", "ឱ": "អោ", "ឲ": "អោ", "ឳ": "អៅ"})
 SMALL = str.maketrans("ぁぃぅぇぉっゃゅょゎ", "あいうえおつやゆよわ")
 
 
@@ -55,6 +62,20 @@ def japanese(word):
     return split(out.translate(SMALL), "\u3099\u309a")[0], unicodedata.normalize("NFD", out)
 
 
+def hindi(word):
+    """Letter by letter, as the Oxford dictionary: कं and कँ, then क with a letter after it, then का, कि and all vowels, then क्य. A dot below counts only if all else is the same."""
+    text = unicodedata.normalize("NFD", word).replace("\u0901", "\u0902")
+    return [0 if c == " " else ord(c) for c in text if (c == " " or sounds(c)) and c != "\u093c"], [HI_MARKS.get(c, 0) for c in unicodedata.normalize("NFD", word)]
+
+
+def khmer(word):
+    """Consonant, then vowel, then the consonant below, as the dictionary of Chuon Nath and CLDR: កក, កា, កុំ, កះ, ក្រ. A vowel that stands alone counts as អ with this vowel, and the small signs above count only if all else is the same."""
+    text = re.sub("([ក-អ])\u17cc", "រ\u17d2\\1", word).translate(KM_ALONE)
+    signs = "\u17b4\u17b5\u17c8-\u17d1\u17d3\u17dd"
+    letters = "".join(c for c in re.sub(f"[{signs}]", "", text) if c == " " or sounds(c))
+    return [-1 if x == " " else KM.get(x, len(KM) + ord(x[0])) for x in KM_PARTS.findall(letters)], re.sub(f"[^{signs}]", "", text)
+
+
 def key(word, reading, target):
     """What `sorted` compares."""
     text = unicodedata.normalize("NFC", plain(word)).lower()
@@ -64,6 +85,8 @@ def key(word, reading, target):
         return chinese(plain(reading)), text
     if target == "ja":
         return japanese(word), text
+    if target in TALL:
+        return (hindi if target == "hi" else khmer)(text), text
     if target == "eo":
         return alphabet("".join(c for c in text if c.isalpha() or c == " "), {" ": -1} | EO), text
     if target == "es":      # ñ is a letter of its own, and an accent does not count
@@ -71,5 +94,9 @@ def key(word, reading, target):
         return alphabet(bare, {" ": -1} | ES), text
     if target == "pt":      # "a rede" stands under r. ç counts as c, and ã as a
         text = re.sub(r"^[oa]s? (?=\w)", "", text)
+    if target == "fr":      # "le livre" stands under l and "l'eau" under e. œ counts as oe
+        text = re.sub(r"^(?:l['’]|(?:le|la|les|un|une|des|du) )(?=\w)", "", text).replace("œ", "oe").replace("æ", "ae")
+    if target == "it":      # "il libro" stands under l, and "l'amico" under a
+        text = re.sub(r"^(?:(?:il|lo|la|i|gli|le|un|uno|una) (?=\w)|(?:l|un)['’](?=\w))", "", text)
     letters = "".join(c for c in unicodedata.normalize("NFD", text) if c.isalpha() or c == " ")      # a macron or an accent does not count
     return letters.strip(), text

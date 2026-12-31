@@ -149,6 +149,12 @@ class Method(unittest.TestCase):
         book.level = "A2"
         self.assertFalse([x for x in method.report(book)[0] if "a unit has" in x])
 
+    def test_level_b1_has_up_to_18_words(self):
+        for number, fits in ((18, True), (19, False)):
+            book = self.book(unit(1, words="\n".join(f"w{i} | thing | *Em muốn w{i}.*" for i in range(number))))
+            book.level = "B1"
+            self.assertEqual(not [x for x in method.report(book)[0] if "a unit has" in x], fits)
+
     def test_words_that_do_not_come_again(self):
         faults, look = method.report(self.book(unit(1, story="Minh có trà.", items="1. Ask.\n= 1. *Em muốn sữa.*").replace(" | *Em muốn ghế.*", "")))
         self.has(faults, "ghế does not come again")
@@ -180,18 +186,25 @@ class Method(unittest.TestCase):
         self.has(look, "speaks of a picture")
 
     def test_the_word_is_found_with_another_end(self):
-        for word, target, text in (("caseus", "la", "Da mihi caseum."), ("līber, lībera", "la", "Hilara lībera est."), ("a / an", "en", "It is an egg."), ("nuevo", "es", "Soy nueva."), ("novo", "pt", "Ela é nova."), ("o pão", "pt", "Eu quero pão."), ("a rede", "pt", "Estou na rede."), ("¿cómo te llamas?", "es", "¿Cómo te llamas?"), ("飲む", "ja", "お茶を飲みます。"), ("和", "zh", "茶和水"), ("학생", "ko", "저는 학생이에요.")):
+        for word, target, text in (("caseus", "la", "Da mihi caseum."), ("līber, lībera", "la", "Hilara lībera est."), ("a / an", "en", "It is an egg."), ("nuevo", "es", "Soy nueva."), ("novo", "pt", "Ela é nova."), ("o pão", "pt", "Eu quero pão."), ("a rede", "pt", "Estou na rede."), ("vert", "fr", "La porte est verte."), ("l'eau", "fr", "Un verre d'eau, s'il vous plaît."), ("nuovo", "it", "Sono nuova."), ("come ti chiami?", "it", "Ciao! Come ti chiami?"), ("¿cómo te llamas?", "es", "¿Cómo te llamas?"), ("飲む", "ja", "お茶を飲みます。"), ("和", "zh", "茶和水"), ("학생", "ko", "저는 학생이에요."),
+                                   ("लड़का", "hi", "दो लड़के हैं।"), ("लड़की", "hi", "तीन लड़कियाँ"), ("अच्छा", "hi", "अच्छी चाय"), ("किताब", "hi", "मेरी किताबें"), ("पढ़ना", "hi", "मैं पढ़ता हूँ।"), ("पढ़ना", "hi", "वह पढ़ेगी"), ("करना", "hi", "क्या किया?"),
+                                   ("जाना", "hi", "वह गई।"), ("काम करना", "hi", "मैं काम करूँगा"), ("होना", "hi", "वे हैं"), ("तुम", "hi", "तुम!"), ("ចង់\u200bបាន", "km", "ខ្ញុំ\u200bចង់បាន\u200bតែ។"), ("ផ្ទះបាយ", "km", "នៅ\u200bផ្ទះ\u200bបាយ"), ("ធំ", "km", "ធំៗ")):
             self.assertTrue(method.finder(word, target).search(text), word)
         self.assertFalse(method.finder("an", "vi").search("Anh ăn bánh."))
         self.assertFalse(method.finder("이", "ko").search("아이"))
+        for word, target, text in (("काला", "hi", "यह काल है"), ("है", "hi", "हैरान"), ("कल", "hi", "कला"), ("क्या", "hi", "क्यों"), ("जाना", "hi", "वह जानता है"), ("ក", "km", "កា"), ("បាន", "km", "ចង់បាន")):
+            self.assertFalse(method.finder(word, target).search(text), word)
         self.assertTrue(method.finder("-은, -는", "ko").search("이름은 마이예요."))
         self.assertFalse(method.finder("-은, -는", "ko").search("은행이에요."))
 
     def test_a_noun_is_found_with_another_article(self):
-        for word, target, text in (("el limón", "es", "Quiero un limón."), ("el limón", "es", "Aquí está mi limón."), ("el niño, la niña", "es", "Es una niña."), ("un momento", "es", "¿Tiene el momento?"), ("the apple", "en", "I have an apple."), ("la domo", "eo", "Mi havas domon.")):
+        for word, target, text in (("el limón", "es", "Quiero un limón."), ("el limón", "es", "Aquí está mi limón."), ("el niño, la niña", "es", "Es una niña."), ("un momento", "es", "¿Tiene el momento?"), ("le livre", "fr", "C'est un livre."), ("une amie", "fr", "Voilà l'amie de Vy."), ("du pain", "fr", "Où est le pain ?"), ("the apple", "en", "I have an apple."), ("il libro", "it", "Ho un libro."), ("lo studente", "it", "Sono uno studente."), ("l'amico", "it", "È un amico."), ("l’amica", "it", "Dove sono le amiche?"), ("un'amica", "it", "Ecco l'amica di Wen."), ("la domo", "eo", "Mi havas domon.")):
             self.assertTrue(method.finder(word, target).search(text), word)
         self.assertFalse(method.finder("el limón", "es").search("Quiero el pan."))
         self.assertFalse(method.finder("el, la", "es").search("un limón"))
+        self.assertFalse(method.finder("l'amico", "it").search("Ecco l'acqua."))
+        self.assertFalse(method.finder("il libro", "it").search("Ecco il cappello."))
+        self.assertFalse(method.finder("le café", "fr").search("Le thé, s'il vous plaît."))
         self.assertFalse(method.finder("a / an", "en").search("the apple"))
 
     def test_the_command(self):

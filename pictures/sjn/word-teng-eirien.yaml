@@ -1,0 +1,23 @@
+id: sjn/word-teng-eirien
+file: word-teng-eirien.svg
+title: 'Tengwar: eirien'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 320
+height: 151
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word eirien in tengwar.'
+  vi: 'Từ eirien viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 eirien。
+people: 'no'
+language: sjn
+role: icon
+sha256: 861d829c54e7d4fb78bbd8e6adea70d2e7fb03a35e793be758092a04a7b675ba
+retrieved: '2026-12-31'

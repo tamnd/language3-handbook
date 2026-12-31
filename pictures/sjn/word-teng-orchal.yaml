@@ -1,0 +1,23 @@
+id: sjn/word-teng-orchal
+file: word-teng-orchal.svg
+title: 'Tengwar: orchal'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 169
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word orchal in tengwar.'
+  vi: 'Từ orchal viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 orchal。
+people: 'no'
+language: sjn
+role: icon
+sha256: c5e230fc93f4a52ed7d2472f77a3d59313f26792b8274cf0ac3710e809a2b038
+retrieved: '2026-12-31'
