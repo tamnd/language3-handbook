@@ -1,0 +1,33 @@
+id: eo/face-dev-surprised
+file: face-dev-surprised.svg
+title: 'Notionists: Dev'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dev: a man of about 34 with short black hair, a short beard and a shirt with pens in the pocket, who has an idea. The face is surprised.'
+  vi: 'Hình vẽ nét Dev: người đàn ông khoảng 34 tuổi, tóc đen ngắn, râu ngắn, mặc áo sơ mi có bút trong túi, vừa nghĩ ra điều gì. Vẻ mặt ngạc nhiên.'
+  zh: 德夫（线条画）：三十四岁左右的男人，黑色短发，短胡子，衬衫口袋里插着笔，好像有了主意。表情惊讶。
+people: 'no'
+language: eo
+role: face
+mood: surprised
+options:
+  hair: '54'
+  body: '25'
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: 08
+sha256: e8f796967f7ac808d72524c3d97c2b47ba77a06f385b487d40778c6c65b91f92
+retrieved: '2026-12-31'

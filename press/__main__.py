@@ -50,6 +50,7 @@ def make(folder, a):
     shutil.rmtree(root, ignore_errors=True)
     root.mkdir(parents=True)
     (root / "book.typ").write_text((HERE / "book.typ").read_text(encoding="utf-8").replace('"CJK"', '"Klee One"' if book.target == "ja" and book.learner != "zh" else '"LXGW WenKai GB"'), encoding="utf-8")
+    shutil.copy(HERE / "strokes.typ", root)
     shutil.copytree(HERE / "icons", root / "icons")
     if a.pictures.exists():
         shutil.copytree(a.pictures, root / "pictures", copy_function=lambda x, y: pathlib.Path(y).symlink_to(pathlib.Path(x).resolve()))

@@ -1,0 +1,32 @@
+id: la/face-largus-surprised
+file: face-largus-surprised.svg
+title: 'Notionists: Largus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Largus: a stout man of about 55 with grey curls and a fine cloak, who opens empty hands. The face is surprised.'
+  vi: 'Hình vẽ nét Largus: người đàn ông mập khoảng 55 tuổi, tóc hoa râm xoăn, khoác áo choàng đẹp, xòe hai bàn tay không. Vẻ mặt ngạc nhiên.'
+  zh: Largus（线条画）：五十五岁左右的胖男人，花白卷发，披着漂亮的披肩，摊开空空的双手。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '40'
+  body: tunic-mantle
+  nose: '04'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 657953c54654df5b94b8f48c15af247a8857ed6e85f33a96edbc81ceef0ff6a4
+retrieved: '2026-12-31'

@@ -48,8 +48,8 @@ The cinema has one hall with 120 seats, a bar with four tables, a cabin above th
 | Thursday 3 | the bar, and a man with a measure | 4 |
 | Friday 4 | the form, the telephone, and the cat | 5 to 7 |
 | Saturday 5 | the box of lost things, and the day on the ticket | 8, 9 |
-| Tuesday 8 to Friday 11 | free day, films, the day of Vito | 10, 11 |
-| Saturday 12, Sunday 13 | the mother writes, the mother comes | 12, 13 |
+| Tuesday 8, Wednesday 9 | free day, the day of Vito | 10, 11 |
+| Friday 11, Sunday 13 | the mother writes, the mother comes | 12, 13 |
 | Monday 14 | closed. The way to the barber | 14 |
 | Wednesday 16 to Friday 18 | Rocco is ill, the story comes out | 15, 16 |
 | Monday 21 to Wednesday 23 | the pizza, the posters | 17, 18 |
@@ -74,7 +74,7 @@ Small parts. If one of them must speak in a `talk`, add the person to `book.yaml
 - *Lin Mei*, 52, the mother of Wen. First on the telephone, then in unit 13 in the best coat of Prato. She counts too.
 - *Ingegner Sconti*, 45, who buys for a supermarket. *Sconti* is "discounts". He is polite, he has a metre in his hand, and he is no villain.
 - *Una turista*, in unit 3, who sits in seat 7.
-- *La farmacista*, unit 15.
+- *La farmacista*, 41, unit 15. She keeps a secret well.
 - *Il gatto*, black, without a name until unit 20. He sleeps on the old film boxes.
 
 ## The mystery
@@ -104,6 +104,7 @@ It is not lost. Rocco wanted to look at it first, alone, to be sure that he is r
 - Unit 9: on 5 December a second person comes into the dark hall and stands at the back. Shoes, no face.
 - Unit 11: Rocco goes to Lecce each month "for the hair".
 - Unit 14: at the barber's a chair has the card *Riservato*, with dust on it.
+- Unit 15: the medicine for Rocco is already paid, as every December. By whom? "È un segreto." It is Vito, and unit 20 says so.
 - Unit 15: Rocco has a photo of two young men in the cabin. He turns it round.
 - Unit 17: *la pizza* is not food. Projectionists call a reel and its flat box a *pizza*.
 
@@ -158,6 +159,16 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 | 8 | *No... Quello rosso! È il Suo? No. Ma è bello!* *Io non ci sono!* *È la radio!* *Un guanto? Rosso? Non è mio.* *Chi dice rosso?* |
 | 9 | *Uno con, uno senza.* *Poi, la luce. Le scarpe non ci sono più!* *Lei chi? Rosa! Chi è Rosa?* Wen: *È una lunga storia.* *E domani? Domani è il sei.* |
 | 10 | *È divertente. Ma alla fine lui...* *Allora... buonasera.* *Non lo so. Io lo so!* *Preferisco il primo tempo.* *Da solo non mi piace. E insieme a chi?* *Neanche uno.* |
+| 11 | *Io non mi alzo mai alle sei!* *Ma parla! Con chi? Con la sedia.* *Buonasera, albero.* *L'albero parla. E scrive?* *Clienti: 0* *Un attimo, dice, e va.* *I CAPELLI SONO MIEI. R.* |
+| 12 | *Allora sei la direttrice.* *Buonasera, direttrice Bene.* *È sotto il bar. Ma lì ci sei tu!* *IO NON VENGO. IO HO UN SEGRETO PIÙ GRANDE. R.* *NO. NON È VERO. R.* *È l'allergia.* |
+| 13 | *In un minuto?!* *Ma la porta è aperta.* *Beve il caffè.* *Sto bene, mamma. Bene, Bene.* *Lo so. Da quando? Dalla lampada.* *Un sì, non due.* *Hai quattro amici. Tre, mamma. Quattro. Chi c'è nel tubo?* |
+| 14 | *Gira a destra, dove c'era la banca. C'era? Ora non c'è più.* *È la terza volta!* *Buongiorno, albero.* *Il negozio è chiuso. Io no.* *È occupata. Da chi? Da un cappello?* The sign: *RISERVATO*. |
+| 15 | *È il tubo. E il tubo ha la febbre? Trentotto e mezzo.* *È già pagato. Da chi? È un segreto. Ogni dicembre.* *Lecce, dice Rocco. Mi dispiace, dice Wen.* *Grazie, Wen. Sei molto brava.* *Mi fa male la testa.* |
+| 16 | *È un amore! È peggio. È un'amicizia.* *Rocco?! Il tubo?!* *Ma lo sanno tutti! Io no!* *Allora è la bigliettaia!* *Quando dormo, sto bene.* The newspaper: *BUIO AL FUTURO!* *Trentanove anni per un caffè? No. Per due.* |
+| 17 | *Il secondo tempo è nella pizza.* *Undici pizze, e niente film.* *Sì. Rotonda. Come una pizza! Aiuto.* The menu: *Secondo tempo, non c'è* *Ho paura. Del buio? Anch'io. No. Della verità.* |
+| 18 | *Da quando? Da sempre.* *E... che tempo fa?* *Vito, c'è il secondo tempo.* The poster: *Quando piove, in sala non piove* *Quante persone? Ottantasette.* *È di mio padre. Ora è mio.* |
+| 19 | *Ciao. Ciao. È libero? No. È occupato. Da chi? Da te.* The credits: *La bigliettaia: Rosa Bianchi* *È la bigliettaia!* |
+| 20 | *Un attimo. Ah. Capisco.* *Ecco il foglio. È bianco. Per sempre!* *WEN. DIRETTRICE.* *Pago io. La bigliettaia vince sempre.* *Ti voglio bene!* *"Bene" il nome, o "bene" bene?* The sign: *Un attimo! Torniamo sabato.* *Allora si chiama Fine! Fine! Vieni qui!* *Un attimo, dice Wen.* |
 
 ## The units
 
@@ -270,22 +281,22 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 ### 11. La giornata di Vito
 
 - Goal: tell a normal day.
-- Happens: Wen and Nico follow Vito for a day, with a notebook. He gets up at six, opens a shop without guests, sweeps, talks to the chairs. At four he puts out two cups. He sees them at once, and greets the tree they stand behind.
-- Pattern: *Si alza alle sei, apre, chiude, prende.* Second small thing: *sempre, mai*.
+- Happens: Wen and Nico follow Vito for a day, with a notebook. He gets up at six, opens a shop without guests, talks to a chair. At four he puts out two cups. He sees them at once, and greets the tree they stand behind.
+- Pattern: *Si alza alle sei, apre, chiude. Mi alzo, apro. Non ... mai.* Second small thing: *Mi piace dormire*.
 - Words: *mi alzo, si alza, apre, chiude, legge, mangia, dorme, sempre, spesso, mai, la mattina, il pomeriggio, la sera, poi*.
-- Sound: the weak answer: *apre, aprono*, with the weight early. Real: the notebook. Culture: the shops that close after lunch.
+- Sound: *r* and *rr*. Real: the notebook. Culture: the shops that close after lunch.
 - Surprise: Rocco goes to Lecce "for the hair". Here is a barber.
 - Covers: a1-verbs-ere-ire, a1-often, a1-reflexive, a1-tell-day.
 
 ### 12. Mia madre viene domenica (review)
 
 - Goal: speak about a family, and answer an invitation.
-- Happens: a message: the mother comes on Sunday, with Aunt Li. Wen confesses to all in the bar. Nobody laughs. "Allora sei la direttrice", says Carmela. Each gets a part. Nico is "il segretario", and he wants a desk.
+- Happens: Friday evening. A message: the mother comes on Sunday, with Aunt Li. Wen confesses to all in the bar. Nobody laughs. "Allora sei la direttrice", says Carmela. Each gets a part. Nico is "il segretario", and he wants a desk.
 - Pattern: *mia madre, mio padre*, but *la mia famiglia*. Second small thing: *Vieni? Volentieri!*
 - Words: *il padre, il fratello, la sorella, la zia, il figlio / la figlia, la famiglia, vengo, viene, volentieri, mi dispiace, domenica, allora, vero*.
 - Sound: a statement and a question with the same words. Real: the chat. Culture: the eighth of December and the tree.
 - Tonight: *Matrimonio all'italiana*.
-- Surprise: a note comes down on the string: *IO NON VENGO. IO HO UN SEGRETO PIÙ GRANDE. R.*
+- Surprise: a note comes down on the string: *IO NON VENGO. IO HO UN SEGRETO PIÙ GRANDE. R.* And a minute later: *NO. NON È VERO. R.*
 - Covers: a1-tell-people, a1-invite, a1-read-message, a1-possessive.
 
 ### 13. Buongiorno, direttrice!
@@ -294,7 +305,7 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 - Happens: Sunday. All play. Vito in a tie carries the bags, Carmela brings a coffee in one minute, which is a wonder. Nico knocks before he comes in, on an open door. The mother counts the seats: 120. She says: "Bene, Bene."
 - Pattern: *Come sta? Sto bene.* Second small thing: *vado, faccio, esco, bevo*.
 - Words: *come sta?, sto, sta, così così, buongiorno, arrivederci, vado, faccio, esco, bevo, stanco / stanca, contento / contenta, tutto*.
-- Sound: *sto* and *esco*: no vowel before *s*. Real: the badge and the door sign. Culture: *dottore, ingegnere, direttrice*: titles.
+- Sound: *t* without a puff of air. Real: the door sign. Culture: *dottore, ingegnere, direttrice*: titles.
 - Surprise: at the bus the mother says: "Lo so." Since when? "Dalla lampada."
 - Covers: a1-stare, a1-own-forms, a1-greet.
 
@@ -313,17 +324,17 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 - Goal: say what hurts, and ask for help.
 - Happens: the tube is silent, then it coughs. Rocco cannot come down, and will not. Wen goes to the chemist and then up the ladder. For the first time she sees his face, and his hair: a very bad cut from Lecce. He says *tu* to her.
 - Pattern: *Mi fa male la testa. Ho mal di gola.* Second small thing: *molto, troppo, poco*.
-- Words: *mi fa male, la testa, la gola, la schiena, la mano, il piede, la tosse, la febbre, la farmacia, molto, troppo, poco, aiuto, la scala*.
-- Sound: *gola* and *cola*. Real: a leaflet of a medicine, invented. Culture: the draught, *il colpo d'aria*.
+- Words: *mi fa male, la testa, la gola, la schiena, la mano, il piede, la tosse, la febbre, la farmacia, molto, troppo, poco, aiuto*.
+- Sound: the last vowel, one and many: *mano, mani*. Real: the paper on the cabin door. Culture: the draught, *il colpo d'aria*.
 - Surprise: a photo of two young men with one hat. He turns it round.
 - Covers: a1-hurt, a1-ill, a1-molto, a1-favour.
 
 ### 16. È amore? È peggio
 
 - Goal: ask why, and tell a short story.
-- Happens: Wen asks straight out: "Chi è lei? La donna del posto otto." Vito: "Quale donna?" Then he says the name, for the first time in 39 years. All in the bar tell the first half of the crime film and guess. The doctor! The singer! "La bigliettaia", says Wen. All laugh.
+- Happens: Friday 18 December. Wen asks straight out: "Chi è lei? La donna del posto otto." Vito: "Quale donna?" Then he says the name, for the first time in 39 years. All in the bar tell the first half of the crime film and guess. The doctor! The singer! "La bigliettaia", says Wen. All laugh.
 - Pattern: *Perché? Perché ...* Second small thing: *quando*.
-- Words: *perché, quando, la storia, la donna, l'uomo, l'amore, l'amicizia, morto, la luce, il buio, dire, dice, la verità, peggio*.
+- Words: *perché, quando, la storia, la donna, l'uomo, l'amore, l'amicizia, morto, la luce, il buio, dice, la verità, peggio*.
 - Sound: *perché* with the voice up and down. Real: a cutting from a newspaper of 1987. Culture: why a crime story is yellow.
 - Tonight: *I soliti ignoti*.
 - Surprise: "Ma lo sanno tutti!", says Carmela. And where is the second half?
@@ -332,22 +343,22 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 ### 17. La pizza
 
 - Goal: say what you can, must and know how to do.
-- Happens: Rocco's note says: *IL SECONDO TEMPO È NELLA PIZZA.* Wen opens all pizza boxes of the town. Nico eats the proof. Then she looks at the cat, and at his bed.
+- Happens: Monday 21 December, closed. Rocco's note says: *IL SECONDO TEMPO È NELLA PIZZA.* Wen opens all pizza boxes of the town. Nico eats the proof. Then she looks at the cat, and at his bed.
 - Pattern: *Posso? Devo ... So ...* Second small thing: *puoi, può*.
-- Words: *posso, puoi, può, devo, deve, so, non lo so, aprire, vedere, la scatola, la pizza, rotondo, dentro, la paura*.
-- Sound: *può, so, è*: one strong syllable. Real: the menu of a pizzeria. Culture: *pizza*, the word of the projectionists.
-- Surprise: the box is there. Rocco puts his hand on it. "Ho paura", he says.
+- Words: *posso, puoi, può, devo, deve, so / la pizza, aprire, vedere, dentro, rotondo, la fame, la paura*.
+- Sound: *poi* and *puoi*, *so* and *può*: *uo* is one beat. Real: the menu of a pizzeria. Culture: *pizza*, the word of the projectionists.
+- Surprise: the box is there. Rocco puts his hand on it. "Ho paura", he says. Of the truth. And Nico tells him his own secret: he is afraid of the dark. In unit 19 he sees the film alone in the dark.
 - Covers: a1-can-must, a1-favour, a1-read-menu, a1-own-forms.
 
 ### 18. L'ultima sera
 
 - Goal: make a plan, invite the town, speak about the weather.
-- Happens: they print posters: *Il secondo tempo. Con 39 anni di ritardo.* Rain takes half of them. People come with drawers full of old tickets. 87 people were there that night. One comes from Germany.
+- Happens: Tuesday 22 and Wednesday 23 December. Rocco says yes in capital letters: *IL 31. NON PRIMA.* Wen tells Vito, and he asks what the weather is like. They print posters: *Secondo tempo, con 39 anni di ritardo.* Rain and wind take some of them. People come with old tickets. 87 people were there that night, and Vito says the number without thinking. Two come from Germany. The last ticket is of Carmela's father, and nobody says *allergia*.
 - Pattern: *Domani andiamo ... Perché non ...? Andiamo!* Second small thing: *fa freddo, piove*.
-- Words: *andiamo, andare, facciamo, l'ultimo, la festa, l'invito, il tempo, piove, fa freddo, il sole, il vento, stasera, prossimo, pronto*.
-- Sound: names of the months and the double *t* in *tutti*. Real: the poster. Culture: how many screens Italy has, with a source.
+- Words: *andiamo, facciamo, la festa, l'invito, ultimo, prossimo, pronto / il tempo, piove, fa freddo, fa caldo, il sole, il vento*.
+- Sound: *ia, ie, io, uo*: one quick step. Real: the poster. Culture: how many screens Italy has, with a source.
 - Tonight: *Pane e tulipani*.
-- Surprise: the engineer buys a ticket too. He has an old one from his father.
+- Surprise: the engineer has an old ticket too, from his father.
 - Covers: a1-plan, a1-invite, a1-write-message, a1-time.
 
 ### 19. Secondo tempo
@@ -366,8 +377,9 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 - Happens: after midnight. Carmela gives the paper back: "Un attimo", she says to the engineer, and he knows what that means. Two old men argue about who pays for the coffee. Wen changes the word on the door. The cat gets a name: *Fine*. So on the last page one can call: *Fine! Vieni qui!*
 - Pattern: all units. The learner writes a card for the board of the cinema.
 - Words: *l'intervallo, il futuro, la vita, il brindisi, auguri, buon anno, a presto, ti voglio bene, caro / cara, importante, per sempre, grazie di tutto*.
-- Sound: the whole book in one minute, read aloud. Real: the new sign on the door. Culture: lentils on the last night of the year.
+- Sound: *cinese* and *chiave*, *giallo* and *gatto*, *sciarpa* and *scatola*, *pizza* and *mezza*. A test of the whole book: mouth, ear, and a list of what one can do. Real: the new sign on the door. Culture: lentils on the last night of the year.
 - Tonight: *Nuovo Cinema Paradiso*.
+- Clue answered: Vito paid the medicine each December, and he does not say it. The card *Riservato* was for Rocco. The word *CHIUSO* goes into the box with the single gloves.
 - Surprise: the new badge: *Wen. Direttrice.* Vito reads it: "Buonasera, signorina Bene." "Ti voglio bene", says Nico, and nobody knows if that is her name.
 - Covers: a1-tell-self, a1-write-self, a1-tell-people, a1-read-story.
 

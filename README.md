@@ -83,6 +83,8 @@ Each part of a book keeps its own licence. The first page of each book names the
 | Part | Licence |
 | --- | --- |
 | The new course books in `books/` | CC BY-SA 4.0 ([books/LICENSE](books/LICENSE)) |
+| The drawings of the Chinese and Japanese signs, `press/signs/zh.json` and `press/signs/ja.json`, and the same drawings in the books | [Arphic Public License](press/signs/ARPHICPL.TXT), from [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) and [AnimCJK](https://github.com/parsimonhi/animCJK) |
+| The drawings of the Tengwar letters, `press/signs/tengwar.json` | CC BY-SA 4.0 ([books/LICENSE](books/LICENSE)) |
 | The icons in `press/icons/` | MIT, from [Phosphor](https://phosphoricons.com) ([press/icons/LICENSE](press/icons/LICENSE)). The outline `person.svg` is a part of the programs |
 | The drawings and icons in `pictures/` | The record beside each picture gives its licence. The people are from Notionists (CC0), and the icons are from Phosphor (MIT), [Lucide](https://lucide.dev) (ISC) and [Tabler](https://tabler.io/icons) (MIT). Our own drawings are CC0. The licence texts are in the files `pictures/LICENCE-*.txt` |
 | The books in `general/`, the chapters in `languages/` except `languages/sjn/`, and the figures | CC BY-NC-SA 4.0 ([LICENSE](LICENSE)) |

@@ -1,0 +1,33 @@
+id: en/body-doctor
+file: body-doctor.svg
+title: 'Notionists: the doctor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope; brows moved up
+width: 1413
+height: 1436
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the doctor: a man with neat dark hair, glasses, a white coat and a stethoscope.'
+  vi: 'Hình vẽ nét bác sĩ: người đàn ông tóc sẫm màu gọn gàng, đeo kính, mặc áo choàng trắng, đeo ống nghe.'
+  zh: 医生（线条画）：深色头发整齐的男人，戴眼镜，穿白大褂，戴着听诊器。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '18'
+  body: '16'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  glasses: '11'
+sha256: 52ef93f1d75e2fec04447e2caf125e754bbd6e0a6727a00e6d0a9d20649e4b77
+retrieved: '2026-12-31'

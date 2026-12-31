@@ -1,0 +1,32 @@
+id: eo/face-paciento-surprised
+file: face-paciento-surprised.svg
+title: 'Notionists: Paciento'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sheet of paper
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Paciento: a man with untidy dark hair, a sheet of paper and a scarf, who is ill and tired. The face is surprised.'
+  vi: 'Hình vẽ nét Bệnh nhân: người đàn ông tóc sẫm màu bù xù, quàng khăn, cầm tờ giấy, trông mệt mỏi. Vẻ mặt ngạc nhiên.'
+  zh: 病人（线条画）：头发凌乱的男人，围着围巾，拿着一张纸，看起来又病又累。表情惊讶。
+people: 'no'
+language: eo
+role: face
+mood: surprised
+options:
+  hair: '52'
+  body: '12'
+  nose: '03'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 3f70c939ec7b4c369dddd17d09369af24f12917b7e9cbd6626ae79edb0b8033c
+retrieved: '2026-12-31'
