@@ -1,0 +1,23 @@
+id: sjn/face-lam-happy
+file: face-lam-happy.svg
+title: 'Drawing: the echo'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the echo: a hill with a friendly face, with small trees on its slopes and mist at its foot, and its voice goes out on both sides. The face is happy.'
+  vi: 'Hình vẽ nét tiếng vọng: ngọn đồi có khuôn mặt thân thiện, trên sườn có mấy cái cây nhỏ, dưới chân có sương mù, tiếng vang ra hai bên. Vẻ mặt vui.'
+  zh: 回声（线条画）：长着友善笑脸的小山，山坡上有几棵小树，山脚有雾，声音向两边传开。表情高兴。
+people: 'no'
+language: sjn
+role: face
+mood: happy
+sha256: d127d71f4685b105d5b04d505408f09201351859ebecabbd746ca99cee957f2c
+retrieved: '2027-01-01'

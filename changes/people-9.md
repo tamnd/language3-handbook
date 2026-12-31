@@ -1,0 +1,1 @@
+- Added: Drawings of the ticket inspector of Italian A2, of Inès and Monsieur Roumestan of French B1, of the echo in Sindarin F1 and of the learner in Chinese A1.

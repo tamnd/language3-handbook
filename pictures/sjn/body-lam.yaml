@@ -1,0 +1,23 @@
+id: sjn/body-lam
+file: body-lam.svg
+title: 'Drawing: the echo'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 1100
+height: 772
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the echo: a hill with a friendly face, with small trees on its slopes and mist at its foot, and its voice goes out on both sides.'
+  vi: 'Hình vẽ nét tiếng vọng: ngọn đồi có khuôn mặt thân thiện, trên sườn có mấy cái cây nhỏ, dưới chân có sương mù, tiếng vang ra hai bên.'
+  zh: 回声（线条画）：长着友善笑脸的小山，山坡上有几棵小树，山脚有雾，声音向两边传开。
+people: 'no'
+language: sjn
+role: body
+mood: normal
+sha256: a3a24ea6bf263c28fe0e31dbe74f097c08b83c68c95382ad0e4b4a3892508a8b
+retrieved: '2027-01-01'
