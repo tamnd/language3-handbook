@@ -14,10 +14,10 @@ focus:
 - 0.5
 alt:
   en: 'Icon: an umbrella.'
-  vi: 'Biểu tượng: một chiếc ô.'
+  vi: 'Biểu tượng: một cái ô.'
   zh: 图标：一把伞。
 people: 'no'
 language: hi
 role: icon
-sha256: f41e7e365c71267e2429d031446d6ba1a9f63dc23088afcd793cc65ed6731fae
+sha256: 5ad3f75c5b051c0325d694c363b0e7f74bbcd1d17e408c3298b0d705d08b7617
 retrieved: '2026-12-31'

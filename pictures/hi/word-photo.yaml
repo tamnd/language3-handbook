@@ -13,11 +13,11 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Icon: a picture in a frame.'
-  vi: 'Biểu tượng: một bức ảnh.'
-  zh: 图标：一张照片。
+  en: 'Icon: a picture of mountains.'
+  vi: 'Biểu tượng: một bức tranh có núi.'
+  zh: 图标：一幅山的画。
 people: 'no'
 language: hi
 role: icon
-sha256: 642a0575f7b5a7ea2f5fefa6f27a5dc57683911845b85213a7e33652c2a3179d
+sha256: ed990cedb5c86e395a8acc40bc49c3231d5fcf5b28a960274db18218bff5440f
 retrieved: '2026-12-31'
