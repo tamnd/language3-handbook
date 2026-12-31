@@ -1,1 +1,2 @@
 - Added: Unit 1 of the first Vietnamese B2 book for English speakers: nine times *dạ* in a table with two boxes, with *thì* and *còn*.
+- Added: Unit 2 of the first Vietnamese B2 book for English speakers: how to read forty pages in one night, and the word on paper beside the word at the table.

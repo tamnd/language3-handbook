@@ -14,3 +14,4 @@ people:
   minh: {name: Minh, age: 41, voice: m1, about: "He has the only café in the alley. Now somebody wants to open eleven more, and he counts faster than before."}
   bay: {name: Chú Bảy, age: 59, voice: m1, about: "He loves an argument more than a football match. He can speak for each side, and he forgets to stop."}
   thu: {name: Chị Thu, age: 45, voice: f3}
+  hanh: {name: Chị Hạnh, age: 39, voice: f1, about: "She is married to Minh, and Mét is their second daughter. She reads best at three in the morning, because nobody lets her sleep."}
