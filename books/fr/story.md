@@ -322,13 +322,14 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 20. C'est la vie (review)
 
 - Goal: tell who you are, who your friends are and what you like.
-- Happens: Sunday 21 June. A hundred people come through the door with a door in the hand, everybody one time. Riri plays, Vy sings one line, badly. Hélène reads her notebook aloud, Josette pays the first coffee of 412. A hundred people order cards, menus, posters.
+- Happens: Sunday 21 June. A hundred people come through the door with a door in the hand, everybody one time. Awa's door exists. Hugo is on time and wants to go home. Riri plays, Vy sings one line, badly. Hélène reads her notebook aloud, Josette asks why she has said nothing, and pays the first coffee of 412. Hugo writes ninety-nine orders.
 - Pattern: all units. The learner writes a page about himself or herself, and says it.
-- Words: *bienvenue, ouvrir, danser, chanter, le monde, une carte, content / contente, ensemble, toi, à bientôt, la fin, un verre, plus tard*.
-- Sound: the voice of a whole sentence. Real: the sign, with one new line. Culture: what people say at the end of a feast.
-- Riri: he plays. He has used all his words.
-- Surprise: Vy prints a second line under FERMÉ: *LE LUNDI*. « C'est la vie », says Josette. « Non », says Riri. « C'est Vy. »
-- Covers: a1-tell-self, a1-write-self, a1-tell-people, a1-read-story.
+- Words: *bienvenue, tout le monde, ouvrir, danser, chanter, une carte, un verre, content / contente, toi, plus tard, la fin, à bientôt*.
+- Sound: *un verre, vert* and *cent portes, sans porte*: only the eye knows. Real: the sign, with one new line. Culture: *c'est la vie* in English and in French. The test has three parts and fourteen questions, and three lists "I can" stand at the end.
+- Riri: he plays, and then *Non. C'est Vy.*
+- Surprise: Vy cuts the date off the sign and prints a second line under FERMÉ: *LE LUNDI*. Josette asks if she stays. *Oui*, and this time Vy has understood the question. « C'est la vie », says Josette. « Non », says Riri. « C'est Vy. »
+- Covers: a1-tell-self, a1-write-self, a1-tell-people, a1-read-story, a1-write-form.
+- After it: the second book starts on the first closed Monday, with a page of lead that nobody has printed (`story-a2.md`).
 
 ## Not checked
 
@@ -336,7 +337,6 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 - A person from Huế must check the name and the job of Vy, and a person from Dakar the lines of Awa. We say nothing about greetings in Senegal before that.
 - We did not check that no *rue de la Virgule* exists in Marseille.
 - A handle on the left inside is on the right outside. The drawing must show it so.
-- The accordion, the market and the stairs need a source in the unit that uses them.
 - The forms of Belgium, Switzerland and Québec come from the French Wiktionary. A reader from each place must check them.
 - *Vidal* and the other family names are common names. We have not looked for a real print shop with this name. This must be done before the book is printed.
 
