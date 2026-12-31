@@ -1,1 +1,1 @@
-- Changed: units 11 to 15 of the first French book for English speakers, after a second reading, and one pair of words in unit 19.
+- Changed: units 11 to 20 of the first French book for English speakers, after a second reading.
