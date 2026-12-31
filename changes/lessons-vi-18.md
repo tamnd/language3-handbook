@@ -1,0 +1,1 @@
+- Added: Unit 7 of the first Vietnamese B2 book for English speakers: *dù ... vẫn*, *thế mà*, the news on the radio, a small essay with two sides, and rain that falls on one table.
