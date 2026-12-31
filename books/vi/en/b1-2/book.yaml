@@ -34,3 +34,4 @@ people:
   loc: {name: Chú Lộc, age: 52, voice: m2, about: "A builder for forty years. He takes advice from nobody at lunch, and he carries a wall like a cream cake."}
   thay: {name: Thầy Phong, age: 45, voice: m2}
   thao: {name: Thảo, age: 27, voice: f2, about: "The reporter from Huế. The last time all the answers were hers. Now she has learned to wait."}
+  lai: {name: Chú Dũng, age: 55, voice: m2, about: "He drives the train to Huế. He knows exactly how light the horn is, and what it does to a person."}

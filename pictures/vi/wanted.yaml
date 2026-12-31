@@ -57,3 +57,6 @@ chiec-xe-dau-tien: {show: "an ambulance at night in a narrow alley between lit w
 hai-chiec-giay: {show: "a man in one black and one white shoe who holds a coffee machine in a cloth bag", search: [drawing]}
 cat-bang: {show: "an old man who cuts a ribbon in an alley with a very serious face, a tree behind him", search: [drawing]}
 tay-nho-gio-len: {show: "a crowd on chairs in an alley, and in the middle the small raised hand of a boy", search: [drawing]}
+met-va-con-duong: {show: "a woman at a door in the evening with a sleeping baby in her arms, and in front of them an alley four metres wide", search: [drawing]}
+coi-tau: {show: "a man in the cab of a train who pulls the horn with his eyes closed, a girl with a letter on the platform", search: [drawing]}
+face-dung: {show: "a train driver of about 55 in a cap, who leans out of a small window", search: [portrait]}
