@@ -1,0 +1,1 @@
+- Added: Josette hears the first *tu* of Riri in unit 14 of the first French book.

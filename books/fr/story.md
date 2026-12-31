@@ -260,7 +260,7 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 - Pattern: *Je peux, je dois, il faut* with a verb. Second small thing: whole pieces of the past, *j'ai dit oui, je n'ai pas compris*.
 - Words: *je peux, vous pouvez, je dois, il faut, jouer, la musique, l'accordéon, apprendre, j'ai dit, j'ai compris, la question, vrai / vraie, une chanson*.
 - Sound: *je joue, je cherche*. Real: a poster for a lesson. Culture: the accordion got its patent in Vienna.
-- Riri: *Donne.* He takes the accordion and looks at it for a long time. Elsewhere: *je ne sais pas* in Belgium.
+- Riri: *Donne.* It is his first *tu*, and Josette says so: it is for the accordion. He takes the accordion and looks at it for a long time. Elsewhere: *je ne sais pas* in Belgium.
 - Surprise: Josette laughs until she must sit. *Et moi, je ne sais pas parler lentement !* *On se dit tu ?*, she says, and Vy has understood the question. From here Vy and Josette say *tu*. Who plays on Sunday? Nobody asks Riri.
 - Covers: a1-can, a1-past-pieces, a1-tell-self.
 
