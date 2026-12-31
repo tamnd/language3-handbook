@@ -1,0 +1,23 @@
+id: hi/word-brash
+file: word-brash.svg
+title: 'Phosphor: paint-brush'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a paintbrush.'
+  vi: 'Biểu tượng: một cây cọ vẽ.'
+  zh: 图标：一支画笔。
+people: 'no'
+language: hi
+role: icon
+sha256: 3cec28d645b6ebb5186ab56881440c92e55249e8cf50ae60ff7be9536f872bc9
+retrieved: '2026-12-31'

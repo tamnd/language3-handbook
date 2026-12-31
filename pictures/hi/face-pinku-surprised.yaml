@@ -1,0 +1,32 @@
+id: hi/face-pinku-surprised
+file: face-pinku-surprised.svg
+title: 'Notionists: पिंकू'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of glasses on the hair; own drawing of book rolls; own drawing of a stain
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of पिंकू: a printer of about 30 with neat short hair, thick glasses pushed up on his head, ink spots on his shirt and rolls of paper. The face is surprised.'
+  vi: 'Hình vẽ nét पिंकू Pinku: anh thợ in khoảng 30 tuổi, tóc ngắn gọn gàng, kính dày đẩy lên đầu, áo dính mực, ôm mấy cuộn giấy. Vẻ mặt ngạc nhiên.'
+  zh: पिंकू（平库）（线条画）：三十岁左右的印刷工，短发整齐，厚眼镜推在头上，衬衫上有墨点，抱着几卷纸。表情惊讶。
+people: 'no'
+language: hi
+role: face
+mood: surprised
+options:
+  hair: '21'
+  body: '14'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 1c3cc121884a73e483a5f36249aa17eab32501bb11440a8ec24649ae03b5f408
+retrieved: '2026-12-31'
