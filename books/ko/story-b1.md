@@ -1,6 +1,6 @@
 # The third book of Korean: who says so?
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *The first letter*. Units 1 to 16 are written for Vietnamese speakers. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. The story and the words are the same in the books for Vietnamese, English and Chinese speakers. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *The first letter*. Units 1 to 17 are written for Vietnamese speakers. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. The story and the words are the same in the books for Vietnamese, English and Chinese speakers. If a unit changes something, change this file too.
 
 Level B1 has 36 units in two books, `b1-1`, *누가 그래요?* (Who says so?), and `b1-2`, *다리에서 만나자* (Let us meet at the bridge). This file plans only `b1-1`. The last section says what is left for `b1-2`.
 
