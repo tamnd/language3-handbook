@@ -1,0 +1,29 @@
+name: la-from-vi-a2
+target: la
+learner: vi
+level: A2
+own_name: Lingua Latīna
+title: Tiếng Latin cho người Việt
+subtitle: Cái nồi có tên
+state: draft
+cover: cover
+people:
+  felix: {name: Fēlīx, age: 23, voice: m1, about: "Anh từ Gades, xứ Hispania, đến làm việc ở quán rượu. Mùa hè này anh mới biết đọc, nên giờ gặp gì cũng đọc, mà đọc to."}
+  tacita: {name: Tacita, age: 20, voice: f1, about: "Hôm qua cô còn là nô lệ trong quán. Tên cô nghĩa là im lặng, mà cô nói suốt ngày. Cô không biết mình sinh ra ở đâu."}
+  hilara: {name: Hilara, age: 45, voice: f2, about: "Quán là của bà. Tên bà nghĩa là vui vẻ. Bà mới cười có một lần, và bà đang giấu một chuyện."}
+  albus: {name: Albus, age: 9, voice: m1, about: "Nó là con quạ, nghe gì nói nấy, toàn vào lúc không nên nói. Tên nó nghĩa là trắng. Nó đen thui."}
+  verus: {name: Vērus, age: 30, voice: m2, about: "Anh trai của Fēlīx, bán dầu ô liu. Tên anh nghĩa là thật. Nợ thì anh trả xong rồi, giờ anh thích nói chuyện thời tiết."}
+  lentulus: {name: Lentulus, age: 11, voice: m1, about: "Cậu bé đường phố ở Rōma, ngõ nào cũng thuộc. Tên cậu nghĩa là hơi chậm. Chẳng ai nói nhanh hơn cậu."}
+  festus: {name: Fēstus, age: 52, voice: m2, about: "Ông có một nhà trọ ở Rōma. Tên ông nghĩa là vui như hội. Phòng nào cũng đầy chuột, còn ông thì mất ngủ."}
+  argus: {name: Argus, age: 35, voice: m1, about: "Anh trông quần áo ở nhà tắm. Anh trùng tên với người khổng lồ có một trăm con mắt. Anh có hai con, và nhắm cả hai."}
+  clemens: {name: Clēmēns, age: 48, voice: m2, about: "Thầy giáo ở Rōma. Tên thầy nghĩa là hiền lành. Cách một con phố vẫn nghe thầy quát."}
+  prudens: {name: Prūdēns, age: 8, voice: m1, about: "Cậu bé đi học. Tên cậu nghĩa là khôn ngoan. Cậu trả lời trước, nghĩ sau."}
+  valens: {name: Valēns, age: 55, voice: m2, about: "Ông đi lính hai mươi lăm năm. Tên ông nghĩa là khoẻ mạnh. Ông sổ mũi đã hai mươi năm nay."}
+  pulcher: {name: Pulcher, age: 41, voice: m1, about: "Anh bán quần áo ở chợ Neāpolis. Tên anh nghĩa là đẹp. Gặp ai anh cũng khen đẹp, và anh khen mình trước."}
+  tranquillus: {name: Tranquillus, age: 63, voice: m2, about: "Ngày nào ông cũng ngồi ở nhà hát. Tên ông nghĩa là điềm tĩnh. Vở nào ông cũng xem rồi, và ông kể luôn đoạn kết."}
+  firmus: {name: Firmus, age: 38, voice: m1, about: "Anh sửa xe dưới chân núi Vesuvius. Tên anh nghĩa là chắc chắn. Anh sửa cái gì cái ấy lại hỏng, mà anh chẳng buồn."}
+  clarus: {name: Clārus, age: 44, voice: m2, about: "Mõ của thành Neāpolis. Tên ông nghĩa là vang và rõ, nhưng ông mất giọng rồi. Ông thì thầm chuyện tiền, thế là cả thành kéo đến nghe."}
+  rufus: {name: Rūfus, age: 47, voice: m1, about: "Thợ gốm ở Puteolī, bố của Prūdēns. Tên ông nghĩa là tóc đỏ, mà ông hói. Ông quý người chết: hàng xóm nào yên bằng họ."}
+  iuvenalis: {name: Iuvenālis, age: 80, voice: m2, about: "Cụ thợ gốm già nhất Puteolī. Tên cụ nghĩa là trẻ trung. Cụ hay mang hoa đến một tấm bia, và cụ giấu một lá thư mười năm nay."}
+  mater: {name: Māter, age: 40, voice: f3, about: "Mẹ của Tacita cũng tên Tacita, im lặng. Hai mươi năm nay cả phố chưa ai nói hết câu với bà. Ngày trước bà nặn một cái nồi, và khắc tên mình lên đó."}
+  serenus: {name: Serēnus, age: 50, voice: m2, about: "Người cầm lái chuyến tàu cuối. Tên ông nghĩa là trời quang. Ông sợ bão ba mươi năm nay, mà chưa gặp bão lần nào."}
