@@ -1,0 +1,1 @@
+- Changed: units 16 to 20 of the first German book for English, Vietnamese and Chinese speakers, after a second reading: the sun now shines (*die Sonne scheint*), a guest hears *Kommen Sie rein!*, the page on the night pharmacy names the word *Notdienst*, and a short note says why people ask *Noch ein Kaffee?*
