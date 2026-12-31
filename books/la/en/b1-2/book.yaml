@@ -28,3 +28,4 @@ people:
   felicula: {name: Fēlīcula, age: 18, voice: f1, about: "She is the youngest daughter of Rogāta. Her name means little lucky one. She loses things, and she stays cheerful."}
   iustus: {name: Iūstus, age: 35, voice: m1, about: "He carries baskets at the harbour. His name means just. He looks guilty before anybody has asked him something."}
   demosthenes: {name: Dēmosthenēs, age: 45, voice: m2, about: "He is the night watchman of the street. He is called after the great speaker of Athens. He whispers."}
+  celsus: {name: Celsus, age: 40, voice: m1, about: "He is the new lodger upstairs. His name means tall, and he reaches to Hilara's elbow. He has a box."}
