@@ -1,0 +1,1 @@
+- Added: Stroke data for all signs in the word lists and the sign lessons of the Chinese and Japanese books: 703 Chinese signs and 277 Japanese signs. The block `strokes` can use each of them.
