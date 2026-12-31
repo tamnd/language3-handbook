@@ -53,3 +53,6 @@ word-hikouki: {show: "an icon: an airplane", search: [icon]}
 word-te: {show: "an icon: a hand", search: [icon]}
 word-me: {show: "an icon: an eye", search: [icon]}
 word-byouin: {show: "an icon: a hospital", search: [icon]}
+word-kazoku: {show: "an icon: three people", search: [icon]}
+word-shashin: {show: "an icon: a picture of mountains", search: [icon]}
+word-uma: {show: "an icon: the head of a horse", search: [icon]}
