@@ -1,20 +1,22 @@
 """A square of letters with hidden words. The same words give the same square."""
 
 import random
-import unicodedata
+
+from .script import clusters
 
 WAYS = ((0, 1, "right"), (1, 0, "down"), (1, 1, "diagonal"))
 
 
 def letters(word):
-    """The letters of a word with their marks, large and without spaces."""
-    word = unicodedata.normalize("NFC", word)
-    return [c.upper() if len(c.upper()) == 1 else c for c in word if c.isalpha()]
+    """The letters of a word with their marks, large and without spaces. In Hindi and Khmer a letter is a whole written sign."""
+    return [c.upper() if len(c.upper()) == 1 else c for c in clusters(word) if c[0].isalpha()]
 
 
 def square(words):
     """The rows of the square, and for each word its row, its column and its way, counted from 1."""
     found = [letters(w) for w in words]
+    if short := [w for w, x in zip(words, found) if len(x) < 2]:
+        raise ValueError(f"a word to hide has two or more written signs, and these have one: {', '.join(short)}")
     size = max(6, max(map(len, found)) + 1, int(sum(map(len, found)) ** 0.5 * 1.35) + 1)
     for seed in range(4000):
         rng = random.Random(seed)

@@ -1,0 +1,2 @@
+- Added: Units 19 to 24 of the second Esperanto book for English speakers: five men in one photo, a cook with one wrong letter, a secret notebook, a cat that shares its breakfast, a talk of exactly three minutes, and the last card of the game with the test. The book is complete.
+- Added: The plan of the first Esperanto book of level B1, *The last chapter*, with 18 units.
