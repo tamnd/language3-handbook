@@ -156,16 +156,16 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{行|い}きます, {乗|の}ります, {降|お}ります, {駅|えき}, {次|つぎ}, {青|あお}い, {筆|ふで}*, *のほうが*.
 - Surprise: Mr Mori puts sea water into a coffee milk bottle and takes it home. *{色|いろ}を{忘|わす}れますから。* The next page of the guest book says: *{瓶|びん}が、{窓|まど}の{前|まえ}にある。* Emma does not see it. The station man by the sea sends them the long way, but Mr Mori knows the short one.
 
-### 10. {浴衣|ゆかた}をもらいました
+### 10. {浴衣|ゆかた}をもらいました (written)
 
 - Scene: The last week of July: fireworks over the river. Mrs Tsuruta gives Emma a yukata, and Emma does not know what she must give back, to whom, and when.
 - Pattern: *あげます, くれます, もらいます*, with things and with *て*.
-- Words: *あげます, くれます, もらいます, {花火|はなび}, {祭|まつ}り, {贈|おく}り{物|もの}, {誕生日|たんじょうび}, {帯|おび}, {服|ふく}, {着物|きもの}, {似合|にあ}います, {屋台|やたい}, {星|ほし}, {夏|なつ}, {暑|あつ}い*
-- Kanji: 花糸夕 | 祭贈服夏星買暑
+- Words: *あげます, くれます, もらいます, {花火|はなび}, {祭|まつ}り, {贈|おく}り{物|もの}, {誕生日|たんじょうび}, {帯|おび}, {服|ふく}, お{返|かえ}し, {似合|にあ}います, {屋台|やたい}, {夏|なつ}, {暑|あつ}い*
+- Kanji: 花糸夕 | 祭贈服夏買暑
 - Points: a2-give-receive. Goals: a2-shop, a2-feelings.
 - Text and sound: advertisement of a shop with sizes and colours. *くれた* has three beats.
 - Back from A1: *{買|か}います, {高|たか}い, {安|やす}い, {色|いろ}, {着|き}ています, どれ, いくら*.
-- Surprise: The yukata was made for Mrs Tanaka 45 years ago. She sees it in the crowd, says nothing, and ties the belt of Emma again, the right way.
+- Surprise: The yukata was made for Mrs Tanaka 45 years ago. She sees it in the crowd, says nothing, and ties the belt of Emma again, the right way. It has blue waves, and she never wore it. The mother of Mrs Tsuruta kept it in her shop.
 
 ### 11. {壊|こわ}してしまった
 

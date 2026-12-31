@@ -73,3 +73,7 @@ word-nami: {show: "an icon: waves", search: [icon]}
 word-fune: {show: "an icon: a sailing boat", search: [icon]}
 word-boushi: {show: "an icon: a cap", search: [icon]}
 word-chizu: {show: "an icon: a map", search: [icon]}
+word-okurimono: {show: "an icon: a present", search: [icon]}
+word-tanjoubi: {show: "an icon: a cake with a candle", search: [icon]}
+word-natsu: {show: "an icon: the sun", search: [icon]}
+word-fuku: {show: "an icon: a T-shirt", search: [icon]}
