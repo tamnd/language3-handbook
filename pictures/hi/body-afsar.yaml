@@ -1,0 +1,34 @@
+id: hi/body-afsar
+file: body-afsar.svg
+title: 'Notionists: the officer'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a sheet of paper; brows moved up
+width: 1418
+height: 1479
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the officer: a man of 57 with smooth black hair, round glasses, a black moustache, a waistcoat and a form in three copies.'
+  vi: 'Hình vẽ nét ông cán bộ: người đàn ông 57 tuổi, tóc đen chải mượt, đeo kính tròn, ria mép đen, mặc áo gi lê, cầm tờ đơn ba bản.'
+  zh: 办事员（线条画）：五十七岁的男人，黑发梳得光滑，戴圆眼镜，留着黑胡子，穿马甲，拿着一式三份的表格。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '27'
+  body: '17'
+  nose: '19'
+  brows: '07'
+  eyes: '05'
+  lips: '24'
+  glasses: '11'
+  beard: '10'
+sha256: 11718b056b941e5f1ba8a6f07e56ce7bdd5eeac1c68adb21315d71d3314fb6ff
+retrieved: '2027-01-01'

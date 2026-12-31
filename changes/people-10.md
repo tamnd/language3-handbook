@@ -1,0 +1,1 @@
+- Added: Drawings of 23 people: six of German A2, two of English B1, four of Hindi F2, four of Italian A2, four of Portuguese B1, and one each of Japanese A2, Vietnamese B2 and Chinese B1.
