@@ -1,0 +1,1 @@
+- Added: Units 19 to 24 of the second Korean course book for Chinese speakers: a night without light in a typhoon, a list of jobs that grows by itself, a prize given back for a wrong sum, Mai's mother at the autumn holiday, a speech about a torn last page, and a letter read after thirty years. The book now has all 24 units.
