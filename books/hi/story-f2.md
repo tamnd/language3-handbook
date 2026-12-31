@@ -1,14 +1,14 @@
 # The second book of Hindi: line 21
 
-This is the plan of level F2: 24 units for a reader who has finished the first book. Nothing is written yet. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same for all learners. If a unit changes something, change this file too.
+This is the plan of level F2: 24 units for a reader who has finished the first book. Units 1 to 6 are being written. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same for all learners. If a unit changes something, change this file too.
 
 ## The question of the book
 
-21 June, the morning after the wedding. Tara has her bag in her hand. Above the street hangs a plastic board from a printer: *यह गली बिकाऊ है*, "this street is for sale". Nobody ordered it, or nobody says so. The telephone number on it belongs to a printer who opened his shop yesterday. **Who sells the street, and who wants to buy it?**
+21 June, the morning after the wedding. Tara has her bag in her hand. Above the street hangs a plastic board from a printer: *यह गली बिकाऊ है*, "this street is for sale". Nobody ordered it, or nobody says so. The telephone number on it belongs to a printer in Kanpur, who moves into this street in unit 5. **Who sells the street, and who wants to buy it?**
 
 Tara stays, for one week. The week becomes a year. Bablu tells everybody that the street is sold, and because he tells it so well, real buyers come. In unit 17 a man with white shoes measures the street with his steps.
 
-**The truth.** Nobody ever wanted to sell. Naina ordered the board as a wedding present for Nana: *यह गली बिकाऊ नहीं है*, "this street is not for sale". She ordered it on the telephone, and she read it when it hung there, letter by letter. The word *नहीं* was red, because Nana always writes one thing in red. It rained that night, and the cheap red ran down the wall. Naina saw one word less in the morning, thought that she had read it wrong, and said *ठीक है*. She has been ashamed since then. She learned to read only this spring.
+**The truth.** Nobody ever wanted to sell. Naina ordered the board as a wedding present for Nana: *यह गली बिकाऊ नहीं है*, "this street is not for sale". She ordered it on the telephone, and she read it when it hung there, letter by letter. The word *नहीं* was red, because Nana always writes one thing in red. It rained that night, and the cheap red ran down the wall. Naina saw one word less in the morning, thought that she had read it wrong, and said *ठीक है*. She has been ashamed since then. She learned to read only this month.
 
 ## The clues
 
@@ -24,7 +24,7 @@ Tara stays, for one week. The week becomes a year. Bablu tells everybody that th
 - **Bablu**, 25 soon, learns to paint, in secret, and paints badly. Fault: his news becomes true because he tells it.
 - **Nana**, 74, does not say *बाद में* to Naina now, only to all others.
 - **Naina**, 67, says *ठीक है* less. In this book it means "I know something".
-- **Pinku**, *पिंकू*, 30, the printer. He prints quickly and reads nothing that he prints. He is polite and works a lot, and he is not the villain. Voice m3, never in one scene with Munna.
+- **Pinku**, *पिंकू*, 30, the printer. He comes from Kanpur. While Tara and Bablu travel the wrong way in unit 3, he is on the way to their street, and he opens his shop there in unit 5. He knows only that "a voice on the telephone" ordered the board. He prints quickly and reads nothing that he prints. He is polite and works a lot, and he is not the villain. Voice m3, never in one scene with Munna.
 - **The mother of Tara**, 50, comes from Leicester in unit 18. She and Nana have talked only on the telephone for years, and each of them waited for the other to say it straight. Voice f2.
 - **The man with white shoes**, 55, wants to buy. He never says a number. Voice m2, never in one scene with Nana.
 - Munna, the cat and the small parts of the first book stay.
@@ -49,10 +49,10 @@ The units 6, 12, 18 and 24 review and have a test. A unit has 14 new words. With
 | --- | --- | --- | --- | --- |
 | **1. गली बिकाऊ है?** | The board. The taxi waits, and Tara reads. Naina reads too, slowly, and says *ठीक है*. The taxi goes without Tara. | *कोई, किसी, कौन-सा* | बिकाऊ, कोई, मालिक, नंबर, स्टेशन, टैक्सी, सामान, रहना, वापस, दीवार, शहर, आदमी, औरत, हफ़्ता | read-notice, hear-talk |
 | **2. आप? तुम!** | Tara takes the room on the roof. Bablu carries her bag and says *तुम* on each step. Nana comes, and both say *आप* to the bag. | *तुम हो, तुम करो, तुम्हारा*; *अपना* | तुम, तुम्हारा, अपना, चुप, मज़ाक़, नाराज़, मदद, चाबी, सीढ़ी, अंदर, बाहर, शायद, ज़रूर, हँसना | tum, talk-friend |
-| **3. मैं कानपुर गई** | They look for the owner of the number, in another city. They take the right train in the wrong direction. The cat has red feet when they come back. | *गया, गई, गए; आया, पहुँचा* | रेलगाड़ी, प्लेटफ़ॉर्म, पहुँचना, निकलना, उतरना, चढ़ना, सीट, सफ़र, आधा, घंटा, मिनट, पुल, नदी, वहाँ | past, tell-past, hear-announce |
-| **4. यह किसको देना है?** | Thirteen letters come, one for each shop, and each shop gets the letter of another. Everybody knows everything, only not his own part. | *को*; *मुझे, उसे, उन्हें* | डाक, डाकिया, लिफ़ाफ़ा, काग़ज़, भेजना, डाकघर, पूछना, बताना, दिखाना, पड़ोसी, ग़ुस्सा, हैरान, वही, दूसरा | ko, read-notice |
+| **3. मैं कानपुर गई** | They look for the owner of the number, in another city. They take the right train in the wrong direction, to Barabanki. The cat has red feet when they come back. | *गया, गई, गए; आया, पहुँचा* | रेलगाड़ी, प्लेटफ़ॉर्म, पहुँचना, निकलना, उतरना, चढ़ना, सीट, सफ़र, आधा, घंटा, मिनट, पुल, नदी, वहाँ | past, tell-past, hear-announce |
+| **4. यह किसको देना है?** | Thirteen letters come, one for each shop, and each shop gets the letter of another. Everybody laughs at a neighbour. All thirteen say the same: *आपका बोर्ड बहुत पुराना है*, from Pinku Print. | *को*; *मुझे, उसे, उन्हें* | डाक, डाकिया, लिफ़ाफ़ा, काग़ज़, भेजना, डाकघर, पूछना, बताना, दिखाना, पड़ोसी, ग़ुस्सा, हैरान, वही, दूसरा | ko, read-notice |
 | **5. कल बन जाएगा** | Pinku opens his shop and promises everything for tomorrow. The tailor sees a man who works as he does, and loves him. The red of the boards turns pale. | *जाऊँगा, जाएगी, होगा* | छापना, मशीन, तैयार, बनाना, वादा, परसों, अगला, महीना, साफ़, चमकना, सूरज, फीका, दाम, रसीद | future, tell-future |
-| **6. पाँच शब्द** (review) | Tara finds the bill of the board: five words, paid by telephone. She counts four and thinks that Pinku cannot count. | units 1 to 5 | शब्द, गिनना, हिसाब, छह, सात, हज़ार, ग़लती, फ़र्क़, जेब, खोना, ढूँढना, आठ, नौ, चश्मा | read-notice, talk-plan |
+| **6. पाँच शब्द** (review) | Tara gets the bill of the board at last: five words, paid by telephone. She counts four and thinks that Pinku cannot count. | units 1 to 5 | शब्द, गिनना, हिसाब, छह, सात, हज़ार, ग़लती, फ़र्क़, जेब, खोना, ढूँढना, आठ, नौ, चश्मा | read-notice, talk-plan |
 | **7. मुझे नहाना है!** | No water. The plumber is a cousin of the tailor: he comes tomorrow. Eleven people stand on the roof with a bucket. | *मुझे जाना है, मुझे जाना चाहिए* | नल, पाइप, बाल्टी, नहाना, धोना, साबुन, तौलिया, टूटना, ठीक करना, औज़ार, रसोई, बत्ती, ताला, ज़रूरत | must, talk-problem, talk-need |
 | **8. किसने लिखा?** | Bablu plays the detective. Everybody says what he did at the wedding: *मैंने मिठाई खाई*. Nobody asks Naina. | *मैंने चाय पी, मैंने समोसा खाया* | किसने, चोर, पुलिस, गवाह, झूठ, नाटक, रखना, उठाना, खोलना, बंद, गुम, पकड़ना, मेहमान, रोटी | ne, tell-past |
 | **9. तीन कॉपी में** | The office. To ask who sells the street, one must fill in a form that asks who sells the street. The man at the desk has eaten at the wedding, and he helps. | *ने* with *नहीं* and questions; numbers of a form | दफ़्तर, फ़ॉर्म, भरना, अफ़सर, लाइन, नक़ल, हस्ताक्षर, तारीख़, जन्म, पहचान, बारी, मेहरबानी, छुट्टी, कुर्सी | ne, read-notice, write-message |
@@ -75,7 +75,7 @@ The units 6, 12, 18 and 24 review and have a test. A unit has 14 new words. With
 ## What must be in it
 
 - **Topics**: trains 3 and 18, home and repairs 7, office 9, food 15, feasts 20, health 16, friends and telephone 2 and 14, films 12 and cricket 13.
-- **Texts**: a notice (1), a ticket (3), a bill (6), a form (9), a recipe (15), an announcement (18), a story of one page (10, 12, 24).
+- **Texts**: a notice (1), the board of a station (3), a bill (6), a form (9), a recipe (15), an announcement (18), a story of one page (10, 12, 24).
 - **Sound**: *पता* and *पत्ता*, the long consonant (3); words that become short in speech, *यह* as *ये* and *वह* as *वो* (2 and 17).
 - **Script**: joined consonants without a stop, from unit 1; notes by hand, of Naina (15) and of Bablu (24).
 - **From the first book**: *कल* of the tailor (5), the letters of the fish (10), the reply *चाय लीजिए* (22).

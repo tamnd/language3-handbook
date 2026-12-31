@@ -1,0 +1,32 @@
+id: eo/face-ama-happy
+file: face-ama-happy.svg
+title: 'Notionists: Ama'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age; own drawing of an earring; own drawing of a necklace
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ama: a woman of about 62 with a high head cloth, a patterned blouse and a necklace, who looks straight at you. The face is happy.'
+  vi: 'Hình vẽ nét Ama: người phụ nữ khoảng 62 tuổi, đội khăn quấn cao, mặc áo có họa tiết, đeo vòng cổ, nhìn thẳng vào bạn. Vẻ mặt vui.'
+  zh: Ama（线条画）：六十二岁左右的女人，高高地裹着头巾，穿花纹上衣，戴项链，直直地看着你。表情高兴。
+people: 'no'
+language: eo
+role: face
+mood: happy
+options:
+  hair: headwrap
+  body: '22'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 3382a343047084e5476ab41f1edf9ec43145a4f41362783ff685be97c86d8c91
+retrieved: '2026-12-31'
