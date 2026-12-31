@@ -1,0 +1,1 @@
+- Added: Units 13 to 18 of the second Latin course book of level B1 for English speakers, "The last page": a fire next door, a closed box, a sign that is too short, a son who finds his own name in the margin, the hand that writes at night, and the last page, which belongs to the reader. Unit 18 tests the whole level.

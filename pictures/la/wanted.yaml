@@ -29,3 +29,4 @@ face-fortis: {show: "a drawn man of 50 with a grey beard, narrow shoulders and i
 face-largus: {show: "a drawn stout man of 55 with rings on his fingers, open arms and empty hands", search: [drawing]}
 face-felicula: {show: "a drawn bride of 18 with a veil, one bare foot and a shoe in her hand", search: [drawing]}
 face-iustus: {show: "a drawn thin man of 35 with raised shoulders, a frightened look and both hands up", search: [drawing]}
+face-demosthenes: {show: "a drawn man of 45 with a leather cap and a lantern, one hand beside his mouth, who whispers", search: [drawing]}
