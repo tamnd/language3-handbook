@@ -1,0 +1,3 @@
+- Changed: units 11 to 20 of the Spanish course for Chinese speakers are corrected after a second reading. The joke at the start of unit 17 works in Chinese now, the rule of *ser* and *estar* names the things that it speaks of, some exercises have one clear answer, and there are new lines on *por* and *para*, on *a* before a person, and on a verb after *gusta*.
+- Fixed: unit 18 of the Spanish course showed a sound pair that did not fit its rule. It has *va a venir* now, for all three groups of readers.
+- Changed: unit 13 for English and Vietnamese speakers explains *a mí* and *¿Y a ti?*. Units 16 and 18 for Vietnamese speakers have a line on *por* and *para*, and one on *a* before a person.

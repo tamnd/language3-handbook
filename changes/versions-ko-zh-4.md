@@ -1,0 +1,2 @@
+- Changed: units 11, 12, 14 and 15 of the Korean course for Chinese speakers: *미역* is glossed as 裙带菜 and explained once, and the words from Chinese are checked in the Standard Korean Dictionary.
+- Added: units 16 to 20 of the Korean course for Chinese speakers, from a lost aunt on a bus to a poem on a stage, with the test at the end. The book is complete.

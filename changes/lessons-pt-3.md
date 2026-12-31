@@ -1,0 +1,2 @@
+- Added: units 11 to 20 of the first Portuguese book for English speakers, with a test and a self-check at the end, and the plan of the second book.
+- Changed: the sound hints of units 4 to 7 of the same book use one accent, and a line of unit 7 is clearer.
