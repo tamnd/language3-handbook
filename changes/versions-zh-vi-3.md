@@ -1,1 +1,0 @@
-- Added: units 7 to 10 of the first Chinese book for Vietnamese speakers, written for them and not translated. They cover the market, the clock, a normal day and where things are.
