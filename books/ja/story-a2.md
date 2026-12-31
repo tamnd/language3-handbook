@@ -68,7 +68,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *うん, ううん*, the numbers and prices of units 6 and 7, *いらっしゃいませ*, the verbs of units 9 and 11.
 - Surprise: The money is right to the last yen, for the first time in years. Ruth cannot say "good evening", but she can count in Japanese faster than Mrs Tanaka.
 
-### 2. {海|うみ}がいいと{思|おも}います
+### 2. {海|うみ}がいいと{思|おも}います (written)
 
 - Scene: Mrs Tsuruta asks each guest what should be on the wall of the men: a tiger, a train, fish, her own face. The list hangs in the lobby.
 - Pattern: *...と{思|おも}います, ...と{言|い}いました.*
@@ -77,7 +77,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Points: a2-to-omoimasu. Goals: a2-opinion.
 - Text and sound: notice with opinions. *と{思|おも}います* is quiet, the opinion before it is loud.
 - Back from A1: *{好|す}き, {嫌|きら}い, {壁|かべ}, {怖|こわ}い, おもしろい, より, いいです*.
-- Surprise: Mr Mori says *{海|うみ}*. Mrs Tanaka takes the list from the wall and says that there will be no picture.
+- Surprise: Mr Mori says *{海|うみ}*. Mrs Tanaka takes the list from the wall and says that there will be no picture. At night, when she cleans the men's bath, Emma finds a small blue spot at the bottom right of the white wall: the sea was once begun there.
 
 ### 3. ヨークから{来|き}た{手紙|てがみ}
 

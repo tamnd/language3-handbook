@@ -56,3 +56,6 @@ word-byouin: {show: "an icon: a hospital", search: [icon]}
 word-kazoku: {show: "an icon: three people", search: [icon]}
 word-shashin: {show: "an icon: a picture of mountains", search: [icon]}
 word-uma: {show: "an icon: the head of a horse", search: [icon]}
+word-umi: {show: "an icon: waves", search: [icon]}
+word-shima: {show: "an icon: an island with a palm tree", search: [icon]}
+word-tori: {show: "an icon: a bird", search: [icon]}
