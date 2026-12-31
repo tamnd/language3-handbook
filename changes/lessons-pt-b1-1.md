@@ -1,0 +1,1 @@
+- Added: The plan of the first Portuguese B1 book, *Sujeito oculto*, 18 units, in `books/pt/story-b1.md`.
