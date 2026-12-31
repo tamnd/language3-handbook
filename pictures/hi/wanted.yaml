@@ -39,3 +39,5 @@ word-baarish: {show: "an icon: a cloud with rain", search: [icon]}
 word-bijlii: {show: "an icon: a flash of lightning", search: [icon]}
 word-barf: {show: "an icon: a snowflake", search: [icon]}
 word-havaa: {show: "an icon: the wind", search: [icon]}
+word-fon: {show: "an icon: a telephone", search: [icon]}
+word-tikat: {show: "an icon: a ticket", search: [icon]}
