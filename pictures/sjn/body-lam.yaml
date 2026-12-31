@@ -6,18 +6,18 @@ source: drawn for Language 3.0
 licence: CC0 1.0
 licence_url: https://creativecommons.org/publicdomain/zero/1.0/
 changes: None, a new drawing
-width: 1100
-height: 772
+width: 925
+height: 680
 focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Line drawing of the echo: a hill with a friendly face, with small trees on its slopes and mist at its foot, and its voice goes out on both sides.'
-  vi: 'Hình vẽ nét tiếng vọng: ngọn đồi có khuôn mặt thân thiện, trên sườn có mấy cái cây nhỏ, dưới chân có sương mù, tiếng vang ra hai bên.'
-  zh: 回声（线条画）：长着友善笑脸的小山，山坡上有几棵小树，山脚有雾，声音向两边传开。
+  en: 'Line drawing of the echo: a hill with a friendly face and one tree on its slope, and its voice goes out over the land.'
+  vi: 'Hình vẽ nét tiếng vọng: ngọn đồi có khuôn mặt thân thiện, bên sườn có một cái cây, tiếng vang đi xa.'
+  zh: 回声（线条画）：长着友善笑脸的小山，山坡上有一棵树，声音传向远方。
 people: 'no'
 language: sjn
 role: body
 mood: normal
-sha256: a3a24ea6bf263c28fe0e31dbe74f097c08b83c68c95382ad0e4b4a3892508a8b
+sha256: 58f12075341abe1a31eeed9b9e0baabb0726b5c0c298fcfb03e274c2ea1f1d26
 retrieved: '2027-01-01'

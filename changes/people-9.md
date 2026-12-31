@@ -1,1 +1,2 @@
 - Added: Drawings of the ticket inspector of Italian A2, of Inès and Monsieur Roumestan of French B1, of the echo in Sindarin F1 and of the learner in Chinese A1.
+- Changed: An exercise in unit 7 of the Chinese edition of Sindarin F1 now asks who speaks on the small blackboard, as its story says.
