@@ -1,0 +1,32 @@
+id: fr/face-bruno-happy
+file: face-bruno-happy.svg
+title: 'Notionists: Bruno'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the eyes; own drawing of an accordion
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bruno: a man of about 50 with smooth black hair, closed eyes, a wide smile and an accordion. The face is happy.'
+  vi: 'Hình vẽ nét Bruno: người đàn ông khoảng 50 tuổi, tóc đen chải mượt, nhắm mắt cười tươi, chơi đàn xếp. Vẻ mặt vui.'
+  zh: Bruno（线条画）：五十岁左右的男人，黑发油亮，闭着眼睛大笑，拿着手风琴。表情高兴。
+people: 'no'
+language: fr
+role: face
+mood: happy
+options:
+  hair: '19'
+  body: '13'
+  nose: '05'
+  brows: '12'
+  eyes: closed
+  lips: '25'
+sha256: c67fb2a38c0e64b86b8743ccf73f8ae5e5a20d9ccd69d7113cb3ada1ea9e3ca4
+retrieved: '2026-12-31'
