@@ -68,7 +68,7 @@ It is the old song that Riri plays at six in the morning, and of which Vy sang o
 > Je suis passée, tu ne m'as pas vue.
 > *Dis mon nom, j'ai tout mon temps.*
 
-So the hundred doors of the first book were not only an invitation. Riri quoted the song in his letter, and Josette did not hear it. He says so in unit 22, with one of his seven words: *Enfin.*
+So the hundred doors of the first book were not only an invitation. Riri's letter in the first book asked for *cent portes*, as line 1 does, and Josette did not hear it. In unit 22, when she says the name, he spends one of his seven words: *Enfin.*
 
 Line 1 comes in unit 3, line 2 in unit 9, line 3 in unit 16, and line 4 in unit 24, from Simone.
 
