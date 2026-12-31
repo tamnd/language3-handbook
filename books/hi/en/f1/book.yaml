@@ -20,3 +20,4 @@ people:
   teacher: {name: टीचर, age: 35, voice: f2, about: "She has the music school. She sings all day, and since this week she also cooks."}
   bachchaa: {name: बच्चा, age: 8, voice: f3, about: "A child in the first class. The child knows all letters and corrects Tara."}
   band: {name: बैंड वाला, age: 35, voice: m3, about: "He plays the drum in the wedding band. All men in the band are his brothers, he says."}
+  shaayar: {name: शायर, age: 55, voice: m3, about: "A poet. He is very serious about each word, until he sees the lion."}
