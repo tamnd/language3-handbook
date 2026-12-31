@@ -10,3 +10,6 @@ face-zeca: {show: "a drawn man of 45, Brazilian, brown skin, curly hair to the s
 face-jaqueline: {show: "a drawn woman of 24, Brazilian, dark brown skin, short curly hair with a yellow band, big earphones around her neck, a small backpack, a broad smile", search: [drawing]}
 face-lucia: {show: "a drawn woman of 58, Brazilian, dark brown skin, long grey hair in a knot, a man's raincoat, a burning candle in one hand and a round white cheese in the other, a sly smile", search: [drawing]}
 face-hanh: {show: "a drawn woman of 30, Vietnamese, long black hair in a loose plait, a light dress with small flowers, a sleeping baby in a cloth on her chest, wet eyes and a wide smile", search: [drawing]}
+face-danilo: {show: "a drawn man of 33, Brazilian, light brown skin, short curly hair, round glasses, a red pen in his shirt pocket, a baby's cloth over his shoulder, a tired and happy smile", search: [drawing]}
+face-iracema: {show: "a drawn woman of 50, Brazilian, brown skin, short hair dyed red, big earrings, behind the glass of a ticket window, chin on her hand, a patient look", search: [drawing]}
+face-edson: {show: "a drawn man of 38, Brazilian, dark brown skin, shaved head, light blue shirt of a bus driver, both hands on a big wheel, eyes fixed on the road, very calm", search: [drawing]}
