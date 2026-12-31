@@ -7,7 +7,6 @@ title: Latin for English speakers
 subtitle: The old name
 state: draft
 cover: cover
-cover_size: 60
 people:
   hilara: {name: Hilara, age: 45, voice: f2, about: "The tavern in Ostia is hers. Her name means cheerful. She seldom laughs, and a stranger owes her three asses."}
   felix: {name: Fēlīx, age: 23, voice: m1, about: "He works in the tavern. He learned to read last summer, and now he wants to read a whole book."}
