@@ -1,0 +1,32 @@
+id: zh/body-manager
+file: body-manager.svg
+title: 'Notionists: the manager'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring; own drawing of a sheet of paper
+width: 1340
+height: 1439
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the manager: a woman with black hair to the shoulders, a smart jacket over a black top and a contract in her hand.'
+  vi: 'Hình vẽ nét giám đốc: người phụ nữ tóc đen ngang vai, mặc áo khoác lịch sự bên ngoài áo đen, cầm bản hợp đồng.'
+  zh: 经理（线条画）：黑发到肩膀的女人，黑色上衣外面穿着正式外套，拿着一份合同。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '10'
+  body: 09
+  nose: '16'
+  brows: '07'
+  eyes: '05'
+  lips: '22'
+sha256: 75d1ea879d964ce933def82f5a901c52b6b5cb10d37d94ad390f0f21dfaf468e
+retrieved: '2026-12-31'

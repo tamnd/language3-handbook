@@ -1,0 +1,32 @@
+id: ko/face-geumhui-surprised
+file: face-geumhui-surprised.svg
+title: 'Notionists: 금희'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron; own drawing of a spoon
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 금희: a cook of about 42 with black hair in a quick knot, a work shirt, an apron and a big spoon. The face is surprised.'
+  vi: 'Hình vẽ nét 금희: chị đầu bếp khoảng 42 tuổi, tóc đen búi vội, mặc áo sơ mi, đeo tạp dề, cầm cái muôi to. Vẻ mặt ngạc nhiên.'
+  zh: 금희（线条画）：四十二岁左右的女厨师，黑发随便盘起，穿工作衬衫，系围裙，拿着大勺子。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+options:
+  hair: '57'
+  body: '14'
+  nose: '13'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 83606c56ef4cb604dcfa8344c265cc28318e889bf5c8d64835faab7b343cfcb4
+retrieved: '2026-12-31'
