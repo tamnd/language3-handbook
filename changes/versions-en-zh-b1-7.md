@@ -1,0 +1,1 @@
+- Added: units 7 to 12 of the fourth English course (B1, part 2) for Chinese speakers: a missed connection, a street that has changed, a list behind the counter, a name that a clerk wrote by ear, a loaf at the back door, and a stove against a wall.
