@@ -111,7 +111,7 @@ A day at the bakery: Herr Kowalski begins at half past three, Mai at four, Jana 
 | **Ionuț** Popa, 52, from Sibiu in Romania, builder with his own firm. | m2 | to repair something | He repairs things that nobody asked him to repair, and he is an hour late. | Of the twelve rolls that he buys each morning he eats two. The other ten are for the people at his site who do not dare to go in and order. |
 | **Frau Schulz**, Helga, 79, the neighbour. | f4 | nothing, she says | She says *Wie immer, bitte*, and thinks that all people know what this means. | She bakes the loaf. |
 
-Small part: **Emil**, 8, Jana's son. He corrects every article, and he is right. If he must speak in a `talk`, add him to `book.yaml`.
+Small part: **Emil**, 8, Jana's son, voice m3. He corrects every article, and he is right. He speaks from unit 7.
 
 **The narrator** is Jana.
 
@@ -218,12 +218,12 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 7. Wer sind Sie?
 
 - Goal: ask who, where and where from, say your job and your languages.
-- Happens: Monday 8 September. Mai decides to ask, and asks every client three questions. Amara answers asleep. Ionuț answers and repairs the chair. Frau Schulz says *Ich wohne hier* and *Ich bin alt*, and one of them is no answer. Emil looks at the new loaf. It has a ▲.
+- Happens: Monday 8 September. Mai decides to ask, and asks every client three questions. Amara answers asleep. Ionuț answers and repairs a chair that is not broken. Frau Schulz says *Ich wohne hier* and *Ich bin alt*, and neither is an answer. Emil looks at the new loaf. It has a ▲ and no ■. *Ist das Brot falsch?* asks Mai, and Herr Kowalski says the truth: *Das Brot ist richtig.*
 - Pattern: *Woher kommen Sie? / Ich komme aus Polen. / Ich bin Bäckerin.* Second small thing: *nicht*.
 - Words: *wer, wo, woher, ich komme aus, die Sprache, ich spreche, ich lerne, die Arbeit, der Bäcker / die Bäckerin, der Pfleger / die Pflegerin, nicht, richtig, falsch*.
 - Sound: *sp* and *st*. Real: the badges with name, job and languages. Culture: the job without an article, and *Bäcker:in* on a job advertisement.
 - Gute Frage: what Frau Schulz was before.
-- Surprise: *Die Brot? Falsch!* says Emil. *Das Brot!* The loaf does not change its mind.
+- Surprise: *Die Brot? Falsch!* says Emil. *Das Brot!* So the loaf is wrong. It is not.
 - Covers: a1-w-question, a1-origin-job, a1-man-woman, a1-nicht.
 
 ### 8. Halb vier
@@ -234,13 +234,13 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 - Words: *die Uhr, wann, um, halb, von ... bis, vier, sieben, acht, neun, früh, spät, das Licht, die Nacht*.
 - Sound: *h* that one hears and *h* that makes long; *acht, Nacht*. Real: the opening times on the door. Culture: *halb* and the clock with 24 hours.
 - Gute Frage: who is in the bakehouse at two.
-- Surprise: the lamp over the table is still warm at half past three.
+- Surprise: on Wednesday both come at half past three. Mai turns on the light, and the lamp over the table is still warm. She thinks of a night shift that eats there: *der Nachttisch*.
 - Covers: a1-time, a1-halb, a1-clock.
 
 ### 9. Ich nehme den Kuchen
 
 - Goal: order food and drink, read a menu.
-- Happens: Wednesday. The bakery has three tables now, and Mai serves. She sets the signs on the menu, and finds the one line of the book about the accusative: only ● changes. Frau Schulz drinks a coffee, hears a noise and says *Er hustet. Gleich ist er warm.* The oven coughs, and is warm.
+- Happens: Wednesday. The bakery has three tables now, and Mai serves. She sets the signs on the menu, and finds the one line of the book about the accusative: only ● changes. Jana plays a client, and Mai learns it from her. Frau Schulz drinks a coffee, hears a noise and says *Er hustet. Gleich ist er warm.* The oven coughs, and is warm.
 - Pattern: *Ich nehme den Kuchen. / Ich möchte einen Tee, eine Suppe und ein Brötchen.* Second small thing: *ich möchte*.
 - Words: *ich möchte, ich nehme, essen, der Tee, der Käse, die Suppe, die Wurst, das Wasser, groß, klein, mit, oder, lecker*.
 - Sound: *w* and *v*. Real: the menu. Culture: to pay at the table, *zusammen oder getrennt*.
@@ -251,12 +251,13 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 10. Das Foto
 
 - Goal: speak about a family, say how a person or a thing is.
-- Happens: Thursday. Jana dusts the old photo over the counter: a young woman, the old oven, a key in her hand. Clients say *Ihre Oma?*, and Jana has never said no. Mai tells about her family. Everybody finds the young woman beautiful, and Frau Schulz says that her shoes were too small.
+- Happens: Thursday. Jana dusts the old photo over the counter: a young woman, the old oven, a key in her hand. Clients say *Ihre Oma?*, and Jana has never said no. Mai tells about her family, and about the dog *Bánh Mì*. Emil hears that he is called *Brot*. Everybody finds the young woman beautiful, and Frau Schulz says that her shoes were too small.
 - Pattern: *Das ist mein Vater. Er ist jung. / Das ist meine Mutter. Sie ist schön.* Second small thing: *er, sie, es* for things too.
 - Words: *das Foto, die Familie, die Mutter, der Vater, die Tochter, der Sohn, die Schwester, mein / meine, dein / deine, jung, alt, schön, der Schlüssel*.
-- Sound: *ü* long and short: *Tür, Schlüssel*. Real: the back of the photo: a name that water has washed away, and a year. Culture: a family name on the door.
+- Sound: *ü* long and short: *Tür, Schlüssel*. Real: the back of the photo: *Ich bin 24*, a new oven, a key, and a name that water has washed away. Culture: a family name on the door.
 - Gute Frage: who the woman is.
-- Surprise: how does Frau Schulz know that the shoes were too small?
+- Surprise: how does Frau Schulz know that the shoes were too small? The photo shows no shoes.
+- A small test on units 1 to 9.
 - Covers: a1-possessive, a1-er-sie-es, a1-adjective-after, a1-tell-people.
 
 ### 11. Feierabend!
