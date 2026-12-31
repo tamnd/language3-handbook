@@ -52,3 +52,4 @@ face-plumber: {show: "a drawn man of 58, Indian, thin, grey stubble, a checked s
 face-afsar: {show: "a drawn man of 57, Indian, thin grey hair, reading glasses low on his nose, a grey waistcoat, a pen behind his ear, a high pile of papers before him", search: [drawing]}
 face-director: {show: "a drawn woman of 45, Indian, short curly hair, a sun cap, big headphones round her neck, one hand cuts the air", search: [drawing]}
 face-hero: {show: "a drawn man of 32, Indian, perfect hair, sunglasses in one hand, a leather jacket in the heat, a shy look", search: [drawing]}
+face-ajnabii: {show: "a drawn man of 55, Indian, smooth grey hair, a white suit, a thin smile, one finger on his lips because he counts", search: [drawing]}
