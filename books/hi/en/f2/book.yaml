@@ -23,3 +23,4 @@ people:
   director: {name: डायरेक्टर, age: 45, voice: f2, about: "She makes films about old streets, and she says *कट!* also at lunch."}
   hero: {name: हीरो, age: 32, voice: m3, about: "Everybody knows his face. He is afraid of only one thing, and it hangs above the street."}
   sunaar: {name: सुनार, age: 50, voice: m3, about: "The jeweller. He has the most beautiful window of the street, and it breaks."}
+  doctor: {name: डॉक्टर, age: 45, voice: f2, about: "She is a good doctor. Nobody can read what she writes, so now the nurse writes."}
