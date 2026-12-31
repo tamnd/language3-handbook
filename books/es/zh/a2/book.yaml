@@ -16,7 +16,7 @@ people:
   abril: {name: Abril, age: 22, voice: f1, about: "骑自行车替铺子送货。她不再给别人的话添油加醋，改成替别人纠错。配音学校的考试，她想再考一次。"}
   ofelia: {name: Ofelia, age: 71, voice: f3, about: "在隔壁卖纸和笔，也是 Radio Tres Calles 的那个声音。她找回了自己的嗓子。对一家小店来说，声音大了点。"}
   beto: {name: Beto, age: 41, voice: m2, about: "街角塔可摊的老板。小时候，他给 Radio Tres Calles 写过一封信。回信，他还在等。"}
-  nina: {name: Luz María, age: 7, voice: f1, about: "她说话比她的自行车还快。她也想有人给她写信。"}
+  nina: {name: Luz María, age: 8, voice: f1, about: "书开头她七岁，到第 18 课就八岁了。她说话比她的自行车还快。她也想有人给她写信。"}
   reyes: {name: Señora Reyes, age: 44, voice: f1, about: "在市场卖水果。到她摊前的人，走时手里都多了一个袋子。"}
   memo: {name: Memo, age: 42, voice: m2, about: "开卡车收旧货。车上的喇叭说了一整天，所以他话很少。只有一次例外，在邮局。"}
   cartero: {name: El cartero, age: 48, voice: m2, about: "邮递员。他很准时，信就不一定了。"}
