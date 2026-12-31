@@ -1,10 +1,10 @@
 # The story of the third English book
 
-This is a plan of the 18 units of the first of two English books, level B1. No unit is written. The rules, the place and the jokes of `story.md` stay, and `story-a2.md` tells what happened before.
+This is a plan of the 18 units of the first of two English books, level B1. Units 1 to 6 are written for Vietnamese speakers. The rules, the place and the jokes of `story.md` stay, and `story-a2.md` tells what happened before.
 
 ## Three months in one house
 
-It is June, one day after the last page of A2. Linh, 33, has given her bed to her mother and sleeps on the sofa. Her mother stays for three months. She is Mrs. Hiền, 62, from Da Nang. *Hiền* means gentle, and she is not. She washed every cup of Linh's first café on the night when it closed, and she said nothing. Now she says a lot, and Linh has to translate it.
+It is June, one day after the last page of A2. Linh, 33, has given her bed to her mother and sleeps on the sofa. Her mother stays for three months. She is Mrs. Hiền, 62, from Da Nang. *Hiền* means gentle, and she is not. She is a widow: Linh's father is dead. When the parents fought, Linh as a child stood between them and made the words kinder, so she has translated all her life (unit 2). She washed every cup of Linh's first café on the night when it closed, and she said nothing. Now she says a lot, and Linh has to translate it.
 
 **What is new.** In A2 the friends got a past. Now they get other people's words. Everybody in this book passes something on: what she said, what he asked, what the letter means. The learner does it, too, from unit 1.
 
