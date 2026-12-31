@@ -34,3 +34,4 @@ people:
   marisol: {name: Marisol, age: 45, voice: f3, about: "Mẹ của Abril. Cô nấu cho cả phố, và dùng mọi thứ trông giống cái tách."}
   doctora: {name: La doctora, age: 36, voice: f1, about: "Bác sĩ của bác Fermín. Bệnh nhân thì cô chữa được. Giọng bà Ofelia thì chưa."}
   rocio: {name: Rocío, age: 41, voice: f1, about: "Diễn viên ở Madrid. Chị ăn tối lúc nửa đêm, và thấy thế là sớm."}
+  maestra: {name: La maestra Ríos, age: 39, voice: f3, about: "Cô giáo ở trường lồng tiếng. Cô sửa trước, rồi mới nghe."}

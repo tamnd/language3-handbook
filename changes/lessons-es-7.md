@@ -1,1 +1,1 @@
-- Added: Units 13 to 16 of the second Spanish book (A2) for Vietnamese speakers.
+- Added: Units 13 to 17 of the second Spanish book (A2) for Vietnamese speakers.
