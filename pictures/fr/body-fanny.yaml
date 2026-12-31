@@ -1,0 +1,33 @@
+id: fr/body-fanny
+file: body-fanny.svg
+title: 'Notionists: Fanny'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of freckles; own drawing of a plait
+width: 1581
+height: 1433
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Fanny: a woman of about 24 with freckles, a long light plait over the shoulder and a blouse.'
+  vi: 'Hình vẽ nét Fanny: cô gái khoảng 24 tuổi, mặt có tàn nhang, tóc sáng màu tết bím dài trước vai, mặc áo sơ mi.'
+  zh: Fanny（线条画）：二十四岁左右的女人，脸上有雀斑，浅色长辫子搭在肩上，穿衬衫。
+people: 'no'
+language: fr
+role: body
+mood: normal
+options:
+  hair: '04'
+  body: '14'
+  nose: '13'
+  brows: '01'
+  eyes: '05'
+  lips: '22'
+  gesture: okLongArm
+sha256: da91e6955c60abcc712d0acb854003701b7a3f34320bb63e17f22bf110deb708
+retrieved: '2026-12-31'

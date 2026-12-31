@@ -4,6 +4,11 @@ face-nana: {show: "a drawn man of 73, Indian, thin, with a large white moustache
 face-naina: {show: "a drawn woman of 66, Indian, grey hair in a loose knot, glasses low on her nose, a needle in her hand, a very small smile", search: [drawing]}
 face-bablu: {show: "a drawn man of 24, Indian, thick black hair, thin beard, a tea towel over his shoulder, his mouth open because he has news", search: [drawing]}
 face-munna: {show: "a drawn man of 45, Indian, round face, short hair, a checked shirt, a mango in each hand", search: [drawing]}
+face-samosa: {show: "a drawn man of 50, Indian, round, a white vest and an apron, a big flat spoon in his hand, one hand behind his ear because he cannot hear", search: [drawing]}
+face-naai: {show: "a drawn man of 40, Indian, thin black moustache, very neat hair, a comb behind his ear, scissors in his hand", search: [drawing]}
+face-darzii: {show: "a drawn man of 60, Indian, grey beard, a measuring tape round his neck, glasses on his forehead", search: [drawing]}
+face-teacher: {show: "a drawn woman of 35, Indian, long black plait, big round earrings, her mouth open because she sings", search: [drawing]}
+face-bachchaa: {show: "a drawn child of 8, Indian, in a school shirt, a very serious look, a piece of chalk in the hand", search: [drawing]}
 word-aam: {show: "an icon: a mango", search: [icon]}
 word-chaay: {show: "an icon: a small glass of hot tea", search: [icon]}
 word-paanii: {show: "an icon: a drop of water", search: [icon]}
@@ -13,3 +18,8 @@ word-billii: {show: "an icon: a cat", search: [icon]}
 word-kurtaa: {show: "an icon: a long shirt without a collar", search: [icon]}
 word-brash: {show: "an icon: a paintbrush", search: [icon]}
 word-mez: {show: "an icon: a table", search: [icon]}
+word-ghar: {show: "an icon: a house", search: [icon]}
+word-darvaazaa: {show: "an icon: a door", search: [icon]}
+word-pankhaa: {show: "an icon: a fan", search: [icon]}
+word-din: {show: "an icon: the sun", search: [icon]}
+word-raat: {show: "an icon: the moon and stars", search: [icon]}

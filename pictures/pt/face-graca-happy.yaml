@@ -1,0 +1,32 @@
+id: pt/face-graca-happy
+file: face-graca-happy.svg
+title: 'Notionists: Dona Graça'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an apron; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dona Graça: a woman of about 72 with white hair in a high knot, a pencil in it, and a work apron. The face is happy.'
+  vi: 'Hình vẽ nét Dona Graça: bà cụ khoảng 72 tuổi, tóc bạc búi cao có cài bút chì, mặc tạp dề lao động. Vẻ mặt vui.'
+  zh: Dona Graça（线条画）：七十二岁左右的老太太，白发高高盘起，插着铅笔，围着工作围裙。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '48'
+  body: '13'
+  nose: 08
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: 03ee5afbe0a4ae113db3b39e06f43b51c5ae8f51c84e434f0a20eb6d9b03d177
+retrieved: '2026-12-31'

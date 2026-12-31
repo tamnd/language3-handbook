@@ -1,0 +1,32 @@
+id: it/face-ute-surprised
+file: face-ute-surprised.svg
+title: 'Notionists: Ute'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of sunglasses on the hair
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ute: a woman of about 47 with short light hair, sunglasses on her head and a backpack. The face is surprised.'
+  vi: 'Hình vẽ nét Ute: người phụ nữ khoảng 47 tuổi, tóc ngắn sáng màu, kính râm cài trên đầu, đeo ba lô. Vẻ mặt ngạc nhiên.'
+  zh: Ute（线条画）：四十七岁左右的女人，浅色短发，墨镜推在头上，背着背包。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: '04'
+  body: '03'
+  nose: '10'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 991e4036b35cfff1855191075f9041fa0a9b687ee3c0f7b33c0d3fd6bcb6b65c
+retrieved: '2026-12-31'

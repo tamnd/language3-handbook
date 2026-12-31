@@ -1,0 +1,32 @@
+id: pt/face-bia-happy
+file: face-bia-happy.svg
+title: 'Notionists: Bia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bia: a girl of about 9 with dark curls in two puffs and a hooded jumper with a pattern. The face is happy.'
+  vi: 'Hình vẽ nét Bia: bé gái khoảng 9 tuổi, tóc xoăn sẫm màu buộc hai bên, mặc áo có mũ và hoa văn. Vẻ mặt vui.'
+  zh: Bia（线条画）：九岁左右的女孩，深色卷发扎成两个圆球，穿有花纹的连帽衫。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '59'
+  body: '24'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 3c9a65a0ff5a4183a16d996fabbf166ac4d13586f5e8d19b0100c551c0d19f3a
+retrieved: '2026-12-31'
