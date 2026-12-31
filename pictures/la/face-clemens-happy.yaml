@@ -1,0 +1,33 @@
+id: la/face-clemens-happy
+file: face-clemens-happy.svg
+title: 'Notionists: Clēmēns'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Clēmēns: a man of about 48 with black hair, a short black beard and a mantle, who holds up a finger and talks loud. The face is happy.'
+  vi: 'Hình vẽ nét Clēmēns: người đàn ông khoảng 48 tuổi, tóc đen, râu cằm đen ngắn, khoác áo choàng, giơ một ngón tay và nói to. Vẻ mặt vui.'
+  zh: Clēmēns（线条画）：四十八岁左右的男人，黑头发，下巴留着黑胡子，披着披风，举着一根手指大声说话。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '18'
+  body: tunic-mantle
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '12'
+sha256: 65cc022f7678d471d6ce53cbfea3d39fc05e68f6d54cb3a77111999795c16002
+retrieved: '2026-12-31'

@@ -1,0 +1,3 @@
+- Added: Drawings of 32 people of the A2 books and of the new units of the Spanish and Esperanto books.
+- Added: Icons for the words that had none: milk, banana, cucumber, apple, condensed milk, ice, sugar, bánh mì, soy milk, hot water, cock, olive, honey, sandwich, lift, traffic light, fridge, áo dài, bánh tét and lucky money. They come from Phosphor, Lucide and Tabler, or we drew them.
+- Changed: The text of the Chinese shop owner fits the woman of the A1 book and the woman of the A2 book.
