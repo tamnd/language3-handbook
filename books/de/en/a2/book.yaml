@@ -22,3 +22,5 @@ people:
   kunde: {name: Kunde, voice: m1, about: "A customer. He is polite, and thirsty."}
   kundin: {name: Kundin, voice: f3, about: "A customer. She finds everything interesting."}
   vermieter: {name: Vermieter, voice: m2, about: "A man with a room to let. He says that the room is quiet."}
+  berger: {name: Frau Berger, voice: f3, about: "She has bought her bread here for fifty years, and she knows why Lotte left."}
+  otto: {name: Herr Otto, voice: m1, about: "He stands behind Frau Berger in the queue. He knows better."}
