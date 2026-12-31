@@ -16,3 +16,5 @@ people:
   vito: {name: Vito, age: 68, voice: m1, about: "He is the barber. If you ask him about today, he answers with a story of yesterday. He has been looking for his good scissors since 1987."}
   rocco: {name: Rocco, age: 69, voice: m2, about: "He shows the films. He came down from his cabin after 39 years. First he finds the guilty person, and then the proof."}
   nico: {name: Nico, age: 11, voice: f1, about: "Carmela's nephew makes the popcorn, and films everything with his telephone. He can keep a secret now. He keeps it very loudly."}
+  signora: {name: La signora, age: 63, voice: f3, about: "A guest of the Futuro with a red umbrella that was not always hers. What she does not know, she tells you too."}
+  farmacista: {name: La farmacista, age: 41, voice: f4, about: "She works at the chemist's on the square. Her sister is not Rosa. She says so each day now."}
