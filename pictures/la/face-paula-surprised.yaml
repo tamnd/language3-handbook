@@ -1,0 +1,32 @@
+id: la/face-paula-surprised
+file: face-paula-surprised.svg
+title: 'Notionists: Paula'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; drawn in another size; own drawing of the clothes; own lines of age; own drawing of a rope
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Paula: a large, strong woman of about 40 with long dark hair and a rope over her shoulder. The face is surprised.'
+  vi: 'Hình vẽ nét Paula: người phụ nữ to khỏe khoảng 40 tuổi, tóc sẫm màu dài, vác dây thừng trên vai. Vẻ mặt ngạc nhiên.'
+  zh: Paula（线条画）：四十岁左右的高大强壮的女人，深色长发，肩上挎着绳子。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '37'
+  body: tunic
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: e06f8983880669193240d4a1a7d211d8e1767fb20183074909ff6412d951b34f
+retrieved: '2026-12-31'

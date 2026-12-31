@@ -1,0 +1,32 @@
+id: la/face-spes-happy
+file: face-spes-happy.svg
+title: 'Notionists: Spēs'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Spēs: a woman of about 50 with dark hair tied back and a plain dress, tired, with a small smile. The face is happy.'
+  vi: 'Hình vẽ nét Spēs: người phụ nữ khoảng 50 tuổi, tóc sẫm màu buộc sau gáy, mặc áo giản dị, mệt mỏi, cười nhẹ. Vẻ mặt vui.'
+  zh: Spēs（线条画）：五十岁左右的女人，深色头发扎在脑后，穿朴素的衣服，有些累，微微笑着。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '57'
+  body: tunic
+  nose: '06'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: 2e8b47633c28f52c147d8e993fd491d2a0bf7b9c19ef1469c4a39a2abc599821
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: zh/face-window-surprised
+file: face-window-surprised.svg
+title: 'Notionists: the woman at the ticket window'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a small scarf; own drawing of a headset
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the woman at the ticket window: a woman at a ticket window with short black hair, a headset and a small scarf. The face is surprised.'
+  vi: 'Hình vẽ nét cô bán vé ở quầy: cô nhân viên ở quầy vé, tóc đen ngắn, đeo tai nghe có micro, thắt khăn nhỏ. Vẻ mặt ngạc nhiên.'
+  zh: 售票窗口的工作人员（线条画）：售票窗口的女职员，黑色短发，戴着耳麦，系着小丝巾。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '11'
+  body: '14'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 00ee24d7dd387ff0672e2652f67ce578b99ecf8c14ec89e1e2226922c2551aa0
+retrieved: '2026-12-31'

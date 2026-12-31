@@ -1,0 +1,32 @@
+id: vi/face-taixe-surprised
+file: face-taixe-surprised.svg
+title: 'Notionists: the driver'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the driver: a man of about 30 with a cap and an open jacket, who raises his hand. The face is surprised.'
+  vi: 'Hình vẽ nét chú tài xế: người đàn ông khoảng 30 tuổi, đội mũ lưỡi trai, mặc áo khoác mở, giơ tay chào. Vẻ mặt ngạc nhiên.'
+  zh: 司机（线条画）：三十岁左右的男人，戴鸭舌帽，穿敞开的外套，举手打招呼。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: hat
+  body: '16'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 14bf7c0e2544643b0044402b7b755e3d7cc5e37f831ff90a086ea5ee66d43fbd
+retrieved: '2026-12-31'
