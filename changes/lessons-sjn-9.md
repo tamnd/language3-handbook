@@ -1,2 +1,0 @@
-- Added: Units 17 to 20 of the second Sindarin course book for English speakers: go round a missing word, tell a tale in three steps, write a letter that gives a source or a star for its words, and sing at Midsummer. Unit 20 has a test, lists of what the reader can do, and a page about where to read on. The book is now complete.
-- Changed: Units 1 to 15 of this book are shorter: no unit has more than 1,100 words, but for unit 20 with its test and lists.
