@@ -1,0 +1,32 @@
+id: de/body-vermieter
+file: body-vermieter.svg
+title: 'Notionists: the landlord'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a bunch of keys
+width: 1352
+height: 1421
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the landlord: a man with dark hair combed to the side, a tie and a bunch of keys.'
+  vi: 'Hình vẽ nét người cho thuê nhà: người đàn ông tóc sẫm màu chải lệch, thắt cà vạt, cầm chùm chìa khóa.'
+  zh: 房东（线条画）：深色头发梳向一边的男人，系领带，拿着一串钥匙。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '19'
+  body: '20'
+  nose: '10'
+  brows: '04'
+  eyes: '05'
+  lips: '25'
+sha256: f07db33c8a07f12ca478c419208b90bcb7077659e61c9ad400f4ce4fe0818c5c
+retrieved: '2026-12-31'

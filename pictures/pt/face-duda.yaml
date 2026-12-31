@@ -1,0 +1,32 @@
+id: pt/face-duda
+file: face-duda.svg
+title: 'Notionists: Duda'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of two plaits with bows; own drawing of a small wooden boat
+width: 1130
+height: 1130
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Duda: a girl of about 9 with two plaits with bows, who carries a small wooden boat on her head.'
+  vi: 'Hình vẽ nét Duda: bé gái khoảng 9 tuổi, tóc tết hai bím thắt nơ, đội một chiếc thuyền gỗ nhỏ trên đầu.'
+  zh: Duda（线条画）：九岁左右的女孩，两条辫子系着蝴蝶结，头上顶着一只小木船。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '24'
+  body: '21'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '21'
+sha256: ad8b07e52b18d2bac1416b7cc6e236b767f73e5f65a1d89e6173b7ac33b03459
+retrieved: '2026-12-31'
