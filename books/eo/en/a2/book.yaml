@@ -19,3 +19,4 @@ people:
   dev: {name: Dev, voice: m3}
   paciento: {name: Paciento, voice: m2}
   zofia: {name: Zofia, voice: f4}
+  lena: {name: Lena, voice: f3}

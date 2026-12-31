@@ -1,0 +1,23 @@
+id: fr/word-pain
+file: word-pain.svg
+title: 'Phosphor: bread'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a loaf of bread.'
+  vi: 'Biểu tượng: một ổ bánh mì.'
+  zh: 图标：一块面包。
+people: 'no'
+language: fr
+role: icon
+sha256: 551fbf0f8c302c1106696aae921dfc01aaebaba07756f253a6171bb515628f0b
+retrieved: '2026-12-30'

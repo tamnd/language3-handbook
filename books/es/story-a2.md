@@ -63,16 +63,16 @@ For the third book: at night there is light in the old house of *Radio Tres Call
 
 ## The units
 
-Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a unit. These 336 words and the 262 of the lists of the first book make 598. The tables of the first book with numbers, days and months bring them to about 640. The names in "Covers" are those of `levels/es.yaml` without the start `a2-`.
+Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a unit. These 337 words and the 262 of the lists of the first book make 599. The tables of the first book with numbers, days and months bring them to about 640. The names in "Covers" are those of `levels/es.yaml` without the start `a2-`.
 
 | Unit | Happens, and the last line | Pattern | Words | Covers |
 | --- | --- | --- | --- | --- |
-| **1. La carta 301** | Monday. All tell what they did on Sunday after the show, and all tell it differently. The postman brings the envelope. Fermín may say it at last: *¿Quién es N.? No sé.* He is very content. | *hablé, comí, salí* | ayer, anoche, pasado, el sobre, el cartero, el timbre, recibir, enviar, abrazar, llorar, perder, encontrar, primero, último | past-point, small-talk, hear-topic, read-letter |
-| **2. ¿Qué estás haciendo?** | Abril films the shop for the school. "He is speaking with a toaster" is true and sounds invented. The answer of the teacher: *Muy bien. Pero ¿dónde está usted?* | *estoy hablando* | el video, la pantalla, la maestra, la escuela, la prueba, el actor, la actriz, repetir, pensar, creer, parecido, la opinión, raro, en serio | now-ando, hear-video, opinion |
-| **3. Fui al correo** | Hà and Memo ask where the letter was. It lay behind a cupboard, and the clerk needs the signature of the person who sent it. Hà signs with *N.* | *fui, hice, tuve, dije* | el correo, la ventanilla, el formulario, la firma, la fila, el paquete, detrás de, debajo de, el mueble, caerse, el empleado, cerrado, abierto, la dirección | past-point-own, service, tell-past |
-| **4. Me lo llevo** | It gets cold. Hà buys a coat and changes it three times: too large, too small, too orange. Ofelia needs three hundred envelopes and asks for one hundred of them loudly. The whole shop looks for the fire. | *lo, la, los, las* | el abrigo, la talla, probarse, cambiar, pagar, la tarjeta, el efectivo, el descuento, el color, verde, amarillo, apretado, demasiado, la calidad | lo-la, pronoun-place, shop |
-| **5. Querido Beto** | Ofelia answers the first letter: *Querido Beto: No, no soy un taco.* Fermín brings the paper, Abril writes the addresses, and Luz María closes the envelopes. She has no saliva left. | *le escribo, me dio* | querido, saludos, un abrazo, agradecer, prometer, contar, regalar, prestar, la noticia, la página, la tinta, equivocado, atentamente, enseguida | le, write-letter, read-letter |
-| **6. ¿Bueno? ¿Bueno?** (review) | The answers come by telephone. Fermín writes down each call, and his notes are riddles too. One of them says: *Veracruz. Una señora. Sin eses.* | units 1 to 5 | la llamada, el mensaje, el recado, marcar, colgar, sonar, ocupado, la señal, el número, equivocarse, anotar, urgente, el apellido, de parte de | phone, write-note, read-story |
+| **1. La carta 301** | Monday. All tell what they did on Sunday after the show, and all tell it differently. The postman has read the poster in the park and brings the envelope. Hà's grandmother asks when she comes home. Fermín may say it at last: *¿Quién es N.? No sé.* He is very content. | *hablé, comí, salí* | ayer, anoche, pasado, el sobre, el cartero, el timbre, recibir, enviar, abrazar, llorar, perder, encontrar, primero, último | past-point, small-talk, hear-topic, read-letter |
+| **2. ¿Qué estás haciendo?** | Abril films the shop for the school. "He is speaking with a toaster" is true and sounds invented. The teacher looks at it in the school and asks nothing. Her mail comes at night: *Muy bien. Pero ¿dónde está usted?* Abril writes an answer and does not send it. | *estoy hablando* | el video, la pantalla, la maestra, la escuela, la prueba, el actor, la actriz, repetir, pensar, creer, parecido, la opinión, raro, en serio | now-ando, hear-video, opinion |
+| **3. Fui al correo** | Hà and Memo ask where the letter was. It lay behind a cupboard, and the clerk needs the signature of the person who sent it. Hà signs with *N.* Memo tells the first book to the people in the line, and even the clerk listens. | *fui, hice, tuve, dije* | el correo, la ventanilla, el formulario, la firma, la fila, el paquete, detrás de, debajo de, el mueble, caerse, el empleado, cerrado, abierto, la dirección | past-point-own, service, tell-past |
+| **4. Me lo llevo** | It gets cold. Hà buys a coat and changes it three times: too large, too small, too orange. Ofelia needs three hundred envelopes and asks for one hundred of them loudly. The whole shop looks for the fire and walks behind the orange coat. Hà keeps it. | *lo, la, los, las* | el abrigo, la talla, probarse, cambiar, pagar, comprar, la tarjeta, el efectivo, el descuento, el color, verde, amarillo, apretado, demasiado, la calidad | lo-la, pronoun-place, shop |
+| **5. Querido Beto** | Ofelia answers the first letter: *Querido Beto: No, no soy un taco.* Fermín brings the paper, Abril writes the addresses, and Luz María closes the envelopes. She has no saliva left. Ofelia promises her a letter too. One envelope goes to "N., Veracruz". Beto answers: *¿Está segura?* | *le escribo, me dio* | querido, saludos, un abrazo, agradecer, prometer, contar, regalar, prestar, la noticia, la página, la tinta, equivocado, atentamente, enseguida | le, write-letter, read-letter |
+| **6. ¿Bueno? ¿Bueno?** (review) | The answers come by telephone. Fermín writes down each call, and his notes are riddles too. One of them says: *Veracruz. Una señora. Sin eses.* He takes the telephone apart to look for the lost *s*. The number of the lady is in it. | units 1 to 5 | la llamada, el mensaje, el recado, marcar, colgar, sonar, ocupado, la señal, el número, equivocarse, anotar, urgente, el apellido, de parte de | phone, write-note, read-story |
 | **7. Cuando era niña** | Chayo tells on the phone of the quiet girl at the window. All begin to tell how it was, and in each story the snow, the dog or the father was larger. Line 2. | *era, tenía, iba* | la niñez, la ventana, callado, crecer, la muñeca, el juguete, el recreo, el patio, el maestro, pobre, extrañar, el sueño, soñar, de niña | past-picture, tell-life, hear-topic |
 | **8. Se vende, se renta, se busca** | They plan the trip, five people and one timetable. Each has one rule for the others. The notice in the bus station has eleven. | *se vende, no se puede* | el viaje, el boleto, la salida, la llegada, el horario, el asiento, la terminal, viajar, la maleta, prohibido, fumar, permitido, tardar, puntual | se-vende, plan, tell-plan, read-find |
 | **9. Dormíamos cuando paró** | The bus stops in the mountains, and nobody knows why. Fermín repairs it with a pencil. Nobody finds out whether it was broken. | *dormía cuando paró* | el conductor, la montaña, la carretera, el motor, el humo, el aviso, los pasajeros, subir, bajar, parar, de repente, el retraso, romperse, funcionar | two-pasts, problem, hear-announcement, tell-past |
@@ -97,24 +97,31 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a un
 - **Topics**: last weekend and trips 1 and 8 to 12, childhood 7, shopping 4, hotel 10, bank 19, post 3, transport 8 and 9, recipes 14, health 15, school and work 2, 17 and 20, the home and its problems 19, films, music and sport 2, 16 and 21, feasts 18, phone calls 6 and 13, weather 10, people and character 11 and 16, rules in public places 8 and 15.
 - **Texts**: email 2, 12 and 20, advertisement 8 and 19, timetable 8, recipe 14, label of a medicine 15, story of one page 6, 12, 18 and 24.
 - **Sound**: *hablo* and *habló* 1 and 3, small words that lean on the verb 4, 5 and 23, the lost *-s* of the coast 7 and 10, *y* and *ll* in Buenos Aires 13, *z* and *s* in Seville and in Madrid 16.
-- **Script**: *tu, tú, el, él, si, sí, se, sé* 5 and 23, accents of the past 1 and 3, a paragraph with *primero, luego, al final* 12, a dictation of known words in each review.
+- **Script**: *tu, tú, el, él, si, sí, se, sé* 10 and 23, accents of the past 1 and 3, a paragraph with *primero, luego, al final* 12, a dictation of known words in each review.
 - **In Spain**: each unit keeps its one line. Take what the unit uses, for example *el sello* for *el timbre* (1), *el billete* for *el boleto* (8), *la habitación* and *el cuarto* (10), *¿has comido ya?* for *¿ya comiste?* (16).
 - **The other kinds of Spanish** are for the ear only. The reader hears Chayo, Lautaro and Rocío and answers in the Spanish of the book. Nobody laughs at an accent. They laugh at the bread.
 - **The past**: tell the events of the first book again in units 1, 3 and 7, now in the past. The reader knows them, so only the form is new.
 - Words with a second meaning get a gloss at the first place: *el timbre* (a stamp, and also the bell of a door), *el papel*, *el cuarto*, *la letra*, *el sueño*, *la receta*.
-- The date and the telephone number are known from units 17, 18 and 20 of the first book. Use them in units 3, 6 and 8.
+- The date and the telephone number are known from units 17, 18 and 20 of the first book. Use them in units 3, 6 and 8. A telephone number in this book has eight digits and not ten, so nobody can have it. Unit 6 says so.
 - *Vos* had its joke in unit 17 of the first book. In unit 13 Fermín asks Lautaro the same question again, and this time the answer is yes.
 
 ## Before you write
 
-Read a source for each of these, and name it in the unit. None has one yet.
+Read a source for each of these, and name it in the unit. The units 1 to 12 have their sources. The rest has none yet.
 
-- The words for the post in Mexico: *timbre, estampilla*. The words *renta, boleto, plomero, recado* and their pairs in Spain.
-- How long the bus from Mexico City to Veracruz takes, and what the north wind there is called.
-- The Spanish of the coast of Veracruz, of Buenos Aires and of Seville. Seville says *vosotros* less than Madrid does, and it has its own *s*. If the source says that Rocío would say *ustedes*, let her come from Madrid.
-- The age that a parrot can reach, and which birds one may keep in Mexico.
+- The words *renta* and *plomero* and their pairs in Spain.
+- The Spanish of Buenos Aires and of Seville. (The lost *s* of Veracruz has its source in unit 6.) Seville says *vosotros* less than Madrid does, and it has its own *s*. If the source says that Rocío would say *ustedes*, let her come from Madrid.
 - A Mexican dessert with coconut.
 - The way from the first test to work in dubbing in Mexico: whether a school or a studio decides.
+
+## What the units 7 to 12 fixed
+
+- The girl had one toy, a pencil. She wrote an N on everything, so the street called her *Ene*. The family left at night and said goodbye to nobody.
+- The house in Veracruz is blue and has two floors. It stands opposite the house of Chayo. The owner comes each morning with a mango for *Capitán*, and nobody lives there.
+- In unit 9 the driver stopped the bus because he heard the bell of the toaster. Only Hà knows it, from her tape. She has told nobody.
+- In unit 10, at nine minutes past twelve, Hà hears *¡Llegas tarde!* in the wind and answers: *Sí. Perdón.*
+- In unit 12 Hà gives the envelope a kiss when nobody looks. This is a clue to the answer of the riddle. Do not explain it.
+- Beto's cap stayed in the sea.
 
 ## Not checked
 
