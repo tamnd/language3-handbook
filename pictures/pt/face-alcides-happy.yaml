@@ -1,0 +1,32 @@
+id: pt/face-alcides-happy
+file: face-alcides-happy.svg
+title: 'Notionists: Seu Alcides'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a pot of coffee and a piece of cake
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Seu Alcides: a man of about 74 with neat white hair and a shirt, who holds a pot of coffee and a piece of cake. The face is happy.'
+  vi: 'Hình vẽ nét ông Alcides: ông cụ khoảng 74 tuổi, tóc bạc chải gọn, mặc áo sơ mi, cầm bình cà phê và một miếng bánh. Vẻ mặt vui.'
+  zh: 阿尔西德斯先生（线条画）：七十四岁左右的老人，白发梳得整齐，穿衬衫，拿着咖啡壶和一块蛋糕。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '35'
+  body: '14'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 1f404cd8dbedbaec73a1c1b929d194e873faf190f6688c7c5ee1ade9bcd4ec59
+retrieved: '2026-12-31'
