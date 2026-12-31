@@ -1,0 +1,33 @@
+id: la/face-demosthenes-surprised
+file: face-demosthenes-surprised.svg
+title: 'Notionists: Dēmosthenēs'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a small cap; own drawing of a lantern
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dēmosthenēs: a man of about 45 with a cap, a dark beard and a lantern, who whispers. The face is surprised.'
+  vi: 'Hình vẽ nét Dēmosthenēs: người đàn ông khoảng 45 tuổi, đội mũ, râu sẫm màu, cầm đèn lồng, nói thì thầm. Vẻ mặt ngạc nhiên.'
+  zh: Dēmosthenēs（线条画）：四十五岁左右的男人，戴帽子，深色胡子，提着灯笼，低声说话。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '16'
+  body: tunic
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '11'
+sha256: 7b449859c396fb9b49169065a308e646129a433983acd02603379076ba0bf98b
+retrieved: '2026-12-31'

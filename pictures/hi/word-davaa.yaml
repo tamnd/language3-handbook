@@ -1,0 +1,23 @@
+id: hi/word-davaa
+file: word-davaa.svg
+title: 'Phosphor: pill'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a pill.'
+  vi: 'Biểu tượng: một viên thuốc.'
+  zh: 图标：一粒药。
+people: 'no'
+language: hi
+role: icon
+sha256: fb02779d07fb674628f80005bc193bf660056daa663dbbe5e861117f5e914378
+retrieved: '2026-12-31'

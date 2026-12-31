@@ -1,0 +1,32 @@
+id: vi/face-congan-surprised
+file: face-congan-surprised.svg
+title: 'Notionists: the policeman'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the policeman: a policeman with a cap and a uniform with a tie, who smiles a little. The face is surprised.'
+  vi: 'Hình vẽ nét chú công an: chú công an đội mũ, mặc đồng phục có cà vạt, cười nhẹ. Vẻ mặt ngạc nhiên.'
+  zh: 警察（线条画）：戴帽子、穿制服、系领带的警察，微微笑着。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '49'
+  body: '20'
+  nose: '03'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 1d857932b7c03a1c5ba9267d4b231a5b25fa1355691819e8d9d2db46b6a27daa
+retrieved: '2026-12-31'

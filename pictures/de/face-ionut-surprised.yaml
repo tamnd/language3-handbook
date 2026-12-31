@@ -1,0 +1,33 @@
+id: de/face-ionut-surprised
+file: face-ionut-surprised.svg
+title: 'Notionists: Ionuț'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a small cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ionuț: a man of about 52 with a black moustache, a cap and a work jacket, who raises a finger and talks. The face is surprised.'
+  vi: 'Hình vẽ nét Ionuț: người đàn ông khoảng 52 tuổi, ria mép đen, đội mũ, mặc áo khoác lao động, giơ ngón tay nói chuyện. Vẻ mặt ngạc nhiên.'
+  zh: Ionuț（线条画）：五十二岁左右的男人，黑色小胡子，戴帽子，穿工作外套，竖着手指说话。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+options:
+  hair: '60'
+  body: '16'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: 3a9fb582f7577d04508db2a90bd1d7960065e503bd0ffc1a1a559f1c4814e38a
+retrieved: '2026-12-31'

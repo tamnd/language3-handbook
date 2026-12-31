@@ -1,0 +1,33 @@
+id: la/body-argus
+file: body-argus.svg
+title: 'Notionists: Argus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of the eyes
+width: 1346
+height: 1453
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Argus: a man of about 35 with thick black hair, a moustache and closed eyes, in a plain tunic.'
+  vi: 'Hình vẽ nét Argus: người đàn ông khoảng 35 tuổi, tóc đen dày, có ria mép, nhắm mắt, mặc áo dài La Mã đơn giản.'
+  zh: Argus（线条画）：三十五岁左右的男人，黑发浓密，留着小胡子，闭着眼睛，穿朴素的古罗马长衣。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '52'
+  body: tunic
+  nose: '19'
+  brows: 09
+  eyes: closed
+  lips: '13'
+  beard: '07'
+sha256: 0268632b6fbf2467c3f1a9de7fcbf9623647a953ef273461ebf86c247e2ab28b
+retrieved: '2026-12-31'

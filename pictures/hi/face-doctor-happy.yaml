@@ -1,0 +1,33 @@
+id: hi/face-doctor-happy
+file: face-doctor-happy.svg
+title: 'Notionists: डॉक्टर'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of डॉक्टर: a woman of about 45 with short black hair, a white coat and a stethoscope. The face is happy.'
+  vi: 'Hình vẽ nét डॉक्टर (bác sĩ): người phụ nữ khoảng 45 tuổi, tóc đen ngắn, mặc áo choàng trắng, đeo ống nghe. Vẻ mặt vui.'
+  zh: डॉक्टर（医生）（线条画）：四十五岁左右的女人，黑色短发，穿白大褂，戴着听诊器。表情高兴。
+people: 'no'
+language: hi
+role: face
+mood: happy
+options:
+  hair: '43'
+  body: '16'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: 08
+sha256: 76815c80095215efcb3a73d3c6b92aea339c8e7a330adc61eaea4139762b365e
+retrieved: '2026-12-31'
