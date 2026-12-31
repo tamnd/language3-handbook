@@ -3,3 +3,4 @@
 - Added: Unit 9 of the second Vietnamese B1 book for English speakers: an old tree, *dù ... cũng*, and a view that nobody has asked for.
 - Added: Unit 10 of the second Vietnamese B1 book for English speakers: a podcast from a wardrobe, *ngay cả ... cũng*, *chính ... mới*, and a guest who needs four minutes.
 - Added: Unit 11 of the second Vietnamese B1 book for English speakers: a father and a daughter disagree in writing, with *trước hết*, *hơn nữa*, *mặt khác* and *kết luận*.
+- Added: Unit 12 of the second Vietnamese B1 book for English speakers: four votes at one table, *mỗi người một*, and the last neighbour changes his mind.
