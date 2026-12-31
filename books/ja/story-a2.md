@@ -200,11 +200,11 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{飛行機|ひこうき}, {壊|こわ}れます, {怖|こわ}い, {大丈夫|だいじょうぶ}, {手伝|てつだ}います, {紙|かみ}*.
 - Surprise: The storm passes, and nothing happens. The next morning, in the sun, one brick falls from the chimney.
 
-### 14. {直|なお}さなければなりません
+### 14. {直|なお}さなければなりません (written)
 
 - Scene: A letter from an office with stamps. Emma reads it to Mrs Tanaka, slowly, and wishes that she read worse.
 - Pattern: *...なければなりません, ...なくてもいいです.*
-- Words: *{市役所|しやくしょ}, {区役所|くやくしょ}, {書類|しょるい}, {番号|ばんごう}, {必要|ひつよう}, {払|はら}います, {期限|きげん}, {検査|けんさ}, {工事|こうじ}, {費用|ひよう}, {億|おく}, {郵便局|ゆうびんきょく}, {出|だ}します, {正|ただ}しい, {予算|よさん}*
+- Words: *{市役所|しやくしょ}, {区役所|くやくしょ}, {書類|しょるい}, {番号|ばんごう}, {必要|ひつよう}, {払|はら}います, {期限|きげん}, {検査|けんさ}, {工事|こうじ}, {費用|ひよう}, {億|おく}, {郵便局|ゆうびんきょく}, {出|だ}します, {正|ただ}しい*
 - Kanji: 市自正 | 役所住号必要
 - Points: a2-must. Goals: a2-service, a2-read-find.
 - Text and sound: letter of an office, with the date and the sum to find. *なければ* in fast talk: *なきゃ*.

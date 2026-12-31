@@ -1,1 +1,1 @@
-- Added: unit 13 of the second Japanese book for English speakers, level A2. A storm comes, and the chimney waits for the morning.
+- Added: units 13 and 14 of the second Japanese book for English speakers, level A2. A storm comes, and the chimney waits for the morning. A letter comes, and somebody holds it upside down.

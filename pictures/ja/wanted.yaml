@@ -80,3 +80,4 @@ word-fuku: {show: "an icon: a T-shirt", search: [icon]}
 word-tsuku: {show: "an icon: a lamp", search: [icon]}
 word-umareru: {show: "an icon: the face of a baby", search: [icon]}
 word-nyuusu: {show: "an icon: a television", search: [icon]}
+word-yuubinkyoku: {show: "an icon: a letter box", search: [icon]}
