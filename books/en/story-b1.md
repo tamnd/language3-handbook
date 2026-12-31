@@ -112,6 +112,7 @@ Units 6, 12 and 18 are review units. Each row gives 13 to 16 of the 18 new words
 - The census: people who took it often wrote a name as they heard it ([FamilySearch](https://www.familysearch.org/en/wiki/United_States_Census_Records_for_Beginners)). The lists open after 72 years, and 1950 is the last open one.
 - [Kovács](https://en.wikipedia.org/wiki/Kov%C3%A1cs) means blacksmith and is one of the most common surnames of Hungary.
 - To open before the writing: if a woman of eighteen could come alone in 1922; what an airline must pay after a missed connection; how old writing on plaster is kept.
+- Set in units 1 to 6: the list has six words so far (*kofi, eg, bred, milk, suger, szup*), and *szenkju* is not found yet. Karen comes back in June. Her sixteen rules are in the drawer, and her father has sixteen, too. The clock in the diner is four minutes slow. Kofi passed in September, and the big hospital wants him in July; he has not answered yet.
 - No genealogy company and no DNA test. The people find her with paper, patience and a wrong name.
 - New people: Ilona (only in papers and memories), the host of the podcast, the librarian, the old man in room 4, the granddaughter, Karen's father. All need a voice, and none has a face.
 - Not to do: no joke about the spelling of Ilona or of Mrs. Hiền. The joke is on the expert. The learner writes by ear, too, and each unit can ask for one word which he spelled wrong and still used.
