@@ -27,3 +27,4 @@ face-secundus: {show: "a drawn boy of 12 with short hair and a letter bag, alrea
 face-severa: {show: "a drawn very old woman of 80 with white hair and few teeth, who laughs", search: [drawing]}
 face-fortis: {show: "a drawn man of 50 with a grey beard, narrow shoulders and ink on his fingers, tired and glad", search: [drawing]}
 face-largus: {show: "a drawn stout man of 55 with rings on his fingers, open arms and empty hands", search: [drawing]}
+face-felicula: {show: "a drawn bride of 18 with a veil, one bare foot and a shoe in her hand", search: [drawing]}
