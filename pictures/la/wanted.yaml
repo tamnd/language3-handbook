@@ -32,5 +32,5 @@ face-iustus: {show: "a drawn thin man of 35 with raised shoulders, a frightened 
 face-demosthenes: {show: "a drawn man of 45 with a leather cap and a lantern, one hand beside his mouth, who whispers", search: [drawing]}
 face-celsus: {show: "a drawn very short man of 40 with a calm face, who holds a round wooden box for book rolls with both arms", search: [drawing]}
 face-marcellus: {show: "a drawn young man of 28 with flour on his arms and an open, tired face", search: [drawing]}
-face-clemens: {show: "a drawn man of 50 with a good beard and a healed cut over one eye, who carries a folded cloak over his arm", search: [drawing]}
+face-benignus: {show: "a drawn man of 50 with a good beard and a healed cut over one eye, who carries a folded cloak over his arm", search: [drawing]}
 face-spes: {show: "a drawn woman of 50 in a plain dress, tired, with a small smile and her hair tied back", search: [drawing]}

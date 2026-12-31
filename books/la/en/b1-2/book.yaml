@@ -30,5 +30,5 @@ people:
   demosthenes: {name: Dēmosthenēs, age: 45, voice: m2, about: "He is the night watchman of the street. He is called after the great speaker of Athens. He whispers."}
   celsus: {name: Celsus, age: 40, voice: m1, about: "He is the new lodger upstairs. His name means tall, and he reaches to Hilara's elbow. He has a box."}
   marcellus: {name: Mārcellus, age: 28, voice: m1, about: "He bakes bread near the harbour. He is the only one in the book whose name means nothing special. A thousand men have it."}
-  clemens: {name: Clēmēns, age: 50, voice: m2, about: "He owns ships, houses and people. His name means gentle. He says his name late, and he counts what he gets."}
+  benignus: {name: Benignus, age: 50, voice: m2, about: "He owns ships, houses and people. His name means kind. He says his name late, and he counts what he gets."}
   spes: {name: Spēs, age: 50, voice: f3, about: "She is the mother of Mārcellus. Nobody asked for her name until the last page. It means hope."}
