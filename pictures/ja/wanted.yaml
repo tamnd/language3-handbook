@@ -61,3 +61,5 @@ word-shima: {show: "an icon: an island with a palm tree", search: [icon]}
 word-tori: {show: "an icon: a bird", search: [icon]}
 word-tegami: {show: "an icon: a letter", search: [icon]}
 word-isu: {show: "an icon: a chair", search: [icon]}
+word-kippu: {show: "an icon: a ticket", search: [icon]}
+word-nimotsu: {show: "an icon: a suitcase", search: [icon]}

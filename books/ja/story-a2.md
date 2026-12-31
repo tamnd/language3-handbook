@@ -90,7 +90,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{部屋|へや}, {家族|かぞく}, {上|うえ}, {下|した}, {後|うし}ろ, {隣|となり}, {写真|しゃしん}, {馬|うま}*.
 - Surprise: Under the desk Haru found a drawing on the wood. Emma made it when she was six: a mountain with snow on top, and the bath of the family below.
 
-### 4. {泊|と}まるつもりです
+### 4. {泊|と}まるつもりです (written)
 
 - Scene: The first days of May are free for all. Ruth wants to see Mount Fuji, a real one. Mother and daughter book a small hotel with a hot bath, and Emma plans too much for two days.
 - Pattern: *...つもりです, {予定|よてい}, {行|い}こう.* Small: *...たり、...たり します*.
@@ -99,7 +99,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Points: a2-tsumori, a2-tari. Goals: a2-plan, a2-tell-plan, a2-read-find, a2-service.
 - Text and sound: timetable and the page of a hotel. *{行|い}こう* has a long *o*.
 - Back from A1: *{時|じ}, {分|ふん}*, tickets and stations of unit 11, *ませんか, ましょう* of unit 12, *{約束|やくそく}*.
-- Surprise: Emma booked two rooms for one night and not one room for two. The second room gets a guest: Mrs Tsuruta, who "was near by accident".
+- Surprise: Emma booked two rooms for one night and not one room for two. The second room gets a guest: Mrs Tsuruta, who "was near by accident". At the ticket window the station man says "on the left" for the way there. Emma does not hear the last line: on the way back it is on the right.
 
 ### 5. {富士山|ふじさん}が{見|み}えない
 
