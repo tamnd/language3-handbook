@@ -1,0 +1,32 @@
+id: pt/face-vizinho-happy
+file: face-vizinho-happy.svg
+title: 'Notionists: the neighbour'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of stripes on the clothes; own drawing of a short beard
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the neighbour: a man of about 60 with grey hair on end, stubble and striped pyjamas, half awake. The face is happy.'
+  vi: 'Hình vẽ nét ông hàng xóm: người đàn ông khoảng 60 tuổi, tóc hoa râm dựng đứng, râu lún phún, mặc đồ ngủ kẻ sọc, còn ngái ngủ. Vẻ mặt vui.'
+  zh: 邻居（线条画）：六十岁左右的男人，花白头发乱竖着，有胡茬，穿条纹睡衣，还没睡醒。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '52'
+  body: '21'
+  nose: '18'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: 16aac05086a484155d0d010a385e6e000ca5cdeb7a40bda7c6921a19caf90dcd
+retrieved: '2026-12-31'
