@@ -1,1 +1,0 @@
-- Added: the second Esperanto course for Chinese speakers, units 1 to 6: *sia* and "自己的", time with *-n*, numbers with four endings, *por*, *sen* and *anstataŭ*, *da* as a measure word, and a telephone call with a test. Each unit has one thing from Chinese life, from the sharing of pears to the clock that nobody gives.
