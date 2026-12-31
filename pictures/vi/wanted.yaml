@@ -9,6 +9,8 @@ face-hai: {show: "a drawn man of 60, thin, with short grey hair and a warm shirt
 face-ba: {show: "a drawn man of 58, round and cheerful, with a wrist watch that he does not look at", search: [drawing]}
 face-lanh: {show: "a drawn woman of 70 with a scarf and a basket on her knees, who sings", search: [drawing]}
 face-phuc: {show: "a drawn man of 20 with short hair and a guitar", search: [drawing]}
+face-tram: {show: "a drawn woman of 26 with short hair and a pen behind her ear", search: [drawing]}
+face-quyen: {show: "a drawn woman of 51 with glasses on a string and a neat blouse, who looks up from a file", search: [drawing]}
 face-taixe: {show: "a drawn man of 30 with a cap, who looks out of the window of his car", search: [drawing]}
 face-chin: {show: "a drawn woman of 66 with grey hair and a red hat, who smiles", search: [drawing]}
 face-tam: {show: "a drawn man of 40 with a farmer's hat and a sunburnt face", search: [drawing]}
@@ -32,3 +34,4 @@ xe-lua-dau-hoi: {show: "a drawing by a pupil: a man in an old train engine, and 
 bao-banh-mi-cau-hoi: {show: "a paper bag with a bánh mì, and a handwritten question with a large question mark on it", search: [drawing]}
 trau-tren-duong-ray: {show: "a buffalo that stands on the rails at night in the light of a train", search: [drawing]}
 to-lich-bac-ba: {show: "the back of a page of a tear-off calendar with a list of jobs by hand, all crossed out but the last one", search: [drawing]}
+o-nguoi-thue-nha: {show: "an office form with two printed boxes and a third one drawn by hand", search: [drawing]}

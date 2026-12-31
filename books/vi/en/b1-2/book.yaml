@@ -24,3 +24,5 @@ people:
   phuc: {name: Phúc, age: 20, voice: m1}
   nv: {name: Nhân viên, voice: m2}
   loa: {name: Loa, voice: f2}
+  tram: {name: Trâm, age: 26, voice: f2, about: "She has rented a room in the alley for four years. She draws the box that the form has forgotten."}
+  quyen: {name: Cô Quyên, age: 51, voice: f2, about: "She sits at desk seven, between a hundred thousand files. She has read more letters than anybody, and she tells nobody what is in them."}
