@@ -23,3 +23,4 @@ face-nauta: {show: "a drawn man of 40 with a beard and a short cloak, in the mid
 face-mater: {show: "a drawn woman of 40 with brown hair tied back, who looks much like Tacita but keeps her mouth shut", search: [drawing]}
 face-serenus: {show: "a drawn man of 50 at a steering oar who looks up at the sky with worry", search: [drawing]}
 face-gratus: {show: "a drawn man of 60 with a sour face who holds five book rolls close to his chest", search: [drawing]}
+face-secundus: {show: "a drawn boy of 12 with short hair and a letter bag, already half out of the picture", search: [drawing]}
