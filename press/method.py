@@ -19,8 +19,8 @@ from .levels import earlier
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
 SIGNS = {"zh", "ja"}             # no spaces between the words
-ENDS = {"en", "es", "fr", "pt", "it", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
-ARTICLES = {"en": {"a", "an", "the"}, "es": {"el", "la", "los", "las", "un", "una", "unos", "unas"}, "fr": {"le", "la", "les", "un", "une", "des", "du"}, "pt": {"o", "a", "os", "as", "um", "uma", "uns", "umas"}, "it": {"il", "lo", "la", "i", "gli", "le", "un", "uno", "una"}, "eo": {"la"}}     # `el limón` in a word list is also `un limón` in a text
+ENDS = {"en", "es", "fr", "pt", "it", "de", "eo", "la", "sjn"}      # the end of a word changes, so we look for its start
+ARTICLES = {"en": {"a", "an", "the"}, "es": {"el", "la", "los", "las", "un", "una", "unos", "unas"}, "fr": {"le", "la", "les", "un", "une", "des", "du"}, "pt": {"o", "a", "os", "as", "um", "uma", "uns", "umas"}, "it": {"il", "lo", "la", "i", "gli", "le", "un", "uno", "una"}, "de": {"der", "die", "das", "den", "dem", "des", "ein", "eine", "einen", "einem", "einer", "eines"}, "eo": {"la"}}     # `el limón` in a word list is also `un limón` in a text
 GLUED = {"ko"}                   # small words and endings stand at the end of a word without a space
 HI_VERB = "(?:न(?:[ाीे]|ों)|त[ाीे]ं?|य[ाीे]ं?|[ाीआई]ं?|[ूऊ][ँं](?:ग[ाी])?|[ोओेए][ँं]?(?:ग[ाीे])?|[िइ][एय]े?(?:गा)?|कर|के|ंगे|ंगी|ग[ाीे])?"      # करना: कर, करता, करूँगा, करें
 HI_ODD = {"करना": "कि(?:या|ए|ये)|कीजि(?:ए|ये)(?:गा)?", "जाना": "ग(?:या|यी|ये|[ईए])ं?", "देना": "दि(?:या|ए|ये)|दीं?|दीजि(?:ए|ये)(?:गा)?|दू[ँं](?:ग[ाी])?", "लेना": "लि(?:या|ए|ये)|लीं?|लीजि(?:ए|ये)(?:गा)?|लू[ँं](?:ग[ाी])?", "होना": "हू[ँं]|हैं?|था|थे|थीं?|हु(?:आ|ए|ई)ं?", "पीना": "पि(?:या|ए|ये)"}
