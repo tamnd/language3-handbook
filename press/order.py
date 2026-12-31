@@ -98,5 +98,7 @@ def key(word, reading, target):
         text = re.sub(r"^(?:l['’]|(?:le|la|les|un|une|des|du) )(?=\w)", "", text).replace("œ", "oe").replace("æ", "ae")
     if target == "it":      # "il libro" stands under l, and "l'amico" under a
         text = re.sub(r"^(?:(?:il|lo|la|i|gli|le|un|uno|una) (?=\w)|(?:l|un)['’](?=\w))", "", text)
+    if target == "de":      # "der Teig" stands under t. ß counts as ss, and ä as a
+        text = re.sub(r"^(?:der|die|das|ein|eine) (?=\w)", "", text).replace("ß", "ss")
     letters = "".join(c for c in unicodedata.normalize("NFD", text) if c.isalpha() or c == " ")      # a macron or an accent does not count
     return letters.strip(), text
