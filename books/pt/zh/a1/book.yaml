@@ -20,3 +20,5 @@ people:
   zeca: {name: Zeca, age: 45, voice: m2, about: "在 Santarém 弹吉他。他不唱歌，邻居们很感激。"}
   jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "在 Santarém 学护理。她手机里有两百首歌，差不多每首里都有人哭。"}
   vendedora: {name: A vendedora, age: 40, voice: f2, about: "Marlene 在 Juruti 用长杆卖午饭。饿肚子的人她见多了，一口气要十二盒的，只有一个。"}
+  lucia: {name: Dona Lúcia, age: 58, voice: f3, about: "在 Almeirim 划着小船卖奶酪，早上五点就来。顺带卖河上的消息，消息不要钱。"}
+  hanh: {name: Hạnh, age: 30, voice: f2, about: "Hải 的姐姐，跟丈夫住在贝伦，宝宝刚满月。有一首歌，她等了很久。"}

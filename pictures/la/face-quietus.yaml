@@ -1,0 +1,32 @@
+id: la/face-quietus
+file: face-quietus.svg
+title: 'Notionists: Quiētus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age; own drawing of an oil lamp
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Quiētus: a man of about 50 with dark hair, very tired eyes and an oil lamp.'
+  vi: 'Hình vẽ nét Quiētus: người đàn ông khoảng 50 tuổi, tóc sẫm màu, mắt thâm quầng, cầm đèn dầu.'
+  zh: Quiētus（线条画）：五十岁左右的男人，深色头发，眼睛非常疲倦，拿着油灯。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '13'
+  body: tunic-strap
+  nose: '04'
+  brows: '06'
+  eyes: '04'
+  lips: '21'
+sha256: fba910c8ef7ecf35f9eca4b94351e7d3a601e0cef33d151678bac847544c99ad
+retrieved: '2026-12-31'

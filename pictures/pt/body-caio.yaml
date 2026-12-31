@@ -1,0 +1,33 @@
+id: pt/body-caio
+file: body-caio.svg
+title: 'Notionists: Caio'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 1304
+height: 1340
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Caio: a boy of about 10 with black hair on end and a school shirt, who raises one finger.'
+  vi: 'Hình vẽ nét Caio: cậu bé khoảng 10 tuổi, tóc đen dựng đứng, mặc áo đồng phục, giơ một ngón tay.'
+  zh: Caio（线条画）：十岁左右的男孩，黑发竖着，穿校服衬衫，举着一根手指。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '53'
+  body: '14'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+  gesture: pointLongArm
+sha256: d37e0daf2f9744d76b2da3f3b52b2f3cd1bd8660976fc1b5dea1a73a27bde360
+retrieved: '2026-12-31'

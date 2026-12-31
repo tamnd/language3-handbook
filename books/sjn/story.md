@@ -108,7 +108,7 @@ Each unit ends its write step with one small part of Tolkien's script, the tengw
 
 For the units 14 to 19 the writer must open a source for the shapes before writing: Amanye Tenceli has the double stems, the dots, the wave and the flowing hand. For the numbers we have only seen the tables of Tecendil and Wikipedia. The numbers can also be written in twelves. The book uses tens and says so.
 
-In units 16 to 20 the word list shows each word in tengwar, but for *gwedh*. The letter data has no drawing for numbers, dots, the wave at the end of a text and double stems, so the units do not teach these signs yet. The blocks for all 20 units are in `books/sjn/strokes-plan.md` until the press knows the block.
+In units 16 to 20 the word list shows each word in tengwar, but for *gwedh*. The letter data has no drawing for numbers, dots, the wave at the end of a text and double stems, so the units do not teach these signs yet. The blocks for units 1 to 3 are in the lessons, at the end of the write step. The plan for units 4 to 20 is in `books/sjn/strokes-plan.md`.
 
 ## Changes after the audit of December 2026
 

@@ -1,0 +1,33 @@
+id: la/body-benignus
+file: body-benignus.svg
+title: 'Notionists: Benignus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a scar
+width: 1349
+height: 1404
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Benignus: a man of about 50 with dark hair, a good beard and a scar over one eye.'
+  vi: 'Hình vẽ nét Benignus: người đàn ông khoảng 50 tuổi, tóc sẫm màu, râu đẹp, có vết sẹo trên một mắt.'
+  zh: Benignus（线条画）：五十岁左右的男人，深色头发，漂亮的胡子，一只眼睛上方有伤疤。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '06'
+  body: tunic-mantle
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '21'
+  beard: '02'
+sha256: 1a75644ba97a2eb086364d77e679ed1399d0eaaad8bc29789d1088953632b250
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: pt/face-lia-surprised
+file: face-lia-surprised.svg
+title: 'Notionists: Professora Lia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of a pile of notebooks; own drawing of a hair band
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Professora Lia: a teacher of about 38 with long braids and a hairband, who holds a pile of notebooks. The face is surprised.'
+  vi: 'Hình vẽ nét cô giáo Lia: cô giáo khoảng 38 tuổi, tóc tết nhiều bím dài, cài băng đô, ôm một chồng vở. Vẻ mặt ngạc nhiên.'
+  zh: 莉亚老师（线条画）：三十八岁左右的女老师，满头长辫子，戴发带，抱着一摞本子。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: braids
+  body: '21'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 42d00ac7b1e7cbd3ff8da459ae40ef08d3e56dc7608f0012c80ec830e911b4df
+retrieved: '2026-12-31'
