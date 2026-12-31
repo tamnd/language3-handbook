@@ -1,0 +1,32 @@
+id: pt/face-jonas-surprised
+file: face-jonas-surprised.svg
+title: 'Notionists: Jonas'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Jonas: a man of about 36 with smooth black hair, a pen behind his ear and a clean white shirt. The face is surprised.'
+  vi: 'Hình vẽ nét Jonas: người đàn ông khoảng 36 tuổi, tóc đen chải mượt, cài bút sau tai, mặc áo sơ mi trắng. Vẻ mặt ngạc nhiên.'
+  zh: Jonas（线条画）：三十六岁左右的男人，黑发油亮，耳朵后面夹着笔，穿干净的白衬衫。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '54'
+  body: '14'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 95fb40617b103d0b4a7aec956a1680a22b8e465ca7edc9cb021ec1620d21c922
+retrieved: '2026-12-31'

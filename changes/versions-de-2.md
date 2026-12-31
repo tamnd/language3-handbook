@@ -1,2 +1,0 @@
-- Added: units 7 to 10 of the first German book, for Vietnamese speakers.
-- Added: units 7 to 10 of the first German book, for Chinese speakers.
