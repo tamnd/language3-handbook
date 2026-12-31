@@ -1,0 +1,32 @@
+id: vi/face-phuc
+file: face-phuc.svg
+title: 'Notionists: Phúc'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a guitar
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Phúc: a man of about 20 with short black hair on end and a guitar.'
+  vi: 'Hình vẽ nét Phúc: chàng trai khoảng 20 tuổi, tóc đen ngắn dựng, chơi đàn ghi ta.'
+  zh: Phúc（线条画）：二十岁左右的小伙子，黑色短发竖着，抱着吉他。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '53'
+  body: '21'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+sha256: 0425374ff83ef6eb7d76ca1752d0f6af5c19955389829ee2160c920690df7f69
+retrieved: '2026-12-31'

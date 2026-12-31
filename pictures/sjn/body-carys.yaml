@@ -1,0 +1,32 @@
+id: sjn/body-carys
+file: body-carys.svg
+title: 'Notionists: Carys'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line
+width: 1349
+height: 1541
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Carys: a woman of about 37 with light hair in a ponytail and a hooded sweater.'
+  vi: 'Hình vẽ nét Carys: người phụ nữ khoảng 37 tuổi, tóc sáng màu buộc đuôi ngựa, mặc áo nỉ có mũ.'
+  zh: Carys（线条画）：三十七岁左右的女人，浅色头发扎成马尾，穿连帽衫。
+people: 'no'
+language: sjn
+role: body
+mood: normal
+options:
+  hair: '47'
+  body: '23'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 5fba6e0d8454ca40c3d5befe72243b2b3e1523845f3afe5a101d46fd6a6844ec
+retrieved: '2026-12-31'

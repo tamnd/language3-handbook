@@ -1,0 +1,34 @@
+id: eo/body-walter
+file: body-walter.svg
+title: 'Notionists: Walter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; brows moved up
+width: 1349
+height: 1491
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Walter: a man of about 80 with white hair, a white moustache, glasses and a pen in his pocket, who waits.'
+  vi: 'Hình vẽ nét Walter: ông cụ khoảng 80 tuổi, tóc bạc, ria mép bạc, đeo kính, cài bút trong túi áo, đang chờ.'
+  zh: Walter（线条画）：八十岁左右的老人，白头发，白胡子，戴眼镜，口袋里插着笔，正在等待。
+people: 'no'
+language: eo
+role: body
+mood: normal
+options:
+  hair: '35'
+  body: '25'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  glasses: 08
+  beard: '03'
+sha256: 8697750bf208670dc1c141f9e6d6ab8fa0bf2b51404c95ee7c2b9953dda6a6b6
+retrieved: '2026-12-31'

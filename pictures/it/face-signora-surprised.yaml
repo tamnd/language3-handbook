@@ -1,0 +1,32 @@
+id: it/face-signora-surprised
+file: face-signora-surprised.svg
+title: 'Notionists: the lady'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a necklace
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the lady: a woman of about 63 with white curls, a necklace of pearls and a blouse with flowers. The face is surprised.'
+  vi: 'Hình vẽ nét bà khách: người phụ nữ khoảng 63 tuổi, tóc bạc xoăn, đeo chuỗi ngọc trai, mặc áo hoa. Vẻ mặt ngạc nhiên.'
+  zh: 一位太太（线条画）：六十三岁左右的女人，白色卷发，戴珍珠项链，穿花衬衫。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: '20'
+  body: '15'
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: f363cff77b692c4f47a53cfb10ad9ef6c79b09700f58b609d31980b43038fb09
+retrieved: '2026-12-31'

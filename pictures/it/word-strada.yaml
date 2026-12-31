@@ -1,0 +1,23 @@
+id: it/word-strada
+file: word-strada.svg
+title: 'Phosphor: signpost'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a sign for the way.'
+  vi: 'Biểu tượng: biển chỉ đường.'
+  zh: 图标：路标。
+people: 'no'
+language: it
+role: icon
+sha256: d1b7c4d12b240dfcea77315b3ac4e67ff281c0e81b1b7e0e46793d05623d3f15
+retrieved: '2026-12-30'

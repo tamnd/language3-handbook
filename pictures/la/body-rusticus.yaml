@@ -1,0 +1,34 @@
+id: la/body-rusticus
+file: body-rusticus.svg
+title: 'Notionists: Rūsticus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age; own drawing of a hat
+width: 1575
+height: 1500
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Rūsticus: a man of about 45 with a straw hat, a short beard and a tunic, who asks for the news.'
+  vi: 'Hình vẽ nét Rūsticus: người đàn ông khoảng 45 tuổi, đội mũ rơm, râu ngắn, mặc áo tunica, đang hỏi thăm tin tức.'
+  zh: Rūsticus（线条画）：四十五岁左右的男人，戴草帽，短胡子，穿长衫，正在打听消息。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '05'
+  body: tunic
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '12'
+  gesture: pointLongArm
+sha256: 56b4de7bdfeb896a242ac04fe3d95e4bfeb6e9cc6027e72e5cd840f63772d188
+retrieved: '2026-12-31'

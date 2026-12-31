@@ -1,0 +1,26 @@
+name: es-from-vi-b1-1
+target: es
+learner: vi
+level: B1
+own_name: Español
+title: Tiếng Tây Ban Nha cho người Việt
+subtitle: "Có ai trong ngôi nhà ấy?"
+state: draft
+cover: cover
+# The voices speak the Spanish of Mexico City, also Hà. In Spain some sounds and words are different: the notes "En España" say which.
+narrator: ofelia
+about: "Sách này dạy tiếng Tây Ban Nha của Thành phố Mexico. Mỗi bài có một dòng ghi điều khác ở Tây Ban Nha. Đây là cuốn thứ ba: chuyện bắt đầu một ngày sau cuốn A2. Từ cuốn này, lời hướng dẫn viết bằng tiếng Tây Ban Nha dễ, chỉ chỗ nào cần mới có tiếng Việt. Khu Santa María la Ribera và cái chòi sắt trong công viên là có thật. Phố Mango, hai cái tiệm, đài phát thanh và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  ha: {name: Hà, age: 28, voice: f2, about: "Chị là kỹ thuật viên âm thanh, quê ở Huế. Bây giờ ai gọi chị cũng trả lời ngay. Nên có tối chị hẹn với ba người cùng một giờ."}
+  abril: {name: Abril, age: 23, voice: f1, about: "Em sắp vào nghề lồng tiếng, và làm một podcast với đúng một giọng. Em mong trong nhà có ma. Có ma thì podcast mới hay."}
+  fermin: {name: Fermín, age: 69, voice: m1, about: "Bác là chủ tiệm sửa đồ. Bác gọi bà Ofelia là *tú*, và lần nào cũng dừng một chút trước chữ ấy. Bác bảo cả phố là bác không lo."}
+  ofelia: {name: Ofelia, age: 72, voice: f3, about: "Bà bán giấy bút ở nhà bên. Ngày xưa bà là Giọng nói của Radio Tres Calles. Thư của ai bà cũng sửa lỗi, kể cả thư của người mua nhà."}
+  beto: {name: Beto, age: 41, voice: m2, about: "Anh có quầy taco ở góc phố. Tin gì cũng ghé quầy của anh trước, ăn hai cái taco rồi mới đi tiếp."}
+  nacho: {name: Don Nacho, age: 52, voice: m3, about: "Chú ở cách tiệm mấy con phố. Tối nào chú cũng ăn ở quầy của Beto. Hỏi gì chú đáp nấy, không thừa một chữ."}
+  mostrador: {name: La empleada, age: 34, voice: f1, about: "Nhân viên ở quầy hành lý. Cô cân mọi thứ, kể cả lời chúc."}
+  pasajero: {name: El pasajero, age: 55, voice: m2, about: "Ông ngồi cạnh Hà mười bốn tiếng. Ông say máy bay từ lúc máy bay còn đứng."}
+  memo: {name: Memo, age: 42, voice: m2, about: "Anh lái xe thu mua đồ cũ. Anh ít nói. Nhưng chuyện nghe từ người khác thì anh kể rất chắc chắn."}
+  marisol: {name: Marisol, age: 45, voice: f3, about: "Mẹ của Abril. Cô nấu cho cả phố. Cô bảo cô không bao giờ nói quá, và cô nói câu ấy hơi nhiều."}
+  agente: {name: El agente, age: 36, voice: m2, about: "Người cho thuê nhà. Với anh, chỗ nào cũng có một điểm mạnh. Mất mái thì được trời."}
+  duena: {name: La dueña, age: 48, voice: f1, about: "Chủ của chỗ thứ sáu. Chị cần tiền cọc, người bảo lãnh, và một lời giải thích về hai nửa quả dừa."}
+  abuela: {name: La abuela, age: 81, voice: f3, about: "Bà của Hà, ở Huế. Bà nói tiếng Việt, nên trong sách tiếng Tây Ban Nha là lời Hà kể lại. Tối nào bà cũng để đèn ở cửa sổ."}
