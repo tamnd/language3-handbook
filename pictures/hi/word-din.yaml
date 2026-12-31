@@ -1,0 +1,23 @@
+id: hi/word-din
+file: word-din.svg
+title: 'Phosphor: sun'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: the sun.'
+  vi: 'Biểu tượng: mặt trời.'
+  zh: 图标：太阳。
+people: 'no'
+language: hi
+role: icon
+sha256: 8df1c7b747774f8b2c1fe353b1b785c74aac35bfa50f2ed7d8d9a85a4191b2ac
+retrieved: '2026-12-31'

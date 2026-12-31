@@ -16,3 +16,4 @@ people:
   munna: {name: मुन्ना, age: 45, voice: m3, about: "He sells mangoes. When he hears a question, he thinks that it is about mangoes."}
   samosa: {name: समोसे वाला, age: 50, voice: m3, about: "He sells samosas, two for 20 rupees. The oil is loud and the street is loud. He hears the bigger number."}
   naai: {name: नाई, age: 40, voice: m3, about: "The barber. He has one chair, one mirror and very fast hands. He hears *थोड़ा*, \"a little\", and thinks that it is an order."}
+  darzii: {name: दर्ज़ी, age: 60, voice: m3, about: "The tailor. He never says no. He says \"tomorrow\", and he has a board for it."}
