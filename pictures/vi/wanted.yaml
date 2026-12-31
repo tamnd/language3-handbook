@@ -6,6 +6,7 @@ face-tu: {show: "a drawn woman of 55 with short hair and a flowered shirt, who s
 face-khoa: {show: "a drawn man of 36 with glasses and a neat shirt, who holds a measuring tape", search: [drawing]}
 face-thao: {show: "a drawn woman of 27 with long hair in a tail, who holds a microphone", search: [drawing]}
 face-hai: {show: "a drawn man of 60, thin, with short grey hair and a warm shirt, who smiles a little", search: [drawing]}
+face-ba: {show: "a drawn man of 58, round and cheerful, with a wrist watch that he does not look at", search: [drawing]}
 face-taixe: {show: "a drawn man of 30 with a cap, who looks out of the window of his car", search: [drawing]}
 face-chin: {show: "a drawn woman of 66 with grey hair and a red hat, who smiles", search: [drawing]}
 face-tam: {show: "a drawn man of 40 with a farmer's hat and a sunburnt face", search: [drawing]}
@@ -26,3 +27,4 @@ vit-tren-bang: {show: "a duck that stands on an old wooden board in the mud of a
 pha-nho: {show: "a small river ferry with people and motorbikes in the Mekong delta", search: [phà miền Tây, Mekong ferry small]}
 bang-ca-qua-ban: {show: "six people lift a stretcher over two café tables in a narrow alley at night", search: [drawing]}
 xe-lua-dau-hoi: {show: "a drawing by a pupil: a man in an old train engine, and the smoke is a question mark", search: [drawing]}
+bao-banh-mi-cau-hoi: {show: "a paper bag with a bánh mì, and a handwritten question with a large question mark on it", search: [drawing]}
