@@ -26,3 +26,5 @@ people:
   valdir: {name: Valdir, age: 47, voice: m1, about: "He sells shoes in Belém. He never says that a shoe does not fit. He says that the foot is special."}
   benedito: {name: Seu Benedito, age: 66, voice: m1, about: "He is a fisherman in Vigia. He tells good stories, and he falls asleep in the middle of each one."}
   marilda: {name: Marilda, age: 50, voice: f1, about: "She answers the telephone in the port of Vigia. She knows every boat, and who sleeps on it."}
+  vera: {name: Vera, age: 41, voice: f1, about: "She leads six firefighters in Belém. She has seen many burnt pots, and she always asks what was in them."}
+  jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "She is a nurse now, on a boat of the health service. She still has two hundred sad songs on her phone, and she hums them when she works."}
