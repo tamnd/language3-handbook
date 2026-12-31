@@ -29,3 +29,4 @@ people:
   iustus: {name: Iūstus, age: 35, voice: m1, about: "He carries baskets at the harbour. His name means just. He looks guilty before anybody has asked him something."}
   demosthenes: {name: Dēmosthenēs, age: 45, voice: m2, about: "He is the night watchman of the street. He is called after the great speaker of Athens. He whispers."}
   celsus: {name: Celsus, age: 40, voice: m1, about: "He is the new lodger upstairs. His name means tall, and he reaches to Hilara's elbow. He has a box."}
+  marcellus: {name: Mārcellus, age: 28, voice: m1, about: "He bakes bread near the harbour. He is the only one in the book whose name means nothing special. A thousand men have it."}
