@@ -13,3 +13,4 @@ face-commessa: {show: "a drawn woman of 30, Italian, brown skin, black hair in a
 face-conte: {show: "a drawn man of 84, Italian, long white hair combed back, thin moustache, a black cape with a red lining, one hand on his heart", search: [drawing]}
 face-portiere: {show: "a drawn man of 52, Italian, bald, short beard, a waistcoat and a tie, a large key in his hand, a very serious look", search: [drawing]}
 face-controllore: {show: "a drawn man of 45, Italian, short black curls, a railway cap and a dark jacket, a ticket reader in his hand, a tired and friendly look", search: [drawing]}
+face-dottore: {show: "a drawn man of 60, Italian, short grey beard, thick glasses, a white coat, a stethoscope round his neck, a finger that points to a chair", search: [drawing]}
