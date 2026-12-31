@@ -1,3 +1,0 @@
-- Added: units 16 to 20 of the first French book for English speakers.
-- Changed: Josette hears the first *tu* of Riri in unit 14.
-- Added: the plan of the second French book.

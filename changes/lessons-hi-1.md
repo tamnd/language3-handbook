@@ -1,1 +1,0 @@
-- Added: Units 1 to 3 of the first Hindi course (F1) for English speakers, with the plan of the whole book: a sign painter in Lucknow, his granddaughter, and 20 signs before a wedding.
