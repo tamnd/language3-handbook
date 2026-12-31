@@ -25,3 +25,4 @@ people:
   aissatou: {name: Aïssatou, age: 61, voice: f3, about: "She is Awa's mother and lives in Dakar. She was a teacher. On the screen of her telephone she sees everything, also what you hide."}
   odile: {name: Odile, age: 67, voice: f3, about: "She sells old books at the market. They are cleaner than those of Félix. She says so to each client."}
   felix: {name: Félix, age: 35, voice: m3, about: "He sells old books beside Odile, for less. He has read the bad ones two times."}
+  rochat: {name: Madame Rochat, age: 80, voice: f3, about: "She lives in Lausanne and was a client once. She has eighty-eight boxes, and she has never thrown a paper away."}

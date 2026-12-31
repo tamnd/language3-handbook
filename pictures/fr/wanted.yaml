@@ -13,3 +13,4 @@ face-samir: {show: "a drawn man of 41, French, short black hair, thin beard, dar
 face-aissatou: {show: "a drawn woman of 61, Senegalese, dark skin, yellow and blue headscarf, large glasses, very close to the camera of her telephone, behind her a refrigerator with a postcard", search: [drawing]}
 face-odile: {show: "a drawn woman of 67, French, white hair cut very short, red scarf, white gloves, wipes a book that is already clean", search: [drawing]}
 face-felix: {show: "a drawn man of 35, French, untidy blond hair, scarf of a football supporter without text, a tower of dirty books in his arms, laughs", search: [drawing]}
+face-rochat: {show: "a drawn woman of 80, Swiss, white hair in a neat bun, grey cardigan with a brooch, an old telephone at her ear, behind her a wall of numbered boxes", search: [drawing]}

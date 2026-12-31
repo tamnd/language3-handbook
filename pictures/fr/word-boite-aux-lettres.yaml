@@ -1,0 +1,23 @@
+id: fr/word-boite-aux-lettres
+file: word-boite-aux-lettres.svg
+title: 'Phosphor: mailbox'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a letter box.'
+  vi: 'Biểu tượng: hộp thư.'
+  zh: 图标：信箱。
+people: 'no'
+language: fr
+role: icon
+sha256: 30b0dde3d92102e23ced7b5db7a8a98d34991f6cfae9c17e671c4414fc4d9263
+retrieved: '2026-12-30'
