@@ -1,6 +1,6 @@
 # The story of level B1
 
-This is the plan for level B1: 36 units in two books, for a reader who has finished *The note on the door*. The rules of [story.md](story.md) stay valid, and so does all that [story-a2.md](story-a2.md) has fixed. No unit is written yet. If you must change something, change this file too.
+This is the plan for level B1: 36 units in two books, for a reader who has finished *The note on the door*. The rules of [story.md](story.md) stay valid, and so does all that [story-a2.md](story-a2.md) has fixed. Units 1 to 6 are written, and their facts stand below. If you must change something, change this file too.
 
 The books are `b1-1`, *还*, units 1 to 18, and `b1-2`, *请客* (I invite you), units 19 to 36. The first title is one sign with two readings. As *hái* it means "still", and as *huán* it means "to give back". In book 2 吴奶奶 wrote on her map 我的船还在: my boat is still there.
 
@@ -90,6 +90,16 @@ A real text grows from 400 signs to about 1,000. The first units still read a pa
 | **34. 纸的后面** | The evening of 2 October. 吴奶奶 gives the sisters the paper without a name. They turn it. Three hands, and the last one is that of their mother: 下次我请。 | a story with a turn | 背面, 字迹, 母亲, 抚摸, 颤抖, 流泪, 熟悉, 相似, 生前, 永别, 温柔, 纪念 | read-story, tell-story, question-any |
 | **35. 请客** | The Mid-Autumn Festival. A table through the whole street, and 107 papers hang as lanterns on the boat. Everybody wants to pay. 别还。还了，你们就不来了。 | a talk of five minutes | 中秋节, 月饼, 月亮, 祝酒, 敬, 誓言, 夫妻, 欢呼, 圆, 照亮, 承诺, 永久 | tell-talk, hear-talk, not-at-all |
 | **36. 还** (review, test) | Winter. The boat is a place for stories, and each guest writes a paper: what do I owe, and to whom? 阿明 comes for one bowl and stays. The last page asks the reader: 你欠谁一碗粉？ | the whole level | 开放, 志愿者, 展览, 留言本, 感悟, 意义, 归还, 延续, 陌生人, 缘分, 总结, 起点 | write-text, write-mail, contrast, read-view |
+
+## Facts of units 1 to 6
+
+- **Unit 1, Tuesday, 1 February 2028:** the boat of 吴奶奶 lies between two new ones, and nobody has cleaned it for 22 years. Her rules hang on the door, signed 吴月花. The key hangs on her neck. The iron box is below the bed, and the cat sits behind it. The lamp comes back in unit 5.
+- **Unit 2, 2 February, the 108 papers:** 12 are from the sixties, 41 from the seventies, 38 from the eighties, 14 from the nineties and 3 without a date. 71 have a name, 9 have only a drawing, and 6 are hard to read. One has ten 正 and four lines, 54 bowls. In the evening there are 107: the missing one has no date and no name.
+- **Whom 吴奶奶 remembers in unit 2:** in 1974 a man from the north who wanted no onion, in 1979 阿海, in 1983 a student who forgot his book on the boat.
+- **Unit 3, 3 February:** Wang counts 106 papers with one bowl and one with 54, so 160 bowls at 15 yuan, 2,400 yuan. 阿明 owes Xiaomei seven bowls. 吴奶奶 invites seven people, all of them want to pay the 105 yuan, and she says 不是请你们吃饭吗？ twice, the second time with her eyes on the papers.
+- **Unit 4, 4 and 7 February:** the boat has been on the river for 62 years. The notice asks for the papers by 31 July, and the office answers three days after it has them. The proof was lost in the high water of 1994. The office takes a photo of the young 吴奶奶 with a pot, but it wants the signature of her landlord. She stops smiling at the word 房东.
+- **Unit 5:** Xiaomei has seen the landlord once, when he helped with the chair and had a red face. He is 方东, and his firm is 东方小公司. The contract is from 2013, and the rent never went up. He ordered the wrong part three times, and the fourth time he read the number first. On the back of the paper with 54 bowls stands 东东.
+- **Unit 6, Saturday, 12 February:** his parents worked overtime in a factory. The first bowl was in December 1988 and the last one in the spring of 1989, when the family moved. He said "I have eaten" and his belly was loud. He has come to the house many times and always turned back on the third floor. She knew him by the signature on the contract, puts all 54 red envelopes back into his bag and invites him for Sunday, 13 February. Xiaomei says 你 to him from now on.
 
 ## What must be in it
 
