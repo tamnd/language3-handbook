@@ -1,0 +1,24 @@
+name: ko-from-zh-a2
+target: ko
+learner: zh
+level: A2
+own_name: 한국어
+title: 写给中文读者的韩语
+subtitle: 第一封信
+state: draft
+cover: cover
+narrator: nana
+people:
+  mai: {name: 마이, age: 23, voice: f1, about: "Mai 住 4 号房，窗外就是海。她还是只读前两个字，剩下的靠猜。这个春天，有二十九封信在等她。"}
+  noah: {name: 노아, age: 26, voice: m1, about: "Noah，美国人，教小孩子英语。全家的秘密他都守着，其中一个是他自己的。"}
+  nana: {name: 나나, age: 25, voice: f2, about: "娜娜，你的老乡，来韩国学商科。她写歌，也写家规。什么东西到她手里，都数得一个不差。"}
+  imo: {name: 이모, age: 74, voice: f3, about: "房东，大家都叫她“阿姨”。她去年冬天才识字，如今见到什么字都大声念。只有一封信，她绝口不提。"}
+  taeo: {name: 태오, age: 29, voice: m2, about: "Taeo，从大邱来，住 5 号房，在地铁失物招领处上班。全城的东西他都找得到，自己的伞每星期丢一把。"}
+  sajang: {name: 사장님, age: 66, voice: m2, about: "Mai 打工的面包店老板。话不多，可他有一句话，让 Mai 恨不得钻到柜台底下。"}
+  jeomwon: {name: 점원, age: 38, voice: m1, about: "店员：前几天卖裙子，过几天卖炸鸡。哪位客人他都夸。"}
+  eunju: {name: 은주, age: 55, voice: f4, about: "Eunju，阿姨的女儿，住在首尔。三十年来她寄土豆，也寄信。到今年，她才收到第一封回信。"}
+  seonsaeng: {name: 선생님, age: 31, voice: f2, about: "老师徐智友，Mai 的班和阿姨的班都是她教。她什么都看在眼里，却不说，因为答应过别人。"}
+  uisa: {name: 의사, age: 52, voice: m2, about: "家附近诊所的医生。他开口第一句听着像问路，Noah 也就当问路来回答。"}
+  gwan: {name: 관광객, age: 34, voice: m1, about: "游客，从没有海的地方来。别人指路说的每个字他都记下来，连“吃”也记。"}
+  jigwon: {name: 직원, age: 33, voice: f2, about: "银行职员。她问的正是医生问过的那一句，这回 Noah 答对了一半。"}
+  munyeong: {name: 문영, age: 80, voice: m2, about: "*문영* 爷爷，跟阿姨同班学认字。帽子从不离头，口袋里总有糖。他认得最快的词是“医院”。"}
