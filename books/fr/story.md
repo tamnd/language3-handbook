@@ -75,7 +75,7 @@ Small parts. If one of them must speak in a `talk`, add the person to `book.yaml
 
 - **Hugo**, 18, the grandson of Josette, brings the orders by bicycle. He is always late, and each excuse is better than the last. He writes messages.
 - **Awa**, 34, from Dakar, brings the post. She knows every door of the quarter. *Cette porte n'existe pas*, she says, and she is nearly right.
-- A client from Brussels (unit 11) and the voice of the pharmacy (unit 17) have one page each.
+- Monsieur Claes from Brussels, a client who sells cheese at the market (unit 11), and the voice of the pharmacy (unit 17) have one page each.
 
 **Riri never lies.** All clues lie open. When somebody asks him, he answers with the truth, and nobody hears it. In unit 8 he says *Pas ce soir*, and Hélène answers: no coffee tonight, then. Nobody asks how he knows.
 
@@ -223,56 +223,56 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 11. Combien ?
 
 - Goal: buy food, ask for a price, pay.
-- Happens: Friday. Vy buys lunch for the shop. At the market a client from Brussels says *nonante*, and Vy pays too much, then too little.
-- Pattern: *du pain, de la salade, de l'eau, des tomates*. Second small thing: *Je voudrais, je veux, vous voulez*.
+- Happens: Friday. Vy buys lunch for the shop. Hugo wants fish and has two euros. At the market Monsieur Claes, a client from Brussels who sells cheese, asks *cinq euros nonante*. Vy pays five, greets Monsieur Nonante, hears ninety euros and in the end pays six.
+- Pattern: *du pain, de la salade, de l'eau, des tomates*. Second small thing: *Je voudrais, vous voulez*, and only *de* after *un kilo* and after *pas*.
 - Words: *le pain, l'eau, le fromage, une tomate, le poisson, un kilo, ça coûte, cher / chère, payer, je voudrais, vous voulez, un euro, un sac*.
-- Sound: *pain* and *peu*. Real: a price list and a receipt. Culture: a market in the morning.
+- Sound: *deux euros, trois euros* with a join, and *poisson, poison*. Real: Vy's account of the lunch. Culture: the fish market on the old port.
 - Riri: *Du fromage. Merci.* Elsewhere: *magasiner*.
-- Surprise: the fish is packed in an old poster of the shop, from the year of the photo. The name Vidal is on it, and the R of *Imprimerie* has no foot.
+- Surprise: the fish is packed in an old poster of the shop, from the year of the photo. The name Vidal is on it, with Josette at 22, and one R of *Imprimerie* has no foot. Riri looks at Vy.
 - Covers: a1-buy, a1-du, a1-want.
 
 ### 12. Midi chez Hélène (review)
 
 - Goal: choose from a menu, say what you like.
-- Happens: Saturday 13 June. All eat together. Everybody says what the others like, and everybody is wrong. All words of units 7 to 11 come back.
+- Happens: Saturday 13 June. All eat together. Everybody orders for somebody else, and everybody is wrong: Vy does not like wine, Hugo wants no salad, and Josette does not drink tea but a lot of coffee. The bill is 70 euros, and the coffee of Josette is not on it. Josette has two euros, Hugo zero and a key, Vy eighteen, and Riri puts down a note of 50. Words of units 7 to 11 come back.
 - Pattern: *J'aime le poisson. Je n'aime pas le vin.* Second small thing: *aussi, non plus*.
 - Words: *j'aime, tu aimes, manger, boire, le déjeuner, le plat, le dessert, une salade, le vin, bon / bonne, aussi, non plus, l'addition*.
-- Sound: *j'aime* and *je mange*. Real: the menu. Culture: the bill comes only when one asks for it.
-- Riri: *Moi non plus.* Nobody knows to which question. Elsewhere: *le dîner* at noon.
-- Surprise: Hélène forgets a notebook on the table. On the last page stands *Josette : 412 cafés*.
+- Sound: *dessert, désert*. Real: the menu, where a coffee with *bonjour* still costs 1,80 €. Culture: the bill comes only when one asks for it.
+- Riri: *Moi non plus.* Nobody knows to which question. He means the wine, and he says it five lines late. Elsewhere: *le dîner* at noon.
+- Surprise: Hélène forgets a notebook on the table. On the last page stands *Josette : 412 cafés*. Hélène talks, and says nothing. Josette drinks a coffee and finds it good.
 - Covers: a1-read-menu, a1-aimer, a1-likes, a1-too.
 
 ### 13. Le R cassé
 
 - Goal: say what people do, and what we do together.
-- Happens: Monday 15 June. Vy sets a menu by hand. One R has no foot. She takes the letter, then the poster. The three are the same.
+- Happens: Monday 15 June. Vy sets Hélène's menu by hand. One R has no foot, *comme sur l'affiche du poisson*. *Le poisson a une affiche ?*, asks Hélène. Vy shows Hugo the letter, the poster and the R: the three are the same. They go through everybody. The cat has no hands, and Riri does not talk.
 - Pattern: *je cherche, tu cherches, il cherche, on cherche, ils cherchent*: one sound, five ways to write it. Second small thing: *on* for we.
-- Words: *chercher, trouver, travailler, regarder, parler, on, casser, finir, un mot, une machine, le même / la même, quelqu'un, ensemble*.
-- Sound: the end *-ent* is silent. Real: the page with two mistakes. Culture: a type case, and why capitals stand above.
-- Riri: *Bonne lettre.* He takes the R out of her hand and puts it back.
+- Words: *chercher, trouver, travailler, regarder, parler, on, cassé / cassée, finir, un mot, une machine, le même / la même, quelqu'un, ensemble*.
+- Sound: the end *-ent* is silent. Real: the first proof of the menu, with *poison* and *désert*. Culture: a type case, and why capitals stand above.
+- Riri: *Bonne lettre. Non.* He takes the R out of her hand and puts it back. Vy asks if he looks for an R on her page. *Non*, he says, and it is true: he looks for his own letter, and does not find it in *Josette, Ugo, Élène*.
 - Surprise: the letter was printed here. So it was one of them.
 - Covers: a1-verbs-er, a1-on, a1-verbs-ir, a1-write-self.
 
 ### 14. J'ai dit oui
 
 - Goal: say what you can and must do, and tell a truth about yourself.
-- Happens: Tuesday. Hélène asks Vy what she will play. Play? The case is open: an accordion. The very long question of the interview by telephone was: can you play the accordion on 21 June? Vy tells the truth, and it takes her four sentences.
+- Happens: Tuesday. The fifth lock opens: an accordion. Josette tells everybody that Vy plays on Sunday, and says her very long question of the telephone again. She does not name the date, only *dimanche*. Hélène asks for the song. Later Vy tells Josette the truth in four sentences: *Au téléphone, je n'ai pas compris la question. J'ai dit oui. Je ne sais pas jouer. Et je ne peux pas apprendre en cinq jours !*
 - Pattern: *Je peux, je dois, il faut* with a verb. Second small thing: whole pieces of the past, *j'ai dit oui, je n'ai pas compris*.
 - Words: *je peux, vous pouvez, je dois, il faut, jouer, la musique, l'accordéon, apprendre, j'ai dit, j'ai compris, la question, vrai / vraie, une chanson*.
-- Sound: *je, jouer, question*. Real: a poster for a lesson. Culture: the accordion between Paris, Italy and the ports. Only with a source.
+- Sound: *je joue, je cherche*. Real: a poster for a lesson. Culture: the accordion got its patent in Vienna.
 - Riri: *Donne.* He takes the accordion and looks at it for a long time. Elsewhere: *je ne sais pas* in Belgium.
-- Surprise: Josette laughs until she must sit. *On se dit tu ?*, she says.
+- Surprise: Josette laughs until she must sit. *Et moi, je ne sais pas parler lentement !* *On se dit tu ?*, she says, and Vy has understood the question. From here Vy and Josette say *tu*. Who plays on Sunday? Nobody asks Riri.
 - Covers: a1-can, a1-past-pieces, a1-tell-self.
 
 ### 15. À six heures du matin
 
 - Goal: tell a normal day, say how often.
-- Happens: Wednesday. Hugo says that a voice from the shop wakes the street at six. All tell what they do in the morning, to show that it was somebody else.
+- Happens: Wednesday. Hugo says that a voice from the shop wakes the street at six. All tell what they do in the morning, to show that it was somebody else. Josette has a coffee at Hélène's *tous les jours*, and Hélène repeats only these words. Awa says that the voice never speaks: it goes *hhhhh*, as Vy's box did, and then there is music.
 - Pattern: *Je me lève à sept heures.* Second small thing: *toujours, souvent, parfois, jamais*.
 - Words: *se lever, se laver, se coucher, partir, je fais, je prends, je viens, toujours, souvent, parfois, jamais, tous les jours, tôt, après*.
-- Sound: the *e* that goes: *je m'lève*. Real: the plan of a day. Culture: when shops open and close.
+- Sound: the *e* that goes: *je m'lève*. Real: Hugo's plan of his day, in which he gets up two times. Culture: *Métro, boulot, dodo*.
 - Riri: *Toujours à cinq heures.* It is his answer to "When do you get up?", and nobody writes it down.
-- Surprise: Vy comes at six with her own key. Behind the door somebody plays the accordion, very softly. She does not open.
+- Surprise: On Thursday Vy comes at six with her own key. Behind the door somebody plays the accordion. She does not open. She hears five clicks, goes to Hélène and orders two coffees, one for herself and one *pour quelqu'un*.
 - Covers: a1-reflexive, a1-often, a1-tell-day, a1-own-forms.
 
 ### 16. À gauche, à droite
