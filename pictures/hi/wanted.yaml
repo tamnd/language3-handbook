@@ -23,3 +23,5 @@ word-darvaazaa: {show: "an icon: a door", search: [icon]}
 word-pankhaa: {show: "an icon: a fan", search: [icon]}
 word-din: {show: "an icon: the sun", search: [icon]}
 word-raat: {show: "an icon: the moon and stars", search: [icon]}
+face-band: {show: "a drawn man of 35, Indian, a red band uniform with gold buttons, a big drum before his belly, a wide smile", search: [drawing]}
+word-photo: {show: "an icon: a picture in a frame", search: [icon]}
