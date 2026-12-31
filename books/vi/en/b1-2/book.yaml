@@ -31,3 +31,4 @@ people:
   leo: {name: Leo, age: 8, voice: f2, about: "The grandson of cô Tư lives in Australia. He learned his Vietnamese from Anna on the phone, and now he gives her advice in it."}
   thu: {name: Chị Thu, age: 44, voice: f3, about: "She sells clothes at the mouth of the alley. She asks the question that all have forgotten: what do we eat for those two months?"}
   sau: {name: Chú Sáu, age: 50, voice: m2, about: "He sells fish and says little. Nobody has ever waited until he was ready. Ben waits, for four minutes."}
+  loc: {name: Chú Lộc, age: 52, voice: m2, about: "A builder for forty years. He takes advice from nobody at lunch, and he carries a wall like a cream cake."}
