@@ -26,5 +26,7 @@ word-raat: {show: "an icon: the moon and stars", search: [icon]}
 face-band: {show: "a drawn man of 35, Indian, a red band uniform with gold buttons, a big drum before his belly, a wide smile", search: [drawing]}
 face-shaayar: {show: "a drawn man of 55, Indian, long grey hair, a black waistcoat over a white kurta, one hand in the air because he speaks a poem", search: [drawing]}
 face-sunaar: {show: "a drawn man of 50, Indian, neat grey hair, a small magnifying glass in one eye, a tiny ring between two fingers", search: [drawing]}
+face-rikshaa1: {show: "a drawn man of 40, Indian, thin, a checked cloth round his neck, one hand points forward: after you", search: [drawing]}
+face-rikshaa2: {show: "a drawn man of 45, Indian, short beard, a small cap, one hand on his heart and one hand points forward: after you", search: [drawing]}
 word-photo: {show: "an icon: a picture in a frame", search: [icon]}
 word-dil: {show: "an icon: a heart", search: [icon]}
