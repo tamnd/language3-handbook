@@ -1,2 +1,3 @@
 - Added: units 1 to 6 of the first German book, for Vietnamese speakers.
+- Added: units 1 to 6 of the first German book, for Chinese speakers.
 - Changed: units 5 and 6 of the first German book for English speakers: the bag is out of the story, so that the price is right, and the task with a form names *Wohnort*.
