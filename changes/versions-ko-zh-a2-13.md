@@ -1,1 +1,0 @@
-- Added: Units 13 to 18 of the second Korean course book for Chinese speakers: eleven pots under a roof that leaks, a recipe that seems to ask for Mai by name, half an apple as an excuse, five helpers without one ticket, a pupil of eighty years, and two trains that pass each other.
