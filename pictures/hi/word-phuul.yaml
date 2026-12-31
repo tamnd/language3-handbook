@@ -1,0 +1,23 @@
+id: hi/word-phuul
+file: word-phuul.svg
+title: 'Phosphor: flower'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a flower.'
+  vi: 'Biểu tượng: một bông hoa.'
+  zh: 图标：一朵花。
+people: 'no'
+language: hi
+role: icon
+sha256: f97e3901a7afce79bf6e083eb59d4675a265ae683df630be897fbbf7f5c779c1
+retrieved: '2026-12-31'

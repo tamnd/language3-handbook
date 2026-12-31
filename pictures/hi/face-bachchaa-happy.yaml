@@ -1,0 +1,32 @@
+id: hi/face-bachchaa-happy
+file: face-bachchaa-happy.svg
+title: 'Notionists: बच्चा'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of बच्चा: a child of about 8 with short black hair, a school shirt with a tie and a very serious look. The face is happy.'
+  vi: 'Hình vẽ nét बच्चा (em bé): em bé khoảng 8 tuổi, tóc đen ngắn, mặc áo đồng phục có cà vạt, vẻ mặt rất nghiêm túc. Vẻ mặt vui.'
+  zh: बच्चा（孩子）（线条画）：八岁左右的孩子，黑色短发，穿校服，系领带，表情非常认真。表情高兴。
+people: 'no'
+language: hi
+role: face
+mood: happy
+options:
+  hair: '25'
+  body: '20'
+  nose: '13'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 73c9ef3de329867c55b2fc94d73266b9555a76144bcbd32dd3b8cc7bfa909f45
+retrieved: '2026-12-31'

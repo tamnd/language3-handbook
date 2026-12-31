@@ -1,0 +1,23 @@
+id: en/face-app-surprised
+file: face-app-surprised.svg
+title: 'Drawing: the app'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the app: a telephone with a friendly face on the screen. The face is surprised.'
+  vi: 'Hình vẽ nét ứng dụng dịch: chiếc điện thoại có khuôn mặt vui vẻ trên màn hình. Vẻ mặt ngạc nhiên.'
+  zh: 翻译软件（线条画）：屏幕上有一张笑脸的手机。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+sha256: 7d2d6f855a1bee02fa07fb65ed0865abee81e474a4dd6576739e336a5e93fb9e
+retrieved: '2026-12-31'

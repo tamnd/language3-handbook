@@ -1,0 +1,32 @@
+id: en/body-theo
+file: body-theo.svg
+title: 'Notionists: Theo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cap
+width: 1352
+height: 1462
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Theo: a young bus driver with a cap, a white shirt and a tie, who smiles.'
+  vi: 'Hình vẽ nét Theo: chú tài xế xe buýt trẻ, đội mũ, mặc áo sơ mi trắng, thắt cà vạt, đang cười.'
+  zh: Theo（线条画）：年轻的公交司机，戴帽子，穿白衬衫，系领带，面带微笑。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '05'
+  body: '19'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+sha256: 579ee5c47eba137012e066199936cdc599b277d07176183af3222a5e91445ce4
+retrieved: '2026-12-31'
