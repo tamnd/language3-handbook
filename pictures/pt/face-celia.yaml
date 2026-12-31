@@ -1,0 +1,33 @@
+id: pt/face-celia
+file: face-celia.svg
+title: 'Notionists: Professora Célia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an earring; own drawing of an alarm clock; own drawing of a cord; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Professora Célia: a teacher of about 49 with short grey curls, round glasses on a cord and a clock.'
+  vi: 'Hình vẽ nét cô giáo Célia: cô giáo khoảng 49 tuổi, tóc xoăn ngắn hoa râm, đeo kính tròn có dây, cầm đồng hồ.'
+  zh: 塞莉亚老师（线条画）：四十九岁左右的女老师，花白短卷发，戴挂绳圆眼镜，拿着一个钟。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '33'
+  body: '07'
+  nose: '20'
+  brows: '07'
+  eyes: '05'
+  lips: '21'
+  glasses: '11'
+sha256: f01c40d5b18353a697434856b3eda4d2e907ea9371f9024b01f5a691dead6a4a
+retrieved: '2026-12-31'

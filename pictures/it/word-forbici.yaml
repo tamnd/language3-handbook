@@ -1,0 +1,23 @@
+id: it/word-forbici
+file: word-forbici.svg
+title: 'Phosphor: scissors'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: scissors.'
+  vi: 'Biểu tượng: một cái kéo.'
+  zh: 图标：一把剪刀。
+people: 'no'
+language: it
+role: icon
+sha256: 464048c1a7521d1033daf2b4fa2ded78c39b868f5ef03cf2ffe5f24f13d07944
+retrieved: '2026-12-30'

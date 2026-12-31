@@ -18,7 +18,7 @@ if [ ! -d "$data" ]; then
   git -C "$data.part" checkout -q FETCH_HEAD
   mv "$data.part" "$data"
 fi
-rm -rf dist build/pairs
+rm -rf dist
 mkdir -p dist
 
 # ALL=1 makes each book. Without it, a book that did not change comes from the last release.

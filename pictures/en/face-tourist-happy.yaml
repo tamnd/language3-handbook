@@ -1,0 +1,32 @@
+id: en/face-tourist-happy
+file: face-tourist-happy.svg
+title: 'Notionists: the tourist'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of a hat; own drawing of a camera on a strap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the tourist: a woman with long light hair, a sun hat and a camera, who laughs. The face is happy.'
+  vi: 'Hình vẽ nét nữ khách du lịch: người phụ nữ tóc dài sáng màu, đội mũ rộng vành, đeo máy ảnh, đang cười. Vẻ mặt vui.'
+  zh: 女游客（线条画）：浅色长发的女人，戴遮阳帽，挂着相机，笑着。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '36'
+  body: '13'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 16affe9bc05850048c30027cafb52ecf04042eb06cdd41cc612761470d18c9dc
+retrieved: '2026-12-31'

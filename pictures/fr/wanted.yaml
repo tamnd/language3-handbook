@@ -16,3 +16,7 @@ face-felix: {show: "a drawn man of 35, French, untidy blond hair, scarf of a foo
 face-rochat: {show: "a drawn woman of 80, Swiss, white hair in a neat bun, grey cardigan with a brooch, an old telephone at her ear, behind her a wall of numbered boxes", search: [drawing]}
 face-bruno: {show: "a drawn man of 50, French, shiny black hair, white shirt open at the neck, a red accordion, eyes shut, a very wide smile", search: [drawing]}
 face-meteo: {show: "a drawn woman of 40, French, brown skin, short black hair, headphones, in front of a radio microphone, a wet umbrella over her arm", search: [drawing]}
+face-costa: {show: "a drawn woman of 45, French, olive skin, black hair in a short ponytail, blue work clothes, a big wrench over her shoulder, a drop of water on her nose", search: [drawing]}
+face-machine: {show: "a drawn cash machine in a wall in the sun, its screen and its slot look like a friendly face, one banknote as a tongue", search: [drawing]}
+face-fabre: {show: "a drawn woman of 50, French, brown bob, glasses on a chain, grey jacket, a rubber stamp in one hand, behind a counter with three empty chairs", search: [drawing]}
+face-simone: {show: "a drawn woman of 64, French, short silver hair, a red scarf, black coat, small bag, in her open hand six small metal letters", search: [drawing]}
