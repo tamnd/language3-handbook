@@ -1,0 +1,32 @@
+id: la/face-largus
+file: face-largus.svg
+title: 'Notionists: Largus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Largus: a stout man of about 55 with grey curls and a fine cloak, who opens empty hands.'
+  vi: 'Hình vẽ nét Largus: người đàn ông mập khoảng 55 tuổi, tóc hoa râm xoăn, khoác áo choàng đẹp, xòe hai bàn tay không.'
+  zh: Largus（线条画）：五十五岁左右的胖男人，花白卷发，披着漂亮的披肩，摊开空空的双手。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '40'
+  body: tunic-mantle
+  nose: '04'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 9de713376d101df4cfe5348a6eade6b943b454d2a3f899c2cd7195bb7091ece9
+retrieved: '2026-12-31'

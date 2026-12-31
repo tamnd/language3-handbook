@@ -1,0 +1,33 @@
+id: zh/face-boatman-surprised
+file: face-boatman-surprised.svg
+title: 'Notionists: the boatman'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a rope; own drawing of a hat of leaves
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the boatman: a man with a hat of leaves, a grey moustache and a rope over his shoulder. The face is surprised.'
+  vi: 'Hình vẽ nét ông lái thuyền: người đàn ông đội nón lá, ria mép bạc, vác dây thừng trên vai. Vẻ mặt ngạc nhiên.'
+  zh: 船老大（线条画）：戴斗笠的男人，花白的小胡子，肩上挎着绳子。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '05'
+  body: '13'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: fde1dcb15a40bb17836b16d62335b6730bc79981889b4de06df7ae3f1002b08d
+retrieved: '2026-12-31'

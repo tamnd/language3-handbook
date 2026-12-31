@@ -1,0 +1,33 @@
+id: fr/face-haddad
+file: face-haddad.svg
+title: 'Notionists: Monsieur Haddad'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Monsieur Haddad: a man of about 45 with black hair, a short black beard and the white coat of a pharmacist.'
+  vi: 'Hình vẽ nét Monsieur Haddad: người đàn ông khoảng 45 tuổi, tóc đen, râu đen ngắn, mặc áo choàng trắng của dược sĩ.'
+  zh: Monsieur Haddad（线条画）：四十五岁左右的男人，黑头发，短黑胡子，穿药剂师的白大褂。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: '35'
+  body: '16'
+  nose: '19'
+  brows: '10'
+  eyes: '05'
+  lips: '21'
+  beard: 08
+sha256: 0e29ea791ab0745b0eb183b209793881ab1de5c95f1d46ee3c4640baacde5f48
+retrieved: '2026-12-31'

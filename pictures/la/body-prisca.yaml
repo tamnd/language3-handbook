@@ -1,0 +1,33 @@
+id: la/body-prisca
+file: body-prisca.svg
+title: 'Notionists: Prīsca'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age
+width: 1575
+height: 1392
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Prīsca: a woman of about 60 with a shawl over her head, who tells a secret.'
+  vi: 'Hình vẽ nét Prīsca: người phụ nữ khoảng 60 tuổi, trùm khăn choàng, đang kể chuyện bí mật.'
+  zh: Prīsca（线条画）：六十岁左右的女人，头上披着披巾，正在讲一个秘密。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '63'
+  body: tunic
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+  gesture: pointLongArm
+sha256: c490bb759eded81fc396730604f1e553c4c07b7a76de55cd7ad2d4ba8bd0d855
+retrieved: '2026-12-31'

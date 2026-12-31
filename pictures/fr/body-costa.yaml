@@ -1,0 +1,32 @@
+id: fr/body-costa
+file: body-costa.svg
+title: 'Notionists: Madame Costa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a wrench
+width: 1360
+height: 1430
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Madame Costa: a plumber of about 45 with a black ponytail and a large wrench.'
+  vi: 'Hình vẽ nét bà Costa: người phụ nữ thợ ống nước khoảng 45 tuổi, tóc đen buộc đuôi ngựa, cầm cờ lê lớn.'
+  zh: 科斯塔女士（线条画）：四十五岁左右的女水管工，黑色马尾，拿着大扳手。
+people: 'no'
+language: fr
+role: body
+mood: normal
+options:
+  hair: '39'
+  body: '13'
+  nose: '05'
+  brows: '07'
+  eyes: '05'
+  lips: '21'
+sha256: a1a657881ffbcf98317967323004c4b906026ded0fa3a468bb34381fe781a5a2
+retrieved: '2026-12-31'

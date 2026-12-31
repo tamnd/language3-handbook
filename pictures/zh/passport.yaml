@@ -1,0 +1,22 @@
+id: zh/passport
+file: passport.svg
+title: 'Drawing: passport'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a passport with a globe on it.'
+  vi: 'Biểu tượng: quyển hộ chiếu có hình quả địa cầu.'
+  zh: 图标：封面上有地球的护照。
+people: 'no'
+language: zh
+role: icon
+sha256: 227ff40bcaea428f3208ebdf1fc13a131cf174fa7ab7539dcd8c30c6945f85b6
+retrieved: '2026-12-31'

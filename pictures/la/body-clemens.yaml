@@ -1,0 +1,34 @@
+id: la/body-clemens
+file: body-clemens.svg
+title: 'Notionists: Clēmēns'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 1578
+height: 1436
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Clēmēns: a man of about 48 with black hair, a short black beard and a mantle, who holds up a finger and talks loud.'
+  vi: 'Hình vẽ nét Clēmēns: người đàn ông khoảng 48 tuổi, tóc đen, râu cằm đen ngắn, khoác áo choàng, giơ một ngón tay và nói to.'
+  zh: Clēmēns（线条画）：四十八岁左右的男人，黑头发，下巴留着黑胡子，披着披风，举着一根手指大声说话。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '18'
+  body: tunic-mantle
+  nose: '12'
+  brows: 08
+  eyes: '05'
+  lips: '25'
+  beard: '12'
+  gesture: pointLongArm
+sha256: 92aa368fb600223b981234dc1f4d776dfd3102d2b0d92b0f84fa171976fa0924
+retrieved: '2026-12-31'

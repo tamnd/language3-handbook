@@ -1,0 +1,32 @@
+id: la/face-valens-surprised
+file: face-valens-surprised.svg
+title: 'Notionists: Valens'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Valens: an old soldier with short white hair and a dark cloak. The face is surprised.'
+  vi: 'Hình vẽ nét Valens: người lính già tóc bạc ngắn, khoác áo choàng sẫm màu. Vẻ mặt ngạc nhiên.'
+  zh: Valens（线条画）：白色短发的老兵，披着深色斗篷。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '55'
+  body: cloak
+  nose: '11'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 2c2cb37e17d6e2b6576b6bb3661ac33f9a38162a503e97c3056b8f359b7b30a2
+retrieved: '2026-12-31'

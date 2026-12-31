@@ -1,0 +1,22 @@
+id: ko/word-oi
+file: word-oi.svg
+title: 'Drawing: cucumber'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a cucumber and a slice of it.'
+  vi: 'Biểu tượng: một quả dưa chuột và một lát dưa.'
+  zh: 图标：一根黄瓜和一片黄瓜。
+people: 'no'
+language: ko
+role: icon
+sha256: 38213ddee5fb18e995180370dfeae06ba09a2b7811150b54125577464c75d03b
+retrieved: '2026-12-31'

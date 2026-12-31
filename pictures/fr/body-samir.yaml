@@ -1,0 +1,33 @@
+id: fr/body-samir
+file: body-samir.svg
+title: 'Notionists: Samir'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cap
+width: 1352
+height: 1462
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Samir: a man of about 41 with the cap of a train conductor, a short black beard and a tie.'
+  vi: 'Hình vẽ nét Samir: người đàn ông khoảng 41 tuổi, đội mũ nhân viên tàu, râu đen ngắn, thắt cà vạt.'
+  zh: Samir（线条画）：四十一岁左右的男人，戴列车员帽子，短黑胡子，系领带。
+people: 'no'
+language: fr
+role: body
+mood: normal
+options:
+  hair: '05'
+  body: '20'
+  nose: '10'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  beard: '12'
+sha256: c1f3b665b7392225739f6d8204277e422977e2374dd128efdaff8b7772debfd5
+retrieved: '2026-12-31'
