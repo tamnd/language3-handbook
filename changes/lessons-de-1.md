@@ -1,0 +1,2 @@
+- Added: the levels of German, A1 to C2, the plan of the first German book, and its units 1 to 3 for English speakers.
+- Added: German in the press: the colour of the book, the articles in the check of the method, and the order of the words with ß as ss.

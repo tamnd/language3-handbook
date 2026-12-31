@@ -5,9 +5,19 @@ face-lan: {show: a drawn girl of 16 in a school shirt, search: [drawing]}
 face-tu: {show: "a drawn woman of 55 with short hair and a flowered shirt, who smiles", search: [drawing]}
 face-khoa: {show: "a drawn man of 36 with glasses and a neat shirt, who holds a measuring tape", search: [drawing]}
 face-thao: {show: "a drawn woman of 27 with long hair in a tail, who holds a microphone", search: [drawing]}
+face-hai: {show: "a drawn man of 60, thin, with short grey hair and a warm shirt, who smiles a little", search: [drawing]}
+face-taixe: {show: "a drawn man of 30 with a cap, who looks out of the window of his car", search: [drawing]}
+face-chin: {show: "a drawn woman of 66 with grey hair and a red hat, who smiles", search: [drawing]}
+face-tam: {show: "a drawn man of 40 with a farmer's hat and a sunburnt face", search: [drawing]}
+face-motam: {show: "a drawn woman of 38 with a scarf round her neck, who looks sure of herself", search: [drawing]}
+face-dung: {show: "a drawn woman of 50 with a neat jacket, who holds a sheet of paper", search: [drawing]}
 tra: {show: a glass of Vietnamese iced tea, search: [trà đá, Vietnam iced tea glass]}
 sua-dac: {show: thick sweet milk that runs from a can or a spoon, search: [sữa đặc, sweetened condensed milk]}
 da: {show: ice cubes or crushed ice in a glass, search: [ice cubes glass, nước đá]}
 duong: {show: white or brown sugar in a bowl, search: [sugar bowl, đường]}
 banh-mi: {show: one filled bánh mì, search: [bánh mì Sài Gòn, bánh mì thịt]}
 ly: {show: an empty glass as street cafés in Vietnam use it, search: [ly thuỷ tinh, drinking glass Vietnam]}
+tu-lanh-tren-ban: {show: "a small fridge on a table in a room with water on the floor", search: [flood kitchen fridge table, tủ lạnh ngập nước]}
+quat-giua-hai-ban: {show: "one standing fan between two café tables", search: [standing fan café tables, quạt cây quán cà phê]}
+vit-tren-bang: {show: "a duck that stands on an old wooden board in the mud of a river bank", search: [duck mud river, vịt bờ sông]}
+pha-nho: {show: "a small river ferry with people and motorbikes in the Mekong delta", search: [phà miền Tây, Mekong ferry small]}
