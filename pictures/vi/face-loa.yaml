@@ -1,0 +1,23 @@
+id: vi/face-loa
+file: face-loa.svg
+title: 'Drawing: a loudspeaker'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a loudspeaker: a loudspeaker on a pole, with waves of sound.'
+  vi: 'Hình vẽ nét cái loa: cái loa trên cột, đang phát ra tiếng.'
+  zh: 广播喇叭（线条画）：柱子上的喇叭，正发出声音。
+people: 'no'
+language: vi
+role: face
+mood: normal
+sha256: 0a0c5d77aab7382f1b5a58ee052b78f212d88f6819e6f79c8870ceae95d22268
+retrieved: '2026-12-31'
