@@ -1,0 +1,33 @@
+id: la/body-figulus
+file: body-figulus.svg
+title: 'Notionists: the old potter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age; own drawing of an apron
+width: 1346
+height: 1503
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the old potter: an old man with white curls, a white moustache and an apron over his tunic.'
+  vi: 'Hình vẽ nét ông thợ gốm: ông cụ tóc bạc xoăn, ria mép bạc, đeo tạp dề ngoài áo dài La Mã.'
+  zh: 老陶工（线条画）：白色卷发、白胡子的老人，古罗马长衣外面围着围裙。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '22'
+  body: tunic
+  nose: '20'
+  brows: '12'
+  eyes: '04'
+  lips: '23'
+  beard: '10'
+sha256: 177ab04eeee29a5e834881681215eb7f926d234b13b6f3adccdf9dfafc9cc037
+retrieved: '2026-12-31'

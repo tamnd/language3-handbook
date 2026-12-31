@@ -1,0 +1,23 @@
+id: en/sandwich
+file: sandwich.svg
+title: 'Lucide: sandwich'
+author: Lucide Icons and Contributors
+source: https://github.com/lucide-icons/lucide
+licence: ISC
+licence_url: https://github.com/lucide-icons/lucide/blob/main/LICENSE
+made_with: lucide-static 1.97.0
+changes: Size and line as the other icons
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a sandwich.'
+  vi: 'Biểu tượng: một cái bánh sandwich.'
+  zh: 图标：一个三明治。
+people: 'no'
+language: en
+role: icon
+sha256: 77632dd809f84f044155f7daf606f2cfa1e3869ffe1ae247c451a1a3ff4ffdb2
+retrieved: '2026-12-31'

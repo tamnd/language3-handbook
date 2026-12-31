@@ -1,0 +1,32 @@
+id: fr/face-odile
+file: face-odile.svg
+title: 'Notionists: Odile'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an earring
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Odile: a woman of about 67 with very short white hair and a scarf.'
+  vi: 'Hình vẽ nét Odile: người phụ nữ khoảng 67 tuổi, tóc bạc cắt rất ngắn, quàng khăn.'
+  zh: Odile（线条画）：六十七岁左右的女人，白发剪得很短，围着围巾。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: '55'
+  body: '12'
+  nose: '16'
+  brows: 09
+  eyes: '05'
+  lips: '22'
+sha256: a8aed1114087a5cbab6557e0204eb801b8fcee455ee1f1938697908ffeba3549
+retrieved: '2026-12-31'

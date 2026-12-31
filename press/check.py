@@ -8,9 +8,11 @@ import pathlib
 import re
 import sys
 
+from . import strokes
 from .book import Book
 from .lesson import FIRST_LEVELS, SKILLS, LessonError, fields, plain, song_parts, task_parts, write_parts
 from .puzzle import square
+from .script import TALL, faults as typing
 
 REAL = ("sign", "menu", "chat", "ticket", "note")
 EVERY = ("talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
@@ -41,6 +43,9 @@ def faults(book, lesson):
         yield 1, f"{new} new words; a unit has 12 to 16"
     if not 4 <= kinds["exercise"] <= 8:
         yield 1, f"{kinds['exercise']} exercises; a unit has five to seven"
+    if book.target in TALL:
+        lines = [(1, str(lesson.head.get("title", "")))] + [(b.line + i, y) for b in lesson.blocks for i, x in enumerate([" ".join([b.title, *b.args]), *b.lines]) for y in (x if isinstance(x, list) else [x])]
+        yield from ((n, message) for n, x in lines for message in typing(x, book.target))
     for b in lesson.blocks:
         rows = [(b.line + i, x) for i, x in enumerate(b.lines, 1) if isinstance(x, str) and x.strip()]
         if b.kind == "talk":
@@ -67,6 +72,10 @@ def faults(book, lesson):
         elif b.kind == "mistake":
             if sorted(x.split(": ")[0] for _, x in rows) != ["no", "why", "yes"]:
                 yield b.line, "a mistake has the lines no, yes and why"
+        elif b.kind == "say":
+            for n, x in rows[1:] if len(rows) > 1 else rows:
+                if " | " not in x:
+                    yield n, "this line is not a pair, `word | word`, so it goes into the text above; only the first line can be an instruction"
         elif b.kind == "tones":
             for n, x in rows:
                 if not re.fullmatch(r"[1-5](\.\d)?( [1-5](\.\d)?)+", fields(x, 4)[3]):
@@ -104,6 +113,9 @@ def faults(book, lesson):
             yield b.line, "a text to write has an example for the key"
         elif b.kind == "role" and sum(not x.startswith("- ") for _, x in rows) != 2:
             yield b.line, "a role play has two cards"
+        elif b.kind == "strokes":
+            for message in strokes.faults(b.lines, book.target):
+                yield b.line, message
         elif b.kind == "puzzle":
             try:
                 square([plain(x.split(" | ")[0]) for _, x in rows if " | " in x])

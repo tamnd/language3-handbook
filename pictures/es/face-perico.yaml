@@ -1,0 +1,23 @@
+id: es/face-perico
+file: face-perico.svg
+title: 'Drawing: Capitán, a parrot'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Capitán, a parrot: a proud parrot with a big dark beak and a crest.'
+  vi: 'Hình vẽ nét Capitán, con vẹt: con vẹt kiêu hãnh, mỏ to sẫm màu, có mào.'
+  zh: 鹦鹉 Capitán（线条画）：一只神气的鹦鹉，深色的大嘴，头上有冠羽。
+people: 'no'
+language: es
+role: face
+mood: normal
+sha256: a42776cba9bd132f1055cf46c9b00f710d2195d612a0b7ea09d6f5591355480b
+retrieved: '2026-12-31'

@@ -1,4 +1,0 @@
-- Changed: Units 14 and 17 of the second Latin course book are shorter.
-- Changed: Units 13 to 18 of the second Latin course book: corrections from a second reading, with the rule for *-errimus*, the full text of a wall in Pompeii, and two long vowels.
-- Added: Units 19 to 24 of the second Latin course book (A2) for English speakers. The book is complete.
-- Added: The plan of the first B1 book of Latin, with 18 units.

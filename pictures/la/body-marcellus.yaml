@@ -1,0 +1,32 @@
+id: la/body-marcellus
+file: body-marcellus.svg
+title: 'Notionists: Mārcellus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of an apron
+width: 1346
+height: 1491
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mārcellus: a baker of about 28 with dark curls and an apron, with an open, tired face.'
+  vi: 'Hình vẽ nét Mārcellus: thợ làm bánh khoảng 28 tuổi, tóc sẫm màu xoăn, mặc tạp dề, nét mặt cởi mở mà mệt mỏi.'
+  zh: Mārcellus（线条画）：二十八岁左右的面包师，深色卷发，围着围裙，神情坦率又疲倦。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: 09
+  body: tunic
+  nose: '05'
+  brows: '12'
+  eyes: '04'
+  lips: '22'
+sha256: 977e8f833e7a0f39e4b55f6a6abadb4a89f1c01883685f2ef0ce539d63b29633
+retrieved: '2026-12-31'

@@ -13,7 +13,7 @@ Each course has one book for each level. This folder says what a level must hold
 
 A book is in `books/<target>/<learner>/<level>/`, and its name is `<target>-from-<learner>-<level>`: the book in `books/zh/vi/a1/` is `zh-from-vi-a1`. The levels are `a1`, `a2`, `b1`, `b2`, `c1` and `c2`. A level with two books has two parts: `b1-1` and `b1-2`. The two parts together must hold the level.
 
-Sindarin has no standard, so its levels are `f1` and `f2`: our own first and second level. We do not call them A1 and A2.
+A language without a standard or an official examination has our own levels, `f1` to `f4`. Sindarin has `f1` and `f2`. Hindi has all four. They lie near A1, A2, B1 and B2, but we do not call them so. A level with two books has the parts `f3-1` and `f3-2`.
 
 ## The standard for each language
 
@@ -27,9 +27,11 @@ The base for all is the [CEFR](https://www.coe.int/en/web/common-european-framew
 | Portuguese | CAPLE (Universidade de Lisboa): ACESSO, CIPLE, DEPLE, DIPLE, DAPLE and DUPLE, A1 to C2; and Celpe-Bras (Inep, Brazil) | list of CAPLE, read in December 2026; edital of Celpe-Bras for 2026/2, July 2026 | CAPLE has one examination for each level, for the Portuguese of Portugal. Celpe-Bras is one examination with four results. Its first result, *Intermediário*, lies near B1, so Brazil has no examination for A1 and A2. We teach the forms of Brazil first and mark those of Portugal |
 | French | DELF A1 to B2 and DALF C1 and C2 (France Éducation international) | pages read in December 2026 | One examination for each level. The learner needs 50 of 100 points, and some points in each part. We teach the French of France first and mark the forms of Belgium, Switzerland, Québec and West Africa |
 | Italian | the *Profilo della lingua italiana* (Spinelli and Parizzi, 2010); CILS (Università per Stranieri di Siena), CELI (Università per Stranieri di Perugia) and PLIDA (Società Dante Alighieri), A1 to C2 | tables of grammar of the Profilo; profile of CILS A1 and leaflet of CELI, read in December 2026; syllabus of PLIDA 2021/22 | Each of the three has one examination for each level. The Profilo stops at B2. CILS A1 asks for the *passato prossimo*. The Profilo has it in A2, and so do we |
+| German | Goethe-Zertifikat A1 to C2 (Goethe-Institut), ÖSD Zertifikat A1 to C2 (Austria), telc Deutsch A1 to C2, and TestDaF for universities | description and word list of A1, word lists of A2 and B1, sample examinations of A2 to C2, read in December 2026 | Goethe, ÖSD and telc have one examination for each level. TestDaF is one examination with points from B2 to C1. The word list of B1 marks the words of Germany, Austria and Switzerland as equal. We teach the standard German of Germany first and mark the other two |
 | Chinese | HSK, levels 1 to 9 | syllabus of November 2025, in use from July 2026 | The syllabus names no CEFR level. The match below is an estimate of others |
 | Japanese | JLPT, and the JF Standard | report of results with CEFR levels, from December 2025 | The JLPT tests no speaking and no writing. The CEFR level in its report is for listening and reading |
 | Korean | TOPIK, levels 1 to 6, and the standard curriculum for Korean (국제 통용 한국어 표준 교육과정) | table of TOPIK and CEFR, 28 December 2023; article on the curriculum, 2018 | The [table of NIIED](https://www.topik.com.tw/upload/newsDoc/202401081118175oVO.pdf), the institute behind TOPIK, links them one to one: TOPIK 1 is A1, 2 is A2, 3 is B1, 4 is B2, 5 is C1 and 6 is C2. TOPIK I tests no writing, and speaking is a separate examination |
+| Hindi | the interview of ACTFL tests speaking in Hindi, on the scale of ACTFL and not of the CEFR | list of languages of the interview, December 2026 | We found no official examination with CEFR levels, so we use `f1` to `f4`. The estimate: `f1` is near A1, `f2` near A2, `f3` near B1 and `f4` near B2 |
 | Esperanto | examinations of UEA with the CEFR (KER in Esperanto) | page of 2025 with B1, B2, C1 and C2 | No examination for A1 and A2 |
 | Latin | ALIRA with the scale of ACTFL, and the certificates of Euroclassica (*Vestibulum* and *Ianua*) | pages read in December 2026 | They test reading. Euroclassica gives no CEFR level. We found no examination for speaking |
 | Sindarin | none | none | No standard, no examination, and nobody who grew up with it |
@@ -45,7 +47,7 @@ How they lie beside each other:
 | C1 | bậc 5 | C1 Advanced, IELTS from about 7 | HSK 6 | N1 from 142 | TOPIK 5 | KER C1 | Advanced High to Superior |
 | C2 | bậc 6 | C2 Proficiency, IELTS from 8.5 | HSK 7 to 9 | none | TOPIK 6 | KER C2 | Distinguished |
 
-Spanish needs no column: each DELE examination has the name of its CEFR level. Portuguese needs none either: CAPLE has one examination for each level from A1 to C2. French needs none: the names of DELF and DALF have the CEFR level in them. The four results of Celpe-Bras are *Intermediário*, *Intermediário Superior*, *Avançado* and *Avançado Superior*. Schools and a course plan of the foreign ministry of Brazil put them beside B1, B2, C1 and C2. This is an estimate: the edital of Inep names no CEFR level. Italian needs no column: CILS, CELI and PLIDA have one examination for each level, and CELI counts from CELI Impatto (A1) and CELI 1 (A2) to CELI 5 (C2).
+Spanish needs no column: each DELE examination has the name of its CEFR level. Portuguese needs none either: CAPLE has one examination for each level from A1 to C2. French needs none: the names of DELF and DALF have the CEFR level in them. The four results of Celpe-Bras are *Intermediário*, *Intermediário Superior*, *Avançado* and *Avançado Superior*. Schools and a course plan of the foreign ministry of Brazil put them beside B1, B2, C1 and C2. This is an estimate: the edital of Inep names no CEFR level. Italian needs no column: CILS, CELI and PLIDA have one examination for each level, and CELI counts from CELI Impatto (A1) and CELI 1 (A2) to CELI 5 (C2). German needs none: the names of the examinations of Goethe, ÖSD and telc have the CEFR level in them.
 
 This table helps to find a level. It does not say that a person who has read our book passes the examination. No examination body has read or approved our books. Do not write "HSK 1 book" or "passes N5" on a cover.
 
@@ -55,12 +57,14 @@ This table helps to find a level. It does not say that a person who has read our
 | --- | --- | --- |
 | English, Spanish, Chinese, Vietnamese | C2 | An official frame or an examination describes this level |
 | French | C2 | DALF C2 is an examination at this level. The writers of our C2 book need people who write in French as editors, and we have none yet |
+| German | C2 | Goethe and ÖSD examine C2. The writers of our C2 book need people who write in German as editors, and we have none yet |
 | Japanese | C2 | The CEFR describes it. But the last level with a report is C1, so nobody can check our C2 against an examination |
 | Esperanto | C2 | UEA examines it. Texts for it are fewer than for a large language |
 | Portuguese | C1 for now | DUPLE of CAPLE and *Avançado Superior* of Celpe-Bras lie at C2. But a C2 workshop needs two groups of people who write in Portuguese as editors, one in Brazil and one in Portugal, and we have none |
 | Italian | C1 for now | CILS QUATTRO, CELI 5 and PLIDA C2 examine C2. But a C2 workshop needs people who write in Italian as editors, and we have none |
 | Korean | C1 for now | TOPIK 6 goes with C2, but a C2 workshop needs people who write in Korean as editors, and we have none |
 | Latin | C1, and reading comes first | There is enough to read for a whole life. But nobody speaks it from birth, and we found no examination that tests speaking. "C2 in Latin" would be a claim that nobody can check |
+| Hindi | `f4`, near B2 | From `f3` only people write the books, and we have no editors in India yet |
 | Sindarin | the second level | Tolkien left about 1,400 words, and many words of daily life are not among them. More levels would teach words that we or other fans made |
 
 ## The size of a level
@@ -76,7 +80,7 @@ All numbers count from zero, so A2 includes A1. "Use" means words from the word 
 | C1 | 2 | 32 | 25 |
 | C2 | 1 | 12 longer workshops with real texts | no number |
 
-Vietnamese, English, Spanish, French, Chinese, Japanese and Esperanto have this shape. Portuguese, Italian, Korean and Latin have it up to C1. Sindarin has two books with 20 units.
+Vietnamese, English, Spanish, French, German, Chinese, Japanese and Esperanto have this shape. Portuguese, Italian, Korean and Latin have it up to C1. Sindarin has two books with 20 units. Hindi has the shape of A1 to B2 for `f1` to `f4`, with fewer new words in the first two books, because each unit brings letters too.
 
 | Language | Words to use, A1 / A2 / B1 / B2 / C1 | Words to know, A1 / A2 / B1 / B2 / C1 / C2 | Signs |
 | --- | --- | --- | --- |
@@ -86,9 +90,11 @@ Vietnamese, English, Spanish, French, Chinese, Japanese and Esperanto have this 
 | French | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,500 / 4,500 / 7,000 / open | the 26 letters, the marks, *ç* and *œ*, in A1 |
 | Portuguese | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,500 / 4,500 / 7,000 | the 26 letters, the marks and *ç*, in A1 |
 | Italian | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,500 / 4,500 / 7,000 | the 21 letters, the five letters of guests (j, k, w, x, y) and the marks on the last letter, in A1 |
+| German | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,500 / 4,500 / 7,000 / open | the 26 letters, *ä*, *ö*, *ü* and *ß*, in A1 |
 | Chinese | 280 / 620 / 1,250 / 2,000 / 2,800 | 500 / 1,000 / 2,200 / 4,000 / 6,500 / 11,000 | to write 160 / 320 / 550 / 800 / 1,000 / 1,200, to read 300 / 500 / 1,000 / 1,900 / 2,600 / 3,100 |
 | Japanese | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,800 / 5,500 / 9,000 / open | all kana in A1; kanji to read 100 / 300 / 650 / 1,100 / 2,136 |
 | Korean | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,300 / 2,800 / 5,000 / 8,000 | all letters of Hangul by unit 5 of A1 |
+| Hindi | 235 / 560 / 1,200 / 1,900 in its four levels | 500 / 1,100 / 2,500 / 4,000 | all letters of Devanagari by unit 10 of the first book |
 | Esperanto | 280 / 620 / 1,100 / 1,600 / 2,200 | 500 / 900 / 1,800 / 3,000 / 4,500 / open | the 28 letters, in A1 |
 | Latin | 280 / 620 / 1,000 / 1,500 / 2,000 | 450 / 900 / 1,500 / 2,800 / 4,500 | the letters and the long marks, in A1 |
 | Sindarin | 270 / 510 in its two levels | 330 / 650 | the Latin letters, and 30 to 40 signs of the tengwar |
@@ -127,7 +133,7 @@ levels:
 
 `can` has the skills of the CEFR: `listen`, `read`, `talk` (with a person), `tell` (alone), `write` and, from B1, `mediate` (help other people to understand a text or each other). The CEFR has lines for mediation at A1 and A2 too. We begin at B1, because before it a beginner has enough to do. `points` are the grammar points in the order of teaching. A later unit can use a point again, but no unit should use a point long before its place. B1 to C2 also have `texts`: the kinds of text that the learner reads and writes.
 
-A1 and A2 are complete. B1 to C2 are a plan: the writer of such a book adds points before the first unit.
+A1 and A2 are complete, and so are `f1` and `f2`. B1 to C2, and `f3` and `f4` of Hindi, are a plan: the writer of such a book adds points before the first unit.
 
 The can-do lines are ours. We wrote them after we had read the CEFR, and we did not copy its lines. The CEFR and its Companion Volume, the HSK syllabus and the Cambridge lists have owners. Read them, name them, compare with them, but do not copy their lines or lists into this repository.
 
@@ -165,13 +171,16 @@ Read in December 2026, if nothing else is written.
 - Università per Stranieri di Siena, [profile of CILS A1](https://assets-eu-01.kc-usercontent.com/99f47ed3-7cfa-0152-8108-13325e6bcd07/85787f9a-1dd6-4591-a997-0b78d13a5d79/Livello%20CILS%20A1.pdf). The names and levels of the other CILS examinations: [Istituto Italiano di Cultura in Lyon](https://iiclione.esteri.it/it/lingua-e-cultura/certificazioni/).
 - Università per Stranieri di Perugia, [leaflet of the certificates](https://www.unistrapg.it/sites/default/files/docs/international/unistrrapg-certifications.pdf) with the levels of CELI, and the [syllabus for A1 of the four Italian bodies](https://www.unistrapg.it/sites/default/files/docs/certificazioni/sillabo-4-enti-A1.pdf).
 - Società Dante Alighieri, [syllabus of PLIDA](https://cms.plida.dante.global/wp-content/uploads/2022/11/Sillabo_della_certificazione_PLIDA-1.pdf), 2021/22.
+- Goethe-Institut, [description of Goethe-Zertifikat A1](https://www.goethe.de/pro/relaunch/prf/en/Pruefungsziele_Testbeschreibung_A1_SD1.pdf) with its list of grammar and actions, and the [word list of A1](https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf). We compared our order with them and copied no list. For A2 and B1 we read the word lists too, and for A2 to C2 one sample examination each, for the parts and the times. The sample of C1 is from 2014, so we give no times for C1.
+- [ÖSD](https://www.osd.at) and [telc](https://www.telc.net), pages with the names of their examinations. TestDaF: [page in the German Wikipedia](https://de.wikipedia.org/wiki/TestDaF) and [testdaf.de](https://www.testdaf.de).
 - 국립국제교육원 (NIIED), [table of TOPIK and CEFR](https://www.topik.com.tw/upload/newsDoc/202401081118175oVO.pdf), 28 December 2023, in the copy of the examination centre in Taiwan. The site of TOPIK itself did not open.
 - 김정숙 and 이정희, [the parts and the content of the standard curriculum for Korean](https://www.korean.go.kr/nkview/nklife/2018_2/28_0203.pdf), 새국어생활 28-2, 2018. It gives the number of words and grammar points of each level, not the lists.
 - National Institute of Korean Language, [list of words for learners](https://www.korean.go.kr/front/etcData/etcDataView.do?mn_id=46&etc_seq=71), 2003, 5,965 entries.
 - Thông tư 17/2015/TT-BGDĐT, read on two pages with laws ([luatvietnam.vn](https://luatvietnam.vn/giao-duc/thong-tu-17-2015-tt-bgddt-bo-giao-duc-va-dao-tao-97909-d1.html) and [hoatieu.vn](https://hoatieu.vn/thong-tu-17-2015-tt-bgddt-ban-hanh-khung-nang-luc-tieng-viet-dung-cho-nguoi-nuoc-ngoai-101817)), not in the state gazette.
+- Language Testing International, [the ACTFL interview](https://www.languagetesting.com/oral-proficiency-interview-opi), with Hindi in its list of languages.
 - UEA examinations: [edukado.net](https://edukado.net/ekzamenoj/ker/).
 - [Euroclassica](https://euroclassica.eu/eccl/), ACTFL for [ALIRA](https://www.actfl.org/assessments/k-12-assessments/alira), and the [table between the scale of ACTFL and the CEFR](https://www.actfl.org/uploads/files/general/Assigning_CEFR_Ratings_To_ACTFL_Assessments.pdf).
 - Cambridge English, [vocabulary list of A2 Key](https://www.cambridgeenglish.org/images/506886-a2-key-2020-vocabulary-list.pdf), August 2025, and the [IELTS page about the CEFR](https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr).
 - [Eldamo](https://eldamo.org) by Paul Strack: 1,396 Sindarin words, 944 names and 119 phrases in the lists of Tolkien's later years.
 
-**Not opened.** The JF Standard: its site is closed until 4 January 2027. The JLPT site is closed too, so the levels of the JLPT come from the news page above. The hours of Goethe and Cambridge on their own pages, and the pages of the FSI, did not open. The guidelines of CILS (*Linee guida CILS*, 2009) did not open, so we read only its profile of A1. For French we did not read the reference level descriptions of Beacco and Porquier (Didier, A1 in 2007), which are books.
+**Not opened.** The JF Standard: its site is closed until 4 January 2027. The JLPT site is closed too, so the levels of the JLPT come from the news page above. The hours of Goethe and Cambridge on their own pages, and the pages of the FSI, did not open. The guidelines of CILS (*Linee guida CILS*, 2009) did not open, so we read only its profile of A1. For French we did not read the reference level descriptions of Beacco and Porquier (Didier, A1 in 2007), which are books. For German we did not read *Profile deutsch*, which is a book.

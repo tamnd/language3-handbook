@@ -1,0 +1,33 @@
+id: la/face-argus-surprised
+file: face-argus-surprised.svg
+title: 'Notionists: Argus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of the eyes
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Argus: a man of about 35 with thick black hair, a moustache and closed eyes, in a plain tunic. The face is surprised.'
+  vi: 'Hình vẽ nét Argus: người đàn ông khoảng 35 tuổi, tóc đen dày, có ria mép, nhắm mắt, mặc áo dài La Mã đơn giản. Vẻ mặt ngạc nhiên.'
+  zh: Argus（线条画）：三十五岁左右的男人，黑发浓密，留着小胡子，闭着眼睛，穿朴素的古罗马长衣。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '52'
+  body: tunic
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '07'
+sha256: 56c9108bab63b24c004ce1610b37f8e0801321f37e618abd324a7e0c6ddc23e6
+retrieved: '2026-12-31'

@@ -1,0 +1,33 @@
+id: fr/body-claes
+file: body-claes.svg
+title: 'Notionists: Monsieur Claes'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of an apron
+width: 1334
+height: 1413
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Monsieur Claes: a man of about 52 with light hair, a light beard, a shirt and an apron.'
+  vi: 'Hình vẽ nét Monsieur Claes: người đàn ông khoảng 52 tuổi, tóc và râu sáng màu, mặc áo sơ mi và tạp dề.'
+  zh: Monsieur Claes（线条画）：五十二岁左右的男人，浅色头发，浅色胡子，穿衬衫，围着围裙。
+people: 'no'
+language: fr
+role: body
+mood: normal
+options:
+  hair: '06'
+  body: '21'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '21'
+  beard: '02'
+sha256: 000659505897998916505db0599a83b2c23070ccb29effc2a655f507ff43508a
+retrieved: '2026-12-31'
