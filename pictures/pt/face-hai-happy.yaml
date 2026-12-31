@@ -1,0 +1,32 @@
+id: pt/face-hai-happy
+file: face-hai-happy.svg
+title: 'Notionists: Hải'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stain; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hải: a man of about 28 with short black hair, a pencil behind his ear and a work shirt with a stain of oil. The face is happy.'
+  vi: 'Hình vẽ nét Hải: chàng trai khoảng 28 tuổi, tóc đen ngắn, cài bút chì sau tai, mặc áo lao động dính dầu. Vẻ mặt vui.'
+  zh: Hải（线条画）：二十八岁左右的男人，黑色短发，耳朵后面夹着铅笔，工作衬衫上有一块油渍。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '56'
+  body: '13'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 99c6183f45e2ffd300da1339edab5edf09ed7e2dc920822fda71f031a414528e
+retrieved: '2026-12-31'

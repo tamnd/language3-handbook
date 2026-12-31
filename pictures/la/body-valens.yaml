@@ -1,0 +1,32 @@
+id: la/body-valens
+file: body-valens.svg
+title: 'Notionists: Valens'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age
+width: 1346
+height: 1433
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Valens: an old soldier with short white hair and a dark cloak.'
+  vi: 'Hình vẽ nét Valens: người lính già tóc bạc ngắn, khoác áo choàng sẫm màu.'
+  zh: Valens（线条画）：白色短发的老兵，披着深色斗篷。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '55'
+  body: cloak
+  nose: '11'
+  brows: 08
+  eyes: '05'
+  lips: '24'
+sha256: a8432e18e94d2556c96a64333b0de461055d26470fdb843167cc59e7366faf71
+retrieved: '2026-12-31'

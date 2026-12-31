@@ -1,0 +1,33 @@
+id: fr/face-claes-happy
+file: face-claes-happy.svg
+title: 'Notionists: Monsieur Claes'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Monsieur Claes: a man of about 52 with light hair, a light beard, a shirt and an apron. The face is happy.'
+  vi: 'Hình vẽ nét Monsieur Claes: người đàn ông khoảng 52 tuổi, tóc và râu sáng màu, mặc áo sơ mi và tạp dề. Vẻ mặt vui.'
+  zh: Monsieur Claes（线条画）：五十二岁左右的男人，浅色头发，浅色胡子，穿衬衫，围着围裙。表情高兴。
+people: 'no'
+language: fr
+role: face
+mood: happy
+options:
+  hair: '06'
+  body: '21'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '02'
+sha256: 2215303596552a2d5ebdc334659e0dbd68b0385b6f3fb61079c3e196a8f385f9
+retrieved: '2026-12-31'

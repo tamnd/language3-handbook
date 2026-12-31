@@ -1,0 +1,32 @@
+id: fr/face-helene
+file: face-helene.svg
+title: 'Notionists: Hélène'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hélène: a woman of about 38 with dark hair tied up in a hurry and an apron, who talks with both hands.'
+  vi: 'Hình vẽ nét Hélène: người phụ nữ khoảng 38 tuổi, tóc sẫm màu búi vội, mặc tạp dề, nói chuyện bằng cả hai tay.'
+  zh: Hélène（线条画）：三十八岁左右的女人，深色头发随手盘起，围着围裙，说话时挥着双手。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: '57'
+  body: '21'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: b7262ffff2c70d8d1d155503ad74e13d8bc42fa80949c38b32f6a824c77671ec
+retrieved: '2026-12-31'
