@@ -233,7 +233,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{料理|りょうり}, {描|か}きます, {色|いろ}, おいしい, {少|すこ}し, もう{少|すこ}し, {手|て}*.
 - Surprise: The recipe that Mr Mori reads aloud is written in the hand of the guest book. Mr Kameda sees it, and he can keep a secret: he was a doctor.
 
-### 17. {約束|やくそく}したのに
+### 17. {約束|やくそく}したのに (written)
 
 - Scene: November. Emma tells Haru that the bath will close. Nobody had told him. Haru is angry with her, with his grandmother, and most with himself.
 - Pattern: *...ので, ...のに.*

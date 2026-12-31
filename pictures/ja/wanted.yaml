@@ -82,6 +82,6 @@ word-umareru: {show: "an icon: the face of a baby", search: [icon]}
 word-nyuusu: {show: "an icon: a television", search: [icon]}
 word-yuubinkyoku: {show: "an icon: a letter box", search: [icon]}
 word-ha: {show: "an icon: a leaf", search: [icon]}
-word-word-yasai: {show: "an icon: a carrot", search: [icon]}
-word-word-tamago: {show: "an icon: an egg", search: [icon]}
-word-word-nabe: {show: "an icon: a hot pot", search: [icon]}
+word-yasai: {show: "an icon: a carrot", search: [icon]}
+word-tamago: {show: "an icon: an egg", search: [icon]}
+word-nabe: {show: "an icon: a hot pot", search: [icon]}

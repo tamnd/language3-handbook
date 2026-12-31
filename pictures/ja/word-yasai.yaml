@@ -1,6 +1,6 @@
-id: ja/word-word-nabe
-file: word-word-nabe.svg
-title: 'Phosphor: cooking-pot'
+id: ja/word-yasai
+file: word-yasai.svg
+title: 'Phosphor: carrot'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
 licence: MIT
@@ -13,11 +13,11 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Icon: a hot pot.'
-  vi: 'Biểu tượng: một cái nồi nóng.'
-  zh: 图标：一口热锅。
+  en: 'Icon: a carrot.'
+  vi: 'Biểu tượng: một củ cà rốt.'
+  zh: 图标：一根胡萝卜。
 people: 'no'
 language: ja
 role: icon
-sha256: 82224ca729d5778385314a88b97b9f6d606cf82456537683834a9257a180eb7a
+sha256: 71735fb3622744556d648164feac2217f35af2425e2676a094680d0b704c3ed2
 retrieved: '2026-12-30'

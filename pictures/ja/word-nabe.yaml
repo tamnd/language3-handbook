@@ -1,6 +1,6 @@
-id: ja/word-word-tamago
-file: word-word-tamago.svg
-title: 'Phosphor: egg'
+id: ja/word-nabe
+file: word-nabe.svg
+title: 'Phosphor: cooking-pot'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
 licence: MIT
@@ -13,11 +13,11 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Icon: an egg.'
-  vi: 'Biểu tượng: một quả trứng.'
-  zh: 图标：一个鸡蛋。
+  en: 'Icon: a hot pot.'
+  vi: 'Biểu tượng: một cái nồi nóng.'
+  zh: 图标：一口热锅。
 people: 'no'
 language: ja
 role: icon
-sha256: 89f33918390bfd390b0ebff7d113e6e502f6d8d322fc4899080218c9b7b8e634
+sha256: 82224ca729d5778385314a88b97b9f6d606cf82456537683834a9257a180eb7a
 retrieved: '2026-12-30'
