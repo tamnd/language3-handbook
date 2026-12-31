@@ -1,0 +1,33 @@
+id: hi/face-daakiyaa-happy
+file: face-daakiyaa-happy.svg
+title: 'Notionists: the postman'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a bag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the postman: a man of about 50 with a cap, a black moustache, a shirt with pens and a full bag. The face is happy.'
+  vi: 'Hình vẽ nét người đưa thư: người đàn ông khoảng 50 tuổi, đội mũ, ria mép đen, mặc áo sơ mi cài bút, đeo túi đầy thư. Vẻ mặt vui.'
+  zh: 邮递员（线条画）：五十岁左右的男人，戴帽子，留黑色小胡子，衬衫口袋里插着笔，背着满满的邮包。表情高兴。
+people: 'no'
+language: hi
+role: face
+mood: happy
+options:
+  hair: hat
+  body: '25'
+  nose: '10'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '10'
+sha256: 1fd68244d8aec08cab287d74cb01ee2deb5bf255d519706783c97e72d8582225
+retrieved: '2026-12-31'

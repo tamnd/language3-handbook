@@ -1,0 +1,33 @@
+id: en/face-agent-happy
+file: face-agent-happy.svg
+title: 'Notionists: the airline agent'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a name tag; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the airline agent: a man with smooth dark hair, glasses, a shirt with a tie and a name tag. The face is happy.'
+  vi: 'Hình vẽ nét nhân viên hãng bay: người đàn ông tóc sẫm màu chải mượt, đeo kính, mặc áo sơ mi có cà vạt, đeo bảng tên. Vẻ mặt vui.'
+  zh: 航空公司职员（线条画）：深色头发梳得光滑的男人，戴眼镜，穿衬衫，系领带，别着名牌。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '21'
+  body: '19'
+  nose: '10'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '03'
+sha256: 1014b7d68078b0a26e2fc8404eaacc6891c5aad8e3509316f90dd8e5fbc66214
+retrieved: '2026-12-31'
