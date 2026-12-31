@@ -105,7 +105,7 @@ A day at the bakery: Herr Kowalski begins at half past three, Mai at four, Jana 
 | Person | Voice | Wants | Fault | Secret |
 | --- | --- | --- | --- | --- |
 | **Mai** Nguyen, 24, from Hải Phòng, helper on trial until 21 September. She lives with her aunt. | f1 | to become a baker | She never asks. She guesses, writes the guess down and acts on it. | She has a notebook of long words, and half of it is wrong. She hides it. |
-| **Herr Kowalski**, Stanisław, 64, master baker, from Poznań, in Leipzig for 34 years. | m1 | quiet, and good dough | He says *Gute Frage!* each time he knows the answer and will not give it. | He knows who bakes the loaf. Each evening he leaves her a piece of dough in a small bowl. |
+| **Herr Kowalski**, Stanisław, 64, master baker, from Poznań, in Leipzig for 34 years. | m1 | quiet, and good dough | He says *Gute Frage!* each time he knows the answer and will not give it. | He knows who bakes the loaf. Each noon, before he goes home, he leaves her a piece of dough in a small bowl. |
 | **Jana** Voss, 41, from Kiel, has had the bakery for two years. | f2 | that all people like her | She does not dare to say a thing to a person, so she writes a sign. | She cannot bake. And her name is not Lindner: that is only the name over the door, and she has never told the clients. |
 | **Amara** Okafor, 33, from Enugu in Nigeria, nurse in the night shift. | f3 | to sleep | She says *Guten Morgen* and *Gute Nacht* in one breath, and falls asleep where she sits. | She has seen a light in the bakehouse at night. She thinks that she dreamed it. |
 | **Ionuț** Popa, 52, from Sibiu in Romania, builder with his own firm. | m2 | to repair something | He repairs things that nobody asked him to repair, and he is an hour late. | Of the twelve rolls that he buys each morning he eats two. The other ten are for the people at his site who do not dare to go in and order. |
@@ -160,12 +160,12 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 2. Das ist der Teig
 
 - Goal: ask what a thing is, name six things in the bakehouse, cut a long word.
-- Happens: Tuesday. Herr Kowalski shows the bakehouse. On each thing is an old painted sign. Mai needs a *Handschuh*, hears *Schuh* and brings him her shoe. In the corner stands a small bowl with dough under a cloth. *Und das? Gute Frage.* One loaf is cold, and somebody has cut a ■ in it.
+- Happens: Tuesday. Herr Kowalski shows the bakehouse. On each thing is an old painted sign. Mai needs a *Handschuh*, hears *Schuh* and brings him her shoe. At six Jana finds the cold loaf, and somebody has cut a ■ in it. At noon Mai cleans, and in the corner stands a small bowl with dough for one loaf. In the morning it is empty.
 - Pattern: *Das ist der Teig. / Das ist die Tür. / Das ist das Brot.* Second small thing: two words become one, and the last one gives the sign.
 - Words: *der Teig, der Ofen, die Tür, das Brot, das Brötchen, die Hand, der Schuh, der Handschuh, das ist, was, hier, und*.
 - Sound: *ö* in *Brötchen*, and *d* and *g* at the end. Real: the labels on the things. Culture: the many names of a roll.
-- Gute Frage: what is in the small bowl.
-- Surprise: a ■ on the cold loaf. *Das Brot*, says Mai. Of course.
+- Gute Frage: what the ■ means, and where the small dough is.
+- Surprise: ■ is *das*, so it is *das Brot*, says Mai. And the bowl is empty.
 - Covers: a1-das-ist, a1-der-die-das, a1-long-words, a1-tell-thing.
 
 ### 3. Heute backe ich
@@ -330,7 +330,7 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 - Words: *krank, gesund, der Kopf, der Bauch, der Rücken, das Fieber, es tut weh, der Arzt / die Ärztin, die Apotheke, traurig, ich bleibe, zu Hause, Gute Besserung*.
 - Sound: *pf* in *Kopf*. Real: the page of a pharmacy with its times at night. Culture: *Gute Besserung*, and the pharmacy that is open at night.
 - Gute Frage: Jana asks him why there are only 40. He takes his coat and goes out.
-- Surprise: he has left the bowl in the corner, as on every evening. The dough is still in it.
+- Surprise: he has left the bowl in the corner, as on every day. In the morning the dough is still in it.
 - Covers: a1-wehtun, a1-mir-dir, a1-ill, a1-hear-request.
 
 ### 18. Sonntag um zehn
@@ -370,7 +370,7 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 
 - Nobody who grew up with German has read this plan. Before a book is printed, a reader from Germany must read it, and best one from Leipzig. Look first at *Na, du?* to a dough, at *Frau* with a first name, at *Wir sagen du* and at the talk of Herr Kowalski.
 - A person from Hải Phòng must check the name and the lines of Mai, and people from Poland, Nigeria and Romania the lines of Herr Kowalski, Amara and Ionuț.
-- A baker must check the night: one loaf in an oven of 40, the dough from the evening, the cut in the crust, and the hours.
+- A baker must check the night: one loaf in an oven of 40, the dough that waits from noon until two at night, the cut in the crust, and the hours.
 - A map search in December 2026 found no *Mondgasse* and no *Bäckerei Lindner* in Leipzig. This is one search in OpenStreetMap, not a proof. Look again before the book is printed.
 - We have read no rule about old people who bake at night in a bakery that is not theirs. The story knows that it is not allowed. This is why Herr Kowalski is silent.
 - The facts for the culture lines of units 4 to 20 need a source in the unit that uses them.
