@@ -25,3 +25,4 @@ people:
   banam: {name: Bà Năm, age: 71, voice: f3, about: "The mother of Minh. She lives above the café and sees everything. In this book she also waters it."}
   ti: {name: Tí, age: 8, voice: f1, about: "The son of chị Thu. He sells information, and he asks what the words of the big people mean."}
   may: {name: Cái máy, voice: m2}
+  thao: {name: Thảo, age: 28, voice: f2, about: "The reporter from Huế. She asks who said it, and then she asks him the same."}
