@@ -1,0 +1,1 @@
+- Added: units 11 to 20 of the first German book, for English speakers. The book is now complete, with a self check at the end.

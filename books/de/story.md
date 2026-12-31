@@ -263,12 +263,12 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 11. Feierabend!
 
 - Goal: tell your day from the morning to the evening.
-- Happens: Friday. *Um zwölf ist Feierabend*, says Herr Kowalski. Mai cuts the word: *Feier*, a party, and *Abend*. At noon she stands there with a cake and a candle. He has had 45 years of *Feierabend* and never a cake. They eat it. Everybody tells when they get up. Frau Schulz says two o'clock, and laughs.
-- Pattern: *Ich stehe um drei auf. / Wir machen um zwölf zu.* The verb is in two pieces: one on chair two, one on the last chair. Second small thing: *oft, nie, manchmal* after the verb.
+- Happens: Friday. *Um zwölf ist Feierabend*, says Herr Kowalski. Mai cuts the word: *Feier*, a party, and *Abend*. At noon she stands there with a cake and a candle. He has had 45 years of *Feierabend* and never a cake. They eat it. Everybody tells when they get up: Herr Kowalski at three, Amara at three in the afternoon. Frau Schulz says two o'clock, and laughs.
+- Pattern: *Ich stehe um drei auf. / Wir machen um halb drei zu.* The verb is in two pieces: one on chair two, one on the last chair. Second small thing: *oft, nie, manchmal* after the verb.
 - Words: *aufstehen, anfangen, aufmachen, zumachen, einkaufen, schlafen, der Abend, der Feierabend, oft, manchmal, nie, müde, fertig*.
 - Sound: the weight on *auf* and *zu*. Real: the rota of the week. Culture: *Feierabend* and what one says to people who go home.
 - Gute Frage: who is up at two, in this street.
-- Surprise: a piece of cake for Frau Schulz. She says that it has too little salt. A cake.
+- Surprise: a piece of cake for Frau Schulz. She says that it has too little salt. A cake. Herr Kowalski eats one more piece and says *Sie hat recht.*
 - Covers: a1-separable, a1-often, a1-tell-day.
 
 ### 12. Frühstück (review)
@@ -279,7 +279,7 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 - Words: *das Frühstück, der Tisch, der Stuhl, der Honig, der Apfel, die Marmelade, gern, lieber, es gibt, warm, kalt, hören, lesen*.
 - Sound: *ä*, and *g* at the end of *Honig*. Real: the chat of the group *Bäckerei 41*. Culture: breakfast on Sunday and the slice of bread with many names.
 - Gute Frage: what the three signs mean.
-- Surprise: he looks at the ● and says *Aha.* He has never said this before.
+- Surprise: he looks at the ● and says *Aha.* He has never said this before. And the loaf has honey in it. The dough has none.
 - Covers: a1-gern, a1-likes, a1-es-gibt, a1-read-message.
 
 ### 13. Kein Zutritt!
