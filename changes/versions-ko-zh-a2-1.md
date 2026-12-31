@@ -1,1 +1,1 @@
-- Added: Units 1 and 2 of the second Korean course book for Chinese speakers: a tin with twenty-nine letters, and a cup that costs a hundred won for each polite word.
+- Added: Units 1 to 3 of the second Korean course book for Chinese speakers: a tin with twenty-nine letters, a cup that costs a hundred won for each polite word, and thirty-six rules with a cat on number seven.
