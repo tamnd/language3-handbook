@@ -1,2 +1,3 @@
 - Added: Units 13 to 18 of the third Esperanto book for English speakers, *The last chapter* (level B1): a last meeting with three reports, a report from 1979, three thousand books in a small van, shelves with one empty place, a cover that somebody reads letter by letter, and one knock on a door. Unit 18 is a review with the test of the book.
 - Changed: Unit 2 of the third Esperanto book for English speakers mentions the pale words on the back of one page, so that the reader can remember them in unit 11.
+- Added: The word and story plan of the fourth Esperanto book, *The first page* (`books/eo/story-b1-2.md`), with units 19 to 36, a small question for each unit and 252 words.
