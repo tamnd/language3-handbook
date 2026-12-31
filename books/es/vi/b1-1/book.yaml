@@ -23,3 +23,4 @@ people:
   marisol: {name: Marisol, age: 45, voice: f3, about: "Mẹ của Abril. Cô nấu cho cả phố. Cô bảo cô không bao giờ nói quá, và cô nói câu ấy hơi nhiều."}
   agente: {name: El agente, age: 36, voice: m2, about: "Người cho thuê nhà. Với anh, chỗ nào cũng có một điểm mạnh. Mất mái thì được trời."}
   duena: {name: La dueña, age: 48, voice: f1, about: "Chủ của chỗ thứ sáu. Chị cần tiền cọc, người bảo lãnh, và một lời giải thích về hai nửa quả dừa."}
+  abuela: {name: La abuela, age: 81, voice: f3, about: "Bà của Hà, ở Huế. Bà nói tiếng Việt, nên trong sách tiếng Tây Ban Nha là lời Hà kể lại. Tối nào bà cũng để đèn ở cửa sổ."}
