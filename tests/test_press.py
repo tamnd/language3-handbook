@@ -352,10 +352,10 @@ class Strokes(unittest.TestCase):
 
     def test_block(self):
         signs, words = strokes.block(self.CHINESE, "zh")
-        self.assertEqual(signs, [("好", "hǎo", "good", "A woman and a child."), ("口", "kǒu", "mouth", "")])
+        self.assertEqual(signs, [("好", "hǎo", "good", "A woman and a child.", ""), ("口", "kǒu", "mouth", "", "")])
         self.assertEqual(words[0], ("word", "你好", "nǐ hǎo", "hello", ""))
         signs, words = strokes.block(self.SINDARIN, "sjn")
-        self.assertEqual(signs[1], ("the mark for e", "e", "", "One short stroke."))
+        self.assertEqual(signs[1], ("the mark for e", "e", "", "One short stroke.", ""))
         self.assertEqual(words[0][:4], ("word", "mellon", "", "a friend"))
 
     def test_good_blocks(self):
@@ -371,7 +371,7 @@ class Strokes(unittest.TestCase):
 
     def test_only_a_strokes_block_needs_data(self):
         """The old block `signs` has no drawing, so it can show each sign, and Korean and Hindi use it too."""
-        for folder in ("books/zh/en/a1", "books/ko/en/a1"):
+        for folder in ("books/zh/en/a1", "books/hi/en/f1"):
             book = Book(ROOT / folder)
             unit = book.lessons[0]
             for kind, bad in (("signs", False), ("strokes", True)):
@@ -380,16 +380,41 @@ class Strokes(unittest.TestCase):
                 self.assertEqual(any("stroke" in x for x in found), bad, (folder, kind))
 
     def test_the_number_of_strokes(self):
-        for target, counts in {"zh": {"口": 3, "好": 6, "我": 7, "国": 8}, "ja": {"す": 2, "ほ": 4, "日": 4, "水": 4}, "sjn": {"tinco": 2, "malta": 4, "númen": 3}}.items():
+        for target, counts in {"zh": {"口": 3, "好": 6, "我": 7, "国": 8}, "ja": {"す": 2, "ほ": 4, "日": 4, "水": 4, "゛": 2, "ゃ": 3, "ッ": 3, "ヴ": 5}, "ko": {"ㄱ": 1, "ㄹ": 3, "ㅂ": 4, "ㅇ": 1, "ㅎ": 3, "ㅃ": 8}, "sjn": {"tinco": 2, "malta": 4, "númen": 3}}.items():
             for name, n in counts.items():
                 self.assertEqual(len(strokes.sign(name, target)["strokes"]), n, name)
 
     def test_the_data_are_complete(self):
-        for kind in ("zh", "ja"):
+        for kind in ("zh", "ja", "ko"):
             for name, made in strokes.data(kind).items():
                 self.assertTrue(made and all(s["shape"].startswith("M") and len(s["line"]) > 1 and len(s["number"]) == 2 for s in made), name)
         for name in strokes.data("tengwar")["letters"]:
             strokes.sign(name + "+a", "sjn")
+
+    def test_each_kana_and_each_hangul_letter(self):
+        """A beginner can write each one, also a sign that no lesson shows."""
+        kana = {chr(c) for a, b in ((0x3041, 0x3096), (0x30a1, 0x30fa)) for c in range(a, b + 1)} | set("ー゛゜ゝゞヽヾ")
+        self.assertEqual(kana - set(strokes.data("ja")), set())
+        self.assertEqual({chr(c) for c in range(0x3131, 0x3164)} - set("ㄳㄵㄶㄺㄻㄼㄽㄾㄿㅀㅄ") - set(strokes.data("ko")), set())
+
+    def test_charts(self):
+        for kind in ("hiragana", "katakana"):
+            cells = [c for column in strokes.chart(kind) for group in column for row in group for c in row if c]
+            self.assertEqual(len({a for a, _ in cells}), len(cells))
+            for name, _ in cells:
+                strokes.sign(name, "ja")
+        self.assertIn(("チ", "chi"), [c for g in strokes.chart("katakana")[0] for row in g for c in row])
+        self.assertRaises(ValueError, strokes.chart, "kanji")
+
+    def test_an_example_and_a_letter_without_a_sound(self):
+        lines = ["ㅇ | | no sound | | 아이", "ㅏ | a | | | 아이 = a child"]
+        self.assertEqual(strokes.block(lines, "ko")[0], [("ㅇ", "", "no sound", "", "아이"), ("ㅏ", "a", "", "", "아이 = a child")])
+        self.assertEqual(list(strokes.faults(lines, "ko")), [])
+        self.assertTrue(any("has no sound" in x for x in strokes.faults(["ㅇ | | | | 아이", lines[1]], "ko")))
+
+    def test_the_name_of_a_tengwar_letter_in_other_languages(self):
+        for name, same in (("dấu e", "the mark for e"), ("gạch trên", "the line above"), ("anna với a", "anna with a"), ("符号o", "the mark for o"), ("上横线", "the line above"), ("anna加u", "anna+u")):
+            self.assertEqual(strokes.names(name), strokes.names(same), name)
 
     def test_tengwar_letters_do_not_touch(self):
         one, two = strokes.word("", "malta, lambe with e", "sjn")
