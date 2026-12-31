@@ -14,3 +14,4 @@ face-aissatou: {show: "a drawn woman of 61, Senegalese, dark skin, yellow and bl
 face-odile: {show: "a drawn woman of 67, French, white hair cut very short, red scarf, white gloves, wipes a book that is already clean", search: [drawing]}
 face-felix: {show: "a drawn man of 35, French, untidy blond hair, scarf of a football supporter without text, a tower of dirty books in his arms, laughs", search: [drawing]}
 face-rochat: {show: "a drawn woman of 80, Swiss, white hair in a neat bun, grey cardigan with a brooch, an old telephone at her ear, behind her a wall of numbered boxes", search: [drawing]}
+face-bruno: {show: "a drawn man of 50, French, shiny black hair, white shirt open at the neck, a red accordion, eyes shut, a very wide smile", search: [drawing]}
