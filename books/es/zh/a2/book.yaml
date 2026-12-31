@@ -1,0 +1,32 @@
+name: es-from-zh-a2
+target: es
+learner: zh
+level: A2
+own_name: Español
+title: 写给中文读者的西班牙语
+subtitle: 晚了三十年的信
+state: draft
+cover: cover
+# The voices speak the Spanish of Mexico City, also Hà. In Spain some sounds and words are different: the notes "在西班牙" say which.
+narrator: ofelia
+about: "本书教墨西哥城的西班牙语。每一课有一条“在西班牙”，说说那边哪里不同。这是第二本，故事从 A1 结束后的第二天早上讲起。Santa María la Ribera 街区和公园里的铁亭子是真的。芒果街、修理铺、电台、配音学校和书里的人物是虚构的。"
+people:
+  ha: {name: Hà, age: 27, voice: f2, about: "录音师，越南顺化人。每个打来的电话她都录下来，却一个也不回。奶奶问她什么时候回家，她说：快了。"}
+  fermin: {name: Fermín, age: 68, voice: m1, about: "修理铺的老板。他刚学会说“我不知道”。现在，知道的事他也这么说。"}
+  abril: {name: Abril, age: 22, voice: f1, about: "骑自行车替铺子送货。她不再给别人的话添油加醋，改成替别人纠错。配音学校的考试，她想再考一次。"}
+  ofelia: {name: Ofelia, age: 71, voice: f3, about: "在隔壁卖纸和笔，也是 Radio Tres Calles 的那个声音。她找回了自己的嗓子。对一家小店来说，声音大了点。"}
+  beto: {name: Beto, age: 41, voice: m2, about: "街角塔可摊的老板。小时候，他给 Radio Tres Calles 写过一封信。回信，他还在等。"}
+  nina: {name: Luz María, age: 7, voice: f1, about: "她说话比她的自行车还快。她也想有人给她写信。"}
+  reyes: {name: Señora Reyes, age: 44, voice: f1, about: "在市场卖水果。到她摊前的人，走时手里都多了一个袋子。"}
+  memo: {name: Memo, age: 42, voice: m2, about: "开卡车收旧货。车上的喇叭说了一整天，所以他话很少。只有一次例外，在邮局。"}
+  cartero: {name: El cartero, age: 48, voice: m2, about: "邮递员。他很准时，信就不一定了。"}
+  empleado: {name: El empleado, age: 35, voice: m1, about: "邮局职员。他喜欢盖章，喜欢签名，也喜欢听故事。"}
+  vendedor: {name: El vendedor, age: 30, voice: m1, about: "卖大衣的。在他眼里，每一件都合身。"}
+  bueno: {name: Raúl Bueno, age: 39, voice: m2, about: "小时候听过 Radio Tres Calles。他最怕接电话。"}
+  lucia: {name: Lucía Campos, age: 38, voice: f3, about: "她也给那个声音写过信。报电话号码，她报得很清楚。"}
+  chayo: {name: Chayo, age: 74, voice: f3, about: "从前在 Veracruz 当老师。教过的学生，她个个记得。她只忘了字母 s。"}
+  empleada: {name: La empleada, age: 29, voice: f1, about: "在长途车站卖票。会烤面包的行李箱，她从没见过。"}
+  conductor: {name: El conductor, age: 45, voice: m2, about: "司机。发动机他听了二十年，烤面包机是头一回听。"}
+  recepcion: {name: El recepcionista, age: 33, voice: m1, about: "旅馆前台。他有一间房，四张床，钥匙一把也不剩。"}
+  dueno: {name: El dueño, age: 66, voice: m1, about: "Veracruz 那座蓝房子的主人。他每天早上带芒果来。鹦鹉却把他当客人。"}
+  perico: {name: Capitán, age: 40, voice: f2, about: "院子里的鹦鹉。它有十一种嗓音，每一种都觉得自己有理。"}
