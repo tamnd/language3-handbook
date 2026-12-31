@@ -1,0 +1,1 @@
+- Added: The plan of the first French B1 book, *Point de doute*, 18 units, in `books/fr/story-b1.md`.
