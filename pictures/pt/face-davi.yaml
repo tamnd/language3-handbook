@@ -1,0 +1,32 @@
+id: pt/face-davi
+file: face-davi.svg
+title: 'Notionists: Davi'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a life jacket; own drawing of a cap turned back
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Davi: a man of about 22 with short dark hair, a cap turned back and a life jacket, who smiles.'
+  vi: 'Hình vẽ nét Davi: chàng trai khoảng 22 tuổi, tóc sẫm màu ngắn, đội mũ quay ngược, mặc áo phao, đang cười.'
+  zh: Davi（线条画）：二十二岁左右的小伙子，深色短发，反戴帽子，穿救生衣，面带笑容。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '06'
+  body: '21'
+  nose: '20'
+  brows: '06'
+  eyes: '05'
+  lips: '22'
+sha256: a6e7b33f48daa78ce4a00c1f827dd1c83d128cafc21582670117cd6f7d13e423
+retrieved: '2026-12-31'

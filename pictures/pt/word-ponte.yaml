@@ -1,0 +1,23 @@
+id: pt/word-ponte
+file: word-ponte.svg
+title: 'Phosphor: bridge'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a bridge.'
+  vi: 'Biểu tượng: một cây cầu.'
+  zh: 图标：一座桥。
+people: 'no'
+language: pt
+role: icon
+sha256: 9217a5765a6af17da643ed4b4de52650648c557a863ed929c42ac3aa9549db91
+retrieved: '2026-12-30'

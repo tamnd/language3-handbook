@@ -1,0 +1,32 @@
+id: en/face-vy-happy
+file: face-vy-happy.svg
+title: 'Notionists: Vy'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of a hair band
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Vy: a girl of about 8 with straight black hair, a hairband and a hooded jumper. The face is happy.'
+  vi: 'Hình vẽ nét Vy: bé gái khoảng 8 tuổi, tóc đen thẳng, cài băng đô, mặc áo có mũ. Vẻ mặt vui.'
+  zh: Vy（线条画）：八岁左右的女孩，黑色直发，戴发带，穿连帽衫。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '41'
+  body: '24'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: ef2d2fcfbba1a6f10ba4776500b6197a8b6d189a6bcf450ffc5b0bfdd4e194d2
+retrieved: '2026-12-31'
