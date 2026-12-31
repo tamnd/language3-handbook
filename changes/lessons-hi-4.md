@@ -1,1 +1,0 @@
-- Added: Units 1 to 6 of the second Hindi book for English speakers, *Who sells the street?*, with new people: a postman, the voice of a station and Pinku, the printer. Unit 6 has a small test.
