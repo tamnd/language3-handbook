@@ -7,13 +7,21 @@ import re
 import uuid
 import zipfile
 
-from .lesson import blocks, changes, fields, glosses, inline, pattern_rows, plain, real_parts, small, song_parts, task_parts, write_parts
+from .lesson import blocks, changes, closed, fields, glosses, inline, pattern_rows, plain, real_parts, small, song_parts, task_parts, write_parts
 from .puzzle import square
+from .script import TALL
 from .tracks import SITE
 
 HEAD = '<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="{0}" xml:lang="{0}"><head><title>{1}</title><link rel="stylesheet" href="book.css"/></head><body{3}>{2}</body></html>'
 MEDIA = {"jpg": "image/jpeg", "png": "image/png", "svg": "image/svg+xml", "m4a": "audio/mp4", "ttf": "font/ttf", "css": "text/css", "xhtml": "application/xhtml+xml"}
 HERE = pathlib.Path(__file__).parent
+# The fonts of a script that the other books do not need, and the room for its lines.
+OWN = {"hi": {"own-400.ttf": "NotoSansDevanagari-Regular.ttf", "own-700.ttf": "NotoSansDevanagari-Bold.ttf"}, "km": {"own-400.ttf": "NotoSansKhmer-Regular.ttf", "own-700.ttf": "NotoSansKhmer-Bold.ttf"}}
+OWN_CSS = """@font-face { font-family: "Own3"; src: url(fonts/own-400.ttf); font-weight: 400; }
+@font-face { font-family: "Own3"; src: url(fonts/own-700.ttf); font-weight: 700; }
+:lang(hi) { line-height: 1.6; } :lang(km) { line-height: 1.8; }
+ruby .base { display: inline-block; line-height: 1.6; } :lang(km) ruby .base { line-height: 1.7; } ruby rt { padding: 0 .3em; } .line .who:has(+ p ruby) { padding-bottom: 1em; }
+"""
 ICONS = {"listen": "ear", "words": "cards-three", "build": "puzzle-piece", "speak": "chats-circle", "read": "book-open-text", "write": "pencil-line"}
 e = html.escape
 
@@ -48,7 +56,7 @@ class Epub:
 
     def parts(self, parts):
         out = []
-        for kind, v in parts:
+        for kind, v in closed(parts) if self.book.target in TALL else parts:
             if kind == "text":
                 out.append(e(v, False))
             elif kind == "target":
@@ -60,7 +68,8 @@ class Epub:
             elif kind == "link":
                 out.append(f'<a href="{e(v[1])}">{e(v[0], False)}</a>')
             elif kind == "ruby":
-                out.append(f"<ruby>{e(v[0])}<rt>{e(v[1])}</rt></ruby>")
+                base = f'<span class="base">{e("".join((v[0], *v[2:])))}</span>' if self.book.target in OWN else e(v[0])      # one box: a reader does not pull a mark off its letter
+                out.append(f"<ruby>{base}<rt>{e(v[1])}</rt></ruby>")
             elif kind == "blank":
                 out.append("_" * max(6, v))
         return "".join(out)
@@ -356,6 +365,8 @@ class Epub:
         nav = "".join(f'<li><a href="{n}.xhtml">{e(title)}</a></li>' for n, title, _, _ in pages[1:])
         files["nav.xhtml"] = HEAD.format(b.learner, e(l["contents"]), f'<nav epub:type="toc" id="toc"><h1>{e(l["contents"])}</h1><ol>{nav}</ol></nav>', "").encode()
         css = (HERE / "book.css").read_text(encoding="utf-8")
+        if b.target in OWN:
+            css = css.replace("Sans3, sans-serif", "Sans3, Own3, sans-serif") + OWN_CSS
         files["book.css"] = skill_lines(css).replace("ACCENT", b.colour).replace("TINT", mix(b.colour, .1)).encode()
         text = "".join(re.sub(r"<[^>]+>", "", p[2]) for p in pages) + "".join(p[1] for p in pages)
         files |= {f"fonts/{n}": data for n, data in fonts(text).items()} | self.files

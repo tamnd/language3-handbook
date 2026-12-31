@@ -13,10 +13,10 @@ The programs find most of a new language by themselves: the tests and `press.lev
 
 ## Only if the language needs it
 
-- **How words change.** `press.method` counts how often a unit uses a word. Put the language into one of the three sets in `press/method.py`: `SIGNS` (no spaces between words), `ENDS` (the end of a word changes) or `GLUED` (small words stand at the end of a word). A language in no set is searched by whole words. Add two or three words of it to the test of the finder in `tests/test_method.py`.
-- **Another script.** Add a free font to `scripts/fonts.py`, with its checksum and licence, and to the three lists `sans`, `display` and `hand` in `press/book.typ`. Give it only its own signs, as `hangul` does there, so that the other books do not change. The EPUB uses the fonts of the reader.
-- **A reading above the signs.** The voice speaks the reading if a text has one, as in Japanese. If the reading is only a help for the eye, as the Latin letters above Hangul, add the language to `OWN_SOUND` in `press/tracks.py`.
-- **The order of the word list.** It sorts by the reading, or by the word if it has no reading. If a dictionary of the language has another order, change `wordlist` in `press/book.py` and add a test.
+- **How words change.** `press.method` counts how often a unit uses a word. Put the language into one of the three sets in `press/method.py`: `SIGNS` (no spaces between words), `ENDS` (the end of a word changes) or `GLUED` (small words stand at the end of a word). A language in no set is searched by whole words. Hindi and Khmer have their own lines in the finder. Add two or three words of it to the test of the finder in `tests/test_method.py`.
+- **Another script.** Add a free font to `scripts/fonts.py`, with its checksum and licence, and to the three lists `sans`, `display` and `hand` in `press/book.typ`. Give it only its own signs, as `hangul` does there, so that the other books do not change. The EPUB uses the fonts of the reader. If many readers have no good font for the script, put one into the book with `OWN` in `press/epub.py`. If one written sign has many letters in the file, or if its signs are higher than a line, add the language to `press/script.py`: then the puzzles cut whole signs and the lines get more room. [hindi-and-khmer.md](hindi-and-khmer.md) shows the result.
+- **A reading above the signs.** The voice speaks the reading if a text has one, as in Japanese. If the reading is only a help for the eye, as the Latin letters above Hangul, add the language to `OWN_SOUND` in `press/tracks.py`. Say in the docs which system the readings follow.
+- **The order of the word list.** It sorts by the reading, or by the word if it has no reading. If a dictionary of the language has another order, add it to `key` in `press/order.py`, with a test.
 - **A colour.** Add it to `COLOURS` in `press/book.py`. White text on it must be easy to read.
 
 ## For a new language of the reader

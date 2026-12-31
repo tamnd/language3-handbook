@@ -13,3 +13,4 @@ people:
   ana: {name: 安娜, age: 31, voice: f2, about: "*Ana*。巴西人，在比亚韦斯托克开咖啡馆，世界语俱乐部就在店里聚会。谁来过，点过什么，她都忘不了。"}
   mei: {name: 小梅, age: 26, voice: f3, about: "*Mei*。中国人，坐火车游欧洲，跟大家只说世界语。她总是迟到。"}
   marek: {name: 马雷克, age: 45, voice: m2, about: "*Marek*。世界语俱乐部的人，在比亚韦斯托克开一家小旅馆，只有一间浴室。他定的规矩很严，还爱唱歌。"}
+  rozo: {name: 罗佐, age: 72, voice: f4, about: "*Rozo*。住在波茨坦。她说笑就笑，走到哪儿都带着一副棋。"}
