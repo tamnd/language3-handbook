@@ -1,0 +1,6 @@
+# The sound of each book. The files are in the release with the tag "audio", and not in git. docs/audio.md describes them.
+# A book that is not here has no sound. An entry looks like this:
+#
+# [vi-from-en-a1]
+# file = "vi-from-en-a1-0123456789ab.tar.gz"
+# sha256 = "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
