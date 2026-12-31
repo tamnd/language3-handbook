@@ -1,0 +1,32 @@
+id: la/face-praeco-surprised
+file: face-praeco-surprised.svg
+title: 'Notionists: the crier'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the crier: a man with very short black hair and a tunic with a strap, who calls out loud. The face is surprised.'
+  vi: 'Hình vẽ nét người rao tin: người đàn ông tóc đen rất ngắn, mặc áo dài La Mã, đeo dây chéo vai, đang rao to. Vẻ mặt ngạc nhiên.'
+  zh: 传令员（线条画）：黑发剪得很短的男人，穿古罗马长衣，斜挎一条带子，正在大声喊。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '60'
+  body: tunic-strap
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 9ac8167ffcb4dbef6e9303da1df43569d5c17c7a12ca6c425beffb37e62b137c
+retrieved: '2026-12-31'

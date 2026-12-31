@@ -1,0 +1,32 @@
+id: de/body-mai
+file: body-mai.svg
+title: 'Notionists: Mai'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 1352
+height: 1430
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mai: a woman of about 24 with a short black ponytail, a shirt and a white apron, who smiles a little.'
+  vi: 'Hình vẽ nét Mai: cô gái khoảng 24 tuổi, tóc đen buộc đuôi ngựa ngắn, mặc áo sơ mi và tạp dề trắng, cười nhẹ nhàng.'
+  zh: Mai（线条画）：二十四岁左右的女人，黑发扎成短马尾，穿衬衫，围着白围裙，微微笑着。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '39'
+  body: '14'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '22'
+sha256: eb0b74b6e273401ae9215151eeb5d5325f8246c34f6faf9cbebbb4355b991207
+retrieved: '2026-12-31'

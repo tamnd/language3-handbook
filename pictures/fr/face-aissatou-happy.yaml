@@ -1,0 +1,33 @@
+id: fr/face-aissatou-happy
+file: face-aissatou-happy.svg
+title: 'Notionists: Aïssatou'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Aïssatou: a woman of about 61 with a tall striped headscarf, large glasses and a dress with a pattern. The face is happy.'
+  vi: 'Hình vẽ nét Aïssatou: người phụ nữ khoảng 61 tuổi, quấn khăn sọc cao trên đầu, đeo kính to, mặc áo hoa. Vẻ mặt vui.'
+  zh: Aïssatou（线条画）：六十一岁左右的女人，头上高高裹着条纹头巾，戴大眼镜，穿花衣服。表情高兴。
+people: 'no'
+language: fr
+role: face
+mood: happy
+options:
+  hair: headwrap
+  body: '15'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '03'
+sha256: 4f844d41b579c30299c4f2302abd8eded374d89e9709085995797a567968c170
+retrieved: '2026-12-31'

@@ -108,8 +108,9 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 ## Who says what to whom
 
 - Hải says *você* to Bia, Nazaré and the young ones, *o senhor* to Seu Raimundo and *a senhora* to Dona Socorro.
-- All say *você* to Hải, as one says to a guest. In unit 6 Bia says *tu* to him for the first time, and he sees that he is not a guest any more. In unit 13 Seu Raimundo does the same.
-- Raimundo, Socorro, Nazaré and Bia say *tu* to each other. In units 1 to 5 this comes in one or two lines, with a gloss.
+- All say *você* to Hải, as one says to a guest. In unit 6 Bia says *tu* to him for the first time, and he sees that he is not a guest any more. In unit 13 Seu Raimundo does the same. Both keep it to the end, with *teu, tua* and the verb of *tu*.
+- Raimundo, Socorro and Nazaré say *tu* to each other and to Bia, and Bia says it to her mother. Bia says *o senhor* to Seu Raimundo. She says *a senhora* to Dona Socorro, who is 63. In units 1 to 5 *tu* comes in one or two lines, with a gloss.
+- The course writes the article before a first name after a preposition, also with *Seu* and *Dona*: *a casa do Zeca*, *o caderno da Bia*, *a panela da Dona Socorro*, *olha para o Raí*. In speech it also stands when one shows a person or asks where the person is: *Essa é a Bia. Cadê a Bia?* It is left out when one calls somebody, after *meu nome é*, and where the name is the subject of the narrator: *Bia escreve*. In the first units *Eu sou Bia* stays too. Unit 6 says in one sentence that others leave the article out everywhere.
 - *Seu* and *Dona* stand before the first name. *Seu* is also "your".
 - **Hải** speaks in short sentences and is sure of each one. Voice m2.
 - **Bia** asks and writes. Her sentences are as short as headlines. Voice f1.
@@ -189,7 +190,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 - Surprise: with twelve boxes, all are his friends. Nazaré takes off her sunglasses for a second, and an old woman shouts: "You are the singer!"
 - Covers: a1-buy, a1-hear-numbers, a1-numbers, a1-tem, a1-plural.
 
-### 6. O caderno de Bia (review)
+### 6. O caderno da Bia (review)
 
 - Goal: ask a person about name, home, work and food, and fill in a form.
 - Happens: Óbidos, where the river is narrow. Hải makes Bia his assistant, and they fill in a page for each suspect. She covers one line with her hand. In the evening she says *tu* to him.
@@ -203,7 +204,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 ### 7. Onde fica o mercado?
 
 - Goal: ask the way in a small town and follow a short answer.
-- Happens: Friday, Santarém. The boat stays until noon. Hải wants to find a guitar player whom the baker of the town knows. Everybody sends him to the river, because in Santarém everything is by the river.
+- Happens: Friday, Santarém. The boat stays until noon. Hải wants to find a guitar player whom the baker of the town knows. Everybody sends him to the river, because in Santarém everything is by the river. The way can be drawn. There: straight on, left at the church, right at the pharmacy. Back: left at the pharmacy, right at the church. On the way back he says *à direita* at the church and goes left, three times round one block.
 - Pattern: *Onde fica ...? Fica ...* Second small thing: *perto de, em frente a*.
 - Words: *fica, a rua, o mercado, a praça, a igreja, a farmácia, à direita, à esquerda, em frente, perto, longe, reto, depois, a esquina*.
 - Sound: *r* and *rr*: *caro, carro*. Real: a map in words. Culture: two rivers of two colours meet at Santarém too.
@@ -226,6 +227,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 
 - Goal: say what you like and do not like, and ask.
 - Happens: a hot afternoon after Santarém. All talk of music. Hải says: "I do not like music", and his foot moves with it. Jaqueline has a speaker, and three songs play at one time. The deck finds a rule: *a gente* listens to one song each.
+- Bia says *tu* to Hải here and in unit 10: *tu gostas, teu pé, tu tens*. He and the reader keep *você*.
 - Pattern: *Gosto de ..., gosto do ..., gosto da ...* Second small thing: *a gente gosta*.
 - Words: *gostar de, a gente, dançar, ouvir, ler, jogar dominó, o jogo, muito, pouco, triste, alegre, porque, também não, a voz*.
 - Sound: *eu jogo* open, *o jogo* round. Real: a list of songs, invented. Culture: *carimbó* and *brega* of Pará.
@@ -356,6 +358,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 
 ## Not checked
 
+- *Tu és mecânico ou não?* in unit 13. Seu Raimundo is from Óbidos. In Santarém, the next town with a study, people say *tu* with the verb of *você* (E. P. Ferreira, [O uso dos pronomes tu e você em textos orais da cidade de Santarém](https://repositorio.ufpa.br/server/api/core/bitstreams/34dd8f81-fec3-4227-a071-94e78d37c7e7/content), 110 cases, 21 speakers). So *Tu é* may be nearer to him. We keep *tu és*, because one form is easier for a beginner. Ask the reader from the river.
 - Nobody who grew up with Portuguese has read this plan. Before a book is printed, a reader from Manaus or Belém must read it. Look first at *tu* with its verb between Raimundo and Socorro, at *você* to a guest, at *bora*, *égua* and *mana*, and at the names.
 - The forms of Portugal come from general knowledge and Wikipedia. A reader from Portugal must check them.
 - A person from Cần Thơ must check the feast for a baby of one month, and the first line of the lullaby.

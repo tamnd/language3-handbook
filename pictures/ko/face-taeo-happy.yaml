@@ -1,0 +1,32 @@
+id: ko/face-taeo-happy
+file: face-taeo-happy.svg
+title: 'Notionists: 태오'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an umbrella; own drawing of a name tag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 태오: a man of about 29 with short untidy black hair, a railway jacket with a name badge and an umbrella under his arm. The face is happy.'
+  vi: 'Hình vẽ nét 태오: chàng trai khoảng 29 tuổi, tóc đen ngắn bù xù, mặc áo khoác nhân viên đường sắt có bảng tên, kẹp ô dưới cánh tay. Vẻ mặt vui.'
+  zh: 태오（线条画）：二十九岁左右的男人，黑色短发乱乱的，穿铁路制服外套，别着名牌，夹着一把雨伞。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '52'
+  body: '16'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 12552b1e90314a0bff266e0ad45a80159c38b0acd485487c3a8a314c7fa89695
+retrieved: '2026-12-31'

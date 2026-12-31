@@ -1,0 +1,16 @@
+- Added: A drawing of Seu Alcides for the Portuguese books, and icons for 37 more words of the Hindi, Japanese and Korean books.
+- Added: Drawings of people of the Vietnamese books: Chú Lộc, and a mango in the hand of Bà Sáu.
+- Added: Drawings of people of the Portuguese books: Caio, Professora Célia, Duda and the neighbour.
+- Added: Drawings of people of the English books: the airline agent, the tourist, Vy and the check-in machine.
+- Added: Drawings of people of the Chinese books: the manager.
+- Added: Drawings of people of the Esperanto books: Ama.
+- Added: Drawings of people of the Spanish books: Tere and the architect.
+- Added: Drawings of people of the German books: Frau Berger, Herr Otto, the landlord and the voice on the phone.
+- Added: Drawings of people of the English books: the librarian.
+- Added: Drawings of people of the Portuguese books: Davi and Professora Lia.
+- Added: Drawings of people of the Korean books: 금희.
+- Added: Drawings of people of the Hindi books: the postman and the voice of the station.
+- Added: Icons for five more words of the Japanese books: island, bird, sea, chair and letter.
+- Added: A drawing of Chú Dũng for the Vietnamese books.
+- Added: A drawing of Pinku for the Hindi books.
+- Added: Icons for a ticket and a suitcase in the Japanese books.

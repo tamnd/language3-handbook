@@ -1,0 +1,22 @@
+id: zh/chopsticks
+file: chopsticks.svg
+title: 'Drawing: chopsticks'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a pair of chopsticks.'
+  vi: 'Biểu tượng: một đôi đũa.'
+  zh: 图标：一双筷子。
+people: 'no'
+language: zh
+role: icon
+sha256: 807911327fd4f662164b6cd90ecd2967d02def1c1f1a1ee55387a05589629bff
+retrieved: '2026-12-31'
