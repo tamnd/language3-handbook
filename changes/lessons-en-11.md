@@ -1,0 +1,1 @@
+- Added: Units 7 to 12 of the English B1 book for Vietnamese speakers. Each unit has one longer voice, such as a voicemail or a report on the radio, and unit 12 is a review with a test.
