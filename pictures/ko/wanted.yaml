@@ -99,3 +99,6 @@ face-jigwon: {show: "a drawn woman of 33, Korean, neat short hair, a dark blue o
 word-목록: {show: "an icon: a notebook", search: [icon]}
 word-계좌: {show: "an icon: a bank", search: [icon]}
 word-서명: {show: "an icon: a pencil", search: [icon]}
+word-멋있어요: {show: "an icon: a star", search: [icon]}
+word-화면: {show: "an icon: a television", search: [icon]}
+word-상: {show: "an icon: a present", search: [icon]}
