@@ -27,3 +27,4 @@ people:
   felix: {name: Félix, age: 35, voice: m3, about: "He sells old books beside Odile, for less. He has read the bad ones two times."}
   rochat: {name: Madame Rochat, age: 80, voice: f3, about: "She lives in Lausanne and was a client once. She has eighty-eight boxes, and she has never thrown a paper away."}
   bruno: {name: Bruno, age: 50, voice: m3, about: "He teaches the accordion in videos. All is easy for him. He has never heard a pupil."}
+  meteo: {name: La météo, age: 40, voice: f4, about: "She reads the weather on the radio. She is sorry about each cloud."}
