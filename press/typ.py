@@ -5,8 +5,9 @@ import re
 
 import segno
 
-from .lesson import blocks, changes, fields, glosses, inline, pattern_rows, plain, plain_parts, real_parts, short_answers, small, song_parts, task_parts, write_parts
+from .lesson import blocks, changes, closed, fields, glosses, inline, pattern_rows, plain, plain_parts, real_parts, short_answers, small, song_parts, task_parts, write_parts
 from .puzzle import square
+from .script import TALL
 
 
 def s(text):
@@ -34,8 +35,9 @@ class Writer:
 
     def parts(self, parts):
         out = []
+        parts = closed(parts) if self.book.target in TALL else parts
         for i, (kind, v) in enumerate(parts):
-            if i and parts[i - 1][0] == "blank" and re.match(r"[.,;:!?)。，！？、]", plain_parts([(kind, v)])):
+            if i and parts[i - 1][0] == "blank" and re.match(r"[.,;:!?)。，！？、।॥។៕]", plain_parts([(kind, v)])):
                 out.append("#sym.wj;")      # a gap and the mark after it stay on one line
             if kind == "text":
                 out.append("#" + s(v) + ";")
@@ -50,7 +52,7 @@ class Writer:
             elif kind == "link":
                 out.append(f"#link({s(v[1])})[#{s(v[0])};]")
             elif kind == "ruby":
-                out.append(f"#rb({s(v[0])}, {s(v[1])})")
+                out.append(f"#rb({s(v[0])}, {s(v[1])}{f', after: {s(v[2])}' if v[2:] else ''})")
             elif kind == "blank":
                 out.append(f"#blank({v})")
         return "".join(out)
@@ -203,7 +205,7 @@ class Writer:
         grid, places = square([plain(a) for a, _ in rows])
         self.key.append((u, b.title, [f"*{a}*: {self.labels['row']} {y}, {self.labels['column']} {x}, {self.labels[way]}" for (a, _), (y, x, way) in zip(rows, places)]))
         hint = " ".join(x for x in b.lines if x.strip() and " | " not in x)
-        return f"#puzzle(title: {self.x(b.title)}, hint: {self.x(hint)}, grid-rows: {self.list(self.list(self.target(c) for c in r) for r in grid)}, words: {self.list(self.x(m) for _, m in rows)})"
+        return f"#puzzle(title: {self.x(b.title)}, hint: {self.x(hint)}, grid-rows: {self.list(self.list(self.target(c) for c in r) for r in grid)}, words: {self.list(self.x(m) for _, m in rows)}{', tall: true' if self.book.target in TALL else ''})"
 
     def b_smile(self, b, u):
         return f"#smile(title: {self.x(b.title)})[{self.flow(b.lines, u)}]"
@@ -287,7 +289,7 @@ class Writer:
         for line in b.lines:
             if line.strip():
                 sign, reading, meaning, about, more = fields(line, 5)[:5]
-                out.append(f"(sign: {self.target(sign)}, reading: {self.x(reading)}, meaning: {self.x(meaning)}, about: {self.x(about) if about else '[]'}, small: {'true' if small(sign) else 'false'}, more: {self.with_words(more)})")
+                out.append(f"(sign: {self.target(sign)}, {'khmer: true, ' if self.book.target == 'km' else ''}reading: {self.x(reading)}, meaning: {self.x(meaning)}, about: {self.x(about) if about else '[]'}, small: {'true' if small(sign) else 'false'}, more: {self.with_words(more)})")
         return (f"n([#h3({self.x(b.title)})], gap: 7mm, glue: true) + " if b.title else "") + f"signs({self.list(out)}).flatten()"
 
     def b_sources(self, b, u):
@@ -333,7 +335,7 @@ class Writer:
 
     def cover(self):
         b = self.book
-        return (f'#import "book.typ": *\n#show: book.with(lang: {s(b.learner)}, title: {s(b.title)}, author: "Language 3.0", color: rgb({s(b.colour)}))\n'
+        return (f'#import "book.typ": *\n#show: book.with(lang: {s(b.learner)}, {f'target: {s(b.target)}, ' if b.target in TALL else ''}title: {s(b.title)}, author: "Language 3.0", color: rgb({s(b.colour)}))\n'
                 f"#cover(name: {self.target(b.own_name)}, title: {self.x(b.title)}, subtitle: {self.x(b.subtitle)}, "
                 f"level: {s(b.level)}, people: {self.crowd(list(b.people)[:3])}, color: rgb({s(b.colour)}), size: {b.head.get('cover_size', 78)}pt)")
 

@@ -1,0 +1,23 @@
+id: de/word-foto
+file: word-foto.svg
+title: 'Phosphor: image'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a picture of mountains.'
+  vi: 'Biểu tượng: một bức tranh có núi.'
+  zh: 图标：一幅山的画。
+people: 'no'
+language: de
+role: icon
+sha256: ed990cedb5c86e395a8acc40bc49c3231d5fcf5b28a960274db18218bff5440f
+retrieved: '2026-12-30'

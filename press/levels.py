@@ -17,7 +17,7 @@ from .book import Book
 from .lesson import LessonError
 
 FILES = pathlib.Path(__file__).parent.parent / "levels"
-LEVEL = re.compile(r"([abcf][12])(-\d+)?")
+LEVEL = re.compile(r"([abc][12]|f[1-4])(-\d+)?")
 HAN = re.compile(r"[\u3400-\u9fff]")
 
 

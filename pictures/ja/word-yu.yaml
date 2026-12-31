@@ -1,0 +1,22 @@
+id: ja/word-yu
+file: word-yu.svg
+title: 'Drawing: hot-water'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a tub of hot water with steam.'
+  vi: 'Biểu tượng: một bồn nước nóng bốc hơi.'
+  zh: 图标：一桶冒着热气的热水。
+people: 'no'
+language: ja
+role: icon
+sha256: 917aa75f960c5d1cf156e70dab781da8f71650c0eb0320cb504cd984b1de312c
+retrieved: '2026-12-31'

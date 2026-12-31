@@ -1,0 +1,23 @@
+id: ko/word-jigap
+file: word-jigap.svg
+title: 'Phosphor: wallet'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a wallet.'
+  vi: 'Biểu tượng: một cái ví.'
+  zh: 图标：一个钱包。
+people: 'no'
+language: ko
+role: icon
+sha256: 7c500d46cb28f915b7782fb0a788456f9aa615738f33230d1f8a13ee5a1db15d
+retrieved: '2026-12-30'

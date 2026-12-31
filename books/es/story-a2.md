@@ -24,7 +24,7 @@ The first book was about people who hide their voice. This one is about people w
 | **Fermín**, 68 | to start the programme again | He has learned to say *no sé*. He says it even when he knows. | In unit 19 of the first book he told Ofelia that he was afraid to ask. He did not say of what. |
 | **Nora**, 39 | nothing, she says | She corrects before she listens. | A girl of nine: herself. |
 
-Small parts: *Luz María*, 7, who has her eighth birthday in unit 18 and wants the prize for herself. *Beto*, *Marisol*, *Memo*, *Señora Reyes*, *Nacho* and *Señor Grande* stay as they are. New: *Chayo*, 74, a teacher in Veracruz, who swallows each *-s*. *Lautaro*, 40, a baker in Buenos Aires, who says *vos*. *Rocío*, 41, an actress in Seville, who says *vosotros*. *Capitán*, a parrot of about forty, who says what he wants.
+Small parts: *Luz María*, 7 at the start, who has her eighth birthday in unit 18 and wants the prize for herself. *Beto*, *Marisol*, *Memo*, *Señora Reyes*, *Nacho* and *Señor Grande* stay as they are, and *Nacho* has no scene in this book. New: *Chayo*, 74, a teacher in Veracruz, who swallows each *-s*. *Lautaro*, 40, a baker in Buenos Aires, who says *vos*. *Rocío*, 41, an actress in Madrid, who says *vosotros*. *Capitán*, a parrot of about forty, who says what he wants.
 
 ## The clues
 
@@ -59,7 +59,7 @@ It is a Sunday in June, eight o'clock, in the kiosk. *¿Quién soy?* is on the a
 
 Hà does not go back for good, and she does not stay for good. She has written a letter by hand, with all the answers that she owed, and brings it to Huế herself. She arrives before the letter that she posted in unit 12, in March.
 
-For the third book: at night there is light in the old house of *Radio Tres Calles*, and it has been empty for thirty years.
+For the third book: at night there is light in the old house of *Radio Tres Calles*, and it has been empty for thirty years. The plan is in [story-b1.md](story-b1.md).
 
 ## The units
 
@@ -79,24 +79,24 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a un
 | **10. Me encanta el viento** | Veracruz. The north wind takes the hat, the map and the room key. In the hotel there is one room, with four beds and Ofelia's voice. | *me encanta, me falta, me parece* | el viento, la nube, el sol, la playa, el mar, el puerto, el hotel, la habitación, la reservación, la toalla, el piso, el mapa, cruzar, el puente | doler-parecer, service, hear-way |
 | **11. El perico** | The old house. On the wall of the yard stands line 3, at the height of a child. The parrot says line 4, and then one hundred times *¡Llegas tarde!* Abril meets somebody who copies voices better than she does. | *más que, tan como* | el perico, el pájaro, el ala, la altura, igual, diferente, peor, tan, menos, la jaula, la pintura, el dueño, inteligente, orgulloso | compare, tell-compare, write-describe |
 | **12. Querida abuela** (review) | March. On the way home Hà writes to Huế, five pages about the wind and one line about the question. Chayo's last sentence: the father of N. went to sea, and she went with him, to Buenos Aires. | units 7 to 11 | la tarjeta postal, el barco, mudarse, el país, el mundo, describir, la arena, la ola, por eso, al final, luego, mojado, tranquilo, la despedida | read-story, write-past, join, experience |
-| **13. ¿Vos sos la Voz?** | Lautaro calls while his bread is in the oven. He tells of the girl who never stopped to talk. The bread burns, line 5 is safe. | *la niña que ...*; *vos tenés* to hear | el panadero, el horno, quemarse, la harina, reconocer, el compañero, conocer, mandar, la grabación, el acento, distinto, el barrio, la costumbre, che | vos, que-relative, phone |
+| **13. ¿Vos sos la Voz?** | Lautaro calls while his bread is in the oven. He tells of the girl who never stopped to talk. The bread burns, line 5 is safe. | *la niña que ...*; *vos tenés* to hear | el panadero, el horno, quemarse, la harina, reconocer, el compañero, conocer, mandar, la grabación, el acento, distinto, el barrio | vos, que-relative, phone |
 | **14. Pon el coco** | Marisol makes a dessert for the programme. She takes the two halves of a coconut that lie in the shop. Fermín eats three pieces, praises it, and asks for his horse. | *pon, haz, sal, ponlo* | la receta, la leche, la mantequilla, la olla, el cuchillo, la cuchara, cortar, mezclar, hervir, probar, el postre, dulce, el pedazo, la taza | command-tu, read-rules, pronoun-place |
-| **15. Quiero que descanse** | Fermín falls from the ladder, because he wanted to clean the clock. He may lie for a week. He tells the doctor what is wrong with the bed. For the first time Ofelia says a sentence without a full stop. | *quiero que descanse* | el hospital, la doctora, el dolor, la fiebre, la pastilla, la receta médica, la pierna, el brazo, la espalda, caer, cuidar, preocupado, mejorarse, la visita | wish-que, feelings, read-rules |
-| **16. ¿Habéis comido?** | Rocío in Seville knew N. in a theatre. The whole street sits before one telephone. There it is eleven at night, and she has not had dinner yet. Line 6. | *he comido, ya comí*; *vosotros* to hear | el teatro, el escenario, la obra, el papel (a part), alguna vez, ya, cenar, la cena, el aplauso, el público, tímido, valiente, el personaje, extranjero | perfect, vosotros, experience |
-| **17. Otra vez, por favor** | The second test. Abril does nine voices, perfectly. The teacher: *Acabo de oír a nueve personas. No la oí a usted.* Abril walks home without her bicycle. | *acabo de, vuelvo a*; *-mente* | ensayar, la escena, el personal, exactamente, lentamente, perfectamente, imitar, sentir, la emoción, la línea, fracasar, aprobar, volver a, acabar de | perifrasis, adverb, opinion, hear-video |
+| **15. Quiero que descanse** | Fermín falls from the ladder, because he wanted to clean the clock. He may lie for a week. He tells the doctor what is wrong with the bed. For the first time Ofelia says a sentence without a full stop. | *quiero que descanse* | el hospital, la doctora, el dolor, la fiebre, la pastilla, la receta médica, la pierna, el brazo, la espalda, la escalera, cuidar, preocupado, mejorarse, la visita | wish-que, feelings, read-rules |
+| **16. ¿Habéis comido?** | Rocío in Madrid knew N. in a theatre. The whole street sits before one telephone. There it is eleven at night, and she has not had dinner yet. Line 6. | *he comido, ya comí*; *vosotros* to hear | el teatro, el escenario, la obra, el papel (a part), alguna vez, ya, cenar, la cena, el aplauso, el público, tímido, valiente, el personaje, extranjero | perfect, vosotros, experience |
+| **17. Otra vez, por favor** | The second test. Abril does nine voices, perfectly. The teacher: *Acabo de oír a nueve personas. No la oí a usted.* Abril walks home without her bicycle. | *acabo de, vuelvo a*; *-mente* | ensayar, la escena, exactamente, lentamente, perfectamente, imitar, sentir, la emoción, la línea, reprobar, aprobar, volver a, acabar de | perifrasis, adverb, opinion, hear-video |
 | **18. Ocho años** (review) | Luz María is eight, and all are invited. Under the cake lies a letter to the Radio, two weeks old. Nobody has answered it. She does not cry. She writes a second one. | units 13 to 17 | el cumpleaños, el pastel, la vela, el regalo, la piñata, los dulces, el globo, la invitación, celebrar, adornar, enojado, el pariente, la sorpresa, disculparse | read-story, write-past, feelings, small-talk |
 | **19. ¿De quién es la pared?** | Water comes through the wall between the two shops. *¿Es suya o mía?* The owner puts up a sign: the house is for sale. Memo stops his loudspeaker for one minute. | *mío, tuyo, suyo* | la renta, la grieta, el techo, el tubo, la gotera, el plomero, la herramienta, el banco, el depósito, el recibo, el anuncio, el cuarto, el escalón, seco | mine, problem, read-find |
 | **20. Desde hace un año** | A studio offers Hà a job for three years. Her grandmother asks again. Hà writes two lists, and the cat lies down on one. | *desde hace, hace dos años* | el trabajo, el puesto, la empresa, el sueldo, la entrevista, la experiencia, el jefe, estudiar, la carrera, decidir, quedarse, la ventaja, el contrato, extraño | since, tell-life, tell-plan, feelings |
 | **21. Por la radio, para la calle** | They practise the programme on the evening of the final. The goal is louder than the horse. Beto's radio is one second behind the shop's, so everybody knows it twice. | *por, para* | el partido, el equipo, el gol, ganar, el aficionado, el volumen, encender, apagar, el ensayo, el concierto, la guitarra, el segundo, a través de, el vecindario | por-para, hear-video, plan |
 | **22. La N** | On the kitchen table lie the letter of the child and the second test of Abril. One leg of the N is too long. *Alguien* has written both. Nobody speaks. Then the parrot, on Hà's tape, says *¡Llegas tarde!* | *alguien, nadie, alguno, ninguno* | alguien, alguno, ninguno, algo, el detalle, comparar, la letra (hand), descubrir, darse cuenta, la pista, de pronto, el nombre, seguro, quizás | nobody, join, tell-compare |
-| **23. Se la doy tarde** | They go to the school: Ofelia with a letter that she has written nine times, and Abril with one voice. She tells in two minutes who she is. Nora reads. She does not correct anything. Line 7. | *se lo digo, se la doy* | la conferencia, presentar, el tema, perdonar, la culpa, merecer, la promesa, cumplir, entregar, conmovido, la oportunidad, sincero, el premio, el turno | se-lo, tell-talk, write-letter, feelings |
-| **24. Soy una carta** (review) | The programme. See "The end". | the whole book | el locutor, en vivo, el oyente, adivinar, la adivinanza, acertar, el siglo, el eco, el futuro, el equipaje, el aeropuerto, el vuelo, despedirse, volver | read-story, write-describe, tell-past, hear-announcement |
+| **23. Se la doy tarde** | They go to the school: Ofelia with a letter that she has written nine times, and Abril with one voice. She tells in two minutes who she is. Nora reads. She does not correct anything. Line 7. | *se lo digo, se la doy* | la presentación, presentar, el tema, perdonar, la culpa, merecer, la promesa, cumplir, entregar, conmovido, la oportunidad, sincero, el premio, el turno | se-lo, tell-talk, write-letter, feelings |
+| **24. ¿Quién soy?** (review) | The programme. The title must not give the answer away. See "The end". | the whole book | el locutor, en vivo, el oyente, adivinar, la adivinanza, acertar, el siglo, el eco, el futuro, el equipaje, el aeropuerto, el vuelo, despedirse, volver | read-story, write-describe, tell-past, hear-announcement |
 
 ## What must be in it
 
 - **Topics**: last weekend and trips 1 and 8 to 12, childhood 7, shopping 4, hotel 10, bank 19, post 3, transport 8 and 9, recipes 14, health 15, school and work 2, 17 and 20, the home and its problems 19, films, music and sport 2, 16 and 21, feasts 18, phone calls 6 and 13, weather 10, people and character 11 and 16, rules in public places 8 and 15.
 - **Texts**: email 2, 12 and 20, advertisement 8 and 19, timetable 8, recipe 14, label of a medicine 15, story of one page 6, 12, 18 and 24.
-- **Sound**: *hablo* and *habló* 1 and 3, small words that lean on the verb 4, 5 and 23, the lost *-s* of the coast 7 and 10, *y* and *ll* in Buenos Aires 13, *z* and *s* in Seville and in Madrid 16.
+- **Sound**: *hablo* and *habló* 1 and 3, small words that lean on the verb 4, 5 and 23, the lost *-s* of the coast 7 and 10, *y* and *ll* in Buenos Aires 13, *z* and *s* in Madrid 16.
 - **Script**: *tu, tú, el, él, si, sí, se, sé* 10 and 23, accents of the past 1 and 3, a paragraph with *primero, luego, al final* 12, a dictation of known words in each review.
 - **In Spain**: each unit keeps its one line. Take what the unit uses, for example *el sello* for *el timbre* (1), *el billete* for *el boleto* (8), *la habitación* and *el cuarto* (10), *¿has comido ya?* for *¿ya comiste?* (16).
 - **The other kinds of Spanish** are for the ear only. The reader hears Chayo, Lautaro and Rocío and answers in the Spanish of the book. Nobody laughs at an accent. They laugh at the bread.
@@ -105,16 +105,44 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a un
 - The date and the telephone number are known from units 17, 18 and 20 of the first book. Use them in units 3, 6 and 8. A telephone number in this book has eight digits and not ten, so nobody can have it. Unit 6 says so.
 - *Vos* had its joke in unit 17 of the first book. In unit 13 Fermín asks Lautaro the same question again, and this time the answer is yes.
 
-## Before you write
+## Sources
 
-Read a source for each of these, and name it in the unit. The units 1 to 6 have their sources. The rest has none yet.
+Each unit names its sources. One question of this plan is still open: does a school or a studio in Mexico decide who works in dubbing? So the units say only that Abril passes the test of her school.
 
-- The words *renta, boleto, plomero* and their pairs in Spain.
-- How long the bus from Mexico City to Veracruz takes, and what the north wind there is called.
-- The Spanish of Buenos Aires and of Seville. (The lost *s* of Veracruz has its source in unit 6.) Seville says *vosotros* less than Madrid does, and it has its own *s*. If the source says that Rocío would say *ustedes*, let her come from Madrid.
-- The age that a parrot can reach, and which birds one may keep in Mexico.
-- A Mexican dessert with coconut.
-- The way from the first test to work in dubbing in Mexico: whether a school or a studio decides.
+## What the units 7 to 12 fixed
+
+- The girl had one toy, a pencil. She wrote an N on everything, so the street called her *Ene*. The family left at night and said goodbye to nobody.
+- The house in Veracruz is blue and has two floors. It stands opposite the house of Chayo. The owner comes each morning with a mango for *Capitán*, and nobody lives there.
+- In unit 9 the driver stopped the bus because he heard the bell of the toaster. Only Hà knows it, from her tape. She has told nobody.
+- In unit 10, at nine minutes past twelve, Hà hears *¡Llegas tarde!* in the wind and answers: *Sí. Perdón.*
+- In unit 12 Hà gives the envelope a kiss when nobody looks. This is a clue to the answer of the riddle. Do not explain it.
+- Beto's cap stayed in the sea.
+
+## What the units 13 to 18 fixed
+
+- Rocío is from Madrid and not from Seville. Madrid says *vosotros* and has the *z*, and Seville is less sure for both.
+- Lautaro was in the class of *Ene*. She did all the voices of the quarter: the postman, his father, the dog. She went to Spain with a theatre.
+- Rocío says that Ene was shy, and brave on the stage. Ene said of her voices: *Prestadas. Una voz se presta. No se regala.* Then she went to Mexico City. Nobody asks yet where she is now.
+- Abril began to do voices when she came to a new school and nobody knew her. In unit 13 she opens her mouth for her own voice, and nothing comes.
+- Marisol used the two new halves of the coconut as cups in unit 14. The horse of the programme is made of ants, and *señor Bueno* praises it because he did not hear it.
+- Fermín was in hospital for one week. Ofelia left her sentence *Quiero que vuelva pronto, porque...* without its end. The cat was in her bag.
+- The second test says: nine voices, no error, *Emoción: no la encontré.* *¿Es usted actriz? No. Todavía no.* She may come again, with one voice. Her mother knows her real voice from her laugh.
+- Abril's bicycle is still at the school.
+- Fermín had put the letter of Luz María under the cake, because the table was not straight. Ofelia answered the second letter at once: *Tarde, pero contestamos.* The first letter asked if anybody would read it.
+- Fermín's *piñata* was a real radio, and it plays.
+
+## What the units 19 to 24 fixed
+
+- *Señora Paz*, 63, owns the house of the two shops. In unit 19 she puts up *SE VENDE CASA*. In unit 21 she comes because of the noise and wants more of it: *Súbelo. En mi casa no grita nadie.* At the end of unit 24 the sign says *VENDIDA*. Nobody knows who bought the house.
+- Fermín made the crack in the wall himself. Ofelia spoke so low that he wanted to hear if she was well. She knew it: *Por eso cantaba en la mañana.*
+- *Estudio Luna* offers Hà three years as a technician for silence. Its head, *señor Luna*, 58, says almost nothing. In unit 24 Hà tells him one year, from September. He does not answer, and she takes this for a yes. July and August she is in Huế.
+- Memo has played the guitar for thirty years. His loudspeaker carries the programme through the three streets.
+- The full name is Nora Ríos. In unit 22 Chayo says it, because now somebody asks. Marisol and Abril have the name Ríos too, by chance. *N. Ríos* stands on the door of the teacher, and Abril saw it for a year.
+- Ofelia writes *tú* to the girl of nine and *usted* to the teacher.
+- Abril's talk had twenty seconds left, and she gave them to the teacher. The bicycle is back. In unit 24 Abril hears that she has passed.
+- What Fermín was afraid to ask for thirty years: *¿Nos hablamos de tú?* Ofelia answers *Llegas tarde, Fermín.* From now on the two say *tú*. All others go on as before.
+- The six wrong answers: *la luna* (Chayo), *la nieve* (Lautaro), *la noche* (Rocío), *la página* (Memo), *la renta* (Señora Paz), *un taco* (Beto).
+- The letter of unit 12 has not come yet when Hà lands in Huế.
 
 ## Not checked
 

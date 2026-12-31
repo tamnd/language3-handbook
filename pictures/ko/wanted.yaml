@@ -69,3 +69,42 @@ word-son: {show: "an icon: a hand", search: [icon]}
 face-jeomwon: {show: "a drawn man of 38, Korean, neat black hair, a tape measure around his neck, a salesman's smile", search: [drawing]}
 face-eunju: {show: "a drawn woman of 55, Korean, short hair with some grey, reading glasses on a cord, a pencil behind her ear, looks a little like Imo", search: [drawing]}
 word-baji: {show: "an icon: trousers", search: [icon]}
+face-seonsaeng: {show: "a drawn woman of 31, Korean, a ponytail, small earrings, a grey cardigan, a finger near her lips as for a secret", search: [drawing]}
+word-jigap: {show: "an icon: a wallet", search: [icon]}
+face-uisa: {show: "a drawn man of 52, Korean, short hair with grey sides, a white coat, thin glasses, a pen in his hand", search: [drawing]}
+word-uisa: {show: "an icon: a stethoscope", search: [icon]}
+word-bihaenggi: {show: "an icon: an airplane", search: [icon]}
+word-moja: {show: "an icon: a cap", search: [icon]}
+face-gwan: {show: "a drawn man of 34, Korean, a sun hat, a small backpack, a notebook and a pen in his hands, a lost look", search: [drawing]}
+word-eunhaeng: {show: "an icon: a bank", search: [icon]}
+word-jido: {show: "an icon: a map", search: [icon]}
+word-seom: {show: "an icon: an island with a palm tree", search: [icon]}
+word-san: {show: "an icon: mountains and the sun", search: [icon]}
+word-gicha: {show: "an icon: a train", search: [icon]}
+word-pyo: {show: "an icon: a ticket", search: [icon]}
+word-gureum: {show: "an icon: a cloud", search: [icon]}
+word-naembi: {show: "an icon: a hot pot", search: [icon]}
+word-saengseon: {show: "an icon: a fish", search: [icon]}
+word-yachae: {show: "an icon: a carrot", search: [icon]}
+word-guk: {show: "an icon: a hot bowl of soup", search: [icon]}
+word-maeum: {show: "an icon: a heart", search: [icon]}
+word-myeochil: {show: "an icon: a calendar", search: [icon]}
+word-jim: {show: "an icon: a suitcase", search: [icon]}
+word-sajeon: {show: "an icon: an open book", search: [icon]}
+word-chulgu: {show: "an icon: a door", search: [icon]}
+word-choinjong: {show: "an icon: a bell", search: [icon]}
+word-taepung: {show: "an icon: wind", search: [icon]}
+word-cheongso: {show: "an icon: a broom", search: [icon]}
+face-jigwon: {show: "a drawn woman of 33, Korean, neat short hair, a dark blue office jacket, a rubber finger cap, a patient smile", search: [drawing]}
+word-mongnok: {show: "an icon: a notebook", search: [icon]}
+word-gyejwa: {show: "an icon: a bank", search: [icon]}
+word-seomyeong: {show: "an icon: a pencil", search: [icon]}
+word-meosisseoyo: {show: "an icon: a star", search: [icon]}
+word-hwamyeon: {show: "an icon: a television", search: [icon]}
+word-sang: {show: "an icon: a present", search: [icon]}
+word-hanbok: {show: "an icon: a dress", search: [icon]}
+word-boreumdal: {show: "an icon: the moon", search: [icon]}
+word-gonghang: {show: "an icon: an airplane", search: [icon]}
+word-balpyo: {show: "an icon: a teacher in front of a board", search: [icon]}
+word-hwaginhaeyo: {show: "an icon: an eye", search: [icon]}
+word-bangmulgwan: {show: "an icon: an office building", search: [icon]}

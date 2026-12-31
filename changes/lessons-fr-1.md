@@ -1,1 +1,0 @@
-- Added: the levels of French, A1 to C2, the plan of the first French book, and its units 1 to 3 for English speakers.

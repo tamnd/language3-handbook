@@ -1,0 +1,33 @@
+id: en/face-bob
+file: face-bob.svg
+title: 'Notionists: Bob'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; beard white with a black line; own drawing of the head; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bob: a bald man of about 65 with a white moustache and a shirt with a pattern.'
+  vi: 'Hình vẽ nét Bob: người đàn ông hói khoảng 65 tuổi, ria mép bạc, mặc áo có hoa văn.'
+  zh: Bob（线条画）：六十五岁左右的秃头男人，白胡子，穿有花纹的衬衫。
+people: 'no'
+language: en
+role: face
+mood: normal
+options:
+  hair: bald
+  body: '22'
+  nose: '20'
+  brows: '07'
+  eyes: '04'
+  lips: '23'
+  beard: '10'
+sha256: bd27efbde243b17dd51c582f2b0c3d289055c7edeb3a78cc004d9b0db7367e2d
+retrieved: '2026-12-31'
