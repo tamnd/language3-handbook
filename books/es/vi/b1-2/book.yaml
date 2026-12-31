@@ -20,3 +20,6 @@ people:
   memo: {name: Memo, age: 42, voice: m2, about: "Anh lái xe thu mua đồ cũ. Anh ít nói. Nhưng chuyện nghe từ người khác thì anh kể rất chắc chắn."}
   nina: {name: Luz María, age: 8, voice: f1, about: "Cô bé có cây bút chì đỏ và một bệnh khó chữa: thấy gì nói nấy."}
   cinta: {name: La cinta, voice: m1, about: "Cuốn băng thứ một nghìn hai trăm. Nó dài bốn giây và biết đúng một từ."}
+  maestra: {name: La maestra Ríos, age: 39, voice: f3, about: "Cô Nora dạy lồng tiếng. Ba mươi năm cô dùng giọng của người khác. Giờ cô đến lớp với giọng của mình, và cả lớp đi tìm thuốc ho."}
+  ximena: {name: Ximena, age: 20, voice: f1, about: "Học trò của cô Nora. Em nghe một từ là biết người ta đang giấu gì, trừ khi người ta là cô giáo."}
+  iker: {name: Iker, age: 21, voice: m2, about: "Học trò của cô Nora. Câu hỏi nào không nên hỏi thì Iker hỏi trước."}
