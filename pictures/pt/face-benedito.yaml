@@ -1,0 +1,33 @@
+id: pt/face-benedito
+file: face-benedito.svg
+title: 'Notionists: Seu Benedito'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the eyes; own drawing of a hat
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Seu Benedito: a man of about 66 with a straw hat, a white beard and closed eyes.'
+  vi: 'Hình vẽ nét Seu Benedito: người đàn ông khoảng 66 tuổi, đội nón rơm, râu bạc, nhắm mắt.'
+  zh: Seu Benedito（线条画）：六十六岁左右的男人，戴草帽，白胡子，闭着眼睛。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '05'
+  body: '14'
+  nose: '20'
+  brows: '12'
+  eyes: closed
+  lips: '13'
+  beard: '02'
+sha256: ac8961dd5bc76e892702690d1a5e1b902d2ddd73d3878b7a5fcd942252689d98
+retrieved: '2026-12-31'

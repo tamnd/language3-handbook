@@ -1,0 +1,2 @@
+- Added: Drawings of 50 people of the French, Italian and Portuguese books.
+- Fixed: Helen has the earring that her text names, and the pencil of Huw is behind his ear.
