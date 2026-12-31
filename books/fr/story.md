@@ -75,7 +75,7 @@ Small parts. If one of them must speak in a `talk`, add the person to `book.yaml
 
 - **Hugo**, 18, the grandson of Josette, brings the orders by bicycle. He is always late, and each excuse is better than the last. He writes messages.
 - **Awa**, 34, from Dakar, brings the post. She knows every door of the quarter. *Cette porte n'existe pas*, she says, and she is nearly right.
-- Monsieur Claes from Brussels, a client who sells cheese at the market (unit 11), and the voice of the pharmacy (unit 17) have one page each.
+- Monsieur Claes from Brussels, a client who sells cheese at the market (unit 11), and Monsieur Haddad of the pharmacy (unit 17) have few lines. Monsieur Claes comes back in units 16 and 20.
 
 **Riri never lies.** All clues lie open. When somebody asks him, he answers with the truth, and nobody hears it. In unit 8 he says *Pas ce soir*, and Hélène answers: no coffee tonight, then. Nobody asks how he knows.
 
@@ -289,12 +289,12 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 17. Tout va bien
 
 - Goal: say what hurts, ask for help, speak about the weather.
-- Happens: Friday. Thirty-six degrees. Josette holds her head and says *Tout va bien*. Vy, who believed all that is said, does not believe it any more.
+- Happens: Friday. Thirty-six degrees. Josette holds her head and says *Tout va bien*. Vy, who believed all that is said, does not believe it any more. She asks *C'est vrai ?*, as Josette asked her on Tuesday. Hugo has pain in three places and cannot work. At the pharmacy, number 8, Vy asks for help *pour une amie*, and Monsieur Haddad does not believe that there is a friend. How many coffees does she drink? *Quatre cent douze.*
 - Pattern: *J'ai mal à la tête.* Second small thing: *très, trop, beaucoup de*.
-- Words: *avoir mal, la tête, le dos, le ventre, malade, fatigué / fatiguée, la pharmacie, il fait chaud, il pleut, le soleil, très, trop, beaucoup, se reposer*.
-- Sound: *mal, malade* and *chaud, trop*. Real: a sign of the pharmacy. Culture: the green cross, and what a pharmacy does.
+- Words: *j'ai mal, la tête, le dos, le ventre, malade, fatigué / fatiguée, la pharmacie, il fait chaud, il pleut, le soleil, très, trop, beaucoup, se reposer*.
+- Sound: *chaud, dos, trop, beau*: one sound, four ways to write it. Real: a sign of the pharmacy. Culture: the green cross, which was once red.
 - Riri: *De l'eau.* He brings it before somebody asks.
-- Surprise: Josette asks for the pills in the drawer. The one drawer. In it lies the sign: FERMÉ, 30 JUIN.
+- Surprise: Josette asks for the pills in the drawer. The one drawer, and she forgets what lies under them: the sign FERMÉ, 30 JUIN. Vy finds the pills and says only *Je trouve*. She has pain, and not in her head.
 - Covers: a1-ill, a1-avoir-mal, a1-weather, a1-tres-beaucoup.
 
 ### 18. Le vingt et un
