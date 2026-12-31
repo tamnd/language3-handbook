@@ -28,3 +28,5 @@ people:
   tourist: {name: The tourist, voice: f3}
   librarian: {name: The librarian, voice: f3}
   bell: {name: Mrs. Bell, voice: f1}
+  app: {name: The app, voice: f3}
+  szabo: {name: Mr. Szabó, voice: m3}
