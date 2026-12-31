@@ -1,3 +1,4 @@
 - Added: Unit 13 of the second Vietnamese B1 book for English speakers: a wall and a door move by one metre, with verbs and their way (*đem ra*, *dời vô*, *lắp lại*).
 - Added: Unit 14 of the second Vietnamese B1 book for English speakers: the alley keeps silent for an exam, with *mong rằng*, *tin rằng*, *sợ rằng*, and *chúc* without *rằng*.
 - Added: Unit 15 of the second Vietnamese B1 book for English speakers: an interview on television, with *không phải là ... mà là* and *vậy mà*.
+- Added: Unit 16 of the second Vietnamese B1 book for English speakers: a night told with *vừa ... thì*, *đúng lúc đó* and *bỗng*, and a call to 115.
