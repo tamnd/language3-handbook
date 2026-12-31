@@ -1,6 +1,6 @@
 id: ko/word-hwasalpyo
 file: word-hwasalpyo.svg
-title: 'Phosphor: arrow-right'
+title: 'Phosphor: signpost'
 author: Phosphor Icons
 source: https://github.com/phosphor-icons/core
 licence: MIT
@@ -13,11 +13,11 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Icon: an arrow that points to the right.'
-  vi: 'Biểu tượng: mũi tên chỉ sang phải.'
-  zh: 图标：指向右边的箭头。
+  en: 'Icon: a sign for the way.'
+  vi: 'Biểu tượng: biển chỉ đường.'
+  zh: 图标：路标。
 people: 'no'
 language: ko
 role: icon
-sha256: a20ac753883effd49c71dca6d19797caaa8a3d5a235318e235d0772dd62d81f4
-retrieved: '2026-12-31'
+sha256: d1b7c4d12b240dfcea77315b3ac4e67ff281c0e81b1b7e0e46793d05623d3f15
+retrieved: '2026-12-30'
