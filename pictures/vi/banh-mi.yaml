@@ -1,0 +1,22 @@
+id: vi/banh-mi
+file: banh-mi.svg
+title: 'Drawing: banh-mi'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a filled bánh mì.'
+  vi: 'Biểu tượng: một ổ bánh mì kẹp.'
+  zh: 图标：一个越南法棍三明治。
+people: 'no'
+language: vi
+role: icon
+sha256: 5b71e8267af634d9da5d49010903ffe9370fa14fab619d4eca81eeb749185b91
+retrieved: '2026-12-31'

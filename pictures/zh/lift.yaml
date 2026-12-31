@@ -1,0 +1,23 @@
+id: zh/lift
+file: lift.svg
+title: 'Phosphor: elevator'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: the doors of a lift.'
+  vi: 'Biểu tượng: cửa thang máy.'
+  zh: 图标：电梯门。
+people: 'no'
+language: zh
+role: icon
+sha256: c50eed56b17d85a54ac184f535f465b6f5f4cda009bb0871c3855a6f96f86354
+retrieved: '2026-12-31'

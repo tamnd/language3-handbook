@@ -1,0 +1,32 @@
+id: pt/face-hanh-happy
+file: face-hanh-happy.svg
+title: 'Notionists: Hạnh'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a plait; own drawing of a baby
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hạnh: a woman of about 30 with a black plait and a dress with flowers, who carries a sleeping baby in a cloth. The face is happy.'
+  vi: 'Hình vẽ nét Hạnh: người phụ nữ khoảng 30 tuổi, tóc đen tết bím, mặc áo hoa, địu em bé đang ngủ. Vẻ mặt vui.'
+  zh: Hạnh（线条画）：三十岁左右的女人，梳着黑辫子，穿花衣服，用布兜抱着熟睡的婴儿。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '24'
+  body: '15'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 0bf04f34761880e41889b054379f0b97c392b6249249d27320d64dfdeed25b55
+retrieved: '2026-12-31'

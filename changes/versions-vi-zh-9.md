@@ -1,0 +1,1 @@
+- Added: Units 19 to 24 of the A2 Vietnamese course book for Chinese speakers, which is now complete: a letter that everybody corrects, a goal that the next alley sees first, a lost boy who sells fish, a bed that goes through the window, a talk without its paper, and a test on the last night of the year.
