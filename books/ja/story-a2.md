@@ -1,6 +1,6 @@
 # The story of the second book
 
-This is the plan for the writers of the 24 units of A2. No unit is written yet. The people, the words, the patterns and the surprises are fixed here. If you must change something, change this file too. The place, the wall and the rules of the language in `story.md` stay true.
+This is the plan for the writers of the 24 units of A2. Units with "(written)" exist. The people, the words, the patterns and the surprises are fixed here. If you must change something, change this file too. The place, the wall and the rules of the language in `story.md` stay true.
 
 ## Where the first book ended
 
@@ -48,9 +48,16 @@ Who speaks how: Emma and Haru speak plainly to each other from the first page. M
 
 Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the first half, unit 24 of the level. Each other unit has one main pattern and at most one small one. The first kanji in each line, before the bar, are to write; the others are to read.
 
+## How the units are written
+
+- **Verbs in the word lists** stand in the short form, with the polite form behind it: *{始|はじ}まる ({始|はじ}まります)*. The reader needs both from unit 1.
+- **Signs without a reading.** A sign that a `signs` block taught, in A1 or in an earlier unit of A2, has no reading in `story`, `real` and `write`. In talks, word lists and exercises the reading stays. `book.yaml` says it to the reader.
+- **Ruth** answers everything with *はい！* until unit 6. When she does not say it, something is wrong.
+- **York** is eight hours behind Tokyo from the end of March to the end of October, and nine hours in winter.
+
 ## The units
 
-### 1. なんて{言|い}った？
+### 1. なんて{言|い}った？ (written)
 
 - Scene: The first Saturday in April. Ruth stands behind the desk, Emma stands behind Ruth. All guests speak plainly to each other, and Emma hears words that end too early: *{行|い}く、{来|く}る、{食|た}べた*.
 - Pattern: the plain form, now and past, yes and no: *{行|い}く, {行|い}かない, {行|い}った, {行|い}かなかった*.
