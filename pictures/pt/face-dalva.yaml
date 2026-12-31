@@ -1,0 +1,32 @@
+id: pt/face-dalva
+file: face-dalva.svg
+title: 'Notionists: Dalva'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a microphone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dalva: a woman of about 58 with grey hair tied back, a scarf and a big microphone, who calls out loud.'
+  vi: 'Hình vẽ nét Dalva: người phụ nữ khoảng 58 tuổi, tóc hoa râm buộc sau, quàng khăn, đứng trước micro to, đang gọi lớn.'
+  zh: Dalva（线条画）：五十八岁左右的女人，灰白头发扎在脑后，围着围巾，对着大话筒大声喊。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '47'
+  body: '12'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 1aea1ad9129e556755108d305ed4f27c140f7e7914615504f7eed411a9d08023
+retrieved: '2026-12-31'

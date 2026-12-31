@@ -1,0 +1,33 @@
+id: vi/face-ba
+file: face-ba.svg
+title: 'Notionists: anh Ba'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of glasses on the hair
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of anh Ba: a man of about 58 with white curls, a white moustache, glasses on his forehead and a waistcoat.'
+  vi: 'Hình vẽ nét anh Ba: người đàn ông khoảng 58 tuổi, tóc bạc xoăn, ria mép bạc, kính đẩy lên trán, mặc áo ghi lê.'
+  zh: anh Ba（线条画）：五十八岁左右的男人，白色卷发，白胡子，眼镜推在额头上，穿马甲。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '31'
+  body: '05'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '23'
+  beard: '07'
+sha256: e03bf26ba8cdb62d1ae2a4b12f80940bfc1c858a166edc12d16c890d7582ce79
+retrieved: '2026-12-31'

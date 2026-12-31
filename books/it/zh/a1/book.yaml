@@ -1,0 +1,19 @@
+name: it-from-zh-a1
+target: it
+learner: zh
+level: A1
+own_name: Italiano
+title: 写给中文读者的意大利语
+subtitle: 八号座位上坐着谁？
+state: draft
+cover: cover
+# The voices speak clear standard Italian. Nobody speaks dialect. The notes "在意大利南方" say what belongs to the south.
+narrator: carmela
+about: "本书教今天全意大利通用的意大利语。只属于南方的说法，书里会注明。Lecce、Prato 和“Futuro 今晚放映”里的电影都是真的。小镇 Acquasecca、镇上的电影院、1987 年的那部侦探片和所有人物都是虚构的。"
+people:
+  wen: {name: Wen, age: 26, voice: f2, about: "名字写作“文”，温州人，来意大利一年了。从今晚起，她在 Futuro 电影院卖票。她见什么都要数一数。听不懂的时候，她就说“是”。"}
+  nico: {name: Nico, age: 11, voice: f1, about: "管爆米花的男孩。你还没找到座位，他已经把结局告诉你了。"}
+  vito: {name: Vito, age: 68, voice: m1, about: "理发师。他每晚都来看电影，手里那张票比卖票的姑娘年纪还大。他从不解释。"}
+  carmela: {name: Carmela, age: 58, voice: f3, about: "电影院是她的，咖啡吧也是她的。她说“马上回来”，可能是一分钟，也可能是一小时。什么电影她都看哭，还说那是过敏。"}
+  rocco: {name: Rocco, age: 69, voice: m2, about: "放映员。谁也见不到他，只听得见墙上管子里的声音。他说自己永远是对的。"}
+  ute: {name: Ute, age: 47, voice: f3, about: "游客，只在第 3 课出现一晚。她看票，一个字也不放过。"}
