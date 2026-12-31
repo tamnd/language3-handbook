@@ -1,0 +1,26 @@
+name: la-from-en-b1-2
+target: la
+learner: en
+level: B1
+own_name: Lingua Latīna
+title: Latin for English speakers
+subtitle: The last page
+state: draft
+cover: cover
+cover_size: 60
+people:
+  hilara: {name: Hilara, age: 46, voice: f2, about: "The tavern in Ostia is hers. She found her first name in Gaul, and she kept the second one: cheerful. She wants her noise back."}
+  felix: {name: Fēlīx, age: 23, voice: m1, about: "He works in the tavern and reads each wall. Now he wants to write a book. He has the first line, many times."}
+  tacita: {name: Tacita, age: 20, voice: f1, about: "She was a slave in the tavern, and she is free. Her name means silent. She talks, and she misses what is in front of her."}
+  albus: {name: Albus, age: 9, voice: m1, about: "He is a raven, and he repeats what he hears at the worst moment. His name means white. He is black."}
+  fortis: {name: Fortis, age: 50, voice: m1, about: "He is a copyist. His name means brave. He ran for half a year, and now he works to pay for his wine."}
+  mater: {name: Māter, age: 40, voice: f3, about: "The mother of Tacita is called Tacita, too: silent. She talks so much that nobody asks her anything."}
+  verus: {name: Vērus, age: 30, voice: m2, about: "He is the brother of Fēlīx and sells oil. His name means true. He is sure of each thing that he says."}
+  rogata: {name: Rogāta, age: 50, voice: f2, about: "She sells fish at the market and has four daughters. She would like to be ten years younger, at least in the book."}
+  medicus: {name: Medicus, age: 60, voice: m2, about: "He is a doctor. He sees everything, except what is wrong."}
+  paula: {name: Paula, age: 40, voice: f1, about: "She has a boat on the Rhône. Her name means small. Nobody on the river is larger."}
+  secundus: {name: Secundus, age: 12, voice: f3, about: "He carries letters between Vienna and Lugdunum. His name means second. He has never been second."}
+  severa: {name: Sevēra, age: 80, voice: f3, about: "She sits by the river at Lugdunum and speaks the old language of Gaul. Her name means stern. She laughs at everything."}
+  modestus: {name: Modestus, age: 40, voice: m2, about: "He is a customs officer at Arelate. His name means modest, and he wants everybody to know it."}
+  crassus: {name: Crassus, age: 55, voice: m2, about: "He is an innkeeper in Massilia. His name means fat. He is thin, because he eats what he cooks."}
+  serenus: {name: Serēnus, age: 50, voice: m2, about: "He is the helmsman. His name means clear sky, and a clear sky worries him most."}

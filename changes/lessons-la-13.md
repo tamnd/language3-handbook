@@ -1,0 +1,1 @@
+- Added: Unit 1 of the second Latin course book of level B1 for English speakers, "The last page": everybody is about to leave Lugdunum, and nobody leaves.
