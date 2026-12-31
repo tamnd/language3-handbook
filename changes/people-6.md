@@ -1,1 +1,2 @@
 - Added: A drawing of Seu Alcides for the Portuguese books, and icons for 37 more words of the Hindi, Japanese and Korean books.
+- Added: Drawings of people of the Vietnamese books: Chú Lộc, and a mango in the hand of Bà Sáu.
