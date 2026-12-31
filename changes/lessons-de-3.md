@@ -1,1 +1,2 @@
 - Added: units 11 to 20 of the first German book, for English speakers. The book is now complete, with a self check at the end.
+- Added: the plan of the second German book, *Zu wenig Salz*, with 24 units for level A2.
