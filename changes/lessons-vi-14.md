@@ -1,1 +1,2 @@
 - Added: Unit 1 of the second Vietnamese B1 book for English speakers: two letters of apology, and each goes to the wrong person.
+- Added: Unit 2 of the second Vietnamese B1 book for English speakers: a night train, a buffalo on the rails, and the rule for the money back.

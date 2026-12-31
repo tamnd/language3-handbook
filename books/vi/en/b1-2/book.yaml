@@ -20,4 +20,7 @@ people:
   ut: {name: Cô Út, age: 46, voice: f3, about: "The youngest of the four. She laughs first and loudest, and she tells the sad things last."}
   lan: {name: Lan, age: 17, voice: f2}
   bay: {name: Chú Bảy, voice: m1}
+  lanh: {name: Bà Lành, age: 70, voice: f3}
+  phuc: {name: Phúc, age: 20, voice: m1}
+  nv: {name: Nhân viên, voice: m2}
   loa: {name: Loa, voice: f2}
