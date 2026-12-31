@@ -1,0 +1,32 @@
+id: pt/face-tadeu-surprised
+file: face-tadeu-surprised.svg
+title: 'Notionists: Tadeu'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron; own drawing of a cloth
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Tadeu: a man of about 29 with short black curls, an apron and a folded blanket over his shoulder. The face is surprised.'
+  vi: 'Hình vẽ nét Tadeu: người đàn ông khoảng 29 tuổi, tóc đen xoăn ngắn, mặc tạp dề, vắt chăn gấp trên vai. Vẻ mặt ngạc nhiên.'
+  zh: Tadeu（线条画）：二十九岁左右的男人，黑色短卷发，围着围裙，肩上搭着叠好的毯子。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '40'
+  body: '21'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 714f4be79bb0c0817f7ce3e5667cd6fb15e983683d12a387ce6793f37b5d2e93
+retrieved: '2026-12-31'

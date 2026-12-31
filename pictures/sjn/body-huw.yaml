@@ -9,7 +9,7 @@ made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
 made_with_url: https://github.com/dicebear/dicebear
 changes: Parts put together, cut to size; own lines of age; own drawing of a pencil
 width: 1349
-height: 1532
+height: 1456
 focus:
 - 0.5
 - 0.5
@@ -29,5 +29,5 @@ options:
   eyes: '05'
   lips: '23'
   beard: '10'
-sha256: 6b15af889bfb63c5c358d024ef9f6e5be9c240f5df0f7511f92549665a1c1479
+sha256: ec406d1174dcbffac0a0ed4f3a3bdeaa2b5ecb118bdc7207e17e1a6a3c7fe96c
 retrieved: '2026-12-31'

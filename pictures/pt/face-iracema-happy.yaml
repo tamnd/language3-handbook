@@ -1,0 +1,32 @@
+id: pt/face-iracema-happy
+file: face-iracema-happy.svg
+title: 'Notionists: Iracema'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an earring
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Iracema: a woman of about 50 with short dark hair, a big earring and a scarf. The face is happy.'
+  vi: 'Hình vẽ nét Iracema: người phụ nữ khoảng 50 tuổi, tóc sẫm màu ngắn, đeo khuyên tai to, quàng khăn. Vẻ mặt vui.'
+  zh: Iracema（线条画）：五十岁左右的女人，深色短发，戴大耳环，围着围巾。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '43'
+  body: '12'
+  nose: '05'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: af72a5ea7a5bea605f2cdb99544fecd8b80007ce6991c25eaa1882eaaf1268a6
+retrieved: '2026-12-31'

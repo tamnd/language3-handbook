@@ -7,14 +7,14 @@ licence: CC0 1.0
 licence_url: https://creativecommons.org/publicdomain/zero/1.0/
 made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
 made_with_url: https://github.com/dicebear/dicebear
-changes: Parts put together, cut to size; hair white with a black line; own lines of age
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an earring
 width: 1352
 height: 1407
 focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Line drawing of Helen: a woman of about 57 with light hair to the chin, earrings and a blouse with flowers, who laughs.'
+  en: 'Line drawing of Helen: a woman of about 57 with light hair to the chin, an earring and a blouse with flowers, who laughs.'
   vi: 'Hình vẽ nét Helen: người phụ nữ khoảng 57 tuổi, tóc sáng màu dài ngang cằm, đeo khuyên tai, mặc áo hoa, đang cười.'
   zh: Helen（线条画）：五十七岁左右的女人，浅色头发到下巴，戴耳环，穿花衬衫，在笑。
 people: 'no'
@@ -28,5 +28,5 @@ options:
   brows: '04'
   eyes: '05'
   lips: '25'
-sha256: 7692db8b6f95a6c418dbb0fc94e4cc16e1ff1b35a95e76b4bfa62b4a92826943
+sha256: 0ef654b9553eadcb9667f304c7d27430240197721f5fa67e439b14d2ab4f8d76
 retrieved: '2026-12-31'
