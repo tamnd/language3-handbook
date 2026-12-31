@@ -82,3 +82,5 @@ word-seom: {show: "an icon: an island with a palm tree", search: [icon]}
 word-san: {show: "an icon: mountains and the sun", search: [icon]}
 word-gicha: {show: "an icon: a train", search: [icon]}
 word-pyo: {show: "an icon: a ticket", search: [icon]}
+word-gureum: {show: "an icon: a cloud", search: [icon]}
+word-naembi: {show: "an icon: a hot pot", search: [icon]}
