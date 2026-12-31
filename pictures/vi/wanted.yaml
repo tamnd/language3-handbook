@@ -50,3 +50,6 @@ face-loc: {show: "a drawn man of 52 with a yellow helmet and grey dust on his sh
 con-ca-nhin-vo-nha: {show: "an old wooden door with a small carved fish on the inside, and four people of about 45 to 60 who drink tea in the room", search: [drawing]}
 cho-dang-thi: {show: "a small black dog with a handwritten board round its neck, who looks away from a cat", search: [drawing]}
 ba-tren-mai-nha: {show: "a man on a roof at dawn who shouts with both hands at his mouth, and a girl with a bicycle in the alley below", search: [drawing]}
+con-muc-phong-van: {show: "a small black dog with a microphone in its mouth, in front of a cat that looks bored", search: [drawing]}
+phu-de-sai: {show: "a television in a coffee shop, a young woman on the screen, and in the crowd before it a woman who holds her hair", search: [drawing]}
+face-thao: {show: "a young woman of 27 with a camera bag and a microphone, who waits with patience", search: [portrait]}
