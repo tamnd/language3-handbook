@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Make the books in dist/. A book that did not change since the last release comes from that release, and only the other books are made.
 
-Each release has the file books.json. For each book it has the hash of all files that the book comes from, the edition that made the book, and the sha256 of its files.
+Each release has the file books.json. For each book it has the hash of all files that the book comes from, the edition that made the book, the name of its story, and the sha256 of its files.
 
 usage: python scripts/books.py --data COURSES_FOLDER --courses COMMIT [--edition X.Y.Z] [--date YYYY-MM-DD] [--all]
 """
@@ -39,6 +39,13 @@ def key(paths, *words):
     return h.hexdigest()
 
 
+def line(folder, name):
+    """The text of one line of book.yaml, without a YAML reader. An empty text if the line does not exist."""
+    file = folder / "book.yaml"
+    lines = file.read_text(encoding="utf-8").splitlines() if file.exists() else []
+    return next((x.split(": ", 1)[1].strip().strip("\"'") for x in lines if x.startswith(f"{name}: ")), "")
+
+
 def books(data, courses):
     """All books as name: (hash, command)."""
     out = {}
@@ -47,7 +54,7 @@ def books(data, courses):
         labels = f"labels/{folder.name}.yaml"
         out[f"{folder.parent.name}-{folder.name}"] = (key([labels, folder, "uv.lock"], courses), [*tool, "--text", str(folder), "--labels", labels])
     for folder in sorted(p.parent for p in pathlib.Path("books").glob("*/*/*/book.yaml")):
-        name = next(x[6:].strip() for x in (folder / "book.yaml").read_text(encoding="utf-8").splitlines() if x.startswith("name: "))
+        name = line(folder, "name")
         target = folder.parts[1]
         shared = ["press", "scripts/fonts.py", "uv.lock", "pictures/all", f"pictures/{target}", f"audio/{name}"]
         out[name] = (key([folder, *shared]), [sys.executable, "-m", "press", str(folder)])
@@ -111,6 +118,10 @@ def main():
         for name, (record, seconds) in zip(new, pool.map(lambda n: make(n, want[n][1], a.edition, a.date), new)):
             out[name] = {"hash": want[name][0], **record}
             print(f"made {name} in {seconds:.1f} s", flush=True)
+    for name, record in out.items():        # the site shows the name of the story below the cover
+        folder = pathlib.Path(want[name][1][-1])
+        record.pop("subtitle", None)
+        record.update({"subtitle": x} if (x := line(folder, "subtitle")) else {})
     (DIST / "books.json").write_text(json.dumps(dict(sorted(out.items())), indent=1) + "\n", encoding="utf-8")
     pathlib.Path("build/made.txt").write_text("".join(f"dist/{n}.epub\n" for n in new), encoding="utf-8")
     print(f"books: {len(new)} made, {len(out) - len(new)} the same as in the last release")
