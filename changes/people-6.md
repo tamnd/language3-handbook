@@ -9,3 +9,4 @@
 - Added: Drawings of people of the English books: the librarian.
 - Added: Drawings of people of the Portuguese books: Davi and Professora Lia.
 - Added: Drawings of people of the Korean books: 금희.
+- Added: Drawings of people of the Hindi books: the postman and the voice of the station.
