@@ -290,7 +290,8 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 - Words: *ich kann, ich muss, man darf, das Schild, parken, rauchen, helfen, reparieren, das Schloss, kaputt, neu, offen, zu*.
 - Sound: *u* and *ü*: *muss, müssen*. Real: five signs. Culture: *Kein Zutritt* and the shorter way to be polite.
 - Gute Frage: who comes through the house door at night.
-- Surprise: the lock is good, says Ionuț. Only the door is old. He says it to the door.
+- Long word: *der Notausgang*. Mai reads *Not* as the English *not*, puts 20 sacks of flour in front of it, and Ionuț cannot come in.
+- Surprise: the lock is good, says Ionuț. Only the door is old. Nobody asks him more.
 - Covers: a1-modal, a1-read-sign, a1-favour.
 
 ### 14. Ein langes Wort
