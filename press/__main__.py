@@ -10,7 +10,7 @@ import re
 import shutil
 
 from .book import Book
-from .epub import Epub
+from .epub import OWN, Epub
 from .typ import Writer
 
 HERE = pathlib.Path(__file__).parent
@@ -18,12 +18,12 @@ HERE = pathlib.Path(__file__).parent
 FACES = {"sans-400.ttf": "SourceSans3-Regular.ttf", "sans-700.ttf": "SourceSans3-Bold.ttf", "title.ttf": "Baloo2-ExtraBold.ttf"}
 
 
-def small_fonts(folder):
-    """A function that gives the fonts with only the signs of a text."""
+def small_fonts(folder, target):
+    """A function that gives the fonts with only the signs of a text. Hindi and Khmer have fonts of their own, because many readers draw these signs badly or not at all."""
     def make(text):
         from fontTools import subset
         out = {}
-        for name, source in FACES.items():
+        for name, source in (FACES | OWN.get(target, {})).items():
             options = subset.Options(layout_features=["*"], notdef_outline=True, recalc_timestamp=False)
             font = subset.load_font(folder / source, options)
             s = subset.Subsetter(options)
@@ -66,7 +66,7 @@ def make(folder, a):
         png = typst.compile(root / "cover.typ", format="png", ppi=150, **given)
         buf = io.BytesIO()
         Image.open(io.BytesIO(png[0] if isinstance(png, list) else png)).convert("RGB").save(buf, "JPEG", quality=85)
-        Epub(book).write(a.out / f"{book.name}.epub", buf.getvalue(), small_fonts(a.fonts))
+        Epub(book).write(a.out / f"{book.name}.epub", buf.getvalue(), small_fonts(a.fonts, book.target))
     return book.name
 
 
