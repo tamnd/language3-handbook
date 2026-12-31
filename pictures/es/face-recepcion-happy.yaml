@@ -1,0 +1,32 @@
+id: es/face-recepcion-happy
+file: face-recepcion-happy.svg
+title: 'Notionists: El recepcionista'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a bow tie
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of El recepcionista: a man of about 33 with combed black hair, a white shirt, a bow tie and tired eyes. The face is happy.'
+  vi: 'Hình vẽ nét El recepcionista: người đàn ông khoảng 33 tuổi, tóc đen chải lệch, mặc áo sơ mi trắng, thắt nơ, mắt mệt mỏi. Vẻ mặt vui.'
+  zh: El recepcionista（线条画）：三十三岁左右的男人，黑发梳向一边，穿白衬衫，系领结，眼神疲倦。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '19'
+  body: '14'
+  nose: '02'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: 04c26e5cc6a0a4dd22595f6f9391a2c1efee7c73dbc5592b3d06f31399da4690
+retrieved: '2026-12-31'

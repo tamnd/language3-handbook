@@ -1,0 +1,3 @@
+- Fixed: The second reading of the Esperanto A2 book, units 13 to 18, for English and for Chinese speakers. A man with a tent waits for the eight in unit 17, not a hotel. The neighbour in unit 13 speaks by telephone. A tense in unit 18 is right, and some keys accept all right answers.
+- Fixed: The second reading of units 1 to 6 of the Esperanto B1 book for English speakers: the rule for the strong vowel, *plena je* beside *plena de*, the report on the wet books, a new example of a mistake in unit 6, and two fuller culture notes.
+- Changed: Unit 2 of the Esperanto A1 book gives the number of hosts that Pasporta Servo shows now, in the English and in the Chinese version.

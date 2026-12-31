@@ -1,0 +1,33 @@
+id: es/face-cartero-surprised
+file: face-cartero-surprised.svg
+title: 'Notionists: El cartero'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of a whistle; own drawing of a cap; own drawing of a bag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of El cartero: a postman of about 48 with a cap, a grey moustache, a whistle on a cord and a bag. The face is surprised.'
+  vi: 'Hình vẽ nét El cartero: người đưa thư khoảng 48 tuổi, đội mũ, ria mép hoa râm, đeo còi và túi thư. Vẻ mặt ngạc nhiên.'
+  zh: El cartero（线条画）：四十八岁左右的邮递员，戴帽子，花白小胡子，挂着哨子，背着邮包。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '06'
+  body: '14'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: b2e98f005c219a3675ef699aa5e14ba5118bb4c30fc637311aa720bd997c4587
+retrieved: '2026-12-31'

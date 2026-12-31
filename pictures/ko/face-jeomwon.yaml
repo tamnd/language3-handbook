@@ -1,0 +1,32 @@
+id: ko/face-jeomwon
+file: face-jeomwon.svg
+title: 'Notionists: 점원'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a measuring tape
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 점원: a man of about 38 with neat black hair, a white shirt with a tie and a tape measure round his neck, who smiles.'
+  vi: 'Hình vẽ nét 점원: người đàn ông khoảng 38 tuổi, tóc đen gọn gàng, mặc áo sơ mi thắt cà vạt, đeo thước dây quanh cổ, cười tươi.'
+  zh: 점원（线条画）：三十八岁左右的男人，黑发整齐，穿衬衫系领带，脖子上挂着软尺，笑容满面。
+people: 'no'
+language: ko
+role: face
+mood: normal
+options:
+  hair: '18'
+  body: '19'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: c4bf90612232afec054b3e5001b71bc39df81eb2ceb02d702e181635f0be08c9
+retrieved: '2026-12-31'
