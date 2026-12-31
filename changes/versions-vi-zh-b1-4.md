@@ -1,1 +1,0 @@
-- Added: units 1 to 6 of the second Vietnamese B1 book for Chinese speakers: two letters of apology, a night train that waits for a buffalo, a hundred slow clocks in Huế, seven desks, Tết with two families, and an old paper read word by word. The mistakes, the hints and the culture notes are new for this version.
