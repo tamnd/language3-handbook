@@ -1,0 +1,33 @@
+id: hi/face-shaayar
+file: face-shaayar.svg
+title: 'Notionists: शायर'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of शायर: a man of about 55 with long grey hair, a grey beard and a black waistcoat, who speaks a poem with one hand in the air.'
+  vi: 'Hình vẽ nét शायर (nhà thơ): người đàn ông khoảng 55 tuổi, tóc bạc dài, râu bạc, mặc áo gi lê đen, giơ tay đọc thơ.'
+  zh: शायर（诗人）（线条画）：五十五岁左右的男人，花白的长发，花白胡子，穿黑马甲，举着手朗诵诗。
+people: 'no'
+language: hi
+role: face
+mood: normal
+options:
+  hair: '36'
+  body: '17'
+  nose: '10'
+  brows: '05'
+  eyes: '05'
+  lips: '25'
+  beard: '02'
+sha256: 913f265e0b4dbbccfe5f4f11814f2d3d3411c8b8a88fb40d64470156ac4ca575
+retrieved: '2026-12-31'

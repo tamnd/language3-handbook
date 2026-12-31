@@ -1,0 +1,32 @@
+id: hi/face-sunaar-surprised
+file: face-sunaar-surprised.svg
+title: 'Notionists: सुनार'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of a small magnifying glass
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of सुनार: a man of about 50 with neat grey hair and a small magnifying glass at one eye, who holds something tiny. The face is surprised.'
+  vi: 'Hình vẽ nét सुनार (thợ kim hoàn): người đàn ông khoảng 50 tuổi, tóc bạc gọn gàng, đeo kính lúp nhỏ ở một mắt, cầm vật gì rất nhỏ. Vẻ mặt ngạc nhiên.'
+  zh: सुनार（金匠）（线条画）：五十岁左右的男人，整齐的花白头发，一只眼睛上戴着小放大镜，手里捏着很小的东西。表情惊讶。
+people: 'no'
+language: hi
+role: face
+mood: surprised
+options:
+  hair: '54'
+  body: '06'
+  nose: '03'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 5bc3a729a9c6d94e0a637de72ace1b3a441aaf4ce15d3152c4add441bbc24a3c
+retrieved: '2026-12-31'

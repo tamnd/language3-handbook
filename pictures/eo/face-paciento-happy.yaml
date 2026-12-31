@@ -1,0 +1,32 @@
+id: eo/face-paciento-happy
+file: face-paciento-happy.svg
+title: 'Notionists: Paciento'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sheet of paper
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Paciento: a man with untidy dark hair, a sheet of paper and a scarf, who is ill and tired. The face is happy.'
+  vi: 'Hình vẽ nét Bệnh nhân: người đàn ông tóc sẫm màu bù xù, quàng khăn, cầm tờ giấy, trông mệt mỏi. Vẻ mặt vui.'
+  zh: 病人（线条画）：头发凌乱的男人，围着围巾，拿着一张纸，看起来又病又累。表情高兴。
+people: 'no'
+language: eo
+role: face
+mood: happy
+options:
+  hair: '52'
+  body: '12'
+  nose: '03'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: 0bb7f1f05ca1b180f2041f521dab857421a96a44b6e6265b6f312e33238cebb9
+retrieved: '2026-12-31'

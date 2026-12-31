@@ -7,8 +7,10 @@ import re
 import uuid
 import zipfile
 
-from .lesson import blocks, changes, fields, glosses, inline, pattern_rows, plain, real_parts, small, song_parts, task_parts, write_parts
+from . import strokes
+from .lesson import blocks, changes, closed, fields, glosses, inline, pattern_rows, plain, real_parts, small, song_parts, task_parts, write_parts
 from .puzzle import square
+from .script import TALL
 from .tracks import SITE
 
 HEAD = '<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="{0}" xml:lang="{0}"><head><title>{1}</title><link rel="stylesheet" href="book.css"/></head><body{3}>{2}</body></html>'
@@ -55,7 +57,7 @@ class Epub:
 
     def parts(self, parts):
         out = []
-        for kind, v in parts:
+        for kind, v in closed(parts) if self.book.target in TALL else parts:
             if kind == "text":
                 out.append(e(v, False))
             elif kind == "target":
@@ -67,7 +69,7 @@ class Epub:
             elif kind == "link":
                 out.append(f'<a href="{e(v[1])}">{e(v[0], False)}</a>')
             elif kind == "ruby":
-                base = f'<span class="base">{e(v[0])}</span>' if self.book.target in OWN else e(v[0])      # one box: a reader does not pull a mark off its letter
+                base = f'<span class="base">{e("".join((v[0], *v[2:])))}</span>' if self.book.target in OWN else e(v[0])      # one box: a reader does not pull a mark off its letter
                 out.append(f"<ruby>{base}<rt>{e(v[1])}</rt></ruby>")
             elif kind == "blank":
                 out.append("_" * max(6, v))
@@ -304,6 +306,19 @@ class Epub:
             word, _, means = more.partition(" = ")
             out.append(f'<div class="line"><p class="sign{" small" if small(sign) else ""}" {self.lang}>{self.x(sign)}</p><p><strong>{self.x(reading)}</strong> {self.x(meaning)}</p>' + (f'<p class="m">{self.x(about)}</p>' if about else "") + (f"<p>{self.t(word)}{' = ' + self.x(means) if means else ''}</p>" if word else "") + "</div>")
         return (self.lab(b.title) if b.title else "") + "".join(out)
+
+    def b_strokes(self, b, u):
+        target, sjn = self.book.target, self.book.target == "sjn"
+        signs, words = strokes.block(b.lines, target)
+        out = [self.lab(b.title) if b.title else ""]
+        for name, sound, meaning, about in signs:
+            d = strokes.sign(name, target)
+            steps = "".join(strokes.svg_step(d, n, self.book.colour, f"{e(name)} {n}") for n in range(1, len(d["strokes"]) + 1))
+            out.append(f'<div class="line strokes">{strokes.svg_model(d, e(name))}<p>' + (f"<strong>{self.t(name)}</strong> " if sjn else "") + f'<strong>{self.x(sound)}</strong> {self.x(meaning)}</p>' + (f'<p class="m">{self.x(about)}</p>' if about else "") + f'<p class="steps">{steps}</p></div>')
+        for _, text, reading, meaning, letters in words:
+            shown = strokes.svg_word(strokes.word(text, letters, target), e(plain(text))) + f"<p><strong>{self.t(text)}</strong> " if sjn else f'<p class="hand" {self.lang}>{self.x(text)}</p><p>'
+            out.append(f'<div class="line strokes">{shown}' + (f"<strong>{self.x(reading)}</strong> " if reading else "") + f"{self.x(meaning)}</p></div>")
+        return "".join(out)
 
     def b_say(self, b, u):
         intro = " ".join(x for x in b.lines if x.strip() and " | " not in x)

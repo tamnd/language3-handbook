@@ -1,0 +1,32 @@
+id: la/face-iustus-surprised
+file: face-iustus-surprised.svg
+title: 'Notionists: Iūstus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Iūstus: a thin man of about 35 with short dark hair, who lifts both hands and is afraid. The face is surprised.'
+  vi: 'Hình vẽ nét Iūstus: người đàn ông gầy khoảng 35 tuổi, tóc sẫm màu ngắn, giơ hai tay, sợ hãi. Vẻ mặt ngạc nhiên.'
+  zh: Iūstus（线条画）：三十五岁左右的瘦男人，深色短发，举着双手，很害怕。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '56'
+  body: tunic
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: a4ab4dbeded4c79c81196c048647a128e8a68cd09772f7ef7a4defdc3030e983
+retrieved: '2026-12-31'

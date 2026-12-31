@@ -1,0 +1,32 @@
+id: hi/face-bablu-happy
+file: face-bablu-happy.svg
+title: 'Notionists: बबलू'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a short beard; own drawing of a cloth
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of बबलू: a man of about 24 with thick black hair, a thin beard and a tea towel over his shoulder, who tells news. The face is happy.'
+  vi: 'Hình vẽ nét बबलू Bablu: chàng trai khoảng 24 tuổi, tóc đen dày, râu thưa, vắt khăn trên vai, đang kể tin mới. Vẻ mặt vui.'
+  zh: बबलू（巴布卢）（线条画）：二十四岁左右的小伙子，浓密的黑发，稀疏的胡子，肩上搭着毛巾，正在讲新消息。表情高兴。
+people: 'no'
+language: hi
+role: face
+mood: happy
+options:
+  hair: '03'
+  body: '21'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 66a52027d6ab28c6545ac2084ef2ecd34001e2b7ff388c135d0b66aacd7ea802
+retrieved: '2026-12-31'

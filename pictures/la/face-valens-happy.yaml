@@ -1,0 +1,32 @@
+id: la/face-valens-happy
+file: face-valens-happy.svg
+title: 'Notionists: Valens'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Valens: an old soldier with short white hair and a dark cloak. The face is happy.'
+  vi: 'Hình vẽ nét Valens: người lính già tóc bạc ngắn, khoác áo choàng sẫm màu. Vẻ mặt vui.'
+  zh: Valens（线条画）：白色短发的老兵，披着深色斗篷。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '55'
+  body: cloak
+  nose: '11'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 6ace294c6c1d7a63a4b23f8a1af7fc76806a979c4955807a0a5c8c0d20ad7c19
+retrieved: '2026-12-31'

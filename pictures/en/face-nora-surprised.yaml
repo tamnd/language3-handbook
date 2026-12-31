@@ -1,0 +1,32 @@
+id: en/face-nora-surprised
+file: face-nora-surprised.svg
+title: 'Notionists: Nora'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nora: a schoolgirl of about 11 with a dark ponytail, a hooded jumper and a pencil behind her ear, who writes the news. The face is surprised.'
+  vi: 'Hình vẽ nét Nora: cô bé khoảng 11 tuổi, tóc sẫm màu buộc đuôi ngựa, mặc áo có mũ, bút chì cài sau tai, đang viết báo. Vẻ mặt ngạc nhiên.'
+  zh: Nora（线条画）：十一岁左右的女学生，深色马尾，穿连帽衫，耳后夹着铅笔，正在写新闻。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '39'
+  body: '23'
+  nose: '13'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: b35dec48244d1025767ffacbd14e71a5f45f67bbf899ea6dc66a2ac7d10a17bd
+retrieved: '2026-12-31'

@@ -1,0 +1,33 @@
+id: vi/body-khoa
+file: body-khoa.svg
+title: 'Notionists: Khoa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a measuring tape; brows moved up
+width: 1352
+height: 1436
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Khoa: a man of about 36 with neat black hair, glasses and a shirt, with a measuring tape round his neck.'
+  vi: 'Hình vẽ nét Khoa: người đàn ông khoảng 36 tuổi, tóc đen gọn gàng, đeo kính, mặc áo sơ mi, đeo thước dây.'
+  zh: Khoa（线条画）：三十六岁左右的男人，黑发整齐，戴眼镜，穿衬衫，脖子上挂着卷尺。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '18'
+  body: '14'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '21'
+  glasses: 08
+sha256: c2c4a21bd395ddedeca27ab4b7514b98a014e47546243e856dc56870dda1bd88
+retrieved: '2026-12-31'

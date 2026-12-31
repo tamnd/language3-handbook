@@ -1,0 +1,32 @@
+id: ja/body-ruth
+file: body-ruth.svg
+title: 'Notionists: Ruth'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a necklace
+width: 1352
+height: 1407
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ruth: a woman of about 61 with light hair, a flowered blouse and a necklace, very proud of her daughter.'
+  vi: 'Hình vẽ nét Ruth: người phụ nữ khoảng 61 tuổi, tóc sáng màu, mặc áo hoa, đeo vòng cổ, rất tự hào về con gái.'
+  zh: Ruth（线条画）：六十一岁左右的女人，浅色头发，穿花上衣，戴项链，为女儿感到非常骄傲。
+people: 'no'
+language: ja
+role: body
+mood: normal
+options:
+  hair: '02'
+  body: '15'
+  nose: '06'
+  brows: '04'
+  eyes: '05'
+  lips: '25'
+sha256: 8a0b7d0af8603275d4c48bbde354202ff1d38fa06df98a9b1a4e6d41fc77ca20
+retrieved: '2026-12-31'

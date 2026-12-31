@@ -23,7 +23,10 @@ people:
   ut: {name: Cô Út, age: 46, voice: f3}
   sue: {name: Sue, age: 55, voice: f1}
   taixe: {name: Tài xế, voice: m2}
-  chin: {name: Bà Chín, age: 66, voice: f3}
+  chin: {name: Bà Chín, age: 72, voice: f3}
+  tongdai: {name: Tổng đài, voice: f2}
+  bacsi: {name: Bác sĩ, voice: f2}
+  thay: {name: Thầy Phong, age: 45, voice: m2}
   tam: {name: Cậu Tám, age: 40, voice: m2}
   motam: {name: Mợ Tám, age: 38, voice: f2}
   dung: {name: Cô Dung, age: 50, voice: f1}
