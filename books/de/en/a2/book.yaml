@@ -30,3 +30,4 @@ people:
   fahrer: {name: Busfahrer, voice: m1, about: "The driver of the last bus. He likes his coffee hot."}
   ueli: {name: Ueli, age: 70, voice: m1, about: "From Zurich, and long in Vienna. He plays cards with Lotte and never locks his Velo."}
   verkaeuferin: {name: Verkäuferin, voice: f2, about: "She sells bread in Vienna. She knows two words for a bag and hears only one."}
+  lotte: {name: Lotte, age: 80, voice: f4, about: "Lotte Lindner, in Vienna for 35 years. She finds too much salt in everything, and she never writes first."}
