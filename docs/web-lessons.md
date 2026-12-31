@@ -58,6 +58,7 @@ Each block has a `kind`. It can have a `title` and a `track`. The kinds are the 
 | `ladder` | `rows` with `text`, `meaning`, `note` |
 | `examples` | `rows` with `text`, `meaning` |
 | `signs` | `rows` with `text`, `reading`, `meaning`, `about`, `words` |
+| `strokes` | `rows` with `text`, `reading`, `meaning`, `about`, and `words` with `form` (`word` or `hand`), `text`, `reading`, `meaning`, `letters`. [strokes.md](strokes.md) describes the data of the strokes, which are not in this file |
 | `recall` | `rows` with `text`, the situation, and `answer`. It stands before the first `step`, and the online lesson starts with it |
 | `can` | `rows` with `goal`, `text` |
 | `tones` | `rows` with `text`, `meaning`, `name` and `heights`, numbers from 1 to 5 |

@@ -65,6 +65,14 @@ class Blocks(unittest.TestCase):
         self.assertEqual((b["title"], b["meaning"], b["by"]), (["Min"], ["One"], ["Language3"]))
         self.assertEqual(b["verses"], [[{"text": ["min, tâd"], "meaning": ["one, two"]}], [{"text": ["neder"], "meaning": ["nine"]}]])
 
+    def test_strokes(self):
+        lines = ["口 | kǒu | mouth | Three strokes.", "word: 你好 | nǐ hǎo | hello"]
+        b = web.block(lesson.Block("strokes", "Two", lines=lines), "en", "zh")
+        self.assertEqual(b["rows"], [{"text": ["口"], "reading": ["kǒu"], "meaning": ["mouth"], "about": ["Three strokes."]}])
+        self.assertEqual(b["words"], [{"form": "word", "text": ["你好"], "reading": ["nǐ hǎo"], "meaning": ["hello"], "letters": []}])
+        b = web.block(lesson.Block("strokes", "Two", lines=["word: mellon | friend | malta, númen with o"]), "en", "sjn")
+        self.assertEqual((b["words"][0]["meaning"], b["words"][0]["letters"]), (["friend"], ["malta, númen with o"]))
+
     def test_exercise(self):
         b = one("::: exercise A\nChoose.\nlisten: x / y\nbank: a / b\n1. ___\n2. ___ c\n= 1. *a*\n= 2. *b*\n:::")
         self.assertEqual(b["bank"], [["a"], ["b"]])

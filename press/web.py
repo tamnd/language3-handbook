@@ -10,6 +10,7 @@ import json
 import pathlib
 import re
 
+from . import strokes
 from .book import TAGS, Book
 from .lesson import blocks, changes, fields, glosses, inline, task_parts, write_parts
 from .tracks import tracks
@@ -181,6 +182,14 @@ def picture(b, learner):
     return {"rows": [{"picture": name, "caption": spans(text)} for name, text in lines]}
 
 
+def signs(b, target):
+    """The signs to write by hand, and the words with them. The lines are drawings in the book, and docs/strokes.md has their data."""
+    found, more = strokes.block(b.lines, target)
+    names = ("text", "reading", "meaning", "about")
+    return {"rows": [dict(zip(names, map(spans, x))) for x in found],
+            "words": [{"form": form} | dict(zip(("text", "reading", "meaning", "letters"), map(spans, x))) for form, *x in more]}
+
+
 def lines_of_text(b, learner):
     return {"rows": [[spans(c) for c in x] if isinstance(x, list) else spans(x) for x in b.lines]}
 
@@ -201,11 +210,11 @@ MAKE = {
 }
 
 
-def block(b, learner):
+def block(b, learner, target=""):
     """One block. A kind with no form of its own keeps its text as blocks in it."""
     title = "" if b.kind in ("real", "picture") else b.title
     out = {"kind": b.kind} | ({"title": spans(title)} if title else {}) | ({"track": b.track} if b.track else {})
-    return out | MAKE.get(b.kind, inner)(b, learner)
+    return out | (signs(b, target) if b.kind == "strokes" else MAKE.get(b.kind, inner)(b, learner))
 
 
 def names(x):
@@ -264,7 +273,7 @@ def unit(book, lesson):
         "book": {"name": book.name, "target": book.target, "learner": learner, "level": level(book), "tag": TAGS.get(book.target, book.target), "own_name": book.own_name, "title": book.title, "subtitle": book.subtitle, "state": book.head.get("state", "")},
         "unit": head["unit"], "title": spans(head["title"]), "subtitle": spans(head["subtitle"]), "goals": [spans(x) for x in head["goals"]], "picture": head.get("picture", ""),
         "people": {k: {"name": spans(p["name"])} | ({"about": spans(p["about"])} if p.get("about") else {}) | ({"age": p["age"]} if p.get("age") else {}) for k, p in book.people.items()},
-        "blocks": [block(b, learner) for b in lesson.blocks],
+        "blocks": [block(b, learner, book.target) for b in lesson.blocks],
     }
     out["tracks"] = {t["id"]: {"lines": [{k: x[k] for k in ("speaker", "text", "reading") if k in x} for x in t["lines"]], "sound": sound(book, t)} for t in found}
     here = {x["who"] for b in out["blocks"] if b["kind"] == "talk" for x in b["rows"]}
