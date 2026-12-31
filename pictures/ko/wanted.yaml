@@ -88,3 +88,5 @@ word-saengseon: {show: "an icon: a fish", search: [icon]}
 word-yachae: {show: "an icon: a carrot", search: [icon]}
 word-guk: {show: "an icon: a hot bowl of soup", search: [icon]}
 word-maeum: {show: "an icon: a heart", search: [icon]}
+word-myeochil: {show: "an icon: a calendar", search: [icon]}
+word-jim: {show: "an icon: a suitcase", search: [icon]}
