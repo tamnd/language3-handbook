@@ -1,0 +1,1 @@
+- Changed: Units 7 to 12 of the first Latin course book of level B1 have the corrections of a second reading. Customs is now *portōrium*, *cognōscō* has a short *o*, and forms like *vīderīs* have a long *ī* in both B1 books.

@@ -1,2 +1,0 @@
-- Fixed: The README lists all course books of all levels. The table had no Spanish, Portuguese, Italian and French books, and no books above A1.
-- Added: `scripts/books_table.py` makes this table from the folder `books/`, and the checks stop when the table is old.
