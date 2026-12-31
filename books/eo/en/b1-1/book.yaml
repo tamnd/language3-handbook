@@ -21,4 +21,6 @@ people:
   ana: {name: Ana, age: 32, voice: f2, about: "She comes from Brazil and has a café with nine tables in Białystok. She decides for others, mostly well."}
   marek: {name: Marek, age: 46, voice: m2, about: "He has a small hotel in Białystok and a large voice. He likes to play bad men."}
   najbaro: {name: La najbaro, age: 79, voice: m2, about: "The old neighbour of Kate. Since the summer he has cooked in the café of Ana. He waits until somebody asks him."}
+  iara: {name: Iara, age: 51, voice: f3, about: "She teaches in Brazil and listens to the podcast of Kofi. She says what she thinks, also to people whom she likes."}
+  viro: {name: La viro, age: 45, voice: m1, about: "A man from Lyon who says that he is N. Ajbaro. He sells lamps and cannot sleep before he knows the end."}
   paciento: {name: Paciento, voice: m2}
