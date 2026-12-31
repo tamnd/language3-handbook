@@ -1,0 +1,32 @@
+id: de/body-schulz
+file: body-schulz.svg
+title: 'Notionists: Frau Schulz'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; drawn in another size; own lines of age
+width: 1233
+height: 1369
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Frau Schulz: a small woman of about 79 with short white hair and a dark coat, who looks straight at you.'
+  vi: 'Hình vẽ nét Frau Schulz: bà cụ nhỏ người khoảng 79 tuổi, tóc bạc ngắn, mặc áo khoác sẫm màu, nhìn thẳng vào người đối diện.'
+  zh: Frau Schulz（线条画）：七十九岁左右的小个子老太太，白色短发，穿深色大衣，直直地看着人。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '11'
+  body: 08
+  nose: '17'
+  brows: '07'
+  eyes: '05'
+  lips: '23'
+sha256: 3e63f5504bfa4edcac18dff1fde060746ae0a857c3ee51a2bbc4d1390295ad6d
+retrieved: '2026-12-31'

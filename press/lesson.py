@@ -10,7 +10,7 @@ import yaml
 from .script import BREAK, sounds
 
 BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story", "song",
-          "culture", "task", "can", "next", "signs", "sources", "role", "real", "write", "puzzle", "smile"}
+          "culture", "task", "can", "next", "signs", "strokes", "sources", "role", "real", "write", "puzzle", "smile"}
 FIRST_LEVELS = ("A1", "F1")      # no book of the same language comes before a book of these levels
 SKILLS = ("listen", "words", "build", "speak", "read", "write")      # the steps of a unit
 QUOTES = {"en": "“”‘’", "vi": "“”‘’", "zh": "“”‘’"}

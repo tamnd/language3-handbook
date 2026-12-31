@@ -1,0 +1,33 @@
+id: es/face-dueno-happy
+file: face-dueno-happy.svg
+title: 'Notionists: El dueño'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a hat; own drawing of a basket of fruit
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of El dueño: a man of about 66 with a straw hat, a grey moustache and a white shirt, behind a basket of mangoes. The face is happy.'
+  vi: 'Hình vẽ nét El dueño: người đàn ông khoảng 66 tuổi, đội mũ rơm, ria mép bạc, mặc áo trắng, trước mặt là giỏ xoài. Vẻ mặt vui.'
+  zh: El dueño（线条画）：六十六岁左右的男人，戴草帽，花白小胡子，穿白衬衫，面前有一篮芒果。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '13'
+  body: '13'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '03'
+sha256: b69b96c03510ce718192667e0fd38a2f1c830281e017e356d6e9a66a2e5e7529
+retrieved: '2026-12-31'

@@ -1,0 +1,33 @@
+id: vi/face-thay
+file: face-thay.svg
+title: 'Notionists: Thầy Phong'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Thầy Phong: a teacher of about 45 with short black hair, round glasses and a shirt with short sleeves.'
+  vi: 'Hình vẽ nét Thầy Phong: thầy giáo khoảng 45 tuổi, tóc đen ngắn, đeo kính tròn, mặc áo ngắn tay.'
+  zh: Thầy Phong（线条画）：四十五岁左右的老师，黑色短发，戴圆眼镜，穿短袖衬衫。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '55'
+  body: '13'
+  nose: '10'
+  brows: 08
+  eyes: '05'
+  lips: '22'
+  glasses: '11'
+sha256: c08c73b075c7c3c01608f87a6cbc28e4a3d80c860bfd1df4fb0b5cd07cc2cb32
+retrieved: '2026-12-31'
