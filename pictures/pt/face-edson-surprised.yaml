@@ -1,0 +1,32 @@
+id: pt/face-edson-surprised
+file: face-edson-surprised.svg
+title: 'Notionists: Edson'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Edson: a man of about 38 with very short black hair and a shirt with a tie, who is very calm. The face is surprised.'
+  vi: 'Hình vẽ nét Edson: người đàn ông khoảng 38 tuổi, tóc đen cắt sát, mặc áo sơ mi thắt cà vạt, rất điềm tĩnh. Vẻ mặt ngạc nhiên.'
+  zh: Edson（线条画）：三十八岁左右的男人，黑发剪得很短，穿衬衫系领带，非常镇定。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '60'
+  body: '19'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 3a9f39c42e01e776b87c6c14b26144db0ba2e5d198d4131c9f8eff86e8f2cb9f
+retrieved: '2026-12-31'

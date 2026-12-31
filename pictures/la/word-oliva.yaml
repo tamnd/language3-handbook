@@ -1,0 +1,22 @@
+id: la/word-oliva
+file: word-oliva.svg
+title: 'Drawing: olive'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: two olives with leaves.'
+  vi: 'Biểu tượng: hai quả ô liu có lá.'
+  zh: 图标：两颗带叶子的橄榄。
+people: 'no'
+language: la
+role: icon
+sha256: aa0d3dec4086111a5c3fd7b520a2cb0fc4b0333822bcf163f690deba32ffea5b
+retrieved: '2026-12-31'

@@ -1,0 +1,33 @@
+id: zh/body-student
+file: body-student.svg
+title: 'Notionists: a student'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 1349
+height: 1482
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a student: a young man with thick black hair, round glasses and a hooded sweater with a pattern.'
+  vi: 'Hình vẽ nét một sinh viên: chàng trai trẻ tóc đen dày, đeo kính tròn, mặc áo nỉ có mũ và hoa văn.'
+  zh: 一个学生（线条画）：黑发浓密的年轻男人，戴圆眼镜，穿有花纹的连帽衫。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '17'
+  body: '24'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+  glasses: '11'
+sha256: 920396f9bf23189ff80d18b1a58da969f4a0f7ff58609879db44acec890b1937
+retrieved: '2026-12-31'

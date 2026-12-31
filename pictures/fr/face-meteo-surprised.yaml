@@ -1,0 +1,32 @@
+id: fr/face-meteo-surprised
+file: face-meteo-surprised.svg
+title: 'Notionists: the woman of the weather report'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones; own drawing of a microphone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the woman of the weather report: a woman of about 40 with short black hair, headphones and a microphone. The face is surprised.'
+  vi: 'Hình vẽ nét cô đọc bản tin thời tiết: người phụ nữ khoảng 40 tuổi, tóc đen ngắn, đeo tai nghe, trước micro. Vẻ mặt ngạc nhiên.'
+  zh: 天气预报员（线条画）：四十岁左右的女人，黑色短发，戴着耳机，面前有话筒。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '24'
+  body: '22'
+  nose: '07'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 2025b64f93f833133934219d2721c28dd17872911202dd9f082b91af60a68c1a
+retrieved: '2026-12-31'

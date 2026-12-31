@@ -1,0 +1,33 @@
+id: la/body-lentulus
+file: body-lentulus.svg
+title: 'Notionists: Lentulus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of the clothes
+width: 1329
+height: 1333
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lentulus: a boy of about 11 with wild black curls and a plain tunic, who points the way.'
+  vi: 'Hình vẽ nét Lentulus: cậu bé khoảng 11 tuổi, tóc đen xoăn rối, mặc áo dài La Mã đơn giản, đang chỉ đường.'
+  zh: Lentulus（线条画）：十一岁左右的男孩，乱蓬蓬的黑色卷发，穿朴素的古罗马长衣，正在指路。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '40'
+  body: tunic
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  gesture: pointLongArm
+sha256: b11c9a30e183039679bbf72121b8ecc98f5315533203de6b7c8fa29b3f7649f1
+retrieved: '2026-12-31'
