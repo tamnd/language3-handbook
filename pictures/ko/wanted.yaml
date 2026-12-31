@@ -91,3 +91,5 @@ word-maeum: {show: "an icon: a heart", search: [icon]}
 word-myeochil: {show: "an icon: a calendar", search: [icon]}
 word-jim: {show: "an icon: a suitcase", search: [icon]}
 word-sajeon: {show: "an icon: an open book", search: [icon]}
+word-chulgu: {show: "an icon: a door", search: [icon]}
+word-choinjong: {show: "an icon: a bell", search: [icon]}
