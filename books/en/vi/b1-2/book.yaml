@@ -24,3 +24,5 @@ people:
   machine: {name: The machine, voice: f3}
   agent: {name: The agent, voice: m3}
   vy: {name: Vy, voice: f1}
+  hien: {name: Mrs. Hiền, voice: f1}
+  tourist: {name: The tourist, voice: f3}
