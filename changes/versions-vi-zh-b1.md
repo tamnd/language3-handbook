@@ -1,0 +1,1 @@
+- Added: Units 1 to 3 of the third Vietnamese course book for Chinese speakers: a man with a tape measure, a letter from the rain in England and a reporter with a voice from Huế.
