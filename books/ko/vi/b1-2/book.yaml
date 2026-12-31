@@ -16,3 +16,5 @@ people:
   imo: {name: 이모, age: 75, voice: f3, about: "Dì đã kể ra lời hứa cũ của mình. Từ đó đêm nào dì cũng kéo ghế ngồi cạnh điện thoại, và nói là dì ngồi hóng mát."}
   taeo: {name: 태오, age: 30, voice: m2, about: "Taeo giữ đồ thất lạc cho cả thành phố. Tin nhắn thoại của anh giờ chỉ được một phút, nên câu nào cũng đứt ở khúc hay nhất."}
   moksori: {name: 전화 속 목소리, voice: f4, about: "Một giọng nói trong điện thoại. Không xưng tên, chỉ hỏi giùm một người bạn. Đang nói thì có khách gọi mì."}
+  namja: {name: 전화한 남자, voice: m1, about: "Tự xưng là cảnh sát. Đánh vần tên mình ba lần cho dì nghe, rồi cúp máy trước."}
+  yeongsuni: {name: 다른 영순 씨, voice: f4, about: "Một trong mười một người tên Yeongsun đã gọi tới. Không phải người cần tìm, và chị biết vậy."}
