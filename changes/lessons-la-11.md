@@ -1,0 +1,1 @@
+- Added: Units 7 to 12 of the first Latin course book of level B1 for English speakers, "The old name": the guest left by the window, his tracks lead to a closed gate, a rumour runs in front of Hilara, an officer puts a price on the raven, a chain walks about at night, Hilara reads eleven names aloud, and a wolf and a dog talk about dinner.
