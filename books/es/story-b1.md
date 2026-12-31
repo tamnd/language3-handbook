@@ -87,7 +87,7 @@ Units 6, 12 and 18 review, and unit 18 has the test of the book. A unit has 14 n
 
 ## Voices
 
-Nacho, Fermín and *señor Luna* have the voice m1. Never put two of them into one talk before a new male voice is there. Units 7, 10, 11 and 17 need two of them, so ask for a third male voice first. The grandmother speaks Vietnamese, so in the book for Vietnamese speakers she speaks in the language of the reader. Other books give her words in the language of the learner.
+From this book on Nacho has the voice m3. In the first book he had m1. Fermín and *señor Luna* have m1. Never put these two into one talk before a new male voice is there. Units 10 and 11 need both of them. The grandmother speaks Vietnamese, so in the book for Vietnamese speakers she speaks in the language of the reader. Other books give her words in the language of the learner.
 
 ## To check before writing
 
