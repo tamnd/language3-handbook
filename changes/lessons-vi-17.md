@@ -1,3 +1,4 @@
 - Added: Unit 1 of the first Vietnamese B2 book for English speakers: nine times *dạ* in a table with two boxes, with *thì* and *còn*.
 - Added: Unit 2 of the first Vietnamese B2 book for English speakers: how to read forty pages in one night, and the word on paper beside the word at the table.
 - Added: Unit 3 of the first Vietnamese B2 book for English speakers: the rule of the interpreter, the small words *chứ, đấy, cơ mà, kia mà*, and an investor who is six years old in Vietnamese.
+- Added: Unit 4 of the first Vietnamese B2 book for English speakers: shares and changes, three traps in a chart, and eleven names that no chart has.
