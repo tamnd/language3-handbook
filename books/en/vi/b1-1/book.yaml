@@ -18,3 +18,4 @@ people:
   ruth: {name: Ruth, age: 60, voice: f1, about: "Bà bỏ biển về lại căn phòng cũ trên lầu quán. Bà không già. Ai nói khác thì bà rót cà phê cho người đó."}
   karen: {name: Karen, age: 46, voice: f3, about: "Chị là sếp của Linh, đến từ New York. Chị thuộc mọi điều luật, và giấu một chuyện về chính mình."}
   kofi: {name: Kofi, age: 35, voice: m3, about: "Anh là y tá, quê ở Ghana. Tháng Tám anh có một kỳ thi, nên anh ôn bài ngay ở quầy, giữa hai ly cà phê."}
+  frank: {name: Frank, voice: m3}
