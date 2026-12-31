@@ -1,0 +1,1 @@
+- Added: Units 13 to 18 of the English B1 book for Vietnamese speakers, which complete the first of the two B1 books. The story ends at the airport, with one sentence of Mrs. Hiền in English.
