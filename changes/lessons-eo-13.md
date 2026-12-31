@@ -1,0 +1,2 @@
+- Added: Units 1 to 6 of the fourth Esperanto book for English speakers, *The first page* (level B1): a novel under a red pencil, a cover that a girl of five has painted, five thousand books on a staircase, a flat with a wall that is thin enough, a laugh through a wall, and a fair. Unit 6 is a review with a test.
+- Changed: The plan of the fourth Esperanto book (`books/eo/story-b1-2.md`) shows the words that the first six units teach, the own voice of Walter (`m4`), and the people who have no drawing yet.

@@ -153,11 +153,11 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 | 2 | *Forse è un fantasma italiano.* *È una lunga storia.* *Chi è? Sono io. Io chi?* *Vito è qui.* *È un segreto... Come? Io? Io non sono qui. Ciao!* *Grazie. Non capisco. R.* |
 | 3 | *Ma... la sala è vuota!* *È occupato. Da chi? Dal mio cappello.* *Il Suo cappello ha un posto?!* *Buonasera, cappello!* *Ora il posto sette è libero, e anche il posto otto.* *Non c'è.* |
 | 4 | *Quant'è? Due euro e venti. Il bar?!* *Due caffè, signorina Bene.* *Uno con, uno senza.* *Dammi del tu!* *Un attimo!* The paper: *VENDITA*. |
-| 5 | *Quarantotto. Zia! Hai cinquantotto anni!* *Quasi dodici!* *Sessantanove.* *Rocco è vecchio. Io sono giovane.* *16 + 1.* *Un bel nome.* |
+| 5 | *Quarantotto. Zia! Hai cinquantotto anni!* *Quasi dodici!* *Sessantanove.* *Rocco è vecchio. Io sono giovane.* *16 + 1.* *Un bel nome.* The form: *Età: 26*. |
 | 6 | *Sono... in ufficio.* *Sono la direttrice.* *Wen! La lampada!* *È... la radio.* *Un buon segreto costa un popcorn.* *Sì! "The end"!* *Brava! Vengo a vedere!* |
-| 7 | *C'è una coda sul mio cappello.* *Quale gatto? Qui non ci sono gatti!* *Quattro. Uno è mio.* *Miao.* |
+| 7 | *C'è una coda sul mio cappello.* *Quale gatto? Qui non ci sono gatti!* *Fila G: c'è una borsa. E un panino.* *Quattro. Uno è mio.* *Miao.* |
 | 8 | *No... Quello rosso! È il Suo? No. Ma è bello!* *Io non ci sono!* *È la radio!* *Un guanto? Rosso? Non è mio.* *Chi dice rosso?* |
-| 9 | *Uno con, uno senza.* *Lei chi? Rosa! Chi è Rosa?* Wen: *È una lunga storia.* *E domani? Domani è il sei.* |
+| 9 | *Uno con, uno senza.* *Poi, la luce. Le scarpe non ci sono più!* *Lei chi? Rosa! Chi è Rosa?* Wen: *È una lunga storia.* *E domani? Domani è il sei.* |
 | 10 | *È divertente. Ma alla fine lui...* *Allora... buonasera.* *Non lo so. Io lo so!* *Preferisco il primo tempo.* *Da solo non mi piace. E insieme a chi?* *Neanche uno.* |
 | 11 | *Io non mi alzo mai alle sei!* *Ma parla! Con chi? Con la sedia.* *Buonasera, albero.* *L'albero parla. E scrive?* *Clienti: 0* *Un attimo, dice, e va.* *I CAPELLI SONO MIEI. R.* |
 | 12 | *Allora sei la direttrice.* *Buonasera, direttrice Bene.* *È sotto il bar. Ma lì ci sei tu!* *IO NON VENGO. IO HO UN SEGRETO PIÙ GRANDE. R.* *NO. NON È VERO. R.* *È l'allergia.* |
@@ -239,7 +239,7 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 ### 7. C'è un gatto in sala
 
 - Goal: say what there is, and where.
-- Happens: something black moves in row C. All look under all seats and find eleven things (3 umbrellas, 2 phones, a bag, a sandwich, 4 hats) and no cat. The cat sits at the ticket desk, on Wen's chair, and looks as if he sells the tickets.
+- Happens: something black moves in row C. All look under all seats and find eleven things (3 umbrellas, 2 phones, a bag, a sandwich, 4 hats) and no cat. The sandwich is under seat G 7, the seat of Vito. The cat sits at the ticket desk, on Wen's chair, and looks as if he sells the tickets.
 - Pattern: *C'è un gatto. Ci sono tre ombrelli.* Second small thing: *sotto, sopra, accanto a*.
 - Words: *c'è, ci sono, il gatto, la sedia, il tavolo, l'ombrello, sotto, sopra, accanto a, davanti a, dietro, nero / nera, piccolo / piccola, grande*.
 - Sound: words with the weight early: *tavolo, piccolo, telefono*. Real: a plan of the hall. Culture: a town with cats that belong to all, and the law about them.
