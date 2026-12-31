@@ -17,4 +17,5 @@ people:
   jana: {name: Jana, age: 41, voice: f2, about: "Chị là chủ tiệm bánh. Điều gì không dám nói thẳng, chị viết lên một tấm biển. Chị có rất nhiều biển."}
   amara: {name: Amara, age: 33, voice: f3, about: "Cô y tá người Enugu, Nigeria, luôn làm ca đêm. Buổi sáng của mọi người là buổi tối của cô. Ghế nào cô cũng ngủ được."}
   ionut: {name: Ionuț, age: 52, voice: m2, about: "Chú thợ xây người Sibiu, Romania. Chú đến mua mười hai cái bánh, và thấy cái gì lung lay là sửa, dù không ai nhờ."}
+  emil: {name: Emil, age: 8, voice: m3, about: "Con trai chị Jana. Ai nói sai der, die, das là cậu sửa ngay, và lần nào cậu cũng đúng."}
   schulz: {name: Frau Schulz, age: 79, voice: f4, about: "Bà hàng xóm. Bà nói \"như mọi khi nhé\", và tin rằng ai cũng biết mọi khi là thế nào."}
