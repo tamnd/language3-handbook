@@ -23,3 +23,4 @@ people:
   rusticus: {name: Rūsticus, age: 45, voice: m1, about: "His name means from the country, and he has never left it. So he stops each traveller and asks for the news."}
   prisca: {name: Prīsca, age: 60, voice: f3, about: "Her name means old-fashioned. She has the newest news of Gaul, and it is seldom true."}
   modestus: {name: Modestus, age: 40, voice: m2, about: "He is a customs officer at Arelate. His name means modest. He says himself that nobody is more modest."}
+  quietus: {name: Quiētus, age: 50, voice: m1, about: "He has a house at Arelate. His name means quiet. The house isn't, and so he sleeps elsewhere."}
