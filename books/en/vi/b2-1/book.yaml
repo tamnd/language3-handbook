@@ -1,0 +1,24 @@
+name: en-from-vi-b2-1
+target: en
+learner: vi
+level: B2
+own_name: English
+title: Tiếng Anh cho người Việt
+subtitle: "Bạn đứng về phía nào?"
+state: draft
+cover: cover
+# The voices speak American English (General American), also for Linh and Wei. The spelling is American too.
+english: en-US
+narrator: ruth
+about: "Sách này dạy tiếng Anh Mỹ: chính tả Mỹ, phiên âm Mỹ và giọng đọc Mỹ cho mọi nhân vật. Thị trấn Cedar Bend, các nhân vật, công ty và dự án trong truyện là do chúng tôi nghĩ ra. Đây là cuốn thứ năm, nối tiếp cuốn B1 thứ hai. Sách không bảo bạn phải theo phía nào: bạn tập nói cho cả hai."
+people:
+  linh: {name: Linh, age: 34, voice: f2, about: "Chị là kế toán và chủ quán. Chị nói hộ được cả hai phía, hay đến mức phía nào cũng tưởng chị theo mình. Còn ý kiến của chị thì chị chưa nói với ai."}
+  sam: {name: Sam, age: 26, voice: m1, about: "Cậu nấu ăn và là chủ quán cùng với Linh. Cậu nghe nói có ba trăm thợ xây, và ba trăm thợ xây thì đói."}
+  wei: {name: Wei, age: 39, voice: m2, about: "Anh lái xe buýt số 9. Con đường ven sông là chỗ duy nhất anh hát thật to, và anh không muốn mất nó."}
+  ruth: {name: Ruth, age: 61, voice: f1, about: "Bà nghĩ gì nói nấy với cả hai phía, rồi mời cả hai ăn bánh. Bà vẫn viết sai tên mọi người."}
+  kofi: {name: Kofi, age: 36, voice: m3, about: "Anh là y tá ở bệnh viện lớn, quê ở Ghana. Năm nay anh thi quốc tịch, và cả quán học thi cùng anh."}
+  dana: {name: Dana, age: 41, voice: f3, about: "Chị đại diện cho công ty muốn xây. Chị thân thiện, nhanh trí và gần như luôn nói thật. Gặp câu hỏi hay, chị khen nó hay rồi nói sang chuyện khác."}
+  hazel: {name: Hazel, age: 52, voice: f1, about: "Bốn năm nay ai cũng gọi chị là con gái ông Dale. Chị giữ nông trại, sổ sách và con dê Gloria. Chị muốn bán đất."}
+  frank: {name: Frank, voice: m3}
+  nora: {name: Nora, voice: f1}
+  bell: {name: Mrs. Bell, voice: f1}

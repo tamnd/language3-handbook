@@ -50,7 +50,7 @@ Book two ends a year later. The film is over, it isn't true, and everybody has c
 
 ## The units
 
-Units 6, 12, 18, 24, 30 and 36 review. Unit 18 has the test of the first book, and unit 36 the test of the level. A unit has 20 new words in three groups, because `press/method.py` allows 20, and at most 1,650 words of all kinds by our count. The table gives about twelve of the words, and a unit can change them. All of them were checked against the lists of A1 to B1: none is taught there. The names in "Covers" are those of `levels/en.yaml` without `b2-`.
+Units 6, 12, 18, 24, 30 and 36 review. Unit 18 has the test of the first book, and unit 36 the test of the level. A unit has 20 new words in three groups, because `press/method.py` allows 20, and at most 1,850 words of all kinds by our count. The table gives about twelve of the words, and a unit can change them. All of them were checked against the lists of A1 to B1: none is taught there. The names in "Covers" are those of `levels/en.yaml` without `b2-`.
 
 ### Book one: Whose side are you on?
 
