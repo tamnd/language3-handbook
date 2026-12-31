@@ -1,0 +1,23 @@
+id: sjn/word-teng-lanthir
+file: word-teng-lanthir.svg
+title: 'Tengwar: lanthir'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 169
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word lanthir in tengwar.'
+  vi: 'Từ lanthir viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 lanthir。'
+people: 'no'
+language: sjn
+role: icon
+sha256: 6c02959325904ec2c57219a0ba167907c7218daae4021aed7e656ed49dd267d2
+retrieved: '2026-12-31'
