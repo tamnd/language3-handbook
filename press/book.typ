@@ -315,12 +315,12 @@
   make(size)
 }
 // Two or three people stand close together, so that they are large.
-#let close-crowd(people, high) = { let most = calc.max(..people.map(tall)); box(height: high, stack(dir: ltr, spacing: high * -0.1, ..people.map(p => box(height: high, align(bottom, image(p, height: high * (tall(p) / most))))))) }
-#let cover(people: (), name: "", title: "", subtitle: "", level: "", volume: "", author: "", color: black) = page(margin: 0pt, footer: none, {
+#let close-crowd(people, high, gap: -0.1) = { let most = calc.max(..people.map(tall)); box(height: high, stack(dir: ltr, spacing: high * gap, ..people.map(p => box(height: high, align(bottom, image(p, height: high * (tall(p) / most))))))) }
+#let cover(people: (), name: "", title: "", subtitle: "", level: "", volume: "", author: "", color: black, gap: -0.1) = page(margin: 0pt, footer: none, {
   let stands = people != ()
   place(top + left, rect(width: W, height: H, fill: color))
   place(bottom + center, dy: 40mm, circle(radius: 96mm, fill: pale(color, 78%)))
-  if stands { place(bottom + center, context { let wide = measure(close-crowd(people, 152mm)).width; close-crowd(people, 152mm * calc.min(1, (W - 8mm) / wide)) }) }
+  if stands { place(bottom + center, context { let wide = measure(close-crowd(people, 152mm, gap: gap)).width; close-crowd(people, 152mm * calc.min(1, (W - 8mm) / wide), gap: gap) }) }
   else if level != "" { place(bottom + center, dy: -34mm, text(font: display, size: 230pt, weight: 800, fill: white, level)) }
   place(top + left, dx: L, dy: 16mm, block(width: FULL, {
     set par(leading: 0.24em, spacing: 0pt); set text(fill: white)
