@@ -1,1 +1,0 @@
-- Added: English for Vietnamese speakers, the second B1 book, units 1 to 6: a word behind the stove, seven layers of paint, a wrong story in the newspaper, Karen's last day, a podcast and a letter that nobody opens.
