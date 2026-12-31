@@ -22,3 +22,5 @@ people:
   conte: {name: Il conte, age: 84, voice: m3, about: "Aldo Neri, actor. He died in thirty-two films, and he remembers each death. Names he does not remember."}
   portiere: {name: Il portiere, age: 52, voice: m1, about: "He keeps the keys of a small hotel in Bari. He asks everybody for a document, and he has never lost a key."}
   controllore: {name: Il controllore, age: 45, voice: m2, about: "He walks through the train to Lecce. All his delays are ten minutes long."}
+  sconti: {name: Sconti, age: 45, voice: m2, about: "An engineer with a tape measure. He compares everything with everything, and he writes the prices beside it."}
+  madre: {name: Lin Mei, age: 52, voice: f3, about: "The mother of Wen, in Prato. She counts too. She was proud of a manager who did not exist, and now she is proud of a real one."}
