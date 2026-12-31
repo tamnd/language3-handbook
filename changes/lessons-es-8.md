@@ -1,0 +1,2 @@
+- Added: Units 19 to 24 of the second Spanish book (A2) for Vietnamese speakers. The book is complete, and its last unit has a test and a self check of the whole level.
+- Added: The plan of the first Spanish book of level B1, 18 units.

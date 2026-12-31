@@ -16,7 +16,7 @@ people:
   abril: {name: Abril, age: 22, voice: f1, about: "Em đạp xe giao đồ cho tiệm. Em không thêm thắt lời nhắn của ai nữa. Bây giờ em sửa lời của người khác. Em muốn thi lại vào trường lồng tiếng."}
   ofelia: {name: Ofelia, age: 71, voice: f3, about: "Bà bán giấy bút ở nhà bên, và bà là Giọng nói của Radio Tres Calles. Bà đã tìm lại được giọng mình. Nó hơi to cho một cái cửa hàng."}
   beto: {name: Beto, age: 41, voice: m2, about: "Anh có quầy taco ở góc phố. Hồi nhỏ anh có viết cho Radio Tres Calles một lá thư. Anh vẫn đợi thư trả lời."}
-  nina: {name: Luz María, age: 7, voice: f1, about: "Cô bé nói nhanh hơn chiếc xe đạp của mình. Cô bé cũng muốn có người viết thư cho mình."}
+  nina: {name: Luz María, age: 8, voice: f1, about: "Đầu sách cô bé bảy tuổi, đến bài 18 thì tròn tám. Cô bé nói nhanh hơn chiếc xe đạp của mình. Cô bé cũng muốn có người viết thư cho mình."}
   reyes: {name: Señora Reyes, age: 44, voice: f1, about: "Cô bán trái cây ở chợ. Ai đi qua sạp của cô cũng ra về với một cái túi."}
   memo: {name: Memo, age: 42, voice: m2, about: "Anh lái xe thu mua đồ cũ. Cái loa trên xe nói cả ngày, nên anh ít nói. Trừ một lần, ở bưu điện."}
   cartero: {name: El cartero, age: 48, voice: m2, about: "Người đưa thư. Ông đến đúng giờ. Lá thư thì không."}
@@ -35,3 +35,6 @@ people:
   doctora: {name: La doctora, age: 36, voice: f1, about: "Bác sĩ của bác Fermín. Bệnh nhân thì cô chữa được. Giọng bà Ofelia thì chưa."}
   rocio: {name: Rocío, age: 41, voice: f1, about: "Diễn viên ở Madrid. Chị ăn tối lúc nửa đêm, và thấy thế là sớm."}
   maestra: {name: La maestra Ríos, age: 39, voice: f3, about: "Cô giáo ở trường lồng tiếng. Cô sửa trước, rồi mới nghe."}
+  plomero: {name: El plomero, age: 50, voice: m1, about: "Thợ ống nước. Ống nào vỡ anh cũng tìm ra. Tường của ai thì anh chịu."}
+  paz: {name: Señora Paz, age: 63, voice: f3, about: "Chủ căn nhà có hai cái tiệm. Tên bà nghĩa là bình yên, và bà tìm nó đã lâu."}
+  jefe: {name: Señor Luna, age: 58, voice: m1, about: "Giám đốc một phòng thu. Ông thu sự im lặng cho phim, nên ông nói càng ít càng tốt."}
