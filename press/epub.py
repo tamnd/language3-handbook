@@ -7,8 +7,11 @@ import re
 import uuid
 import zipfile
 
-from .lesson import blocks, changes, fields, glosses, inline, pattern_rows, plain, real_parts, small, song_parts, task_parts, write_parts
+from . import strokes
+from .book import AUTHOR
+from .lesson import blocks, changes, closed, fields, glosses, inline, pattern_rows, plain, real_parts, small, song_parts, task_parts, write_parts
 from .puzzle import square
+from .script import TALL
 from .tracks import SITE
 
 HEAD = '<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="{0}" xml:lang="{0}"><head><title>{1}</title><link rel="stylesheet" href="book.css"/></head><body{3}>{2}</body></html>'
@@ -55,7 +58,7 @@ class Epub:
 
     def parts(self, parts):
         out = []
-        for kind, v in parts:
+        for kind, v in closed(parts) if self.book.target in TALL else parts:
             if kind == "text":
                 out.append(e(v, False))
             elif kind == "target":
@@ -67,7 +70,7 @@ class Epub:
             elif kind == "link":
                 out.append(f'<a href="{e(v[1])}">{e(v[0], False)}</a>')
             elif kind == "ruby":
-                base = f'<span class="base">{e(v[0])}</span>' if self.book.target in OWN else e(v[0])      # one box: a reader does not pull a mark off its letter
+                base = f'<span class="base">{e("".join((v[0], *v[2:])))}</span>' if self.book.target in OWN else e(v[0])      # one box: a reader does not pull a mark off its letter
                 out.append(f"<ruby>{base}<rt>{e(v[1])}</rt></ruby>")
             elif kind == "blank":
                 out.append("_" * max(6, v))
@@ -305,6 +308,19 @@ class Epub:
             out.append(f'<div class="line"><p class="sign{" small" if small(sign) else ""}" {self.lang}>{self.x(sign)}</p><p><strong>{self.x(reading)}</strong> {self.x(meaning)}</p>' + (f'<p class="m">{self.x(about)}</p>' if about else "") + (f"<p>{self.t(word)}{' = ' + self.x(means) if means else ''}</p>" if word else "") + "</div>")
         return (self.lab(b.title) if b.title else "") + "".join(out)
 
+    def b_strokes(self, b, u):
+        target, sjn = self.book.target, self.book.target == "sjn"
+        signs, words = strokes.block(b.lines, target)
+        out = [self.lab(b.title) if b.title else ""]
+        for name, sound, meaning, about in signs:
+            d = strokes.sign(name, target)
+            steps = "".join(strokes.svg_step(d, n, self.book.colour, f"{e(name)} {n}") for n in range(1, len(d["strokes"]) + 1))
+            out.append(f'<div class="line strokes">{strokes.svg_model(d, e(name))}<p>' + (f"<strong>{self.t(name)}</strong> " if sjn else "") + f'<strong>{self.x(sound)}</strong> {self.x(meaning)}</p>' + (f'<p class="m">{self.x(about)}</p>' if about else "") + f'<p class="steps">{steps}</p></div>')
+        for _, text, reading, meaning, letters in words:
+            shown = strokes.svg_word(strokes.word(text, letters, target), e(plain(text))) + f"<p><strong>{self.t(text)}</strong> " if sjn else f'<p class="hand" {self.lang}>{self.x(text)}</p><p>'
+            out.append(f'<div class="line strokes">{shown}' + (f"<strong>{self.x(reading)}</strong> " if reading else "") + f"{self.x(meaning)}</p></div>")
+        return "".join(out)
+
     def b_say(self, b, u):
         intro = " ".join(x for x in b.lines if x.strip() and " | " not in x)
         return (f"<p>{self.x(intro)}</p>" if intro else "") + self.sound(b) + '<ul class="pairs">' + "".join("<li>" + " / ".join(self.t(x) for x in line.split(" | ")) + "</li>" for line in b.lines if " | " in line) + "</ul>"
@@ -336,7 +352,7 @@ class Epub:
     def write(self, out, cover, fonts):
         """`cover` is the first page of the PDF as JPEG. `fonts` gives a small font with the signs that the text has."""
         b, l = self.book, self.labels
-        pages = [("cover", b.title, '<div class="cover"><img src="images/cover-page.jpg" alt="' + e(f"{b.own_name}. {b.title}") + '"/></div>', ' class="cover"')]
+        pages = [("cover", b.title, '<div class="cover"><img src="images/cover-page.jpg" alt="' + e(f"{b.full_title}. {AUTHOR}") + '"/></div>', ' class="cover"')]
         self.files["images/cover-page.jpg"] = cover
         people = "".join(f'<div class="who2">{self.face(k, "face big2")}<h3>{self.t(p["name"])} <span class="r">{p.get("age", "")}</span></h3><p>{self.x(p["about"])}</p></div>' for k, p in b.people.items() if p.get("about"))
         pages.append(("people", l["people"], f'<h1>{e(l["people"])}</h1>{people}', ""))
@@ -373,7 +389,7 @@ class Epub:
         items = "".join(f'<item id="{ids[n]}" href="{n}" media-type="{MEDIA[n.rsplit(".", 1)[1]]}"' + (' properties="nav"' if n == "nav.xhtml" else ' properties="cover-image"' if n == "images/cover-page.jpg" else ' properties="svg"' if n.endswith("xhtml") and b"<svg" in files[n] else "") + "/>" for n in files)
         spine = "".join(f'<itemref idref="{ids[n + ".xhtml"]}"/>' for n, *_ in pages[:1]) + f'<itemref idref="{ids["nav.xhtml"]}"/>' + "".join(f'<itemref idref="{ids[n + ".xhtml"]}"/>' for n, *_ in pages[1:])
         uid = uuid.uuid5(uuid.NAMESPACE_URL, f"{SITE}/{b.name}")
-        meta = (f'<dc:identifier id="uid">urn:uuid:{uid}</dc:identifier><dc:title>{e(b.own_name)}. {e(b.title)}</dc:title><dc:language>{b.learner}</dc:language><dc:language>{b.target}</dc:language><dc:creator>Language 3.0</dc:creator>'
+        meta = (f'<dc:identifier id="uid">urn:uuid:{uid}</dc:identifier><dc:title>{e(b.full_title)}</dc:title><dc:language>{b.learner}</dc:language><dc:language>{b.target}</dc:language><dc:creator>{AUTHOR}</dc:creator>'
                 f'<dc:rights>CC BY-SA 4.0</dc:rights><meta property="dcterms:modified">{b.date or "2026-01-01"}T00:00:00Z</meta><meta property="schema:accessMode">textual</meta><meta property="schema:accessMode">visual</meta>'
                 '<meta property="schema:accessModeSufficient">textual</meta><meta property="schema:accessibilityFeature">tableOfContents</meta><meta property="schema:accessibilityFeature">alternativeText</meta><meta property="schema:accessibilityHazard">none</meta>')
         opf = f'<?xml version="1.0" encoding="utf-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="{b.learner}"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">{meta}</metadata><manifest>{items}</manifest><spine>{spine}</spine></package>'

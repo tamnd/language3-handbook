@@ -1,0 +1,32 @@
+id: es/face-pasajero-happy
+file: face-pasajero-happy.svg
+title: 'Notionists: El pasajero'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of a neck pillow
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of El pasajero: a passenger of about 55 with little hair, a pillow round his neck and a worried look. The face is happy.'
+  vi: 'Hình vẽ nét El pasajero: hành khách khoảng 55 tuổi, tóc thưa, đeo gối quanh cổ, vẻ mặt lo lắng. Vẻ mặt vui.'
+  zh: El pasajero（线条画）：五十五岁左右的乘客，头发稀疏，脖子上套着颈枕，神情担心。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: bald
+  body: '20'
+  nose: '04'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: 53ea48777ca13a2100654032fc8f3796dd454554ee4873f734a174ec6e50f12d
+retrieved: '2026-12-31'

@@ -1,0 +1,23 @@
+id: ko/word-sagwa
+file: word-sagwa.svg
+title: 'Lucide: apple'
+author: Lucide Icons and Contributors
+source: https://github.com/lucide-icons/lucide
+licence: ISC
+licence_url: https://github.com/lucide-icons/lucide/blob/main/LICENSE
+made_with: lucide-static 1.97.0
+changes: Size and line as the other icons
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an apple.'
+  vi: 'Biểu tượng: một quả táo.'
+  zh: 图标：一个苹果。
+people: 'no'
+language: ko
+role: icon
+sha256: 525d0bce1ebaec3fddb7b9075acb451624197e2b09f1e18ce5557fec1f6d7583
+retrieved: '2026-12-31'

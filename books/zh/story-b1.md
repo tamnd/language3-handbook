@@ -1,6 +1,6 @@
 # The story of level B1
 
-This is the plan for level B1: 36 units in two books, for a reader who has finished *The note on the door*. The rules of [story.md](story.md) stay valid, and so does all that [story-a2.md](story-a2.md) has fixed. Units 1 to 6 are written, and their facts stand below. If you must change something, change this file too.
+This is the plan for level B1: 36 units in two books, for a reader who has finished *The note on the door*. The rules of [story.md](story.md) stay valid, and so does all that [story-a2.md](story-a2.md) has fixed. Units 1 to 18, the whole first book, are written, and their facts stand below. The part *Book two, unit by unit* says what the facts of book one ask of units 19 to 36. If you must change something, change this file too.
 
 The books are `b1-1`, *还*, units 1 to 18, and `b1-2`, *请客* (I invite you), units 19 to 36. The first title is one sign with two readings. As *hái* it means "still", and as *huán* it means "to give back". In book 2 吴奶奶 wrote on her map 我的船还在: my boat is still there.
 
@@ -83,8 +83,8 @@ A real text grows from 400 signs to about 1,000. The first units still read a pa
 | **27. 少** | 吴奶奶 is ill, and it is the salt. Now Xiaomei hangs a note on her door. It has one sign. Below it stands in the morning: 太少了。 | 越……越, second time | 心脏, 血压, 药片, 病房, 住院, 出院, 治疗, 饮食, 清淡, 固执, 恢复, 按照 | yue-yue, solve, write-text |
 | **28. 谁做菜？** | A wedding with noodles, with rice or with both? Two bosses cook against each other, and the whole street must taste. After the ninth dish nobody can judge any more. | 除了……以外, second time | 宴会, 主食, 蒸, 炸, 炒, 豆腐, 海鲜, 评委, 配, 口感, 浪费, 打包 | except, group, discuss |
 | **29. 别送钟** | Peter has bought a big clock as a gift. Susan sees it, and Tom sees her face. Somebody must explain to him why it cannot be, and nobody may laugh. | 为, and what one does for whom | 礼品, 包装, 象征, 谐音, 忌讳, 成双, 祝福, 心意, 退货, 发票, 误解, 得体 | for, between, read-facts |
-| **30. 欠你一句话** (review) | 阿明 writes from Shenzhen. All is good there, and he counts each good thing twice. Xiaomei writes five answers. She sends the shortest: 你不是说马上回来吗？ | units 25 to 29 | 孤独, 适应, 宿舍, 草稿, 犹豫, 坦白, 思念, 距离, 答应, 珍贵, 收件人, 发送 | write-mail, rhetoric, tell-reasons |
-| **31. 国庆节的火车** | 1 October. The whole country is on its way. The father and Wang have two seats, one suit and three bags. When they get off, there is one bag more, and it moves. | 多了一个包, 少了 | 国庆节, 高峰, 拥挤, 车厢, 西装, 行李架, 广播, 晚点, 失物, 认领, 乘客, 耽误 | appear, travel, solve |
+| **30. 欠你一句话** (review) | 阿明 writes from Shenzhen. All is good there, and he counts each good thing twice. Xiaomei writes five answers. She sends the shortest: 你不是说每个周末都回来吗？ | units 25 to 29 | 孤独, 适应, 宿舍, 草稿, 犹豫, 坦白, 思念, 距离, 答应, 珍贵, 收件人, 发送 | write-mail, rhetoric, tell-reasons |
+| **31. 国庆节的火车** | 1 October. The whole country is on its way. The father and Wang have two seats, one suit and three bags. When they get off, there is one bag more, and it moves: a hen. It belongs to a girl who got off before. | 多了一个包, 少了 | 国庆节, 高峰, 拥挤, 车厢, 西装, 行李架, 广播, 晚点, 失物, 认领, 乘客, 耽误 | appear, travel, solve |
 | **32. 自己带椅子** | Twenty or two hundred? The answer hangs on each door of the street: come, and bring your own chair. Auntie Chen crosses out a word, and it is "gift". | 把, and 出来 and 过去 | 请帖, 折中, 安排, 摆, 布置, 通知单, 居民, 桌布, 借用, 统一, 取得, 圆满 | group, direction-more, ba |
 | **33. 爸爸的五分钟** | The father must speak, and he has written one line. Wang trains him with a watch. After an hour he has five minutes, and Wang has cried for four of them. | 首先, 其次, 另外, 总之, second time | 演讲, 稿子, 开头, 重点, 紧张, 停顿, 声调, 背, 结束, 掌声, 感想, 自然 | text, tell-talk, both |
 | **34. 纸的后面** | The evening of 2 October. 吴奶奶 gives the sisters the paper without a name. They turn it. Three hands, and the last one is that of their mother: 下次我请。 | a story with a turn | 背面, 字迹, 母亲, 抚摸, 颤抖, 流泪, 熟悉, 相似, 生前, 永别, 温柔, 纪念 | read-story, tell-story, question-any |
@@ -101,6 +101,47 @@ A real text grows from 400 signs to about 1,000. The first units still read a pa
 - **Unit 5:** Xiaomei has seen the landlord once, when he helped with the chair and had a red face. He is 方东, and his firm is 东方小公司. The contract is from 2013, and the rent never went up. He ordered the wrong part three times, and the fourth time he read the number first. On the back of the paper with 54 bowls stands 东东.
 - **Unit 6, Saturday, 12 February:** his parents worked overtime in a factory. The first bowl was in December 1988 and the last one in the spring of 1989, when the family moved. He said "I have eaten" and his belly was loud. He has come to the house many times and always turned back on the third floor. She knew him by the signature on the contract, puts all 54 red envelopes back into his bag and invites him for Sunday, 13 February. Xiaomei says 你 to him from now on.
 
+## Facts of units 7 to 12
+
+- **Unit 7, Saturday, 19 February:** Lin Mei brings 40 questions. 吴奶奶 carried a piece of wood on her back as a child and fell into the river three times, the third time on purpose. She rowed to school at seven. The teacher said that her writing was too small, so she wrote bigger and bigger, and that is why her notes have one sign. At ten the family moved ashore, and her mother could not sleep because the ground did not move. At twenty she bought an old boat. She started the recorder herself: two hours and forty minutes.
+- **Unit 8, Friday, 3 March:** the video has 500,000 viewers and brings eleven men who say that they are 阿海. None is. In March 1979 the pot fell into the river. 阿海 jumped after it, ate his noodles without soup, and promised to come back for the soup. He does not go online. His granddaughter asks for him: 锅还在吗？ The answer: 在。汤也在。 A firm in Shenzhen that sells instant noodles invites 阿明 to sign, and it would take an actor for 阿海.
+- **Unit 9, 17 to 21 March:** the father and Wang stay two days longer than planned. The father gives the umbrella to a lost child. The boatman was fifteen when he and his father went to Guangzhou to sell rice and lost their money. They ate two bowls. He could not write, so he drew the hill beside his home. The father says 我答应过一个人，要来看它, and Wang does not ask who. The boatman says 五十年.
+- **Unit 10, Saturday, 25 March:** the teacher is 63 and has been at the school for 42 years. In 1983 he forgot his dictionary on the boat before the examination in Guangzhou, and the sign that he could not write was 忘. 吴奶奶 wrote into it: 考上了没有？字典在我这里，别急。 The twelve children send her five eggs. 小雨, 8, does not want to go to a school in the city.
+- **Unit 11, Saturday, 1 April:** Peter is allergic to peanuts, and Susan wrote a card for him in Chinese. She stays in England. He eats three bowls because he was taught to leave nothing, and 吴奶奶 fills each empty bowl because she was taught that too. His drawing hangs on the wall beside the menu and not in the iron box: 他不欠我。他是客人。
+- **Unit 12, Saturday, 8 April:** Xiaolan finds paper 108 below the chair of the cat. Everybody guesses. Wang does not say 不对 today. The father asks three times when the train goes, reads the paper aloud without his glasses, and takes two bowls with him, because he goes to the grave of the mother on the next day. Xiaomei notices nothing. 吴奶奶 puts the paper into her own pocket, so she has it until units 18 and 34. Nobody has looked at its back.
+
+## Facts of units 13 to 18
+
+- **Unit 13, Sunday, 28 May 2028, the Dragon Boat Festival:** 老船街 rows against 新桥街, and Uncle Wang drums. Tom and three others row to the drum of the other boat, so it is a draw. The list of 新桥街 says 4 to 3 over seven years, and the list of Wang says 3 to 4. In the rain of the year before, 新桥街 ate 80 dumplings under the roofs of 老船街 and has not given them back. 对面老板 makes 40 dumplings, half sweet and half salty, and 39 are left. As a child 吴奶奶 did not race: one village rowed to the other to eat, and the winner was who had the larger pot. 鞋店老板 is from the north.
+- **Unit 14, Monday, 5 June, and Thursday, 8 June:** 阿明 comes to the interview in Shenzhen at 10:20 and says 首先，我很准时. He had picked up the watermelons of a woman and filmed them. The firm makes films about ordinary people, so it is not the firm of the instant noodles in unit 8. He starts on 1 August and says that he can come back each weekend. He puts the key of his bicycle on the table for Xiaomei. She wipes a table that is clean, blames an onion, says 没事 and hears it herself.
+- **Unit 15, the night of 15 to 16 June:** one of the two ropes breaks. Nine people hold the other one until it gets light: 小梅, 阿明, 林美, 对面老板, 鞋店老板, 陈医生, two students and, at the very end, the landlord. Nobody had called him. Xiaomei calls him twelve times, and he cannot answer, because the rope is round his hand. He says of the boat: 它请我吃过饭。 吴奶奶 asks 东东，吃了没有？, and for the first time he says 没有. 阿明 loses his phone in the river. The street picks up 143 plastic bottles and a shoe of 对面老板.
+- **Unit 16, Sunday, 25 June, 1 July and 8 July:** 陈医生 leads the meeting in four minutes. Nine people pay 300 yuan each. The landlord orders 300 packets of ten nails, so there are 3,000, and he pays for the rest. Two votes give nine colours with one vote each. Under the grey paint lie green, blue, yellow, red and white: who painted a door gave 吴奶奶 what was left. Each of the nine paints one board. The tenth and smallest board, beside the door, is hers. She mixes what is left: 剩下的.
+- **Unit 17, Monday, 10 July, and Thursday, 13 July:** 23 residents ask the office to keep the boat, 不是因为它旧，而是因为它还有用. Wang finds one mistake, 请球 for 请求. The attachment is forgotten and goes in a second mail. The office talks about it three times and says yes. Below the formal answer stands one line more: 船上的粉，现在还卖吗？
+- **Unit 18, Monday, 31 July:** the number of the boat is 001. The man of the office comes with his own bowl. Each guest brings an old thing. Xiaolan brings the notebook of the shop from 1988, and Wang does not want it to be opened. 吴奶奶 lays paper 108 on the table, keeps her finger on it and says 别翻. Both pages have the sign 碗 with one stroke missing, and both say 我还不知道. Xiaolan knows it: 这是爸爸的字。 Wang says nothing. The father is in Nanning, because somebody must look after the shop. In her talk Xiaomei says 没事 again. 阿明 leaves on the next day. 吴奶奶 takes the paper back, and nobody has seen its other side.
+
+## Book two, unit by unit
+
+Book one brought 301 of the 630 words to use and 123 of the 230 signs to write. So each unit of book two has 18 new words and 6 signs, and the last units cannot catch up what the first ones leave out. The words of the last units of book one must come again in 19 to 21: 尊敬, 请求, 批准, 庆祝, 对比, 悄悄, 意外, 建议, 负责, 预算.
+
+- **19:** about 5 August. The first question is not the wedding: why does Xiaolan not ask her father on the phone? Because one asks such a thing face to face. The two hundred names come while she packs. Of the two hundred they know nine.
+- **20:** the red book gets the same kind of page as the notebook of 1988, with two hands. In the year when the husband was ill stands a gift without a name. Auntie Chen knows who it was: Uncle Wang.
+- **21:** Xiaolan brings the notebook to her father in 扬美, and paper 108 stays with 吴奶奶, so she has only a photo of the front. He sees the photo and puts out three cups: one for him, one for her, and one for the mother.
+- **22:** the father tells it with his own words of the paper: 我还不知道. He did not ask for the name on that day either. Wang asked, and this is the 不对！ on the back, which the reader sees only in 34. The father says that he wrote on a paper. He does not know what else stands on it.
+- **23:** the papers of the office come from an official page that the writer has read. Say nothing about the law without it.
+- **24:** both say 没事, as Xiaomei did in 14 and 18. She is the one who hears it and says so.
+- **25:** the man of the office saves the evening. He knows that the boat sells nothing, and he knows why people ask.
+- **26:** the man from the north is the one who wanted no onion in 1974 (unit 2). He brings one onion. His voice is not from the south, and his words are clear.
+- **27:** the note of one sign is now the note of Xiaomei. She has learned from 吴奶奶 that one sign is enough, and 太少了 is the answer.
+- **28:** the two bosses vote for the dish of the other, as with the colours in 16. 陈医生 leads the tasting and needs three minutes.
+- **29:** nobody laughs at Peter, because unit 11 has shown who helps whom. The clock stays, and it hangs in the office of the landlord.
+- **30:** 阿明 promised each weekend and came once in two months. The bicycle stands before the shop, and Xiaomei rides it. The five letters go from too warm to too cold, as in 17.
+- **31:** the hen goes back to its girl at the next station. For once it is Wang who does not count what he is owed.
+- **32:** 对面老板 makes seats out of old boards, and the nails of the landlord are used at last. The people of 新桥街 read the notice too.
+- **33:** the father learns 首先, 其次, 另外 and 总之 from Wang, who learned them from 阿明. He cuts all four and keeps one line.
+- **34:** the finger of 吴奶奶 goes up, and the sisters turn the paper. The third hand has the quick small signs of the mother, and Xiaomei writes in the same way.
+- **35:** 新桥街 comes by boat with 80 moon cakes, because of the 80 dumplings. The 107 lanterns hang on 107 nails. The office man, the teacher, the boatman, 阿海 and the man from the north all want to pay.
+- **36:** 阿明 comes for one bowl and stays longer than he says. The key of the bicycle lies again on the table, and he takes it. Nobody says 没事.
+
 ## What must be in it
 
 - **Topics:** study and work 7, 10, 14 and 30, history in stories 2, 6, 7, 22 and 26, money and buying 3, 16, 20 and 29, nature and environment 9, 15 and 18, media 8, 15 and 25, customs 13, 19, 20, 24, 29 and 35, friendship and conflict 3, 11, 24, 30 and 32, travel in the country 9, 10, 21, 26 and 31, health and habits 23, 27.
@@ -108,7 +149,7 @@ A real text grows from 400 signs to about 1,000. The first units still read a pa
 - **Sound:** units 1 to 12 train the speed of normal talk in groups of words, and units 13 to 36 the weight for contrast, as in 我没说他错了. Each book has one voice that is not from the south (26) and one that speaks without a stop (7 and 33).
 - **Both sides:** units 3, 6, 9, 19, 20, 26, 32 and 35 each give one good reason for counting or one against it. In the reviews the reader says one of each before the own view.
 - **What comes back:** the red chair, the pen, the cat, 没事, 不对, the tomatoes, the lift, one sign on a note.
-- **Paper 108:** the cat took it in unit 2. It is the paper without a name, and it comes back in unit 12. So the boat has 107 lanterns in unit 35, because the sisters keep that one.
+- **Paper 108:** the cat took it in unit 2. It is the paper without a name, and it comes back in units 12 and 18. So the boat has 107 lanterns in unit 35, because the sisters keep that one.
 - **Open for level B2:** the name 小竹. The sisters have the names of two flowers, and the mother had the name of a third. In pictures there is a fourth plant beside them, the bamboo.
 
 ## Before you write

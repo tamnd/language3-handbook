@@ -1,0 +1,33 @@
+id: ko/body-gwan
+file: body-gwan.svg
+title: 'Notionists: 관광객'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a hat
+width: 1581
+height: 1500
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 관광객: a man of about 34 with a sun hat and a backpack, who has lost his way.'
+  vi: 'Hình vẽ nét 관광객: người đàn ông khoảng 34 tuổi, đội mũ rộng vành, đeo ba lô, bị lạc đường.'
+  zh: 관광객（线条画）：三十四岁左右的男人，戴遮阳帽，背着背包，迷了路。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '05'
+  body: '03'
+  nose: '20'
+  brows: '06'
+  eyes: '05'
+  lips: '03'
+  gesture: waveLongArm
+sha256: c599f250e25979c0ce10d2e9390fd182f80371f216c651283f4a4419d665d746
+retrieved: '2026-12-31'

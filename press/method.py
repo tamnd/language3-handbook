@@ -135,6 +135,9 @@ def spoken(b):
         return [("see", plain(fields(x.partition(": ")[2], 1)[0])) for x in rows]
     if b.kind in ("story", "examples", "ladder", "tones", "pitch", "signs"):
         return [("see", plain(fields(x, 1)[0])) for x in rows]
+    if b.kind == "strokes":  # a longer first field without a `word:` or `hand:` is the name of a letter
+        firsts = [fields(x, 1)[0] for x in rows]
+        return [("see", plain(x[6:] if x.startswith(("word: ", "hand: ")) else x)) for x in firsts if len(x) == 1 or x.startswith(("word: ", "hand: "))]
     if b.kind == "song":
         return [("see", plain(a)) for v in song_parts(b.lines)[0] for a, _ in v]
     if b.kind == "pattern":

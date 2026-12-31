@@ -1,0 +1,32 @@
+id: en/body-tourist
+file: body-tourist.svg
+title: 'Notionists: the tourist'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of a hat; own drawing of a camera on a strap
+width: 1360
+height: 1500
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the tourist: a woman with long light hair, a sun hat and a camera, who laughs.'
+  vi: 'Hình vẽ nét nữ khách du lịch: người phụ nữ tóc dài sáng màu, đội mũ rộng vành, đeo máy ảnh, đang cười.'
+  zh: 女游客（线条画）：浅色长发的女人，戴遮阳帽，挂着相机，笑着。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '36'
+  body: '13'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 77fe1c67268b18b5aa0e690757cbab2cbea1fac3d41bde6fd0e0efcb38c30493
+retrieved: '2026-12-31'
