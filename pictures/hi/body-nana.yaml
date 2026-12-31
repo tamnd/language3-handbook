@@ -1,0 +1,33 @@
+id: hi/body-nana
+file: body-nana.svg
+title: 'Notionists: नाना'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a pencil
+width: 1360
+height: 1445
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of नाना: a thin man of about 73 with white hair, a large white moustache and a pencil behind the ear.'
+  vi: 'Hình vẽ nét नाना Nana: ông cụ gầy khoảng 73 tuổi, tóc bạc, ria mép bạc rậm, bút cài sau tai.'
+  zh: नाना（外公）（线条画）：七十三岁左右的瘦老人，白头发，浓密的白胡子，耳后夹着笔。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '18'
+  body: '05'
+  nose: '19'
+  brows: 08
+  eyes: '04'
+  lips: '21'
+  beard: '03'
+sha256: 6660c535875d77d50b62b9d2cb78fc64bce502b56c957fda175743e7bcb16d0c
+retrieved: '2026-12-31'

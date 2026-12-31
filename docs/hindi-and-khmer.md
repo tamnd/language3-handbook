@@ -40,7 +40,7 @@ We use the Hunterian system with the long marks and the dots. It is the national
 | `क्ष ज्ञ` | ksh gy |
 
 - Write only the vowels that people say: `कमल` is kamal, `लड़का` is laṛkā, `नमकीन` is namkīn.
-- A vowel through the nose has `ṁ` after it: `मैं` is maiṁ, `हूँ` is hūṁ, `पाँच` is pāṁch. If the dot is a full n or m, write this letter: `हिंदी` is hindī, `लंबा` is lambā.
+- A vowel through the nose has `ṁ` after it: `मैं` is maiṁ, `हूँ` is hūṁ, `पाँच` is pāṁch. If the dot is a full n or m, write this letter: `हिंदी` is hindī, `लंबा` is lambā. Before k and g write `ṅ`: `रंग` is raṅg.
 - A name on a map or in the text for the learner has its usual English form: Delhi, not dillī.
 
 ## Khmer

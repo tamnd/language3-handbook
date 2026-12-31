@@ -1,0 +1,32 @@
+id: eo/face-zofia
+file: face-zofia.svg
+title: 'Notionists: Zofia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Zofia: an old woman with a head scarf and a flowered dress, who smiles.'
+  vi: 'Hình vẽ nét Zofia: bà cụ trùm khăn, mặc áo hoa, đang cười.'
+  zh: 佐菲娅（线条画）：戴着头巾、穿花衣服的老太太，面带微笑。
+people: 'no'
+language: eo
+role: face
+mood: normal
+options:
+  hair: '63'
+  body: '15'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: eebe624a6cd1239d9259a8c6c7f8f29d049a0909dd4ab9c2fcc10941386519c0
+retrieved: '2026-12-31'

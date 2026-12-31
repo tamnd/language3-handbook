@@ -1,0 +1,32 @@
+id: ko/face-jik2-happy
+file: face-jik2-happy.svg
+title: 'Notionists: 직원 2'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a short beard; own drawing of a sheet of paper
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 직원 2: a man of about 38 with black hair on end, a short beard, a work shirt and a sheet of paper. The face is happy.'
+  vi: 'Hình vẽ nét 직원 2 (nhân viên giao hàng): người đàn ông khoảng 38 tuổi, tóc đen dựng, râu lún phún, mặc áo làm việc, cầm tờ giấy. Vẻ mặt vui.'
+  zh: 직원 2（送货员）（线条画）：三十八岁左右的男人，黑发竖着，有胡茬，穿工作衫，拿着一张单子。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '53'
+  body: '25'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: f7d91fb7596b3daba6b6722b60ac3a00249d0b75d55ea917d0f693a130440b92
+retrieved: '2026-12-31'

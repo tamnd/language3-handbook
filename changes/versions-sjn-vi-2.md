@@ -1,1 +1,1 @@
-- Added: units 4 to 10 of the Sindarin book for Vietnamese speakers, written for them and not translated.
+- Added: unit 10 of the Sindarin book for Vietnamese speakers, written for them and not translated.
