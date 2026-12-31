@@ -111,7 +111,7 @@ A day at the bakery: Herr Kowalski begins at half past three, Mai at four, Jana 
 | **Ionuț** Popa, 52, from Sibiu in Romania, builder with his own firm. | m2 | to repair something | He repairs things that nobody asked him to repair, and he is an hour late. | Of the twelve rolls that he buys each morning he eats two. The other ten are for the people at his site who do not dare to go in and order. |
 | **Frau Schulz**, Helga, 79, the neighbour. | f4 | nothing, she says | She says *Wie immer, bitte*, and thinks that all people know what this means. | She bakes the loaf. |
 
-Small part: **Emil**, 8, Jana's son. He corrects every article, and he is right. If he must speak in a `talk`, add him to `book.yaml`.
+Small part: **Emil**, 8, Jana's son, voice m3. He corrects every article, and he is right. He speaks from unit 7.
 
 **The narrator** is Jana.
 
@@ -131,6 +131,9 @@ She does not want to be asked, and she wants somebody to ask. So she cuts a sign
 | the loaf is cold when the others are warm | It is from yesterday. | It is the first of the night. | 2, 4 |
 | ■ on the loaf | ■ is *das*, so it is *das Brot*. Of course. | *das Haus* | 2 |
 | ▲ on the loaf, from unit 7 | "Die Brot? Falsch!" says Emil. | *die Tür* | 7 |
+| a new word on the shopping list: *Salz!* | Jana wrote it. She did not. | The baker of the night has used the last salt. | 4 |
+| she has the new price ready in her hand | Nobody asks. Mai only wonders how new the board is. | The board was written in the evening. She passed it at night. | 5 |
+| an old form: *Schulz, H.*, 15 years | Many people are called Schulz. | It is hers, from her first day. | 6 |
 | flour on the sleeve of Frau Schulz | She has baked a cake at home. | She has baked. Not a cake, and not at home. | 3, 9 |
 | she knows that the oven coughs before it starts | All old people know old ovens. | It is her oven. | 9 |
 | the photo on the wall: a young woman with a key in her hand | the grandmother of Jana | Frau Schulz, at 24 | 10 |
@@ -182,45 +185,45 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 4. Haben wir Milch?
 
 - Goal: ask with the verb first, say what is there and what is not, say that you did not understand.
-- Happens: Thursday. Jana sends Mai to the shop with a list and says it very fast. Mai says *ja* to all and understands *Ei*: one egg. She comes back with one egg for a bakery. She learns *Wie bitte?*, the most useful line of the book.
+- Happens: Thursday. Jana sends Mai to the shop with a list and says it very fast. Mai says *ja* to all and understands *Ei*: one egg. She comes back with one egg for a bakery: *Bäcker... Ei!* She learns *Wie bitte?*, the most useful line of the book. Jana writes her an *Einkaufszettel*, and in the night it gets one line more.
 - Pattern: *Haben wir Milch? / Ja, wir haben Milch. / Nein, wir haben keine Milch.* Second small thing: *ein, eine* and *kein, keine* go with the sign: ● *ein*, ▲ *eine*, ■ *ein*.
 - Words: *das Mehl, die Milch, der Zucker, die Butter, das Ei, das Salz, ich habe / wir haben, wir brauchen, ein / eine, kein / keine, noch, Wie bitte?, ich verstehe nicht*.
 - Sound: *ei* and *ie*. Real: the shopping list. Culture: *Wie bitte?* and *Was?*.
 - Gute Frage: why the loaf is cold when it is from today.
-- Surprise: at night somebody has used salt, and has written it on the list, in an old hand: *Salz!*
+- Surprise: the salt is gone, and on the list is a word that Jana did not write, in an old handwriting: *Salz!*
 - Covers: a1-question, a1-ein-kein, a1-haben, a1-repair.
 
 ### 5. Einundvierzig
 
 - Goal: count, ask for a price, pay.
-- Happens: Friday. Ionuț wants *zwölf Brötchen*, and Mai packs *zwanzig*. Jana says *einundvierzig*, Mai hears one and forty and writes 14. So the count is right for once: 14, and Jana calls the supplier. Then both count aloud together.
+- Happens: Friday. Ionuț wants *zwölf Brötchen*, and Mai packs *zwanzig*. Jana counts *einundvierzig*, Mai hears one and forty and writes 14. For a moment Jana believes that they have 14 loaves. The prices are new: on Thursday evening Jana writes on the board that a loaf costs 3,20 € from Friday. It was 3,00 €.
 - Pattern: *Was kostet das Brot? / Das kostet drei Euro zwanzig.* Second small thing: one thing and more: *ein Brot, zwei Brote, zwölf Brötchen*.
 - Words: *eins, zwei, drei, zwölf, zwanzig, vierzig, wie viel, das kostet, der Euro, das Geld, das Stück, die Tüte, zusammen*.
-- Sound: *z* and *zw*. Real: the price board. Culture: the small number comes first, and people write phone numbers down as they hear them.
+- Sound: *z* and *zw*. Real: the price board. Culture: the small number came first in English too, *four and twenty blackbirds*, and the bag in Austria.
 - Gute Frage: who bakes the last one, *Nummer einundvierzig*. From here the loaf has a name.
-- Surprise: Frau Schulz pays three euros twenty. She has it in her hand before Mai says the price.
+- Surprise: Frau Schulz pays three euros twenty. She has it ready before Mai says the price, and the price is from this morning.
 - Covers: a1-numbers, a1-plural, a1-hear-numbers, a1-buy.
 
 ### 6. Name, Vorname (review)
 
 - Goal: fill in a form, say your age, your street and your phone number.
-- Happens: Saturday. A form for Mai. *Name: Nguyen. Vorname: Mai.* Herr Kowalski puts on his glasses. All week he has said *Frau Vorname*. Then Jana fills in her part, and her name is Voss. *Und Lindner?* The name was over the door, and she did not dare.
+- Happens: Saturday. A form for Mai. *Name: Nguyen. Vorname: Mai.* Herr Kowalski puts on his glasses. All week he has said *Frau Vorname*. Mai says that *Frau Mai* is fine. Then Jana signs, and her name is Voss. *Und Lindner?* The name was over the door, and she did not dare.
 - Pattern: *Ich bin 24 Jahre alt. / Sind Sie Frau Lindner? / Wir sind eine Bäckerei.* Second small thing: all of *sein*.
 - Words: *der Name, der Vorname, die Straße, die Nummer, das Telefon, das Formular, das Jahr, wie alt, wohnen, die Stadt, null, fünf, sechs*.
 - Sound: a long and a short vowel, and *ß*. Real: the form. Culture: which name comes first in Vietnam, and which one in Germany.
 - Gute Frage: how old the oven is.
-- Surprise: on an old form in the drawer stands *Schulz, H.*, and Jana lays it back. *Schulz* is one of the most common names in Germany.
+- Surprise: on a very old form in the drawer stands *Schulz, H.*, 15 years, and Jana lays it back. *Schulz* is one of the most common names in Germany. Mai asks Frau Schulz for her first name. The answer is *Wie immer, bitte.*
 - Covers: a1-sein, a1-person, a1-write-form.
 
 ### 7. Wer sind Sie?
 
 - Goal: ask who, where and where from, say your job and your languages.
-- Happens: Monday 8 September. Mai decides to ask, and asks every client three questions. Amara answers asleep. Ionuț answers and repairs the chair. Frau Schulz says *Ich wohne hier* and *Ich bin alt*, and one of them is no answer. Emil looks at the new loaf. It has a ▲.
+- Happens: Monday 8 September. Mai decides to ask, and asks every client three questions. Amara answers asleep. Ionuț answers and repairs a chair that is not broken. Frau Schulz says *Ich wohne hier* and *Ich bin alt*, and neither is an answer. Emil looks at the new loaf. It has a ▲ and no ■. *Ist das Brot falsch?* asks Mai, and Herr Kowalski says the truth: *Das Brot ist richtig.*
 - Pattern: *Woher kommen Sie? / Ich komme aus Polen. / Ich bin Bäckerin.* Second small thing: *nicht*.
 - Words: *wer, wo, woher, ich komme aus, die Sprache, ich spreche, ich lerne, die Arbeit, der Bäcker / die Bäckerin, der Pfleger / die Pflegerin, nicht, richtig, falsch*.
 - Sound: *sp* and *st*. Real: the badges with name, job and languages. Culture: the job without an article, and *Bäcker:in* on a job advertisement.
 - Gute Frage: what Frau Schulz was before.
-- Surprise: *Die Brot? Falsch!* says Emil. *Das Brot!* The loaf does not change its mind.
+- Surprise: *Die Brot? Falsch!* says Emil. *Das Brot!* So the loaf is wrong. It is not.
 - Covers: a1-w-question, a1-origin-job, a1-man-woman, a1-nicht.
 
 ### 8. Halb vier
@@ -231,13 +234,13 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 - Words: *die Uhr, wann, um, halb, von ... bis, vier, sieben, acht, neun, früh, spät, das Licht, die Nacht*.
 - Sound: *h* that one hears and *h* that makes long; *acht, Nacht*. Real: the opening times on the door. Culture: *halb* and the clock with 24 hours.
 - Gute Frage: who is in the bakehouse at two.
-- Surprise: the lamp over the table is still warm at half past three.
+- Surprise: on Wednesday both come at half past three. Mai turns on the light, and the lamp over the table is still warm. She thinks of a night shift that eats there: *der Nachttisch*.
 - Covers: a1-time, a1-halb, a1-clock.
 
 ### 9. Ich nehme den Kuchen
 
 - Goal: order food and drink, read a menu.
-- Happens: Wednesday. The bakery has three tables now, and Mai serves. She sets the signs on the menu, and finds the one line of the book about the accusative: only ● changes. Frau Schulz drinks a coffee, hears a noise and says *Er hustet. Gleich ist er warm.* The oven coughs, and is warm.
+- Happens: Wednesday. The bakery has three tables now, and Mai serves. She sets the signs on the menu, and finds the one line of the book about the accusative: only ● changes. Jana plays a client, and Mai learns it from her. Frau Schulz drinks a coffee, hears a noise and says *Er hustet. Gleich ist er warm.* The oven coughs, and is warm.
 - Pattern: *Ich nehme den Kuchen. / Ich möchte einen Tee, eine Suppe und ein Brötchen.* Second small thing: *ich möchte*.
 - Words: *ich möchte, ich nehme, essen, der Tee, der Käse, die Suppe, die Wurst, das Wasser, groß, klein, mit, oder, lecker*.
 - Sound: *w* and *v*. Real: the menu. Culture: to pay at the table, *zusammen oder getrennt*.
@@ -248,12 +251,13 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 10. Das Foto
 
 - Goal: speak about a family, say how a person or a thing is.
-- Happens: Thursday. Jana dusts the old photo over the counter: a young woman, the old oven, a key in her hand. Clients say *Ihre Oma?*, and Jana has never said no. Mai tells about her family. Everybody finds the young woman beautiful, and Frau Schulz says that her shoes were too small.
+- Happens: Thursday. Jana dusts the old photo over the counter: a young woman, the old oven, a key in her hand. Clients say *Ihre Oma?*, and Jana has never said no. Mai tells about her family, and about the dog *Bánh Mì*. Emil hears that he is called *Brot*. Everybody finds the young woman beautiful, and Frau Schulz says that her shoes were too small.
 - Pattern: *Das ist mein Vater. Er ist jung. / Das ist meine Mutter. Sie ist schön.* Second small thing: *er, sie, es* for things too.
 - Words: *das Foto, die Familie, die Mutter, der Vater, die Tochter, der Sohn, die Schwester, mein / meine, dein / deine, jung, alt, schön, der Schlüssel*.
-- Sound: *ü* long and short: *Tür, Schlüssel*. Real: the back of the photo: a name that water has washed away, and a year. Culture: a family name on the door.
+- Sound: *ü* long and short: *Tür, Schlüssel*. Real: the back of the photo: *Ich bin 24*, a new oven, a key, and a name that water has washed away. Culture: a family name on the door.
 - Gute Frage: who the woman is.
-- Surprise: how does Frau Schulz know that the shoes were too small?
+- Surprise: how does Frau Schulz know that the shoes were too small? The photo shows no shoes.
+- A small test on units 1 to 9.
 - Covers: a1-possessive, a1-er-sie-es, a1-adjective-after, a1-tell-people.
 
 ### 11. Feierabend!
