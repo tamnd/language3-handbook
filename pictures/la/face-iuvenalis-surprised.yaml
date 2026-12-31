@@ -1,0 +1,33 @@
+id: la/face-iuvenalis-surprised
+file: face-iuvenalis-surprised.svg
+title: 'Notionists: Iuvenālis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the head; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Iuvenālis: a very old man of about 80 with a bald head, a white beard and a cloak. The face is surprised.'
+  vi: 'Hình vẽ nét Iuvenālis: ông cụ khoảng 80 tuổi, đầu hói, râu bạc, khoác áo choàng. Vẻ mặt ngạc nhiên.'
+  zh: Iuvenālis（线条画）：八十岁左右的老人，秃头，白胡子，披着斗篷。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: bald
+  body: cloak
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: 9b38dacafe847d924dbbf6d1f0e80d6988fadfa66eca74495a332f457724dd28
+retrieved: '2026-12-31'

@@ -1,2 +1,0 @@
-- Added: Units 13 to 18 of the English B1 book for Vietnamese speakers, which complete the first of the two B1 books. The story ends at the airport, with one sentence of Mrs. Hiền in English.
-- Added: The plan of the second English B1 book, 18 units: a list on the wall behind the stove, written by ear, and the search for the person who wrote it.

@@ -1,0 +1,32 @@
+id: zh/face-host-surprised
+file: face-host-surprised.svg
+title: 'Notionists: the owner of the guest house'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cloth
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the owner of the guest house: a woman with long dark hair, a flowered blouse and a cloth over her shoulder, who waves. The face is surprised.'
+  vi: 'Hình vẽ nét bà chủ nhà nghỉ: người phụ nữ tóc dài sẫm màu, mặc áo hoa, vắt khăn trên vai, đang vẫy tay. Vẻ mặt ngạc nhiên.'
+  zh: 民宿老板（线条画）：深色长发的女人，穿花上衣，肩上搭着毛巾，正在招手。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '23'
+  body: '15'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 86c8e8f40385f91311d8fac97d89569317af5d9a2c2412e1450d7d4cb06043b7
+retrieved: '2026-12-31'

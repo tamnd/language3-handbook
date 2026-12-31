@@ -1,0 +1,33 @@
+id: es/body-empleado
+file: body-empleado.svg
+title: 'Notionists: El empleado'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 1349
+height: 1372
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of El empleado: a man of about 35 with neat black hair, thin glasses and a white shirt with pens.'
+  vi: 'Hình vẽ nét El empleado: người đàn ông khoảng 35 tuổi, tóc đen gọn gàng, đeo kính gọng mảnh, mặc áo sơ mi trắng có bút trong túi.'
+  zh: El empleado（线条画）：三十五岁左右的男人，黑发整齐，戴细框眼镜，穿白衬衫，口袋里插着笔。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '49'
+  body: '25'
+  nose: '10'
+  brows: '04'
+  eyes: '05'
+  lips: '21'
+  glasses: 08
+sha256: 7ebe29aa6b1b09a59c3c41fd08c3de05af72d4e584ca26c34d1ae0f755c3844a
+retrieved: '2026-12-31'

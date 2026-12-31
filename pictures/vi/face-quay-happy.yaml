@@ -1,0 +1,32 @@
+id: vi/face-quay-happy
+file: face-quay-happy.svg
+title: 'Notionists: the woman at the bank'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the woman at the bank: a young woman with black hair tied up, a white shirt and a black tie. The face is happy.'
+  vi: 'Hình vẽ nét cô nhân viên ngân hàng: cô gái trẻ tóc đen búi cao, mặc áo sơ mi trắng, thắt cà vạt đen. Vẻ mặt vui.'
+  zh: 银行职员（线条画）：黑发盘起来的年轻女人，穿白衬衫，系黑领带。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '29'
+  body: '20'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: aa4688902d48445514e4aed8a39bcb4deae0491927248fa9107d0f1215c60825
+retrieved: '2026-12-31'

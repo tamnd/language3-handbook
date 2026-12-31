@@ -1,0 +1,32 @@
+id: it/face-carmela-surprised
+file: face-carmela-surprised.svg
+title: 'Notionists: Carmela'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an earring; own drawing of a white strand; own drawing of a cloth
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Carmela: a woman of about 58 with dark waves and a white strand, a large earring and a cloth over her shoulder. The face is surprised.'
+  vi: 'Hình vẽ nét Carmela: người phụ nữ khoảng 58 tuổi, tóc sẫm gợn sóng có một lọn bạc, đeo khuyên tai to, vắt khăn trên vai. Vẻ mặt ngạc nhiên.'
+  zh: Carmela（线条画）：五十八岁左右的女人，深色波浪发里有一缕白发，戴大耳环，肩上搭着一块布。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: '37'
+  body: '21'
+  nose: '04'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 6bfc2ea7e97ed8c8bfe6df403acc4c68750a44b4aa39c125a20850057873e313
+retrieved: '2026-12-31'

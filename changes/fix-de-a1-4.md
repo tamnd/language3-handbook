@@ -1,1 +1,0 @@
-- Fixed: the first German book, units 7 to 10, after a second reading. In unit 7 a question now fits its answer, and the key counts both questions that Frau Schulz does not answer. Ten smaller lines are better.

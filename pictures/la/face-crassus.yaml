@@ -1,0 +1,33 @@
+id: la/face-crassus
+file: face-crassus.svg
+title: 'Notionists: Crassus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age; own drawing of an apron; own drawing of a spoon
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Crassus: a thin man of about 55 with a grey moustache, an apron and a wooden spoon.'
+  vi: 'Hình vẽ nét Crassus: người đàn ông gầy khoảng 55 tuổi, ria mép hoa râm, mặc tạp dề, cầm muỗng gỗ.'
+  zh: Crassus（线条画）：五十五岁左右的瘦男人，花白小胡子，围着围裙，拿着木勺。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '15'
+  body: tunic
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  beard: '03'
+sha256: 50b0af190463b21a2c9b566c5698d5d1327ab962647ca5c3a93538afd0e44c3c
+retrieved: '2026-12-31'

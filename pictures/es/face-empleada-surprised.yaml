@@ -1,0 +1,32 @@
+id: es/face-empleada-surprised
+file: face-empleada-surprised.svg
+title: 'Notionists: La empleada'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a small scarf
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of La empleada: a woman of about 29 with a tight knot of black hair, a uniform jacket and a small scarf. The face is surprised.'
+  vi: 'Hình vẽ nét La empleada: cô gái khoảng 29 tuổi, tóc đen búi chặt, mặc áo khoác đồng phục, thắt khăn nhỏ. Vẻ mặt ngạc nhiên.'
+  zh: La empleada（线条画）：二十九岁左右的女人，黑发紧紧盘起，穿制服外套，系着小丝巾。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '30'
+  body: '07'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 0bfed30936648809f2611540cea8faba7f8e29a7e8ae00c90e0288d3f819c531
+retrieved: '2026-12-31'
