@@ -1,0 +1,22 @@
+id: hi/word-kurtaa
+file: word-kurtaa.svg
+title: 'Drawing: kurta'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a long shirt without a collar.'
+  vi: 'Biểu tượng: một chiếc áo dài tay không cổ, thân dài.'
+  zh: 图标：一件没有领子的长衬衫。
+people: 'no'
+language: hi
+role: icon
+sha256: 419800373a52ee3f322e8be79b68e96c661253d81ca83562522a9b6c2a8a35e0
+retrieved: '2026-12-31'

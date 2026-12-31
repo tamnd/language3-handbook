@@ -1,0 +1,1 @@
+- Changed: The checks of main run only for the newest commit, so many merges at one time do not block the other checks.
