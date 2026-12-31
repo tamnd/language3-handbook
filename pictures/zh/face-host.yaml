@@ -1,0 +1,32 @@
+id: zh/face-host
+file: face-host.svg
+title: 'Notionists: the owner of the guest house'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cloth
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the owner of the guest house: a woman with long dark hair, a flowered blouse and a cloth over her shoulder, who waves.'
+  vi: 'Hình vẽ nét bà chủ nhà nghỉ: người phụ nữ tóc dài sẫm màu, mặc áo hoa, vắt khăn trên vai, đang vẫy tay.'
+  zh: 民宿老板（线条画）：深色长发的女人，穿花上衣，肩上搭着毛巾，正在招手。
+people: 'no'
+language: zh
+role: face
+mood: normal
+options:
+  hair: '23'
+  body: '15'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 382218f462c7e5cf4c127a078b478a1ec2292765d8bc3ff640f7b39fb9b81b67
+retrieved: '2026-12-31'

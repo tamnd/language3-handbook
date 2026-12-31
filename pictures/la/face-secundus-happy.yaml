@@ -1,0 +1,32 @@
+id: la/face-secundus-happy
+file: face-secundus-happy.svg
+title: 'Notionists: Secundus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of the clothes; own drawing of a bag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Secundus: a boy of about 12 with short dark hair and a letter bag. The face is happy.'
+  vi: 'Hình vẽ nét Secundus: cậu bé khoảng 12 tuổi, tóc sẫm màu ngắn, đeo túi thư. Vẻ mặt vui.'
+  zh: Secundus（线条画）：十二岁左右的男孩，深色短发，背着信袋。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '38'
+  body: tunic
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 0a601ef9af74aed33295cd64f54a17b7d73b15bd43e2e6f7567b61188039fc72
+retrieved: '2026-12-31'

@@ -1,0 +1,33 @@
+id: es/body-nacho
+file: body-nacho.svg
+title: 'Notionists: Nacho'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; brows moved up
+width: 1349
+height: 1509
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nacho: a man of about 52 with grey curls and dark glasses, who listens.'
+  vi: 'Hình vẽ nét Nacho: người đàn ông khoảng 52 tuổi, tóc xoăn hoa râm, đeo kính đen, đang lắng nghe.'
+  zh: Nacho（线条画）：五十二岁左右的男人，灰白卷发，戴墨镜，正在用心听。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '33'
+  body: '25'
+  nose: '10'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  glasses: '02'
+sha256: 791b1c500588c176782964556ce9f4f52ef0094d563a0a4b006b92d678c3997b
+retrieved: '2026-12-31'
