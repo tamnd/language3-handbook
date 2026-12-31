@@ -25,3 +25,4 @@ people:
   berger: {name: Frau Berger, voice: f3, about: "She has bought her bread here for fifty years, and she knows why Lotte left."}
   otto: {name: Herr Otto, voice: m1, about: "He stands behind Frau Berger in the queue. He knows better."}
   stimme: {name: Stimme, voice: f4, about: "A friendly voice on the phone."}
+  schalter: {name: Am Schalter, voice: m2, about: "The man at the ticket desk. One number, one question, one answer."}
