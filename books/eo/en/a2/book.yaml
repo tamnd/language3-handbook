@@ -1,0 +1,22 @@
+name: eo-from-en-a2
+target: eo
+learner: en
+level: A2
+own_name: Esperanto
+title: Esperanto for English speakers
+subtitle: The second ticket
+state: draft
+cover: cover
+people:
+  kate: {name: Kate, age: 29, voice: f1, about: "A dentist from Leeds. She learned Esperanto to read five old cards. Now guests can sleep at her place, and she still says yes too fast."}
+  helen: {name: Helen, age: 57, voice: f2, about: "The mother of Kate. She sells shoes, and she laughs at Esperanto. If she does not want to talk, she says that she does not remember."}
+  petro: {name: Petro, age: 66, voice: m1, about: "He was a postman in Białystok. He went to his sister in Potsdam for a week, and he is still there. He corrects everybody."}
+  rozo: {name: Rozo, age: 72, voice: f4, about: "She lives in Potsdam and plays chess by post. She laughs at once, and she does not like to wait."}
+  kofi: {name: Kofi, age: 34, voice: m1, about: "He comes from Togo and works for a small radio on the internet. He asks the best question at the worst time."}
+  mei: {name: Mei, age: 26, voice: f3, about: "She comes from China and works in Kraków now. She was always late. Now she is always too early."}
+  marek: {name: Marek, age: 45, voice: m2, about: "He has a small hotel with one bathroom in Białystok. He wants to sing on a real stage."}
+  ana: {name: Ana, age: 31, voice: f2, about: "She comes from Brazil and has a café in Białystok. She decides for others, mostly well."}
+  dev: {name: Dev, voice: m3}
+  paciento: {name: Paciento, voice: m2}
+  zofia: {name: Zofia, voice: f4}
+  lena: {name: Lena, voice: f3}

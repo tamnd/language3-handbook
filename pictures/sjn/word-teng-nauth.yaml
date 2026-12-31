@@ -1,0 +1,23 @@
+id: sjn/word-teng-nauth
+file: word-teng-nauth.svg
+title: 'Tengwar: nauth'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 306
+height: 131
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word nauth in tengwar.'
+  vi: 'Từ nauth viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 nauth。'
+people: 'no'
+language: sjn
+role: icon
+sha256: 2c42c2a5f85b1154a321289cee4ce7b6a3ab68a4c0e6b32ccc05190738d07326
+retrieved: '2026-12-31'

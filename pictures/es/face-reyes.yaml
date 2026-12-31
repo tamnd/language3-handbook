@@ -1,0 +1,32 @@
+id: es/face-reyes
+file: face-reyes.svg
+title: 'Notionists: Señora Reyes'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Señora Reyes: a woman of about 44 with long black hair, a hair band, a blouse with flowers and an apron.'
+  vi: 'Hình vẽ nét cô Reyes: người phụ nữ khoảng 44 tuổi, tóc đen dài, cài bờm, mặc áo có hoa, đeo tạp dề.'
+  zh: Reyes 太太（线条画）：四十四岁左右的女人，黑色长发，戴发箍，穿花衬衫，围着围裙。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: 08
+  body: '15'
+  nose: '05'
+  brows: '07'
+  eyes: '05'
+  lips: '14'
+sha256: 8f2703c8a134961cc8ac9cbc3b5b18da855f55c0a4544e533cd1bdd24ed091d3
+retrieved: '2026-12-31'

@@ -1,0 +1,23 @@
+id: sjn/word-teng-fan
+file: word-teng-fan.svg
+title: 'Tengwar: fân'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word fân in tengwar.'
+  vi: 'Từ fân viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 fân。'
+people: 'no'
+language: sjn
+role: icon
+sha256: 744c4c76e89871f0fbd0868a827b11bfa8ddc6e24af4156b35281420128c546c
+retrieved: '2026-12-31'

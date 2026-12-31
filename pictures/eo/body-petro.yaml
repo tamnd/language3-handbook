@@ -7,16 +7,16 @@ licence: CC0 1.0
 licence_url: https://creativecommons.org/publicdomain/zero/1.0/
 made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
 made_with_url: https://github.com/dicebear/dicebear
-changes: Parts put together, cut to size; hair white with a black line; own lines of age
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age
 width: 1610
 height: 1433
 focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Line drawing of Petro: a man of about 65 with white hair, a black moustache and a jacket.'
-  vi: 'Hình vẽ nét Petro: người đàn ông khoảng 65 tuổi, tóc bạc, ria mép đen, mặc áo khoác.'
-  zh: Petro（线条画）：六十五岁左右的男人，白头发，黑胡子，穿外套。
+  en: 'Line drawing of Petro: a man of about 65 with white hair, a white moustache and a jacket.'
+  vi: 'Hình vẽ nét Petro: người đàn ông khoảng 65 tuổi, tóc bạc, ria mép bạc, mặc áo khoác.'
+  zh: Petro（线条画）：六十五岁左右的男人，白头发，白胡子，穿外套。
 people: 'no'
 language: eo
 role: body
@@ -30,5 +30,5 @@ options:
   lips: '23'
   beard: '07'
   gesture: pointLongArm
-sha256: ab4b45c4e62acf4bc51c4872f9884881a96e445a161e8e4d29194e4507096e5e
-retrieved: '2026-12-30'
+sha256: e28c503de3bc8ba0179242c028bbc122ee6cd5711f640bc9cf5f6123bad39adb
+retrieved: '2026-12-31'

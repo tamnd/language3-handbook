@@ -1,0 +1,23 @@
+id: eo/word-frukto
+file: word-frukto.svg
+title: 'Phosphor: cherries'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: two cherries.'
+  vi: 'Biểu tượng: hai quả anh đào.'
+  zh: 图标：两颗樱桃。
+people: 'no'
+language: eo
+role: icon
+sha256: 3d7b33ffe1d58ab143c26553222309f28d0c9e88fee6466ea7f2621c683d37fe
+retrieved: '2026-12-30'

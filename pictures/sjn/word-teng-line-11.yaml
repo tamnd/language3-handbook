@@ -1,0 +1,23 @@
+id: sjn/word-teng-line-11
+file: word-teng-line-11.svg
+title: 'Tengwar: Im sell lín: linnathon allen.'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 689
+height: 337
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word Im sell lín: linnathon allen. in tengwar.'
+  vi: 'Từ Im sell lín: linnathon allen. viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 Im sell lín: linnathon allen.。'
+people: 'no'
+language: sjn
+role: line
+sha256: 76a997c66182edc6acb146c092e2be8cc6649a9bedcbadefb81354fe07f89f4c
+retrieved: '2026-12-31'

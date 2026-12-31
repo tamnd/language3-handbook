@@ -1,0 +1,33 @@
+id: it/body-madre
+file: body-madre.svg
+title: 'Notionists: the mother of Wen'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 1340
+height: 1453
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the mother of Wen: a woman of about 52 with short black hair, a good coat and a telephone in her hand.'
+  vi: 'Hình vẽ nét mẹ của Wen: người phụ nữ khoảng 52 tuổi, tóc đen ngắn, mặc áo khoác đẹp, cầm điện thoại.'
+  zh: Wen 的妈妈（线条画）：五十二岁左右的女人，黑色短发，穿漂亮的大衣，手里拿着电话。
+people: 'no'
+language: it
+role: body
+mood: normal
+options:
+  hair: '11'
+  body: '07'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  gesture: handPhone
+sha256: 62bd003051c26031175f7dfb6919aa0994abb91a502384548652bed4ddc21254
+retrieved: '2026-12-31'

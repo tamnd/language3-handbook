@@ -1,0 +1,32 @@
+id: vi/face-leo
+file: face-leo.svg
+title: 'Notionists: Leo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Leo: a boy of about 6 with short black hair and a black T-shirt under a jacket.'
+  vi: 'Hình vẽ nét Leo: bé trai khoảng 6 tuổi, tóc đen ngắn, áo thun đen, áo khoác mở.'
+  zh: Leo（线条画）：六岁左右的男孩，黑色短发，黑T恤，外套敞开。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '25'
+  body: '18'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+sha256: 3d3b125e16520c0109c7e45503b767be2f51d979ff5ce71d300c4d5bf2d9f3c2
+retrieved: '2026-12-31'

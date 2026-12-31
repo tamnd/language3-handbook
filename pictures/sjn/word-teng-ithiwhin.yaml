@@ -1,0 +1,23 @@
+id: sjn/word-teng-ithiwhin
+file: word-teng-ithiwhin.svg
+title: 'Tengwar: i thiw hin'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 455
+height: 131
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word i thiw hin in tengwar.'
+  vi: 'Từ i thiw hin viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 i thiw hin。
+people: 'no'
+language: sjn
+role: icon
+sha256: d07e14ab9618d0a767a0532c9a66dd69204f6b41b25b9755ffc77664a26232b3
+retrieved: '2026-12-31'

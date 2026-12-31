@@ -1,0 +1,23 @@
+id: sjn/word-teng-lastol
+file: word-teng-lastol.svg
+title: 'Tengwar: lastol'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 341
+height: 169
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word lastol in tengwar.'
+  vi: 'Từ lastol viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 lastol。
+people: 'no'
+language: sjn
+role: icon
+sha256: a16d7339fd1ffc02dfb2a729c146c92b39d242af70a8dec5d389d51323fcc0de
+retrieved: '2026-12-31'

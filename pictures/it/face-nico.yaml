@@ -1,0 +1,32 @@
+id: it/face-nico
+file: face-nico.svg
+title: 'Notionists: Nico'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of popcorn
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nico: a boy of about 11 with messy curls, a hooded jumper and a bag of popcorn, who holds up a finger.'
+  vi: 'Hình vẽ nét Nico: cậu bé khoảng 11 tuổi, tóc xoăn rối, mặc áo có mũ, ôm túi bắp rang, giơ một ngón tay.'
+  zh: Nico（线条画）：十一岁左右的男孩，乱蓬蓬的卷发，穿连帽衫，抱着一袋爆米花，举着一根手指。
+people: 'no'
+language: it
+role: face
+mood: normal
+options:
+  hair: '33'
+  body: '23'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: a5ab5cc75ed99b68f04610c494aa1f3b64036d714a39bfe6b7dcc37a4e89b600
+retrieved: '2026-12-31'

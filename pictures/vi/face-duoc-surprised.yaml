@@ -1,0 +1,33 @@
+id: vi/face-duoc-surprised
+file: face-duoc-surprised.svg
+title: 'Notionists: the woman who sells medicine'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the woman who sells medicine: a woman with black hair to the chin, glasses and a white coat. The face is surprised.'
+  vi: 'Hình vẽ nét chị bán thuốc: người phụ nữ tóc đen ngang cằm, đeo kính, mặc áo khoác trắng. Vẻ mặt ngạc nhiên.'
+  zh: 药店店员（线条画）：黑发到下巴的女人，戴眼镜，穿白大褂。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '43'
+  body: '16'
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: 08
+sha256: 39a12eb708493480934d8185f779651543267ae1a4280c07861413d258a25eef
+retrieved: '2026-12-31'

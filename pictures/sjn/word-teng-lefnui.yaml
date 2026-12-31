@@ -1,0 +1,23 @@
+id: sjn/word-teng-lefnui
+file: word-teng-lefnui.svg
+title: 'Tengwar: lefnui'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 442
+height: 157
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word lefnui in tengwar.'
+  vi: 'Từ lefnui viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 lefnui。
+people: 'no'
+language: sjn
+role: icon
+sha256: 42317f9971e7317f277e2465e221e2b1549f7d5f8e54e88c9e449d50345ac292
+retrieved: '2026-12-31'

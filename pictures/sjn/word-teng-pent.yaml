@@ -1,0 +1,23 @@
+id: sjn/word-teng-pent
+file: word-teng-pent.svg
+title: 'Tengwar: pent'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 175
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word pent in tengwar.'
+  vi: 'Từ pent viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 pent。
+people: 'no'
+language: sjn
+role: icon
+sha256: de705e546a6967fc8f0ed65a5b24d535b420fd9f2ce89cfbf55300185226bc7a
+retrieved: '2026-12-31'

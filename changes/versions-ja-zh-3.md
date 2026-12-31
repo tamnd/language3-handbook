@@ -1,1 +1,0 @@
-- Added: units 7 to 10 of the Japanese course for Chinese speakers, with explanations, exercises and culture notes written for readers who know the characters.
