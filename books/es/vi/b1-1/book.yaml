@@ -21,3 +21,5 @@ people:
   pasajero: {name: El pasajero, age: 55, voice: m2, about: "Ông ngồi cạnh Hà mười bốn tiếng. Ông say máy bay từ lúc máy bay còn đứng."}
   memo: {name: Memo, age: 42, voice: m2, about: "Anh lái xe thu mua đồ cũ. Anh ít nói. Nhưng chuyện nghe từ người khác thì anh kể rất chắc chắn."}
   marisol: {name: Marisol, age: 45, voice: f3, about: "Mẹ của Abril. Cô nấu cho cả phố. Cô bảo cô không bao giờ nói quá, và cô nói câu ấy hơi nhiều."}
+  agente: {name: El agente, age: 36, voice: m2, about: "Người cho thuê nhà. Với anh, chỗ nào cũng có một điểm mạnh. Mất mái thì được trời."}
+  duena: {name: La dueña, age: 48, voice: f1, about: "Chủ của chỗ thứ sáu. Chị cần tiền cọc, người bảo lãnh, và một lời giải thích về hai nửa quả dừa."}
