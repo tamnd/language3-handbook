@@ -1,0 +1,23 @@
+id: pt/word-ilha
+file: word-ilha.svg
+title: 'Phosphor: island'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an island with a palm tree.'
+  vi: 'Biểu tượng: hòn đảo có cây dừa.'
+  zh: 图标：有棕榈树的小岛。
+people: 'no'
+language: pt
+role: icon
+sha256: 008041f9acf3a838e764e4d48cc3d6890d27b8ee14f6629b0321288ddc94dfc4
+retrieved: '2026-12-30'

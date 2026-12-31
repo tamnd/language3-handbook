@@ -21,3 +21,10 @@ people:
   frank: {name: Frank, voice: m3}
   nora: {name: Nora, voice: f1}
   host: {name: The host, voice: m2}
+  machine: {name: The machine, voice: f3}
+  agent: {name: The agent, voice: m3}
+  vy: {name: Vy, voice: f1}
+  hien: {name: Mrs. Hiền, voice: f1}
+  tourist: {name: The tourist, voice: f3}
+  librarian: {name: The librarian, voice: f3}
+  bell: {name: Mrs. Bell, voice: f1}
