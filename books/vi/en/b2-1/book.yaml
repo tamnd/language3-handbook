@@ -20,3 +20,4 @@ people:
   ben: {name: Ben, age: 23, voice: m1, about: "He asks what the others only think. That helps more often than it hurts."}
   hai: {name: Bác Hai, age: 61, voice: m1, about: "The brother of cô Tư. He speaks as people speak in the north, and he needs few words."}
   tram: {name: Trâm, age: 27, voice: f2, about: "She rents a room at chú Bảy's and works with numbers. She draws what the others have left out."}
+  thay: {name: Thầy Phong, age: 45, voice: m2, about: "The teacher of the school. He carries a round table to the alley and does not say what he thinks himself."}
