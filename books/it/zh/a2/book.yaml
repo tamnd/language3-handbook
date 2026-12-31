@@ -9,7 +9,7 @@ state: draft
 cover: cover
 # The voices speak clear standard Italian. Nobody speaks dialect. The count speaks as one learns it on the stage.
 narrator: carmela
-about: "本书教今天全意大利通用的意大利语。只属于南方的说法，书里会注明。Lecce、Bari、Prato 和“Futuro 今晚放映”里的电影都是真的。小镇 Acquasecca、镇上的电影院、1987 年的那部侦探片和所有人物都是虚构的。"
+about: "本书教今天全意大利通用的意大利语。只属于南方的说法，书里会注明。莱切、巴里、普拉托和“Futuro 今晚放映”里的电影都是真的。小镇 Acquasecca、镇上的电影院、1987 年的那部侦探片和所有人物都是虚构的。"
 people:
   wen: {name: Wen, age: 26, voice: f2, about: "名字写作“文”，温州人。从新年起，她真的当上了 Futuro 电影院的经理。她见什么都要数，数完记进本子。别人的事，她决定得很快。"}
   carmela: {name: Carmela, age: 58, voice: f3, about: "电影院是她的，咖啡吧也是她的。什么电影她都看哭，还说那是过敏。她说“马上”的时候，请看一眼钟。"}
@@ -23,4 +23,4 @@ people:
   portiere: {name: Il portiere, age: 52, voice: m1, about: "在巴里一家小旅馆管钥匙。他见谁都要看证件，钥匙从来没丢过一把。"}
   controllore: {name: Il controllore, age: 45, voice: m2, about: "在开往莱切的火车上查票。不管晚点多久，他都说十分钟。"}
   sconti: {name: Sconti, age: 45, voice: m2, about: "带卷尺的工程师。他什么都要拿来比一比，再在旁边写上价钱。"}
-  madre: {name: Lin Mei, age: 52, voice: f3, about: "Wen 的妈妈，住在 Prato，也爱数数。她骄傲过一位并不存在的女经理，现在骄傲的是一位真的。"}
+  madre: {name: Lin Mei, age: 52, voice: f3, about: "Wen 的妈妈，住在普拉托，也爱数数。她骄傲过一位并不存在的女经理，现在骄傲的是一位真的。"}
