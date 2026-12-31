@@ -1,0 +1,33 @@
+id: pt/face-zeca-surprised
+file: face-zeca-surprised.svg
+title: 'Notionists: Zeca'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a guitar
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Zeca: a man of about 45 with black waves to the shoulders, a thin moustache, a shirt with a pattern and a guitar. The face is surprised.'
+  vi: 'Hình vẽ nét Zeca: người đàn ông khoảng 45 tuổi, tóc đen gợn sóng ngang vai, ria mép mỏng, mặc áo hoa văn, ôm đàn ghi ta. Vẻ mặt ngạc nhiên.'
+  zh: Zeca（线条画）：四十五岁左右的男人，黑色波浪发到肩膀，留着细胡子，穿花衬衫，抱着吉他。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '36'
+  body: '22'
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '05'
+sha256: bb8efd1a44add11f383b8bbcade07c16023a812f9f68181a9b5ea2d4893e6ab6
+retrieved: '2026-12-31'

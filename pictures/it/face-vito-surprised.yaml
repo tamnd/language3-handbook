@@ -1,0 +1,33 @@
+id: it/face-vito-surprised
+file: face-vito-surprised.svg
+title: 'Notionists: Vito'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a hat
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Vito: a man of about 68 with a hat, white hair, a white moustache and a dark coat. The face is surprised.'
+  vi: 'Hình vẽ nét Vito: người đàn ông khoảng 68 tuổi, đội mũ phớt, tóc bạc, ria mép bạc, mặc áo khoác sẫm màu. Vẻ mặt ngạc nhiên.'
+  zh: Vito（线条画）：六十八岁左右的男人，戴礼帽，白头发，白胡子，穿深色大衣。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: '13'
+  body: '17'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: b7f48db8051f2e8574dbf3381e20025c2694869293bf2cf6329f1bbd30e33c9a
+retrieved: '2026-12-31'

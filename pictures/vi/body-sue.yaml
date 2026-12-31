@@ -1,0 +1,33 @@
+id: vi/body-sue
+file: body-sue.svg
+title: 'Notionists: Sue'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 1584
+height: 1433
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Sue: a woman of about 55 with short light hair and a scarf.'
+  vi: 'Hình vẽ nét Sue: người phụ nữ khoảng 55 tuổi, tóc ngắn sáng màu, quàng khăn.'
+  zh: Sue（线条画）：五十五岁左右的女人，浅色短发，围着围巾。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '04'
+  body: '12'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  gesture: waveLongArm
+sha256: 657d85265c170f691598ae9910134e9c8fcce9d0c00c92b640d10ac6406f8c35
+retrieved: '2026-12-31'
