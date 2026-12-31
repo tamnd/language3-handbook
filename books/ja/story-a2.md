@@ -178,7 +178,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{壊|こわ}れます, {直|なお}します, {開|あ}けます, {閉|し}めます, {電話|でんわ}, すみません, {大丈夫|だいじょうぶ}*.
 - Surprise: Ruth knew it for three days. She waited, because she wanted to hear him say it in English. She keeps five broken teapots in a box, and one is the work of Emma, twelve years old.
 
-### 12. {夏|なつ}の{終|お}わりに (review)
+### 12. {夏|なつ}の{終|お}わりに (review) (written)
 
 - Scene: The days of the dead in August. The lamp hangs at the door of Mrs Tanaka. For the first time she tells Emma about her husband, in order, and in plain words.
 - Pattern: units 7 to 11 together. No new rule. Test of units 1 to 11.
@@ -187,7 +187,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Points: none new. Goals: a2-tell-past, a2-read-story.
 - Text and sound: a story of one page, the life of the husband. How a voice tells a long story: it goes down only at the end.
 - Back from A1: *{家族|かぞく}, {写真|しゃしん}, {何年|なんねん}, {寂|さび}しい, もう, まだ, {一人|ひとり}*.
-- Surprise: *{来年|らいねん}の{夏|なつ}、{男湯|おとこゆ}に{海|うみ}を{描|か}くと{言|い}った。* The sea was his promise. In the photo stands a third person with paint on his hand.
+- Surprise: *{来年|らいねん}の{夏|なつ}、{男湯|おとこゆ}に{海|うみ}を{描|か}くと{言|い}った。* The sea was his promise. In the photo stands a third person with paint on his hand. Fixed here: the husband came from a town by the sea (so Mrs Tanaka keeps the days of the dead in August, not in July as old Tokyo does), he was 29 in the photo and she 26, the bath belonged to her parents, and he came twice a day and hated coffee milk.
 
 ### 13. {台風|たいふう}が{来|き}そうです
 

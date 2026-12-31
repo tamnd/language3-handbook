@@ -1,1 +1,1 @@
-- Added: the first six units of the second Japanese book for English speakers, level A2. Friends speak in short words, everybody has a wish for the empty wall, and a mountain hides for two days.
+- Added: the first twelve units of the second Japanese book for English speakers, level A2. Friends speak in short words, everybody has a wish for the empty wall, and a mountain hides for two days.
