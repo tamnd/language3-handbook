@@ -15,3 +15,7 @@ people:
   bay: {name: Chú Bảy, age: 59, voice: m1, about: "He loves an argument more than a football match. He can speak for each side, and he forgets to stop."}
   thu: {name: Chị Thu, age: 45, voice: f3}
   hanh: {name: Chị Hạnh, age: 39, voice: f1, about: "She is married to Minh, and Mét is their second daughter. She reads best at three in the morning, because nobody lets her sleep."}
+  maiuc: {name: Mai, age: 31, voice: f2, about: "Her card says May. She does business in fast English, and she has the Vietnamese of one kitchen in Australia. So she calls herself *con* before everybody."}
+  hoa: {name: Hoa, age: 36, voice: f3, about: "She loves rules, tables and coloured pens. When a rule is beautiful, she reads it aloud."}
+  ben: {name: Ben, age: 23, voice: m1, about: "He asks what the others only think. That helps more often than it hurts."}
+  hai: {name: Bác Hai, age: 61, voice: m1, about: "The brother of cô Tư. He speaks as people speak in the north, and he needs few words."}
