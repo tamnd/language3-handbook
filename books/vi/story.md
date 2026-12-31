@@ -35,7 +35,7 @@ Keep this table in each line. A person can break it only as a joke, and then the
 The first word is "I", the second is "you". The small parts:
 
 - **Hạnh** and Minh: she says *em, anh*, and he says *anh, em*. Hạnh and Lan: *má, con*, and Lan says *con, má*. Hạnh says *chị, em* to Anna, Hoa and Nam, and they say *em, chị Hạnh*. To cô Tư she says *em, chị Tư*, and cô Tư says *chị, em*.
-- **Leo**: cô Tư says *bà, con* to him. He speaks English, until he learns to say *con, bà*.
+- **Leo**: cô Tư says *bà, con* to him. He speaks English, until he learns to say *con, bà*. Lan says *em* to him, and he says *chị* to her.
 - To a stranger each person uses the word for the age. To the whole chat group Anna says *em*, and the group is *cả nhà*.
 
 The narrator writes *Anna*, *Lan*, *Nam* and *Leo* without a word before the name, and *anh Minh, cô Tư, chị Hoa, chị Hạnh*.
