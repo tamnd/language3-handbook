@@ -189,7 +189,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{家族|かぞく}, {写真|しゃしん}, {何年|なんねん}, {寂|さび}しい, もう, まだ, {一人|ひとり}*.
 - Surprise: *{来年|らいねん}の{夏|なつ}、{男湯|おとこゆ}に{海|うみ}を{描|か}くと{言|い}った。* The sea was his promise. In the photo stands a third person with paint on his hand. Fixed here: the husband came from a town by the sea (so Mrs Tanaka keeps the days of the dead in August, not in July as old Tokyo does), he was 29 in the photo and she 26, the bath belonged to her parents, and he came twice a day and hated coffee milk.
 
-### 13. {台風|たいふう}が{来|き}そうです
+### 13. {台風|たいふう}が{来|き}そうです (written)
 
 - Scene: September. The street makes the bath ready for the storm. All guess: the sky, the wind, the chimney.
 - Pattern: *...そうです* for what you see and for what you hear. Only to understand: *ようです, みたいです, らしいです*. Small: *...ておきます*.
