@@ -146,6 +146,12 @@ class LinePicture(unittest.TestCase):
             block = next(b for x in book.lessons for b in x.blocks if b.kind == "words" and "word-teng-line-4" in "".join(b.lines))
             self.assertIn("wide: true", Writer(book).b_words(block, 6))
 
+    def test_a_long_word_tells_the_page_to_make_it_fit(self):
+        book = Book(ROOT / "books/de/en/a1", ROOT / "pictures")
+        block = next(b for x in book.lessons for b in x.blocks if b.kind == "words" and any(line.startswith("Entschuldigung") for line in b.lines))
+        text = Writer(book).b_words(block, 1)
+        self.assertEqual((text.count('long: "Entschuldigung"'), 'long: ""' in text), (1, True))
+
 
 class Order(unittest.TestCase):
     """The list of all words has the order of a dictionary of its language."""
