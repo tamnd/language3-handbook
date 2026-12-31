@@ -1,0 +1,33 @@
+id: la/face-demosthenes-happy
+file: face-demosthenes-happy.svg
+title: 'Notionists: Dēmosthenēs'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a small cap; own drawing of a lantern
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dēmosthenēs: a man of about 45 with a cap, a dark beard and a lantern, who whispers. The face is happy.'
+  vi: 'Hình vẽ nét Dēmosthenēs: người đàn ông khoảng 45 tuổi, đội mũ, râu sẫm màu, cầm đèn lồng, nói thì thầm. Vẻ mặt vui.'
+  zh: Dēmosthenēs（线条画）：四十五岁左右的男人，戴帽子，深色胡子，提着灯笼，低声说话。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '16'
+  body: tunic
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '11'
+sha256: 4ea447d22a0f436e14c0e5d2db5a5ad87ab032ff7ecfd9ee2cb703580a70986c
+retrieved: '2026-12-31'

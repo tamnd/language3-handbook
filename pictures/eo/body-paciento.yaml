@@ -1,0 +1,32 @@
+id: eo/body-paciento
+file: body-paciento.svg
+title: 'Notionists: Paciento'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sheet of paper
+width: 1360
+height: 1453
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Paciento: a man with untidy dark hair, a sheet of paper and a scarf, who is ill and tired.'
+  vi: 'Hình vẽ nét Bệnh nhân: người đàn ông tóc sẫm màu bù xù, quàng khăn, cầm tờ giấy, trông mệt mỏi.'
+  zh: 病人（线条画）：头发凌乱的男人，围着围巾，拿着一张纸，看起来又病又累。
+people: 'no'
+language: eo
+role: body
+mood: normal
+options:
+  hair: '52'
+  body: '12'
+  nose: '03'
+  brows: '06'
+  eyes: '04'
+  lips: '03'
+sha256: e8ddde6d400bf7f1363ffc1d9e9c5742a60f464139cef450a008418a9bedb4dd
+retrieved: '2026-12-31'

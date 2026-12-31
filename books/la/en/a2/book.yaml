@@ -7,7 +7,6 @@ title: Latin for English speakers
 subtitle: A pot with a name
 state: draft
 cover: cover
-cover_size: 60
 people:
   felix: {name: Fēlīx, age: 23, voice: m1, about: "He comes from Gades in Hispania and works in the tavern. He learned to read this summer, and now he reads everything, aloud."}
   tacita: {name: Tacita, age: 20, voice: f1, about: "She was a slave in the tavern until yesterday. Her name means silent, and she talks all day. She does not know where she was born."}
@@ -26,3 +25,5 @@ people:
   clarus: {name: Clārus, age: 44, voice: m2, about: "The crier of Neāpolis. His name means loud and clear, and he has lost his voice. He whispers, and the whole town comes, because he whispers about money."}
   rufus: {name: Rūfus, age: 47, voice: m1, about: "A potter in Puteolī, and the father of Prūdēns. His name means red-haired, and he is bald. He likes the dead: they are quiet neighbours."}
   iuvenalis: {name: Iuvenālis, age: 80, voice: m2, about: "The oldest potter in Puteolī. His name means young. He brings flowers to a stone, and he has hidden a letter for ten years."}
+  mater: {name: Māter, age: 40, voice: f3, about: "The mother of Tacita is called Tacita, too: silent. In twenty years nobody in her street has finished a sentence. She made a pot once, and she wrote her name on it."}
+  serenus: {name: Serēnus, age: 50, voice: m2, about: "The helmsman of the last ship. His name means clear sky. He has been afraid of storms for thirty years, and he has never seen one."}

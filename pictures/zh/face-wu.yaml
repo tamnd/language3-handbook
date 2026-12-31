@@ -1,0 +1,32 @@
+id: zh/face-wu
+file: face-wu.svg
+title: 'Notionists: Grandmother Wu'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Grandmother Wu: a woman of about 81 with white hair in a high knot and a blouse with a pattern.'
+  vi: 'Hình vẽ nét bà Ngô: bà cụ khoảng 81 tuổi, tóc bạc búi cao, mặc áo có hoa văn.'
+  zh: 吴奶奶（线条画）：八十一岁左右的老太太，白发高高盘起，穿有花纹的衬衫。
+people: 'no'
+language: zh
+role: face
+mood: normal
+options:
+  hair: '48'
+  body: '22'
+  nose: '17'
+  brows: '12'
+  eyes: '04'
+  lips: '03'
+sha256: 11eb0518ca28c868fbee57603d9f8d3356d51a3f1ee70c9f6341632d9677cae6
+retrieved: '2026-12-31'

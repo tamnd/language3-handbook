@@ -1,2 +1,0 @@
-- Added: Units 13 to 18 of the English A2 book for Vietnamese speakers: Sam's cough, Linh's driving test, Frank's letter, five hours in the snow, the coffee of a stranger, and the review with one star.
-- Changed: Unit 1 of the same book starts with four questions about the first book, unit 8 asks "How long do I boil it?", and the points of a second reader on units 7 to 12 are corrected.

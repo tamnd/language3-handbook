@@ -1,0 +1,30 @@
+name: la-from-en-b1-1
+target: la
+learner: en
+level: B1
+own_name: Lingua Latīna
+title: Latin for English speakers
+subtitle: The old name
+state: draft
+cover: cover
+people:
+  hilara: {name: Hilara, age: 45, voice: f2, about: "The tavern in Ostia is hers. Her name means cheerful. She seldom laughs, and a stranger owes her three asses."}
+  felix: {name: Fēlīx, age: 23, voice: m1, about: "He works in the tavern. He learned to read last summer, and now he wants to read a whole book."}
+  tacita: {name: Tacita, age: 20, voice: f1, about: "She was a slave in the tavern, and she is free. Her name means silent, and she talks all day. She has found her mother."}
+  albus: {name: Albus, age: 9, voice: m1, about: "He is a raven, and he repeats what he hears at the worst moment. His name means white. He is black."}
+  verus: {name: Vērus, age: 30, voice: m2, about: "He is the brother of Fēlīx and sells oil. His name means true. He has an opinion about each guest."}
+  mater: {name: Māter, age: 40, voice: f3, about: "The mother of Tacita is called Tacita, too: silent. Nobody finishes a sentence when she is in the room."}
+  rogata: {name: Rogāta, age: 50, voice: f2, about: "She sells fish at the market and has four daughters. She saw the traveller for a moment, and she can talk about it for a day."}
+  medicus: {name: Medicus, age: 60, voice: m2, about: "He is a doctor. He sees everything, except what is wrong."}
+  nauta: {name: Nauta, age: 40, voice: m2, about: "A sailor without a ship, because it is winter. So he has time, and he has a story for each problem."}
+  serenus: {name: Serēnus, age: 50, voice: m2, about: "He is the helmsman. His name means clear sky, and a clear sky worries him most: something must be behind it."}
+  crassus: {name: Crassus, age: 55, voice: m2, about: "He is an innkeeper in Massilia. His name means fat. He is thin, because he eats what he cooks."}
+  rusticus: {name: Rūsticus, age: 45, voice: m1, about: "His name means from the country, and he has never left it. So he stops each traveller and asks for the news."}
+  prisca: {name: Prīsca, age: 60, voice: f3, about: "Her name means old-fashioned. She has the newest news of Gaul, and it is seldom true."}
+  modestus: {name: Modestus, age: 40, voice: m2, about: "He is a customs officer at Arelate. His name means modest. He says himself that nobody is more modest."}
+  quietus: {name: Quiētus, age: 50, voice: m1, about: "He has a house at Arelate. His name means quiet. The house isn't, and so he sleeps elsewhere."}
+  paula: {name: Paula, age: 40, voice: f1, about: "She has a boat on the Rhône. Her name means small. Nobody on the river is larger, and when the wind stops, she pulls the boat herself."}
+  gratus: {name: Grātus, age: 60, voice: m1, about: "He makes and sells books in Vienna. His name means pleasant. He loves books, and so he can't stand people who touch them."}
+  secundus: {name: Secundus, age: 12, voice: f3, about: "He carries letters between Vienna and Lugdunum. His name means second. He has never been second."}
+  severa: {name: Sevēra, age: 80, voice: f3, about: "She sits by the river at Lugdunum and speaks the old language of Gaul. Her name means stern. She laughs at everything."}
+  fortis: {name: Fortis, age: 50, voice: m1, about: "He is the traveller, and a copyist. His name means brave. He has been running since December."}

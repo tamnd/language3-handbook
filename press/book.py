@@ -9,7 +9,11 @@ from . import lesson, order
 from .tracks import tracks
 
 HERE = pathlib.Path(__file__).parent
-COLOURS = {"vi": "#0A6C63", "en": "#1455C0", "es": "#8A6A00", "fr": "#0F5E8C", "pt": "#8230A4", "it": "#4F6B00", "zh": "#C3272B", "ja": "#2F3E8F", "ko": "#9A4A1C", "eo": "#23802A", "la": "#7A2250", "sjn": "#4C6272"}
+COLOURS = {"vi": "#0A6C63", "en": "#1455C0", "es": "#8A6A00", "fr": "#0F5E8C", "pt": "#8230A4", "it": "#4F6B00", "zh": "#C3272B", "ja": "#2F3E8F", "ko": "#9A4A1C", "eo": "#23802A", "la": "#7A2250", "sjn": "#4C6272", "hi": "#B3400E", "km": "#A3195B", "de": "#5A4A42"}
+AUTHOR = "Duc-Tam Nguyen"
+# The sources of the drawings that show how to write a sign, with their licence.
+ARPHIC = "[Arphic Public License](https://github.com/tamnd/language3-handbook/blob/main/press/signs/ARPHICPL.TXT), © 1999 Arphic Technology Co., Ltd."
+STROKES = {"zh": f"[Make Me a Hanzi](https://github.com/skishore/makemeahanzi), {ARPHIC}", "ja": f"[AnimCJK](https://github.com/parsimonhi/animCJK), {ARPHIC}", "sjn": "Language 3.0, CC BY-SA 4.0. The sounds are from the [Tengwar Handbook](https://www.tecendil.com/tengwar-handbook/) of Tecendil, and the names from [Amanye Tenceli](https://at.boktypografen.se/teng_names.htm). No text of Tolkien gives the order of the strokes. Ours follows a page about [calligraphy](https://at.boktypografen.se/teng_calligraphy.htm) there. For the letters that it does not show, the order is our own."}
 TAGS = {"zh": "zh", "sjn": "en"}
 
 
@@ -23,6 +27,9 @@ class Book:
         self.colour, self.tag = COLOURS.get(self.target, "#3F5566"), TAGS.get(self.target, self.target)
         labels = yaml.safe_load((HERE / "labels.yaml").read_text(encoding="utf-8"))
         self.labels = labels[self.learner] | {"own": labels["own"][self.learner]}
+        number = re.search(r"-[a-c][12]-(\d)$", self.name)      # B1 and higher have two books
+        self.volume = self.labels["volume"].format(number[1]) if number else ""
+        self.full_title = f"{self.own_name} {' '.join(filter(None, [self.level, self.volume]))}. {self.title}"
         self.lessons = [lesson.read(p) for p in sorted(self.folder.glob("[0-9][0-9].md"))]
         self.pictures, self.used = pathlib.Path(pictures), []
         self.audio = pathlib.Path(audio) / self.name
@@ -76,7 +83,8 @@ class Book:
     def about(self):
         l = self.labels
         out = [f"**{l['draft']}**" if self.head.get("state") == "draft" else "", f"{l['edition']} {self.edition or '0'}, {self.date}" if self.date else "", self.head.get("about", ""),
-               f"Language 3.0, [github.com/tamnd/language3-handbook](https://github.com/tamnd/language3-handbook). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).", l["voices"] if any(self.sound(x) for x in self.tracks) else ""]
+               f"{AUTHOR}. Language 3.0, [github.com/tamnd/language3-handbook](https://github.com/tamnd/language3-handbook). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).", l["voices"] if any(self.sound(x) for x in self.tracks) else "",
+               l["strokes"].format(STROKES.get(self.target, "")) if any(b.kind == "strokes" for x in self.lessons for b in x.blocks) else ""]
         return [x for x in out if x]
 
     def credits(self):

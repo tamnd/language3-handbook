@@ -1,0 +1,32 @@
+id: es/face-lucia-happy
+file: face-lucia-happy.svg
+title: 'Notionists: Lucía Campos'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lucía Campos: a woman of about 38 with dark hair to the shoulders, a light jacket and a telephone in her hand. The face is happy.'
+  vi: 'Hình vẽ nét Lucía Campos: người phụ nữ khoảng 38 tuổi, tóc sẫm màu ngang vai, mặc áo khoác sáng màu, cầm điện thoại. Vẻ mặt vui.'
+  zh: Lucía Campos（线条画）：三十八岁左右的女人，深色头发到肩膀，穿浅色外套，手里拿着电话。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '02'
+  body: 09
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 2a76f807232a8b64f0873c49dea4688a767e37d8b7071d71c1d387da05a9e212
+retrieved: '2026-12-31'

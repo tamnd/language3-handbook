@@ -1,2 +1,0 @@
-- Added: Units 11 to 15 of the first Portuguese book for English speakers.
-- Changed: The hints on sounds in the Portuguese book follow one accent, and a line of the second dialogue in unit 7 is clearer.

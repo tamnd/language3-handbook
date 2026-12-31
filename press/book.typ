@@ -40,9 +40,12 @@
 #let cjk = "CJK"
 // Hangul has its own fonts: Noto Sans KR for the text, Poor Story for the hand. They draw Hangul only, so all other signs stay as they are.
 #let hangul(font) = (name: font, covers: regex("[\u{1100}-\u{11ff}\u{3130}-\u{318f}\u{ac00}-\u{d7a3}]"))
-#let sans = ("Source Sans 3", hangul("Noto Sans KR"), cjk, "Klee One", "LXGW WenKai GB")
-#let display = ("Baloo 2", hangul("Noto Sans KR"), cjk, "Klee One", "LXGW WenKai GB")
-#let hand = ("Playpen Sans", hangul("Poor Story"), cjk, "Klee One", "LXGW WenKai GB")
+// Devanagari and Khmer: Noto Sans for the text, Baloo 2 and Noto Sans Khmer for titles, Playpen Sans Deva and Fasthand for the hand.
+#let deva(font) = (name: font, covers: regex("[\u{0900}-\u{097f}]"))
+#let khmer(font) = (name: font, covers: regex("[\u{1780}-\u{17ff}]"))
+#let sans = ("Source Sans 3", hangul("Noto Sans KR"), deva("Noto Sans Devanagari"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
+#let display = ("Baloo 2", hangul("Noto Sans KR"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
+#let hand = ("Playpen Sans", hangul("Poor Story"), deva("Playpen Sans Deva"), khmer("Fasthand"), cjk, "Klee One", "LXGW WenKai GB")
 #let kana(body) = text(font: ("Klee One", "LXGW WenKai GB"), body)   // Japanese in a book for people who read Chinese
 
 #let line-grey = rgb("#d5dade")
@@ -50,7 +53,14 @@
 #let big-type(size, fill: ink, body) = text(font: display, size: size, weight: 800, fill: fill, hyphenate: false, body)
 #let small(body) = text(size: 7.9pt, body)
 
-#let book(lang: "en", title: "", author: "", color: rgb("#0A6C63"), tfont: (), body) = {
+// These two scripts have signs above and below the line, so a line needs more room below it: `deep` for each script. A text with exact edges keeps them.
+#let tall-script = regex("[\u{0900}-\u{097f}\u{1780}-\u{17ff}]")
+#let deep(room, body) = context if text.bottom-edge == "baseline" { text(bottom-edge: -room, body) } else { body }
+
+#let tall-book = state("tall", false)
+
+// `target` is the language that the book teaches, if its script needs rules of its own.
+#let book(lang: "en", target: none, title: "", author: "", color: rgb("#0A6C63"), tfont: (), body) = {
   set document(title: title, author: author)
   set page(width: W, height: H, margin: (left: L, right: R, top: TOP, bottom: BOT), footer-descent: 0pt, footer: context {
     let here = conf.get(); let c = accent.get()
@@ -63,6 +73,12 @@
   set par(leading: 0.58em, spacing: 0.95em, justify: false)
   set list(marker: context text(fill: accent.get(), weight: 700, [•]), indent: 0pt, body-indent: 0.5em, spacing: 0.6em)
   show regex("[\u{AC00}-\u{D7A3}]+[.,?!]*"): box       // a line does not end inside a Korean word
+  show: it => if target == none { it } else {
+    tall-book.update(true)
+    show regex("[\u{0900}-\u{097f}\u{200c}\u{200d}]+"): x => deep(0.33em, x)
+    show regex("[\u{1780}-\u{17ff}\u{200c}\u{200d}]+[.,?!]*"): x => box(deep(0.46em, x))       // the writer puts U+200B between the words, and a line ends only there
+    it
+  }
   paint(color)
   body
 }
@@ -71,10 +87,14 @@
 #let key(body) = box(fill: soft, inset: (x: 2.5pt), outset: (y: 2.5pt), text(size: 0.94em, body))
 #let blank(n) = box(width: n * 1.6mm + 8mm, height: 0.8em, stroke: (bottom: 0.7pt + quiet))
 #let writeline = block(width: 100%, height: 4.6mm, stroke: (bottom: 0.7pt + quiet))
-#let rb(base, reading) = context {
+#let rb(base, reading, after: none) = context {
   let r = text(font: sans, size: 0.58em, weight: 500, reading)
-  let w = calc.max(measure(r).width + 0.28em.to-absolute(), measure(base).width)     // two readings do not touch
-  box(width: w, inset: (top: 0.62em), { place(top + center, dy: -0.7em, r); align(center, base) })
+  let own = measure(base).width
+  let w = calc.max(measure(r).width + 0.28em.to-absolute(), own)     // two readings do not touch
+  let up = if base.contains(tall-script) { 0.34em } else { 0em }       // signs above the headline or above a Khmer consonant
+  if after == none { return box(width: w, inset: (top: 0.62em + up), { place(top + center, dy: -0.7em - up, r); align(center, base) }) }
+  let end = (w + own) / 2 + measure(after).width      // the marks after the word stay at the word, also under a wide reading
+  box(width: calc.max(w, end), inset: (top: 0.62em + up), { place(top + left, dy: -0.7em - up, box(width: w, align(center, r))); h((w - own) / 2); base; after })
 }
 #let label(body, fill: none) = context text(size: 8.2pt, weight: 700, fill: if fill == none { accent.get() } else { fill }, body)
 #let qrcode(svg, url, body) = link(url, box(width: 11mm, image(bytes(svg), format: "svg", width: 11mm)))
@@ -287,20 +307,34 @@
 // The same row, but never wider than the room.
 #let crowd-in(people, high, room) = context { let wide = measure(crowd(people, high)).width; crowd(people, if wide > room { high * (room / wide) } else { high }) }
 
-// The cover is the one page with a full colour. It has the name of the language and the people of the book.
-#let cover(people: (), name: "", title: "", subtitle: "", level: "", state: "", color: black, size: 78pt) = page(margin: 0pt, footer: none, {
+// The cover is the one page with a full colour. The name of the language is as wide as the page allows. The people stand in front of a disc: one at the first level, two at the second, then three.
+// A book whose people have no drawings yet shows its level on the disc.
+#let fit(most, room, high, make) = context {
+  let size = most
+  while size > 40pt and (measure(make(size)).width > room or measure(make(size)).height > high) { size -= 2pt }
+  make(size)
+}
+// Two or three people stand close together, so that they are large.
+#let close-crowd(people, high) = { let most = calc.max(..people.map(tall)); box(height: high, stack(dir: ltr, spacing: high * -0.1, ..people.map(p => box(height: high, align(bottom, image(p, height: high * (tall(p) / most))))))) }
+#let cover(people: (), name: "", title: "", subtitle: "", level: "", volume: "", author: "", color: black) = page(margin: 0pt, footer: none, {
+  let stands = people != ()
   place(top + left, rect(width: W, height: H, fill: color))
-  place(top + left, dx: L, dy: 24mm, block(width: FULL, {
-    set par(leading: 0.3em, spacing: 0pt); set text(fill: white)
-    grid(columns: (1fr, auto), text(size: 11pt, weight: 700)[Language 3.0], text(size: 11pt, weight: 700, level + state))
-    v(16mm)
-    big-type(size, fill: white, name)
-    v(11mm)
-    text(size: 19pt, weight: 700, title)
-    v(3.6mm)
-    text(size: 12.5pt, subtitle)
+  place(bottom + center, dy: 40mm, circle(radius: 96mm, fill: pale(color, 78%)))
+  if stands { place(bottom + center, context { let wide = measure(close-crowd(people, 152mm)).width; close-crowd(people, 152mm * calc.min(1, (W - 8mm) / wide)) }) }
+  else if level != "" { place(bottom + center, dy: -34mm, text(font: display, size: 230pt, weight: 800, fill: white, level)) }
+  place(top + left, dx: L, dy: 16mm, block(width: FULL, {
+    set par(leading: 0.24em, spacing: 0pt); set text(fill: white)
+    block(width: 100%, height: 19mm, {
+      place(top + left, { text(size: 16pt, weight: 700, author); v(2.8mm); text(size: 12pt)[Language 3.0] })
+      place(top + right, align(right, { if stands { text(font: display, size: 72pt, weight: 800, fill: sun, top-edge: "cap-height", level) }; if volume != "" { v(3.4mm); text(size: 14pt, weight: 700, volume) } }))
+    })
+    v(if volume != "" { 15mm } else { 11mm })
+    fit(136pt, FULL, 80mm, x => big-type(x, fill: white, text(top-edge: "bounds", bottom-edge: "bounds", name)))
+    v(9mm)
+    text(size: 23pt, weight: 700, title)
+    v(4mm)
+    text(size: 16pt, subtitle)
   }))
-  if people != () { place(bottom + center, crowd-in(people, 132mm, W - 24mm)) }
 })
 
 #let opener(steps: (), unit: 1, name: [], title: [], subtitle: [], goals: (), goals-label: "", first: none, people: (), running: "") = {
@@ -325,7 +359,7 @@
     let above = block(width: FULL, {
       set par(leading: 0.28em, spacing: 0pt)
       text(size: 11pt, weight: 700, fill: c, name)
-      v(5mm)
+      v(if tall-book.get() { 9mm } else { 5mm })
       show heading: it => big-type(44pt, fill: c, it.body)
       heading(level: 1, title)
       v(5mm)
@@ -458,7 +492,7 @@
 
 #let numbered(from, xs) = context { let c = accent.get(); for (i, x) in xs.enumerate() { block(above: 0mm, below: 2.3mm, breakable: false, width: 100%, grid(columns: (5.4mm, 1fr), text(weight: 700, fill: c, str(from + i)), x)) } }
 #let items(..xs) = { let xs = xs.pos(); layout(size => if size.width > 120mm and xs.len() > 3 { let k = calc.ceil(xs.len() / 2); grid(columns: (1fr, 1fr), column-gutter: GUT, numbered(1, xs.slice(0, k)), numbered(k + 1, xs.slice(k))) } else { numbered(1, xs) }) }
-#let bankrow(..xs) = block(above: 3mm, below: 3mm, context { set text(size: 10pt, weight: 600); set par(leading: 1.15em); for x in xs.pos() { box(stroke: 0.7pt + pale(accent.get(), 55%), outset: (y: 1.4mm), inset: (x: 2.4mm), x); h(1.4mm, weak: false); sym.zws } })
+#let bankrow(..xs) = block(above: 3mm, below: 3mm, context { set text(size: 10pt, weight: 600); set par(leading: 1.15em); for x in xs.pos() { box(stroke: 0.7pt + pale(accent.get(), 55%), outset: if tall-book.get() { (top: 2.2mm, bottom: 0.6mm) } else { (y: 1.4mm) }, inset: (x: 2.4mm), x); h(1.4mm, weak: false); sym.zws } })
 #let practice-head(n, heard, title, qr) = headline(qr, context { let c = accent.get(); grid(columns: (8.4mm, 1fr), align: horizon, block(width: 6.4mm, height: 6.4mm, fill: flat.get().at(0), align(center + horizon, big-type(12pt, fill: flat.get().at(1), str(n)))), { if heard { icon("speaker-high", c, size: 4.4mm); h(1.4mm) }; text(size: 11pt, weight: 700, title) }) })
 #let indent(body) = pad(left: 8.4mm, body)
 #let practice(n: 1, heard: false, short: false, title: [], qr: none, before: none, xs: (), bank: ()) = {
@@ -526,7 +560,13 @@
 // Characters. The sign is large, and beside it the sound, the meaning, a help for the memory and words with it.
 #let signs(items) = {
   let one(x, size) = context grid(columns: (size, 1fr), column-gutter: 3.4mm,
-    if x.small { small-sign(x.sign) } else { box(width: size, height: size, stroke: 0.6pt + line-grey, align(center + horizon, text(size: size * 0.7, top-edge: "bounds", bottom-edge: "bounds", x.sign))) },
+    if x.small { small-sign(x.sign) } else { box(width: size, height: size, stroke: 0.6pt + line-grey, align(center + horizon, {
+      // A sign of Devanagari or Khmer can be wide or high. The bounds of a Khmer sign do not have the marks that hang under it, so it gets fixed edges.
+      let (most, edges) = if x.at("khmer", default: false) { (0.54, (top-edge: 1em, bottom-edge: -0.56em)) } else { (0.7, (top-edge: "bounds", bottom-edge: "bounds")) }
+      let sign(k) = text(size: size * k, ..edges, x.sign)
+      let of = measure(sign(most))
+      sign(most * calc.min(1, size * 0.86 / calc.max(of.width, of.height, 1pt)))
+    })) },
     { set par(leading: 0.42em, spacing: 0.55em); text(size: 11pt, weight: 700, x.reading); h(1.6mm); x.meaning; if x.about != [] { parbreak(); text(size: 8.8pt, fill: quiet, x.about) }; if x.more != [] { parbreak(); text(size: 9.6pt, weight: 600, x.more) } })
   items.map(x => n(gap: 3.4mm, chain: "signs", large: if not items.any(x => x.small) { one(x, 27mm) }, one(x, 19mm)))
 }
@@ -556,12 +596,14 @@
   context grid(columns: (8.4mm, 1fr), align: horizon, icon("pencil-line", accent.get(), size: 6.4mm), text(size: 11pt, weight: 700, title)); v(1mm); body
   context block(width: 100%, above: 3.6mm, below: 0mm, { if start != [] { text(font: hand, size: 10.8pt, fill: pen, start) }; for i in range(lines) { block(above: 0mm, below: 0mm, width: 100%, height: 7.6mm, stroke: (bottom: 0.6pt + rgb("#b9c0c6"))) } })
 }
-#let puzzle(title: [], hint: [], grid-rows: (), words: ()) = context {
-  let c = accent.get(); let n = grid-rows.at(0).len(); let cell = calc.min(6.2mm, 52mm / n)
+#let puzzle(title: [], hint: [], grid-rows: (), words: (), tall: false) = context {
+  let c = accent.get(); let n = grid-rows.at(0).len(); let cell = if tall { calc.min(7.4mm, 58mm / n) } else { calc.min(6.2mm, 52mm / n) }
   grid(columns: (8.4mm, 1fr), align: horizon, icon("magnifying-glass", c, size: 6.2mm), text(size: 11pt, weight: 700, title)); v(1mm)
   if hint != [] { block(above: 0mm, below: 3mm, hint) }
+  let letter(x, k: 1) = text(size: 10pt * k, weight: 600, ..if tall { (top-edge: 0.95em, bottom-edge: -0.4em) }, x)
+  let k = if tall { calc.min(1.2, ..grid-rows.flatten().map(x => cell * 0.8 / measure(letter(x)).width), cell * 0.96 / measure(letter[x]).height) } else { 1 }       // one size for all signs, and the widest has room
   grid(columns: (auto, 1fr), column-gutter: 4mm,
-    block(grid(columns: (cell,) * n, rows: cell, align: center + horizon, stroke: 0.5pt + line-grey, ..grid-rows.flatten().map(x => text(size: 10pt, weight: 600, x)))),
+    block(grid(columns: (cell,) * n, rows: cell, align: center + horizon, stroke: 0.5pt + line-grey, ..grid-rows.flatten().map(letter.with(k: k)))),
     { set par(leading: 0.4em); for w in words { block(above: 0mm, below: 2mm, grid(columns: (4.8mm, 1fr), box(width: 2.8mm, height: 2.8mm, stroke: 0.9pt + c), text(size: 9.4pt, w))) } })
 }
 #let smile(title: [], body) = panel(grid(columns: (11mm, 1fr), icon("smiley-wink", orange, size: 8mm), { if title != [] { block(below: 2mm, big-type(11.5pt, fill: orange, title)) }; body }))

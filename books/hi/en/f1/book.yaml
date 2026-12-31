@@ -1,0 +1,27 @@
+name: hi-from-en-f1
+target: hi
+learner: en
+level: F1
+own_name: हिंदी
+title: Hindi for English speakers
+subtitle: Twenty signs before the wedding
+state: draft
+cover: cover
+narrator: naina
+people:
+  tara: {name: तारा, age: 22, voice: f1, about: "Tara came from Leicester to paint signs with her grandfather. She always adds something: a line, a dot, a flower. On the phone she told him that she can write Hindi. She cannot read one letter."}
+  nana: {name: नाना, age: 73, voice: m2, about: "The father of her mother, and the sign painter of the street. His hand shakes now. He never says a thing straight. He says *बाद में*, \"later\"."}
+  naina: {name: नैना, age: 66, voice: f3, about: "She has the shop opposite and sews white flowers on white cloth. She says *ठीक है*, \"all right\", to everything, also when nothing is right."}
+  bablu: {name: बबलू, age: 24, voice: m1, about: "He makes the tea. He is always the first with the news, and often he is too early: it is not true yet."}
+  munna: {name: मुन्ना, age: 45, voice: m3, about: "He sells mangoes. When he hears a question, he thinks that it is about mangoes."}
+  samosa: {name: समोसे वाला, age: 50, voice: m3, about: "He sells samosas, two for 20 rupees. The oil is loud and the street is loud. He hears the bigger number."}
+  naai: {name: नाई, age: 40, voice: m3, about: "The barber. He has one chair, one mirror and very fast hands. He hears *थोड़ा*, \"a little\", and thinks that it is an order."}
+  darzii: {name: दर्ज़ी, age: 60, voice: m3, about: "The tailor. He never says no. He says \"tomorrow\", and he has a board for it."}
+  teacher: {name: टीचर, age: 35, voice: f2, about: "She has the music school. She sings all day, and since this week she also cooks."}
+  bachchaa: {name: बच्चा, age: 8, voice: f3, about: "A child in the first class. The child knows all letters and corrects Tara."}
+  band: {name: बैंड वाला, age: 35, voice: m3, about: "He plays the drum in the wedding band. All men in the band are his brothers, he says."}
+  shaayar: {name: शायर, age: 55, voice: m3, about: "A poet. He is very serious about each word, until he sees the lion."}
+  sunaar: {name: सुनार, age: 50, voice: m3, about: "The jeweller. He sells rings, and he cannot keep a secret."}
+  rikshaa1: {name: रिक्शा वाला, age: 40, voice: m3, about: "He drives a rickshaw. He is so polite that he never arrives."}
+  rikshaa2: {name: दूसरा रिक्शा वाला, age: 45, voice: m2, about: "He drives the other rickshaw. He is more polite."}
+  doctor: {name: डॉक्टर, age: 45, voice: f2, about: "She is a good doctor. Nobody can read what she writes."}

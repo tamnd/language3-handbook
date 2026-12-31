@@ -1,0 +1,33 @@
+id: eo/body-kofi
+file: body-kofi.svg
+title: 'Notionists: Kofi'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones
+width: 1581
+height: 1477
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Kofi: a man of about 34 with short black hair, large headphones and a hooded sweater with a pattern.'
+  vi: 'Hình vẽ nét Kofi: người đàn ông khoảng 34 tuổi, tóc đen ngắn, đeo tai nghe to, mặc áo nỉ có mũ và hoa văn.'
+  zh: Kofi（线条画）：三十四岁左右的男人，黑色短发，戴大耳机，穿有花纹的连帽衫。
+people: 'no'
+language: eo
+role: body
+mood: normal
+options:
+  hair: '49'
+  body: '24'
+  nose: '20'
+  brows: '07'
+  eyes: '05'
+  lips: '14'
+  gesture: okLongArm
+sha256: 3ae3d95a5ca916ff4ebc51643100aaf61783b773e9c47c895c85502ca2dcfdca
+retrieved: '2026-12-31'
