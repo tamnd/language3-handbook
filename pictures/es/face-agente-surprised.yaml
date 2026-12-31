@@ -1,0 +1,32 @@
+id: es/face-agente-surprised
+file: face-agente-surprised.svg
+title: 'Notionists: El agente'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a strap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of El agente: a man of about 36 with shiny combed hair, a dark waistcoat, a bag and a very wide smile, who waves. The face is surprised.'
+  vi: 'Hình vẽ nét El agente: người đàn ông khoảng 36 tuổi, tóc chải bóng, mặc áo gi lê sẫm màu, đeo túi, cười rất tươi, đang vẫy tay. Vẻ mặt ngạc nhiên.'
+  zh: El agente（线条画）：三十六岁左右的男人，头发梳得油亮，穿深色马甲，挎着包，满脸笑容，正在招手。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '27'
+  body: '17'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 59c932c9a73a881df140066747fa5b6f953ff8bd7591d708769fc943a6461da2
+retrieved: '2026-12-31'

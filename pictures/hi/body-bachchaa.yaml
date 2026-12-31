@@ -1,0 +1,33 @@
+id: hi/body-bachchaa
+file: body-bachchaa.svg
+title: 'Notionists: बच्चा'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 1269
+height: 1208
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of बच्चा: a child of about 8 with short black hair, a school shirt with a tie and a very serious look.'
+  vi: 'Hình vẽ nét बच्चा (em bé): em bé khoảng 8 tuổi, tóc đen ngắn, mặc áo đồng phục có cà vạt, vẻ mặt rất nghiêm túc.'
+  zh: बच्चा（孩子）（线条画）：八岁左右的孩子，黑色短发，穿校服，系领带，表情非常认真。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '25'
+  body: '20'
+  nose: '13'
+  brows: '07'
+  eyes: '05'
+  lips: '21'
+  gesture: pointLongArm
+sha256: d0e2c466e4d54f0934369749e4ca9e86e5f8de2b7be3befb9ce4affc8c7a3d7e
+retrieved: '2026-12-31'
