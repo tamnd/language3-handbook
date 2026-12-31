@@ -19,3 +19,5 @@ people:
   rozo: {name: Rozo, age: 74, voice: f4, about: "She lives in Potsdam and has quarrelled with Petro for sixty years. She wants a flat of her own, but only next to his."}
   lena: {name: Lena, age: 61, voice: f3, about: "She learned Esperanto late, letter by letter. Now she stands between two people who do not understand each other."}
   kofi: {name: Kofi, age: 36, voice: m1, about: "He comes from Lomé and lives in Leeds. He has a podcast, and he waits until people say more than they wanted to say."}
+  ama: {name: Ama, age: 62, voice: f2, about: "The mother of Kofi. She sells spices in the market of Lomé. She greets for a long time and asks direct questions."}
+  mei: {name: Mei, age: 28, voice: f3, about: "She plans journeys to the minute. She used to be late, and now she comes three hours too early."}
