@@ -19,3 +19,4 @@ people:
   ute: {name: Ute, age: 47, voice: f3, about: "A tourist for one evening, in unit 3. She reads a ticket word by word."}
   sconti: {name: Sconti, age: 45, voice: m2, about: "An engineer with a tape measure, from unit 4 on. He is polite and drinks his coffee without sugar. Nobody has asked him what he measures."}
   madre: {name: Chen Mei, age: 52, voice: f3, about: "The mother of Wen. She lives in Prato, practises her Italian on the telephone and counts everything too. She is very proud of a manager who does not exist."}
+  signora: {name: La signora, age: 63, voice: f3, about: "A guest of the Futuro. She calls the ticket seller Bene, and she goes home with a nicer umbrella than her own."}
