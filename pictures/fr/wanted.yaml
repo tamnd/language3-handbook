@@ -10,3 +10,4 @@ face-haddad: {show: "a drawn man of 45, French, black hair with some grey, short
 face-fanny: {show: "a drawn woman of 24, French, freckles, long red hair in one plait over the shoulder, yellow shirt, holds up one very ugly shoe with a polite smile", search: [drawing]}
 face-nadia: {show: "a drawn woman of 29, Belgian, black hair in a high knot, dark green jacket with a small badge without text, behind a desk with one bell, she has begun a sentence and nobody listens", search: [drawing]}
 face-samir: {show: "a drawn man of 41, French, short black hair, thin beard, dark blue jacket and cap of a train conductor, a torch in one hand and a single shoe in the other", search: [drawing]}
+face-aissatou: {show: "a drawn woman of 61, Senegalese, dark skin, yellow and blue headscarf, large glasses, very close to the camera of her telephone, behind her a refrigerator with a postcard", search: [drawing]}
