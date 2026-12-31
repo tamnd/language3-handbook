@@ -48,7 +48,7 @@ Do not explain them before unit 22.
 - Unit 5: at the shop in Lecce Carmela signs with her left hand, for one second.
 - Unit 7: Wen measures the red curtain. The left side hangs five centimetres lower. It has always been so.
 - Unit 9: Carmela sleeps in the train and says in her sleep: *Il caffè è pronto, signor conte.* All think that she dreams of the bar.
-- Unit 10: the count hears this sentence at lunch, from the kitchen, and puts his fork down.
+- Unit 10: the count hears this voice at lunch, from the kitchen: *Signor conte! È pronto!* The coffee is not in the sentence, so he does not know why he stops.
 - Unit 14: the doctor forbids her the right hand. She works with the left, and nothing falls any more. Wen counts: no cup in two days.
 - Unit 15: 39 years ago she got her diploma, she says. The diploma on the wall is of her cousin.
 - Unit 18: she shows the third Rosa how Rosa laughed.
@@ -115,7 +115,7 @@ These lines are in units 1 to 12. Other units and other versions lean on them, s
 - Unit 7: the director said *È il posto sbagliato. Perfetto!* The screen goes black before the count describes the face, and Carmela says *Io sto pulendo.* Rocco reads *V* on the scissors: *Sto pensando.* *Ai barbieri.* The left side of the red curtain is 5 cm longer than the right.
 - Unit 8: they take the bus to Lecce and the train from there, because Acquasecca has no station. The fourth ticket is for the count on the way back. *Ci ho messo sessant'anni.* Nico's film of the crying hall brings him: *Mia zia più di tutti.* Carmela waits at the door of the hotel.
 - Unit 9: *Il caffè è pronto, signor conte*, says Carmela in her sleep. *Che cosa ho detto?* *Niente. Un caffè.* Wen has the sentence in her notebook.
-- Unit 10: *Con la destra piango.* *Questa voce ...*, says the count, and then *Ne prendo due.* Nico takes him his coffee, because Carmela "has no time". The notebook says *Cipolle: dieci. Con la sinistra.*
+- Unit 10: *Con la destra piango.* *Questa voce ...*, says the count, and then *Ne prendo due.* Nico takes him his lunch, because Carmela "has no time". The count drinks no coffee: *Per me no, grazie. Mai.* The notebook says *Cipolle: dieci. Con la sinistra.*
 - Unit 11: *Le vecchie erano migliori. Le ho perse nel 1987*, says Vito to Rocco about his scissors. *Dove?* *Eh.* The best death was number eleven, in a lift, seven floors.
 - Unit 12: *Buone notizie?* *Sì, sì.* Wen says that the letter in her coat is the receipt. Lin Mei wrote to the cinema in Wen's name, and she knows that Carmela does not know. The cinema is *Cinema Otto*, 8 screens and 1,900 seats, and it is invented.
 
