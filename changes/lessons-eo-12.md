@@ -1,0 +1,1 @@
+- Changed: Unit 2 of the third Esperanto book for English speakers mentions the pale words on the back of one page, so that the reader can remember them in unit 11.
