@@ -1,0 +1,32 @@
+id: es/face-chayo-surprised
+file: face-chayo-surprised.svg
+title: 'Notionists: Chayo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a fan
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Chayo: a woman of about 74 with short white curls, a flowered dress and a fan. The face is surprised.'
+  vi: 'Hình vẽ nét Chayo: bà cụ khoảng 74 tuổi, tóc bạc xoăn ngắn, mặc áo hoa, cầm quạt. Vẻ mặt ngạc nhiên.'
+  zh: Chayo（线条画）：七十四岁左右的老太太，白色短卷发，穿花裙子，拿着扇子。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '20'
+  body: '15'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 98a29991485e2c18e5da0c595468c975a85963f67c479b1d0503da6e8853efea
+retrieved: '2026-12-31'

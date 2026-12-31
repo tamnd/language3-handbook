@@ -8,3 +8,6 @@ face-ute: {show: "a drawn woman of 47, a tourist, short grey blond hair, sunglas
 face-sconti: {show: "a drawn man of 45, Italian, short dark hair, tidy grey suit, an open tape measure in his hand, a friendly smile", search: [drawing]}
 face-madre: {show: "a drawn woman of 52, Chinese, short black hair with some grey, a good red coat, a telephone at her ear, a proud smile", search: [drawing]}
 face-signora: {show: "a drawn woman of 63, Italian, white curls, a pearl necklace, a red umbrella that is not hers", search: [drawing]}
+face-farmacista: {show: "a drawn woman of 41, Italian, dark hair in a bun, a white coat, a finger on her lips and a small smile", search: [drawing]}
+face-commessa: {show: "a drawn woman of 30, Italian, brown skin, black hair in a braid, a grey jumper, a tape measure round her neck, a patient smile", search: [drawing]}
+face-conte: {show: "a drawn man of 84, Italian, long white hair combed back, thin moustache, a black cape with a red lining, one hand on his heart", search: [drawing]}

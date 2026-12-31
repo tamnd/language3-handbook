@@ -1,0 +1,33 @@
+id: la/face-nauta-surprised
+file: face-nauta-surprised.svg
+title: 'Notionists: Nauta'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nauta: a sailor of about 40 with dark hair, a full beard and a short cloak, in the middle of a story. The face is surprised.'
+  vi: 'Hình vẽ nét Nauta: thủy thủ khoảng 40 tuổi, tóc sẫm màu, râu rậm, khoác áo choàng ngắn, đang kể chuyện. Vẻ mặt ngạc nhiên.'
+  zh: Nauta（线条画）：四十岁左右的水手，深色头发，满脸胡子，披着短斗篷，正在讲故事。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '34'
+  body: cloak
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: 525ccdea459a7cd3f6bc6184d170b4149da8a177b1e785c032a79e3dbbafd1c3
+retrieved: '2026-12-31'

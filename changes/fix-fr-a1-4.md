@@ -1,0 +1,1 @@
+- Fixed: French A1 for English speakers, units 4 to 9, after a second reading: the year and the man of the cannon of Nice, *cet* before a vowel, the sound of *six* before a consonant and of *quatre-vingts*, and some questions that had two answers.
