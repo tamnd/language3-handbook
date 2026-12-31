@@ -115,3 +115,4 @@ word-deullyeoyo: {show: "an icon: an ear", search: [icon]}
 word-gagyeok: {show: "an icon: coins", search: [icon]}
 word-sinmun: {show: "an icon: a newspaper", search: [icon]}
 word-jeogeoyo: {show: "an icon: a pencil", search: [icon]}
+word-hwasalpyo: {show: "an icon: a sign for the way", search: [icon]}
