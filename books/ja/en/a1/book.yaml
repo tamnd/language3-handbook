@@ -16,3 +16,5 @@ people:
   tsuruta: {name: Tsuruta, age: 55, voice: f3, about: "*{鶴田|つるた}さん*. She sells fish across the street. She speaks loudly and quickly, and she is sure of everything."}
   ekiin: {name: Station man, age: 45, voice: m3, about: "He works at the station. He knows every train, and he answers only what you ask."}
   kumada: {name: Kumada, age: 40, voice: m2, about: "*{熊田|くまだ}さん*. He is very large, and his dog *チビ* is very small. People are afraid of the wrong one."}
+  sensei: {name: Doctor, age: 78, voice: m3, about: "*{先生|せんせい}*. He has a small practice beside the fish shop. He wears a white mask, and Emma knows his voice from somewhere."}
+  ruth: {name: Ruth, age: 61, voice: f3, about: "*ルース*. She is the mother of Emma and lives in York. She tells everybody how well her daughter speaks Japanese."}
