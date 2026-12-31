@@ -1,0 +1,23 @@
+id: sjn/word-teng-erui
+file: word-teng-erui.svg
+title: 'Tengwar: erui'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 153
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word erui in tengwar.'
+  vi: 'Từ erui viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 erui。'
+people: 'no'
+language: sjn
+role: icon
+sha256: 4d446a04f3134e64914a4cd6dcc8bf356384b56f5be09ac1af14f55f1c750520
+retrieved: '2026-12-31'

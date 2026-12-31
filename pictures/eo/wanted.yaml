@@ -72,3 +72,10 @@ word-bildo: {show: "an icon: a picture", search: [icon]}
 word-foto: {show: "an icon: a camera", search: [icon]}
 word-aero: {show: "an icon: wind", search: [icon]}
 word-saketo: {show: "an icon: a small bag", search: [icon]}
+word-okulo: {show: "an icon: an eye", search: [icon]}
+word-okulvitroj: {show: "an icon: a pair of glasses", search: [icon]}
+word-kuiristo: {show: "an icon: the hat of a cook", search: [icon]}
+word-kajero: {show: "an icon: a notebook", search: [icon]}
+word-instruisto: {show: "an icon: a teacher at a board", search: [icon]}
+word-donaco: {show: "an icon: a present", search: [icon]}
+word-tosto: {show: "an icon: a glass of wine", search: [icon]}

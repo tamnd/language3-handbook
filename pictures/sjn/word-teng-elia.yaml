@@ -1,0 +1,23 @@
+id: sjn/word-teng-elia
+file: word-teng-elia.svg
+title: 'Tengwar: elia'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 145
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word elia in tengwar.'
+  vi: 'Từ elia viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 elia。'
+people: 'no'
+language: sjn
+role: icon
+sha256: efa6159d9d38ec9aed7d771f12bc724b9a4b214b17fd0377c321833661bd1c36
+retrieved: '2026-12-31'

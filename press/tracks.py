@@ -3,13 +3,14 @@
 import re
 
 from .lesson import fields, inline, plain, song_parts, task_parts
+from .script import TALL
 
 SITE = "https://language3.tamnd.com/listen"
-OWN_SOUND = {"ko"}      # the signs say their sound, and the reading above them in Latin letters is only for the eye
+OWN_SOUND = {"ko", *TALL}      # the signs say their sound, and the reading above them in Latin letters is only for the eye
 
 
 def spoken(text, target=""):
-    """The text for the voice, and the reading if the text has one: `{日本|にほん}` gives 日本 and にほん. Hangul gives only itself."""
+    """The text for the voice, and the reading if the text has one: `{日本|にほん}` gives 日本 and にほん. Hangul, Devanagari and Khmer give only themselves."""
     if target in OWN_SOUND:
         return {"text": re.sub(r"(?<!\S)-(?=\w)", "", plain(text))}      # `-에` in a word list is only 에
     reading = "".join(v[1] if k == "ruby" else plain_one(k, v) for k, v in inline(text))

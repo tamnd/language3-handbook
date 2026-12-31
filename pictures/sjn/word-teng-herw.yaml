@@ -1,0 +1,23 @@
+id: sjn/word-teng-herw
+file: word-teng-herw.svg
+title: 'Tengwar: herw'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 164
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word herw in tengwar.'
+  vi: 'Từ herw viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 herw。'
+people: 'no'
+language: sjn
+role: icon
+sha256: b8e359d0e37172a3b132d79a95566b233b1e1d02bc4e952a97eb12bc192c5335
+retrieved: '2026-12-31'

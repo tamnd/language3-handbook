@@ -1,0 +1,23 @@
+id: sjn/word-teng-gwest
+file: word-teng-gwest.svg
+title: 'Tengwar: gwest'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 381
+height: 161
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word gwest in tengwar.'
+  vi: 'Từ gwest viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 gwest。'
+people: 'no'
+language: sjn
+role: icon
+sha256: 8a4d8d1fb59444953625628743c2d3b8dc65ea6b3bbef42e09780eeb3ecc1135
+retrieved: '2026-12-31'
