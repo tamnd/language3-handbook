@@ -20,3 +20,4 @@ people:
   danilo: {name: Danilo, age: 33, voice: m2, about: "Hạnh 的丈夫，教葡语。在他嘴里什么都小：一小杯咖啡，一小会儿。他的一小会儿，从来不小。"}
   iracema: {name: Iracema, age: 50, voice: f2, about: "在贝伦汽车站卖票。Pará 州的城镇她全认识，按票价记的。"}
   edson: {name: Edson, age: 38, voice: m1, about: "开去 Abaetetuba 的大巴。他从来没发过火，也从来没让 Raimundo 大爷坐在背后过。"}
+  graca: {name: Dona Graça, age: 72, voice: f3, about: "在 Abaetetuba 有一家船厂。每条船她都记得，人，一个也记不住。"}
