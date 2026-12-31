@@ -1,0 +1,32 @@
+id: vi/face-phuc-surprised
+file: face-phuc-surprised.svg
+title: 'Notionists: Phúc'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a guitar
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Phúc: a man of about 20 with short black hair on end and a guitar. The face is surprised.'
+  vi: 'Hình vẽ nét Phúc: chàng trai khoảng 20 tuổi, tóc đen ngắn dựng, chơi đàn ghi ta. Vẻ mặt ngạc nhiên.'
+  zh: Phúc（线条画）：二十岁左右的小伙子，黑色短发竖着，抱着吉他。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '53'
+  body: '21'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: e076200e0a5732b1ce0e5409d4f33a79d2e58e67d39e9babbf4bba4541d6d3df
+retrieved: '2026-12-31'

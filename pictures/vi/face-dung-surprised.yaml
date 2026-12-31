@@ -1,0 +1,32 @@
+id: vi/face-dung-surprised
+file: face-dung-surprised.svg
+title: 'Notionists: Cô Dung'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a sheet of paper
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cô Dung: a woman of about 50 with dark curls and a neat jacket, who holds a sheet of paper. The face is surprised.'
+  vi: 'Hình vẽ nét Cô Dung: người phụ nữ khoảng 50 tuổi, tóc sẫm màu xoăn, mặc áo khoác gọn gàng, cầm tờ giấy. Vẻ mặt ngạc nhiên.'
+  zh: Cô Dung（线条画）：五十岁左右的女人，深色卷发，穿整洁的外套，拿着一张纸。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '20'
+  body: '07'
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: e2db3088883b8c4e565406a8b3315b176c38773e6fad338018219fbd7e3272b9
+retrieved: '2026-12-31'

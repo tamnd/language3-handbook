@@ -69,7 +69,7 @@ def found_in(books):
     blocks = [x for b in books for u in b.lessons for x in u.blocks]
     glossed = {clean(word) for b in blocks if b.kind in ("talk", "story") for x in b.lines if " | " in x
                for word, _ in lesson.glosses(lesson.fields(x, 1)[-1]) if word}
-    write = {c for b in blocks if b.kind == "signs" for x in b.lines for c in HAN.findall(lesson.plain(lesson.fields(x, 1)[0]))}
+    write = {c for b in blocks if b.kind in ("signs", "strokes") for x in b.lines if not x.startswith(("word: ", "hand: ")) for c in HAN.findall(lesson.plain(lesson.fields(x, 1)[0]))}
     return use, use | glossed, write, write | set(HAN.findall("".join(use | glossed)))
 
 

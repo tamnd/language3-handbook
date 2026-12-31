@@ -1,0 +1,1 @@
+- Added: Japanese and Esperanto for Vietnamese speakers, units 1 to 3. The dialogues are the same as in the English versions, and everything around them is written for a Vietnamese learner: Sino-Vietnamese readings, the sounds that Vietnamese has or lacks, and the word order that differs.

@@ -178,7 +178,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: *ढ़*, and the short a that nobody says. Real: the wall with all letters in their order. Culture: the order of the letters goes through the mouth.
 - Surprise: Naina stands at the window of the school. She asks if there is a class for old people.
 
-### 11. मेरे दो भाई हैं
+### 11. मेरे दो भाई हैं (written)
 
 - Goal: say who is in your family, and what you have.
 - Happens: The wedding band asks for the names for its board. Nobody knows them. All the band are brothers or say so. Tara gets congratulations and no husband.
@@ -187,7 +187,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: *भ, ध, घ*. Real: a wedding card without names. Culture: *भाई* and *बहन* for people who are not.
 - Surprise: The photo on the wall of Nana, with one quiet line. His second chair is new.
 
-### 12. शेर!
+### 12. शेर! (written)
 
 - Goal: say what you like.
 - Happens: *शेर* is a couplet and a lion. The board for the poetry evening gets a lion from Tara, and the poets love it.
@@ -196,7 +196,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: *ग़, ज़, फ़*. Real: the programme of the evening. Culture: *वाह वाह* in the middle of a poem.
 - Surprise: Nana reads a couplet about a street with 13 fish. Only Naina does not clap. She says *ठीक है*.
 
-### 13. सोना, सोना (review)
+### 13. सोना, सोना (review) (written)
 
 - Goal: say what you want to do, and refuse.
 - Happens: *सोना* is gold and *सोना* is to sleep. The board *यहाँ सोना मना है* must forbid sleeping in front of the jeweller. Customers read that gold is forbidden here.
@@ -205,7 +205,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: *स, श*. Real: the board. Culture: gold and weddings.
 - Surprise: The jeweller asks Tara if the ring of Nana fits. So it is Nana! But who is she? The order book has no line 21.
 
-### 14. पहले आप!
+### 14. पहले आप! (written)
 
 - Goal: ask the way and follow it.
 - Happens: Two rickshaw drivers say *पहले आप*, "after you", to each other, and nobody moves. The sign needs an arrow. Tara paints two.
@@ -214,52 +214,52 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 - Sound: *त, थ* and *ट, ठ*. Real: a map of the street with all shops. Culture: *पहले आप*, a story that people tell about Lucknow.
 - Surprise: On the map the shops stand in another order than in the order book. The reader can solve question 2 now. Do not say it.
 
-### 15. दर्द कहाँ है?
+### 15. दर्द कहाँ है? (written)
 
 - Goal: say what hurts and get help.
 - Happens: Nana cannot hold the brush. The doctor writes a recipe, and nobody can read it, in no script.
 - Pattern: *मेरे हाथ में दर्द है।* Small thing: *मैं लिख सकता हूँ।*
 - Words: *हाथ, सिर, आँख, दर्द, डॉक्टर, दवा, बीमार, थका, सकना, अस्पताल, आराम*.
-- Sound: *द* and *ड*. Real: a box of medicine. Culture: the small shop for medicine.
+- Sound: *द* and *ड*. Real: a box of medicine. Culture: a court asks doctors for capital letters.
 - Surprise: Tara paints alone for the first time. She adds nothing.
 
-### 16. बिजली गई!
+### 16. बिजली गई! (written)
 
 - Goal: say what happens now.
 - Happens: No power, no fan, 43 degrees. The board *ठंडी लस्सी* hangs over warm lassi. All sit on the roof.
 - Pattern: *बारिश नहीं हो रही है।*
 - Words: *गरमी, बारिश, बिजली, ठंडा, अभी, बैठना, लस्सी, बर्फ़, धूप, हवा, इंतज़ार*.
-- Sound: *र* and *ड़*. Real: a weather report. Culture: how a street cools down. Look for a source.
+- Sound: *र* and *ड़*. Real: a weather report. Culture: how a street cools down.
 - Surprise: On the roof Nana and Naina talk in the dark. Tara hears only *बाद में*, and then Naina: *कब?*
 
-### 17. मेला, मैला
+### 17. मेला, मैला (written)
 
 - Goal: make a plan on the phone.
 - Happens: *मेला* is a fair, *मैला* is dirty. One line. Tara makes 50 small boards for the dirty.
-- Pattern: *हम साथ चलते हैं।* Plans with the present.
+- Pattern: *हम पाँच बजे मिलते हैं।* Plans with the present.
 - Words: *मेला, मैला, फ़ोन, मिलना, टिकट, साथ, भूलना, याद, देर, जल्दी, माफ़*.
-- Sound: *-े* and *-ै* again. Real: a chat. Culture: the wheel and the sweets of a fair.
-- Surprise: Tara tells Bablu that she flies home on the 21st. For the first time he has no news.
+- Sound: *-े* and *-ै* again. Real: a chat. Culture: the wheels and the circus of a fair.
+- Surprise: Tara tells Bablu that she flies home on the 21st. For the first time he has no news. On the big wheel he shows her a letter that he does not want to read.
 
-### 18. सफ़ेद फूल
+### 18. सफ़ेद फूल (written)
 
 - Goal: say colours, and read slowly.
 - Happens: Naina can read the Hindi line now, letter by letter. Tara washes the kurta of Nana and turns it round. The flowers are letters, in Urdu. Naina says *ठीक है*, and it sounds like "please, no".
-- Pattern: *यह कैसा है?* and *दोनों*.
+- Pattern: *यह धागा कैसा है?* and *दोनों*.
 - Words: *लाल, नीला, हरा, पीला, फूल, सुई, धागा, मछली, उर्दू, दोनों*.
-- Sound: *फ* and *फ़*. Real: a card with threads. Culture: words that both standards have.
+- Sound: *फ* and *फ़*. Real: the prices of threads. Culture: one speech, two scripts.
 - Surprise: Tara can read only one script. She needs a person who reads the other one, and the only one is the man who wears the kurta.
 
-### 19. एक गली, तेरह मछलियाँ
+### 19. एक गली, तेरह मछलियाँ (written)
 
 - Goal: say how it was.
 - Happens: Tara walks the street from one end to the other and reads the fish in the order of the street. Naina walks beside her and reads aloud, for herself.
 - Pattern: *था, थी, थे*.
 - Words: *था, सवाल, जवाब, पता, बात, चिट्ठी, सच, हमेशा, अकेला, सामने*.
 - Sound: a whole sentence in one breath. Real: the map with the letters. Culture: none, the page is for the sentence.
-- Surprise: *मेरा घर आपका घर है, आइए।* Naina goes to Nana, takes his kurta by the shoulders and turns him to the mirror.
+- Surprise: *मेरा घर आपका घर है, आइए।* Naina goes to Nana, takes his kurta by the shoulders and turns him to the mirror. He reads her answer, "I am coming". She wrote it on 3 June and did not know the question. In the evening Tara and Bablu read his letter together: the stall can stay.
 
-### 20. शादी (review)
+### 20. शादी (review) (written)
 
 - Goal: invite, congratulate, and say goodbye.
 - Happens: Line 20. Nana asks aloud, straight, with one short question. Tara paints two names in two scripts, and Naina holds the brush for the second line. The rain comes and nobody goes inside.
@@ -276,4 +276,4 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 
 ## Not checked
 
-No native speaker has read this plan or a unit. A reader of Hindi must look at the jokes in units 1 to 20, the way Nana and Naina speak, and *पेंटर साहब*. A second person who reads Hindi and Urdu must look at the marks in `levels/hi.yaml` and write the line of Naina. The units 5 to 10 name the sources of their culture lines. These lines of the plan have no opened source yet: *भाई* for strangers (unit 11), *वाह वाह* (unit 12), the story of *पहले आप* (unit 14).
+No native speaker has read this plan or a unit. A reader of Hindi must look at the jokes in units 1 to 20, the way Nana and Naina speak, and *पेंटर साहब*. A second person who reads Hindi and Urdu must look at the marks in `levels/hi.yaml` and write the line of Naina. The units 5 to 20 name the sources of their culture lines. Four more points for the reader: the couplet of Nana in unit 12, *देना नहीं चाहता हूँ* in unit 13, *पढ़ नहीं सकता हूँ* in unit 15, and *यह धागा कैसा है?* for a colour in unit 18.

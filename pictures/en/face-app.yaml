@@ -1,0 +1,23 @@
+id: en/face-app
+file: face-app.svg
+title: 'Drawing: the app'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the app: a telephone with a friendly face on the screen.'
+  vi: 'Hình vẽ nét ứng dụng dịch: chiếc điện thoại có khuôn mặt vui vẻ trên màn hình.'
+  zh: 翻译软件（线条画）：屏幕上有一张笑脸的手机。
+people: 'no'
+language: en
+role: face
+mood: normal
+sha256: f72c325ed1a395ae6a1c99eb679bd39c2af5a2b9e4ea79c0abc9aed06342a9b1
+retrieved: '2026-12-31'

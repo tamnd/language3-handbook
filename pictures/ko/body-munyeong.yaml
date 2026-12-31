@@ -1,0 +1,33 @@
+id: ko/body-munyeong
+file: body-munyeong.svg
+title: 'Notionists: 문영'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a hat; brows moved up
+width: 1360
+height: 1482
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 문영: a man of about 80 with a hat, white hair, glasses and a jacket, who smiles.'
+  vi: 'Hình vẽ nét 문영: ông cụ khoảng 80 tuổi, đội mũ, tóc bạc, đeo kính, mặc áo khoác, đang cười.'
+  zh: 문영（线条画）：八十岁左右的老爷爷，戴帽子，白头发，戴眼镜，穿外套，笑眯眯的。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '05'
+  body: '05'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '11'
+sha256: 717213b015d5f01fd7173c7bb76b176efc43a83aef530a3c32f44a2b3da33d67
+retrieved: '2026-12-31'
