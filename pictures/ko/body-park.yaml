@@ -1,0 +1,33 @@
+id: ko/body-park
+file: body-park.svg
+title: 'Notionists: 박 실장'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1581
+height: 1421
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 박 실장: a man of about 45 with smooth black hair, a black and white jacket and a wide smile, who waves.'
+  vi: 'Hình vẽ nét 박 실장: người đàn ông khoảng 45 tuổi, tóc đen chải mượt, mặc áo khoác đen trắng, cười rất tươi, đang vẫy tay.'
+  zh: 박 실장（朴室长）（线条画）：四十五岁左右的男人，黑发油亮，穿黑白外套，满脸笑容，正在招手。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '19'
+  body: '10'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  gesture: waveLongArm
+sha256: 6deef2de207d2603e9a3895ce6653418963555abfaaf58f191187f4d4a437e2e
+retrieved: '2026-12-31'

@@ -1,0 +1,23 @@
+id: hi/word-machhlii
+file: word-machhlii.svg
+title: 'Phosphor: fish'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a fish.'
+  vi: 'Biểu tượng: một con cá.'
+  zh: 图标：一条鱼。
+people: 'no'
+language: hi
+role: icon
+sha256: 17b04ffebcab4d083fc555bfb0c5a86efaf8868f84ff585b27a1aa1716f8ec51
+retrieved: '2026-12-31'

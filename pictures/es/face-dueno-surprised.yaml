@@ -1,0 +1,33 @@
+id: es/face-dueno-surprised
+file: face-dueno-surprised.svg
+title: 'Notionists: El dueño'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a hat; own drawing of a basket of fruit
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of El dueño: a man of about 66 with a straw hat, a grey moustache and a white shirt, behind a basket of mangoes. The face is surprised.'
+  vi: 'Hình vẽ nét El dueño: người đàn ông khoảng 66 tuổi, đội mũ rơm, ria mép bạc, mặc áo trắng, trước mặt là giỏ xoài. Vẻ mặt ngạc nhiên.'
+  zh: El dueño（线条画）：六十六岁左右的男人，戴草帽，花白小胡子，穿白衬衫，面前有一篮芒果。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '13'
+  body: '13'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '03'
+sha256: 297e8b274d6e7b09bda2fcfdab3d828d70ff417c2120d13d519aa7769da314c4
+retrieved: '2026-12-31'
