@@ -1,0 +1,2 @@
+- Added: Units 7 to 12 of the first Vietnamese B1 book for English speakers: a duck on the way to the delta, the last ferry, salt water in the rice, an interview, Lan is back, and an article that two sides read in two ways.
+- Changed: Unit 5 of that book teaches three small words after a verb, and unit 7 the two others.
