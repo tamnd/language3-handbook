@@ -1,0 +1,33 @@
+id: de/face-berger-surprised
+file: face-berger-surprised.svg
+title: 'Notionists: Frau Berger'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a bag; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Frau Berger: an old woman with grey hair in a knot, round glasses, a jacket and a bag. The face is surprised.'
+  vi: 'Hình vẽ nét Frau Berger: bà cụ tóc hoa râm búi sau gáy, đeo kính tròn, mặc áo khoác, đeo túi. Vẻ mặt ngạc nhiên.'
+  zh: Frau Berger（线条画）：花白头发盘在脑后的老太太，戴圆眼镜，穿外套，背着包。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+options:
+  hair: '30'
+  body: '07'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 3dd97971647345a541df02aaf9f99c0aab71bde8bfd66bab5d8093719570e46e
+retrieved: '2026-12-31'

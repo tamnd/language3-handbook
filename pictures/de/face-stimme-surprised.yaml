@@ -1,0 +1,32 @@
+id: de/face-stimme-surprised
+file: face-stimme-surprised.svg
+title: 'Notionists: the voice on the phone'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a headset
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the voice on the phone: a woman with short dark hair and a headset, who speaks in a friendly way. The face is surprised.'
+  vi: 'Hình vẽ nét giọng nói trong điện thoại: người phụ nữ tóc sẫm màu ngắn, đeo tai nghe có micro, nói chuyện thân thiện. Vẻ mặt ngạc nhiên.'
+  zh: 电话里的声音（线条画）：深色短发、戴着耳麦的女人，说话很亲切。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+options:
+  hair: '43'
+  body: '25'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: ce075ce0f06f91eabf309a955c141acded1eb7a296132b318093eb71886501b3
+retrieved: '2026-12-31'
