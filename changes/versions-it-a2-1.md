@@ -1,0 +1,1 @@
+- Added: units 1 to 6 of Italian A2 for Vietnamese speakers and for Chinese speakers.
