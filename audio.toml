@@ -1,12 +1,12 @@
 # The sound of the books. The files are in the release with the tag `audio`, and not in git. docs/audio.md describes them. A book that is not here has no sound.
 
 [eo-from-en-a1]
-file = "eo-from-en-a1-eddcae6b759c.tar.gz"
-sha256 = "eddcae6b759cb64e36867b1c1316b0c565d7e20bd8463560b455ad1356e0fdd8"
+file = "eo-from-en-a1-7f0309dc5a36.tar.gz"
+sha256 = "7f0309dc5a367274f0e261958e594dad9868dbf635f8c9a77b5d9fed67a5ab0f"
 
 [eo-from-zh-a1]
-file = "eo-from-zh-a1-8f3d24c5407b.tar.gz"
-sha256 = "8f3d24c5407b7b0314ff6a1998dc4aaf47d6335e0bbf6d1c000521132a65513c"
+file = "eo-from-zh-a1-70fbf8ac8a84.tar.gz"
+sha256 = "70fbf8ac8a84e8990abe64148e64bc67fae9c251d6a16af2a016517b1ea0e524"
 
 [la-from-en-a1]
 file = "la-from-en-a1-e19a790e666f.tar.gz"
