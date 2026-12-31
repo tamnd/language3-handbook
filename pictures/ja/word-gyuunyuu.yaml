@@ -1,0 +1,23 @@
+id: ja/word-gyuunyuu
+file: word-gyuunyuu.svg
+title: 'Lucide: milk'
+author: Lucide Icons and Contributors
+source: https://github.com/lucide-icons/lucide
+licence: ISC
+licence_url: https://github.com/lucide-icons/lucide/blob/main/LICENSE
+made_with: lucide-static 1.97.0
+changes: Size and line as the other icons
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a bottle of milk.'
+  vi: 'Biểu tượng: một chai sữa.'
+  zh: 图标：一瓶牛奶。
+people: 'no'
+language: ja
+role: icon
+sha256: 285ef0d2ff643031bfe07741aed84ee29a0a7f623df830dd1babe941b5e70c2c
+retrieved: '2026-12-31'

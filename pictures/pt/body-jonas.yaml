@@ -1,0 +1,33 @@
+id: pt/body-jonas
+file: body-jonas.svg
+title: 'Notionists: Jonas'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a pencil
+width: 1581
+height: 1477
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Jonas: a man of about 36 with smooth black hair, a pen behind his ear and a clean white shirt.'
+  vi: 'Hình vẽ nét Jonas: người đàn ông khoảng 36 tuổi, tóc đen chải mượt, cài bút sau tai, mặc áo sơ mi trắng.'
+  zh: Jonas（线条画）：三十六岁左右的男人，黑发油亮，耳朵后面夹着笔，穿干净的白衬衫。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '54'
+  body: '14'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+  gesture: waveLongArm
+sha256: 20e3e2d49c0fce12d71adb4201dbe9fa2477d08a02ea94e9557cae168e2aa074
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: pt/face-jaqueline-surprised
+file: face-jaqueline-surprised.svg
+title: 'Notionists: Jaqueline'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones; own drawing of a hair band
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Jaqueline: a woman of about 24 with short black curls, a hair band, headphones around her neck and a backpack. The face is surprised.'
+  vi: 'Hình vẽ nét Jaqueline: cô gái khoảng 24 tuổi, tóc đen xoăn ngắn, đeo băng đô, tai nghe quàng cổ, đeo ba lô. Vẻ mặt ngạc nhiên.'
+  zh: Jaqueline（线条画）：二十四岁左右的女人，黑色短卷发，戴发带，脖子上挂着耳机，背着背包。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '33'
+  body: '01'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 3250306282cfe1aec2382cb3cff0afab43108dedb90a9b36629debd3cc3e93ac
+retrieved: '2026-12-31'

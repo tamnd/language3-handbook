@@ -1,0 +1,32 @@
+id: pt/face-raimundo
+file: face-raimundo.svg
+title: 'Notionists: Raimundo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a short beard; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Raimundo: a man of about 70 with the white cap of a captain, a white beard of three days and a jacket.'
+  vi: 'Hình vẽ nét Raimundo: ông cụ khoảng 70 tuổi, đội mũ thuyền trưởng trắng, râu bạc lởm chởm, mặc áo khoác.'
+  zh: Raimundo（线条画）：七十岁左右的老人，戴白色船长帽，脸上有白胡茬，穿外套。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '05'
+  body: '16'
+  nose: '19'
+  brows: '12'
+  eyes: '04'
+  lips: '14'
+sha256: 1bdf2a13a03ce41a32b6ef1b5f8a37f6fa84cb3cd0295eca01bc35175103d1bd
+retrieved: '2026-12-31'
