@@ -1,1 +1,2 @@
 - Added: Drawings of the people of the German, Hindi, Esperanto, Chinese, Korean, Spanish, Vietnamese, Latin and English books.
+- Added: Drawings of ten more people of the German, Esperanto, French, Italian and Japanese books, and icons for chopsticks, garlic and a passport.

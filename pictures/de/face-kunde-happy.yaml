@@ -1,0 +1,33 @@
+id: de/face-kunde-happy
+file: face-kunde-happy.svg
+title: 'Notionists: the customer'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the customer: a man of about 40 with neat dark hair, a dark moustache and a scarf, very polite. The face is happy.'
+  vi: 'Hình vẽ nét khách hàng: người đàn ông khoảng 40 tuổi, tóc sẫm màu gọn gàng, ria mép đen, quàng khăn, rất lịch sự. Vẻ mặt vui.'
+  zh: 顾客（线条画）：四十岁左右的男人，深色头发整齐，黑色小胡子，围着围巾，非常有礼貌。表情高兴。
+people: 'no'
+language: de
+role: face
+mood: happy
+options:
+  hair: '18'
+  body: '12'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '11'
+sha256: ec4766211eb06656ab9fd49d78b567c38ef8d32e616539b6188430d947adb725
+retrieved: '2026-12-31'

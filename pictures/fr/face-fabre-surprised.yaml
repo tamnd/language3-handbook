@@ -1,0 +1,33 @@
+id: fr/face-fabre-surprised
+file: face-fabre-surprised.svg
+title: 'Notionists: Madame Fabre'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a sheet of paper; own drawing of a cord; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Madame Fabre: a woman of about 50 with dark hair, round glasses on a cord and a jacket, with a form in front of her. The face is surprised.'
+  vi: 'Hình vẽ nét bà Fabre: người phụ nữ khoảng 50 tuổi, tóc sẫm màu, đeo kính tròn có dây, mặc áo khoác, trước mặt có tờ đơn. Vẻ mặt ngạc nhiên.'
+  zh: 法布尔女士（线条画）：五十岁左右的女人，深色头发，戴挂绳圆眼镜，穿外套，面前有一张表格。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '23'
+  body: '07'
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: eaff8064bc37570a91bcf388de19fe32f5c120564cd365723f1e5001c7ce9f47
+retrieved: '2026-12-31'
