@@ -1,1 +1,0 @@
-- Added: Units 19 to 24 of the second English course book for Chinese speakers: one hotel key for two people, a lost bag, a wrong train to the sea, a visit in Maine, a concert on a bus in the rain and the last passenger. The book is complete.

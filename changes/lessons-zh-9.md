@@ -1,3 +1,0 @@
-- Added: Units 19 to 24 of the A2 book of Chinese for English speakers, the end of the book: four wrong descriptions, the truth, the fourth floor, a letter by hand, seven guests and a red chair. Unit 24 has a small test and a self check for the whole level.
-- Fixed: Units 13 to 18 of the same book after a second reading, among them the reading of 行 in 行李 and 旅行, the verb for football and the rule for parcels.
-- Changed: Units 13 to 18 are shorter, with at most 1,100 words each.
