@@ -28,3 +28,6 @@ people:
   basau: {name: Bà Sáu, age: 78, voice: f2, about: "Hạnh 的妈妈。四十岁才生下 Hạnh，人人都说太晚了。"}
   tram: {name: Trâm, age: 26, voice: f2, about: "在巷子里租房，四年了。表格忘了给她的那一格，她自己画上。"}
   quyen: {name: Cô Quyên, age: 51, voice: f2, about: "坐在七号桌，守着十万份档案。她读过的信比谁都多，里头写了什么，谁也不告诉。"}
+  leo: {name: Leo, age: 8, voice: f2, about: "Tư 阿姨的孙子，住在澳大利亚。越南语是 Anna 在电话里教的，如今他用越南语给她出主意。"}
+  thu: {name: Chị Thu, age: 44, voice: f3, about: "在巷口卖衣服。大家都忘了问的那句，她问了：这两个月，我们家吃什么？"}
+  sau: {name: Chú Sáu, age: 50, voice: m2, about: "卖鱼的，话很少。从来没人等他把话想好。Ben 等了，四分钟。"}

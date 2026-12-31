@@ -1,0 +1,33 @@
+id: en/face-agent-surprised
+file: face-agent-surprised.svg
+title: 'Notionists: the airline agent'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a name tag; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the airline agent: a man with smooth dark hair, glasses, a shirt with a tie and a name tag. The face is surprised.'
+  vi: 'Hình vẽ nét nhân viên hãng bay: người đàn ông tóc sẫm màu chải mượt, đeo kính, mặc áo sơ mi có cà vạt, đeo bảng tên. Vẻ mặt ngạc nhiên.'
+  zh: 航空公司职员（线条画）：深色头发梳得光滑的男人，戴眼镜，穿衬衫，系领带，别着名牌。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '21'
+  body: '19'
+  nose: '10'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '03'
+sha256: 1eb9f34703c73233e0687fe3993e9886865584c18adbea8af506e1d539a3245c
+retrieved: '2026-12-31'
