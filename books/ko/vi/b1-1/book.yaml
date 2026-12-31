@@ -21,3 +21,6 @@ people:
   munyeong: {name: 문영, age: 80, voice: m2, about: "Ông Munyeong đội mũ, túi áo có kẹo. Người ta tới phỏng vấn ông, và ra về khi đã kể hết đời mình."}
   bujang: {name: 부장님, age: 51, voice: m2, about: "Trưởng phòng của Nana ở công ty tàu biển. Ông không bao giờ nói thẳng mình muốn gì. Ông chỉ nói về thời tiết."}
   choe: {name: 최 대리, age: 34, voice: f4, about: "Đồng nghiệp ngồi cạnh Nana. Sếp nói nửa câu, chị đã đứng dậy đi mở cửa sổ."}
+  park: {name: 박 실장, age: 45, voice: m1, about: "Môi giới nhà đất. Bị cấm gọi điện thì ông tới tận cửa, tay cầm danh thiếp và thước dây."}
+  jik1: {name: 직원 1, age: 28, voice: f2, about: "Nhân viên tổng đài của nhà in. Lúc nào cũng sẵn lòng nối máy, và lúc nào cũng nối về chính mình."}
+  jik2: {name: 직원 2, age: 38, voice: m2, about: "Phụ trách giao hàng ở nhà in. Ai cần chuyện in ấn thì gặp anh trước."}
