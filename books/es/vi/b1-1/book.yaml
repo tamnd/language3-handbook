@@ -28,3 +28,4 @@ people:
   jefe: {name: Señor Luna, age: 58, voice: m1, about: "Giám đốc Estudio Luna. Ông bán sự im lặng cho phim. Ông nói ít đến nỗi ai muốn nghe là \"được\" thì nghe thành \"được\"."}
   arquitecto: {name: El arquitecto, age: 40, voice: m2, about: "Anh vẽ rất đẹp. Trên bản vẽ của anh không có ai ở cả, nên chỗ nào cũng yên tĩnh."}
   nina: {name: Luz María, age: 8, voice: f1, about: "Cô bé có một danh sách nghi phạm và một cây bút chì đỏ mượn của bà Ofelia. Cô bé chỉ tin điều gì viết được trong một dòng."}
+  paz: {name: Señora Paz, age: 63, voice: f3, about: "Bà góa của người lập ra đài. Bà hứa giữ một bí mật, và bà giữ rất giỏi. Chỉ có khuôn mặt bà là không biết giữ."}

@@ -1,0 +1,23 @@
+name: de-from-vi-a2
+target: de
+learner: vi
+level: A2
+own_name: Deutsch
+title: Tiếng Đức cho người Việt
+subtitle: Như mọi khi là bao nhiêu?
+colour: "#5A4A42"
+state: draft
+cover: cover
+# The voices speak the standard German of Germany. Herr Kowalski has a little Polish in his r, Amara and Ionuț the sound of their first languages.
+narrator: jana
+about: "Sách này dạy tiếng Đức chuẩn của nước Đức, như người ta nói ở chỗ làm và ở quầy hàng. Các ghi chú cho biết ở nơi khác, ở Áo và ở Thuỵ Sĩ người ta nói khác thế nào. Đây là cuốn thứ hai: chuyện bắt đầu ngay trong đêm sau khi cuốn A1 kết thúc. Lindenau, ở phía tây thành phố Leipzig, là có thật. Tiệm bánh, phố Mondgasse và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  mai: {name: Mai, age: 24, voice: f1, about: "Mai quê ở Hải Phòng, đang học nướng bánh ban đêm. Bây giờ Mai đã biết hỏi, nhưng chỉ hỏi khi thấy chưa chắc. Khổ nỗi Mai thường rất chắc."}
+  schulz: {name: Frau Schulz, age: 79, voice: f4, about: "Tên bà là Helga. Bà làm thợ bánh 50 năm, và hai giờ đêm vẫn tỉnh. Bà không bao giờ khen ngon. Bà chỉ nói còn thiếu gì."}
+  kowalski: {name: Herr Kowalski, age: 64, voice: m1, about: "Bác thợ cả, người Poznań, Ba Lan. Bác đã bỏ câu \"câu hỏi hay\". Bây giờ hỏi gì bác cũng trả lời, đúng điều được hỏi, không thêm một chữ."}
+  jana: {name: Jana, age: 41, voice: f2, about: "Chị là chủ tiệm bánh. Chị không biết từ chối, và gặp món dở cũng không dám nói là dở."}
+  amara: {name: Amara, age: 33, voice: f3, about: "Cô y tá người Enugu, Nigeria, vẫn làm ca đêm. Ghế nào cô cũng ngủ được, tàu nào cũng vậy."}
+  ionut: {name: Ionuț, age: 52, voice: m2, about: "Chú thợ xây người Sibiu, Romania. Chú luôn trễ một tiếng, vì ai đang nói dở thì chú không nỡ bỏ đi."}
+  emil: {name: Emil, age: 8, voice: m3, about: "Con trai chị Jana. Từ nào der, từ nào die, từ nào das, cậu biết hết. Lần này biết hết cũng chưa đủ."}
+  kunde: {name: Kunde, voice: m1, about: "Một ông khách. Ông lịch sự, và khát nước."}
+  kundin: {name: Kundin, voice: f3, about: "Một bà khách. Cái gì bà cũng thấy thú vị."}
