@@ -20,3 +20,4 @@ face-benedito: {show: "a drawn man of 66, Brazilian, dark brown skin, white shor
 face-marilda: {show: "a drawn woman of 50, Brazilian, light brown skin, short curly red-brown hair, big round glasses, a telephone between ear and shoulder, a pen in her hand", search: [drawing]}
 face-vera: {show: "a drawn woman of 41, Brazilian, dark brown skin, black hair in a bun, dark blue firefighter uniform, a helmet under her arm, a spoon in her hand, a calm smile", search: [drawing]}
 face-jonas: {show: "a drawn man of 36, Brazilian, light brown skin, slicked black hair, clean white shirt, a pen behind his ear, one hand on the bow of an old boat with a price tag, a wide smile", search: [drawing]}
+face-dalva: {show: "a drawn woman of 58, Brazilian, dark brown skin, grey braids, a blue scarf that flies in the wind, one hand on a big old microphone, her mouth wide open", search: [drawing]}
