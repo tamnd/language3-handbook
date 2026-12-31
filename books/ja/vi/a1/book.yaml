@@ -12,3 +12,7 @@ people:
   haru: {name: Haru, age: 22, voice: m1, about: "*はる*. Ban ngày đi học, buổi tối phụ việc ở nhà tắm. Cậu muốn đi thật xa một năm mà chưa dám nói với bà."}
   tanaka: {name: Tanaka, age: 71, voice: f2, about: "*{田中|たなか}さん*. Bà của Haru, chủ nhà tắm. Hỏi gì bà cũng bảo là ổn cả. Đóng cửa rồi, bà còn ở lại trong đó một mình."}
   mori: {name: Mori, age: 74, voice: m2, about: "*{森|もり}さん*. Chiều nào ông cũng là khách đầu tiên. Cả buổi tối ông nói hai từ, rồi ngồi nhìn bức tường rất lâu."}
+  kameda: {name: Kameda, age: 78, voice: m3, about: "*{亀田|かめだ}さん*. Tối nào ông cũng đến, trên đầu đội một chiếc khăn nhỏ. Emma không biết cả ngày ông làm gì."}
+  tsuruta: {name: Tsuruta, age: 55, voice: f3, about: "*{鶴田|つるた}さん*. Cô bán cá bên kia đường. Cô nói to, nói nhanh, và chuyện gì cũng chắc như đinh đóng cột."}
+  ekiin: {name: Nhân viên nhà ga, age: 45, voice: m3, about: "Anh làm ở nhà ga. Chuyến tàu nào anh cũng biết, nhưng hỏi gì anh chỉ đáp đúng điều ấy."}
+  kumada: {name: Kumada, age: 40, voice: m2, about: "*{熊田|くまだ}さん*. Anh rất to, còn con chó *チビ* của anh thì bé tí. Người ta hay sợ nhầm."}
