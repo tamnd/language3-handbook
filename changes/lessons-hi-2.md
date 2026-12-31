@@ -1,0 +1,2 @@
+- Added: The plan of the third and fourth Hindi course, and Hindi in the list of levels.
+- Fixed: In Hindi and Khmer books a full stop or a comma stands right after its word, also when the reading above the word is wider than the word.
