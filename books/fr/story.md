@@ -300,11 +300,11 @@ Each unit brings 10 to 14 new words. Words with a slash count as one. "Riri" giv
 ### 18. Le vingt et un
 
 - Goal: say the date and the months, make a plan, invite.
-- Happens: Saturday 20 June. Vy says nothing about the sign for one night. Then she makes a list of small words: *à* 21 heures, *le* 21 juin. LE 21. It is tomorrow, and there is not one door.
+- Happens: Saturday 20 June. Vy says nothing about the sign for one night. Then she writes two sentences: *Je viens à 21 heures. Je viens le 21 juin.* LE 21. It is tomorrow, and there is not one door. Josette says *C'est grave !* for the first time, and Hugo writes down the date. Vy wants to print all night and to invite the street. Awa asks whose birthday it is. *D'une porte !*
 - Pattern: *On va imprimer cent portes.* Second small thing: *le 21 juin, en juin*.
-- Words: *la date, le mois, janvier, juin, juillet, l'anniversaire, le week-end, demain, une fête, inviter, imprimer, d'accord, une idée, dimanche*.
-- Sound: *juin, juillet, huit*. Real: the invitation. Culture: the Fête de la musique. Elsewhere: *la fin de semaine*.
-- Riri: *Oui. Demain.* For the first time today somebody has asked him.
+- Words: *la date, le mois, janvier, juin, juillet, l'anniversaire, le week-end, une fête, inviter, imprimer, d'accord, une idée, avec plaisir, dimanche*.
+- Sound: the twelve months in one breath. Real: Hugo's invitation, for a friend or a cat. Culture: *Fête de la musique* sounds as *faites de la musique*. Elsewhere: *la fin de semaine*.
+- Riri: *Oui. Demain.* Vy asks him, the first time that somebody does.
 - Surprise: all read the line again. LE 21. And then a space. And then H. "Riri", says Vy, "a space, is it a mistake?" He looks at her. *Jamais.*
 - Covers: a1-futur-proche, a1-invite, a1-write-message.
 
