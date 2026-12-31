@@ -1,1 +1,0 @@
-- Added: Units 13 to 18 of the first B1 book of Chinese for English speakers, and with them the book is complete: a boat race without a winner, an interview at twenty past ten, a night in the high water, nine people and nine colours, a letter that is not too warm and not too cold, and two pages in one handwriting. Unit 18 is a review with a test.
