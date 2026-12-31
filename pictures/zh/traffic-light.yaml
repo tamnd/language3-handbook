@@ -1,0 +1,23 @@
+id: zh/traffic-light
+file: traffic-light.svg
+title: 'Tabler: traffic-lights'
+author: Paweł Kuna
+source: https://github.com/tabler/tabler-icons
+licence: MIT
+licence_url: https://github.com/tabler/tabler-icons/blob/main/LICENSE
+made_with: '@tabler/icons 3.64.0, outline'
+changes: Size and line as the other icons
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a traffic light.'
+  vi: 'Biểu tượng: đèn giao thông.'
+  zh: 图标：红绿灯。
+people: 'no'
+language: zh
+role: icon
+sha256: a7894fc4c2c93e2644abece8d111b70ec2a710fd8c1aa05dce946fd30618f0d8
+retrieved: '2026-12-31'

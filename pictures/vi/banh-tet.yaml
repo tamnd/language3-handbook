@@ -1,0 +1,22 @@
+id: vi/banh-tet
+file: banh-tet.svg
+title: 'Drawing: banh-tet'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a long roll of sticky rice in leaves, and a slice of it.'
+  vi: 'Biểu tượng: một đòn bánh tét và một khoanh đã cắt.'
+  zh: 图标：一条越南粽子和切下来的一片。
+people: 'no'
+language: vi
+role: icon
+sha256: 81979a50daf634e8a4489d6a14ab6472948e5d068ffc6c2e90aebb841866d4a8
+retrieved: '2026-12-31'

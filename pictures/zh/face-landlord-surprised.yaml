@@ -1,0 +1,33 @@
+id: zh/face-landlord-surprised
+file: face-landlord-surprised.svg
+title: 'Notionists: the landlord'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the landlord: a man of about 55 with black hair, large glasses, a white shirt and a telephone in his hand. The face is surprised.'
+  vi: 'Hình vẽ nét chủ nhà: người đàn ông khoảng 55 tuổi, tóc đen, đeo kính to, mặc áo sơ mi trắng, cầm điện thoại. Vẻ mặt ngạc nhiên.'
+  zh: 房东（线条画）：五十五岁左右的男人，黑头发，戴大眼镜，穿白衬衫，手里拿着电话。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '06'
+  body: '19'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '03'
+sha256: ee846e42fcb8a4bb74cbbbfe34f7d3bc9054b9fe6df56a8930f6b87cb9848821
+retrieved: '2026-12-31'

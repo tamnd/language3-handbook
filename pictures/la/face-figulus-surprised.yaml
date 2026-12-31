@@ -1,0 +1,33 @@
+id: la/face-figulus-surprised
+file: face-figulus-surprised.svg
+title: 'Notionists: the old potter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the old potter: an old man with white curls, a white moustache and an apron over his tunic. The face is surprised.'
+  vi: 'Hình vẽ nét ông thợ gốm: ông cụ tóc bạc xoăn, ria mép bạc, đeo tạp dề ngoài áo dài La Mã. Vẻ mặt ngạc nhiên.'
+  zh: 老陶工（线条画）：白色卷发、白胡子的老人，古罗马长衣外面围着围裙。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '22'
+  body: tunic
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: da8a8267ab4b025a076891eabf6560b10f76e3f2668a4645bfb1cb7435d8ce0b
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: fr/face-awa
+file: face-awa.svg
+title: 'Notionists: Awa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of a strap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Awa: a woman of about 34 with long thin black braids, a dark jacket and the strap of a post bag.'
+  vi: 'Hình vẽ nét Awa: người phụ nữ khoảng 34 tuổi, tóc đen tết nhiều bím dài, mặc áo khoác sẫm màu, đeo dây túi thư.'
+  zh: Awa（线条画）：三十四岁左右的女人，黑发编成许多细长的辫子，穿深色外套，斜挎邮包。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: braids
+  body: 08
+  nose: '20'
+  brows: '10'
+  eyes: '05'
+  lips: '22'
+sha256: 17d79fecb6ca48c5c143f637a86748f48bcf0beaf82e0a5bac09d25885a48574
+retrieved: '2026-12-31'
