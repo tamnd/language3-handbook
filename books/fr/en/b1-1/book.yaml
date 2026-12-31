@@ -19,3 +19,5 @@ people:
   hugo: {name: Hugo, age: 18, voice: m2, about: "Josette's grandson brings the orders by bicycle. In September he starts at a school for printers in Brussels."}
   haddad: {name: Monsieur Haddad, age: 45, voice: m3, about: "His pharmacy is at number 8. He is the only one in the street who says that he may be wrong."}
   ines: {name: Inès Carle, age: 31, voice: f4, about: "She makes a programme on a small radio and needs a good story before six. She says *serait* and sleeps well."}
+  roumestan: {name: Monsieur Roumestan, age: 58, voice: m3, about: "He collects the letters of old alphabets and lives in Aix. He is polite, he pays well, and he never asks a question."}
+  costa: {name: Madame Costa, age: 45, voice: f4, about: "She is a plumber and knows roofs, too. She gives a number and no comfort."}

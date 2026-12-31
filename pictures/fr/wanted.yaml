@@ -21,3 +21,4 @@ face-machine: {show: "a drawn cash machine in a wall in the sun, its screen and 
 face-fabre: {show: "a drawn woman of 50, French, brown bob, glasses on a chain, grey jacket, a rubber stamp in one hand, behind a counter with three empty chairs", search: [drawing]}
 face-simone: {show: "a drawn woman of 64, French, short silver hair, a red scarf, black coat, small bag, in her open hand six small metal letters", search: [drawing]}
 face-ines: {show: "a drawn woman of 31, French, brown curly hair in a loose knot, headphones round her neck, green jacket, holds a round microphone out to somebody and looks at her watch", search: [drawing]}
+face-roumestan: {show: "a drawn man of 58, French, grey moustache, light summer hat, bow tie, linen jacket with glasses in the breast pocket, one finger up, a drop of water falls on the hat", search: [drawing]}
