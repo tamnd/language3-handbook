@@ -1,2 +1,0 @@
-- Added: units 4 to 10 of the Sindarin book for Chinese speakers, `sjn-from-zh-f1`: from the name that nobody may say to the small test of the tea house. The dialogues, stories, words and stars are those of the main version. The tips, sound pairs, exercises and culture are new for this reader.
-- Fixed: in units 1 and 2 of the same book, *têw* is now a letter of the alphabet and no longer a letter that one sends.

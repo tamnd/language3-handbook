@@ -1,1 +1,0 @@
-- Added: units 7 to 10 of the Latin book for Chinese speakers, `la-from-zh-a1`: ten jars, the hour, a quiet Tacita, the lost letter and the small test. The dialogues, stories and words are those of the main version. The tips, sound pairs, exercises and culture are new for this reader.
