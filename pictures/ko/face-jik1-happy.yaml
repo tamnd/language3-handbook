@@ -1,0 +1,32 @@
+id: ko/face-jik1-happy
+file: face-jik1-happy.svg
+title: 'Notionists: 직원 1'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a small scarf; own drawing of a headset
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 직원 1: a woman of about 28 with a black bun, a headset and a small scarf, who is glad to help. The face is happy.'
+  vi: 'Hình vẽ nét 직원 1 (nhân viên tổng đài): cô gái khoảng 28 tuổi, tóc đen búi nhỏ, đeo tai nghe có micro, thắt khăn nhỏ, sẵn lòng giúp đỡ. Vẻ mặt vui.'
+  zh: 직원 1（接线员）（线条画）：二十八岁左右的女人，黑发盘成小髻，戴着耳麦，系着小丝巾，乐意帮忙。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '29'
+  body: '21'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 2a3b5b966ea46c39b3a06db0acc4985feb7bbf88d5ad3131790b3d15a328859f
+retrieved: '2026-12-31'

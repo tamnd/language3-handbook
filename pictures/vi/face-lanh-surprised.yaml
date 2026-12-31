@@ -1,0 +1,32 @@
+id: vi/face-lanh-surprised
+file: face-lanh-surprised.svg
+title: 'Notionists: Bà Lành'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of the eyes; own lines of age; own drawing of a basket of fruit
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bà Lành: a woman of about 70 with a head cloth and a basket of fruit, who sings. The face is surprised.'
+  vi: 'Hình vẽ nét Bà Lành: bà cụ khoảng 70 tuổi, đội khăn, ôm giỏ trái cây, đang hát. Vẻ mặt ngạc nhiên.'
+  zh: Bà Lành（线条画）：七十岁左右的老太太，包着头巾，抱着一篮水果，正在唱歌。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: scarf
+  body: '21'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: b4b32367cb03bde360f652e337742a80287fdd45066688e2acfe3f9dffdc8294
+retrieved: '2026-12-31'

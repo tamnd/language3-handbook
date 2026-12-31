@@ -1,0 +1,23 @@
+id: fr/face-machine-happy
+file: face-machine-happy.svg
+title: 'Drawing: the cash machine'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the cash machine: a cash machine with a friendly face, a banknote comes out. The face is happy.'
+  vi: 'Hình vẽ nét máy rút tiền: máy rút tiền có khuôn mặt vui vẻ, đang nhả ra một tờ tiền. Vẻ mặt vui.'
+  zh: 取款机（线条画）：长着笑脸的取款机，正吐出一张钞票。表情高兴。
+people: 'no'
+language: fr
+role: face
+mood: happy
+sha256: 6e3a352c262ebda578da2648c4f9fd28bdd35a338ba1715116e078ad1cb18d2f
+retrieved: '2026-12-31'
