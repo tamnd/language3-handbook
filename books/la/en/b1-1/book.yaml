@@ -19,3 +19,9 @@ people:
   medicus: {name: Medicus, age: 60, voice: m2, about: "He is a doctor. He sees everything, except what is wrong."}
   nauta: {name: Nauta, age: 40, voice: m2, about: "A sailor without a ship, because it is winter. So he has time, and he has a story for each problem."}
   serenus: {name: Serēnus, age: 50, voice: m2, about: "He is the helmsman. His name means clear sky, and a clear sky worries him most: something must be behind it."}
+  crassus: {name: Crassus, age: 55, voice: m2, about: "He is an innkeeper in Massilia. His name means fat. He is thin, because he eats what he cooks."}
+  rusticus: {name: Rūsticus, age: 45, voice: m1, about: "His name means from the country, and he has never left it. So he stops each traveller and asks for the news."}
+  prisca: {name: Prīsca, age: 60, voice: f3, about: "Her name means old-fashioned. She has the newest news of Gaul, and it is seldom true."}
+  modestus: {name: Modestus, age: 40, voice: m2, about: "He is a customs officer at Arelate. His name means modest. He says himself that nobody is more modest."}
+  quietus: {name: Quiētus, age: 50, voice: m1, about: "He has a house at Arelate. His name means quiet. The house isn't, and so he sleeps elsewhere."}
+  paula: {name: Paula, age: 40, voice: f1, about: "She has a boat on the Rhône. Her name means small. Nobody on the river is larger, and when the wind stops, she pulls the boat herself."}
