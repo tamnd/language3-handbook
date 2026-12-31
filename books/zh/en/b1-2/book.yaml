@@ -31,7 +31,7 @@ people:
   boatman: {name: 船老大 chuánlǎodà, voice: m2}
   teacher: {name: 老师 lǎoshī, voice: m2}
   clerk: {name: 工作人员 gōngzuò rényuán, voice: f3}
-  driver: {name: 司机 sījī, voice: m2}
+  stranger: {name: 外国人 wàiguórén, voice: m2}
   peter: {name: 彼得 Bǐdé, age: 58, voice: m2, about: "The brother of Susan. He speaks no Chinese, and he does not know that an empty bowl is a question."}
   doctor: {name: 陈医生 Chén yīshēng, voice: f1}
   manager: {name: 经理 jīnglǐ, voice: f2}
