@@ -30,3 +30,4 @@ people:
   recepcion: {name: El recepcionista, age: 33, voice: m1, about: "旅馆前台。他有一间房，四张床，钥匙一把也不剩。"}
   dueno: {name: El dueño, age: 66, voice: m1, about: "Veracruz 那座蓝房子的主人。他每天早上带芒果来。鹦鹉却把他当客人。"}
   perico: {name: Capitán, age: 40, voice: f2, about: "院子里的鹦鹉。它有十一种嗓音，每一种都觉得自己有理。"}
+  lautaro: {name: Lautaro, age: 40, voice: m2, about: "布宜诺斯艾利斯的面包师，Ene 的老同学。他什么都记得，除了炉子里的面包。"}
