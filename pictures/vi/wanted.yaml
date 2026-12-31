@@ -39,3 +39,5 @@ to-lich-bac-ba: {show: "the back of a page of a tear-off calendar with a list of
 o-nguoi-thue-nha: {show: "an office form with two printed boxes and a third one drawn by hand", search: [drawing]}
 dem-chin-ngon-tay: {show: "a man at a table for Tết who holds up nine fingers and looks surprised", search: [drawing]}
 to-don-cu: {show: "an old yellow sheet with handwriting, a signature and one more line that nobody can read, in a thin dusty file", search: [drawing]}
+dua-leo-khong-phai-hanh: {show: "a woman at a bread stand who cuts a cucumber and wipes her eyes, and a young woman beside her with an old sheet of paper", search: [drawing]}
+muoi-hai-o-banh-mi: {show: "a tall man with glasses who carries twelve loaves in his arms and leaves a pack of tissues on a bread stand", search: [drawing]}
