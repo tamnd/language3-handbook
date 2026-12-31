@@ -8,6 +8,7 @@ face-samosa: {show: "a drawn man of 50, Indian, round, a white vest and an apron
 face-naai: {show: "a drawn man of 40, Indian, thin black moustache, very neat hair, a comb behind his ear, scissors in his hand", search: [drawing]}
 face-darzii: {show: "a drawn man of 60, Indian, grey beard, a measuring tape round his neck, glasses on his forehead", search: [drawing]}
 face-teacher: {show: "a drawn woman of 35, Indian, long black plait, big round earrings, her mouth open because she sings", search: [drawing]}
+face-bachchaa: {show: "a drawn child of 8, Indian, in a school shirt, a very serious look, a piece of chalk in the hand", search: [drawing]}
 word-aam: {show: "an icon: a mango", search: [icon]}
 word-chaay: {show: "an icon: a small glass of hot tea", search: [icon]}
 word-paanii: {show: "an icon: a drop of water", search: [icon]}

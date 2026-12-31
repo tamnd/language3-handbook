@@ -18,3 +18,4 @@ people:
   naai: {name: नाई, age: 40, voice: m3, about: "The barber. He has one chair, one mirror and very fast hands. He hears *थोड़ा*, \"a little\", and thinks that it is an order."}
   darzii: {name: दर्ज़ी, age: 60, voice: m3, about: "The tailor. He never says no. He says \"tomorrow\", and he has a board for it."}
   teacher: {name: टीचर, age: 35, voice: f2, about: "She has the music school. She sings all day, and since this week she also cooks."}
+  bachchaa: {name: बच्चा, age: 8, voice: f3, about: "A child in the first class. The child knows all letters and corrects Tara."}
