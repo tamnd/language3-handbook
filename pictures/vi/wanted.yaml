@@ -10,6 +10,7 @@ face-taixe: {show: "a drawn man of 30 with a cap, who looks out of the window of
 face-chin: {show: "a drawn woman of 66 with grey hair and a red hat, who smiles", search: [drawing]}
 face-tam: {show: "a drawn man of 40 with a farmer's hat and a sunburnt face", search: [drawing]}
 face-motam: {show: "a drawn woman of 38 with a scarf round her neck, who looks sure of herself", search: [drawing]}
+face-dung: {show: "a drawn woman of 50 with a neat jacket, who holds a sheet of paper", search: [drawing]}
 tra: {show: a glass of Vietnamese iced tea, search: [trà đá, Vietnam iced tea glass]}
 sua-dac: {show: thick sweet milk that runs from a can or a spoon, search: [sữa đặc, sweetened condensed milk]}
 da: {show: ice cubes or crushed ice in a glass, search: [ice cubes glass, nước đá]}
