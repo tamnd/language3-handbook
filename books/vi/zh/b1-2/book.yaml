@@ -1,0 +1,33 @@
+name: vi-from-zh-b1-2
+target: vi
+learner: zh
+level: B1
+own_name: Tiếng Việt
+title: 写给中文读者的越南语
+subtitle: 你怎么看？
+state: draft
+cover: cover
+people:
+  anna: {name: Anna, age: 30, voice: f1, about: "从英国来，就留下了。整整一年，她都说“都行”。她答应了要给个回答，心里直打鼓。"}
+  tu: {name: Cô Tư, age: 56, voice: f3, about: "在自己出生的房子门口卖面包，见谁都问去哪儿。如今她不问 Anna 了，静得很。"}
+  minh: {name: Minh, age: 40, voice: m1, about: "咖啡馆是他的。谁没付钱，他一杯一杯记下来，再给人倒下一杯。小时候想开火车。"}
+  hanh: {name: Chị Hạnh, age: 38, voice: f1, about: "Minh 的太太。这些日子只喝水，不喝咖啡。人人都看出来了，只有一个人没有。"}
+  khoa: {name: Khoa, age: 36, voice: m2, about: "来量巷子的工程师。纸上有什么，他说什么，说得还慢。"}
+  hoa: {name: Hoa, age: 35, voice: f3, about: "什么都有时间表，心事也有。巷子要拓宽，最好九点整。"}
+  ben: {name: Ben, age: 22, voice: m1, about: "从加拿大来，忘了回去。谁要帮忙他都上，事情就是这么搞砸的。"}
+  hai: {name: Bác Hai, age: 60, voice: m1, about: "Tư 的大哥。一口北方话，话少，可句句在理。只有他叫她 Kim。"}
+  ba: {name: Bác Ba, age: 58, voice: m2, about: "Tư 的二哥，在顺化守着一百个钟。个个都慢，好让客人多坐一会儿。"}
+  ut: {name: Cô Út, age: 46, voice: f3, about: "四兄妹里最小的。笑得最早，也最响；伤心事，留到最后才说。"}
+  lan: {name: Lan, age: 17, voice: f2}
+  bay: {name: Chú Bảy, voice: m1}
+  lanh: {name: Bà Lành, age: 70, voice: f3}
+  phuc: {name: Phúc, age: 20, voice: m1}
+  nv: {name: Nhân viên, voice: m2}
+  loa: {name: Loa, voice: f2}
+  banam: {name: Bà Năm, age: 70, voice: f3, about: "Minh 的妈妈。什么都看得见，只说给汤听。"}
+  basau: {name: Bà Sáu, age: 78, voice: f2, about: "Hạnh 的妈妈。四十岁才生下 Hạnh，人人都说太晚了。"}
+  tram: {name: Trâm, age: 26, voice: f2, about: "在巷子里租房，四年了。表格忘了给她的那一格，她自己画上。"}
+  quyen: {name: Cô Quyên, age: 51, voice: f2, about: "坐在七号桌，守着十万份档案。她读过的信比谁都多，里头写了什么，谁也不告诉。"}
+  leo: {name: Leo, age: 8, voice: f2, about: "Tư 阿姨的孙子，住在澳大利亚。越南语是 Anna 在电话里教的，如今他用越南语给她出主意。"}
+  thu: {name: Chị Thu, age: 44, voice: f3, about: "在巷口卖衣服。大家都忘了问的那句，她问了：这两个月，我们家吃什么？"}
+  sau: {name: Chú Sáu, age: 50, voice: m2, about: "卖鱼的，话很少。从来没人等他把话想好。Ben 等了，四分钟。"}

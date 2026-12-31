@@ -7,10 +7,11 @@ title: 中国人学拉丁语
 subtitle: 奥斯提亚的小酒馆
 state: draft
 cover: cover
-cover_size: 60
 people:
   felix: {name: Fēlīx, age: 23, voice: m1, about: "他从西班牙的Gādēs来，只带着一个包、一封信。名字的意思是“走运”，人却总是倒霉。"}
   tacita: {name: Tacita, age: 20, voice: f1, about: "她是酒馆里的奴隶，攒着每一个铜板，想给自己赎身。名字的意思是“不出声”，嘴却从早说到晚。"}
   hilara: {name: Hilara, age: 45, voice: f2, about: "酒馆是她的。她从前也是奴隶。名字的意思是“快活”，可谁也没见她笑过。"}
   albus: {name: Albus, age: 9, voice: m1, about: "一只渡鸦，听见什么就学什么。名字的意思是“白”。你看看他就知道了。"}
   rogata: {name: Rogāta, age: 50, voice: f2, about: "她在菜市场卖鱼，有四个女儿。这个名字在非洲很常见，意思是“求来的”。还价还到第二次，就没人敢开口了。"}
+  medicus: {name: Medicus, age: 60, voice: m2, about: "医生，一叫就来。他什么都看得出来，就是看不出毛病在哪儿。"}
+  verus: {name: Vērus, age: 30, voice: m2, about: "Fēlīx的哥哥，鼻子长得一模一样。名字的意思是“真的”。他欠Hilara二十四个银币。"}
