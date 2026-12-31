@@ -1,0 +1,33 @@
+id: eo/face-viro-surprised
+file: face-viro-surprised.svg
+title: 'Notionists: La viro'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of La viro: a man of about 45 with smooth dark hair, tired eyes, a thin moustache and a jacket. The face is surprised.'
+  vi: 'Hình vẽ nét Người đàn ông: người đàn ông khoảng 45 tuổi, tóc sẫm màu chải mượt, mắt mệt mỏi, ria mép mỏng, mặc áo khoác. Vẻ mặt ngạc nhiên.'
+  zh: 那个男人（线条画）：四十五岁左右的男人，深色头发梳得光滑，眼神疲倦，细细的小胡子，穿外套。表情惊讶。
+people: 'no'
+language: eo
+role: face
+mood: surprised
+options:
+  hair: '19'
+  body: '07'
+  nose: '10'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: 09
+sha256: 7be888376ed85f67ca9730a9421799739c2367fbc728ab3588cfce621ed6d993
+retrieved: '2026-12-31'

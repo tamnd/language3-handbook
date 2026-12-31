@@ -1,1 +1,1 @@
-- Added: Drawings of the people of the German and Hindi books.
+- Added: Drawings of the people of the German, Hindi, Esperanto and Chinese books.
