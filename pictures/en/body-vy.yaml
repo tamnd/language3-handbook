@@ -1,0 +1,32 @@
+id: en/body-vy
+file: body-vy.svg
+title: 'Notionists: Vy'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of a hair band
+width: 908
+height: 1136
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Vy: a girl of about 8 with straight black hair, a hairband and a hooded jumper.'
+  vi: 'Hình vẽ nét Vy: bé gái khoảng 8 tuổi, tóc đen thẳng, cài băng đô, mặc áo có mũ.'
+  zh: Vy（线条画）：八岁左右的女孩，黑色直发，戴发带，穿连帽衫。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '41'
+  body: '24'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 826da05e9bda20e6f53ee8fc98b8b5feee38f5c5e6684c08831c4caa751bf7c5
+retrieved: '2026-12-31'
