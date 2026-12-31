@@ -1,0 +1,33 @@
+id: es/face-memo-surprised
+file: face-memo-surprised.svg
+title: 'Notionists: Memo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; the cap in black
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Memo: a man of about 42 with a black cap, a black moustache and a shirt with short sleeves. The face is surprised.'
+  vi: 'Hình vẽ nét Memo: người đàn ông khoảng 42 tuổi, đội mũ lưỡi trai đen, ria mép đen, mặc áo sơ mi ngắn tay. Vẻ mặt ngạc nhiên.'
+  zh: Memo（线条画）：四十二岁左右的男人，戴黑色鸭舌帽，留着黑胡子，穿短袖衬衫。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: hat
+  body: '13'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: 6a63351345302e5982d4c66668e3baf89c940a3653a222d90678d9453686903c
+retrieved: '2026-12-31'

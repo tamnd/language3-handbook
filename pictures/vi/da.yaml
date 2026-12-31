@@ -1,0 +1,22 @@
+id: vi/da
+file: da.svg
+title: 'Drawing: ice-glass'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a glass with ice cubes.'
+  vi: 'Biểu tượng: một ly nước có đá viên.'
+  zh: 图标：一杯加冰块的水。
+people: 'no'
+language: vi
+role: icon
+sha256: dd22ed9ae89e5ed598aa1e7f97eef4c79d75af2a14dea656fbea90ac55ad95d7
+retrieved: '2026-12-31'

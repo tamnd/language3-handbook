@@ -1,0 +1,23 @@
+id: zh/fridge
+file: fridge.svg
+title: 'Tabler: fridge'
+author: Paweł Kuna
+source: https://github.com/tabler/tabler-icons
+licence: MIT
+licence_url: https://github.com/tabler/tabler-icons/blob/main/LICENSE
+made_with: '@tabler/icons 3.64.0, outline'
+changes: Size and line as the other icons
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a fridge.'
+  vi: 'Biểu tượng: một cái tủ lạnh.'
+  zh: 图标：一台冰箱。
+people: 'no'
+language: zh
+role: icon
+sha256: 5433d7a20c4099b01d6db0aed8593697d975ee8993ec6ba25a6b9759cfa07ba7
+retrieved: '2026-12-31'
