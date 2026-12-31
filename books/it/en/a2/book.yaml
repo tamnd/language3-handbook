@@ -28,3 +28,4 @@ people:
   archivista: {name: L'archivista, age: 49, voice: f4, about: "She keeps old films in Rome. To see one you need a permission, and to get a permission you need her."}
   rosa1: {name: Rosa uno, age: 36, voice: f4, about: "She says that she is Rosa. She was born three years after the film."}
   rosa2: {name: Rosa due, age: 55, voice: f1, about: "She says that she is Rosa. She will be anybody, if there is a part in it."}
+  pina: {name: Pina, age: 39, voice: f4, about: "A plumber. She hears a drop through a wall, and she knows most drops by name."}
