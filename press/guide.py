@@ -161,7 +161,7 @@ class Typ:
             if kind == "text":
                 out.append("#" + s(v) + ";")
             elif kind == "target":
-                out.append(f"#target({s(self.page.lang)}, [{self.parts(v)}])")
+                out.append(f"#target({s(self.page.lang or self.g.lang)}, [{self.parts(v)}])")
             elif kind in ("strong", "em"):
                 out.append(f"#{ {'strong': 'strong', 'em': 'emph'}[kind] }[{self.parts(v)}]")
             elif kind == "link":
@@ -278,7 +278,7 @@ class Web:
             if kind == "text":
                 out.append(e(v, False))
             elif kind == "target":
-                out.append(f'<span class="t" {self.tag(self.page.lang)}>{self.parts(v)}</span>')
+                out.append(f'<span class="t" {self.tag(self.page.lang or self.g.lang)}>{self.parts(v)}</span>')
             elif kind in ("strong", "em"):
                 out.append(f"<{kind}>{self.parts(v)}</{kind}>")
             elif kind == "link":
@@ -352,7 +352,7 @@ class Web:
         return "".join(f'<h4>{self.x(a)}</h4><p>{self.x(b)}</p>' for a, b in rows)
 
     def table(self, rows, targets=()):
-        return "<table><tbody>" + "".join("<tr>" + "".join(f'<td class="t" {self.tag(self.page.lang)}>{self.x(c)}</td>' if i in targets else f"<td>{self.x(c)}</td>" for i, c in enumerate(r)) + "</tr>" for r in rows) + "</tbody></table>"
+        return "<table><tbody>" + "".join("<tr>" + "".join(f'<td class="t" {self.tag(self.page.lang or self.g.lang)}>{self.x(c)}</td>' if i in targets else f"<td>{self.x(c)}</td>" for i, c in enumerate(r)) + "</tr>" for r in rows) + "</tbody></table>"
 
     def t_pairs(self, rows):
         return self.table(rows, (0, 2))
@@ -361,7 +361,7 @@ class Web:
         return "".join(f'<p>{" ".join(self.x(d) for d in xs)}<br/>______ {self.x(rows[1][0])}</p>' for xs in (rows[0], rows[0][::-1]))
 
     def t_sentences(self, rows):
-        tag = f'class="t" {self.tag(self.page.lang)}'
+        tag = f'class="t" {self.tag(self.page.lang or self.g.lang)}'
         return '<table><tbody>' + "".join(f"<tr><td><span {tag}><strong>{self.x(r[0].strip('*'))}</strong></span>" + (f"<br/><em>{self.x(r[2])}</em>" if len(r) > 2 else "") + f"</td><td>{self.x(r[1])}</td></tr>" for r in rows) + "</tbody></table>"
 
     def t_days(self, rows):

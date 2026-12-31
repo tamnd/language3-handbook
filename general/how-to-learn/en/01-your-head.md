@@ -266,9 +266,9 @@ What do they mean? This is your third time with them, and it cost you ten second
 !curve: A drawing of the idea. A dashed line falls fast from today: this is a word that you never meet again. The other line goes up again at each review, and after each one it falls more slowly.
 | today | after 2 days | after a month | later | you come back | you never come back
 
-This is a drawing of the idea, and nobody measured these lines. The numbers are here: in 22 studies, learners knew about 60 of 100 words right after they had learned them, and later about 39.[^webb20] And in 48 experiments, practice with days between was better than the same practice in one piece.[^kim]
+This is a drawing of the idea, and nobody measured these lines. The numbers: in 22 studies, people knew about 60 of 100 words right after learning, and later about 39.[^webb20] In 48 experiments, practice with days between was better than practice in one piece.[^kim]
 
-How many days? To know a thing for a week, come back after about two days. To know it for a year, come back after three to five weeks. This comes from a large study with facts, and not with words.[^cepeda]
+How many days? To know a thing for a week, come back after about two days. To know it for a year, come back after three to five weeks. This comes from a large study with facts, not words.[^cepeda]
 :::
 
 ::: tonight
@@ -291,7 +291,7 @@ Write two dates beside your new words: the day after tomorrow, and this day next
 | 고양이 | Korean
 | बिल्ली | Hindi
 
-Which of these could you guess? Each guess is an hour that somebody else has to work for.
+Which of these could you guess?
 :::
 
 !scale: Hours of class that diplomats of the United States needed. Spanish, French, Italian and Portuguese: 600 to 750. German: 900. Vietnamese and Hindi: 1,100. Chinese, Japanese and Korean: 2,200.
@@ -300,10 +300,12 @@ Which of these could you guess? Each guess is an hour that somebody else has to 
 | Vietnamese, Hindi | 1100 | 1100
 | Chinese, Japanese, Korean | 2200 | 2200
 
-These are hours of class for American diplomats, in small groups, and they learned three or four more hours each day at home.[^fsi] The numbers are old, so read them as a map. We know no such number for Esperanto, Latin or Sindarin.
+These are hours of class for American diplomats, and they learned three or four more hours each day at home.[^fsi] The numbers are old, so read them as a map. We know no such number for Esperanto, Latin or Sindarin.
 
-::: why Your first language carries a part of the bag
-A study looked at 50,000 people who learned Dutch. Their first languages explained 9 to 22 percent of the differences between them.[^schepens] That is a lot, and most of the bag is still yours. Fifteen minutes a day make 91 hours in a year. So ask a smaller question than "When am I ready?" Ask: "What can I do next month?"
+::: why Your first language helps to carry
+A study looked at 50,000 people who learned Dutch. Their first languages explained 9 to 22 percent of the differences between them.[^schepens] That is a lot, and the rest is yours.
+
+Fifteen minutes a day make 91 hours in a year. So do not ask: "When am I ready?" Ask: "What can I do next month?"
 :::
 
 === idea letgo

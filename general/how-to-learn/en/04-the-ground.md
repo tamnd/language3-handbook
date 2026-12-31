@@ -35,3 +35,5 @@
 | loewen | 12 weeks with an app for Spanish: 54 people, and the summary names no other group. | Loewen, Isbell, Sporn (2020). The Effectiveness of App-Based Language Instruction | https://doi.org/10.1111/flan.12454
 | sudina | Six months with an app: 287 people. | Sudina, Plonsky (2023). The Effects of Frequency, Duration, and Intensity on L2 Learning through Duolingo | https://doi.org/10.1075/jsls.00021.plo
 | bastani | A chat program in practice, and the test without it: nearly a thousand students of mathematics. | Bastani and others (2025). Generative AI without Guardrails Can Harm Learning | https://doi.org/10.1073/pnas.2422633122
+
+The sentences in other languages come from our course books. No teacher and no native speaker has checked them yet. If you find a mistake, write to us on [GitHub](https://github.com/tamnd/language3-handbook/issues).

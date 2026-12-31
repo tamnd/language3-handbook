@@ -55,7 +55,7 @@ The north has six tones, and the south, where our book lives, has five. Learn ea
 | ビールを一つください。
 | Hiragana | round, for the grammar and many short words
 | Katakana | straight, for words from other languages
-| Kanji | full of lines, for a meaning
+| Kanji | a sign for a meaning: 一 is "one"
 | タオル | ねこ | コーヒー | くつ | イギリス | かさ
 
 Three of the six words are straight. Mark them. They came from other languages. Now read them aloud: *taoru*, *kōhī*, *igirisu*. What do they mean?
@@ -63,7 +63,7 @@ Three of the six words are straight. Mark them. They came from other languages. 
 :::
 
 ::: easy Five clean vowels
-You said *neko* and *mizu* tonight, and you were understood. There is no *a* or *the*, and a verb does not care who does it.
+*Neko*, *mizu*: say what you read, and you are close. There is no *a* or *the*, and a verb does not care who does it.
 :::
 
 ::: hard The end decides
@@ -80,7 +80,7 @@ The verb comes last, so wait for it. The kanji take years. Take them one by one,
 | *これは{何|なん}ですか。* | What is this? | kore wa nan desu ka
 | *いくらですか。* | How much is it? | ikura desu ka
 | *わかりません。* | I don't understand. | wakarimasen
-| *もう{一度|いちど}お{願|ねが}いします。* | Once more, please. | mō ichido onegai shimasu
+| *もう{一度|いちど}お{願|ねが}いします。* | Again, please. | mō ichido onegai shimasu
 | *おやすみなさい。* | Good night. | oyasumi nasai
 :::
 

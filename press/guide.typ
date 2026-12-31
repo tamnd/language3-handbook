@@ -34,7 +34,7 @@
 #let foreign(lang, body) = text(lang: lang, font: if lang == "ja" { ("Source Sans 3", "Klee One") } else { sans }, body)
 #let target(lang, body) = context text(weight: 700, fill: color.get().at(1), foreign(lang, body))
 #let note(n) = super(typographic: false, size: 0.62em, baseline: -0.5em, context { let sign = text(fill: quiet, weight: 600, [#h(0.1em)#n]); if query(label("source-" + n)) != () { link(label("source-" + n), sign) } else { sign } })
-#let our = box(baseline: 12%, h(0.15em) + icon("pencil-line", orange, size: 0.95em))
+#let our = box(width: 1.1em, height: 0.6em, place(bottom + left, dx: 0.15em, dy: 0.15em, icon("pencil-line", orange, size: 0.95em)))
 
 #let prose(lang, body) = {
   set text(font: sans, size: 13pt, lang: lang, fill: ink, number-type: "lining")
@@ -112,7 +112,7 @@
 #let halves(..xs) = context {
   let (c, shade, on) = color.get()
   block(spacing: 0pt, width: 100%, stroke: (top: 0.6pt + line-grey), inset: (top: 4.6mm), grid(columns: (1fr, 1fr), column-gutter: 9mm, ..xs.pos().map(((kind, name, title, body)) => {
-    grid(columns: (8.4mm, 1fr), column-gutter: 2.6mm, align: horizon, tile(8.4mm, c, on, rows.at(kind).at(1)), { set par(leading: 0.3em); small(name); linebreak(); big-type(14.5pt, fill: shade, title) })
+    grid(columns: (8.4mm, 1fr), column-gutter: 2.6mm, align: horizon, tile(8.4mm, c, on, rows.at(kind).at(1)), { set par(leading: 0.3em, spacing: 0pt); block(spacing: 0pt, small(name)); v(1.5mm); block(spacing: 0pt, big-type(14.5pt, fill: shade, title)) })
     v(3.4mm)
     flowing(body)
   })))
@@ -242,7 +242,8 @@
 #let draw-curve(rows, lang) = context {
   let (f, c, on) = color.get()
   let names = rows.at(0).map(x => x.b)
-  let w = TEXT; let h = 52mm
+  let w = TEXT; let h = 44mm
+  v(3mm)
   let at = (0.0, 0.17, 0.52, 1.0)                     // today, two reviews, the end of the picture
   let fall(from, to, slow) = range(0, 25).map(i => { let x = from + (to - from) * i / 24; (x * w, h - h * 0.94 * calc.exp(-(x - from) * slow)) })
   let path(points, paint, dash: "solid", thick: 3pt) = { let (first, ..rest) = points; place(top + left, curve(stroke: (paint: paint, thickness: thick, dash: dash, cap: "round", join: "round"), curve.move(first), ..rest.map(p => curve.line(p)))) }
@@ -283,12 +284,12 @@
 // Hours of class as roads: | languages | from | to
 #let draw-scale(rows, lang) = context {
   let (f, c, on) = color.get(); let most = calc.max(..rows.map(r => float(r.at(2).s)))
-  let long(x) = 118mm * float(x.s) / most
+  let long(x) = 112mm * float(x.s) / most
   for r in rows {
-    grid(columns: (50mm, 1fr), align: horizon, { set par(leading: 0.42em); text(weight: 700, r.at(0).b) }, {
+    grid(columns: (57mm, 1fr), align: horizon, { set par(leading: 0.42em); text(weight: 700, r.at(0).b) }, {
       grid(columns: (auto, auto), column-gutter: 0mm, align: horizon, box(width: long(r.at(2)), height: 12mm, { place(left + horizon, rect(width: long(r.at(2)), height: 5mm, fill: pale(f, 40%))); place(left + horizon, rect(width: long(r.at(1)), height: 5mm, fill: f)); place(left + horizon, dy: -6mm, big-type(13pt, fill: c, if r.at(1).s == r.at(2).s { r.at(1).s } else { r.at(1).s + " – " + r.at(2).s })) }))
     })
-    v(5mm)
+    v(2.6mm)
   }
 }
 
@@ -303,7 +304,7 @@
 #let script-of(x) = if x.match(regex("[\u{3041}-\u{309f}]")) != none { 0 } else if x.match(regex("[\u{30a0}-\u{30ff}]")) != none { 1 } else { 2 }
 #let draw-scripts(rows, lang) = context {
   let hue = (rgb("#1769D2"), rgb("#E5482D"), rgb("#1d1d1f"))
-  grid(columns: rows.at(0).at(0).s.clusters().len() * (auto,), column-gutter: 1.2mm, ..rows.at(0).at(0).s.clusters().map(x => { let h = hue.at(script-of(x)); block(stroke: (bottom: 2.4pt + h), inset: (bottom: 2.4mm), text(size: 27pt, fill: h, foreign("ja", x))) }))
+  grid(columns: rows.at(0).at(0).s.clusters().len() * (auto,), column-gutter: 1.2mm, ..rows.at(0).at(0).s.clusters().map(x => if x == "。" { pad(left: -2mm, text(size: 27pt, foreign("ja", x))) } else { let h = hue.at(script-of(x)); block(stroke: (bottom: 2.4pt + h), inset: (bottom: 2.4mm), text(size: 27pt, fill: h, foreign("ja", x))) }))
   v(4mm)
   grid(columns: (1fr,) * 3, column-gutter: 5mm, ..rows.slice(1, 4).enumerate().map(((i, r)) => { text(weight: 700, fill: hue.at(i), r.at(0).b); v(1.8mm); set par(leading: 0.5em); text(size: 10.4pt, r.at(1).b) }))
   v(6mm)
@@ -324,7 +325,7 @@
 // The first ten sentences: | sentence | meaning | reading
 #let draw-sentences(rows, lang) = context {
   let c = color.get().at(1); let half = calc.ceil(rows.len() / 2)
-  let cell(r) = block(width: 100%, stroke: (bottom: 0.6pt + line-grey), inset: (y: 1.6mm), breakable: false, { set par(leading: 0.42em); text(size: 13.4pt, weight: 700, fill: c, foreign(lang, r.at(0).b)); v(1.7mm); if r.len() > 2 { small(emph(r.at(2).b) + h(1.6mm)) }; text(size: 9.8pt, r.at(1).b) })
+  let cell(r) = block(width: 100%, stroke: (bottom: 0.6pt + line-grey), inset: (y: 1.5mm), breakable: false, { set par(leading: 0.42em); text(size: 13.4pt, weight: 700, fill: c, foreign(lang, r.at(0).b)); v(1.7mm); if r.len() > 2 { small(emph(r.at(2).b) + h(1.6mm)) }; text(size: 9.8pt, r.at(1).b) })
   grid(columns: (1fr, 1fr), column-gutter: 7mm, ..range(half).map(i => (cell(rows.at(i)), if i + half < rows.len() { cell(rows.at(i + half)) })).flatten())
 }
 // Lines of a plan: | day | what to do
@@ -340,20 +341,20 @@
 
 // Thirty days to mark: | day | step | what to do
 #let draw-grid(rows, lang) = grid(columns: (1fr,) * 5, column-gutter: 4mm, row-gutter: 0mm, ..rows.enumerate().map(((i, r)) => { let k = kinds.at(r.at(0).s)
-  block(width: 100%, height: 33mm, stroke: (top: 2pt + k.at(0)), inset: (top: 2.6mm), { grid(columns: (1fr, 6.4mm), align: top, big-type(19pt, fill: k.at(1), str(i + 1)), box(width: 6.4mm, height: 6.4mm, stroke: 0.7pt + quiet)); v(2mm); set par(leading: 0.5em); text(size: 10pt, r.at(1).b) }) }))
+  block(width: 100%, height: 34.5mm, stroke: (top: 2pt + k.at(0)), inset: (top: 2.6mm), { grid(columns: (1fr, 6.4mm), align: top, big-type(19pt, fill: k.at(1), str(i + 1)), box(width: 6.4mm, height: 6.4mm, stroke: 0.7pt + quiet)); v(2mm); set par(leading: 0.5em); text(size: 11pt, r.at(1).b) }) }))
 
 // Empty lines to write on: the first row is the head of the table, the second one is an example.
 #let draw-lines(rows, lang) = {
-  let wide = (1fr, 26mm, 26mm)
+  let wide = (1fr, 48mm, 34mm)
   grid(columns: wide, column-gutter: 6mm, ..rows.at(0).map(x => text(weight: 700, x.b)))
   v(2mm)
-  for i in range(14) { block(width: 100%, height: 11.6mm, stroke: (top: if i == 0 { 1.2pt + ink } else { 0.6pt + line-grey }), inset: (top: 3.6mm), if i < rows.len() - 1 { grid(columns: wide, column-gutter: 6mm, ..rows.at(i + 1).map(x => text(font: hand, size: 12pt, fill: pen, x.b))) }) }
+  for i in range(17) { block(width: 100%, height: 11.8mm, stroke: (top: if i == 0 { 1.2pt + ink } else { 0.6pt + line-grey }), inset: (top: 3.6mm), if i < rows.len() - 1 { grid(columns: wide, column-gutter: 6mm, ..rows.at(i + 1).map(x => text(font: hand, size: 12pt, fill: pen, x.b))) }) }
 }
 
 // The six levels: | level | the sentence
 #let draw-stand(rows, lang) = context for (i, r) in rows.enumerate() {
   let (f, c, on) = color.get()
-  block(width: 100%, stroke: (top: 0.6pt + line-grey), inset: (y: 4.4mm), grid(columns: (RAIL, 1fr, 8mm), column-gutter: GAP, align: horizon, box(width: RAIL * (0.42 + 0.116 * i), height: 13mm, fill: f, align(center + horizon, big-type(17pt, fill: on, r.at(0).s))), r.at(1).b, box(width: 6.4mm, height: 6.4mm, stroke: 0.7pt + quiet)))
+  block(width: 100%, stroke: (top: 0.6pt + line-grey), inset: (y: 5.6mm), grid(columns: (RAIL, 1fr, 8mm), column-gutter: GAP, align: horizon, box(width: RAIL * (0.42 + 0.116 * i), height: 13mm, fill: f, align(center + horizon, big-type(17pt, fill: on, r.at(0).s))), r.at(1).b, box(width: 6.4mm, height: 6.4mm, stroke: 0.7pt + quiet)))
 }
 
 // What you do tonight, as five tiles: | kind | a word in a foreign language | what you do
