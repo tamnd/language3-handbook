@@ -358,6 +358,7 @@ A Vietnamese reader knows *Ầu ơ* and finds it out in unit 3. That is no fault
 
 ## Not checked
 
+- *Tu és mecânico ou não?* in unit 13. Seu Raimundo is from Óbidos. In Santarém, the next town with a study, people say *tu* with the verb of *você* (E. P. Ferreira, [O uso dos pronomes tu e você em textos orais da cidade de Santarém](https://repositorio.ufpa.br/server/api/core/bitstreams/34dd8f81-fec3-4227-a071-94e78d37c7e7/content), 110 cases, 21 speakers). So *Tu é* may be nearer to him. We keep *tu és*, because one form is easier for a beginner. Ask the reader from the river.
 - Nobody who grew up with Portuguese has read this plan. Before a book is printed, a reader from Manaus or Belém must read it. Look first at *tu* with its verb between Raimundo and Socorro, at *você* to a guest, at *bora*, *égua* and *mana*, and at the names.
 - The forms of Portugal come from general knowledge and Wikipedia. A reader from Portugal must check them.
 - A person from Cần Thơ must check the feast for a baby of one month, and the first line of the lullaby.
