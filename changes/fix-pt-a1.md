@@ -1,3 +1,0 @@
-- Changed: units 4 to 10 of the first Portuguese book for English, Vietnamese and Chinese speakers, after a second reading: the way in unit 7 can be followed, Bia keeps saying *tu* to Hải after unit 6 and says *a senhora* to Dona Socorro, and more exercises have one clear answer. In the English version several sound hints are better.
-- Changed: the first Portuguese book now writes the article before a first name after a preposition, as in *o caderno da Bia*. Unit 6 says that some people leave it out.
-- Changed: in units 11 to 20 of the English version Bia says *tu* to Hải too.
