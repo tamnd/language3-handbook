@@ -1,0 +1,32 @@
+id: vi/face-quay
+file: face-quay.svg
+title: 'Notionists: the woman at the bank'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the woman at the bank: a young woman with black hair tied up, a white shirt and a black tie.'
+  vi: 'Hình vẽ nét cô nhân viên ngân hàng: cô gái trẻ tóc đen búi cao, mặc áo sơ mi trắng, thắt cà vạt đen.'
+  zh: 银行职员（线条画）：黑发盘起来的年轻女人，穿白衬衫，系黑领带。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '29'
+  body: '20'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 4789ad21993e41ed638aed400a5bcc88d3fc5662afd7f3c2581ac5a92fa4a908
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: vi/body-tam
+file: body-tam.svg
+title: 'Notionists: Cậu Tám'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a scarf; own drawing of a hat of leaves
+width: 1334
+height: 1581
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cậu Tám: a farmer of about 40 with a hat of leaves and a striped cloth round his neck.'
+  vi: 'Hình vẽ nét Cậu Tám: người nông dân khoảng 40 tuổi, đội nón lá, quàng khăn rằn.'
+  zh: Cậu Tám（线条画）：四十岁左右的农民，戴斗笠，脖子上围着格子布。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '06'
+  body: '21'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: e502a99bd2742d4d1200d8dae21ace324e422cee42d31ca94bbae13dfde4d404
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: de/face-emil-happy
+file: face-emil-happy.svg
+title: 'Notionists: Emil'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; smaller body and a lower face for a child; drawn in another size; own drawing of freckles
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Emil: a boy of about 8 with untidy light hair and a school backpack, who raises one finger. The face is happy.'
+  vi: 'Hình vẽ nét Emil: cậu bé khoảng 8 tuổi, tóc sáng màu bù xù, đeo cặp sách, giơ một ngón tay. Vẻ mặt vui.'
+  zh: Emil（线条画）：八岁左右的男孩，浅色头发乱蓬蓬的，背着书包，竖着一根手指。表情高兴。
+people: 'no'
+language: de
+role: face
+mood: happy
+options:
+  hair: '42'
+  body: '01'
+  nose: '13'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 2eb8c81dcbdf4c4ce27da25be511b66824fd9b32014d154cdd76673c5f986b53
+retrieved: '2026-12-31'

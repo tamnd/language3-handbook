@@ -1,0 +1,23 @@
+id: en/body-app
+file: body-app.svg
+title: 'Drawing: the app'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 854
+height: 895
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the app: a telephone with a friendly face on the screen.'
+  vi: 'Hình vẽ nét ứng dụng dịch: chiếc điện thoại có khuôn mặt vui vẻ trên màn hình.'
+  zh: 翻译软件（线条画）：屏幕上有一张笑脸的手机。
+people: 'no'
+language: en
+role: body
+mood: normal
+sha256: 98b861d1ca9dd0d3d77d70bc7d19d71b11c49594f14b806459c7e0ac63d01dd7
+retrieved: '2026-12-31'

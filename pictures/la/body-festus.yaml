@@ -1,0 +1,32 @@
+id: la/body-festus
+file: body-festus.svg
+title: 'Notionists: Festus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of the clothes; own lines of age
+width: 1346
+height: 1418
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Festus: a bald man of about 52 with a sad face and a plain tunic.'
+  vi: 'Hình vẽ nét Festus: người đàn ông hói khoảng 52 tuổi, vẻ mặt buồn, mặc áo dài La Mã đơn giản.'
+  zh: Festus（线条画）：五十二岁左右的秃头男人，表情忧愁，穿朴素的古罗马长衣。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: bald
+  body: tunic
+  nose: '19'
+  brows: '13'
+  eyes: '04'
+  lips: '18'
+sha256: 33b8805297c77e9984f100e29a86d9eb657684bacbb8699195eef6901b43ab09
+retrieved: '2026-12-31'

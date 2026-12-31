@@ -1,0 +1,32 @@
+id: de/face-jana-surprised
+file: face-jana-surprised.svg
+title: 'Notionists: Jana'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of an apron; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Jana: a woman of about 41 with light hair in a loose knot, a pencil behind the ear and an apron, with a small smile. The face is surprised.'
+  vi: 'Hình vẽ nét Jana: người phụ nữ khoảng 41 tuổi, tóc sáng màu búi lỏng, bút chì cài sau tai, mặc tạp dề, cười nhẹ. Vẻ mặt ngạc nhiên.'
+  zh: Jana（线条画）：四十一岁左右的女人，浅色头发松松地盘起，耳后夹着铅笔，围着围裙，微微笑着。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+options:
+  hair: '57'
+  body: '21'
+  nose: '13'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: d29b294cb84526d326473c50a2c4a51f3c4cd6a9f115514c89561fa9bb8d8e73
+retrieved: '2026-12-31'

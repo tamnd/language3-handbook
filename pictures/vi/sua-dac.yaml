@@ -1,0 +1,22 @@
+id: vi/sua-dac
+file: sua-dac.svg
+title: 'Drawing: condensed-milk'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a can of thick sweet milk that runs over the edge.'
+  vi: 'Biểu tượng: một lon sữa đặc, sữa chảy qua miệng lon.'
+  zh: 图标：一罐炼乳，炼乳从罐口流下来。
+people: 'no'
+language: vi
+role: icon
+sha256: 1b8519c0ae89da72f7f267b297c18a10b2af89b1dc105bb9bafa7da6b45fb516
+retrieved: '2026-12-31'

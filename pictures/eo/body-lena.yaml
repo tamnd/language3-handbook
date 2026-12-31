@@ -1,0 +1,34 @@
+id: eo/body-lena
+file: body-lena.svg
+title: 'Notionists: Lena'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; brows moved up
+width: 1575
+height: 1433
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lena: a woman of about 60 with short light hair, round glasses and a jumper, who points at each word.'
+  vi: 'Hình vẽ nét Lena: người phụ nữ khoảng 60 tuổi, tóc sáng màu ngắn, đeo kính tròn, mặc áo len, giơ ngón tay đọc từng chữ.'
+  zh: 莱娜（线条画）：六十岁左右的女人，浅色短发，戴圆眼镜，穿毛衣，竖着手指逐字念。
+people: 'no'
+language: eo
+role: body
+mood: normal
+options:
+  hair: '04'
+  body: '21'
+  nose: '13'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  glasses: '11'
+  gesture: pointLongArm
+sha256: 6b58db4ad3633567d5fb994ed17a9d892c0390c333e0fceb5321c7cdd39779e4
+retrieved: '2026-12-31'
