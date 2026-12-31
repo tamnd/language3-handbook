@@ -243,6 +243,23 @@ def inline(text, before=""):
     return out
 
 
+# The marks that stand right after a word, without a space.
+CLOSING = re.compile(r"[।॥.,:;?!…”’)។៕៖]+")
+
+
+def closed(parts):
+    """The same parts, but a word with a reading also has the marks after it: (word, reading, marks). A reading can be wider than its word, and then the marks stay at the word and not at the end of the reading."""
+    out = []
+    for kind, v in parts:
+        m = CLOSING.match(v) if kind == "text" and out and out[-1][0] == "ruby" else None
+        if m:
+            out[-1] = ("ruby", (*out[-1][1][:2], m[0]))
+            v = v[m.end():]
+        if v or kind != "text":
+            out.append((kind, v))
+    return out
+
+
 def plain(text, breaks=False):
     """The text without marks, without readings, and without the breaks between Khmer words."""
     text = plain_parts(inline(text))
