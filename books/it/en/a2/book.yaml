@@ -25,3 +25,4 @@ people:
   sconti: {name: Sconti, age: 45, voice: m2, about: "An engineer with a tape measure. He compares everything with everything, and he writes the prices beside it."}
   madre: {name: Lin Mei, age: 52, voice: f3, about: "The mother of Wen, in Prato. She counts too. She was proud of a manager who did not exist, and now she is proud of a real one."}
   dottore: {name: Il dottore, age: 60, voice: m1, about: "Doctor Lojacono speaks only in commands, and he writes so that nobody can read it. All the town obeys, except the count."}
+  archivista: {name: L'archivista, age: 49, voice: f4, about: "She keeps old films in Rome. To see one you need a permission, and to get a permission you need her."}
