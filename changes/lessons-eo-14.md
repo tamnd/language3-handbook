@@ -1,0 +1,2 @@
+- Added: Units 7 to 12 of the fourth Esperanto book for English speakers, *The first page* (level B1): nine reasons not to fly, a night between two gates, a market with closed eyes, twenty minutes of greetings, a house that the sea has taken, and a talk in the dark. Unit 12 is a review with a test. The talks and reading texts of these units bring 8 to 15 more words each.
+- Changed: The plan of the fourth Esperanto book (`books/eo/story-b1-2.md`) shows the words of units 7 to 12, the count of words to know, and the sources for the coast of Togo, the rain and the greetings.

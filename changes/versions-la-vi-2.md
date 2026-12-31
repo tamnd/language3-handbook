@@ -1,0 +1,1 @@
+- Added: units 4 to 10 of the Latin book for Vietnamese speakers, written for them and not translated. Units 1 to 3 have the same new words as the English version.
