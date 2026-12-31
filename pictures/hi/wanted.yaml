@@ -35,3 +35,7 @@ word-haath: {show: "an icon: a hand", search: [icon]}
 word-aankh: {show: "an icon: an eye", search: [icon]}
 word-davaa: {show: "an icon: a pill", search: [icon]}
 word-aspataal: {show: "an icon: a hospital", search: [icon]}
+word-baarish: {show: "an icon: a cloud with rain", search: [icon]}
+word-bijlii: {show: "an icon: a flash of lightning", search: [icon]}
+word-barf: {show: "an icon: a snowflake", search: [icon]}
+word-havaa: {show: "an icon: the wind", search: [icon]}
