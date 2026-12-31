@@ -1,0 +1,1 @@
+- Added: the levels of German, A1 to C2, the plan of the first German book, and its units 1 to 3 for English speakers.
