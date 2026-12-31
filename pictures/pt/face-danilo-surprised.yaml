@@ -1,0 +1,33 @@
+id: pt/face-danilo-surprised
+file: face-danilo-surprised.svg
+title: 'Notionists: Danilo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cloth; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Danilo: a man of about 33 with short curls, round glasses, a shirt with pens and a cloth over his shoulder. The face is surprised.'
+  vi: 'Hình vẽ nét Danilo: người đàn ông khoảng 33 tuổi, tóc xoăn ngắn, đeo kính tròn, áo sơ mi cài bút, vắt khăn trên vai. Vẻ mặt ngạc nhiên.'
+  zh: Danilo（线条画）：三十三岁左右的男人，短卷发，戴圆眼镜，衬衫口袋插着笔，肩上搭着布。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '31'
+  body: '25'
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 7c92db2495bcca22496ef7df5fdfdd8265c3c84d4e814b7d11124bfdb2b3dacc
+retrieved: '2026-12-31'

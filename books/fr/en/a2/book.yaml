@@ -1,0 +1,27 @@
+name: fr-from-en-a2
+target: fr
+learner: en
+level: A2
+own_name: Français
+title: French for English speakers
+subtitle: The name with six letters
+state: draft
+cover: cover
+# The voices speak the French of France. Josette has the sound of Marseille, Awa that of Dakar, Monsieur Claes that of Brussels, Madame Rochat that of Lausanne.
+narrator: helene
+about: "This book teaches the French that people speak in France today. Notes say what is different in Marseille, and in Belgium, Switzerland and Québec. Le Panier, the old quarter of Marseille, is real. The print shop, the café, their street and all people are invented."
+people:
+  vy: {name: Vy, age: 26, voice: f1, about: "She comes from Huế in Vietnam and sets metal letters. She has the job now. She believed everything, and now she believes nothing without two witnesses."}
+  josette: {name: Josette, age: 63, voice: f3, about: "The print shop is hers. She tells very well how things were. When somebody asks what happened, she speaks about the weather."}
+  riri: {name: Riri, age: 71, voice: m1, about: "He sets the letters and plays the accordion. He says seven words a day now. He answers the exact question, and not one word more."}
+  helene: {name: Hélène, age: 38, voice: f2, about: "Her café is opposite the shop. She has learned to listen, and now she repeats everything correctly. This is worse."}
+  hugo: {name: Hugo, age: 18, voice: m2, about: "Josette's grandson brings the orders by bicycle. He has been on time since June, and he tells everybody."}
+  awa: {name: Awa, age: 34, voice: f4, about: "She comes from Dakar and brings the post. She says what she sees, one time. Then it is your problem."}
+  claes: {name: Monsieur Claes, age: 52, voice: m3, about: "He is from Brussels and sells cheese at the market. He has a card that nobody else has."}
+  haddad: {name: Monsieur Haddad, age: 45, voice: m3, about: "His pharmacy is at number 8. He knows many friends of friends."}
+  fanny: {name: Fanny, age: 24, voice: f4, about: "She sells shoes near the port. She is never rude about them. When a pair is ugly, she calls it interesting."}
+  nadia: {name: Nadia, age: 29, voice: f4, about: "She works at the reception of a hotel in Brussels, at night. She says each number one time, and it is right."}
+  samir: {name: Samir, age: 41, voice: m3, about: "He is the conductor of the night train. He has a list for lost things, and he has never seen it empty."}
+  aissatou: {name: Aïssatou, age: 61, voice: f3, about: "She is Awa's mother and lives in Dakar. She was a teacher. On the screen of her telephone she sees everything, also what you hide."}
+  odile: {name: Odile, age: 67, voice: f3, about: "She sells old books at the market. They are cleaner than those of Félix. She says so to each client."}
+  felix: {name: Félix, age: 35, voice: m3, about: "He sells old books beside Odile, for less. He has read the bad ones two times."}

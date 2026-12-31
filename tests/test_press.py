@@ -160,6 +160,7 @@ class Order(unittest.TestCase):
             "fr": "un_ami la_baguette ça le_café c'est_ça la_clé l'eau l'école une_lettre le_livre un_nœud non l'œuf l'ordre où une_page du_pain",
             "pt": "a_água amigo a_avó o_avô cá o_café a_irmã_mais_velha o_irmão a_mãe não o_nariz o_pão o_pau a_rede tu",
             "it": "l'acqua un'amica l'amico il_biglietto il_caffè c'è chi la_città gli_gnocchi i_guanti il_libro lo_zio",
+            "de": "der_Apfel arbeiten backen die_Bäckerei das_Brot die_Straße der_Teig die_Tür eine_Zeitung zu",
             "ko": "가 가나 각 까 나 물 사과 우유",
             "en": "bus_driver bye my Sunday to_go",
             "hi": "अंक अच्छा आप एक कंबल कमल कल काम किताब की क्या क्षमा खाना ज़रा जल जाना हंस हँस",
@@ -224,6 +225,12 @@ class Script(unittest.TestCase):
                     self.assertIn("Own3", z.read("book/book.css").decode())
                     self.assertIn('<ruby><span class="base">', z.read("book/unit-01.xhtml").decode())
             self.assertIn(font, OWN[target].values())
+
+    def test_a_mark_stays_at_its_word_and_not_at_the_end_of_a_wide_reading(self):
+        parts = [("ruby", ("है", "hai")), ("text", "। "), ("ruby", ("ये", "ye")), ("text", " वह")]
+        self.assertEqual(lesson.closed(parts), [("ruby", ("है", "hai", "।")), ("text", " "), ("ruby", ("ये", "ye")), ("text", " वह")])
+        self.assertIn(', after: "', Writer(Book(ROOT / "tests/books/hi/en/a1")).write())
+        self.assertNotIn(', after: "', Writer(Book(ROOT / "books/ja/en/a1")).write())
 
 
 class Pages(unittest.TestCase):

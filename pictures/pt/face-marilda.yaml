@@ -1,0 +1,33 @@
+id: pt/face-marilda
+file: face-marilda.svg
+title: 'Notionists: Marilda'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Marilda: a woman of about 50 with dark curls, large glasses and a telephone in her hand.'
+  vi: 'Hình vẽ nét Marilda: người phụ nữ khoảng 50 tuổi, tóc xoăn sẫm màu, đeo kính to, cầm điện thoại.'
+  zh: Marilda（线条画）：五十岁左右的女人，深色卷发，戴大眼镜，手里拿着电话。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '20'
+  body: '25'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+  glasses: '03'
+sha256: ea4b3ffe18ec388cc4d246d856d8466cbbe51b782c8f9c8d04f41c7aaaae78e9
+retrieved: '2026-12-31'
