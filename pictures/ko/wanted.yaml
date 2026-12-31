@@ -84,3 +84,6 @@ word-gicha: {show: "an icon: a train", search: [icon]}
 word-pyo: {show: "an icon: a ticket", search: [icon]}
 word-gureum: {show: "an icon: a cloud", search: [icon]}
 word-naembi: {show: "an icon: a hot pot", search: [icon]}
+word-saengseon: {show: "an icon: a fish", search: [icon]}
+word-yachae: {show: "an icon: a carrot", search: [icon]}
+word-guk: {show: "an icon: a hot bowl of soup", search: [icon]}
