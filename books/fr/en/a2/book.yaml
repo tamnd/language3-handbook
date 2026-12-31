@@ -30,3 +30,4 @@ people:
   meteo: {name: La météo, age: 40, voice: f4, about: "She reads the weather on the radio. She is sorry about each cloud."}
   costa: {name: Madame Costa, age: 45, voice: f4, about: "She is a plumber and works at night. She asks exact questions. The pipe answers sooner than the client."}
   machine: {name: La machine, age: 6, voice: f1, about: "She gives out money at the bank. She is the only one who works on Sunday, and she says what she does."}
+  fabre: {name: Madame Fabre, age: 50, voice: f2, about: "She sits at the counter of the town hall, alone. She says *nous* and means herself."}
