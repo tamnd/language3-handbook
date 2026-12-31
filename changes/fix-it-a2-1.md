@@ -1,0 +1,1 @@
+- Fixed: units 1 to 6 of the second Italian book for English speakers have the rules that a second reader missed (*abbiamo*, *-uto*, *giocavo*), clearer questions, and a telephone line on the poster.
