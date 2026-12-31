@@ -34,3 +34,5 @@ people:
   alcides: {name: Seu Alcides, age: 74, voice: m1, about: "Ông sống một mình ở đầu bên kia của Belém. Ông bán tàu đã mười năm mà không gỡ tin rao. Nhờ thế nhà có khách, và có bánh ngọt."}
   duda: {name: Duda, age: 9, voice: f1, about: "Em bưng một con tàu gỗ nhỏ đi giữa đám đông lớn nhất bang Pará mà không làm rơi. Câu nào em cũng trả lời một lần, và không đợi hết ồn."}
   vizinho: {name: Vizinho, age: 60, voice: m1, about: "Bác hàng xóm ở tầng trên nhà Bia. Từ ngày Bia có quyển sổ, bác chưa đêm nào ngủ ngon."}
+  celia: {name: Professora Célia, age: 49, voice: f2, about: "Cô giáo của Bia. Cô có một cái đồng hồ, và dùng đến nó. Cô chưa đi sông bao giờ."}
+  caio: {name: Caio, age: 10, voice: f1, about: "Em ngồi bàn đầu. Người khác chỉ nghĩ trong đầu, còn em thì hỏi."}
