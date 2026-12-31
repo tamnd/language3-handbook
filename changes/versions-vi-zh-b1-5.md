@@ -1,0 +1,1 @@
+- Added: units 7 to 12 of the second Vietnamese B1 book for Chinese speakers: advice for "a friend", the letter read aloud beside the bread, a tree in the middle of the road, four minutes of silence in a podcast, a father who does not agree, and a vote. The mistakes, the hints and the culture notes are new for this version.

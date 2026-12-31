@@ -1,0 +1,33 @@
+id: hi/body-daakiyaa
+file: body-daakiyaa.svg
+title: 'Notionists: the postman'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a bag
+width: 1349
+height: 1424
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the postman: a man of about 50 with a cap, a black moustache, a shirt with pens and a full bag.'
+  vi: 'Hình vẽ nét người đưa thư: người đàn ông khoảng 50 tuổi, đội mũ, ria mép đen, mặc áo sơ mi cài bút, đeo túi đầy thư.'
+  zh: 邮递员（线条画）：五十岁左右的男人，戴帽子，留黑色小胡子，衬衫口袋里插着笔，背着满满的邮包。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: hat
+  body: '25'
+  nose: '10'
+  brows: '06'
+  eyes: '05'
+  lips: '14'
+  beard: '10'
+sha256: e78e6d270eb00fea8fec15971e4628ef86bcaecfd2b2a497d517a47d16f88f29
+retrieved: '2026-12-31'

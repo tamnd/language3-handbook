@@ -14,10 +14,10 @@ focus:
 - 0.5
 alt:
   en: 'Icon: a heart.'
-  vi: 'Biểu tượng: một trái tim.'
+  vi: 'Biểu tượng: trái tim.'
   zh: 图标：一颗心。
 people: 'no'
 language: hi
 role: icon
-sha256: 312dee73d1d969631d5498012f619ccf4edbdf31e1be3e65af4f4f1b3ac1b2dd
+sha256: 28e3a9cbf615f506d784ec401652768bf74d0be86f1b3a3a70703b880898e77f
 retrieved: '2026-12-31'
