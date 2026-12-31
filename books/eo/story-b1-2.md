@@ -129,7 +129,7 @@ Walter speaks in most units now, and he has a voice of his own: `m4`. The table 
 
 ## Faces
 
-These people of the book have no drawing yet: Edith, Dev, Walter (he is also *najbaro* in unit 18 of `b1-1`), Lena, Priya, Iara and Ama. They stand in `pictures/eo/wanted.yaml`.
+These people of the book have no drawing yet: Edith, Dev, Walter (he is also *najbaro* in unit 18 of `b1-1`), Lena, Priya, Iara and Ama. Three small roles of older books have none either: *paciento* (A2 and `b1-1`), *Zofia* (A2) and *viro*, the man from Lyon (`b1-1`). They stand in `pictures/eo/wanted.yaml`.
 
 ## To check before writing
 
