@@ -18,3 +18,4 @@ people:
   marek: {name: Marek, age: 47, voice: m2, about: "He has a small hotel in Białystok and a large voice. In each book he looks for the bad man."}
   rozo: {name: Rozo, age: 74, voice: f4, about: "She lives in Potsdam and has quarrelled with Petro for sixty years. She wants a flat of her own, but only next to his."}
   lena: {name: Lena, age: 61, voice: f3, about: "She learned Esperanto late, letter by letter. Now she stands between two people who do not understand each other."}
+  kofi: {name: Kofi, age: 36, voice: m1, about: "He comes from Lomé and lives in Leeds. He has a podcast, and he waits until people say more than they wanted to say."}
