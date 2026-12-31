@@ -1,0 +1,33 @@
+id: hi/face-rikshaa2-surprised
+file: face-rikshaa2-surprised.svg
+title: 'Notionists: दूसरा रिक्शा वाला'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a small cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of दूसरा रिक्शा वाला: a man of about 45 with a short beard, a small cap and a waistcoat, who shows the way. The face is surprised.'
+  vi: 'Hình vẽ nét दूसरा रिक्शा वाला (người lái xe kéo khác): người đàn ông khoảng 45 tuổi, râu ngắn, đội mũ nhỏ, mặc áo gi lê, giơ tay mời đi trước. Vẻ mặt ngạc nhiên.'
+  zh: दूसरा रिक्शा वाला（另一个车夫）（线条画）：四十五岁左右的男人，短胡子，戴小帽，穿马甲，伸手请别人先走。表情惊讶。
+people: 'no'
+language: hi
+role: face
+mood: surprised
+options:
+  hair: '13'
+  body: '05'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: 08
+sha256: 60da24fd48605d6557ae7efb16ca47854c2b913566c3e7c4879fb5dea167df9f
+retrieved: '2026-12-31'

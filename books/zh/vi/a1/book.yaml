@@ -12,5 +12,6 @@ people:
   xiaolan: {name: 小兰 Xiǎolán, age: 34, voice: f1, about: "Tiểu Lan trông tiệm phở của bố và không muốn đổi thứ gì. Hễ có chuyện, chị lại bảo là không có gì."}
   xiaomei: {name: 小梅 Xiǎoméi, age: 27, voice: f2, about: "Tiểu Mai là em gái, đứng bếp. Cô luôn cho nhiều ớt hơn khách gọi. Cô đang có một kế hoạch và chưa kể với ai."}
   tom: {name: 汤姆 Tāngmǔ, age: 30, voice: m1, about: "Tom là người Anh, sang Nam Ninh dạy tiếng Anh. Không hiểu thì anh cứ nói “được”. Anh đã lỡ khoe với mẹ là mình nói được tiếng Trung."}
-  wang: {name: 王叔叔 Wáng shūshu, age: 68, voice: m2, about: "Chú Vương chưa đến."}
+  wang: {name: 王叔叔 Wáng shūshu, age: 68, voice: m2, about: "Chú Vương có một từ cửa miệng, và đó không phải là “đúng”."}
+  chen: {name: 陈阿姨 Chén āyí, age: 60, voice: f3, about: "Dì Trần ngày nào cũng ghé ăn. Ai dì cũng hỏi, chuyện gì dì cũng hỏi, và nghe rồi là nhớ mãi."}
   guest: {name: 客人 kèrén, voice: m2}
