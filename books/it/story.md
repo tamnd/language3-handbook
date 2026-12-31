@@ -71,7 +71,7 @@ The cinema has one hall with 120 seats, a bar with four tables, a cabin above th
 
 Small parts. If one of them must speak in a `talk`, add the person to `book.yaml`.
 
-- *Chen Mei*, 52, the mother of Wen. First on the telephone, then in unit 13 in the best coat of Prato. She counts too.
+- *Lin Mei*, 52, the mother of Wen. First on the telephone, then in unit 13 in the best coat of Prato. She counts too.
 - *Ingegner Sconti*, 45, who buys for a supermarket. *Sconti* is "discounts". He is polite, he has a metre in his hand, and he is no villain.
 - *Una turista*, in unit 3, who sits in seat 7.
 - *La farmacista*, unit 15.
