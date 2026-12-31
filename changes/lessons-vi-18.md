@@ -3,3 +3,4 @@
 - Added: Unit 9 of the first Vietnamese B2 book for English speakers: *không chỉ ... mà còn*, a contest between an interpreter and a machine, and two versions of clause twelve that rent two different things.
 - Added: Unit 10 of the first Vietnamese B2 book for English speakers: *được cho là*, *theo*, a rumour that loses three words in four houses, and a man who says whose mistake it was.
 - Added: Unit 11 of the first Vietnamese B2 book for English speakers: old sayings and their second half, a bowl of fish sauce on a clean shirt, and a bed between two lifts.
+- Added: Unit 12 of the first Vietnamese B2 book for English speakers: three articles on one page, *theo A thì, còn B thì cho rằng*, a sketch of a door with a fish, and a woman who has no glasses.
