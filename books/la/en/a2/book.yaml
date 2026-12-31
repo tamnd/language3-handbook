@@ -7,7 +7,6 @@ title: Latin for English speakers
 subtitle: A pot with a name
 state: draft
 cover: cover
-cover_size: 60
 people:
   felix: {name: Fēlīx, age: 23, voice: m1, about: "He comes from Gades in Hispania and works in the tavern. He learned to read this summer, and now he reads everything, aloud."}
   tacita: {name: Tacita, age: 20, voice: f1, about: "She was a slave in the tavern until yesterday. Her name means silent, and she talks all day. She does not know where she was born."}
