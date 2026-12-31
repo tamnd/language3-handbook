@@ -1,0 +1,1 @@
+- Added: units 1 to 3 of the Italian course for Vietnamese speakers and for Chinese speakers, with their own notes on sounds, gender and the small words.

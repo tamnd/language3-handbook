@@ -1,1 +1,0 @@
-- Added: Units 7 to 12 of the second Latin course book of level B1 for English speakers, "The last page": a queue wants better sentences in the book, somebody corrects them at night, the youngest daughter of the fish seller marries without her ring, the doctor is ill, the raven finds an echo, a trial in the tavern finds nobody, and a man without a name sleeps in Hilara's own bed.
