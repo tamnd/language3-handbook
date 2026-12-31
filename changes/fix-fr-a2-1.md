@@ -1,1 +1,0 @@
-- Fixed: French A2 for English speakers, units 1 to 6, after a second reading: the order of a telephone call, the endings *-ais* and *-ait*, the rule for *être*, a wrong key about the song, and *vous* in a question to anybody.
