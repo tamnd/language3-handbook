@@ -23,3 +23,4 @@ people:
   thay: {name: Thầy Phong, age: 45, voice: m2, about: "The teacher of the school. He carries a round table to the alley and does not say what he thinks himself."}
   lan: {name: Lan, age: 18, voice: f2, about: "She is at the school of drawing. She looks for the layers under the paint, and she finds somebody for each essay."}
   banam: {name: Bà Năm, age: 71, voice: f3, about: "The mother of Minh. She lives above the café and sees everything. In this book she also waters it."}
+  ti: {name: Tí, age: 8, voice: f1, about: "The son of chị Thu. He sells information, and he asks what the words of the big people mean."}
