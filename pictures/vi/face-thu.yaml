@@ -1,0 +1,32 @@
+id: vi/face-thu
+file: face-thu.svg
+title: 'Notionists: Chị Thu'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a measuring tape
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Chị Thu: a woman of about 44 with long dark hair, a flowered blouse and a tape measure round her neck.'
+  vi: 'Hình vẽ nét Chị Thu: người phụ nữ khoảng 44 tuổi, tóc sẫm màu dài, mặc áo hoa, đeo thước dây quanh cổ.'
+  zh: Chị Thu（线条画）：四十四岁左右的女人，深色长发，穿花上衣，脖子上挂着软尺。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '36'
+  body: '15'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 4dba45a274880d9e54879689b8756b201aba7afbbb12fb67ed7b6d8d058d77bd
+retrieved: '2026-12-31'

@@ -1,0 +1,32 @@
+id: fr/face-simone-happy
+file: face-simone-happy.svg
+title: 'Notionists: Simone'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a scarf
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Simone: a woman of about 64 with short silver hair, a black coat and a striped scarf. The face is happy.'
+  vi: 'Hình vẽ nét Simone: người phụ nữ khoảng 64 tuổi, tóc bạc ngắn, mặc áo khoác đen, quàng khăn sọc. Vẻ mặt vui.'
+  zh: Simone（线条画）：六十四岁左右的女人，银色短发，穿黑色大衣，围着条纹围巾。表情高兴。
+people: 'no'
+language: fr
+role: face
+mood: happy
+options:
+  hair: '11'
+  body: 08
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: c6ca9e497aedceeaaa793d6f4130fbb4f8622e96c018f63866338d96a52c112e
+retrieved: '2026-12-31'

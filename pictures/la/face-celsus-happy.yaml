@@ -1,0 +1,32 @@
+id: la/face-celsus-happy
+file: face-celsus-happy.svg
+title: 'Notionists: Celsus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; drawn in another size; own drawing of the clothes; own drawing of a box
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Celsus: a very short man of about 40 with a calm face, who holds a round box for book rolls. The face is happy.'
+  vi: 'Hình vẽ nét Celsus: người đàn ông rất thấp khoảng 40 tuổi, nét mặt điềm tĩnh, ôm hộp tròn đựng cuộn sách. Vẻ mặt vui.'
+  zh: Celsus（线条画）：四十岁左右的小个子男人，神情平静，抱着装书卷的圆盒子。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '49'
+  body: tunic
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 7373b422ab555654079b4cbbc768ddcdc16dbd4bb47d2f91e05c2e1d5e97c326
+retrieved: '2026-12-31'

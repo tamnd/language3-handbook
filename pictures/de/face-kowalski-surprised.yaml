@@ -1,0 +1,33 @@
+id: de/face-kowalski-surprised
+file: face-kowalski-surprised.svg
+title: 'Notionists: Herr Kowalski'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of an apron; own drawing of a paper cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Herr Kowalski: a broad man of about 64 with a short grey beard, a baker''s cap and an apron. The face is surprised.'
+  vi: 'Hình vẽ nét Herr Kowalski: người đàn ông to lớn khoảng 64 tuổi, râu bạc ngắn, đội mũ thợ làm bánh, mặc tạp dề. Vẻ mặt ngạc nhiên.'
+  zh: Herr Kowalski（线条画）：六十四岁左右的魁梧男人，花白短胡子，戴面包师的帽子，围着围裙。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+options:
+  hair: '05'
+  body: '13'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: be751490c05771af4112ad8ed7a841a782b1ab4faca626eb4aac9d27eb1f35b3
+retrieved: '2026-12-31'

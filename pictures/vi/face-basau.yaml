@@ -1,0 +1,32 @@
+id: vi/face-basau
+file: face-basau.svg
+title: 'Notionists: Bà Sáu'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the eyes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bà Sáu: a woman of about 78 with white hair in a high knot and a plain blouse, who laughs.'
+  vi: 'Hình vẽ nét Bà Sáu: bà cụ khoảng 78 tuổi, tóc trắng búi cao, mặc áo trơn, đang cười.'
+  zh: Bà Sáu（线条画）：七十八岁左右的老太太，白发高高盘起，穿素色上衣，笑得很开心。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '48'
+  body: '21'
+  nose: 08
+  brows: '12'
+  eyes: closed
+  lips: '25'
+sha256: f12349b029928d863e2dd9194f81e87b107675349f5aae40caf9af23346aedb4
+retrieved: '2026-12-31'

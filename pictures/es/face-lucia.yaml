@@ -1,0 +1,32 @@
+id: es/face-lucia
+file: face-lucia.svg
+title: 'Notionists: Lucía Campos'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lucía Campos: a woman of about 38 with dark hair to the shoulders, a light jacket and a telephone in her hand.'
+  vi: 'Hình vẽ nét Lucía Campos: người phụ nữ khoảng 38 tuổi, tóc sẫm màu ngang vai, mặc áo khoác sáng màu, cầm điện thoại.'
+  zh: Lucía Campos（线条画）：三十八岁左右的女人，深色头发到肩膀，穿浅色外套，手里拿着电话。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: '02'
+  body: 09
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: e8d157e6e0bae08ff462bc9fb5c7845075ea495259034d3f0bc20cdb00287582
+retrieved: '2026-12-31'
