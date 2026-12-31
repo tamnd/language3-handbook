@@ -14,10 +14,10 @@ focus:
 - 0.5
 alt:
   en: 'Icon: a cloud with rain.'
-  vi: 'Biểu tượng: đám mây có mưa.'
+  vi: 'Biểu tượng: mây và mưa.'
   zh: 图标：下雨的云。
 people: 'no'
 language: hi
 role: icon
-sha256: 87b26b17df248c1863be81a1798933ccb5ad42b41afd2ffdef4a38c987588c5f
+sha256: b1ca6c313d7b6dfb061895c2c8125671989ebd81fa8c5f9086c3f4c09ef4187c
 retrieved: '2026-12-31'

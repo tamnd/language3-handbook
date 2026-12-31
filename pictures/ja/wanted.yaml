@@ -47,3 +47,12 @@ word-fuyu: {show: "an icon: a snowflake", search: [icon]}
 word-uta: {show: "an icon: music notes", search: [icon]}
 word-ryouri: {show: "an icon: a pot", search: [icon]}
 word-inu: {show: "an icon: a dog", search: [icon]}
+word-ame: {show: "an icon: a cloud with rain", search: [icon]}
+word-denwa: {show: "an icon: a telephone", search: [icon]}
+word-hikouki: {show: "an icon: an airplane", search: [icon]}
+word-te: {show: "an icon: a hand", search: [icon]}
+word-me: {show: "an icon: an eye", search: [icon]}
+word-byouin: {show: "an icon: a hospital", search: [icon]}
+word-kazoku: {show: "an icon: three people", search: [icon]}
+word-shashin: {show: "an icon: a picture of mountains", search: [icon]}
+word-uma: {show: "an icon: the head of a horse", search: [icon]}

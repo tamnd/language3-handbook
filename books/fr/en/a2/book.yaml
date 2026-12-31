@@ -28,3 +28,7 @@ people:
   rochat: {name: Madame Rochat, age: 80, voice: f3, about: "She lives in Lausanne and was a client once. She has eighty-eight boxes, and she has never thrown a paper away."}
   bruno: {name: Bruno, age: 50, voice: m3, about: "He teaches the accordion in videos. All is easy for him. He has never heard a pupil."}
   meteo: {name: La météo, age: 40, voice: f4, about: "She reads the weather on the radio. She is sorry about each cloud."}
+  costa: {name: Madame Costa, age: 45, voice: f4, about: "She is a plumber and works at night. She asks exact questions. The pipe answers sooner than the client."}
+  machine: {name: La machine, age: 6, voice: f1, about: "She gives out money at the bank. She is the only one who works on Sunday, and she says what she does."}
+  fabre: {name: Madame Fabre, age: 50, voice: f2, about: "She sits at the counter of the town hall, alone. She says *nous* and means herself."}
+  simone: {name: Simone, age: 64, voice: f1, about: "She set letters at the shop and wrote the songs. For forty-one years she has lived in Montréal, and waited for one word."}
