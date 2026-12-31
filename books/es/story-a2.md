@@ -24,7 +24,7 @@ The first book was about people who hide their voice. This one is about people w
 | **Fermín**, 68 | to start the programme again | He has learned to say *no sé*. He says it even when he knows. | In unit 19 of the first book he told Ofelia that he was afraid to ask. He did not say of what. |
 | **Nora**, 39 | nothing, she says | She corrects before she listens. | A girl of nine: herself. |
 
-Small parts: *Luz María*, 7, who has her eighth birthday in unit 18 and wants the prize for herself. *Beto*, *Marisol*, *Memo*, *Señora Reyes*, *Nacho* and *Señor Grande* stay as they are. New: *Chayo*, 74, a teacher in Veracruz, who swallows each *-s*. *Lautaro*, 40, a baker in Buenos Aires, who says *vos*. *Rocío*, 41, an actress in Madrid, who says *vosotros*. *Capitán*, a parrot of about forty, who says what he wants.
+Small parts: *Luz María*, 7 at the start, who has her eighth birthday in unit 18 and wants the prize for herself. *Beto*, *Marisol*, *Memo*, *Señora Reyes*, *Nacho* and *Señor Grande* stay as they are, and *Nacho* has no scene in this book. New: *Chayo*, 74, a teacher in Veracruz, who swallows each *-s*. *Lautaro*, 40, a baker in Buenos Aires, who says *vos*. *Rocío*, 41, an actress in Madrid, who says *vosotros*. *Capitán*, a parrot of about forty, who says what he wants.
 
 ## The clues
 
@@ -59,7 +59,7 @@ It is a Sunday in June, eight o'clock, in the kiosk. *¿Quién soy?* is on the a
 
 Hà does not go back for good, and she does not stay for good. She has written a letter by hand, with all the answers that she owed, and brings it to Huế herself. She arrives before the letter that she posted in unit 12, in March.
 
-For the third book: at night there is light in the old house of *Radio Tres Calles*, and it has been empty for thirty years.
+For the third book: at night there is light in the old house of *Radio Tres Calles*, and it has been empty for thirty years. The plan is in [story-b1.md](story-b1.md).
 
 ## The units
 
@@ -105,12 +105,9 @@ Units 6, 12, 18 and 24 review. The words are the learned words, about 14 in a un
 - The date and the telephone number are known from units 17, 18 and 20 of the first book. Use them in units 3, 6 and 8. A telephone number in this book has eight digits and not ten, so nobody can have it. Unit 6 says so.
 - *Vos* had its joke in unit 17 of the first book. In unit 13 Fermín asks Lautaro the same question again, and this time the answer is yes.
 
-## Before you write
+## Sources
 
-Read a source for each of these, and name it in the unit. The units 1 to 18 have their sources. The rest has none yet.
-
-- The words *renta* and *plomero* and their pairs in Spain.
-- The way from the first test to work in dubbing in Mexico: whether a school or a studio decides.
+Each unit names its sources. One question of this plan is still open: does a school or a studio in Mexico decide who works in dubbing? So the units say only that Abril passes the test of her school.
 
 ## What the units 7 to 12 fixed
 
@@ -133,6 +130,19 @@ Read a source for each of these, and name it in the unit. The units 1 to 18 have
 - Abril's bicycle is still at the school.
 - Fermín had put the letter of Luz María under the cake, because the table was not straight. Ofelia answered the second letter at once: *Tarde, pero contestamos.* The first letter asked if anybody would read it.
 - Fermín's *piñata* was a real radio, and it plays.
+
+## What the units 19 to 24 fixed
+
+- *Señora Paz*, 63, owns the house of the two shops. In unit 19 she puts up *SE VENDE CASA*. In unit 21 she comes because of the noise and wants more of it: *Súbelo. En mi casa no grita nadie.* At the end of unit 24 the sign says *VENDIDA*. Nobody knows who bought the house.
+- Fermín made the crack in the wall himself. Ofelia spoke so low that he wanted to hear if she was well. She knew it: *Por eso cantaba en la mañana.*
+- *Estudio Luna* offers Hà three years as a technician for silence. Its head, *señor Luna*, 58, says almost nothing. In unit 24 Hà tells him one year, from September. He does not answer, and she takes this for a yes. July and August she is in Huế.
+- Memo has played the guitar for thirty years. His loudspeaker carries the programme through the three streets.
+- The full name is Nora Ríos. In unit 22 Chayo says it, because now somebody asks. Marisol and Abril have the name Ríos too, by chance. *N. Ríos* stands on the door of the teacher, and Abril saw it for a year.
+- Ofelia writes *tú* to the girl of nine and *usted* to the teacher.
+- Abril's talk had twenty seconds left, and she gave them to the teacher. The bicycle is back. In unit 24 Abril hears that she has passed.
+- What Fermín was afraid to ask for thirty years: *¿Nos hablamos de tú?* Ofelia answers *Llegas tarde, Fermín.* From now on the two say *tú*. All others go on as before.
+- The six wrong answers: *la luna* (Chayo), *la nieve* (Lautaro), *la noche* (Rocío), *la página* (Memo), *la renta* (Señora Paz), *un taco* (Beto).
+- The letter of unit 12 has not come yet when Hà lands in Huế.
 
 ## Not checked
 
