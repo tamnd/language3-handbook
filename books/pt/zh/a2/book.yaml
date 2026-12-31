@@ -23,3 +23,5 @@ people:
   graca: {name: Dona Graça, age: 72, voice: f3, about: "在 Abaetetuba 有一家船厂。每条船她都记得，人，一个也记不住。"}
   nonato: {name: Seu Nonato, age: 55, voice: m1, about: "在贝伦卖冰淇淋，四十种口味。每来一单他就敲一下钟，从来没人问过为什么。"}
   valdir: {name: Valdir, age: 47, voice: m1, about: "在贝伦卖鞋。他从来不说鞋不合脚，他说这只脚很特别。"}
+  benedito: {name: Seu Benedito, age: 66, voice: m1, about: "Vigia 的渔夫。故事讲得极好，每个都讲到一半就睡着。"}
+  marilda: {name: Marilda, age: 50, voice: f1, about: "在 Vigia 港口接电话。每条船她都认识，船上睡着谁她也知道。"}
