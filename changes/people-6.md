@@ -11,3 +11,4 @@
 - Added: Drawings of people of the Korean books: 금희.
 - Added: Drawings of people of the Hindi books: the postman and the voice of the station.
 - Added: Icons for five more words of the Japanese books: island, bird, sea, chair and letter.
+- Added: A drawing of Chú Dũng for the Vietnamese books.
