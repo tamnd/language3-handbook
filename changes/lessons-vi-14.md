@@ -1,3 +1,4 @@
 - Added: Unit 1 of the second Vietnamese B1 book for English speakers: two letters of apology, and each goes to the wrong person.
 - Added: Unit 2 of the second Vietnamese B1 book for English speakers: a night train, a buffalo on the rails, and the rule for the money back.
+- Added: Unit 3 of the second Vietnamese B1 book for English speakers: a slow voice from Huế, a stamp with a buffalo, and a question from fifteen years ago.
 - Changed: Units 13 to 18 of the first Vietnamese B1 book for English speakers, after a second reading: sums that add up, clearer first examples of `mỗi`, `mọi` and `từng`, and the rules for `rằng`, `mà` and `ngoài ra`.
