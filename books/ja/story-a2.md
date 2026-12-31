@@ -222,7 +222,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{寒|さむ}い, {冬|ふゆ}, {春|はる}, {閉|し}めます, {古|ふる}い, {大丈夫|だいじょうぶ}です, {何|なに}も{言|い}いません*.
 - Surprise: Nobody says a word, and then everybody pays twice. She gives each coin back, and everybody buys two bottles of milk.
 
-### 16. {辛|から}すぎます
+### 16. {辛|から}すぎます (written)
 
 - Scene: Mr Mori teaches Emma in his kitchen. Paint and soup need the same hand: thick, thin, too much. Mr Kameda, who has closed his practice, cooks for the first time in his life.
 - Pattern: *...やすい, ...にくい, ...すぎます.* Small: *...てみます*.

@@ -1,0 +1,23 @@
+id: ja/word-word-yasai
+file: word-word-yasai.svg
+title: 'Phosphor: carrot'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a carrot.'
+  vi: 'Biểu tượng: một củ cà rốt.'
+  zh: 图标：一根胡萝卜。
+people: 'no'
+language: ja
+role: icon
+sha256: 71735fb3622744556d648164feac2217f35af2425e2676a094680d0b704c3ed2
+retrieved: '2026-12-30'
