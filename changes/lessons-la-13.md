@@ -1,1 +1,1 @@
-- Added: Units 1 and 2 of the second Latin course book of level B1 for English speakers, "The last page": everybody is about to leave Lugdunum and nobody leaves, and a modest man wants his page in larger letters.
+- Added: Units 1 to 3 of the second Latin course book of level B1 for English speakers, "The last page": everybody is about to leave Lugdunum and nobody leaves, a modest man wants his page in larger letters, and the guests of Crassus come one day late to a cold dinner.
