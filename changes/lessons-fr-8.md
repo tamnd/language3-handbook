@@ -1,0 +1,1 @@
+- Added: units 19 to 24 of the second French book for English speakers.

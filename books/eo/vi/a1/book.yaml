@@ -9,8 +9,8 @@ state: draft
 cover: cover
 people:
   petro: {name: Petro, age: 66, voice: m1, about: "Bác đưa thư đã về hưu. Nhà bác có một chiếc giường miễn phí cho khách nói Esperanto. Bác thích có người trò chuyện, và ai nói sai bác cũng sửa."}
-  kate: {name: Kate, age: 29, voice: f1, about: "Nha sĩ ở Leeds, nước Anh. Chị tìm thấy năm tấm bưu thiếp cũ trong bàn của người ông đã mất và muốn biết ai đã viết. Chưa hiểu gì chị cũng nói “vâng”."}
+  kate: {name: Kate, age: 29, voice: f1, about: "Nha sĩ ở Leeds, nước Anh. Chị tìm thấy năm tấm bưu thiếp cũ trong ngăn bàn của người ông đã mất và muốn biết ai đã viết. Chưa hiểu gì chị cũng nói “vâng”."}
   ana: {name: Ana, age: 31, voice: f2, about: "Người Brazil, mở quán cà phê ở Białystok. Câu lạc bộ Esperanto họp ở đó. Chị nhớ hết mặt khách và món khách gọi."}
   mei: {name: Mei, age: 26, voice: f3, about: "Người Trung Quốc, đi tàu khắp châu Âu. Với mọi người cô chỉ nói Esperanto. Lúc nào cô cũng đến muộn."}
-  marek: {name: Marek, age: 45, voice: m2, about: "Hội viên câu lạc bộ Esperanto. Anh có một khách sạn nhỏ ở Białystok, cả nhà chung một phòng tắm. Anh viết nội quy rất nghiêm, và hay hát."}
+  marek: {name: Marek, age: 45, voice: m2, about: "Hội viên câu lạc bộ Esperanto. Anh có một khách sạn nhỏ ở Białystok, cả khách sạn chung một phòng tắm. Anh viết nội quy rất nghiêm, và hay hát."}
   rozo: {name: Rozo, age: 72, voice: f4, about: "Bà sống ở Potsdam, nước Đức. Bà rất dễ cười, và đi đâu cũng mang theo bàn cờ vua."}
