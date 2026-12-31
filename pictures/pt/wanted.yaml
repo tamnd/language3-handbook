@@ -4,3 +4,9 @@ face-bia: {show: "a drawn girl of 9, Brazilian, brown skin, dark curly hair in t
 face-raimundo: {show: "a drawn man of 70, Brazilian, brown skin with deep lines, white beard of three days, the white cap of a captain", search: [drawing]}
 face-socorro: {show: "a drawn woman of 63, Brazilian, dark brown skin, grey hair under a flowered scarf, apron, a big spoon", search: [drawing]}
 face-nazare: {show: "a drawn woman of 31, Brazilian, brown skin, long black hair, large sunglasses, red lips, a hand that hides half a smile", search: [drawing]}
+face-vendedora: {show: "a drawn woman of 40, Brazilian, brown skin, black hair in a thick plait, a wide straw hat, a long pole over her shoulder, a dry smile", search: [drawing]}
+face-rosa: {show: "a drawn woman of 60, Brazilian, light brown skin, short white hair, round face, flour on her cheek, a paper bag of rolls in her arm", search: [drawing]}
+face-zeca: {show: "a drawn man of 45, Brazilian, brown skin, curly hair to the shoulders, a thin moustache, an open shirt with palm leaves, a guitar on his knee", search: [drawing]}
+face-jaqueline: {show: "a drawn woman of 24, Brazilian, dark brown skin, short curly hair with a yellow band, big earphones around her neck, a small backpack, a broad smile", search: [drawing]}
+face-lucia: {show: "a drawn woman of 58, Brazilian, dark brown skin, long grey hair in a knot, a man's raincoat, a burning candle in one hand and a round white cheese in the other, a sly smile", search: [drawing]}
+face-hanh: {show: "a drawn woman of 30, Vietnamese, long black hair in a loose plait, a light dress with small flowers, a sleeping baby in a cloth on her chest, wet eyes and a wide smile", search: [drawing]}

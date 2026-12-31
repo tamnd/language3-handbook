@@ -7,6 +7,8 @@ import unicodedata
 
 import yaml
 
+from .script import BREAK, sounds
+
 BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story", "song",
           "culture", "task", "can", "next", "signs", "sources", "role", "real", "write", "puzzle", "smile"}
 FIRST_LEVELS = ("A1", "F1")      # no book of the same language comes before a book of these levels
@@ -88,7 +90,7 @@ def blocks(lines, path="", start=0):
                 body.append(re.sub(r"^(- |\d+\. )", "", lines[i]))
                 i += 1
             if kind == "table":
-                body = [[c.strip() for c in x.strip().strip("|").split("|")] for x in body if not re.fullmatch(r"[|\s:-]+", x)]
+                body = table_rows(body)
             out.append(Block(kind, lines=body, line=at))
         elif line.startswith("#") or line.startswith(":::"):
             fail("this line is not a heading and not a block")
@@ -104,6 +106,13 @@ def fields(line, n):
     return parts + [""] * (n - len(parts))
 
 
+def table_rows(lines):
+    """The rows of a Markdown table without the line under the head, each with the same number of cells. A cell can be empty, also the first one. A head with only empty cells stays, as a row of empty cells."""
+    rows = [[c.strip() for c in x.strip().removeprefix("|").removesuffix("|").split("|")] for x in lines if not re.fullmatch(r"[|\s:]*-[|\s:-]*", x)]
+    n = max(map(len, rows), default=0)
+    return [r + [""] * (n - len(r)) for r in rows]
+
+
 def pattern_rows(lines):
     """The rows of a pattern, each with the same number of parts. A part can be empty, also the first and the last one."""
     rows = [[x.strip() for x in re.split(r"(?:^|\s)\|(?=\s|$)", line.strip().removeprefix("+").strip())] for line in lines if line.strip()]
@@ -114,7 +123,7 @@ def pattern_rows(lines):
 def changes(rows):
     """For each part of a pattern, if one of the lines below it has another word there. With no line below, or with no change, each part counts."""
     def same(x):
-        return re.sub(r"[^\w]", "", plain(x)).lower()
+        return sounds(plain(x)).lower()
     change = [any(same(r[i]) != same(rows[0][i]) for r in rows[2:] if any(r)) for i in range(len(rows[0]))]
     return change if any(change) else [True] * len(change)
 
@@ -165,7 +174,7 @@ def short_answers(lines):
     """If each item of an exercise for the ear is an empty line and has a short answer. Then a short line is enough."""
     _, items, answers, _, heard = task_parts(lines)
     def wide(x):
-        return sum(2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in plain(re.sub(r"^\d+[.] ", "", x)))
+        return sum(0 if unicodedata.category(c) == "Mn" else 2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in plain(re.sub(r"^\d+[.] ", "", x)))
     return bool(heard and answers and items) and all(re.fullmatch(r"\**_{3,}\**", x) for x in items) and all(wide(x) <= 14 for x in answers)
 
 
@@ -194,11 +203,15 @@ def song_parts(lines):
 INLINE = re.compile(r"\*\*(?P<strong>.+?)\*\*|\*(?P<target>.+?)\*|`(?P<key>.+?)`|\[(?P<text>[^\]]+)\]\((?P<url>[^)]+)\)|\{(?P<base>[^|{}]+)\|(?P<ruby>[^{}]+)\}|(?P<blank>_{3,})|_(?P<em>[^_]+)_")
 
 
+# The English words that start with an apostrophe: the ends in "I'm" and "we'll" alone, the short words, and "the '90s". With a mark on both sides it is a quote: 'cause'.
+SHORT = re.compile(r"(?:s|m|d|t|ll|re|ve|em|n|[Cc]ause|[Tt]il|[Tt]is|[Tt]was|\d0s)(?![\w'’])")
+
+
 def curly(text, before=""):
-    """Straight quotes become curly ones. A quote opens at the start and after a space or a bracket."""
+    """Straight quotes become curly ones. A quote opens at the start and after a space or a bracket, but not in a word that starts with an apostrophe."""
     def one(m):
-        left = text[m.start() - 1] if m.start() else before
-        opens = not left or left in " \u3000([“‘"
+        left = (before + text[:m.start()]).rstrip("\"'")[-1:]      # a quote in a quote opens as the first one
+        opens = (not left or left in " \u3000([“‘") and not (m[0] == "'" and SHORT.match(text, m.end()))
         return {'"': "“" if opens else "”", "'": "‘" if opens else "’"}[m[0]]
     return re.sub("[\"']", one, text)
 
@@ -230,9 +243,27 @@ def inline(text, before=""):
     return out
 
 
-def plain(text):
-    """The text without marks and without readings."""
-    return "".join(v if k in ("text", "key") else v[0] if k in ("link", "ruby") else " " if k == "blank" else plain_parts(v) for k, v in inline(text))
+# The marks that stand right after a word, without a space.
+CLOSING = re.compile(r"[।॥.,:;?!…”’)។៕៖]+")
+
+
+def closed(parts):
+    """The same parts, but a word with a reading also has the marks after it: (word, reading, marks). A reading can be wider than its word, and then the marks stay at the word and not at the end of the reading."""
+    out = []
+    for kind, v in parts:
+        m = CLOSING.match(v) if kind == "text" and out and out[-1][0] == "ruby" else None
+        if m:
+            out[-1] = ("ruby", (*out[-1][1][:2], m[0]))
+            v = v[m.end():]
+        if v or kind != "text":
+            out.append((kind, v))
+    return out
+
+
+def plain(text, breaks=False):
+    """The text without marks, without readings, and without the breaks between Khmer words."""
+    text = plain_parts(inline(text))
+    return text if breaks else text.replace(BREAK, "")
 
 
 def plain_parts(parts):

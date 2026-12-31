@@ -1,0 +1,13 @@
+# This book is only for the tests of the press. It shows Devanagari in each block. Do not copy its texts into a course.
+name: test-hi
+target: hi
+learner: en
+level: A1
+own_name: हिन्दी
+title: Hindi for the tests
+subtitle: Each block one time
+state: draft
+narrator: mira
+people:
+  mira: {name: मीरा, age: 24, voice: f1, about: "Mira shows how the headline *शिरोरेखा* joins the signs."}
+  arjun: {name: अर्जुन, age: 30, voice: m1, about: "Arjun has an *र* above the line in his name."}
