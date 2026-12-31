@@ -1,1 +1,1 @@
-- Added: Units 13 to 18 of the second English course book for Chinese speakers: a sick cook, a driving test in the snow, a letter from Frank, a bus stuck in a storm, free coffee from strangers and a review with one star.
+- Added: Units 19 to 24 of the second English course book for Chinese speakers: one hotel key for two people, a lost bag, a wrong train to the sea, a visit in Maine, a concert on a bus in the rain and the last passenger. The book is complete.
