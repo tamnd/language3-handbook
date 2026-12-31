@@ -1,0 +1,33 @@
+id: hi/face-shaayar-surprised
+file: face-shaayar-surprised.svg
+title: 'Notionists: शायर'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of शायर: a man of about 55 with long grey hair, a grey beard and a black waistcoat, who speaks a poem with one hand in the air. The face is surprised.'
+  vi: 'Hình vẽ nét शायर (nhà thơ): người đàn ông khoảng 55 tuổi, tóc bạc dài, râu bạc, mặc áo gi lê đen, giơ tay đọc thơ. Vẻ mặt ngạc nhiên.'
+  zh: शायर（诗人）（线条画）：五十五岁左右的男人，花白的长发，花白胡子，穿黑马甲，举着手朗诵诗。表情惊讶。
+people: 'no'
+language: hi
+role: face
+mood: surprised
+options:
+  hair: '36'
+  body: '17'
+  nose: '10'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: 33eaea4f165953ee455863c757be33735bc37307305db86ad68253f540148c3d
+retrieved: '2026-12-31'

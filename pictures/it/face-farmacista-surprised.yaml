@@ -1,0 +1,32 @@
+id: it/face-farmacista-surprised
+file: face-farmacista-surprised.svg
+title: 'Notionists: the pharmacist'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a name tag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the pharmacist: a woman of about 41 with dark hair in a knot and a white coat, who raises a finger and keeps a secret. The face is surprised.'
+  vi: 'Hình vẽ nét dược sĩ: người phụ nữ khoảng 41 tuổi, tóc sẫm màu búi sau gáy, mặc áo choàng trắng, giơ một ngón tay, giữ kín bí mật. Vẻ mặt ngạc nhiên.'
+  zh: 药剂师（线条画）：四十一岁左右的女人，深色头发盘在脑后，穿白大褂，竖着一根手指，保守着秘密。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: '30'
+  body: '16'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 51bc50aa9f9d0c5a026906b3326b81dee891f23d248c3e4e6c12bc3601df619f
+retrieved: '2026-12-31'

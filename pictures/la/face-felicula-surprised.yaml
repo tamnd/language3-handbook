@@ -1,0 +1,32 @@
+id: la/face-felicula-surprised
+file: face-felicula-surprised.svg
+title: 'Notionists: Fēlīcula'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a veil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Fēlīcula: a bride of about 18 with a veil, who laughs. The face is surprised.'
+  vi: 'Hình vẽ nét Fēlīcula: cô dâu khoảng 18 tuổi, đội khăn voan, đang cười. Vẻ mặt ngạc nhiên.'
+  zh: Fēlīcula（线条画）：十八岁左右的新娘，披着头纱，笑着。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '04'
+  body: tunic
+  nose: '13'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: a89826af47021c02335a67150c51f7797a84238a8bd29577afc9c207608400fe
+retrieved: '2026-12-31'

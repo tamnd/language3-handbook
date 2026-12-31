@@ -1,9 +1,9 @@
 # Hindi. We found no official examination with CEFR levels, so f1 to f4 are our own levels. f1 is near A1, f2 is near A2, f3 is near B1 and f4 is near B2
-# f3 and f4 are in books/hi/story.md. They come into this file when the program knows their names
+# The languages with f-levels: levels/README.md. f3 and f4 are a plan. From f3 only people write the books, and they add points before the first unit
 # How to read this file: levels/README.md. The lines are ours. They copy no list of an examination.
 # The order of the points is our own plan. Sources: Basic Hindi (Rajiv Ranjan, Michigan State University Libraries), and Wikipedia, Hindustani grammar
 target: hi
-highest: f2
+highest: f4
 levels:
   f1:
     name: "first level"
@@ -145,6 +145,115 @@ levels:
     script:
       - "read common joined consonants without a stop"
       - "handwritten notes"
+  f3:
+    name: "third level"
+    size: {books: 2, units: 36, words: {use: 1200, know: 2500}}
+    beside: []
+    can:
+      listen:
+        f3-hear-talk: "Follow the main points of a clear talk about work, a family or a plan."
+        f3-hear-media: "Follow a film scene, a song or a short report about things that you know."
+      read:
+        f3-read-office: "Read a form, a notice or a letter of an office, and find out what to do."
+        f3-read-story: "Read a story of some pages, and follow the people and their feelings."
+      talk:
+        f3-office: "Explain at a counter what you need, and ask again until it is clear."
+        f3-discuss: "Join a talk about daily life without preparing it, and say if you agree."
+        f3-solve: "Complain politely and find an answer together."
+      tell:
+        f3-tell-story: "Tell what happened, in order, and what you felt."
+        f3-tell-reasons: "Give reasons for a view or a plan."
+      write:
+        f3-write-letter: "Write a simple application or a letter to an office."
+        f3-write-text: "Write a clear text of one page about something that you know."
+      mediate:
+        f3-pass-on: "Tell another person in simple words what a notice or a letter says."
+        f3-between: "Help two people who have no common language in a daily situation."
+    points:
+      f3-two-verbs: "Two verbs as one: कर दिया, खा लिया, आ गया।"
+      f3-chukna: "Already done, and managed to do: कर चुका, कर पाया।"
+      f3-may: "What may be or should be: शायद वह आए। मैं चाहता हूँ कि आप आएँ।"
+      f3-presume: "What you suppose: वह घर पर होगा।"
+      f3-if-not: "What did not happen: अगर मैं जानता, तो बताता।"
+      f3-reported: "What another person said, in the person's own words after कि।"
+      f3-pairs: "More pairs like जो and वह: जब and तब, जहाँ and वहाँ, जितना and उतना, जैसा and वैसा।"
+      f3-participle: "A verb as a description: चलते हुए, लिखा हुआ बोर्ड।"
+      f3-passive: "The passive: बोर्ड लिखा गया।"
+      f3-causative: "Become, make, have made: बनना, बनाना, बनवाना।"
+      f3-seem: "How it seems: मुझे लगता है कि..."
+      f3-stress: "ही and तो for weight: यही, मैं तो।"
+      f3-office-words: "Words of offices from Sanskrit, and the parts that come back in them."
+      f3-persian-words: "Words from Persian and Arabic in songs and courts, and the parts that come back in them: दुकानदार, बेरोज़गार।"
+    topics:
+      - "offices and papers"
+      - "work"
+      - "house and property"
+      - "songs and films"
+      - "health"
+      - "family and marriage"
+      - "journeys in India"
+      - "history of a city in stories"
+      - "Hindi and Urdu in one street"
+    sound:
+      - "speed close to normal talk"
+      - "the short words that speech swallows"
+    texts:
+      - "form"
+      - "letter to an office"
+      - "song"
+      - "story"
+      - "interview"
+  f4:
+    name: "fourth level"
+    size: {books: 2, units: 36, words: {use: 1900, know: 4000}}
+    beside: []
+    can:
+      listen:
+        f4-hear-news: "Understand most news and reports in the standard language."
+        f4-hear-argument: "Follow a longer talk with reasons for and against."
+      read:
+        f4-read-views: "Read articles about questions of today, and see the position of the writer."
+        f4-read-prose: "Read short stories of today and of the last hundred years."
+      talk:
+        f4-debate: "Hold a view in a discussion, answer the other side, and stay polite."
+        f4-talk-free: "Talk freely with a person who grew up with Hindi, also about a new subject."
+      tell:
+        f4-tell-talk: "Give a talk with a clear plan about a subject that you studied."
+        f4-tell-view: "Explain a question and weigh the answers."
+      write:
+        f4-write-essay: "Write an essay or a report with reasons for and against."
+        f4-write-tone: "Write a letter in the right tone for the person who reads it."
+      mediate:
+        f4-sum-up: "Sum up two texts that do not agree, and keep the views apart."
+        f4-explain: "Explain a difficult text in simple Hindi."
+    points:
+      f4-news-style: "The style of news: के अनुसार, द्वारा, and the passive."
+      f4-although: "हालाँकि and यद्यपि, with फिर भी and तथापि।"
+      f4-even-if: "चाहे and भले ही for even if and no matter."
+      f4-not-only: "न केवल with बल्कि, and न with न।"
+      f4-therefore: "Links of a written text: अतः, इसलिए, इसके अलावा।"
+      f4-shades: "The finer second verbs: बोल उठा, कह बैठा, मार डाला।"
+      f4-tones: "One thing in two tones: ज़रूरत and आवश्यकता, and when each one fits."
+      f4-build-words: "Words built from Sanskrit parts: अ-, सु-, -ता, -इक।"
+      f4-persian-plurals: "Plurals that came with their words: हालात, काग़ज़ात।"
+      f4-echo: "Words two times and words with an echo: धीरे-धीरे, चाय-वाय।"
+      f4-word-order: "Move a word for weight, and what the listener then hears."
+      f4-idioms: "Fixed expressions, many with parts of the body."
+    topics:
+      - "news"
+      - "signs, scripts and languages"
+      - "crafts and machines"
+      - "city and village"
+      - "education"
+      - "literature"
+      - "film"
+      - "science in daily life"
+    texts:
+      - "news article"
+      - "short story"
+      - "essay"
+      - "debate"
+      - "interview"
 # The words of the first book, unit by unit. both: a word of everyday Hindi and of everyday Urdu. hindi: Urdu mostly has another word. urdu: mostly in Urdu; f1 has none.
 # The marks come from the Urdu spelling and the origin in Wiktionary. An Urdu spelling alone is no proof of use, so a reader who knows both must check them.
 words:

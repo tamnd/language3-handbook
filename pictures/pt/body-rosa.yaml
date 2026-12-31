@@ -1,0 +1,33 @@
+id: pt/body-rosa
+file: body-rosa.svg
+title: 'Notionists: Dona Rosa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an apron
+width: 1581
+height: 1436
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dona Rosa: a woman of about 60 with short white hair, a blouse and an apron.'
+  vi: 'Hình vẽ nét Dona Rosa: người phụ nữ khoảng 60 tuổi, tóc bạc ngắn, mặc áo sơ mi và tạp dề.'
+  zh: Dona Rosa（线条画）：六十岁左右的女人，白色短发，穿衬衫，围着围裙。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '34'
+  body: '14'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  gesture: waveLongArm
+sha256: 6b144099e75c15a768a9b88e509924f4f372b8cf0962455ff9328d0d6a2391d3
+retrieved: '2026-12-31'

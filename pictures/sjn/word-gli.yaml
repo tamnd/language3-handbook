@@ -1,0 +1,22 @@
+id: sjn/word-gli
+file: word-gli.svg
+title: 'Drawing: honey-spoon'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an open jar of honey with a spoon.'
+  vi: 'Biểu tượng: một hũ mật ong mở nắp có cái thìa.'
+  zh: 图标：一罐打开的蜂蜜，里面有一把勺子。
+people: 'no'
+language: sjn
+role: icon
+sha256: f00a0d6a97b98a9e06485db1cb0a8717700c3bbedf11ff871820741226000188
+retrieved: '2026-12-31'

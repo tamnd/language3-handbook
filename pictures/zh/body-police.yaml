@@ -1,0 +1,32 @@
+id: zh/body-police
+file: body-police.svg
+title: 'Notionists: the policeman'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cap
+width: 1352
+height: 1462
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the policeman: a policeman with a cap and a uniform with a tie, who smiles a little.'
+  vi: 'Hình vẽ nét chú cảnh sát: chú cảnh sát đội mũ, mặc đồng phục có cà vạt, cười nhẹ.'
+  zh: 警察（线条画）：戴帽子、穿制服、系领带的警察，微微笑着。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '49'
+  body: '20'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 7e14af96098325d739752c83f869cb11715cd6f2ebe59c8ac5a59612002dbaae
+retrieved: '2026-12-31'

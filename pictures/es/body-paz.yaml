@@ -1,0 +1,33 @@
+id: es/body-paz
+file: body-paz.svg
+title: 'Notionists: Señora Paz'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a necklace
+width: 1744
+height: 1474
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Señora Paz: a woman of about 63 with grey hair in a neat bun and a pearl necklace, who is tired of noise.'
+  vi: 'Hình vẽ nét Señora Paz: người phụ nữ khoảng 63 tuổi, tóc bạc búi gọn, đeo chuỗi ngọc trai, mệt mỏi vì tiếng ồn.'
+  zh: Señora Paz（线条画）：六十三岁左右的女人，花白头发整齐地盘起，戴珍珠项链，受够了噪音。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '30'
+  body: '21'
+  nose: '17'
+  brows: '06'
+  eyes: '04'
+  lips: '03'
+  gesture: waveLongArms
+sha256: 6e1593818183666dd0dd8af610d7b3d33bbddcbe0a7369a5ec2a27c70c64698a
+retrieved: '2026-12-31'

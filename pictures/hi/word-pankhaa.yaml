@@ -1,0 +1,23 @@
+id: hi/word-pankhaa
+file: word-pankhaa.svg
+title: 'Phosphor: fan'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a fan.'
+  vi: 'Biểu tượng: cái quạt.'
+  zh: 图标：风扇。
+people: 'no'
+language: hi
+role: icon
+sha256: 21c69c625c627d2363d213bdb9d2f714b1175658a14647f212ff6f3b1b10c8c2
+retrieved: '2026-12-31'
