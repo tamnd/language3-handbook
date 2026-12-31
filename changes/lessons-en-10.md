@@ -1,0 +1,1 @@
+- Fixed: The page with Ruth's menu in unit 22 of the English A2 book has two questions about the menu in the column that stood empty.
