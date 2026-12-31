@@ -16,3 +16,5 @@ face-edson: {show: "a drawn man of 38, Brazilian, dark brown skin, shaved head, 
 face-graca: {show: "a drawn woman of 72, Brazilian, light brown skin, white hair in a bun with a pencil in it, work apron with blue and green paint, a hammer in her hand, narrow eyes that measure you", search: [drawing]}
 face-nonato: {show: "a drawn man of 55, Brazilian, brown skin, grey curly hair under a white paper cap, white apron with purple stains, a cone with three balls in one hand, the cord of a bell in the other", search: [drawing]}
 face-valdir: {show: "a drawn man of 47, Brazilian, brown skin, combed black hair, thin tie, a shoe horn behind his ear, one blue boot and one black boot in his hands, a smile that sells", search: [drawing]}
+face-benedito: {show: "a drawn man of 66, Brazilian, dark brown skin, white short beard, straw hat pushed over one eye, faded yellow shirt, a fishing net on his shoulder, half asleep", search: [drawing]}
+face-marilda: {show: "a drawn woman of 50, Brazilian, light brown skin, short curly red-brown hair, big round glasses, a telephone between ear and shoulder, a pen in her hand", search: [drawing]}
