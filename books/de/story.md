@@ -341,11 +341,11 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 18. Sonntag um zehn
 
 - Goal: invite a person, say yes or no, speak about the weather, say what was.
-- Happens: Saturday 20 September, at noon. Mai tells Jana what she saw. It is the longest thing that she has ever said in German. Jana wants to write a sign, and Mai says no. They write an invitation, and Jana writes four of them, because each one is too much like a sign.
-- Pattern: *Am Sonntag um zehn. / Kommst du? / Ich habe sie gesehen.* Second small thing: *ich war, ich hatte* and the pieces *ich habe gesehen, ich habe geschlafen*.
+- Happens: Saturday 20 September, at noon. Mai tells Jana what she saw. Frau Schulz had a key, and on Friday she did not come. *Da war das Schild*, says Mai, and Jana: *Das war ich.* The loaves are forty again. Jana wants to write a sign, and Mai says no. They write an invitation, and Jana writes four of them, because three of them are still signs. Mai goes to number 9 in the rain, sees the letter box, and comes back with the invitation in her hand.
+- Pattern: *Ich habe sie gesehen. / Ich habe gut geschlafen. / Was hast du gesagt?*, learned whole. Second small thing: *ich war, ich hatte*.
 - Words: *der Sonntag, der Samstag, die Einladung, ich lade dich ein, das Wetter, die Sonne, es regnet, gestern, ich war, ich hatte, ich habe gesehen, vielleicht, leider*.
 - Sound: the voice goes up in *Kommst du?* Real: the four tries of the invitation. Culture: shops are shut on Sunday, and what bakeries may do.
-- Gute Frage: whether he comes on Sunday. He says *Ja, gern.*
+- Gute Frage: whether he comes on Sunday. He says *Ja, gern*, and to Mai *Das war eine Antwort.*
 - Surprise: the letter box of Frau Schulz has an old sticker: ● ▲ ■.
 - Covers: a1-invite, a1-write-message, a1-weather, a1-past-pieces.
 
