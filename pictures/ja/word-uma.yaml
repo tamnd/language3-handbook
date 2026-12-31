@@ -1,0 +1,23 @@
+id: ja/word-uma
+file: word-uma.svg
+title: 'Phosphor: horse'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: the head of a horse.'
+  vi: 'Biểu tượng: đầu ngựa.'
+  zh: 图标：马头。
+people: 'no'
+language: ja
+role: icon
+sha256: 5e0c5042ca6a659016b538d482addb6a43a51c268d401a16cb572b2fde7d8217
+retrieved: '2026-12-30'

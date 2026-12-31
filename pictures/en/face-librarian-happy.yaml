@@ -1,0 +1,33 @@
+id: en/face-librarian-happy
+file: face-librarian-happy.svg
+title: 'Notionists: the librarian'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an open book; own drawing of a cord; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the librarian: a woman with dark hair in a high knot, glasses on a cord and an open book. The face is happy.'
+  vi: 'Hình vẽ nét người giữ thư viện: người phụ nữ tóc sẫm màu búi cao, đeo kính có dây, cầm quyển sách mở. Vẻ mặt vui.'
+  zh: 图书管理员（线条画）：深色头发高高盘起的女人，戴挂绳眼镜，拿着一本打开的书。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '57'
+  body: '07'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '03'
+sha256: ece7f96f3feba96eb60e817b504445a4da6cba48345212aa4155bf0e4aabe493
+retrieved: '2026-12-31'
