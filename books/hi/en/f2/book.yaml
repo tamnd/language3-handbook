@@ -1,0 +1,16 @@
+name: hi-from-en-f2
+target: hi
+learner: en
+level: F2
+own_name: हिंदी
+title: Hindi for English speakers
+subtitle: Who sells the street?
+state: draft
+cover: cover
+narrator: naina
+people:
+  tara: {name: तारा, age: 22, voice: f1, about: "She came from Leicester for twenty days and painted twenty signs. She reads well now, and too fast: she reads what she expects. She wants to stay for one week more."}
+  nana: {name: नाना, age: 73, voice: m2, about: "He is her grandfather and the sign painter of the street. Yesterday he married. He says *बाद में*, \"later\", to everybody, but not to Naina."}
+  naina: {name: नैना, age: 66, voice: f3, about: "She learned to read Hindi this month, letter by letter. When she says *ठीक है*, \"all right\", she knows something."}
+  bablu: {name: बबलू, age: 24, voice: m1, about: "He makes the tea, and he makes the news. Sometimes his news becomes true, because he tells it so well."}
+  munna: {name: मुन्ना, age: 45, voice: m3, about: "He sells mangoes. When he hears a question, he thinks that it is about mangoes."}
