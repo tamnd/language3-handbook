@@ -24,3 +24,11 @@ people:
   modestus: {name: Modestus, age: 40, voice: m2, about: "He is a customs officer at Arelate. His name means modest, and he wants everybody to know it."}
   crassus: {name: Crassus, age: 55, voice: m2, about: "He is an innkeeper in Massilia. His name means fat. He is thin, because he eats what he cooks."}
   serenus: {name: Serēnus, age: 50, voice: m2, about: "He is the helmsman. His name means clear sky, and a clear sky worries him most."}
+  largus: {name: Largus, age: 55, voice: m2, about: "He is the richest man in the street. His name means generous. He gives advice to everybody, and it is free."}
+  felicula: {name: Fēlīcula, age: 18, voice: f1, about: "She is the youngest daughter of Rogāta. Her name means little lucky one. She loses things, and she stays cheerful."}
+  iustus: {name: Iūstus, age: 35, voice: m1, about: "He carries baskets at the harbour. His name means just. He looks guilty before anybody has asked him something."}
+  demosthenes: {name: Dēmosthenēs, age: 45, voice: m2, about: "He is the night watchman of the street. He is called after the great speaker of Athens. He whispers."}
+  celsus: {name: Celsus, age: 40, voice: m1, about: "He is the new lodger upstairs. His name means tall, and he reaches to Hilara's elbow. He has a box."}
+  marcellus: {name: Mārcellus, age: 28, voice: m1, about: "He bakes bread near the harbour. He is the only one in the book whose name means nothing special. A thousand men have it."}
+  benignus: {name: Benignus, age: 50, voice: m2, about: "He owns ships, houses and people. His name means kind. He says his name late, and he counts what he gets."}
+  spes: {name: Spēs, age: 50, voice: f3, about: "She is the mother of Mārcellus. Nobody asked for her name until the last page. It means hope."}

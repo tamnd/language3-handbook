@@ -1,0 +1,22 @@
+id: zh/soy-milk
+file: soy-milk.svg
+title: 'Drawing: soy-milk'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a glass of soy milk and a soybean pod.'
+  vi: 'Biểu tượng: một ly sữa đậu nành và một quả đậu nành.'
+  zh: 图标：一杯豆浆和一个豆荚。
+people: 'no'
+language: zh
+role: icon
+sha256: 054d1f604bde8c811a3214ede78b86f8533176acf72bc0f1b960b45948021834
+retrieved: '2026-12-31'

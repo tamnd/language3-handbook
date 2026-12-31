@@ -1,0 +1,32 @@
+id: fr/face-nadia-surprised
+file: face-nadia-surprised.svg
+title: 'Notionists: Nadia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nadia: a woman of about 29 with black hair in a high knot and an open dark waistcoat. The face is surprised.'
+  vi: 'Hình vẽ nét Nadia: cô gái khoảng 29 tuổi, tóc đen búi cao, mặc áo ghi lê sẫm màu. Vẻ mặt ngạc nhiên.'
+  zh: Nadia（线条画）：二十九岁左右的女人，黑发高高盘起，穿深色马甲。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '48'
+  body: '17'
+  nose: '04'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 07a9073afb1e5216cc2c2e1e480774cdd847fbe5267d364c45f74d067c2896c5
+retrieved: '2026-12-31'
