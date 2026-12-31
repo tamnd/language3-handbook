@@ -1,0 +1,32 @@
+id: pt/face-raimundo-surprised
+file: face-raimundo-surprised.svg
+title: 'Notionists: Raimundo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a short beard; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Raimundo: a man of about 70 with the white cap of a captain, a white beard of three days and a jacket. The face is surprised.'
+  vi: 'Hình vẽ nét Raimundo: ông cụ khoảng 70 tuổi, đội mũ thuyền trưởng trắng, râu bạc lởm chởm, mặc áo khoác. Vẻ mặt ngạc nhiên.'
+  zh: Raimundo（线条画）：七十岁左右的老人，戴白色船长帽，脸上有白胡茬，穿外套。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '05'
+  body: '16'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 4088cbcd6b27b62d2e8cb06c3d601b72e57949f9428a7de7edf0cb87ea2c0687
+retrieved: '2026-12-31'

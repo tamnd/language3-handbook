@@ -1,0 +1,32 @@
+id: en/body-hien
+file: body-hien.svg
+title: 'Notionists: Mrs. Hiền'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an apron
+width: 1352
+height: 1468
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mrs. Hiền: a woman of about 60 with dark hair in a knot, a flowered blouse and an apron, who laughs.'
+  vi: 'Hình vẽ nét bà Hiền: người phụ nữ khoảng 60 tuổi, tóc sẫm màu búi sau gáy, mặc áo hoa và tạp dề, đang cười.'
+  zh: 贤阿姨（线条画）：六十岁左右的女人，深色头发盘在脑后，穿花上衣，围着围裙，笑着。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '30'
+  body: '15'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: abdf92af91d371d15f62d9d13d3218f48333f9745283cdd45b73a2be5d8d8b08
+retrieved: '2026-12-31'

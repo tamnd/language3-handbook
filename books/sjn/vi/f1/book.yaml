@@ -14,3 +14,4 @@ people:
   idris: {name: Idris, age: 36, voice: m1, about: "Anh lái xe buýt đêm. Mười một năm anh tự học Sindarin từ tạp chí và bảng từ, chỉ mong một lần được nói chuyện thật. Ai nói sai anh cũng sửa. Trước mùa đông này anh chưa từng nói to một từ nào, và anh sợ mình nói sai hết."}
   mair: {name: Mair, age: 63, voice: f2, about: "Quán trà là của bà, còn tiếng mẹ đẻ của bà là tiếng Wales. Bà mong quán sống thêm được một mùa đông. Câu hỏi nào chạm đến chuyện riêng, bà trả lời bằng bánh ngọt. Trong ngăn kéo dưới máy tính tiền có một lá thư bà chưa cho ai xem."}
   owen: {name: Owen, age: 11, voice: m2, about: "Cháu ngoại của Mair, tan học là đến quán. Cậu muốn giỏi nhất bàn, và đặt từ mới nhanh đến mức không ai kịp kiểm tra. Một từ của cậu đã nằm trong sổ của Idris. Cậu chưa thú nhận đó là từ bịa."}
+  randir: {name: Randir, voice: m1}

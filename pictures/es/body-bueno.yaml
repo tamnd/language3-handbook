@@ -1,0 +1,34 @@
+id: es/body-bueno
+file: body-bueno.svg
+title: 'Notionists: Raúl Bueno'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 1334
+height: 1456
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Raúl Bueno: a man of about 39 with short black hair, a short beard and a telephone in his hand, who does not understand.'
+  vi: 'Hình vẽ nét Raúl Bueno: người đàn ông khoảng 39 tuổi, tóc đen ngắn, râu ngắn, cầm điện thoại, vẻ mặt bối rối.'
+  zh: Raúl Bueno（线条画）：三十九岁左右的男人，黑色短发，短胡子，手里拿着电话，一脸困惑。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '05'
+  body: '21'
+  nose: '04'
+  brows: '06'
+  eyes: '05'
+  lips: '03'
+  beard: '01'
+  gesture: handPhone
+sha256: ca7afe472ad3de56f6bd16291ac59beaf8815238fd4f4735bd844dc26b56dd80
+retrieved: '2026-12-31'

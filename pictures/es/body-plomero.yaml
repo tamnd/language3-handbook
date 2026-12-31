@@ -1,0 +1,33 @@
+id: es/body-plomero
+file: body-plomero.svg
+title: 'Notionists: El plomero'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a short beard
+width: 1360
+height: 1372
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of El plomero: a plumber of about 50 with short hair, a moustache, stubble and a waistcoat, wet and calm.'
+  vi: 'Hình vẽ nét El plomero: thợ sửa ống nước khoảng 50 tuổi, tóc ngắn, có ria mép, râu lún phún, mặc áo gi lê.'
+  zh: El plomero（线条画）：五十岁左右的水管工，短发，有小胡子和胡茬，穿马甲。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '60'
+  body: '05'
+  nose: '19'
+  brows: 08
+  eyes: '05'
+  lips: '22'
+  beard: '07'
+sha256: 9a0a2acd3973ec32ad0e6e25f9900e05afa5075f539cc9c807a304a9fcc3f417
+retrieved: '2026-12-31'

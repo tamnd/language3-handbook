@@ -1,0 +1,32 @@
+id: la/body-firmus
+file: body-firmus.svg
+title: 'Notionists: Firmus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a short beard; own drawing of a cloth
+width: 1346
+height: 1427
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Firmus: a man of about 38 with dark hair, stubble and a cloth over his shoulder, who is never sad.'
+  vi: 'Hình vẽ nét Firmus: người đàn ông khoảng 38 tuổi, tóc sẫm màu, râu lún phún, vắt khăn trên vai, không bao giờ buồn.'
+  zh: Firmus（线条画）：三十八岁左右的男人，深色头发，有胡茬，肩上搭着布，从不难过。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '34'
+  body: tunic
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: d78d0d175bc5f7c2e9cd778f1dfb5828dc36ac6ec753d08c6dc3325d378a9206
+retrieved: '2026-12-31'

@@ -1,0 +1,33 @@
+id: hi/face-naai
+file: face-naai.svg
+title: 'Notionists: नाई'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of नाई: a man of about 40 with very neat black hair, a thin black moustache and a white jacket.'
+  vi: 'Hình vẽ nét नाई (thợ cắt tóc): người đàn ông khoảng 40 tuổi, tóc đen chải rất gọn, ria mép đen mỏng, mặc áo choàng trắng.'
+  zh: नाई（理发师）（线条画）：四十岁左右的男人，黑发梳得很整齐，细细的黑胡子，穿白色外衣。
+people: 'no'
+language: hi
+role: face
+mood: normal
+options:
+  hair: '49'
+  body: '13'
+  nose: '10'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+  beard: '05'
+sha256: e00eb178bab9d77c81c4c54ba77f37a5b7289910ad29690c14347ebb2c20b7a0
+retrieved: '2026-12-31'

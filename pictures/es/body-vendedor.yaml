@@ -1,0 +1,33 @@
+id: es/body-vendedor
+file: body-vendedor.svg
+title: 'Notionists: El vendedor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a measuring tape
+width: 1581
+height: 1477
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of El vendedor: a man of about 30 with hair combed back, a tape measure round his neck and a wide smile.'
+  vi: 'Hình vẽ nét El vendedor: người đàn ông khoảng 30 tuổi, tóc chải ngược, đeo thước dây quanh cổ, cười tươi.'
+  zh: El vendedor（线条画）：三十岁左右的男人，头发向后梳，脖子上挂着软尺，笑容满面。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '54'
+  body: '14'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  gesture: okLongArm
+sha256: 63bbc0625f9f75ad48021f1c12b68c8192837514c775a99dfd13ca398185ea54
+retrieved: '2026-12-31'
