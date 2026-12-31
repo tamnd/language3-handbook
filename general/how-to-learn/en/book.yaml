@@ -1,6 +1,21 @@
 name: how-to-learn-en
 title: How to learn a language
+subtitle: One evening to read, five things to try
 language: en
 state: draft
-about: "A short book for people who learn a language, alone or with a teacher. Each claim has a source, or it says that it is our own view."
-licence: "The text is under CC BY-NC-SA 4.0. The source is at github.com/tamnd/language3-handbook."
+about: "Small experiments, the reason behind each one, and a plan for your first thirty days."
+licence: "The text is under CC BY-NC-SA 4.0. The source is at [github.com/tamnd/language3-handbook](https://github.com/tamnd/language3-handbook). The people are Notionists by Zoish, CC0 1.0. The icons are Phosphor Icons, MIT."
+cover: [emma, anna, mei]
+people: {anna: vi/anna, emma: ja/emma, mei: eo/mei, minh: vi/minh}
+parts: {01-your-head: Your head, 02-your-language: Your language, 03-your-month: Your month, 04-the-ground: The ground}
+labels:
+  try: Try it
+  why: Why
+  tonight: Tonight
+  key: Answers
+  answer: "The answer is on page {n}."
+  page: "on page {n}"
+  page_title: "on the page “{title}”"
+  ours: our own view
+  contents: Contents
+  edition: Edition
