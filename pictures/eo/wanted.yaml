@@ -16,6 +16,16 @@ word-lito: {show: "an icon: a bed", search: [icon]}
 word-slosilo: {show: "an icon: a key", search: [icon]}
 word-dusejo: {show: "an icon: a shower", search: [icon]}
 face-marek: {show: a drawn man of 45 with a round face and a big open smile, search: [drawing]}
+face-edith: {show: a drawn woman of 85 with short white hair and strict eyes above her glasses, search: [drawing]}
+face-dev: {show: a drawn man of 35 with large ears and untidy black hair, search: [drawing]}
+face-walter: {show: a drawn thin man of 80 with a cap and a shy smile, search: [drawing]}
+face-lena: {show: a drawn woman of 61 with grey hair in a bun and a careful look, search: [drawing]}
+face-priya: {show: a drawn woman of 39 with a long dark plait and a bright scarf, search: [drawing]}
+face-iara: {show: a drawn woman of 52 from Brazil with large earrings and one raised eyebrow, search: [drawing]}
+face-ama: {show: a drawn woman of 62 from Togo with a colourful headscarf and a direct look, search: [drawing]}
+face-paciento: {show: a drawn man of 40 who holds his cheek, search: [drawing]}
+face-zofia: {show: a drawn woman of 70 from Poland with a small hat and a kind look, search: [drawing]}
+face-viro: {show: a drawn man of 45 from France with a thin moustache and a proud chin, search: [drawing]}
 word-horo: {show: "an icon: a clock", search: [icon]}
 word-trajno: {show: "an icon: a train", search: [icon]}
 word-semajno: {show: "an icon: a calendar", search: [icon]}

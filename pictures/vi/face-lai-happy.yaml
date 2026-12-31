@@ -1,0 +1,33 @@
+id: vi/face-lai-happy
+file: face-lai-happy.svg
+title: 'Notionists: Chú Dũng'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of headphones
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Chú Dũng: a train driver of about 55 with short grey hair, a grey moustache, a black waistcoat and ear protectors round his neck. The face is happy.'
+  vi: 'Hình vẽ nét Chú Dũng: chú lái tàu khoảng 55 tuổi, tóc hoa râm ngắn, ria mép hoa râm, mặc áo gi lê đen, đeo chụp tai chống ồn ở cổ. Vẻ mặt vui.'
+  zh: Chú Dũng（线条画）：五十五岁左右的火车司机，灰白短发，灰白小胡子，穿黑马甲，脖子上挂着护耳罩。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '13'
+  body: '17'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '05'
+sha256: 1d423f0910d0526d3c6e784eaebb0def100f6d25aed13179b9159aac1ff6468f
+retrieved: '2026-12-31'

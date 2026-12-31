@@ -1,0 +1,12 @@
+
+/* The guide: its own parts, after the lines of the course books. */
+.head { overflow: hidden; margin: 1em 0 .6em; }
+.head .sign { width: 2.6em; height: 2.6em; } .head p { display: inline-block; font-family: Title3, Sans3, sans-serif; font-size: 1.8em; margin: 0 0 0 .3em; }
+.lead { font-size: 1.2em; line-height: 1.4; }
+.try, .why, .tonight { border-top: 1px solid rgba(128, 128, 128, .4); padding-top: .8em; margin: 1.6em 0; }
+.try h2, .try .lab { color: #d14a00; } .why h2 { color: inherit; } .try h2, .why h2 { margin: .1em 0 .5em; } .try .lab, .why .lab, .tonight .lab { margin-top: 0; }
+.ours { width: 1em; height: 1em; color: #d14a00; vertical-align: -.1em; margin-left: .15em; }
+.drawing img { width: 100%; background: #fff; }
+.says { background: rgba(128, 128, 128, .13); } .says p { margin: 0; }
+.pages { list-style: none; padding: 0; }
+sup { line-height: 0; } sup a { text-decoration: none; }
