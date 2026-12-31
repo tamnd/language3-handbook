@@ -1,0 +1,2 @@
+- Added: units 13 to 18 of the second Portuguese book for English speakers: a wish with *que*, advertisements, the ferry to Marajó, the Portuguese of Lisbon, twenty years in one evening, and a review with a test.
+- Changed: words of units 1 to 6 come back earlier in the same book.

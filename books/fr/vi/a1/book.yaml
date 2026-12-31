@@ -1,0 +1,19 @@
+name: fr-from-vi-a1
+target: fr
+learner: vi
+level: A1
+own_name: Français
+title: Tiếng Pháp cho người Việt
+subtitle: Ai đặt một trăm cánh cửa?
+state: draft
+cover: cover
+# The voices speak the French of France. Josette has the sound of Marseille, Awa that of Dakar. The notes "Ở nơi khác" and "Ở Marseille" say what is different.
+narrator: helene
+about: "Sách này dạy tiếng Pháp mà người Pháp nói ngày nay. Điều gì khác ở Marseille, hay ở Bỉ, Thuỵ Sĩ và Québec, sách ghi rõ. Khu phố cổ Le Panier của Marseille là có thật, lễ hội âm nhạc ngày 21 tháng 6 cũng vậy. Tiệm in, quán cà phê, con phố và mọi nhân vật là do chúng tôi nghĩ ra."
+people:
+  vy: {name: Vy, age: 26, voice: f1, about: "Cô quê ở Huế, mê những con chữ bằng chì. Điều gì viết ra cô cũng tin, và lúc đầu chữ nào cô cũng đọc. Hôm nay là ngày đầu tiên cô đi làm."}
+  josette: {name: Josette, age: 63, voice: f3, about: "Tiệm in là của cô. Thứ gì tệ, cô bảo “không tệ”. Cô hay nói “mọi thứ đều ổn”, và nói hơi nhanh."}
+  riri: {name: Riri, age: 71, voice: m1, about: "Bác là thợ xếp chữ. Bác nói mỗi ngày ba từ và không bao giờ nói dối. Chẳng ai hỏi bác điều gì."}
+  helene: {name: Hélène, age: 38, voice: f2, about: "Quán cà phê của chị ở ngay trước tiệm in. Tin gì trong phố chị cũng biết, và tin nào chị cũng chỉ nghe được một nửa."}
+  hugo: {name: Hugo, age: 18, voice: m2, about: "Cháu của Josette, đi xe đạp giao hàng. Cậu luôn đến muộn, và không bao giờ là lỗi của cậu."}
+  awa: {name: Awa, age: 34, voice: f4, about: "Chị quê ở Dakar, làm nghề đưa thư. Chị thuộc mọi cánh cửa trong khu phố, kể cả những cánh cửa không có ở đó."}

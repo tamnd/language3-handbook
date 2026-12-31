@@ -12,3 +12,5 @@ people:
   tacita: {name: Tacita, age: 20, voice: f1, about: "Cô là nô lệ làm việc trong quán, để dành từng xu để mua tự do. Tên cô nghĩa là im lặng. Cô nói suốt ngày."}
   hilara: {name: Hilara, age: 45, voice: f2, about: "Bà là chủ quán. Ngày trước bà cũng là nô lệ. Tên bà nghĩa là vui vẻ. Chưa ai thấy bà cười."}
   albus: {name: Albus, age: 9, voice: m1, about: "Nó là một con quạ, nghe gì nói nấy. Tên nó nghĩa là trắng. Bạn nhìn nó mà xem."}
+  medicus: {name: Medicus, age: 60, voice: m2, about: "Ông là thầy thuốc, ai gọi thì đến. Ông thấy hết mọi thứ, trừ căn bệnh."}
+  rogata: {name: Rogāta, age: 50, voice: f2, about: "Bà bán cá ngoài chợ, có bốn cô con gái. Tên bà hay gặp ở châu Phi, nghĩa là được cầu xin. Chẳng ai mặc cả với bà đến lần thứ hai."}

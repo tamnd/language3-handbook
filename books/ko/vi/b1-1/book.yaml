@@ -1,0 +1,26 @@
+name: ko-from-vi-b1-1
+target: ko
+learner: vi
+level: B1
+own_name: 한국어
+title: Tiếng Hàn cho người Việt
+subtitle: Ai nói vậy?
+state: draft
+cover: cover
+narrator: nana
+about: "Từ cuốn này, lời hướng dẫn viết bằng tiếng Hàn dễ. Chữ nào mới thì có nghĩa tiếng Việt ngay bên cạnh, còn luật ngữ pháp vẫn viết bằng tiếng Việt. Ngôi nhà, tờ báo, các nhân vật và công ty của Nana là do chúng tôi nghĩ ra. Cây cầu Yeongdo thì có thật."
+people:
+  mai: {name: 마이, age: 23, voice: f1, about: "Mai đọc chữ Hàn giỏi rồi, đọc tới tận trang cuối. Nhưng nghe thì cô mới nghe nửa câu đã chạy đi kể. Mùa đông này cô làm phóng viên cho một tờ báo có đúng một tờ giấy."}
+  noah: {name: 노아, age: 26, voice: m1, about: "Noah ở lại, vẫn dạy tiếng Anh cho trẻ em. Trong nhà chỉ mình anh nghe trọn câu nói trên cầu. Mỗi lần anh mở miệng kể thì có thứ gì đó kêu to hơn."}
+  nana: {name: 나나, age: 25, voice: f2, about: "Nana thực tập ở một công ty tàu biển nhỏ. Chị nói gì cũng đúng. Chỉ có lúc nói là sai."}
+  imo: {name: 이모, age: 74, voice: f3, about: "Dì là chủ nhà, và từ mùa đông này còn viết cho báo. Bài nào dì cũng kết bằng một câu: “Hết.” Dì thấy lạ: sao dạo này ai cũng tử tế với dì."}
+  ai: {name: 아이, age: 8, voice: f1, about: "Một trong mười một đứa trẻ trong lớp của Noah. Em đọc báo rất kỹ, rồi mang theo một cây tre."}
+  taeo: {name: 태오, age: 29, voice: m2, about: "Taeo vẫn làm ở quầy đồ thất lạc, vẫn gửi tin nhắn thoại ba phút. Tin nào tới tai anh thì năm phút sau cả khu chợ đều biết."}
+  eunju: {name: 은주, age: 55, voice: f4, about: "Con gái của dì, viết sách ở Seoul. Chị vừa hỏi mẹ một chuyện lớn qua điện thoại. Chị chỉ hỏi một lần."}
+  seonsaeng: {name: 선생님, age: 31, voice: f2, about: "Cô giáo Seo Jiwoo lo tờ báo của khu phố. Cô cần phóng viên, và để tới phút cuối mới nói chuyện lương."}
+  munyeong: {name: 문영, age: 80, voice: m2, about: "Ông Munyeong đội mũ, túi áo có kẹo. Người ta tới phỏng vấn ông, và ra về khi đã kể hết đời mình."}
+  bujang: {name: 부장님, age: 51, voice: m2, about: "Trưởng phòng của Nana ở công ty tàu biển. Ông không bao giờ nói thẳng mình muốn gì. Ông chỉ nói về thời tiết."}
+  choe: {name: 최 대리, age: 34, voice: f4, about: "Đồng nghiệp ngồi cạnh Nana. Sếp nói nửa câu, chị đã đứng dậy đi mở cửa sổ."}
+  park: {name: 박 실장, age: 45, voice: m1, about: "Môi giới nhà đất. Bị cấm gọi điện thì ông tới tận cửa, tay cầm danh thiếp và thước dây."}
+  jik1: {name: 직원 1, age: 28, voice: f2, about: "Nhân viên tổng đài của nhà in. Lúc nào cũng sẵn lòng nối máy, và lúc nào cũng nối về chính mình."}
+  jik2: {name: 직원 2, age: 38, voice: m2, about: "Phụ trách giao hàng ở nhà in. Ai cần chuyện in ấn thì gặp anh trước."}
