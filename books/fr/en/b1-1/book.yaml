@@ -21,3 +21,8 @@ people:
   ines: {name: Inès Carle, age: 31, voice: f4, about: "She makes a programme on a small radio and needs a good story before six. She says *serait* and sleeps well."}
   roumestan: {name: Monsieur Roumestan, age: 58, voice: m3, about: "He collects the letters of old alphabets and lives in Aix. He is polite, he pays well, and he never asks a question."}
   costa: {name: Madame Costa, age: 45, voice: f4, about: "She is a plumber and knows roofs, too. She gives a number and no comfort."}
+  perrin: {name: Madame Perrin, age: 44, voice: f2, about: "She works in the museum of printing in Lyon. She looks for a long time and says what she knows. The rest she does not say."}
+  morin: {name: Docteur Morin, age: 49, voice: f2, about: "She is a doctor in the hospital and speaks fast. When nobody understands her, she draws."}
+  awa: {name: Awa, age: 34, voice: f4, about: "She comes from Dakar and brings the post. She says what she sees, one time. Then it is your problem."}
+  claes: {name: Monsieur Claes, age: 52, voice: m3, about: "He is from Brussels and sells cheese at the market. He can wait longer than anybody."}
+  rochat: {name: Madame Rochat, age: 80, voice: f3, about: "She lives in Lausanne and telephones on Fridays. She has eighty-eight boxes, and she has never thrown a paper away."}
