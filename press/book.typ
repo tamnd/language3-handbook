@@ -309,20 +309,34 @@
 // The same row, but never wider than the room.
 #let crowd-in(people, high, room) = context { let wide = measure(crowd(people, high)).width; crowd(people, if wide > room { high * (room / wide) } else { high }) }
 
-// The cover is the one page with a full colour. It has the name of the language and the people of the book.
-#let cover(people: (), name: "", title: "", subtitle: "", level: "", state: "", color: black, size: 78pt) = page(margin: 0pt, footer: none, {
+// The cover is the one page with a full colour. The name of the language is as wide as the page allows. The people stand in front of a disc: one at the first level, two at the second, then three.
+// A book whose people have no drawings yet shows its level on the disc.
+#let fit(most, room, high, make) = context {
+  let size = most
+  while size > 40pt and (measure(make(size)).width > room or measure(make(size)).height > high) { size -= 2pt }
+  make(size)
+}
+// Two or three people stand close together, so that they are large.
+#let close-crowd(people, high) = { let most = calc.max(..people.map(tall)); box(height: high, stack(dir: ltr, spacing: high * -0.1, ..people.map(p => box(height: high, align(bottom, image(p, height: high * (tall(p) / most))))))) }
+#let cover(people: (), name: "", title: "", subtitle: "", level: "", volume: "", author: "", color: black) = page(margin: 0pt, footer: none, {
+  let stands = people != ()
   place(top + left, rect(width: W, height: H, fill: color))
-  place(top + left, dx: L, dy: 24mm, block(width: FULL, {
-    set par(leading: 0.3em, spacing: 0pt); set text(fill: white)
-    grid(columns: (1fr, auto), text(size: 11pt, weight: 700)[Language 3.0], text(size: 11pt, weight: 700, level + state))
-    v(16mm)
-    big-type(size, fill: white, name)
-    v(11mm)
-    text(size: 19pt, weight: 700, title)
-    v(3.6mm)
-    text(size: 12.5pt, subtitle)
+  place(bottom + center, dy: 40mm, circle(radius: 96mm, fill: pale(color, 78%)))
+  if stands { place(bottom + center, context { let wide = measure(close-crowd(people, 152mm)).width; close-crowd(people, 152mm * calc.min(1, (W - 8mm) / wide)) }) }
+  else if level != "" { place(bottom + center, dy: -34mm, text(font: display, size: 230pt, weight: 800, fill: white, level)) }
+  place(top + left, dx: L, dy: 16mm, block(width: FULL, {
+    set par(leading: 0.24em, spacing: 0pt); set text(fill: white)
+    block(width: 100%, height: 19mm, {
+      place(top + left, { text(size: 16pt, weight: 700, author); v(2.8mm); text(size: 12pt)[Language 3.0] })
+      place(top + right, align(right, { if stands { text(font: display, size: 72pt, weight: 800, fill: sun, top-edge: "cap-height", level) }; if volume != "" { v(3.4mm); text(size: 14pt, weight: 700, volume) } }))
+    })
+    v(if volume != "" { 15mm } else { 11mm })
+    fit(136pt, FULL, 80mm, x => big-type(x, fill: white, text(top-edge: "bounds", bottom-edge: "bounds", name)))
+    v(9mm)
+    text(size: 23pt, weight: 700, title)
+    v(4mm)
+    text(size: 16pt, subtitle)
   }))
-  if people != () { place(bottom + center, crowd-in(people, 132mm, W - 24mm)) }
 })
 
 #let opener(steps: (), unit: 1, name: [], title: [], subtitle: [], goals: (), goals-label: "", first: none, people: (), running: "") = {

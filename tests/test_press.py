@@ -14,7 +14,7 @@ import yaml
 
 from press import check, lesson, order, puzzle, script, strokes, tracks
 from press.__main__ import cause_first
-from press.book import Book
+from press.book import AUTHOR, Book
 from press.epub import OWN, Epub
 from press.typ import Writer
 
@@ -344,6 +344,20 @@ class Puzzle(unittest.TestCase):
 
     def test_same_words_same_square(self):
         self.assertEqual(puzzle.square(["anh", "chị"]), puzzle.square(["anh", "chị"]))
+
+
+class Cover(unittest.TestCase):
+    def test_the_title_has_the_level_and_the_number_of_the_book(self):
+        first, second = Book(ROOT / "books/vi/en/a1", ROOT / "pictures"), Book(ROOT / "books/vi/en/b1-2", ROOT / "pictures")
+        self.assertEqual((first.volume, second.volume), ("", "Book 2"))
+        self.assertEqual(first.full_title, f"Tiếng Việt A1. {first.title}")
+        self.assertEqual(second.full_title, f"Tiếng Việt B1 Book 2. {second.title}")
+
+    def test_the_cover_has_the_author(self):
+        self.assertIn(f'author: "{AUTHOR}"', Writer(Book(ROOT / "books/vi/en/a1", ROOT / "pictures")).cover())
+
+    def test_no_book_without_a_level(self):
+        self.assertEqual([p.parent for p in ROOT.glob("books/*/*/book.yaml")], [])
 
 
 class Strokes(unittest.TestCase):

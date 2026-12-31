@@ -1,0 +1,33 @@
+id: vi/body-loc
+file: body-loc.svg
+title: 'Notionists: Chú Lộc'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; beard white with a black line; own lines of age; own drawing of dust; own drawing of a safety helmet
+width: 1360
+height: 1541
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Chú Lộc: a builder of about 52 with a helmet, a grey moustache and dust on his shirt.'
+  vi: 'Hình vẽ nét Chú Lộc: người thợ xây khoảng 52 tuổi, đội mũ bảo hộ, ria mép hoa râm, áo dính bụi.'
+  zh: Chú Lộc（线条画）：五十二岁左右的建筑工人，戴安全帽，花白小胡子，衬衫上有灰尘。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '16'
+  body: '13'
+  nose: '19'
+  brows: '07'
+  eyes: '05'
+  lips: '22'
+  beard: '10'
+sha256: c515a93501bdac7553a019ac1d22b2874888230cb3ad0a52813d90e0e4eca4ff
+retrieved: '2026-12-31'
