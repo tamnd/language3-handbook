@@ -167,16 +167,16 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{買|か}います, {高|たか}い, {安|やす}い, {色|いろ}, {着|き}ています, どれ, いくら*.
 - Surprise: The yukata was made for Mrs Tanaka 45 years ago. She sees it in the crowd, says nothing, and ties the belt of Emma again, the right way. It has blue waves, and she never wore it. The mother of Mrs Tsuruta kept it in her shop.
 
-### 11. {壊|こわ}してしまった
+### 11. {割|わ}ってしまった (written)
 
 - Scene: August, one at night in Tokyo. Haru calls from York: he has broken the teapot of Ruth. He practises the sentence with Emma, and Lisa listens.
 - Pattern: two verbs for one door: *{開|あ}く, {開|あ}ける; {壊|こわ}れる, {壊|こわ}す.* Small: *...てしまいました*.
-- Words: *{壊|こわ}します, {割|わ}れます, {割|わ}ります, {落|お}ちます, {落|お}とします, {消|き}えます, {消|け}します, つきます, つけます, {開|あ}きます, {閉|し}まります, {謝|あやま}ります, {急|きゅう}に, {恥|は}ずかしい, もしもし*
+- Words: *{壊|こわ}します, {割|わ}れます, {割|わ}ります, {落|お}ちます, {落|お}とします, {消|き}えます, {消|け}します, つきます, つけます, {開|あ}きます, {閉|し}まります, {謝|あやま}ります, {急|きゅう}に, {恥|は}ずかしい* (*もしもし* has its gloss in unit 3)
 - Kanji: 工方切 | 割壊直消話届
 - Points: a2-pairs, a2-te-shimau. Goals: a2-phone, a2-problem.
 - Text and sound: a message on the phone. Fast talk: *てしまった* becomes *ちゃった*.
 - Back from A1: *{壊|こわ}れます, {直|なお}します, {開|あ}けます, {閉|し}めます, {電話|でんわ}, すみません, {大丈夫|だいじょうぶ}*.
-- Surprise: Ruth knew it for three days. She waited, because she wanted to hear him say it in English.
+- Surprise: Ruth knew it for three days. She waited, because she wanted to hear him say it in English. She keeps five broken teapots in a box, and one is the work of Emma, twelve years old.
 
 ### 12. {夏|なつ}の{終|お}わりに (review)
 

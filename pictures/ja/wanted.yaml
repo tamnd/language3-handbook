@@ -77,3 +77,4 @@ word-okurimono: {show: "an icon: a present", search: [icon]}
 word-tanjoubi: {show: "an icon: a cake with a candle", search: [icon]}
 word-natsu: {show: "an icon: the sun", search: [icon]}
 word-fuku: {show: "an icon: a T-shirt", search: [icon]}
+word-tsuku: {show: "an icon: a lamp", search: [icon]}
