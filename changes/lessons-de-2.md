@@ -1,2 +1,1 @@
-- Added: units 4 to 10 of the first German book, for English speakers.
-- Changed: units 1 to 6 of the first German book after a second reading: `Handschuh, bitte!`, the usual words to offer *du*, *keine* before more than one thing, and thirteen smaller points.
+- Added: units 7 to 10 of the first German book, for English speakers.
