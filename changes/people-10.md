@@ -1,1 +1,2 @@
 - Added: Drawings of 23 people: six of German A2, two of English B1, four of Hindi F2, four of Italian A2, four of Portuguese B1, and one each of Japanese A2, Vietnamese B2 and Chinese B1.
+- Added: Drawings of 17 more people and things: four of English B2, three of Hindi F2, three of Italian A2, three of Chinese B1, two of French B1, the tape of Spanish B1 and the machine of Vietnamese B2.

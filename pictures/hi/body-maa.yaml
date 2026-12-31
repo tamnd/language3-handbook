@@ -1,0 +1,33 @@
+id: hi/body-maa
+file: body-maa.svg
+title: 'Notionists: the mother of Tara'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an earring
+width: 1340
+height: 1439
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the mother of Tara: a woman of 50 with black hair to her shoulders, earrings, a light jacket and a telephone, who is very polite.'
+  vi: 'Hình vẽ nét mẹ của Tara: người phụ nữ 50 tuổi, tóc đen ngang vai, đeo khuyên tai, mặc áo khoác sáng màu, cầm điện thoại, rất lịch sự.'
+  zh: Tara 的妈妈（线条画）：五十岁的女人，黑发及肩，戴耳环，穿浅色外套，拿着电话，非常客气。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '10'
+  body: '07'
+  nose: '06'
+  brows: '13'
+  eyes: '05'
+  lips: '14'
+  gesture: handPhone
+sha256: 076b41fb1de9699fa2021e664384259d53bfffc7c49b11b2bbe162b8b508f973
+retrieved: '2027-01-01'

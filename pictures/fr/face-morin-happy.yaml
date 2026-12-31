@@ -1,0 +1,33 @@
+id: fr/face-morin-happy
+file: face-morin-happy.svg
+title: 'Notionists: Doctor Morin'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope; own drawing of a pencil; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Doctor Morin: a woman of 49 with very long black hair, glasses, a white jacket, a stethoscope and a pencil, who draws what nobody understands. The face is happy.'
+  vi: 'Hình vẽ nét bác sĩ Morin: người phụ nữ 49 tuổi, tóc đen rất dài, đeo kính, mặc áo khoác trắng, có ống nghe và bút chì, ai không hiểu thì vẽ cho xem. Vẻ mặt vui.'
+  zh: 莫兰医生（线条画）：四十九岁的女人，黑发很长，戴眼镜，穿白外套，挂着听诊器，拿着铅笔，别人听不懂她就画出来。表情高兴。
+people: 'no'
+language: fr
+role: face
+mood: happy
+options:
+  hair: '28'
+  body: '16'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: 08
+sha256: 72432dc0bd45d2711ce5f232c8cb0a82d9f9096444698a82fd98dd7199d2265b
+retrieved: '2027-01-01'

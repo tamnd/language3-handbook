@@ -1,0 +1,32 @@
+id: zh/face-official-surprised
+file: face-official-surprised.svg
+title: 'Notionists: the man from the office'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a sheet of paper; own drawing of a name tag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the man from the office: a man of about 48 with smooth black hair, full cheeks, a light tie, a name tag and a sheet of rules, who has brought his own bowl. The face is surprised.'
+  vi: 'Hình vẽ nét người của văn phòng: người đàn ông khoảng 48 tuổi, tóc đen chải mượt, má đầy, thắt cà vạt sáng màu, đeo bảng tên, cầm tờ quy định, mà lại mang sẵn bát. Vẻ mặt ngạc nhiên.'
+  zh: 办公室的人（线条画）：四十八岁左右的男人，黑发梳得光滑，脸颊丰满，系浅色领带，别着名牌，拿着一张规定，却自己带了碗。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '27'
+  body: '19'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 07f8f067d7445899b958ac2ee5db694aaff8939a9b9b400b9cff4c86a01a9dc0
+retrieved: '2027-01-01'

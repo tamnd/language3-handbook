@@ -1,0 +1,33 @@
+id: hi/body-ajnabii
+file: body-ajnabii.svg
+title: 'Notionists: the stranger'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; brows moved up
+width: 1352
+height: 1491
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the stranger: a man of 55 with silver hair combed back, dark glasses, a dark tie and a smile that asks for the price.'
+  vi: 'Hình vẽ nét người lạ mặt: người đàn ông 55 tuổi, tóc bạc chải ngược, đeo kính đen, thắt cà vạt đen, nụ cười như đang hỏi giá.'
+  zh: 陌生人（线条画）：五十五岁的男人，银发向后梳，戴墨镜，系黑领带，笑起来像在问价钱。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '35'
+  body: '20'
+  nose: '10'
+  brows: '05'
+  eyes: '05'
+  lips: '22'
+  glasses: '02'
+sha256: 49bf2e27b122ee4267311769318e88b4773ec39d6e7e459e15964aeddce8316b
+retrieved: '2027-01-01'
