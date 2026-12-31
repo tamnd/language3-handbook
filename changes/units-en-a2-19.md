@@ -1,2 +1,0 @@
-- Fixed: The page with Ruth's menu in unit 22 of the English A2 book has two questions about the menu in the column that stood empty.
-- Changed: The points of a second reader on units 19 to 24 of the English A2 book are corrected. In unit 20 Linh names the letter to her mother that is in the lost bag, and in unit 24 her mother already has a visa.
