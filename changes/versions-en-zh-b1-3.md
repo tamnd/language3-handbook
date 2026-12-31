@@ -1,0 +1,1 @@
+- Changed: in unit 18 of the English B1 book for Vietnamese speakers, Mrs. Bell stands at the airport too, so that nine people really say goodbye.
