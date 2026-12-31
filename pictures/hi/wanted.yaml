@@ -50,3 +50,5 @@ face-daakiyaa: {show: "a drawn man of 50, Indian, grey moustache, a khaki unifor
 face-station: {show: "a drawn grey loudspeaker on a pole above a railway platform, with sound lines", search: [drawing]}
 face-plumber: {show: "a drawn man of 58, Indian, thin, grey stubble, a checked shirt, an empty tool bag on his shoulder and an empty bucket in his hand, a calm smile", search: [drawing]}
 face-afsar: {show: "a drawn man of 57, Indian, thin grey hair, reading glasses low on his nose, a grey waistcoat, a pen behind his ear, a high pile of papers before him", search: [drawing]}
+face-director: {show: "a drawn woman of 45, Indian, short curly hair, a sun cap, big headphones round her neck, one hand cuts the air", search: [drawing]}
+face-hero: {show: "a drawn man of 32, Indian, perfect hair, sunglasses in one hand, a leather jacket in the heat, a shy look", search: [drawing]}
