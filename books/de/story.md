@@ -299,7 +299,7 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 - Goal: cut a long word, say what a thing is for.
 - Happens: Tuesday. Emil has homework: the longest word of the street. Mai opens her notebook for the first time in front of other people. They cut words the whole morning. Ionuț brings four new keys for the old lock: Jana, Mai, Herr Kowalski, Emil. On his list the house door has five, and number 5 has no name. The loaf of today has all three signs in a row: ■ ▲ ●.
 - Pattern: *Das ist der Schlüssel für die Tür. / Ohne den Schlüssel geht es nicht.* Second small thing: read a long word from its end.
-- Words: *das Haus, die Haustür, der Haustürschlüssel, das Wort, lang, kurz, für, ohne, ich suche, ich finde, die Frage, die Antwort, das Heft*.
+- Words: *das Haus, die Haustür, das Wort, lang, kurz, für, ohne, ich suche, ich finde, die Frage, die Antwort, das Heft*.
 - Sound: one strong part in a long word, the first one. Real: the list of the keys. Culture: a real long word with its source.
 - Gute Frage: he is not asked. He says it alone, to the loaf.
 - Surprise: Mai lays three slips of paper on the table: *Haus, Tür, Schlüssel*. She does not see it yet. The reader can.
