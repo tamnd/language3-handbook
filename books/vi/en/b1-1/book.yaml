@@ -23,4 +23,8 @@ people:
   ut: {name: Cô Út, age: 46, voice: f3}
   sue: {name: Sue, age: 55, voice: f1}
   taixe: {name: Tài xế, voice: m2}
+  chin: {name: Bà Chín, age: 66, voice: f3}
+  tam: {name: Cậu Tám, age: 40, voice: m2}
+  motam: {name: Mợ Tám, age: 38, voice: f2}
+  dung: {name: Cô Dung, age: 50, voice: f1}
   loa: {name: Loa, voice: f2}
