@@ -1,0 +1,33 @@
+id: la/face-serenus-surprised
+file: face-serenus-surprised.svg
+title: 'Notionists: Serēnus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Serēnus: a man of about 50 with grey hair, a short grey beard and a cloak, who looks at the sky with worry. The face is surprised.'
+  vi: 'Hình vẽ nét Serēnus: người đàn ông khoảng 50 tuổi, tóc hoa râm, râu ngắn bạc, khoác áo choàng, lo lắng nhìn trời. Vẻ mặt ngạc nhiên.'
+  zh: Serēnus（线条画）：五十岁左右的男人，头发花白，短白胡子，披着斗篷，担心地看着天空。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '05'
+  body: cloak
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: 10997e2a08a1e8d1cee4a26dcc9477fa523da5245ca42ad335a77fae5e64c386
+retrieved: '2026-12-31'

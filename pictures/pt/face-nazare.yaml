@@ -1,0 +1,33 @@
+id: pt/face-nazare
+file: face-nazare.svg
+title: 'Notionists: Nazaré'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nazaré: a woman of about 31 with long black hair, large sunglasses and dark lips.'
+  vi: 'Hình vẽ nét Nazaré: người phụ nữ khoảng 31 tuổi, tóc đen dài, đeo kính râm to, môi đậm màu.'
+  zh: Nazaré（线条画）：三十一岁左右的女人，黑色长发，戴大墨镜，嘴唇颜色很深。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '28'
+  body: '05'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '01'
+  glasses: '02'
+sha256: ac443b567f48b89612c24a69c3e3393f7ac2c51e152141de32dc0c403728e5de
+retrieved: '2026-12-31'

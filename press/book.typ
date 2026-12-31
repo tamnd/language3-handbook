@@ -87,11 +87,14 @@
 #let key(body) = box(fill: soft, inset: (x: 2.5pt), outset: (y: 2.5pt), text(size: 0.94em, body))
 #let blank(n) = box(width: n * 1.6mm + 8mm, height: 0.8em, stroke: (bottom: 0.7pt + quiet))
 #let writeline = block(width: 100%, height: 4.6mm, stroke: (bottom: 0.7pt + quiet))
-#let rb(base, reading) = context {
+#let rb(base, reading, after: none) = context {
   let r = text(font: sans, size: 0.58em, weight: 500, reading)
-  let w = calc.max(measure(r).width + 0.28em.to-absolute(), measure(base).width)     // two readings do not touch
+  let own = measure(base).width
+  let w = calc.max(measure(r).width + 0.28em.to-absolute(), own)     // two readings do not touch
   let up = if base.contains(tall-script) { 0.34em } else { 0em }       // signs above the headline or above a Khmer consonant
-  box(width: w, inset: (top: 0.62em + up), { place(top + center, dy: -0.7em - up, r); align(center, base) })
+  if after == none { return box(width: w, inset: (top: 0.62em + up), { place(top + center, dy: -0.7em - up, r); align(center, base) }) }
+  let end = (w + own) / 2 + measure(after).width      // the marks after the word stay at the word, also under a wide reading
+  box(width: calc.max(w, end), inset: (top: 0.62em + up), { place(top + left, dy: -0.7em - up, box(width: w, align(center, r))); h((w - own) / 2); base; after })
 }
 #let label(body, fill: none) = context text(size: 8.2pt, weight: 700, fill: if fill == none { accent.get() } else { fill }, body)
 #let qrcode(svg, url, body) = link(url, box(width: 11mm, image(bytes(svg), format: "svg", width: 11mm)))

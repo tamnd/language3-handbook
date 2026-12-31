@@ -1,0 +1,33 @@
+id: pt/face-duarte-surprised
+file: face-duarte-surprised.svg
+title: 'Notionists: Duarte'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Duarte: a man of about 45 with dark hair, a short dark beard and a wide white shirt. The face is surprised.'
+  vi: 'Hình vẽ nét Duarte: người đàn ông khoảng 45 tuổi, tóc sẫm màu, râu ngắn sẫm màu, mặc áo sơ mi trắng rộng. Vẻ mặt ngạc nhiên.'
+  zh: Duarte（线条画）：四十五岁左右的男人，深色头发，深色短胡子，穿宽松的白衬衫。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '03'
+  body: '21'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: 1c190ec52ce2626389208b8e6ed5a726ef12e9d78d541e57f065faf0235d1f04
+retrieved: '2026-12-31'

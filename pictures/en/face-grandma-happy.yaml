@@ -1,0 +1,33 @@
+id: en/face-grandma-happy
+file: face-grandma-happy.svg
+title: 'Notionists: the grandmother of Sam'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the grandmother of Sam: a woman of about 82 with white hair in a high knot, round glasses and a dress with flowers. The face is happy.'
+  vi: 'Hình vẽ nét bà của Sam: bà cụ khoảng 82 tuổi, tóc bạc búi cao, đeo kính tròn, mặc áo hoa. Vẻ mặt vui.'
+  zh: Sam 的奶奶（线条画）：八十二岁左右的老太太，白发高高盘起，戴圆眼镜，穿花衣服。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '48'
+  body: '15'
+  nose: 08
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  glasses: '11'
+sha256: aa62e99f47593902294ba27299ea8f2ac92cc538456b8fcf8a55abee9e729513
+retrieved: '2026-12-31'

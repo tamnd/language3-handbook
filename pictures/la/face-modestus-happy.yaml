@@ -1,0 +1,32 @@
+id: la/face-modestus-happy
+file: face-modestus-happy.svg
+title: 'Notionists: Modestus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of the eyes; own drawing of a wax tablet
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Modestus: a man of about 40 with smooth dark hair and a wax tablet, very proud. The face is happy.'
+  vi: 'Hình vẽ nét Modestus: người đàn ông khoảng 40 tuổi, tóc sẫm màu chải mượt, cầm bảng sáp, rất kiêu hãnh. Vẻ mặt vui.'
+  zh: Modestus（线条画）：四十岁左右的男人，深色头发梳得光滑，拿着蜡板，非常得意。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '21'
+  body: tunic-clavi
+  nose: '10'
+  brows: '12'
+  eyes: closed
+  lips: '25'
+sha256: 33fe551f5171c66332794ca3406e57914235e7912694c62f9ba83436027d9449
+retrieved: '2026-12-31'

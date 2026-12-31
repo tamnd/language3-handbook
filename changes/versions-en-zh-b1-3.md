@@ -1,0 +1,2 @@
+- Added: units 13 to 18 of the third English course (B1) for Chinese speakers: a list with two sides, three hundred paper cups, an interview, one missing word, a long table, and a sentence at the airport. The book is complete.
+- Changed: in unit 18 of the English B1 book for Vietnamese speakers, Mrs. Bell stands at the airport too, so that nine people really say goodbye.

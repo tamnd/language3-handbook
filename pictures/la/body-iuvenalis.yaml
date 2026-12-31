@@ -1,0 +1,33 @@
+id: la/body-iuvenalis
+file: body-iuvenalis.svg
+title: 'Notionists: Iuvenālis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the head; own drawing of the clothes; own lines of age
+width: 1346
+height: 1418
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Iuvenālis: a very old man of about 80 with a bald head, a white beard and a cloak.'
+  vi: 'Hình vẽ nét Iuvenālis: ông cụ khoảng 80 tuổi, đầu hói, râu bạc, khoác áo choàng.'
+  zh: Iuvenālis（线条画）：八十岁左右的老人，秃头，白胡子，披着斗篷。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: bald
+  body: cloak
+  nose: '17'
+  brows: '12'
+  eyes: '04'
+  lips: '22'
+  beard: '02'
+sha256: dbe0af78a3f55aed2e551864153f9259bd407d434b5610ea26c2eac4c60cb991
+retrieved: '2026-12-31'

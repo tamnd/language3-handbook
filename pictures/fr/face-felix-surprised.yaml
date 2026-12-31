@@ -1,0 +1,32 @@
+id: fr/face-felix-surprised
+file: face-felix-surprised.svg
+title: 'Notionists: Félix'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a scarf
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Félix: a man of about 35 with untidy light hair and a striped scarf, who laughs. The face is surprised.'
+  vi: 'Hình vẽ nét Félix: người đàn ông khoảng 35 tuổi, tóc sáng màu rối, quàng khăn kẻ sọc, đang cười. Vẻ mặt ngạc nhiên.'
+  zh: Félix（线条画）：三十五岁左右的男人，浅色头发乱蓬蓬的，围着条纹围巾，在笑。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '42'
+  body: '10'
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 789524fcda29e8e6fa0ca9a6074974d1cfcd0efdda02e75712fee0a1af27ab6a
+retrieved: '2026-12-31'

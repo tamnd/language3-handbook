@@ -1,0 +1,33 @@
+id: zh/face-student-surprised
+file: face-student-surprised.svg
+title: 'Notionists: a student'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a student: a young man with thick black hair, round glasses and a hooded sweater with a pattern. The face is surprised.'
+  vi: 'Hình vẽ nét một sinh viên: chàng trai trẻ tóc đen dày, đeo kính tròn, mặc áo nỉ có mũ và hoa văn. Vẻ mặt ngạc nhiên.'
+  zh: 一个学生（线条画）：黑发浓密的年轻男人，戴圆眼镜，穿有花纹的连帽衫。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '17'
+  body: '24'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 5185f07569d1532ab6e83407bfad22a15c0ffe636122cf0157ce5b31d1a80f88
+retrieved: '2026-12-31'

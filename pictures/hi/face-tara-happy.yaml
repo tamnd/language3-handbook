@@ -1,0 +1,32 @@
+id: hi/face-tara-happy
+file: face-tara-happy.svg
+title: 'Notionists: तारा'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stain
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of तारा: a woman of about 22 with short dark curls and a hooded jumper with a stain of paint, who points and is very sure. The face is happy.'
+  vi: 'Hình vẽ nét तारा Tara: cô gái khoảng 22 tuổi, tóc sẫm màu xoăn ngắn, mặc áo có mũ dính sơn, giơ ngón tay, rất tự tin. Vẻ mặt vui.'
+  zh: तारा（塔拉）（线条画）：二十二岁左右的女人，深色短卷发，穿沾了颜料的连帽衫，竖着手指，很有把握的样子。表情高兴。
+people: 'no'
+language: hi
+role: face
+mood: happy
+options:
+  hair: '20'
+  body: '23'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 0b2401a3cf650fa6daa80c2dee7a69d0574f22168e3ff3b58310c6e61f288596
+retrieved: '2026-12-31'
