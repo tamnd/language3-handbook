@@ -90,3 +90,4 @@ word-guk: {show: "an icon: a hot bowl of soup", search: [icon]}
 word-maeum: {show: "an icon: a heart", search: [icon]}
 word-myeochil: {show: "an icon: a calendar", search: [icon]}
 word-jim: {show: "an icon: a suitcase", search: [icon]}
+word-sajeon: {show: "an icon: an open book", search: [icon]}
