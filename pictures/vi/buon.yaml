@@ -1,0 +1,23 @@
+id: vi/buon
+file: buon.svg
+title: 'Phosphor: smiley-sad'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a sad face.'
+  vi: 'Biểu tượng: một khuôn mặt buồn.'
+  zh: 图标：一张难过的脸。
+people: 'no'
+language: vi
+role: icon
+sha256: a78be0763e3f3aab76737bc459c6d12b3a6de86c2842b4ffeadc892464f11f7f
+retrieved: '2026-12-31'

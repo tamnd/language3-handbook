@@ -1,0 +1,23 @@
+id: ja/word-kasa
+file: word-kasa.svg
+title: 'Phosphor: umbrella'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an umbrella.'
+  vi: 'Biểu tượng: một cái ô.'
+  zh: 图标：一把伞。
+people: 'no'
+language: ja
+role: icon
+sha256: 5ad3f75c5b051c0325d694c363b0e7f74bbcd1d17e408c3298b0d705d08b7617
+retrieved: '2026-12-30'

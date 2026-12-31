@@ -1,0 +1,23 @@
+id: pt/word-sorvete
+file: word-sorvete.svg
+title: 'Phosphor: ice-cream'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an ice cream.'
+  vi: 'Biểu tượng: một cây kem.'
+  zh: 图标：一个冰淇淋。
+people: 'no'
+language: pt
+role: icon
+sha256: aba3567b4a9c7638f4c9f0f01b60c88cf8bde9c6df6edc95bfc6165b5d811478
+retrieved: '2026-12-30'

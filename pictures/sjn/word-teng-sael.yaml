@@ -1,0 +1,23 @@
+id: sjn/word-teng-sael
+file: word-teng-sael.svg
+title: 'Tengwar: sael'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 143
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word sael in tengwar.'
+  vi: 'Từ sael viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 sael。
+people: 'no'
+language: sjn
+role: icon
+sha256: 6233cb605fd64d54ef586d3d6d3602131c364371362c97ae7be3eec8760fa2e1
+retrieved: '2026-12-31'

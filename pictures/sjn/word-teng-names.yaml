@@ -1,0 +1,23 @@
+id: sjn/word-teng-names
+file: word-teng-names.svg
+title: 'Tengwar: Mair, Idris, Nora, Owen'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 306
+height: 566
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word Mair, Idris, Nora, Owen in tengwar.'
+  vi: 'Từ Mair, Idris, Nora, Owen viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 Mair, Idris, Nora, Owen。
+people: 'no'
+language: sjn
+role: icon
+sha256: 337f416f69a141f4d775fcee572a30e9b52de10f0683f7d4d9dc6b0e5313ca0d
+retrieved: '2026-12-31'

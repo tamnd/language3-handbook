@@ -1,0 +1,23 @@
+id: sjn/word-cirth-mellon
+file: word-cirth-mellon.svg
+title: 'Cirth: mellon'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the runes, values of the Angerthas'
+changes: None
+width: 502
+height: 120
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The words mellon in cirth.'
+  vi: 'Các từ mellon viết bằng chữ cirth.'
+  zh: '用奇尔斯文字写的 mellon。'
+people: 'no'
+language: sjn
+role: line
+sha256: 96dd54e2987c0eb8dec338b78b9019f5c1ac38ff97f2a97f08a1a06591a1f8b1
+retrieved: '2026-12-31'

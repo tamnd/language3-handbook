@@ -1,0 +1,1 @@
+- Changed: units 7 to 12 of the English B1 book for Vietnamese speakers follow the list of a second reader: "It was on me", the American "power outage", the pause after the *who* part, two days at the hospital, a clear rule for *that*, and a crab in the place of the goat.

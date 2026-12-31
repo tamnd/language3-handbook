@@ -1,0 +1,32 @@
+id: zh/face-seller-surprised
+file: face-seller-surprised.svg
+title: 'Notionists: the woman who sells vegetables'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the woman who sells vegetables: a woman of about 50 with black hair in a high knot and a waistcoat. The face is surprised.'
+  vi: 'Hình vẽ nét bà chủ sạp rau: người phụ nữ khoảng 50 tuổi, tóc đen búi cao, mặc áo ghi lê. Vẻ mặt ngạc nhiên.'
+  zh: 菜老板（线条画）：五十岁左右的女人，黑发高高盘起，穿背心。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '48'
+  body: '05'
+  nose: '11'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 5d9cc67b504c92eb3800b9b1bf8f1fd8f1f4f0e3ed5bcb82643e892c477a51e4
+retrieved: '2026-12-31'

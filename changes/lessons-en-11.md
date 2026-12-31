@@ -1,0 +1,2 @@
+- Added: Units 7 to 12 of the English B1 book for Vietnamese speakers. Each unit has one longer voice, such as a voicemail or a report on the radio, and unit 12 is a review with a test.
+- Changed: Units 1 to 6 of the same book after a second reading: 19 small corrections, such as "They haven't stopped talking since you left" and two questions in the box of unit 4.

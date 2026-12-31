@@ -1,0 +1,23 @@
+id: sjn/word-teng-uial
+file: word-teng-uial.svg
+title: 'Tengwar: uial'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 145
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word uial in tengwar.'
+  vi: 'Từ uial viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 uial。
+people: 'no'
+language: sjn
+role: icon
+sha256: 09e5cff1129e6db4e3c3b10e80e6f1ec7868a882f424ad4ba67bfe9b50b4dd5c
+retrieved: '2026-12-31'
