@@ -27,3 +27,4 @@ people:
   lautaro: {name: Lautaro, age: 40, voice: m2, about: "Thợ làm bánh ở Buenos Aires. Anh gọi điện rất hay, và cái bánh trong lò biết điều đó."}
   rocio: {name: Rocío, age: 41, voice: f1, about: "Diễn viên ở Madrid. Chị chung nhà với một diễn viên khác và một chồng bát chưa rửa."}
   jefe: {name: Señor Luna, age: 58, voice: m1, about: "Giám đốc Estudio Luna. Mỗi lần ông nói hai từ. Hợp đồng thì ông viết đủ câu, mà không ai đọc."}
+  eusebio: {name: Don Eusebio, age: 84, voice: m2, about: "Ông nghe đài từ trẻ và ghi lại mọi câu đố. Ba mươi năm nay ông để trống một dòng, bút vẫn cài sẵn."}
