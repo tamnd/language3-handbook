@@ -1,1 +1,1 @@
-- Added: units 1 to 6 of the second Portuguese book for Vietnamese speakers.
+- Added: units 1 to 12 of the second Portuguese book for Vietnamese speakers.
