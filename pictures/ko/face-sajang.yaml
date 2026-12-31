@@ -1,0 +1,32 @@
+id: ko/face-sajang
+file: face-sajang.svg
+title: 'Notionists: 사장님'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 사장님: a man of about 66 with grey hair combed to the side and an apron, with a small dry smile.'
+  vi: 'Hình vẽ nét 사장님: người đàn ông khoảng 66 tuổi, tóc bạc chải lệch, mặc tạp dề, cười nhạt.'
+  zh: 사장님（线条画）：六十六岁左右的男人，银发梳向一边，围着围裙，淡淡一笑。
+people: 'no'
+language: ko
+role: face
+mood: normal
+options:
+  hair: '06'
+  body: '21'
+  nose: '10'
+  brows: '07'
+  eyes: '04'
+  lips: '22'
+sha256: 83b9ea0a1f656b8f5876007fdd7a71449764c1018ebd4d272a1c09622fe673cb
+retrieved: '2026-12-31'

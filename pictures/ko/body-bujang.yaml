@@ -1,0 +1,33 @@
+id: ko/body-bujang
+file: body-bujang.svg
+title: 'Notionists: 부장님'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; brows moved up
+width: 1352
+height: 1372
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 부장님: a man of about 51 with thin black hair, glasses, a white shirt and a black tie, who looks out of the window.'
+  vi: 'Hình vẽ nét 부장님: người đàn ông khoảng 51 tuổi, tóc đen thưa, đeo kính, mặc áo sơ mi trắng, thắt cà vạt đen, nhìn ra cửa sổ.'
+  zh: 부장님（线条画）：五十一岁左右的男人，黑发稀疏，戴眼镜，穿白衬衫，系黑领带，看着窗外。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '60'
+  body: '20'
+  nose: '10'
+  brows: '05'
+  eyes: '05'
+  lips: '21'
+  glasses: '03'
+sha256: 89090ba67f59f700825b53be3a431d420870848bf745bc7dc08283cd61063c90
+retrieved: '2026-12-31'
