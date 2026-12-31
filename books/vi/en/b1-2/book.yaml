@@ -25,6 +25,6 @@ people:
   nv: {name: Nhân viên, voice: m2}
   loa: {name: Loa, voice: f2}
   banam: {name: Bà Năm, age: 70, voice: f3, about: "The mother of Minh. She sees everything, and she tells it to the soup."}
-  sau: {name: Bà Sáu, age: 78, voice: f2, about: "The mother of Hạnh. She was forty when Hạnh was born, and all said that it was too late."}
+  basau: {name: Bà Sáu, age: 78, voice: f2, about: "The mother of Hạnh. She was forty when Hạnh was born, and all said that it was too late."}
   tram: {name: Trâm, age: 26, voice: f2, about: "She has rented a room in the alley for four years. She draws the box that the form has forgotten."}
   quyen: {name: Cô Quyên, age: 51, voice: f2, about: "She sits at desk seven, between a hundred thousand files. She has read more letters than anybody, and she tells nobody what is in them."}

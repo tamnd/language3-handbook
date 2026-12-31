@@ -10,7 +10,7 @@ face-ba: {show: "a drawn man of 58, round and cheerful, with a wrist watch that 
 face-lanh: {show: "a drawn woman of 70 with a scarf and a basket on her knees, who sings", search: [drawing]}
 face-phuc: {show: "a drawn man of 20 with short hair and a guitar", search: [drawing]}
 face-banam: {show: "a drawn woman of 70 in a purple blouse, who looks at the ceiling", search: [drawing]}
-face-sau: {show: "a drawn woman of 78 with white hair and a mango in her hand, who laughs", search: [drawing]}
+face-basau: {show: "a drawn woman of 78 with white hair and a mango in her hand, who laughs", search: [drawing]}
 face-tram: {show: "a drawn woman of 26 with short hair and a pen behind her ear", search: [drawing]}
 face-quyen: {show: "a drawn woman of 51 with glasses on a string and a neat blouse, who looks up from a file", search: [drawing]}
 face-taixe: {show: "a drawn man of 30 with a cap, who looks out of the window of his car", search: [drawing]}
