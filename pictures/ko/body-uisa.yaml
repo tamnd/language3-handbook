@@ -1,0 +1,33 @@
+id: ko/body-uisa
+file: body-uisa.svg
+title: 'Notionists: 의사'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a stethoscope; brows moved up
+width: 1360
+height: 1474
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 의사: a man of about 52 with short dark hair, thin glasses, a white coat and a stethoscope.'
+  vi: 'Hình vẽ nét 의사: người đàn ông khoảng 52 tuổi, tóc sẫm màu ngắn, đeo kính gọng mảnh, mặc áo choàng trắng, đeo ống nghe.'
+  zh: 의사（线条画）：五十二岁左右的男人，深色短发，戴细框眼镜，穿白大褂，戴着听诊器。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '13'
+  body: '13'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  glasses: 08
+sha256: 2c4ce5f28b4388826f700403b9413aee0806e7a36fb0d4b92b070a157f6140e4
+retrieved: '2026-12-31'

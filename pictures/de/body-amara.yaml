@@ -1,0 +1,32 @@
+id: de/body-amara
+file: body-amara.svg
+title: 'Notionists: Amara'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring; own drawing of a stethoscope
+width: 1360
+height: 1494
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Amara: a woman of about 33 with short black curls, tired eyes and a nurse''s shirt with a stethoscope.'
+  vi: 'Hình vẽ nét Amara: người phụ nữ khoảng 33 tuổi, tóc đen xoăn ngắn, mắt buồn ngủ, mặc áo y tá, đeo ống nghe.'
+  zh: Amara（线条画）：三十三岁左右的女人，黑色短卷发，眼神困倦，穿护士服，戴着听诊器。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '22'
+  body: '13'
+  nose: '20'
+  brows: '12'
+  eyes: '04'
+  lips: '14'
+sha256: 105733e8408c7f1a381feec19b4e4f694c495c2a5e48efb7c7d7fffa16028b3e
+retrieved: '2026-12-31'

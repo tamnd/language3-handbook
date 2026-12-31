@@ -1,0 +1,32 @@
+id: vi/face-giamdoc-surprised
+file: face-giamdoc-surprised.svg
+title: 'Notionists: the director'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the director: a woman with black hair to the shoulders, a dark jacket and an open face. The face is surprised.'
+  vi: 'Hình vẽ nét giám đốc: người phụ nữ tóc đen ngang vai, mặc áo khoác sẫm màu, nét mặt cởi mở. Vẻ mặt ngạc nhiên.'
+  zh: 经理（线条画）：黑发到肩膀的女人，穿深色外套，神情爽朗。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '10'
+  body: 08
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 694b370bbc5fb0a9fee7914ad4a37c00ca35339d410594af45d9a4d8f2f1343b
+retrieved: '2026-12-31'
