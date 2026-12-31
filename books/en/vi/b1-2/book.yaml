@@ -30,3 +30,4 @@ people:
   bell: {name: Mrs. Bell, voice: f1}
   app: {name: The app, voice: f3}
   szabo: {name: Mr. Szabó, voice: m3}
+  hart: {name: Mr. Hart, voice: m2}
