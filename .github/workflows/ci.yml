@@ -7,8 +7,9 @@ on:
 
 permissions: {}
 
+# One run for each pull request, and one for main: a newer commit of main has all older ones.
 concurrency:
-  group: ci-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
+  group: ci-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
