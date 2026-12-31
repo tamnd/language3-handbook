@@ -111,7 +111,7 @@ The story runs from Saturday 2 January to Tuesday 9 February. The cinema is clos
 - **Script**: *po', da', fa', va'* 10 and 14, linked sentences in a paragraph 9, 12 and 22, *Lei, La* and *Le* with a capital 16.
 - **The end of the participle** is the detective of this book. *È andata*: a woman. *L'ho vista*: a woman or a thing with *la*. Carmela says in unit 13 *Chi l'ha tagliata?* about the film, and the film is *il film*. She means *la scena*, and nobody has told her that a whole scene is gone. Wen writes it down.
 - **The past**: tell the events of the first book again in units 1, 2 and 4. The reader knows them, so only the form is new.
-- **The *passato remoto*** does not come. In Puglia people use it less than farther south, and the B1 book has it for reading. Say this in one line in unit 1, with a source.
+- **The *passato remoto*** does not come. In the south people say it more than in the north, in the Salento even for a thing that happened a moment ago, and the B1 book has it for reading. Unit 1 says this in one line. Sources: Wikipedia, [Passato remoto](https://it.wikipedia.org/wiki/Passato_remoto) and [Dialetto salentino](https://it.wikipedia.org/wiki/Dialetto_salentino).
 - **Tu and Lei**: Vito and Wen say *tu* since the last night of the year, and he still says *signorina Bene*. The count says *Lei* to everybody, also to the cat. Doctor, bank and hotel give the *Lei* forms.
 - **Words with two meanings**: *la ricetta* for lunch in unit 10 and from the doctor in unit 14. *Il conto* in the bar and in the bank. *La macchina* for coffee, and the car. *Perdere*: the train is lost, the machine leaks. *Il posto*, once, in unit 21.
 - **Carmela is no fool and no victim.** She has run a cinema alone for many years. The book laughs at the cups, not at her fear. Unit 22 has two jokes at most.
@@ -125,10 +125,10 @@ Read a source for each of these, and name it in the unit. The first four have on
 - The programme: Wikipedia, [Chi l'ha visto?](https://it.wikipedia.org/wiki/Chi_l%27ha_visto%3F), on Rai 3 since 30 April 1989.
 - The new year of the goat is on Saturday 6 February 2027: Wikipedia, [Chinese New Year](https://en.wikipedia.org/wiki/Chinese_New_Year).
 - *Trentatré* at the doctor, because the chest hums at this word: Wikipedia, [Fremito vocale tattile](https://it.wikipedia.org/wiki/Fremito_vocale_tattile).
-- The sales begin after the feasts, at the start of January: Wikipedia, [Saldi](https://it.wikipedia.org/wiki/Saldi). The day for Puglia is not checked.
+- The sales begin after the feasts, at the start of January: Wikipedia, [Saldi](https://it.wikipedia.org/wiki/Saldi). In Puglia they begin on Tuesday 5 January 2027: [Confcommercio](https://www.confcommercio.it/notizie/saldi-invernali-regole-e-calendario). So unit 5 is after this day.
 - The last day of Carnival is the Tuesday before Lent. We counted it as 9 February 2027, from Easter on 28 March.
-- Eleven seconds of film are 264 pictures, and on 35 mm film about five metres. We counted with 24 pictures in a second and 19 millimetres for one. Rocco must say it with a source. Can one sew such a strip into a curtain, and is it still good after 39 years?
-- The *befana* and the coal of sugar on 6 January.
+- Eleven seconds of film are 264 pictures, and on 35 mm film about five metres: 24 pictures in a second and 19 millimetres for one, says Wikipedia, [35 mm movie film](https://en.wikipedia.org/wiki/35_mm_movie_film). Unit 1 says it. Still open: can one sew such a strip into a curtain, and is it still good after 39 years?
+- The *befana* and the coal on 6 January: Wikipedia, [Befana](https://it.wikipedia.org/wiki/Befana). The coal of sugar: [a recipe](https://www.soniaperonaci.it/carbone-della-befana/).
 - The train from Lecce to Bari and from Lecce to Prato: how long, and where one changes.
 - How the feast in Prato looks, from a page of the city.
 - Price of a letter in January 1988, for the stamp. The 600 lire of unit 19 are a guess.
@@ -142,5 +142,5 @@ Read a source for each of these, and name it in the unit. The first four have on
 - A reader with a family from Wenzhou in Prato must read units 12 and 21.
 - The first book says in unit 18 that the last ticket is of Carmela's father. It does not say that he is dead. Unit 4 must say it in one quiet sentence.
 - The first book never says with which hand Carmela works. Look again in the pictures before one of them shows the wrong hand.
-- We know of no real actor with the name Aldo Neri, no director Vela and no hotel with this story, but we made no search. Look before printing.
+- One search on the web found no actor with the name Aldo Neri. For the director Vela and the hotel we made no search. Look before printing.
 - The words of the table are a first choice. A script compared them with the lists of the first book, and only the forms were compared.

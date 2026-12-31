@@ -1,0 +1,18 @@
+name: it-from-en-a2
+target: it
+learner: en
+level: A2
+own_name: Italiano
+title: Italian for English speakers
+subtitle: Who has seen her?
+state: draft
+cover: cover
+# The voices speak clear standard Italian. Nobody speaks dialect. The count speaks as one learns it on the stage.
+narrator: carmela
+about: "This book teaches the Italian that people speak in all of Italy today. Notes say what belongs to the south. Lecce, Bari, Prato and the films in the notes Tonight at the Futuro are real. The town Acquasecca, its cinema, the crime film of 1987 and all people are invented."
+people:
+  wen: {name: Wen, age: 26, voice: f2, about: "She comes from Wenzhou in China, and since New Year she is really the manager of the Cinema Futuro. She counts everything and writes it down. For others she decides quickly."}
+  carmela: {name: Carmela, age: 58, voice: f3, about: "The cinema is hers, and the bar too. She cries at all films and says that it is an allergy. When she says one moment, look at the clock."}
+  vito: {name: Vito, age: 68, voice: m1, about: "He is the barber. If you ask him about today, he answers with a story of yesterday. He has been looking for his good scissors since 1987."}
+  rocco: {name: Rocco, age: 69, voice: m2, about: "He shows the films. He came down from his cabin after 39 years. First he finds the guilty person, and then the proof."}
+  nico: {name: Nico, age: 11, voice: f1, about: "Carmela's nephew makes the popcorn, and films everything with his telephone. He can keep a secret now. He keeps it very loudly."}
