@@ -1,0 +1,32 @@
+id: la/face-praeco-happy
+file: face-praeco-happy.svg
+title: 'Notionists: the crier'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the crier: a man with very short black hair and a tunic with a strap, who calls out loud. The face is happy.'
+  vi: 'Hình vẽ nét người rao tin: người đàn ông tóc đen rất ngắn, mặc áo dài La Mã, đeo dây chéo vai, đang rao to. Vẻ mặt vui.'
+  zh: 传令员（线条画）：黑发剪得很短的男人，穿古罗马长衣，斜挎一条带子，正在大声喊。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '60'
+  body: tunic-strap
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 7aedb1a064d43712b7ef3d891a2e158bd5ff473e76cf0d0414742f8f8dadd42d
+retrieved: '2026-12-31'

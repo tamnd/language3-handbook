@@ -1,0 +1,32 @@
+id: en/body-child
+file: body-child.svg
+title: 'Notionists: a child'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 886
+height: 1233
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a child: a girl of about 7 with two knots of black hair and a backpack.'
+  vi: 'Hình vẽ nét một em bé: bé gái khoảng 7 tuổi, tóc đen búi hai bên, đeo ba lô.'
+  zh: 一个孩子（线条画）：七岁左右的小女孩，黑发扎成两个小圆髻，背着书包。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '59'
+  body: '01'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '13'
+sha256: 03506052ef1432f1fd70e91796b2bfc420a143612bff54ab3440dc83b309a6a1
+retrieved: '2026-12-31'

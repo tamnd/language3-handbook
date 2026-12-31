@@ -1,0 +1,32 @@
+id: pt/body-edson
+file: body-edson.svg
+title: 'Notionists: Edson'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1352
+height: 1372
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Edson: a man of about 38 with very short black hair and a shirt with a tie, who is very calm.'
+  vi: 'Hình vẽ nét Edson: người đàn ông khoảng 38 tuổi, tóc đen cắt sát, mặc áo sơ mi thắt cà vạt, rất điềm tĩnh.'
+  zh: Edson（线条画）：三十八岁左右的男人，黑发剪得很短，穿衬衫系领带，非常镇定。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '60'
+  body: '19'
+  nose: '20'
+  brows: 09
+  eyes: '05'
+  lips: '21'
+sha256: 5d764361a377c8683712752e3057b9a7a7c3dfd51ed27bb47923bb772a9f3c84
+retrieved: '2026-12-31'

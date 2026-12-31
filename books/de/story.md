@@ -263,12 +263,12 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 ### 11. Feierabend!
 
 - Goal: tell your day from the morning to the evening.
-- Happens: Friday. *Um zwölf ist Feierabend*, says Herr Kowalski. Mai cuts the word: *Feier*, a party, and *Abend*. At noon she stands there with a cake and a candle. He has had 45 years of *Feierabend* and never a cake. They eat it. Everybody tells when they get up. Frau Schulz says two o'clock, and laughs.
-- Pattern: *Ich stehe um drei auf. / Wir machen um zwölf zu.* The verb is in two pieces: one on chair two, one on the last chair. Second small thing: *oft, nie, manchmal* after the verb.
+- Happens: Friday. *Um zwölf ist Feierabend*, says Herr Kowalski. Mai cuts the word: *Feier*, a party, and *Abend*. At noon she stands there with a cake and a candle. He has had 45 years of *Feierabend* and never a cake. They eat it. Everybody tells when they get up: Herr Kowalski at three, Amara at three in the afternoon. Frau Schulz says two o'clock, and laughs.
+- Pattern: *Ich stehe um drei auf. / Wir machen um halb drei zu.* The verb is in two pieces: one on chair two, one on the last chair. Second small thing: *oft, nie, manchmal* after the verb.
 - Words: *aufstehen, anfangen, aufmachen, zumachen, einkaufen, schlafen, der Abend, der Feierabend, oft, manchmal, nie, müde, fertig*.
 - Sound: the weight on *auf* and *zu*. Real: the rota of the week. Culture: *Feierabend* and what one says to people who go home.
 - Gute Frage: who is up at two, in this street.
-- Surprise: a piece of cake for Frau Schulz. She says that it has too little salt. A cake.
+- Surprise: a piece of cake for Frau Schulz. She says that it has too little salt. A cake. Herr Kowalski eats one more piece and says *Sie hat recht.*
 - Covers: a1-separable, a1-often, a1-tell-day.
 
 ### 12. Frühstück (review)
@@ -279,7 +279,7 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 - Words: *das Frühstück, der Tisch, der Stuhl, der Honig, der Apfel, die Marmelade, gern, lieber, es gibt, warm, kalt, hören, lesen*.
 - Sound: *ä*, and *g* at the end of *Honig*. Real: the chat of the group *Bäckerei 41*. Culture: breakfast on Sunday and the slice of bread with many names.
 - Gute Frage: what the three signs mean.
-- Surprise: he looks at the ● and says *Aha.* He has never said this before.
+- Surprise: he looks at the ● and says *Aha.* He has never said this before. And the loaf has honey in it. The dough has none.
 - Covers: a1-gern, a1-likes, a1-es-gibt, a1-read-message.
 
 ### 13. Kein Zutritt!
@@ -290,16 +290,17 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 - Words: *ich kann, ich muss, man darf, das Schild, parken, rauchen, helfen, reparieren, das Schloss, kaputt, neu, offen, zu*.
 - Sound: *u* and *ü*: *muss, müssen*. Real: five signs. Culture: *Kein Zutritt* and the shorter way to be polite.
 - Gute Frage: who comes through the house door at night.
-- Surprise: the lock is good, says Ionuț. Only the door is old. He says it to the door.
+- Long word: *der Notausgang*. Mai reads *Not* as the English *not*, puts 20 sacks of flour in front of it, and Ionuț cannot come in.
+- Surprise: the lock is good, says Ionuț. Only the door is old. Nobody asks him more.
 - Covers: a1-modal, a1-read-sign, a1-favour.
 
 ### 14. Ein langes Wort
 
 - Goal: cut a long word, say what a thing is for.
-- Happens: Tuesday. Emil has homework: the longest word of the street. Mai opens her notebook for the first time in front of other people. They cut words the whole morning. Ionuț gives Jana a bunch of new keys with labels. The loaf of today has all three signs in a row: ■ ▲ ●.
+- Happens: Tuesday. Emil has homework: the longest word of the street. Mai opens her notebook for the first time in front of other people. They cut words the whole morning. Ionuț brings four new keys for the old lock: Jana, Mai, Herr Kowalski, Emil. On his list the house door has five, and number 5 has no name. The loaf of today has all three signs in a row: ■ ▲ ●.
 - Pattern: *Das ist der Schlüssel für die Tür. / Ohne den Schlüssel geht es nicht.* Second small thing: read a long word from its end.
-- Words: *das Haus, die Haustür, der Haustürschlüssel, das Wort, lang, kurz, für, ohne, ich suche, ich finde, die Frage, die Antwort, das Heft*.
-- Sound: one strong part in a long word, the first one. Real: the labels on the keys. Culture: a real long word with its source.
+- Words: *das Haus, die Haustür, das Wort, lang, kurz, für, ohne, ich suche, ich finde, die Frage, die Antwort, das Heft*.
+- Sound: one strong part in a long word, the first one. Real: the list of the keys. Culture: a real long word with its source.
 - Gute Frage: he is not asked. He says it alone, to the loaf.
 - Surprise: Mai lays three slips of paper on the table: *Haus, Tür, Schlüssel*. She does not see it yet. The reader can.
 - Covers: a1-long-words, a1-fuer-ohne, a1-tell-thing.
@@ -308,66 +309,67 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 
 - Goal: say where a person or a thing is.
 - Happens: the night to Wednesday 17 September. Mai, Amara and Ionuț want to watch at half past two. Ionuț comes at half past three. Amara sleeps behind the cupboard. So Mai is alone when the house door opens. A small woman hangs up her coat without light, takes the bowl from the corner and says to the dough: *Na, du? Wie geht's?*
-- Pattern: *Die Schüssel steht in der Ecke. / Mai sitzt hinter dem Schrank.* The groups are learned whole. Second small thing: *Wo ist ... ?* and *Hier!*
+- Pattern: *Die Schüssel steht in der Ecke. / Mai sitzt unter dem Tisch.* The groups are learned whole. Second small thing: *im* and *am*.
 - Words: *in, auf, unter, hinter, neben, der Schrank, die Ecke, das Fenster, dunkel, leise, ich sehe, ich warte, allein*.
-- Sound: *s* before a vowel, and *leise* said softly. Real: the drawing of the bakehouse with six places. Culture: rest at night, *Nachtruhe*.
+- Sound: *s* before a vowel, and *leise* said softly. Real: the plan for the night with six places. Culture: rest at night, *Nachtruhe*.
 - Gute Frage: Mai asks him in the morning: *Wissen Sie das?* He says *Ja.* It is the first answer.
-- Surprise: Mai has seen who it is, and tells nobody.
+- Surprise: Mai has seen who it is, and tells nobody. Amara asks, and now Mai says *Gute Frage!*
 - Covers: a1-place, a1-tell-place, a1-hear-place.
 
 ### 16. Geradeaus
 
 - Goal: ask for the way, understand it, tell a person what to do.
-- Happens: Thursday 18 September. Mai brings bread to Amara's hospital and gets lost with 20 loaves. Everybody helps her, each in another direction. When she comes back, the new door is in. Ionuț says *Die Tür ist neu. Das Schloss ist alt.* All look at the colour. On the door hangs *Kein Zutritt!* Across the street an old neighbour stands still, and goes home.
-- Pattern: *Gehen Sie geradeaus! / Geh links! / Ich komme zum Bahnhof.* Second small thing: *zum* and *zur*, *mit dem Bus*.
+- Happens: Thursday 18 September. Mai brings bread to Amara's hospital and gets lost with 20 loaves. Everybody helps her, each in another direction. She meets Frau Schulz at the stop, who tells her the right way and asks if there are not twenty-one loaves. When she comes back, the new door is in. Ionuț says *Die Tür ist neu. Das Schloss ist alt.* All look at the colour. It is blue. On the door hangs *Kein Zutritt!* Across the street an old neighbour stands still, and goes home.
+- Pattern: *Gehen Sie geradeaus! / Geh links! / Kommt alle!* Second small thing: *zum* and *zur*, *mit dem Bus*.
 - Words: *links, rechts, geradeaus, der Weg, die Haltestelle, der Bahnhof, der Bus, zu Fuß, gehen, fahren, weit, Entschuldigung*.
-- Sound: *r* once more: *rechts, geradeaus*. Real: the note with the way that three people have written. Culture: tickets for the tram.
-- Gute Frage: whether the old keys still work.
+- Sound: *r* once more: *rechts, geradeaus*. Real: the note with the way that four people have written. Culture: a paper ticket needs a stamp.
+- Gute Frage: whether the keys are wrong now.
 - Surprise: nobody hears Ionuț, not even Mai.
 - Covers: a1-imperative, a1-to-place, a1-way, a1-with-dative.
 
 ### 17. Vierzig
 
 - Goal: say what hurts, understand a doctor's question, wish a person well.
-- Happens: Friday 19 September. Jana counts 40. The number is right. Nobody is glad. At seven nobody says *Wie immer, bitte*. Is Frau Schulz ill? Amara goes to her, comes back and says *Sie ist nicht krank. Sie ist traurig.*
+- Happens: Friday 19 September. Jana counts 40. The number is right. Nobody is glad. At seven nobody says *Wie immer, bitte*. Is Frau Schulz ill? Amara goes to her, asks what a nurse asks, comes back and says *Sie ist nicht krank. Sie ist traurig.*
 - Pattern: *Der Kopf tut mir weh. / Was tut dir weh?* Second small thing: *mir, dir, Ihnen* in ready pieces.
 - Words: *krank, gesund, der Kopf, der Bauch, der Rücken, das Fieber, es tut weh, der Arzt / die Ärztin, die Apotheke, traurig, ich bleibe, zu Hause, Gute Besserung*.
-- Sound: *pf* in *Kopf*. Real: the page of a pharmacy with its times at night. Culture: *Gute Besserung*, and the pharmacy that is open at night.
-- Gute Frage: Jana asks him why there are only 40. He takes his coat and goes out.
-- Surprise: he has left the bowl in the corner, as on every day. In the morning the dough is still in it.
+- Sound: *pf* in *Kopf*. Real: the page of a pharmacy with its times at night. Long word: *das Krankenhaus*, for Mai a house that is ill. Culture: the pharmacy that is open at night.
+- Gute Frage: Jana asks him where number 41 is. He takes his coat and goes out.
+- Surprise: he left the bowl in the corner on Thursday, as on every day. On Friday the dough is still in it.
 - Covers: a1-wehtun, a1-mir-dir, a1-ill, a1-hear-request.
 
 ### 18. Sonntag um zehn
 
 - Goal: invite a person, say yes or no, speak about the weather, say what was.
-- Happens: Saturday 20 September, at noon. Mai tells Jana what she saw. It is the longest thing that she has ever said in German. Jana wants to write a sign, and Mai says no. They write an invitation, and Jana writes four of them, because each one is too much like a sign.
-- Pattern: *Am Sonntag um zehn. / Kommst du? / Ich habe sie gesehen.* Second small thing: *ich war, ich hatte* and the pieces *ich habe gesehen, ich habe geschlafen*.
+- Happens: Saturday 20 September, at noon. Mai tells Jana what she saw. Frau Schulz had a key, and on Friday she did not come. *Da war das Schild*, says Mai, and Jana: *Das war ich.* The loaves are forty again. Jana wants to write a sign, and Mai says no. They write an invitation, and Jana writes four of them, because three of them are still signs. Mai goes to number 9 in the rain, sees the letter box, and comes back with the invitation in her hand.
+- Pattern: *Ich habe sie gesehen. / Ich habe gut geschlafen. / Was hast du gesagt?*, learned whole. Second small thing: *ich war, ich hatte*.
 - Words: *der Sonntag, der Samstag, die Einladung, ich lade dich ein, das Wetter, die Sonne, es regnet, gestern, ich war, ich hatte, ich habe gesehen, vielleicht, leider*.
 - Sound: the voice goes up in *Kommst du?* Real: the four tries of the invitation. Culture: shops are shut on Sunday, and what bakeries may do.
-- Gute Frage: whether he comes on Sunday. He says *Ja, gern.*
+- Gute Frage: whether he comes on Sunday. He says *Ja, gern*, and to Mai *Das war eine Antwort.*
 - Surprise: the letter box of Frau Schulz has an old sticker: ● ▲ ■.
 - Covers: a1-invite, a1-write-message, a1-weather, a1-past-pieces.
 
 ### 19. Warum?
 
 - Goal: ask why, say why, follow a short story from start to end.
-- Happens: Saturday evening. Mai and Jana ring at number 9. Frau Schulz opens in an apron. Mai asks the question that she has not asked for three weeks: *Warum?* And Frau Schulz tells. She was 15. She painted the signs. She wakes up at two. *Ich habe es gesagt. In Brot.*
+- Happens: Saturday evening. Mai and Jana ring at number 9. Frau Schulz opens in an apron. Mai asks the question that she has not asked for three weeks: *Warum?* And Frau Schulz tells. She was 15. She painted the signs for Herr Kowalski, who learned German with bread. She wakes up at two. *Ich habe es gesagt. In Brot.* She thinks that the sign is for her, and Jana says that it is not. To the invitation she says *Vielleicht*.
 - Pattern: *Warum backen Sie? / Ich backe, denn ich bin wach.* Second small thing: *und, aber, denn* change nothing. *Dann* and *früher* sit on chair one.
 - Words: *warum, denn, aber, früher, erzählen, die Geschichte, das Leben, die Leute, ich habe gesagt, ich habe gelernt, vergessen, wach, der Mensch*.
-- Sound: a whole story in one breath for each sentence. Real: a page of her old notebook. Culture: an apprentice in 1960 or so, with a source.
+- Sound: *sch* and *ch* side by side, and a story with one breath for each sentence. Real: a page of her old notebook. The page is her German for *Herr K.*, with the three signs. Culture: *Lehrling* and *Azubi*.
 - Gute Frage: she says it, and laughs. *Das sagt er immer. Das ist von mir.*
 - Surprise: she lays the old key on the table. *Er passt nicht mehr.* Nobody has tried.
 - Covers: a1-join, a1-past-pieces, a1-read-story, a1-hear-slow.
 
 ### 20. Wie immer (review)
 
-- Goal: tell who you are, who your friends are and what you do.
-- Happens: Sunday 21 September, ten o'clock. The bakery is shut, and the table is full. Only the guest of honour is missing. She stands outside in front of the new door. *Haben Sie den Schlüssel?* asks Ionuț. *Dann machen Sie doch auf!* It fits. On the sign Jana has written a line: *Kein Zutritt! Außer Frau Schulz.* Mai stays and learns the trade, and her first teacher at two in the morning is 79.
-- Pattern: all units. The learner writes a page about himself or herself, and says it.
+- Goal: tell who you are and what you do, welcome a guest, and test the whole book.
+- Happens: Sunday 21 September, ten o'clock. The bakery is shut, and the table is full. Only the guest of honour is missing. She stands outside in front of the new door. *Haben Sie den Schlüssel?* asks Ionuț. *Die Tür ist neu. Das Schloss ist alt! Machen Sie doch auf!* It fits. He said so on Thursday (16), and nobody heard it. Number 5 on his list of keys gets a name at last: Frau Schulz.
+- He bakes for her: Herr Kowalski brings one more loaf without a sign, number 41. *Es schmeckt mir. Das Salz ist richtig!* Then he asks: *Wer backt morgen Nummer 41?* Mai: *Ich! Um zwei. Mit Frau Schulz!* The sign has a new line: *Außer Frau Schulz. Außer Frau Mai, ab zwei Uhr.* Mai learns the trade, and her first teacher is 79.
+- Pattern: the verb on chair two, in the sentences of a whole page. *Schmeckt mir, gefällt mir, gern* side by side.
 - Words: *willkommen, das Fest, der Gast, die Nachbarin, der Kollege / die Kollegin, alle, feiern, singen, es schmeckt mir, glücklich, bald, der Anfang, das Ende*.
-- Sound: a whole page aloud. Real: the sign with its new line. Culture: who offers *du*, once more, and how.
-- Gute Frage: nobody asks one. He asks it: *Wer backt morgen Nummer 41?*
-- Surprise: *Wir sagen du*, says Frau Schulz to Herr Kowalski, after 34 years. He is silent for a long time. Then: *Na, du? Wie geht's?* *Gut, danke.*
+- Sound: *ng* is one sound (*singen*), *nk* has the *k* (*danke*). Real: the sign with its new lines, and a chat in the test. Culture: who offers *du*, and how.
+- Test: four parts (listen, read, say, write) with the unit in the key, then the self check for A1.
+- Surprise: *Wir sagen du*, says Frau Schulz to Herr Kowalski, after 34 years. He waits for a long time. Then: *Na, du? Wie geht's?* *Gut, danke.* The last lines of the book: *Noch ein Kaffee, Helga?* *Wie immer, bitte.*
 - Covers: a1-tell-self, a1-write-self, a1-tell-people, a1-read-story.
 
 ## Not checked
