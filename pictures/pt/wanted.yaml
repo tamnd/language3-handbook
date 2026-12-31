@@ -23,3 +23,4 @@ face-jonas: {show: "a drawn man of 36, Brazilian, light brown skin, slicked blac
 face-dalva: {show: "a drawn woman of 58, Brazilian, dark brown skin, grey braids, a blue scarf that flies in the wind, one hand on a big old microphone, her mouth wide open", search: [drawing]}
 face-duarte: {show: "a drawn man of 45, Portuguese, light skin, short dark beard with grey, wide white linen shirt, a wine glass in one hand, his head a little to the left, a tired and friendly look", search: [drawing]}
 face-tadeu: {show: "a drawn man of 29, Brazilian, dark brown skin, short curls, black apron, two full plates in his hands, a folded blue blanket over his shoulder, a proud smile", search: [drawing]}
+face-alcides: {show: "a drawn man of 74, Brazilian, brown skin, white hair with a neat parting, a buttoned checked shirt, a coffee pot in one hand and a plate with cake in the other, hopeful eyes", search: [drawing]}

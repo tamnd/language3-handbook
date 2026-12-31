@@ -33,3 +33,4 @@ people:
   # The voice of Duarte is the Portuguese of Lisbon, not of Brazil.
   duarte: {name: Duarte, age: 45, voice: m1, about: "He is from Lisbon and has a restaurant on a beach of Marajó. His first one stood on a boat. Now he wants a floor that does not lean."}
   tadeu: {name: Tadeu, age: 29, voice: m2, about: "He is the waiter of Duarte. He brings what he hears, and never asks if it makes sense. He travels with a blue blanket."}
+  alcides: {name: Seu Alcides, age: 74, voice: m1, about: "He lives alone at the other end of Belém. He sold his boat ten years ago, and never took the advertisement down. People come, and there is cake."}
