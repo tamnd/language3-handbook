@@ -362,13 +362,14 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 
 ### 20. Wie immer (review)
 
-- Goal: tell who you are, who your friends are and what you do.
-- Happens: Sunday 21 September, ten o'clock. The bakery is shut, and the table is full. Only the guest of honour is missing. She stands outside in front of the new door. *Haben Sie den Schlüssel?* asks Ionuț. *Dann machen Sie doch auf!* It fits. On the sign Jana has written a line: *Kein Zutritt! Außer Frau Schulz.* Mai stays and learns the trade, and her first teacher at two in the morning is 79.
-- Pattern: all units. The learner writes a page about himself or herself, and says it.
+- Goal: tell who you are and what you do, welcome a guest, and test the whole book.
+- Happens: Sunday 21 September, ten o'clock. The bakery is shut, and the table is full. Only the guest of honour is missing. She stands outside in front of the new door. *Haben Sie den Schlüssel?* asks Ionuț. *Die Tür ist neu. Das Schloss ist alt! Machen Sie doch auf!* It fits. He said so on Thursday (16), and nobody heard it. Number 5 on his list of keys gets a name at last: Frau Schulz.
+- He bakes for her: Herr Kowalski brings one more loaf without a sign, number 41. *Es schmeckt mir. Das Salz ist richtig!* Then he asks: *Wer backt morgen Nummer 41?* Mai: *Ich! Um zwei. Mit Frau Schulz!* The sign has a new line: *Außer Frau Schulz. Außer Frau Mai, ab zwei Uhr.* Mai learns the trade, and her first teacher is 79.
+- Pattern: the verb on chair two, in the sentences of a whole page. *Schmeckt mir, gefällt mir, gern* side by side.
 - Words: *willkommen, das Fest, der Gast, die Nachbarin, der Kollege / die Kollegin, alle, feiern, singen, es schmeckt mir, glücklich, bald, der Anfang, das Ende*.
-- Sound: a whole page aloud. Real: the sign with its new line. Culture: who offers *du*, once more, and how.
-- Gute Frage: nobody asks one. He asks it: *Wer backt morgen Nummer 41?*
-- Surprise: *Wir sagen du*, says Frau Schulz to Herr Kowalski, after 34 years. He is silent for a long time. Then: *Na, du? Wie geht's?* *Gut, danke.*
+- Sound: *ng* is one sound (*singen*), *nk* has the *k* (*danke*). Real: the sign with its new lines, and a chat in the test. Culture: who offers *du*, and how.
+- Test: four parts (listen, read, say, write) with the unit in the key, then the self check for A1.
+- Surprise: *Wir sagen du*, says Frau Schulz to Herr Kowalski, after 34 years. He waits for a long time. Then: *Na, du? Wie geht's?* *Gut, danke.* The last lines of the book: *Noch ein Kaffee, Helga?* *Wie immer, bitte.*
 - Covers: a1-tell-self, a1-write-self, a1-tell-people, a1-read-story.
 
 ## Not checked
