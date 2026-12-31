@@ -1,0 +1,23 @@
+id: sjn/word-teng-iavas
+file: word-teng-iavas.svg
+title: 'Tengwar: iavas'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 170
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word iavas in tengwar.'
+  vi: 'Từ iavas viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 iavas。
+people: 'no'
+language: sjn
+role: icon
+sha256: a5d518a202665f819255478fa7b3ba24b7381cc53878929c7f09895879bec0ed
+retrieved: '2026-12-31'

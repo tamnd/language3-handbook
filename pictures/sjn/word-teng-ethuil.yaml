@@ -1,0 +1,23 @@
+id: sjn/word-teng-ethuil
+file: word-teng-ethuil.svg
+title: 'Tengwar: ethuil'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 157
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word ethuil in tengwar.'
+  vi: 'Từ ethuil viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 ethuil。
+people: 'no'
+language: sjn
+role: icon
+sha256: 225c735b8aab20e2d3cc11ab0634d54892a729a36b15dfc682a6d6f3ab967f76
+retrieved: '2026-12-31'

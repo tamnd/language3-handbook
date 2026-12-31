@@ -1,0 +1,32 @@
+id: ja/face-kameda
+file: face-kameda.svg
+title: 'Notionists: Mr Kameda'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a towel
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr Kameda: a man of about 78 with white hair and a small folded towel on his head.'
+  vi: 'Hình vẽ nét ông Kameda: người đàn ông khoảng 78 tuổi, tóc bạc, đội chiếc khăn nhỏ gấp gọn trên đầu.'
+  zh: 龟田（线条画）：七十八岁左右的男人，白头发，头上顶着一条叠好的小毛巾。
+people: 'no'
+language: ja
+role: face
+mood: normal
+options:
+  hair: '55'
+  body: '14'
+  nose: '11'
+  brows: '12'
+  eyes: '04'
+  lips: '03'
+sha256: a5f77101affcede771de4d5d8eb39b4334aeacaf090eb15bfe96fc28b9addcd4
+retrieved: '2026-12-31'

@@ -1,0 +1,23 @@
+id: sjn/word-teng-dannen
+file: word-teng-dannen.svg
+title: 'Tengwar: dannen'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 411
+height: 175
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word dannen in tengwar.'
+  vi: 'Từ dannen viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 dannen。
+people: 'no'
+language: sjn
+role: icon
+sha256: 8ea7e08621d0f3b9ebd4e91d111d4a639ab08f423baa40e1469ef12ec6bed2bf
+retrieved: '2026-12-31'

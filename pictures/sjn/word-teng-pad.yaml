@@ -1,0 +1,23 @@
+id: sjn/word-teng-pad
+file: word-teng-pad.svg
+title: 'Tengwar: pâd'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, mode of Beleriand'
+changes: None
+width: 300
+height: 161
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word pâd in tengwar.'
+  vi: 'Từ pâd viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 pâd。
+people: 'no'
+language: sjn
+role: icon
+sha256: 5a593ad874c02688b06be2c6b0670d5154e9e42c0e6adfd43289929285aa08c3
+retrieved: '2026-12-31'

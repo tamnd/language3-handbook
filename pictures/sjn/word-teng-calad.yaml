@@ -1,0 +1,23 @@
+id: sjn/word-teng-calad
+file: word-teng-calad.svg
+title: 'Tengwar: calad'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 308
+height: 168
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word calad in tengwar.'
+  vi: 'Từ calad viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 calad。
+people: 'no'
+language: sjn
+role: icon
+sha256: a2806aa340a81b285a658a4480bc1d7481749f29843f082dd77c73498c5b2433
+retrieved: '2026-12-31'

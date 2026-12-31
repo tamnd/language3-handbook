@@ -1,0 +1,23 @@
+id: sjn/word-teng-thoss
+file: word-teng-thoss.svg
+title: 'Tengwar: thoss'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 196
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word thoss in tengwar.'
+  vi: 'Từ thoss viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 thoss。'
+people: 'no'
+language: sjn
+role: icon
+sha256: 67f55886fcd70d7cdd1488b9fe12eda60ee78bfb3f6e5756e83c0c52affe3da4
+retrieved: '2026-12-31'

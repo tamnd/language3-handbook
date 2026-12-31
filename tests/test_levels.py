@@ -13,7 +13,7 @@ from press import levels
 from press.book import Book
 
 ROOT = pathlib.Path(__file__).parent.parent
-TARGETS = ("en", "eo", "ja", "la", "sjn", "vi", "zh")
+TARGETS = sorted(x.stem for x in levels.FILES.glob("*.yaml"))
 SKILLS = ["listen", "read", "talk", "tell", "write", "mediate"]
 SMALL = {"a1": {"size": {"units": 2, "words": {"use": 4, "know": 6}}, "can": {"talk": {"a1-greet": "Greet."}}, "points": {"a1-la": "Say who you are."}},
          "a2": {"size": {"units": 2, "words": {"use": 10, "know": 15}}, "can": {"talk": {"a2-plan": "Plan."}}, "points": {"a2-hon": "Compare."}}}
@@ -30,7 +30,7 @@ class Files(unittest.TestCase):
             data = yaml.safe_load(text)
             with self.subTest(target):
                 self.assertEqual((data["target"], list(data["levels"])[-1]), (target, data["highest"]))
-                keys = re.findall(r"^ +([abcf][12]-[a-z0-9-]+):", text, re.M)
+                keys = re.findall(r"^ +((?:[abc][12]|f[1-4])-[a-z0-9-]+):", text, re.M)
                 self.assertEqual(len(keys), len(set(keys)), "a name stands two times")
                 self.assertEqual(len(keys), sum(len(levels.points(x)) for x in data["levels"].values()))
                 for name, level in data["levels"].items():
@@ -38,7 +38,7 @@ class Files(unittest.TestCase):
                     self.assertTrue(all(levels.points(level).values()))
                     self.assertEqual(list(level["can"]), [s for s in SKILLS if s in level["can"]])
                     self.assertTrue(level["topics"])
-                    self.assertEqual("mediate" in level["can"], name[0] in "bc")
+                    self.assertEqual("mediate" in level["can"], name[0] in "bc" or name in ("f3", "f4"))
                     self.assertTrue(all(n > 0 for n in levels.size(data["levels"], name).values()), f"{name} is not larger than the level before")
 
 
@@ -77,10 +77,24 @@ class Check(unittest.TestCase):
     def test_the_folder_names_the_level(self):
         self.assertEqual(levels.level_of(self.book(self.root / "a2", [[]])), "a2")
         self.assertEqual(levels.level_of(self.book(self.root / "en", [[]], "F1")), "f1")
+        self.assertEqual(levels.level_of(self.book(self.root / "f3-2", [[]])), "f3")
+        self.assertEqual(levels.level_of(self.book(self.root / "f4", [[]])), "f4")
         self.assertEqual(len(levels.compare([self.book(self.root / "b1", [[]])], SMALL)[0]), 1)
 
     def test_a_second_level_counts_only_its_own_words(self):
         self.assertEqual(levels.size(SMALL, "a2"), {"words to use": 6, "words to know": 9})
+
+    def test_words_of_the_book_before_do_not_count_again(self):
+        self.book(self.root / "a1", [["a1-greet"], []])
+        book = self.book(self.root / "a2", [["a2-plan"], [], ["a2-hon"]])      # the units 1 and 2 have words that the first book has too
+        faults, lines = levels.compare([book], SMALL)
+        self.assertEqual(faults, [])
+        self.assertIn("1 of 6 words to use, 1 of 9 words to know", lines[0])
+
+    def test_the_books_before_a_book(self):
+        books = [self.book(self.root / x, [[]]).folder for x in ("a1", "a2", "b1-1", "b1-2")]
+        self.assertEqual([levels.earlier(x) for x in books], [books[:n] for n in range(4)])
+        self.assertEqual(levels.earlier(self.book(self.root / "en", [[]], "A2").folder), [])
 
     def test_two_parts_are_one_level(self):
         a, b = self.book(self.root / "a2-1", [["a2-plan"]]), self.book(self.root / "a2-2", [["a2-hon"]])

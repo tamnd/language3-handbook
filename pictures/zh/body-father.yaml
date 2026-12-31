@@ -1,0 +1,32 @@
+id: zh/body-father
+file: body-father.svg
+title: 'Notionists: the father of Xiaolan'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age
+width: 1311
+height: 1418
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the father of Xiaolan: a bald man of about 70 with a dark jacket.'
+  vi: 'Hình vẽ nét bố của Tiểu Lan: người đàn ông hói khoảng 70 tuổi, mặc áo khoác sẫm màu.'
+  zh: 小兰的爸爸（线条画）：七十岁左右的秃头男人，穿深色外套。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: bald
+  body: 08
+  nose: '20'
+  brows: 08
+  eyes: '04'
+  lips: '22'
+sha256: 81f9232963d436fbb90cdbd4c5159f61a5344ba350f6298bfdbf3e7ba03a0266
+retrieved: '2026-12-31'

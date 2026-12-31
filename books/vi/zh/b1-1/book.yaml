@@ -1,0 +1,33 @@
+name: vi-from-zh-b1-1
+target: vi
+learner: zh
+level: B1
+own_name: Tiếng Việt
+title: 写给中文读者的越南语
+subtitle: 一米
+state: draft
+cover: cover
+people:
+  anna: {name: Anna, age: 29, voice: f1, about: "从英国来，就留下了。谁都信她，谁都问她。她总说“都行”，麻烦就出在这儿。"}
+  minh: {name: Minh, age: 40, voice: m1, about: "45 巷的咖啡馆是他掏的钱，咖啡有一半白送。店面嘛，一米也不想少。"}
+  lan: {name: Lan, age: 16, voice: f2, about: "Minh 和 Hạnh 的女儿。这个夏天在英国画画，看见什么都写信告诉家里。"}
+  tu: {name: Cô Tư, age: 56, voice: f3, about: "在自己出生的房子门口卖面包。见谁都问，什么都问。有一面墙，她想留着。"}
+  khoa: {name: Khoa, age: 36, voice: m2, about: "来量巷子的。量完一遍，再量一遍。慢，准，岘港人。"}
+  thao: {name: Thảo, age: 27, voice: f2, about: "记者，带着话筒，一口顺化话。她是来提问的。"}
+  ben: {name: Ben, age: 22, voice: m1, about: "从加拿大来，忘了回去。读到什么都信，信了就转发。"}
+  hanh: {name: Chị Hạnh, age: 38, voice: f1}
+  hoa: {name: Hoa, age: 35, voice: f3}
+  nam: {name: Nam, age: 24, voice: m2}
+  bay: {name: Chú Bảy, voice: m1}
+  hai: {name: Bác Hai, age: 60, voice: m1}
+  ut: {name: Cô Út, age: 46, voice: f3}
+  sue: {name: Sue, age: 55, voice: f1}
+  taixe: {name: Tài xế, voice: m2}
+  chin: {name: Bà Chín, age: 72, voice: f3}
+  tongdai: {name: Tổng đài, voice: f2}
+  bacsi: {name: Bác sĩ, voice: f2}
+  thay: {name: Thầy Phong, age: 45, voice: m2}
+  tam: {name: Cậu Tám, age: 40, voice: m2}
+  motam: {name: Mợ Tám, age: 38, voice: f2}
+  dung: {name: Cô Dung, age: 50, voice: f1}
+  loa: {name: Loa, voice: f2}

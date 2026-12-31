@@ -1,0 +1,23 @@
+id: sjn/word-teng-men
+file: word-teng-men.svg
+title: 'Tengwar: men'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 113
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word men in tengwar.'
+  vi: 'Từ men viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 men。
+people: 'no'
+language: sjn
+role: icon
+sha256: ad7b3747dc6fcccdb7f73b08cf09aa35c5bdd838a4790f6c7c17b40b5db1c5f7
+retrieved: '2026-12-31'

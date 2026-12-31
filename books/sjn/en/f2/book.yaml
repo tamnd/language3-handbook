@@ -1,0 +1,18 @@
+name: sjn-from-en-f2
+target: sjn
+learner: en
+level: F2
+own_name: Sindarin
+title: Sindarin for English speakers
+subtitle: The wall under the paper
+state: draft
+cover: cover
+cover_size: 72
+about: "Sindarin is a language that J. R. R. Tolkien made for his stories. This is a book for learners by learners. It has no connection to the Tolkien Estate, and it is not an official book. No one speaks Sindarin as a first language, so no one can say what sounds natural. The book uses the words and forms that Tolkien left in his published writings, and it puts a star before the meaning of each word that later people made or brought from an older stage of his languages. It gives only single words, names and very short phrases of Tolkien, with the place where you find them. The people, the town, the story and the twelve lines on the wall are new."
+people:
+  nora: {name: Nora, age: 29, voice: f1, about: "Six months ago she knew one word. Now the table stands in her one room, and there is a card on the door. At last she opens the books of Tolkien, and for the first time she knows something that Idris does not. Somebody must talk to Mair about the wall, and Nora said yes too fast."}
+  idris: {name: Idris, age: 36, voice: m1, about: "He drives the night bus. Last winter he had his first real conversation in Sindarin, and it was about a cake. He wants to see one page of this language that nobody printed. He sings, and nobody asks him to."}
+  randir: {name: Huw, age: 48, voice: m1, about: "He is a builder, and he always has a tape in his pocket. He measured the old tea house for one winter. Now he takes off its wallpaper, and he finds letters that he cannot read. He copies them with his pencil, and he makes mistakes."}
+  mair: {name: Mair, age: 63, voice: f2, about: "She has a new house at the harbour. She still answers with cake when a question is too close. When somebody says wall, she talks about the weather. Her husband Alun wrote the blue letters, and he has been dead for a long time."}
+  owen: {name: Owen, age: 11, voice: m2, about: "He is the grandson of Mair, and he will be twelve in this book. He does not want to be the child of the table any more. He makes new words, but now he says so."}
+  carys: {name: Carys, age: 37, voice: f3, about: "She is the daughter of Mair and Alun, and the mother of Owen. She was seven when the wall got its paper. She says that she never learned this language, and she says it very fast."}

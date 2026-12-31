@@ -1,0 +1,1 @@
+- Changed: the checks and the release have more time, because a change of the press makes all 47 books again.

@@ -1,0 +1,23 @@
+id: sjn/word-teng-tirnen
+file: word-teng-tirnen.svg
+title: 'Tengwar: tirnen'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 439
+height: 161
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word tirnen in tengwar.'
+  vi: 'Từ tirnen viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 tirnen。
+people: 'no'
+language: sjn
+role: icon
+sha256: 11a196edf88bea4381078f124ca582e7497c934fcaf9f015595204b334a29942
+retrieved: '2026-12-31'

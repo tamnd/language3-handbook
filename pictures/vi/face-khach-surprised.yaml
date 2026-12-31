@@ -1,0 +1,33 @@
+id: vi/face-khach-surprised
+file: face-khach-surprised.svg
+title: 'Notionists: a tourist'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of a tourist: a man with light hair, a light beard and a backpack. The face is surprised.'
+  vi: 'Hình vẽ nét du khách: người đàn ông tóc và râu sáng màu, đeo ba lô. Vẻ mặt ngạc nhiên.'
+  zh: 游客（线条画）：浅色头发、浅色胡子的男人，背着背包。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '03'
+  body: '03'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: aace57ff32f9aed6b2e00535bc96f5c121286160a87b0a6f917fbeb778a5dea7
+retrieved: '2026-12-31'

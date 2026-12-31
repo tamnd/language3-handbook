@@ -1,0 +1,23 @@
+id: de/word-tuete
+file: word-tuete.svg
+title: 'Phosphor: shopping-bag'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a shopping bag.'
+  vi: 'Biểu tượng: một cái túi mua hàng.'
+  zh: 图标：一个购物袋。
+people: 'no'
+language: de
+role: icon
+sha256: 011b2458fb13af0ef49ac705820aa79a37862f842911197541c53e36dd7e2ffd
+retrieved: '2026-12-30'
