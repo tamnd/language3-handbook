@@ -37,3 +37,4 @@ people:
   maestra: {name: La maestra Ríos, age: 39, voice: f3, about: "Cô giáo ở trường lồng tiếng. Cô sửa trước, rồi mới nghe."}
   plomero: {name: El plomero, age: 50, voice: m1, about: "Thợ ống nước. Ống nào vỡ anh cũng tìm ra. Tường của ai thì anh chịu."}
   paz: {name: Señora Paz, age: 63, voice: f3, about: "Chủ căn nhà có hai cái tiệm. Tên bà nghĩa là bình yên, và bà tìm nó đã lâu."}
+  jefe: {name: Señor Luna, age: 58, voice: m1, about: "Giám đốc một phòng thu. Ông thu sự im lặng cho phim, nên ông nói càng ít càng tốt."}
