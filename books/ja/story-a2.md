@@ -123,16 +123,16 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{空港|くうこう}, {着|つ}きます, また, {初|はじ}めて, うれしい, {寂|さび}しい*.
 - Surprise: At the gate Ruth says one whole sentence, slow and right: *この{人|ひと}は、{私|わたし}の{娘|むすめ}です。{手伝|てつだ}ってください。* Mrs Tanaka answers with *はい*, and means it. The next night Emma finds the sums of May on the empty chair, with a red question mark beside the coffee milk. Mrs Tanaka cannot read the small letters. On the phone Emma asks when the bank starts, and Ruth does not say *はい*.
 
-### 7. {走|はし}ってはいけません
+### 7. {走|はし}ってはいけません (written)
 
 - Scene: June. Mr Kumada brings twelve children to the bath in the morning. Now all know his work. Emma must write the rules of the bath for people of five years.
 - Pattern: *...てもいいです, ...てはいけません.*
-- Words: *{幼稚園|ようちえん}, {規則|きそく}, {走|はし}ります, {押|お}します, {止|と}まります, {洗|あら}います, {触|さわ}ります, {座|すわ}ります, {立|た}ちます, {並|なら}びます, {石|せっ}けん, {泡|あわ}, {危|あぶ}ない, うるさい, {静|しず}かに*
+- Words: *{幼稚園|ようちえん}, {規則|きそく}, {走|はし}ります, {押|お}します, {止|と}まります, {洗|あら}います, {触|さわ}ります, {座|すわ}ります, {立|た}ちます, {並|なら}びます, {石|せっ}けん, {泡|あわ}, {危|あぶ}ない, うるさい*
 - Kanji: 子犬走 | 使押止洗静歩禁
 - Points: a2-temo-ii. Goals: a2-read-rules.
 - Text and sound: notice of the house. *いけません* in signs and in the mouth of a mother.
 - Back from A1: *てください, {使|つか}います, {熱|あつ}い, {子|こ}ども, {犬|いぬ}, {靴|くつ}, {禁煙|きんえん}*.
-- Surprise: One child asks why the wall of the men is empty. Nobody can answer, and Mr Mori goes home early.
+- Surprise: One child asks why the wall of the men is empty. Nobody can answer, and Mr Mori goes home without his coffee milk. At night a rule number seven stands on the paper, in pencil, and the signs shake a little: *まだ、{聞|き}いてはいけません。* The child is *ゆい*, 5. She comes again.
 
 ### 8. {雨|あめ}が{降|ふ}ったら
 
