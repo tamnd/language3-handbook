@@ -1,0 +1,33 @@
+id: la/face-rufus-surprised
+file: face-rufus-surprised.svg
+title: 'Notionists: Rūfus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of the clothes; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Rūfus: a bald man of about 47 with a full beard, a tunic and an apron. The face is surprised.'
+  vi: 'Hình vẽ nét Rūfus: người đàn ông hói khoảng 47 tuổi, râu rậm, mặc áo tunica và tạp dề. Vẻ mặt ngạc nhiên.'
+  zh: Rūfus（线条画）：四十七岁左右的秃头男人，满脸胡子，穿长衫，围着围裙。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: bald
+  body: tunic-clavi
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: 22e1d99e113680cef443d4b7152fb9d2647c50f8695646135cd6382ab93b7171
+retrieved: '2026-12-31'

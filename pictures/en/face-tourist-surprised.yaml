@@ -1,0 +1,32 @@
+id: en/face-tourist-surprised
+file: face-tourist-surprised.svg
+title: 'Notionists: the tourist'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of a hat; own drawing of a camera on a strap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the tourist: a woman with long light hair, a sun hat and a camera, who laughs. The face is surprised.'
+  vi: 'Hình vẽ nét nữ khách du lịch: người phụ nữ tóc dài sáng màu, đội mũ rộng vành, đeo máy ảnh, đang cười. Vẻ mặt ngạc nhiên.'
+  zh: 女游客（线条画）：浅色长发的女人，戴遮阳帽，挂着相机，笑着。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '36'
+  body: '13'
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 24fa260312084cfc3cb53c605a8787f1da29af59e2a34ed3cd9ae7e403c63eae
+retrieved: '2026-12-31'

@@ -1,0 +1,33 @@
+id: la/body-pulcher
+file: body-pulcher.svg
+title: 'Notionists: Pulcher'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of the eyes
+width: 1578
+height: 1500
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Pulcher: a man of about 41 with thick dark curls and a fine cloak, who smiles at himself.'
+  vi: 'Hình vẽ nét Pulcher: người đàn ông khoảng 41 tuổi, tóc sẫm màu xoăn dày, khoác áo choàng đẹp, tự mỉm cười.'
+  zh: Pulcher（线条画）：四十一岁左右的男人，浓密的深色卷发，披着漂亮的披肩，对自己微笑。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '33'
+  body: tunic-mantle
+  nose: '05'
+  brows: '12'
+  eyes: closed
+  lips: '25'
+  gesture: waveLongArm
+sha256: 85c18897630165443f7203924043a167222b28385e9ad35fe553a0948a7627f6
+retrieved: '2026-12-31'

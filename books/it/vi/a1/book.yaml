@@ -1,0 +1,19 @@
+name: it-from-vi-a1
+target: it
+learner: vi
+level: A1
+own_name: Italiano
+title: Tiếng Ý cho người Việt
+subtitle: Ai ngồi ghế số tám?
+state: draft
+cover: cover
+# The voices speak clear standard Italian. Nobody speaks dialect. The notes "Ở miền Nam nước Ý" say what belongs to the south.
+narrator: carmela
+about: "Sách này dạy tiếng Ý mà cả nước Ý dùng ngày nay. Điều gì chỉ có ở miền Nam nước Ý, sách ghi rõ. Lecce, Prato và các bộ phim trong mục “Tối nay ở rạp Futuro” là có thật. Thị trấn Acquasecca, rạp phim ở đó, bộ phim trinh thám năm 1987 và mọi nhân vật là do chúng tôi nghĩ ra."
+people:
+  wen: {name: Wen, age: 26, voice: f2, about: "Cô quê ở Ôn Châu, Trung Quốc, sang Ý được một năm. Từ tối nay cô bán vé ở rạp Futuro. Cái gì cô cũng đếm. Khi không hiểu, cô nói “vâng”."}
+  nico: {name: Nico, age: 11, voice: f1, about: "Em rang bắp cho khách. Bạn chưa tìm được ghế, em đã kể xong phim kết thúc thế nào."}
+  vito: {name: Vito, age: 68, voice: m1, about: "Ông là thợ cắt tóc. Tối nào ông cũng đến rạp, với một tấm vé nhiều tuổi hơn cô bán vé. Ông không bao giờ giải thích."}
+  carmela: {name: Carmela, age: 58, voice: f3, about: "Rạp phim là của cô, quầy cà phê cũng vậy. Cô bảo “một phút thôi”, rồi đi một tiếng. Phim nào cô cũng khóc, và cô nói đó là do dị ứng."}
+  rocco: {name: Rocco, age: 69, voice: m2, about: "Bác chiếu phim. Không ai thấy bác: bác chỉ là giọng nói trong cái ống trên tường. Bác bảo bác luôn đúng."}
+  ute: {name: Ute, age: 47, voice: f3, about: "Cô là khách du lịch, chỉ có mặt một tối, ở bài 3. Cô đọc vé kỹ từng chữ."}

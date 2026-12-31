@@ -1,0 +1,34 @@
+id: es/face-arquitecto
+file: face-arquitecto.svg
+title: 'Notionists: the architect'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a rolled plan; own drawing of a pencil; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the architect: a man of about 40 with neat dark hair, a full beard, round glasses, a pencil behind his ear and a rolled plan.'
+  vi: 'Hình vẽ nét kiến trúc sư: người đàn ông khoảng 40 tuổi, tóc sẫm màu gọn gàng, râu rậm, đeo kính tròn, bút chì cài sau tai, cầm cuộn bản vẽ.'
+  zh: 建筑师（线条画）：四十岁左右的男人，深色头发整齐，满脸胡子，戴圆眼镜，耳后夹着铅笔，拿着卷起来的图纸。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: '18'
+  body: '16'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '21'
+  glasses: '11'
+  beard: '02'
+sha256: a4bbe0dc4f137e8e888dd9af38dd4e2e719bfcdc3db2c57eeb9747a5715d1f24
+retrieved: '2026-12-31'

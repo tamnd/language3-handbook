@@ -1,0 +1,32 @@
+id: vi/face-basau-happy
+file: face-basau-happy.svg
+title: 'Notionists: Bà Sáu'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the eyes; own lines of age; own drawing of a mango
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bà Sáu: a woman of about 78 with white hair in a high knot and a mango in her hand, who laughs. The face is happy.'
+  vi: 'Hình vẽ nét Bà Sáu: bà cụ khoảng 78 tuổi, tóc trắng búi cao, cầm quả xoài, đang cười. Vẻ mặt vui.'
+  zh: Bà Sáu（线条画）：七十八岁左右的老太太，白发高高盘起，手里拿着一个芒果，笑得很开心。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '48'
+  body: '21'
+  nose: 08
+  brows: '12'
+  eyes: closed
+  lips: '25'
+sha256: 5836b9f3f78526c77373149910bebc64f50237c2a240b756c4b0b12ccc074cec
+retrieved: '2026-12-31'

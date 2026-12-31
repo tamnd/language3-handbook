@@ -1,0 +1,23 @@
+id: ko/word-hwasalpyo
+file: word-hwasalpyo.svg
+title: 'Phosphor: arrow-right'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an arrow that points to the right.'
+  vi: 'Biểu tượng: mũi tên chỉ sang phải.'
+  zh: 图标：指向右边的箭头。
+people: 'no'
+language: ko
+role: icon
+sha256: a20ac753883effd49c71dca6d19797caaa8a3d5a235318e235d0772dd62d81f4
+retrieved: '2026-12-31'

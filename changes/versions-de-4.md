@@ -1,0 +1,3 @@
+- Fixed: three German sentences in units 12, 13 and 14 of the first German book are now simple and natural.
+- Added: units 16 to 20 of the first German book, for Vietnamese speakers.
+- Added: units 16 to 20 of the first German book, for Chinese speakers.

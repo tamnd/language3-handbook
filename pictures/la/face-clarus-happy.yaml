@@ -1,0 +1,33 @@
+id: la/face-clarus-happy
+file: face-clarus-happy.svg
+title: 'Notionists: Clārus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Clārus: a man of about 44 with a short beard and a scarf round his throat, who has lost his voice. The face is happy.'
+  vi: 'Hình vẽ nét Clārus: người đàn ông khoảng 44 tuổi, râu ngắn, quàng khăn quanh cổ, bị mất tiếng. Vẻ mặt vui.'
+  zh: Clārus（线条画）：四十四岁左右的男人，短胡子，喉咙上围着围巾，嗓子哑了。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '19'
+  body: '12'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: 08
+sha256: ca39a51af0c1c68e0dbb44d861c7f06ba8d2d94267ad4e528caf804ef933e224
+retrieved: '2026-12-31'

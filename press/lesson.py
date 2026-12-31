@@ -10,7 +10,7 @@ import yaml
 from .script import BREAK, sounds
 
 BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story", "song",
-          "culture", "task", "can", "next", "signs", "sources", "role", "real", "write", "puzzle", "smile"}
+          "culture", "task", "can", "next", "signs", "strokes", "sources", "role", "real", "write", "puzzle", "smile"}
 FIRST_LEVELS = ("A1", "F1")      # no book of the same language comes before a book of these levels
 SKILLS = ("listen", "words", "build", "speak", "read", "write")      # the steps of a unit
 QUOTES = {"en": "“”‘’", "vi": "“”‘’", "zh": "“”‘’"}
@@ -240,6 +240,23 @@ def inline(text, before=""):
         at = m.end()
     if at < len(text):
         out.append(("text", curly(text[at:], text[at - 1] if at else before)))
+    return out
+
+
+# The marks that stand right after a word, without a space.
+CLOSING = re.compile(r"[।॥.,:;?!…”’)។៕៖]+")
+
+
+def closed(parts):
+    """The same parts, but a word with a reading also has the marks after it: (word, reading, marks). A reading can be wider than its word, and then the marks stay at the word and not at the end of the reading."""
+    out = []
+    for kind, v in parts:
+        m = CLOSING.match(v) if kind == "text" and out and out[-1][0] == "ruby" else None
+        if m:
+            out[-1] = ("ruby", (*out[-1][1][:2], m[0]))
+            v = v[m.end():]
+        if v or kind != "text":
+            out.append((kind, v))
     return out
 
 

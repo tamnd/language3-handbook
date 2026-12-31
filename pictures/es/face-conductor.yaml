@@ -1,0 +1,33 @@
+id: es/face-conductor
+file: face-conductor.svg
+title: 'Notionists: El conductor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of El conductor: a driver of about 45 with a cap, a black moustache and a tie.'
+  vi: 'Hình vẽ nét El conductor: tài xế khoảng 45 tuổi, đội mũ, ria mép đen, thắt cà vạt.'
+  zh: El conductor（线条画）：四十五岁左右的司机，戴帽子，黑色小胡子，系着领带。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: '05'
+  body: '20'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  beard: '10'
+sha256: e47139cb77f64a28c18fdc6e10b57a9b0be35e74abc97b14b44387d9cfb56630
+retrieved: '2026-12-31'

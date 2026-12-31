@@ -1,1 +1,0 @@
-- Changed: units 7 to 12 of the first Vietnamese B1 book, after a second reading.

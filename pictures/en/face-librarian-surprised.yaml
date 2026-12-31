@@ -1,0 +1,33 @@
+id: en/face-librarian-surprised
+file: face-librarian-surprised.svg
+title: 'Notionists: the librarian'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an open book; own drawing of a cord; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the librarian: a woman with dark hair in a high knot, glasses on a cord and an open book. The face is surprised.'
+  vi: 'Hình vẽ nét người giữ thư viện: người phụ nữ tóc sẫm màu búi cao, đeo kính có dây, cầm quyển sách mở. Vẻ mặt ngạc nhiên.'
+  zh: 图书管理员（线条画）：深色头发高高盘起的女人，戴挂绳眼镜，拿着一本打开的书。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '57'
+  body: '07'
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '03'
+sha256: 1ef04e19a139f870c6acdd0e670e150c156df6010e018eececdb19454885bd0f
+retrieved: '2026-12-31'

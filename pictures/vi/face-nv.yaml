@@ -1,0 +1,32 @@
+id: vi/face-nv
+file: face-nv.svg
+title: 'Notionists: the clerk'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a name tag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the clerk: a man with neat black hair, a white shirt, a tie and a name tag.'
+  vi: 'Hình vẽ nét nhân viên: người đàn ông tóc đen gọn gàng, mặc áo sơ mi trắng, thắt cà vạt, đeo bảng tên.'
+  zh: 工作人员（线条画）：黑发整齐的男人，穿白衬衫，系领带，别着名牌。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '19'
+  body: '19'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '21'
+sha256: e88c41529d432485f9c59b852db02b198918c980d0670167c6aefbb3fab72541
+retrieved: '2026-12-31'

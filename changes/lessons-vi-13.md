@@ -1,2 +1,0 @@
-- Added: Units 13 to 18 of the first Vietnamese B1 book for English speakers, and the book is complete: three minutes with a stretcher, the bill for one metre, the last class of Lan, a day for the dead, a meeting with one result, and the question to Anna.
-- Added: The plan of the second Vietnamese B1 book, units 19 to 36: what each unit tells, which words and points it covers, its longer voice, and where each open thread of the first book ends.

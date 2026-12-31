@@ -1,0 +1,1 @@
+- Fixed: Units 7 to 12 of the second Spanish book (A2) for Vietnamese speakers after a second reading. In Mexico a bus or a motor *se descompuso*, the reason in the letter of Hà is the right one, and more keys show a second right answer. The shared Spanish lines are the same in the book for Chinese speakers.
