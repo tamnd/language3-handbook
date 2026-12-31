@@ -1,0 +1,23 @@
+id: sjn/word-teng-certh
+file: word-teng-certh.svg
+title: 'Tengwar: certh'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 179
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word certh in tengwar.'
+  vi: 'Từ certh viết bằng chữ tengwar.'
+  zh: '用腾格瓦字母写的单词 certh。'
+people: 'no'
+language: sjn
+role: icon
+sha256: ee7d18b056a66a02279a415902f625fc3a70c29a22f27cb8e0b67a76898f7f5c
+retrieved: '2026-12-31'
