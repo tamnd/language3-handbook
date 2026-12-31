@@ -1,0 +1,32 @@
+id: de/face-vermieter-happy
+file: face-vermieter-happy.svg
+title: 'Notionists: the landlord'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a bunch of keys
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the landlord: a man with dark hair combed to the side, a tie and a bunch of keys. The face is happy.'
+  vi: 'Hình vẽ nét người cho thuê nhà: người đàn ông tóc sẫm màu chải lệch, thắt cà vạt, cầm chùm chìa khóa. Vẻ mặt vui.'
+  zh: 房东（线条画）：深色头发梳向一边的男人，系领带，拿着一串钥匙。表情高兴。
+people: 'no'
+language: de
+role: face
+mood: happy
+options:
+  hair: '19'
+  body: '20'
+  nose: '10'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 08c56faecf325871a7788aa72f057274c7fa7339e79098c91774365608caa74c
+retrieved: '2026-12-31'

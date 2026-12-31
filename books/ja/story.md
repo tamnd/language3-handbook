@@ -49,11 +49,11 @@ Each small thing is a person, and the key is the name. The book never explains i
 
 ## Who speaks how
 
-- Emma uses *です* and *ます* with everybody. From unit 13 she uses the plain form with Haru, and with nobody else.
-- Haru uses *です* and *ます* with Emma until unit 13, then the plain form. To his grandmother he always speaks plainly and says *ばあちゃん*. To guests he is polite.
-- Mrs Tanaka uses *です* and *ます* with *ね* and *よ* with guests and with Emma, and speaks plainly to Haru. She says *エマさん* until the end.
+- Emma uses *です* and *ます* with everybody in the first book. From unit 13 she hears short words (*うん, ううん*) and says them to Haru. Whole sentences in the plain form begin in the second book.
+- Haru uses *です* and *ます* with Emma, with guests and, from unit 13, in whole sentences to his grandmother too. A beginner has only this form. He calls her *おばあちゃん* (in unit 2 *ばあちゃん*).
+- Mrs Tanaka uses *です* and *ます* with *ね* and *よ* with guests, with Emma and with Haru. Short words to Haru can be plain (*{大丈夫|だいじょうぶ}？*). She says *エマさん* until the end.
 - Mr Mori speaks in pieces: *どうも。 ……{水|みず}。 ……ねこ。* His whole sentences are rare, so each one is an event: units 3, 10, 17 and 20.
-- All use the family name and *さん*, but *エマさん* and *はるさん*. In plain speech from unit 13 it is *はる* and *エマ*. Nobody says *あなた*.
+- All use the family name and *さん*, but *エマさん* and *はるさん*. It stays so to the end of the book. Nobody says *あなた*.
 - Before unit 13 a plain form can stand in a line of Haru to his grandmother, with a gloss and no rule.
 
 ## The language
