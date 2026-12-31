@@ -1,0 +1,7 @@
+- Added: Unit 13 of the second Vietnamese B1 book for English speakers: a wall and a door move by one metre, with verbs and their way (*đem ra*, *dời vô*, *lắp lại*).
+- Added: Unit 14 of the second Vietnamese B1 book for English speakers: the alley keeps silent for an exam, with *mong rằng*, *tin rằng*, *sợ rằng*, and *chúc* without *rằng*.
+- Added: Unit 15 of the second Vietnamese B1 book for English speakers: an interview on television, with *không phải là ... mà là* and *vậy mà*.
+- Added: Unit 16 of the second Vietnamese B1 book for English speakers: a night told with *vừa ... thì*, *đúng lúc đó* and *bỗng*, and a call to 115.
+- Added: Unit 17 of the second Vietnamese B1 book for English speakers: a talk of five minutes with a plan, a close and a question, with *cả ... lẫn* and *tóm lại*.
+- Added: Unit 18 of the second Vietnamese B1 book for English speakers: a name, the test of B1 in four parts, and a list of what the book has taught.
+- Added: The plan of level B2 of Vietnamese: 36 units in two books, who carries whose words, the texts, and the sources that we opened.

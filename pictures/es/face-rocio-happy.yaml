@@ -1,0 +1,32 @@
+id: es/face-rocio-happy
+file: face-rocio-happy.svg
+title: 'Notionists: Rocío'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Rocío: a woman of about 41 with dark hair pinned up in a hurry, big earrings, a scarf and a telephone in her hand. The face is happy.'
+  vi: 'Hình vẽ nét Rocío: người phụ nữ khoảng 41 tuổi, tóc sẫm màu búi vội, đeo khuyên tai to, quàng khăn, cầm điện thoại. Vẻ mặt vui.'
+  zh: Rocío（线条画）：四十一岁左右的女人，深色头发随手盘起，戴大耳环，围着围巾，手里拿着电话。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '57'
+  body: '12'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: a146a63ea7e2def1e67dcf517a9d09acb3438363439648331f80d77547b137a5
+retrieved: '2026-12-31'

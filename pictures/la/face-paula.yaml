@@ -1,0 +1,32 @@
+id: la/face-paula
+file: face-paula.svg
+title: 'Notionists: Paula'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; drawn in another size; own drawing of the clothes; own lines of age; own drawing of a rope
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Paula: a large, strong woman of about 40 with long dark hair and a rope over her shoulder.'
+  vi: 'Hình vẽ nét Paula: người phụ nữ to khỏe khoảng 40 tuổi, tóc sẫm màu dài, vác dây thừng trên vai.'
+  zh: Paula（线条画）：四十岁左右的高大强壮的女人，深色长发，肩上挎着绳子。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '37'
+  body: tunic
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 729db9c447ad1181ca7876a8932749e704e9f10b4227c9df6e8f5107727657cc
+retrieved: '2026-12-31'

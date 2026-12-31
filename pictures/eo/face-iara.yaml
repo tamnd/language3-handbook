@@ -1,0 +1,32 @@
+id: eo/face-iara
+file: face-iara.svg
+title: 'Notionists: Iara'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an earring
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Iara: a woman of about 51 with long dark curls, big earrings and a patterned blouse, who says what she thinks.'
+  vi: 'Hình vẽ nét Iara: người phụ nữ khoảng 51 tuổi, tóc sẫm màu xoăn dài, đeo khuyên tai to, mặc áo có họa tiết, nói thẳng điều mình nghĩ.'
+  zh: 雅拉（线条画）：五十一岁左右的女人，深色长卷发，戴大耳环，穿花纹上衣，有话直说。
+people: 'no'
+language: eo
+role: face
+mood: normal
+options:
+  hair: '37'
+  body: '22'
+  nose: '05'
+  brows: '04'
+  eyes: '05'
+  lips: '25'
+sha256: 27287d57900d2e17fdb0fcbf26e83a88697be14ecb693b46ce75ef9149a92169
+retrieved: '2026-12-31'

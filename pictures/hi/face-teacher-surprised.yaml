@@ -1,0 +1,32 @@
+id: hi/face-teacher-surprised
+file: face-teacher-surprised.svg
+title: 'Notionists: टीचर'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the eyes; own drawing of an earring; own drawing of a plait
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of टीचर: a woman of about 35 with a long black plait, big round earrings and a flowered blouse, who sings. The face is surprised.'
+  vi: 'Hình vẽ nét टीचर (cô giáo): người phụ nữ khoảng 35 tuổi, tóc đen tết bím dài, đeo khuyên tai tròn to, mặc áo hoa, đang hát. Vẻ mặt ngạc nhiên.'
+  zh: टीचर（老师）（线条画）：三十五岁左右的女人，长长的黑辫子，戴大圆耳环，穿花衬衫，正在唱歌。表情惊讶。
+people: 'no'
+language: hi
+role: face
+mood: surprised
+options:
+  hair: '24'
+  body: '15'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: cd67308c9e621636b9d237134244b0bf9509c5b57e2b2df17209359a64ea4f9b
+retrieved: '2026-12-31'

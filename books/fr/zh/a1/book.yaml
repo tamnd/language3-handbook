@@ -1,0 +1,19 @@
+name: fr-from-zh-a1
+target: fr
+learner: zh
+level: A1
+own_name: Français
+title: 写给中文读者的法语
+subtitle: 谁订了一百扇门？
+state: draft
+cover: cover
+# The voices speak the French of France. Josette has the sound of Marseille, Awa that of Dakar. The notes "在别处" and "在马赛" say what is different.
+narrator: helene
+about: "本书教今天法国人说的法语。马赛、比利时、瑞士和魁北克有什么不同，书里会注明。马赛的老城区 Le Panier 是真的，6 月 21 日的音乐节也是真的。印刷店、咖啡馆、那条街和所有人物都是虚构的。"
+people:
+  vy: {name: Vy, age: 26, voice: f1, about: "从越南顺化来，喜欢铅字。写在纸上的话她全信，刚开始连每个字母都念出来。今天是她第一天上班。"}
+  josette: {name: Josette, age: 63, voice: f3, about: "印刷店的老板。东西很糟，她就说“还不错”。她常说“一切都好”，说得有点快。"}
+  riri: {name: Riri, age: 71, voice: m1, about: "排字师傅。他一天说三个词，从不说谎。可是没有人问他。"}
+  helene: {name: Hélène, age: 38, voice: f2, about: "她的咖啡馆就在印刷店对面。街上的消息她都知道，每条只听到一半。"}
+  hugo: {name: Hugo, age: 18, voice: m2, about: "Josette 的外孙，骑自行车送货。他总是迟到，而且从来不是他的错。"}
+  awa: {name: Awa, age: 34, voice: f4, about: "从达喀尔来的邮递员。这一带的门她全认识，连不存在的门也认识。"}

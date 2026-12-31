@@ -1,0 +1,33 @@
+id: en/body-nora
+file: body-nora.svg
+title: 'Notionists: Nora'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of a pencil
+width: 1304
+height: 1269
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nora: a schoolgirl of about 11 with a dark ponytail, a hooded jumper and a pencil behind her ear, who writes the news.'
+  vi: 'Hình vẽ nét Nora: cô bé khoảng 11 tuổi, tóc sẫm màu buộc đuôi ngựa, mặc áo có mũ, bút chì cài sau tai, đang viết báo.'
+  zh: Nora（线条画）：十一岁左右的女学生，深色马尾，穿连帽衫，耳后夹着铅笔，正在写新闻。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '39'
+  body: '23'
+  nose: '13'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+  gesture: pointLongArm
+sha256: b54cffbdcf3c2e858c6a069bb0d621a554bbb6916b681a891ad985f605acd301
+retrieved: '2026-12-31'

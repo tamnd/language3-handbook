@@ -30,7 +30,7 @@ class Files(unittest.TestCase):
             data = yaml.safe_load(text)
             with self.subTest(target):
                 self.assertEqual((data["target"], list(data["levels"])[-1]), (target, data["highest"]))
-                keys = re.findall(r"^ +([abcf][12]-[a-z0-9-]+):", text, re.M)
+                keys = re.findall(r"^ +((?:[abc][12]|f[1-4])-[a-z0-9-]+):", text, re.M)
                 self.assertEqual(len(keys), len(set(keys)), "a name stands two times")
                 self.assertEqual(len(keys), sum(len(levels.points(x)) for x in data["levels"].values()))
                 for name, level in data["levels"].items():
@@ -38,7 +38,7 @@ class Files(unittest.TestCase):
                     self.assertTrue(all(levels.points(level).values()))
                     self.assertEqual(list(level["can"]), [s for s in SKILLS if s in level["can"]])
                     self.assertTrue(level["topics"])
-                    self.assertEqual("mediate" in level["can"], name[0] in "bc")
+                    self.assertEqual("mediate" in level["can"], name[0] in "bc" or name in ("f3", "f4"))
                     self.assertTrue(all(n > 0 for n in levels.size(data["levels"], name).values()), f"{name} is not larger than the level before")
 
 
@@ -77,6 +77,8 @@ class Check(unittest.TestCase):
     def test_the_folder_names_the_level(self):
         self.assertEqual(levels.level_of(self.book(self.root / "a2", [[]])), "a2")
         self.assertEqual(levels.level_of(self.book(self.root / "en", [[]], "F1")), "f1")
+        self.assertEqual(levels.level_of(self.book(self.root / "f3-2", [[]])), "f3")
+        self.assertEqual(levels.level_of(self.book(self.root / "f4", [[]])), "f4")
         self.assertEqual(len(levels.compare([self.book(self.root / "b1", [[]])], SMALL)[0]), 1)
 
     def test_a_second_level_counts_only_its_own_words(self):
