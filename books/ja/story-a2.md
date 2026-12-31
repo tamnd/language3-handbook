@@ -101,16 +101,16 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{時|じ}, {分|ふん}*, tickets and stations of unit 11, *ませんか, ましょう* of unit 12, *{約束|やくそく}*.
 - Surprise: Emma booked two rooms for one night and not one room for two. The second room gets a guest: Mrs Tsuruta, who "was near by accident". At the ticket window the station man says "on the left" for the way there. Emma does not hear the last line: on the way back it is on the right.
 
-### 5. {富士山|ふじさん}が{見|み}えない
+### 5. {富士山|ふじさん}が{見|み}えない (written)
 
-- Scene: Fog. From the hotel nobody can see the mountain, for two days. They can bathe, eat, sing and wait.
+- Scene: Fog. From the inn nobody can see the mountain, on 4 and 5 May. They can bathe, eat, sing and wait.
 - Pattern: *{見|み}える, {食|た}べられる, {泳|およ}げる, {歌|うた}うことができる.*
-- Words: *{見|み}えます, {聞|き}こえます, {泳|およ}ぎます, {歌|うた}います, {曇|くも}り, {雪|ゆき}, {景色|けしき}, {湖|みずうみ}, {橋|はし}, {北|きた}, {南|みなみ}, {東|ひがし}, {西|にし}, {味噌汁|みそしる}, {箸|はし}*
+- Words: *{見|み}えます, {聞|き}こえます, {泳|およ}ぎます, {歌|うた}います, {霧|きり}, {曇|くも}り, {雪|ゆき}, {景色|けしき}, {湖|みずうみ}, {北|きた}, {南|みなみ}, {味噌汁|みそしる}, {箸|はし}, {残念|ざんねん}* ({東|ひがし} and {西|にし} come only as signs, {橋|はし} only in the melody and as a word in unit 9)
 - Kanji: 見西東 | 食飲北南近遠
 - Points: a2-potential. Goals: a2-hear-way.
 - Text and sound: the guest book again, a text about a mountain that nobody sees. *{橋|はし}* and *{箸|はし}*: melody, with a source.
 - Back from A1: *できます, {歌|うた}, {上手|じょうず}, {天気|てんき}, {写真|しゃしん}, {何|なに}も*.
-- Surprise: On the way home Ruth sleeps on the wrong side of the train, and the mountain stands in the window behind her, for one minute. Emma has no time to wake her, so she draws it on the ticket.
+- Surprise: On the way home Ruth sleeps on the wrong side of the train, and the mountain stands in the window behind her, for one minute. Emma has no time to wake her, so she draws it on the ticket. The station man of unit 4 sees the drawing at the gate: *……{右|みぎ}でしたね。* In the guest book the writer knows where the snow lies on a picture that only the women see. It is the first clue.
 
 ### 6. また{来|く}るね (review)
 

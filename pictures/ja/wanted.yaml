@@ -63,3 +63,6 @@ word-tegami: {show: "an icon: a letter", search: [icon]}
 word-isu: {show: "an icon: a chair", search: [icon]}
 word-kippu: {show: "an icon: a ticket", search: [icon]}
 word-nimotsu: {show: "an icon: a suitcase", search: [icon]}
+word-yuki: {show: "an icon: a snowflake", search: [icon]}
+word-keshiki: {show: "an icon: mountains and the sun", search: [icon]}
+word-misoshiru: {show: "an icon: a hot bowl of soup", search: [icon]}
