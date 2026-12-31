@@ -1,0 +1,32 @@
+id: ko/face-jigwon
+file: face-jigwon.svg
+title: 'Notionists: 직원'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 직원: a woman of about 33 with neat short black hair and a dark jacket, who smiles patiently.'
+  vi: 'Hình vẽ nét 직원: người phụ nữ khoảng 33 tuổi, tóc đen ngắn gọn gàng, mặc áo khoác sẫm màu, cười kiên nhẫn.'
+  zh: 직원（线条画）：三十三岁左右的女人，整齐的黑色短发，穿深色外套，耐心地微笑着。
+people: 'no'
+language: ko
+role: face
+mood: normal
+options:
+  hair: '24'
+  body: 08
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 1fb4abd10293e0edb032c20e18b2b2e8f3de9eaa06a488ca27b467afa7f5ec21
+retrieved: '2026-12-31'

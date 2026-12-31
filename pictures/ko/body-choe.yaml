@@ -1,0 +1,32 @@
+id: ko/body-choe
+file: body-choe.svg
+title: 'Notionists: 최 대리'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1328
+height: 1372
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of 최 대리: a woman of about 34 with long straight black hair, a dark waistcoat, who gets up quickly.'
+  vi: 'Hình vẽ nét 최 대리: người phụ nữ khoảng 34 tuổi, tóc đen dài thẳng, mặc áo gi lê sẫm màu, nhanh nhẹn đứng dậy.'
+  zh: 최 대리（崔代理）（线条画）：三十四岁左右的女人，又长又直的黑发，穿深色马甲，动作很快。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '41'
+  body: '06'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '13'
+sha256: 02956bc2763aec5a3623f88964d0a25c612a6d8c652144461c645a47e560c4fb
+retrieved: '2026-12-31'
