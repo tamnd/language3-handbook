@@ -1,3 +1,3 @@
 - Fixed: The page with Ruth's menu in unit 22 of the English A2 book has two questions about the menu in the column that stood empty.
 - Changed: The points of a second reader on units 19 to 24 of the English A2 book are corrected. In unit 20 Linh names the letter to her mother that is in the lost bag, and in unit 24 her mother already has a visa.
-- Added: The first units of the English B1 book for Vietnamese speakers. In unit 1 Linh translates a whole minute of her mother with three words. Instructions are in easy English from this level on.
+- Added: Units 1 to 6 of the English B1 book for Vietnamese speakers. In unit 1 Linh translates a whole minute of her mother with three words, and in unit 6 an app translates everything. Instructions are in easy English from this level on.
