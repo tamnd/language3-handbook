@@ -1,0 +1,1 @@
+- Fixed: three German sentences in units 12, 13 and 14 of the first German book are now simple and natural.
