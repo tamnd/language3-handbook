@@ -1,0 +1,32 @@
+id: es/body-abuela
+file: body-abuela.svg
+title: 'Notionists: La abuela'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the eyes; own lines of age
+width: 1328
+height: 1482
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of La abuela: a woman of about 81 with white hair in a small knot, a dark waistcoat and amused eyes.'
+  vi: 'Hình vẽ nét Bà ngoại: bà cụ khoảng 81 tuổi, tóc bạc búi nhỏ, mặc áo gi lê sẫm màu, ánh mắt vui.'
+  zh: 外婆（线条画）：八十一岁左右的老太太，白发盘成小髻，穿深色马甲，眼神带笑。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '29'
+  body: '06'
+  nose: '17'
+  brows: '12'
+  eyes: closed
+  lips: '22'
+sha256: 2b135237fe2f0ca6d1ea14bf480d4f388e61ebe56641527be2208e9c270efd7d
+retrieved: '2026-12-31'

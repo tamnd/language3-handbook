@@ -1,0 +1,32 @@
+id: vi/face-congan-happy
+file: face-congan-happy.svg
+title: 'Notionists: the policeman'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the policeman: a policeman with a cap and a uniform with a tie, who smiles a little. The face is happy.'
+  vi: 'Hình vẽ nét chú công an: chú công an đội mũ, mặc đồng phục có cà vạt, cười nhẹ. Vẻ mặt vui.'
+  zh: 警察（线条画）：戴帽子、穿制服、系领带的警察，微微笑着。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '49'
+  body: '20'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 475d70f2ff0a7a0e0c3210e025246e121e1738d35f822b8a91a6c0ea2af39c36
+retrieved: '2026-12-31'

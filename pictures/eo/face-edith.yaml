@@ -1,0 +1,33 @@
+id: eo/face-edith
+file: face-edith.svg
+title: 'Notionists: Edith'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a necklace; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Edith: a woman of about 84 with white hair in a knot, large glasses, a pearl necklace and a dark jacket, who looks exact and dry.'
+  vi: 'Hình vẽ nét Edith: bà cụ khoảng 84 tuổi, tóc bạc búi, đeo kính to và chuỗi hạt, mặc áo khoác sẫm màu, vẻ mặt nghiêm chỉnh.'
+  zh: 伊迪丝（线条画）：八十四岁左右的老太太，白发盘起，戴大眼镜和珍珠项链，穿深色外套，神情严谨。
+people: 'no'
+language: eo
+role: face
+mood: normal
+options:
+  hair: '30'
+  body: 08
+  nose: 08
+  brows: '07'
+  eyes: '05'
+  lips: '21'
+  glasses: '03'
+sha256: 01d0d0ebe3cb62171539691ead1a620724ae324780dcbc04f3a6bf4145695215
+retrieved: '2026-12-31'

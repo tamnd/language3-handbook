@@ -1,0 +1,33 @@
+id: vi/face-khoa-surprised
+file: face-khoa-surprised.svg
+title: 'Notionists: Khoa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a measuring tape; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Khoa: a man of about 36 with neat black hair, glasses and a shirt, with a measuring tape round his neck. The face is surprised.'
+  vi: 'Hình vẽ nét Khoa: người đàn ông khoảng 36 tuổi, tóc đen gọn gàng, đeo kính, mặc áo sơ mi, đeo thước dây. Vẻ mặt ngạc nhiên.'
+  zh: Khoa（线条画）：三十六岁左右的男人，黑发整齐，戴眼镜，穿衬衫，脖子上挂着卷尺。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '18'
+  body: '14'
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: 08
+sha256: 51c942a07982ca003e00897b1392776a076b6fde089f108606e8de1aaad3d1e0
+retrieved: '2026-12-31'
