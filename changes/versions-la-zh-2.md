@@ -1,2 +1,0 @@
-- Added: units 4 to 6 of the Latin book for Chinese speakers, `la-from-zh-a1`: the thief on the roof, brothers and ages, and the fish market. The dialogues, stories and words are those of the main version. The tips, sound pairs, exercises and culture are new for this reader.
-- Changed: units 1 to 3 of the same book have at most 14 new words each, the same words as the main version.

@@ -1,2 +1,0 @@
-- Added: Units 7 to 12 of the first B1 book of Chinese for English speakers: a recording of two hours and forty minutes, eleven men who say they are 阿海, three days of rain in Guilin, a teacher with twelve pupils, a guest who cannot say no to a bowl, and a paper without a name. Unit 12 is a review.
-- Fixed: Units 1 to 6 of the same book are corrected after a second reading, and units 4 to 6 have a longer voice to hear.
