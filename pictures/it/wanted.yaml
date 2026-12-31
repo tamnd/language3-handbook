@@ -5,3 +5,4 @@ face-vito: {show: "a drawn man of 68, Italian, white moustache, combed white hai
 face-carmela: {show: "a drawn woman of 58, Italian, dark hair with a white strand, large earrings, a cloth over her shoulder, red eyes and a smile", search: [drawing]}
 face-rocco: {show: "a drawn brass speaking tube in a wall with one eye behind it, and later the face of a man of 69 with thick grey hair that is cut very badly", search: [drawing]}
 face-ute: {show: "a drawn woman of 47, a tourist, short grey blond hair, sunglasses on her head, a big bag held in both arms", search: [drawing]}
+face-sconti: {show: "a drawn man of 45, Italian, short dark hair, tidy grey suit, an open tape measure in his hand, a friendly smile", search: [drawing]}
