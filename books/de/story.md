@@ -131,7 +131,7 @@ She does not want to be asked, and she wants somebody to ask. So she cuts a sign
 | the loaf is cold when the others are warm | It is from yesterday. | It is the first of the night. | 2, 4 |
 | ■ on the loaf | ■ is *das*, so it is *das Brot*. Of course. | *das Haus* | 2 |
 | ▲ on the loaf, from unit 7 | "Die Brot? Falsch!" says Emil. | *die Tür* | 7 |
-| flour on the sleeve of Frau Schulz | She has baked a cake at home. | She has. Not at home. | 3, 9 |
+| flour on the sleeve of Frau Schulz | She has baked a cake at home. | She has baked. Not a cake, and not at home. | 3, 9 |
 | she knows that the oven coughs before it starts | All old people know old ovens. | It is her oven. | 9 |
 | the photo on the wall: a young woman with a key in her hand | the grandmother of Jana | Frau Schulz, at 24 | 10 |
 | she gets up at two | Old people sleep badly. | She gets up as a baker. | 11 |
@@ -176,7 +176,7 @@ Each unit brings 11 to 14 new words. Words with a slash count as one. "Gute Frag
 - Words: *heute, jetzt, dann, morgen, ich backe, ich mache, ich trinke, wir, der Kaffee, der Kuchen, die Pause, wie immer, zu viel*.
 - Sound: *ch* in *ich* and in *Kuchen*, and the two *r*. Real: the plan on the wall. Culture: the second breakfast and its names.
 - Gute Frage: who Frau Schulz is.
-- Surprise: she has flour on her sleeve, and she takes the loaf as one takes a thing that is one's own.
+- Surprise: she has flour on her sleeve, and she knocks on the loaf as Herr Kowalski does.
 - Covers: a1-verb-second, a1-verbs, a1-tell-day.
 
 ### 4. Haben wir Milch?
