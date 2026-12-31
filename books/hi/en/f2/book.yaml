@@ -18,3 +18,4 @@ people:
   station: {name: स्टेशन, age: 40, voice: f2, about: "The voice from above the platforms. It says the important word once."}
   daakiyaa: {name: डाकिया, age: 50, voice: m2, about: "He is the postman. He has a full bag and no time."}
   pinku: {name: पिंकू, age: 30, voice: m3, about: "He prints quickly, promises quickly, and reads nothing that he prints. He is polite, and he works a lot."}
+  plumber: {name: प्लंबर, age: 58, voice: m2, about: "He is a cousin of the tailor and repairs taps. He comes tomorrow, and his tools come the day after."}
