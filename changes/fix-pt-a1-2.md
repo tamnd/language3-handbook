@@ -1,1 +1,0 @@
-- Changed: units 11 to 20 of the first Portuguese book for English speakers, after a second reading: a puzzling line in unit 12 now has one clear meaning, five clues point to one word, and the key accepts a second word order where Portuguese has two. Bia asks "Tu vais dormir?" in unit 18.
