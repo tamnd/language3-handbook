@@ -82,3 +82,14 @@ word-seom: {show: "an icon: an island with a palm tree", search: [icon]}
 word-san: {show: "an icon: mountains and the sun", search: [icon]}
 word-gicha: {show: "an icon: a train", search: [icon]}
 word-pyo: {show: "an icon: a ticket", search: [icon]}
+word-gureum: {show: "an icon: a cloud", search: [icon]}
+word-naembi: {show: "an icon: a hot pot", search: [icon]}
+word-saengseon: {show: "an icon: a fish", search: [icon]}
+word-yachae: {show: "an icon: a carrot", search: [icon]}
+word-guk: {show: "an icon: a hot bowl of soup", search: [icon]}
+word-maeum: {show: "an icon: a heart", search: [icon]}
+word-myeochil: {show: "an icon: a calendar", search: [icon]}
+word-jim: {show: "an icon: a suitcase", search: [icon]}
+word-sajeon: {show: "an icon: an open book", search: [icon]}
+word-chulgu: {show: "an icon: a door", search: [icon]}
+word-choinjong: {show: "an icon: a bell", search: [icon]}
