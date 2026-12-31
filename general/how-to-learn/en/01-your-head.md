@@ -295,10 +295,10 @@ Which of these could you guess?
 :::
 
 !scale: Hours of class that diplomats of the United States needed. Spanish, French, Italian and Portuguese: 600 to 750. German: 900. Vietnamese and Hindi: 1,100. Chinese, Japanese and Korean: 2,200.
-| Spanish, French, Italian, Portuguese | 600 | 750
-| German | 900 | 900
-| Vietnamese, Hindi | 1100 | 1100
-| Chinese, Japanese, Korean | 2200 | 2200
+| Spanish, French, Italian, Portuguese | 600 | 750 | hours of class
+| German | 900 | 900 | hours
+| Vietnamese, Hindi | 1100 | 1100 | hours
+| Chinese, Japanese, Korean | 2200 | 2200 | hours
 
 These are hours of class for American diplomats, and they learned three or four more hours each day at home.[^fsi] The numbers are old, so read them as a map. We know no such number for Esperanto, Latin or Sindarin.
 
