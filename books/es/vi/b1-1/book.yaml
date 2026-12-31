@@ -24,3 +24,5 @@ people:
   agente: {name: El agente, age: 36, voice: m2, about: "Người cho thuê nhà. Với anh, chỗ nào cũng có một điểm mạnh. Mất mái thì được trời."}
   duena: {name: La dueña, age: 48, voice: f1, about: "Chủ của chỗ thứ sáu. Chị cần tiền cọc, người bảo lãnh, và một lời giải thích về hai nửa quả dừa."}
   abuela: {name: La abuela, age: 81, voice: f3, about: "Bà của Hà, ở Huế. Bà nói tiếng Việt, nên trong sách tiếng Tây Ban Nha là lời Hà kể lại. Tối nào bà cũng để đèn ở cửa sổ."}
+  tere: {name: Tere, age: 49, voice: f3, about: "Chị làm ở Estudio Luna hai mươi năm. Chị nói đủ cho cả hai người, chị và ông Luna."}
+  jefe: {name: Señor Luna, age: 58, voice: m1, about: "Giám đốc Estudio Luna. Ông bán sự im lặng cho phim. Ông nói ít đến nỗi ai muốn nghe là \"được\" thì nghe thành \"được\"."}

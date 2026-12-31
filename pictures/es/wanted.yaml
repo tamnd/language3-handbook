@@ -29,6 +29,7 @@ face-maestra: {show: "a drawn woman of 39, Mexican, straight dark hair to the ch
 face-plomero: {show: "a drawn man of 50, Mexican, grey stubble, blue overalls, a wrench in his hand, wet to the elbows", search: [drawing]}
 face-paz: {show: "a drawn woman of 63, Mexican, grey hair in a neat bun, a pearl necklace, fingers in her ears, she looks tired of noise", search: [drawing]}
 face-jefe: {show: "a drawn man of 58, Mexican, thin, silver hair, soft grey sweater, big headphones around his neck, one finger at his lips", search: [drawing]}
+face-tere: {show: "a drawn woman of 49, Mexican, short dark hair, reading glasses on a cord, a finger at her lips, lively eyes", search: [drawing]}
 face-mostrador: {show: "a drawn woman of 34, Mexican, hair in a smooth ponytail, airline uniform with a small scarf, a luggage tag in her hand, a polite smile", search: [drawing]}
 face-pasajero: {show: "a drawn man of 55, Mexican, round face, pale, loose tie, a small pillow around his neck, both hands hold the seat belt", search: [drawing]}
 face-agente: {show: "a drawn man of 36, Mexican, shiny combed hair, tight blue jacket, a folder under his arm, a very wide smile", search: [drawing]}
