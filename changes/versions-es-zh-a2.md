@@ -1,0 +1,1 @@
+- Added: units 1 to 6 of the second Spanish course (A2) for Chinese speakers: the letter that came thirty years late, from yesterday's news to a phone call from Veracruz.
