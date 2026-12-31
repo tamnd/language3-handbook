@@ -51,8 +51,11 @@ def books(data, courses):
     out = {}
     tool = LHB + ["--root", str(data), "book"]
     for folder in sorted(pathlib.Path("general").glob("*/*/")):
-        labels = f"labels/{folder.name}.yaml"
-        out[f"{folder.parent.name}-{folder.name}"] = (key([labels, folder, "uv.lock"], courses), [*tool, "--text", str(folder), "--labels", labels])
+        name, labels = f"{folder.parent.name}-{folder.name}", f"labels/{folder.name}.yaml"
+        if line(folder, "subtitle"):        # the new form of "How to learn a language". A translation without a subtitle has the old form
+            out[name] = (key([folder, "press", "scripts/fonts.py", "uv.lock", "pictures"]), [sys.executable, "-m", "press.guide", str(folder)])
+            continue
+        out[name] = (key([labels, folder, "uv.lock"], courses), [*tool, "--text", str(folder), "--labels", labels])
     for folder in sorted(p.parent for p in pathlib.Path("books").glob("*/*/*/book.yaml")):
         name = line(folder, "name")
         target = folder.parts[1]
@@ -112,7 +115,7 @@ def main():
             if ok:
                 out[name] = last[name]
     new = [n for n in want if n not in out]
-    if any("press" in want[n][1] for n in new):
+    if any({"press", "press.guide"} & set(want[n][1]) for n in new):
         subprocess.run([sys.executable, "scripts/fonts.py"], check=True)
     with concurrent.futures.ThreadPoolExecutor(4) as pool:
         for name, (record, seconds) in zip(new, pool.map(lambda n: make(n, want[n][1], a.edition, a.date), new)):
