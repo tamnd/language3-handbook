@@ -1,0 +1,23 @@
+id: en/city
+file: city.svg
+title: 'Phosphor: city'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: tall houses of a city.'
+  vi: 'Biểu tượng: nhà cao tầng của thành phố.'
+  zh: 图标：城市的高楼。
+people: 'no'
+language: en
+role: icon
+sha256: 6e2520f08b08e6c0f3aca725a3105215c9994068949985d20e079b142133928a
+retrieved: '2026-12-30'

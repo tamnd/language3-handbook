@@ -1,0 +1,32 @@
+id: es/face-nina-happy
+file: face-nina-happy.svg
+title: 'Notionists: Luz María'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Luz María: a girl of about 7 with black hair in two round knots and a backpack. The face is happy.'
+  vi: 'Hình vẽ nét Luz María: bé gái khoảng 7 tuổi, tóc đen búi hai bên, đeo ba lô. Vẻ mặt vui.'
+  zh: Luz María（线条画）：七岁左右的女孩，黑发扎成两个圆髻，背着背包。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '59'
+  body: '03'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 357282b337377e12d17d741dff0969dd1fd3069df118c0f86500a6fafa3523fc
+retrieved: '2026-12-31'

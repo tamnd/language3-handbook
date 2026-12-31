@@ -1,0 +1,23 @@
+id: sjn/word-teng-meril
+file: word-teng-meril.svg
+title: 'Tengwar: meril'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 311
+height: 151
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word meril in tengwar.'
+  vi: 'Từ meril viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 meril。
+people: 'no'
+language: sjn
+role: icon
+sha256: 2470f5a1c0fc456661cab78d1cc2d1bb54624969617d8d6d990167226f9c70d5
+retrieved: '2026-12-31'

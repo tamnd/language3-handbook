@@ -1,0 +1,23 @@
+id: sjn/word-teng-linnant
+file: word-teng-linnant.svg
+title: 'Tengwar: linnant'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 308
+height: 175
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word linnant in tengwar.'
+  vi: 'Từ linnant viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 linnant。
+people: 'no'
+language: sjn
+role: icon
+sha256: 2b170b7fc797deefa6b6de5bf95abb601d8fa9bf00b9bc3298ed42833095e36d
+retrieved: '2026-12-31'

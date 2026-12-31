@@ -1,0 +1,23 @@
+id: sjn/word-teng-ab
+file: word-teng-ab.svg
+title: 'Tengwar: ab'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawings of the letters, General Use'
+changes: None
+width: 300
+height: 162
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'The word ab in tengwar.'
+  vi: 'Từ ab viết bằng chữ tengwar.'
+  zh: 用腾格瓦字母写的单词 ab。
+people: 'no'
+language: sjn
+role: icon
+sha256: a5c69e05cd69d43d214d989f5446a8e9cf9ad533406823cca4cd3de1d554da76
+retrieved: '2026-12-31'
