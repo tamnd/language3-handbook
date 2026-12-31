@@ -1,0 +1,4 @@
+- Added: Units 13 to 18 of the second Korean course (A2) for Vietnamese speakers: the rains, a recipe, the ticket to Ohio, the plan for Seoul, a pupil of eighty, and two trains that pass each other, with a test of units 13 to 17.
+- Changed: In units 7, 8 and 9 of the second Korean course (A2) for Vietnamese speakers the story comes first and stands on one page. Two exercises of unit 8 are small puzzles now.
+- Fixed: Unit 2 of the same course says *5호에 새로 이사 왔어요*. Unit 5 has a source for the reading of the clothing size 66, and unit 10 has a source for the house numbers and says that the rule is for large roads.
+- Fixed: Units 7 to 12 of the same course follow the list of a second reading: *우산을 폈어요* and not *열었어요*, *검사를 받아요*, *무슨 일을 하세요?* in a question about an older person, a rule for *큰 사람*, *rẽ* for *돌아가요*, a help for 54 and for October, more right answers in the keys, and one line that says that small streets can have other steps.

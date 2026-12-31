@@ -13,7 +13,11 @@ people:
   noah: {name: 노아, age: 26, voice: m1, about: "Noah là người Mỹ, dạy tiếng Anh cho trẻ em. Anh giữ bí mật cho cả nhà. Anh cũng có một bí mật của riêng mình."}
   nana: {name: 나나, age: 25, voice: f2, about: "Nana từ Trung Quốc sang học kinh doanh. Chị viết bài hát, và viết nội quy. Chị đếm cái gì cũng đúng."}
   imo: {name: 이모, age: 74, voice: f3, about: "Dì là chủ nhà. Mùa đông rồi dì mới biết đọc, nên bây giờ gặp chữ nào dì cũng đọc to. Chỉ một lá thư là dì không nhắc tới."}
-  taeo: {name: 태오, age: 29, voice: m2, about: "Taeo từ Daegu đến, ở phòng số 5. Anh làm ở quầy đồ thất lạc của đường sắt. Anh tìm được đồ của cả thành phố, và mỗi tuần làm mất một cái dù của mình."}
+  taeo: {name: 태오, age: 29, voice: m2, about: "Taeo từ Daegu đến, ở phòng số 5. Anh làm ở quầy đồ thất lạc của tàu điện ngầm. Anh tìm được đồ của cả thành phố, và mỗi tuần làm mất một cái dù của mình."}
   sajang: {name: 사장님, age: 66, voice: m2, about: "Ông chủ tiệm bánh nơi Mai làm việc. Ông ít nói, và đúng một câu của ông làm Mai muốn chui xuống gầm quầy."}
   jeomwon: {name: 점원, age: 38, voice: m1, about: "Người bán hàng: hôm trước bán váy, hôm sau bán gà rán. Khách nào anh cũng khen."}
-  eunju: {name: 은주, age: 55, voice: f4, about: "Con gái của dì, sống ở Seoul. Ba mươi năm nay chị gửi khoai và gửi thư. Đến giờ chị mới nhận được một lá."}
+  eunju: {name: 은주, age: 55, voice: f4, about: "Con gái của dì, sống ở Seoul. Ba mươi năm nay chị gửi khoai tây và gửi thư. Đến giờ chị mới nhận được một lá."}
+  seonsaeng: {name: 선생님, age: 31, voice: f2, about: "Cô giáo Seo Jiwoo dạy cả lớp của Mai lẫn lớp của dì. Cô thấy hết, và không nói gì, vì đã lỡ hứa."}
+  uisa: {name: 의사, age: 52, voice: m2, about: "Bác sĩ ở phòng khám gần nhà. Câu đầu tiên của ông nghe như hỏi đường, và Noah đã trả lời y như vậy."}
+  gwan: {name: 관광객, age: 34, voice: m1, about: "Khách du lịch từ một tỉnh không có biển. Anh ghi lại từng chữ người ta chỉ, kể cả chữ “ăn”."}
+  munyeong: {name: 문영, age: 80, voice: m2, about: "Ông Munyeong học chữ cùng lớp với dì. Ông luôn đội mũ, và túi áo lúc nào cũng có kẹo. Từ ông đọc nhanh nhất là “bệnh viện”."}

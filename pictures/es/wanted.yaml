@@ -11,3 +11,18 @@ face-marisol: {show: "a drawn woman of 45, Mexican, curly dark hair tied up, big
 face-memo: {show: "a drawn man of 42, Mexican, broad face, dark cap, checked shirt with rolled sleeves, a small loudspeaker behind his shoulder", search: [drawing]}
 face-grande: {show: "a drawn man of 55, Mexican, very small and slim, bald on top, big friendly eyes, a bow tie", search: [drawing]}
 face-nacho: {show: "a drawn man of 52, Mexican, grey curly hair, dark round glasses, head a little to one side, he listens", search: [drawing]}
+face-cartero: {show: "a drawn man of 48, Mexican, tanned, short grey moustache, a cap, a whistle on a cord, a bag of letters over his shoulder", search: [drawing]}
+face-empleado: {show: "a drawn man of 35, Mexican, neat short hair, thin glasses, white shirt, a rubber stamp in his hand", search: [drawing]}
+face-vendedor: {show: "a drawn man of 30, Mexican, wide smile, hair combed back, a tape measure around his neck", search: [drawing]}
+face-bueno: {show: "a drawn man of 40, Mexican, round face, short beard, a telephone at his ear, he looks puzzled", search: [drawing]}
+face-lucia: {show: "a drawn woman of 38, Mexican, shoulder-length dark hair, a light jacket, a telephone at her ear, a calm smile", search: [drawing]}
+face-chayo: {show: "a drawn woman of 74, Mexican, short white curls, a flowered dress, a fan in her hand, a friendly smile", search: [drawing]}
+face-empleada: {show: "a drawn woman of 29, Mexican, dark hair in a tight knot, a uniform jacket with a scarf, one eyebrow raised", search: [drawing]}
+face-conductor: {show: "a drawn man of 45, Mexican, broad face, short moustache, a driver's cap, a tie, sleeves rolled up", search: [drawing]}
+face-recepcion: {show: "a drawn man of 33, Mexican, combed hair that the wind has pulled to one side, white shirt, a small bow tie, a tired smile", search: [drawing]}
+face-dueno: {show: "a drawn man of 66, Mexican, straw hat, grey moustache, white guayabera shirt, a mango in his hand", search: [drawing]}
+face-perico: {show: "a drawn green parrot with a yellow head, one wing half open, very proud, head only and shoulders", search: [drawing]}
+face-lautaro: {show: "a drawn man of 40, Argentine, thick dark hair, short stubble, white baker's cap, flour on his cheek, a telephone at his ear", search: [drawing]}
+face-doctora: {show: "a drawn woman of 36, Mexican, short dark hair, white coat, a stethoscope around her neck, a patient smile", search: [drawing]}
+face-rocio: {show: "a drawn woman of 41, Spanish, long dark hair pinned up in a hurry, big stage make-up on her eyes, a scarf, a telephone at her ear", search: [drawing]}
+face-maestra: {show: "a drawn woman of 39, Mexican, straight dark hair to the chin, narrow glasses, dark jacket, a pencil in her hand, a serious look", search: [drawing]}
