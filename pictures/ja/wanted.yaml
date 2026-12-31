@@ -69,3 +69,7 @@ word-misoshiru: {show: "an icon: a hot bowl of soup", search: [icon]}
 word-omiyage: {show: "an icon: a present", search: [icon]}
 word-hareru: {show: "an icon: the sun", search: [icon]}
 word-kaze: {show: "an icon: wind", search: [icon]}
+word-nami: {show: "an icon: waves", search: [icon]}
+word-fune: {show: "an icon: a sailing boat", search: [icon]}
+word-boushi: {show: "an icon: a cap", search: [icon]}
+word-chizu: {show: "an icon: a map", search: [icon]}

@@ -145,16 +145,16 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{雨|あめ}, {天気|てんき}, かさ, {明日|あした}, {日曜日|にちようび}, {待|ま}ちます, {度|ど}*.
 - Surprise: The day at the river becomes a day in the lobby. The children draw what they would have seen, and one draws the wall of the men, full of fish. Mrs Tanaka puts it into the drawer where the paper with the red question mark lies.
 
-### 9. {海|うみ}へ{行|い}ったことがありますか
+### 9. {海|うみ}へ{行|い}ったことがありますか (written)
 
 - Scene: July. Mr Mori wants to show Emma the sea, because one cannot paint it from a book. He has not been there for 45 years.
 - Pattern: *...たことがあります.* Small: *...たほうがいいです*.
-- Words: *{波|なみ}, {砂|すな}, {船|ふね}, {貝|かい}, {帽子|ぼうし}, {地図|ちず}, {橋|はし}を{渡|わた}ります, {曲|ま}がります, まっすぐ, {経験|けいけん}, {一度|いちど}も, {昔|むかし}, {浅|あさ}い, {深|ふか}い, {緑|みどり}*
+- Words: *{波|なみ}, {砂|すな}, {船|ふね}, {貝|かい}, {帽子|ぼうし}, {地図|ちず}, {橋|はし}を{渡|わた}ります, {曲|ま}がります, まっすぐ, {一度|いちど}も, {昔|むかし}, {浅|あさ}い, {深|ふか}い, {緑|みどり}*
 - Kanji: 道貝地 | 泳波船乗歌早
 - Points: a2-koto-ga-aru, a2-advice. Goals: a2-experience, a2-hear-way.
 - Text and sound: the guest book, a text about the colour of water in the morning. *こと* stays low.
 - Back from A1: *{行|い}きます, {乗|の}ります, {降|お}ります, {駅|えき}, {次|つぎ}, {青|あお}い, {筆|ふで}*, *のほうが*.
-- Surprise: Mr Mori puts sea water into a coffee milk bottle and takes it home. *{色|いろ}を{忘|わす}れますから。*
+- Surprise: Mr Mori puts sea water into a coffee milk bottle and takes it home. *{色|いろ}を{忘|わす}れますから。* The next page of the guest book says: *{瓶|びん}が、{窓|まど}の{前|まえ}にある。* Emma does not see it. The station man by the sea sends them the long way, but Mr Mori knows the short one.
 
 ### 10. {浴衣|ゆかた}をもらいました
 
