@@ -169,7 +169,7 @@ New faces: Tarek, Hanna, Hannes, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
 
 - Number 42 stood in the *Schaufenster* from Monday. It was sold at 6:12 for 4.80 euros, the price of a normal loaf, and the receipt says only *Kasse 1*. Jana hung a sign outside for half an hour.
 - Helga and Lotte baked the loaf together 50 years ago. A dog stole it once and brought it back after three minutes. It went to Vienna with Lotte. Helga says that she has missed it, and then: *Das Brot auch.* Emil has knocked on it and knows that it is hollow. When he says so, Lotte offers coffee.
-- Lotte wears Helga's dressing gown, with forty yellow ducks. Somebody offers coffee each time a question comes too near: Lotte in unit 2, Mai three times in unit 4. Emil has written it down: *Drei Kaffee. Warum?*
+- Lotte wears Helga's dressing gown, with forty yellow ducks. Somebody offers coffee each time a question comes too near: Lotte in unit 2, Mai three times in unit 4. Emil has written it down: *Drei Kaffee. Zufall?*
 - Frau Berger saw the whole sale and began to say so in unit 3. Mai gave her cake. Nobody has asked her again.
 - The shop door now opens to the outside, and one must pull. Ionuț did it: *Die Ladentür wurde repariert.*
 - The contract of Tarek ended on Tuesday 31 March. He came on Thursday for his tools, and he looks for something better. The notebook of Mai has the word *aufheben*, without a meaning beside it.
@@ -188,7 +188,7 @@ New faces: Tarek, Hanna, Hannes, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
 - **The second copy**: the Handwerkskammer zu Leipzig has a page to order one, [Bestellung von Zweitschriften](https://www.hwk-leipzig.de/artikel/bestellung-von-zweitschriften-3,0,8041.html), for the certificate of a master too. It asks for papers that show who one is. Frau Wendt and the chamber of the book are invented. Do not use the real name.
 - **The shelf for food**: Wikipedia, [Foodsharing.de](https://de.wikipedia.org/wiki/Foodsharing.de). It calls the open shelves *Fairteiler*. The shelf of the book is invented, and its list too.
 - **Found things**: Wikipedia, [Fundbüro](https://de.wikipedia.org/wiki/Fundbüro), if unit 2 or 5 needs an office for them.
-- **Units 1 to 6**: Wikipedia, [Präteritum](https://de.wikipedia.org/wiki/Präteritum), [Fahrradhelm](https://de.wikipedia.org/wiki/Fahrradhelm), [Foodsharing.de](https://de.wikipedia.org/wiki/Foodsharing.de) and [Grußformel](https://de.wikipedia.org/wiki/Grußformel_(Korrespondenz)).
+- **Units 1 to 6**: Wikipedia, [Präteritum](https://de.wikipedia.org/wiki/Präteritum), [Fahrradhelm](https://de.wikipedia.org/wiki/Fahrradhelm), [Foodsharing.de](https://de.wikipedia.org/wiki/Foodsharing.de) and [Grußformel](https://de.wikipedia.org/wiki/Grußformel_%28Korrespondenz%29).
 
 ## To check before writing
 
