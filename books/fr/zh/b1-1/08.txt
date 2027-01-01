@@ -1,0 +1,60 @@
+Complain, find another… => 投诉，另找一条路，得到一个老实的回答
+deal with a cancelled train => 火车取消了，想办法解决
+link two actions with… => 用 *avant de*、*après*、*sans* 把两个动作连起来
+ask an expert exact… => 向专家提准确的问题
+You can eat while you walk. => 可以一边走一边吃。
+You ask until when. => 你问到什么时候为止。
+It's shut because of… => 因为火灾，那儿关了。
+You don't think that… => 你不觉得他是对的。
+cancel => 取消
+a strike => 罢工
+instead of => 而不是，代替
+a museum => 博物馆
+to cancel => 取消
+the way from one place… => 从一个地方到另一个地方的路程
+to visit a place, not… => 参观（地方，不用于看望人）
+a shop window, a glass case => 橱窗，玻璃柜
+very old => 很古老的
+a specialist => 专家，专门研究某一行的人
+to examine => 仔细查看
+to admit => 承认
+a workshop => 作坊，工作室
+(oo-TEE) => (u-TI)
+a tool => 工具
+to make => 制造，做
+to cut into metal,… => 在金属、木头或石头上刻
+(KRAHN) => (KRAⁿ)
+a notch => 凹口
+to have courage => 有胆量
+(ay-KRAHN) => (ê-KRAⁿ)
+a screen => 屏幕
+check => 核实
+before => 在……以前
+leaving => 出发
+After *après*, the… => *Après* 后面的事已经做完了：*après avoir mangé, après être arrivé*。
+*Dix-huit heures. Madame… => *Dix-huit heures. Madame Perrin travaille au musée. Elle examine la lettre dehors, sur un banc.*（un banc = 长椅）
+old => 古老的
+make => 做出来
+One small voice changes,… => 只差一个小小的音，就成了电话屏幕。
+*Le trajet a duré onze… => *Le trajet a duré onze heures. Vy regarde Hugo. Qu'est-ce qu'elle dit ?*（durer = 持续）
+Nothing => 没什么
+lift => 抬起
+I like her => 我喜欢她
+Check before leaving! => 请您（*vous*）出发前先核实！
+She left without saying… => 她没说再见就走了。
+After visiting the… => 参观完博物馆，我们去吃了饭。
+The square of the strike => 罢工广场
+_La Grève_ was a square… => _La Grève_ 本来是巴黎河边的一个广场。没有工作的人在那儿等活儿干。今天 _faire grève_ 的意思是：有活儿，先不干了。
+Wikipédia, [Place de… => Wikipédia：[Place de l'Hôtel-de-Ville](https://fr.wikipedia.org/wiki/Place_de_Gr%C3%A8ve). Musée de l'Imprimerie, Lyon：[闭馆施工](https://www.imprimerie.lyon.fr/en/edito/useful). Madame Perrin 是虚构人物。
+say what comes first => 说先做什么
+say what I did not do => 说什么没做
+complain and ask for… => 投诉，要求退钱
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Après manger, elle est partie au travail.
+yes: Après avoir mangé, elle est partie au travail.
+why: 中文用“吃完”的“完”说明事情做好了。法语用 *avoir* 加 *mangé* 来说这个“完”。
+:::
