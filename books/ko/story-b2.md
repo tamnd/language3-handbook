@@ -279,7 +279,7 @@ Read on 1 January 2027.
 - **Who may see the register of a house** (22): 부동산등기법, article 19 ([law.go.kr](https://www.law.go.kr/법령/부동산등기법)).
 - **The script of official documents** (23): 국어기본법, article 14 ([law.go.kr](https://www.law.go.kr/법령/국어기본법)).
 - **Men who wrote for others** were still at work in the 1980s ([Hankook Ilbo, 20 September 2010](https://www.hankookilbo.com/news/article/201009200644708989)).
-- **One character, two meanings** (24): 소심하다, 기차 and 박사 in the learners' dictionary of the [National Institute of Korean Language](https://krdict.korean.go.kr/kor/mainAction), 小心 and 汽車 in [moedict](https://www.moedict.tw/), *bác sĩ* in the [dictionary of Thivien](https://hvdic.thivien.net/hv/bác%20sĩ).
+- **One character, two meanings** (24): 소심하다, 기차 and 박사 in the learners' dictionary of the [National Institute of Korean Language](https://krdict.korean.go.kr/kor/mainAction), 小心 and 汽車 in [moedict](https://www.moedict.tw/), *bác sĩ*, the normal Vietnamese word for a physician, in the [Vietnamese Wiktionary](https://vi.wiktionary.org/wiki/bác_sĩ), and its characters in the [dictionary of Thivien](https://hvdic.thivien.net/hv/bác%20sĩ).
 
 ## What units 25 to 30 fixed
 
