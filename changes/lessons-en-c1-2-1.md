@@ -1,0 +1,1 @@
+- Added: units 1 to 6 of the second book of English C1. Each complaint costs a dollar, a letter arrives without a name, and a mother sends her first column.

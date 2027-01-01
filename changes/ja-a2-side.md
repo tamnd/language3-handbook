@@ -1,0 +1,1 @@
+- Fixed: Japanese A2 for Vietnamese and Chinese speakers has the meanings of こっち and そっち again, in units 5 and 8.
