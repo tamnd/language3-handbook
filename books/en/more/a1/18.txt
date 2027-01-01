@@ -1,0 +1,23 @@
+# Seasons and weather
+
+## The year
+season (/ˈsiːzən/) | What's your favorite season?
+spring (/sprɪŋ/) | Our town is beautiful in spring.
+fall (/fɔːl/) | The weather is often bad in fall.
+winter (/ˈwɪntər/) | The lake is cold in winter.
+holiday (/ˈhɑːlədeɪ/) | Tomorrow is a holiday!
+
+## The sky today
+windy (/ˈwɪndi/) | It's too windy for a picnic.
+cloudy (/ˈklaʊdi/) | It's cloudy, but it isn't raining.
+foggy (/ˈfɑːɡi/) | It's foggy. I can't see the boat.
+temperature (/ˈtemprətʃər/) | What's the temperature outside?
+moon (/muːn/) | There's a big moon this evening.
+
+? fill
+1. In ___, it's very cold here. = winter
+2. A year has four ___. = seasons
+3. It's very ___ today. My umbrella is flying! = windy
+4. I can't see the lake. I can't see my feet! It's ___. = foggy
+5. No school and no work tomorrow! It's a ___. = holiday
+6. The ___ is big and yellow. Good night! = moon

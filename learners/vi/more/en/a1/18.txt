@@ -1,0 +1,13 @@
+Seasons and weather = Mùa và thời tiết
+The year = trong năm
+season = mùa
+spring = mùa xuân
+fall = mùa thu
+winter = mùa đông
+holiday = ngày lễ
+The sky today = bầu trời hôm nay
+windy = có gió to
+cloudy = nhiều mây
+foggy = có sương mù
+temperature = nhiệt độ
+moon = mặt trăng

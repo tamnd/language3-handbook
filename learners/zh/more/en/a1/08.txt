@@ -1,0 +1,13 @@
+From morning to evening = 从早到晚
+In the morning = 早上
+alarm clock = 闹钟
+shower = 淋浴
+tooth = 牙齿
+brush = 刷
+get dressed = 穿衣服
+Later in the day = 一天的后半段
+weekday = 工作日（周一到周五）
+shopping = 购物
+homework = 家庭作业
+housework = 家务
+relax = 放松

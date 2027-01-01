@@ -1,0 +1,13 @@
+Big dreams = Ước mơ lớn
+Jobs = nghề
+actor = diễn viên
+artist = họa sĩ, nghệ sĩ
+scientist = nhà khoa học
+journalist = nhà báo
+police officer = cảnh sát
+Dreams = ước mơ
+study = học (một ngành)
+earn = kiếm (tiền)
+famous = nổi tiếng
+tourist = khách du lịch
+international = quốc tế

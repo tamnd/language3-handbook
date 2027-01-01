@@ -1,0 +1,13 @@
+What's your hobby? = Sở thích của bạn là gì?
+Free time = thời gian rảnh
+hobby = sở thích
+movie = phim
+concert = buổi hòa nhạc
+puzzle = câu đố, trò xếp hình
+zoo = sở thú
+Do you like it? = bạn có thích không?
+interesting = thú vị
+exciting = hấp dẫn, hồi hộp
+wonderful = tuyệt vời
+funny = buồn cười
+noisy = ồn ào

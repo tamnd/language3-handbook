@@ -1,0 +1,13 @@
+What's your hobby? = 你的爱好是什么？
+Free time = 空闲时间
+hobby = 爱好
+movie = 电影
+concert = 音乐会
+puzzle = 谜题，拼图
+zoo = 动物园
+Do you like it? = 你喜欢吗？
+interesting = 有意思
+exciting = 刺激，令人兴奋
+wonderful = 精彩，美妙
+funny = 好笑
+noisy = 吵闹

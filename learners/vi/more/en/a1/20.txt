@@ -1,0 +1,17 @@
+Twelve months = Mười hai tháng
+Winter = mùa đông
+December = tháng mười hai
+January = tháng một
+February = tháng hai
+Spring = mùa xuân
+March = tháng ba
+April = tháng tư
+May = tháng năm
+Summer = mùa hè
+June = tháng sáu
+July = tháng bảy
+August = tháng tám
+Fall = mùa thu
+September = tháng chín
+October = tháng mười
+November = tháng mười một

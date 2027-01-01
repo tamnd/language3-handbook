@@ -1,0 +1,23 @@
+# On the map
+
+## Which way?
+north (/nɔːrθ/) | Drive north, not south.
+south (/saʊθ/) | The ocean is far, in the south.
+east (/iːst/) | Turn east at the bridge.
+west (/west/) | The sign says west.
+mile (/maɪl/) | It's ten miles to the city.
+
+## In the street
+cross (/krɔːs/) | Don't cross the street here!
+taxi (/ˈtæksi/) | There's a taxi near the hospital.
+highway (/ˈhaɪweɪ/) | Don't walk on the highway!
+square (/skwer/) | Turn right at the square.
+accident (/ˈæksɪdənt/) | There's an accident on the bridge.
+
+? fill
+1. On a map, ___ is on the right. = east
+2. On a map, ___ is on the left. = west
+3. The light is red. Don't ___ the street! = cross
+4. I can't drive, and I'm late. Stop that ___! = taxi
+5. It isn't far. It's one ___ from here. = mile
+6. Oh, no! There's an ___, and the nurse is running. = accident

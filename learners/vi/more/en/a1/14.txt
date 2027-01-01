@@ -1,0 +1,13 @@
+More clothes = Thêm quần áo
+Clothes = quần áo
+clothes = quần áo
+T-shirt = áo phông
+sweater = áo len
+skirt = chân váy
+suit = bộ com lê
+Does it fit? = có vừa không?
+fit = vừa
+tight = chật
+sock = tất, vớ
+boot = giày ống, ủng
+pair = đôi

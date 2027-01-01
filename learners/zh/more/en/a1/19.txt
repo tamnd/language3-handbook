@@ -1,0 +1,13 @@
+On the computer = 在电脑上
+The computer = 电脑
+computer = 电脑
+internet = 互联网
+password = 密码
+app = 应用程序
+text message = 短信
+What do you do? = 做什么？
+click = 点击
+save = 保存
+print = 打印
+reply = 回复
+forget = 忘记

@@ -1,0 +1,13 @@
+More of the town = Thêm về thị trấn
+In town = trong thị trấn
+post office = bưu điện
+police station = đồn cảnh sát
+supermarket = siêu thị
+gas station = trạm xăng
+museum = bảo tàng
+Where I live = nơi tôi sống
+apartment = căn hộ
+garden = vườn
+tree = cây
+village = làng
+swimming pool = bể bơi

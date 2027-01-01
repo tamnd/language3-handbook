@@ -1,0 +1,13 @@
+From head to toe = 从头到脚
+Head = 头
+face = 脸
+nose = 鼻子
+mouth = 嘴
+ear = 耳朵
+neck = 脖子
+Body = 身体
+body = 身体
+arm = 手臂
+leg = 腿
+stomach = 肚子，胃
+healthy = 健康

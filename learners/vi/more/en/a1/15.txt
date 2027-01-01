@@ -1,0 +1,13 @@
+Right now = Ngay bây giờ
+Outside = ngoài trời
+bike = xe đạp
+ride = đi, cưỡi (xe đạp, ngựa)
+jump = nhảy
+throw = ném
+draw = vẽ
+In the house = trong nhà
+turn on = bật
+turn off = tắt
+take off = cởi
+garbage = rác
+thirsty = khát

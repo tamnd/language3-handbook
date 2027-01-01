@@ -1,0 +1,13 @@
+On the map = Trên bản đồ
+Which way? = hướng nào?
+north = phía bắc
+south = phía nam
+east = phía đông
+west = phía tây
+mile = dặm (1,6 km)
+In the street = trên phố
+cross = băng qua
+taxi = xe tắc xi
+highway = đường cao tốc, quốc lộ
+square = quảng trường
+accident = tai nạn

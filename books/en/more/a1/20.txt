@@ -1,0 +1,33 @@
+# Twelve months
+
+## Winter
+December (/dɪˈsembər/)
+January (/ˈdʒænjueri/)
+February (/ˈfebrueri/)
+> In December, January and February, we stay at home.
+
+## Spring
+March (/mɑːrtʃ/)
+April (/ˈeɪprəl/)
+May (/meɪ/)
+> The weather is better in March, April and May.
+
+## Summer
+June (/dʒuːn/)
+July (/dʒuˈlaɪ/)
+August (/ˈɔːɡəst/)
+> Visit us in June, July or August!
+
+## Fall
+September (/sepˈtembər/)
+October (/ɑːkˈtoʊbər/)
+November (/noʊˈvembər/)
+> It often rains in September, October and November.
+
+? fill
+1. ___ is the first month. = January
+2. ___ has twenty-eight days. = February
+3. March, ___, May = April
+4. June, July, ___ = August
+5. August, ___, October = September
+6. Month number twelve is ___. = December

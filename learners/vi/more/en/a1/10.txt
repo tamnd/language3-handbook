@@ -1,0 +1,13 @@
+Play and win = Chơi và thắng
+Play = chơi
+play = chơi
+sport = thể thao
+soccer = bóng đá
+basketball = bóng rổ
+tennis = quần vợt
+Who wins? = ai thắng?
+team = đội
+player = cầu thủ, người chơi
+win = thắng
+race = cuộc đua
+usually = thường thường
