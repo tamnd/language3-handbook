@@ -1,0 +1,72 @@
+Say what happens anyway,… => 说事情照样发生，听懂新闻
+say that something… => 说尽管有很多不利，事情还是发生
+follow a short radio… => 听懂一段简短的广播节目
+find the view in a… => 在文章里找出看法和理由
+He spoke too fast.… => 他说得太快了。客气地请他再说一遍。
+You understood "40",… => 你听成了“40”，其实是“14”。说出来。
+Your friend stands… => 你的朋友站在那儿等。问他等什么。
+Why can't he work?… => 他为什么不能工作？因为背的问题！
+Dear listeners, here's… => 亲爱的听众，这位是 Emil。你今天报道什么？
+the listener => 听众
+to report => 报道
+A loaf. It disappeared,… => 一个面包。它不见了，虽然根本不能吃。
+although => 虽然，尽管
+And what are you looking for? => 那你在找什么？
+The hardest loaf in… => 全城最硬的面包！十一点，在面包店！
+It's raining, Emil. => 外面在下雨呢，Emil。
+All the same! And there's… => 下雨也照样来！而且还有奖品。
+I don't know anything… => 奖品的事我可不知道。
+You do now. => 现在知道了。
+And now: the news! => 现在播送新闻！
+the news => 新闻
+the station => 电台
+the programme => 节目
+the item, the report => 报道，稿子
+(plural) => (复数)
+the advertising => 广告
+the competition => 比赛
+the prize, the price => 奖，奖品；价格
+to take part (*an*) => 参加（*an*）
+the audience => 观众
+the brick => 砖头
+to report (*über*) => 报道，讲述（*über*）
+to call on => 号召，要求
+current (not "actually") => 眼下的（不是英语的 *actually*）
+curious, in suspense => 很期待，等着看
+Although => 虽然
+it's raining, => 下雨
+comes => 来
+he => 他
+After *obwohl*, the… => *Obwohl* 后面，动词放最后。*Trotzdem* 后面，动词马上来。
+because: the rain decides => 因为：雨说了算
+although: I decide => 虽然：我说了算
+It's raining! What… => 下着雨呢！这些人要干什么？
+Take part in the competition!… => 参加比赛！三十一个人！
+A prize was promised… => 广播里承诺过有奖品。
+By whom? => 谁承诺的？
+Mum, would you like… => 妈妈，你要喝咖啡吗？
+This one's a brick. => 这个是砖头。
+So what? It's the hardest! => 那又怎么样？它最硬！
+And what's the prize, Emil? => 那奖品是什么，Emil？
+Rolls for a whole year.… => 一整年的小面包。你送的。
+Up at the comma, down… => 逗号前声音往上，句末声音往下。
+Beside the telephone => 电话旁边
+Although it was late,… => 虽然很晚了，他还是听了新闻。
+The competition was… => 比赛被一块砖头赢了。
+If I were you, I'd… => 我要是你，就听这个节目。
+She takes part although… => 她参加了，虽然她怀疑自己。
+*Obwohl es spät war,… => *Obwohl es spät war, hörte er die Nachrichten.*（或者 *hat er die Nachrichten gehört*）
+The other *Beitrag* => 另一个 *Beitrag*
+*Der Beitrag* is also… => *Der Beitrag* 还指要交的钱。在德国，每家每月都要为公共广播电视交一笔费用，没有收音机也得交。
+say what happens anyway => 说事情照样发生
+say what a report is about => 说报道讲的是什么
+call on people => 号召大家
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Obwohl es regnet, aber er kommt.
+yes: Obwohl es regnet, kommt er.
+why: “虽然……但是”是一对。德语有了 *obwohl*，就不要 *aber*。
+:::
