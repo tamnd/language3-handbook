@@ -386,7 +386,7 @@ class Pages(unittest.TestCase):
         items = "".join(f'([#context [#metadata((here().page(), here().position().x.pt(), here().position().y.pt())) <x>]w{i}], [], (([{"a long meaning " * (i % 7)}m], "1"),)),' for i in range(300))
         answers = '(3mm, [#part[Key] #v(20mm)]),' * 2
         end = '#context [#metadata(here().page()) <end>] #context [#metadata(counter(page).final().first()) <end>]'
-        code = f"#back-pages(key: [#part[Key]], answers: ({answers}), words: [#part[Words]], items: ({items}))[#part[Last] {end}]"
+        code = f"#back-pages(key: [#part[Key]], answers: ({answers}), words: [#part[Words]], items: ({items}))\n{end}"
         places = self.typst(code)
         self.assertEqual(len(places), 300)
         self.assertEqual(places, sorted(places))
