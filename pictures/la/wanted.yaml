@@ -40,3 +40,6 @@ face-blanda: {show: "a drawn woman of 22 with dark curly hair, a dusty apron and
 face-iucundus: {show: "a drawn thin man of 52 with a sour mouth, dust on his shoulders and a large key in his hand", search: [drawing]}
 face-felixsenex: {show: "a drawn man of 61 with thin white curls, a tunic and ink on his fingers, who smiles a little", search: [drawing]}
 face-hilarula: {show: "a drawn girl of 11 with brown hair tied back, who laughs with her mouth open", search: [drawing]}
+face-vigilius: {show: "a drawn boy of 10 with untidy black hair and eyes half closed, his chin on his hand", search: [drawing]}
+face-clemens: {show: "a drawn man of 50 with a short grey beard and a cane under his arm, who tries hard to look strict", search: [drawing]}
+face-simplicia: {show: "a drawn girl of 10 with a dark braid and a straight look, one finger up to ask something", search: [drawing]}

@@ -10,3 +10,6 @@ cover: cover
 people:
   felixsenex: {name: Fēlīx, age: 61, voice: m1, about: "His name means lucky. He copies a book for people who aren't born yet. Once he was in love with a couplet."}
   hilarula: {name: Hilara, age: 11, voice: f1, about: "She is the granddaughter of Tacita, and she laughs at everything. She is the first in this story whose name fits."}
+  vigilius: {name: Vigilius, age: 10, voice: m1, about: "His name comes from being awake. He sleeps in class, and at night he works: on something else."}
+  clemens: {name: Clēmēns, age: 50, voice: m2, about: "He teaches boys and girls in Rome. His name means mild, and he carries a cane. Nobody has seen him use it."}
+  simplicia: {name: Simplicia, age: 10, voice: f1, about: "Her name means simple. Her questions are not."}
