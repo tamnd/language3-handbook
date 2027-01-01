@@ -28,3 +28,4 @@ people:
   rocio: {name: Rocío, age: 41, voice: f1, about: "马德里的演员。跟她住在一起的，有另一个演员，和一摞没洗的盘子。"}
   jefe: {name: Señor Luna, age: 58, voice: m1, about: "Estudio Luna 的老板。他一次只说两个词。合同他倒是写得完整，可是没有人看。"}
   eusebio: {name: Don Eusebio, age: 84, voice: m2, about: "他从年轻时就听电台，每个谜语都记下来。有一行空了三十年，笔还夹在那一页。"}
+base: vi

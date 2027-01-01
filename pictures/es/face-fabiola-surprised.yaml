@@ -1,0 +1,32 @@
+id: es/face-fabiola-surprised
+file: face-fabiola-surprised.svg
+title: 'Notionists: Fabiola'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sheet of paper; own drawing of a rose behind the ear
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Fabiola: a woman of 36 with black hair in a high knot, a rose behind her ear, a patterned blouse and a small list. The face is surprised.'
+  vi: 'Hình vẽ nét Fabiola: người phụ nữ 36 tuổi, tóc đen búi cao, cài hoa hồng bên tai, áo có hoa văn, cầm một danh sách nho nhỏ. Vẻ mặt ngạc nhiên.'
+  zh: Fabiola（线条画）：三十六岁的女人，黑发高高盘起，耳边别着一朵玫瑰，穿有花纹的衬衫，拿着一张小小的清单。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '48'
+  body: '15'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: b06cf506e898f068736fffb5c195b93b9622d282f1316b88416baa0532a5258f
+retrieved: '2027-01-01'

@@ -1,1 +1,0 @@
-- Added: units 7 to 12 of the second Latin book for Chinese speakers, `la-from-zh-a2`: the wolf and the twins, a letter with a broken seal, the day when the rent is due, the Via Appia, an old soldier and the fox with the grapes. The dialogues, stories and words are those of the main version. The tips, sound pairs, exercises and culture are new for this reader.
