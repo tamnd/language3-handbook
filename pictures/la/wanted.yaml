@@ -38,3 +38,5 @@ face-pius: {show: "a drawn man of 45 from the city, very clean and polite, with 
 face-facundus: {show: "a drawn broad man of 55 with a closed mouth and one finger up, who looks at you and says nothing", search: [drawing]}
 face-blanda: {show: "a drawn woman of 22 with dark curly hair, a dusty apron and a calm, straight look, who holds a small lamp", search: [drawing]}
 face-iucundus: {show: "a drawn thin man of 52 with a sour mouth, dust on his shoulders and a large key in his hand", search: [drawing]}
+face-felixsenex: {show: "a drawn man of 61 with thin white curls, a tunic and ink on his fingers, who smiles a little", search: [drawing]}
+face-hilarula: {show: "a drawn girl of 11 with brown hair tied back, who laughs with her mouth open", search: [drawing]}

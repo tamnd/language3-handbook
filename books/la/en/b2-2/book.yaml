@@ -1,0 +1,12 @@
+name: la-from-en-b2-2
+target: la
+learner: en
+level: B2
+own_name: Lingua Latīna
+title: Latin for English speakers
+subtitle: Those who come after
+state: draft
+cover: cover
+people:
+  felixsenex: {name: Fēlīx, age: 61, voice: m1, about: "His name means lucky. He copies a book for people who aren't born yet. Once he was in love with a couplet."}
+  hilarula: {name: Hilara, age: 11, voice: f1, about: "She is the granddaughter of Tacita, and she laughs at everything. She is the first in this story whose name fits."}
