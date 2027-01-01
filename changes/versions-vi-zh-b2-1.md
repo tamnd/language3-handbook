@@ -1,0 +1,1 @@
+- Added: Vietnamese B2 for Chinese speakers, book 1, units 1 to 6.
