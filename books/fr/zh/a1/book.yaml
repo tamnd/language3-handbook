@@ -7,7 +7,7 @@ title: 写给中文读者的法语
 subtitle: 谁订了一百扇门？
 state: draft
 cover: cover
-# The voices speak the French of France. Josette has the sound of Marseille, Awa that of Dakar. The notes "在别处" and "在马赛" say what is different.
+# The voices speak the French of France. Josette has the sound of Marseille, Awa that of Dakar, Monsieur Claes that of Brussels. The notes "在别处" and "在马赛" say what is different.
 narrator: helene
 about: "本书教今天法国人说的法语。马赛、比利时、瑞士和魁北克有什么不同，书里会注明。马赛的老城区 Le Panier 是真的，6 月 21 日的音乐节也是真的。印刷店、咖啡馆、那条街和所有人物都是虚构的。"
 people:
@@ -17,3 +17,5 @@ people:
   helene: {name: Hélène, age: 38, voice: f2, about: "她的咖啡馆就在印刷店对面。街上的消息她都知道，每条只听到一半。"}
   hugo: {name: Hugo, age: 18, voice: m2, about: "Josette 的外孙，骑自行车送货。他总是迟到，而且从来不是他的错。"}
   awa: {name: Awa, age: 34, voice: f4, about: "从达喀尔来的邮递员。这一带的门她全认识，连不存在的门也认识。"}
+  claes: {name: Monsieur Claes, age: 52, voice: m3, about: "布鲁塞尔人，在市场上卖奶酪，也是印刷店的客人。需要的话，价钱他会说两遍。"}
+  haddad: {name: Monsieur Haddad, age: 45, voice: m3, about: "他的药店在 8 号。很多人来替“生病的朋友”买药，他很清楚这个朋友是谁。"}
