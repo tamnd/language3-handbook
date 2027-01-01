@@ -1,0 +1,32 @@
+id: fr/face-ines-surprised
+file: face-ines-surprised.svg
+title: 'Notionists: Inès'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones; own drawing of a microphone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Inès: a woman of about 31 with curly black hair, headphones round her neck and a microphone, who hears a good story. The face is surprised.'
+  vi: 'Hình vẽ nét Inès: người phụ nữ khoảng 31 tuổi, tóc đen xoăn, đeo tai nghe ở cổ, cầm micro, vừa nghe được một câu chuyện hay. Vẻ mặt ngạc nhiên.'
+  zh: Inès（线条画）：三十一岁左右的女人，黑色卷发，脖子上挂着耳机，拿着麦克风，刚听到一个好故事。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '37'
+  body: 09
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: e5f9c8958e9c2b9fa5f08c6ffb55cf7c30ec5c2412a2eac6548a211457db3c44
+retrieved: '2027-01-01'
