@@ -242,7 +242,7 @@ Read on 1 January 2027.
 - Unit 20: 박 실장 rents out a cupboard as room 6, fifteen minutes for 20,000 won. His sign *환불 불가* gives the key to a line of unit 23.
 - Unit 21: October 2028, 63 people at the audition. In the novel Noah is called 조나. 올리버 gets the part, and four seconds of Noah's "어..." are in the film. The shooting is in the spring of 2029.
 - Unit 22: November 2028. The registered owner is Imo. What she says once is serious.
-- Unit 23: Imo can read only the particles and *국수* in the sheet. The man who wrote it asked "읽어 드릴까요?", and both women said no out of shame. The second sign of 영순 (永順) is the last one of 말순, so Imo knows it from her own seal.
+- Unit 23: Imo can read only the particles and *국수* in the sheet. The man who wrote it asked "읽어 드릴까요?", and both women said no out of shame. The second sign of 영순 (永順) is the last one of 말순, so Imo knows it from her own seal. Her mother-in-law wept when she first heard the name 말순.
 - Unit 24: the text of the sheet. *4호실은 영순의 방으로 함. 임대는 할 수 있으나 제삼자와의 매매는 불가함. 임대료는 매월 국수 한 그릇으로 함. 며느리 말순은 이 약속을 이행하며 대대로 물려줌.* It says nothing about a broken promise. Imo reads the last line aloud herself. Of seven bowls one stands at the door of room 4. Nobody has told 영순, and nobody speaks of the rent of 마이 before unit 25. The film people hear only that room 4 is not to be filmed.
 
 New words of units 19 to 24:
