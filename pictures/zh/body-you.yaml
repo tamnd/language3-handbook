@@ -1,0 +1,23 @@
+id: zh/body-you
+file: body-you.svg
+title: 'Drawing: you'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 742
+height: 898
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of you: a person as an open dashed outline with a small smile, for the learner.'
+  vi: 'Hình vẽ nét bạn: một người chỉ có đường viền nét đứt và nụ cười nhỏ, dành cho người học.'
+  zh: 你（线条画）：用虚线画出的人，带着浅浅的微笑，留给学习者自己。
+people: 'no'
+language: zh
+role: body
+mood: normal
+sha256: 17b722adeafe64af87d35d6a3709e9f40db3040b972baa3762f832efdd03ed70
+retrieved: '2027-01-01'

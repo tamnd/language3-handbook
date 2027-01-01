@@ -8,3 +8,7 @@ face-linh: {show: a drawn Vietnamese woman of about 30 with a shy smile, search:
 face-ruth: {show: a drawn American woman of almost 60 with short grey hair and an apron, search: [drawing]}
 face-sam: {show: a drawn young American man of 23 with messy hair and an apron, search: [drawing]}
 face-wei: {show: a drawn Chinese man of 36 in the shirt of a bus driver, search: [drawing]}
+# Three people of the second B2 book, units 19 to 36. They need a face, two more moods and a body.
+face-miles: {show: "a drawn American film producer of about 45 with round glasses, a short beard and a scarf, who smiles at everything", search: [drawing]}
+face-vivian: {show: "a drawn Vietnamese American actress of 29 with long hair and big earrings; she must not look like Linh", search: [drawing]}
+face-diane: {show: "a drawn American woman of 71 with white curly hair, glasses and a cardigan", search: [drawing]}

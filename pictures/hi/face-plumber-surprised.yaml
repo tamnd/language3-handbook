@@ -1,0 +1,33 @@
+id: hi/face-plumber-surprised
+file: face-plumber-surprised.svg
+title: 'Notionists: the plumber'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a wrench; own drawing of a cloth
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the plumber: a man of 58 with very short hair, a thick black moustache, a cloth on his shoulder and a wrench. The face is surprised.'
+  vi: 'Hình vẽ nét thợ sửa ống nước: người đàn ông 58 tuổi, tóc rất ngắn, ria mép đen rậm, vắt khăn trên vai, cầm cờ lê. Vẻ mặt ngạc nhiên.'
+  zh: 水管工（线条画）：五十八岁的男人，头发很短，留着浓密的黑胡子，肩上搭着一块布，拿着扳手。表情惊讶。
+people: 'no'
+language: hi
+role: face
+mood: surprised
+options:
+  hair: '60'
+  body: '14'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: a40eb7f6e275f004122bdf0906b88b73ec1630290b4c03b94c84f2143ae89851
+retrieved: '2027-01-01'

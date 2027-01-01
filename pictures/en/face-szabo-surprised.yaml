@@ -1,0 +1,33 @@
+id: en/face-szabo-surprised
+file: face-szabo-surprised.svg
+title: 'Notionists: Mr. Szabó'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a small scarf
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr. Szabó: a very old man with white curls, a white moustache, a dark scarf at his neck and tired, clever eyes. The face is surprised.'
+  vi: 'Hình vẽ nét ông Szabó: cụ ông rất già, tóc bạc xoăn, ria mép bạc, quàng khăn sẫm màu ở cổ, đôi mắt mệt mỏi mà tinh anh. Vẻ mặt ngạc nhiên.'
+  zh: 绍博先生（线条画）：年纪很大的老人，白色卷发，白胡子，脖子上围着深色围巾，眼神疲倦却聪明。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '22'
+  body: '14'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '07'
+sha256: 5a80eccadcd5bdb1b62b168b0c2cf5c5546c87d5b9f156f2daecd17c515779a0
+retrieved: '2027-01-01'
