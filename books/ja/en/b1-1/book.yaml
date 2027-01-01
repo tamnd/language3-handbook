@@ -20,3 +20,5 @@ people:
   risa: {name: Lisa, age: 25, voice: f3, about: "*リサ*. She has come from York to study in Tokyo for a year. In the evening she works in the shop across the street."}
   ishii: {name: Ishii, age: 45, voice: f2, about: "*{石井|いしい}さん*. She is the manager of the convenience store. She speaks politely to everybody, also to the rice balls."}
   akari: {name: Kikuchi, age: 20, voice: f1, about: "*{菊池|きくち}さん*. She works beside Lisa and studies. She comes from the north and likes to wrap things well."}
+  nishimura: {name: Nishimura, age: 84, voice: f2, about: "*{西村|にしむら}さん*. She comes for a box that is not hers. She stays for the tea."}
+  mark: {name: Mark, age: 28, voice: m3, about: "*マーク*. He is a guest from Canada. He understands slow Japanese, and he asks the questions that nobody else asks."}

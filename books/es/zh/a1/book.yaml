@@ -1,25 +1,19 @@
 name: es-from-zh-a1
-target: es
 learner: zh
-level: A1
-own_name: Español
+readings: own
 title: 写给中文读者的西班牙语
 subtitle: 修理铺里的盒子
-state: draft
-cover: cover
-# The voices speak the Spanish of Mexico City, also Hà. In Spain some sounds and words are different: the notes "在西班牙" say which.
-narrator: ofelia
-about: "本书教墨西哥城的西班牙语，因为说西班牙语的人，墨西哥最多。每一课有一条“在西班牙”，说说那边哪里不同。Santa María la Ribera 街区、那里的公园和园中的铁亭子都是真的。芒果街、修理铺、书里的人物和广播节目是虚构的。"
+about: 本书教墨西哥城的西班牙语，因为说西班牙语的人，墨西哥最多。每一课有一条“在西班牙”，说说那边哪里不同。Santa María la Ribera 街区、那里的公园和园中的铁亭子都是真的。芒果街、修理铺、书里的人物和广播节目是虚构的。
 people:
-  ha: {name: Hà, age: 27, voice: f2, about: "录音师，越南顺化人，到处收集城市的声音。看见盒子，她就想打开。她录的声音里，有一个人的声音从来不出现。"}
-  fermin: {name: Fermín, age: 68, voice: m1, about: "修理铺的老板。他跟机器说话，还给它们起名字。他从不说“我不知道”，只说 casi，“差不多”。他的柜台下面有一个盒子。"}
-  abril: {name: Abril, age: 22, voice: f1, about: "骑自行车替铺子送货。谁托她带话，她都要添上一点。她想有一副让人忘不掉的嗓子。有一场考试，她没跟任何人提过。"}
-  ofelia: {name: Ofelia, age: 71, voice: f3, about: "在隔壁卖纸和笔。整条街的错别字，她都用红铅笔改。她对谁都说 usted，“您”，对猫也一样。而且她说话总是很小声。"}
-  reyes: {name: Señora Reyes, age: 44, voice: f1, about: "在市场卖水果。到她摊前的人，走时手里都多了一个袋子，连问路的也一样。"}
-  beto: {name: Beto, age: 41, voice: m2, about: "街角塔可摊的老板。他对谁都问同一句话，然后等着看人家后不后悔。"}
-  senor: {name: Un señor, age: 50, voice: m2, about: "一位顾客。他一口咬定，那盏红灯是他的。"}
-  nina: {name: Luz María, age: 7, voice: f1, about: "她说话比她的自行车还快。"}
-  marisol: {name: Marisol, age: 45, voice: f3, about: "Abril 的妈妈。在她的厨房里，谁都不许饿着，谁都不许早走。"}
-  memo: {name: Memo, age: 42, voice: m2, about: "开卡车收旧货。车上的喇叭说了一整天，所以他话很少。"}
-  grande: {name: Señor Grande, age: 55, voice: m2, about: "他姓 Grande，“大”的意思。他个子不大，声音大。"}
-  nacho: {name: Nacho, age: 52, voice: m1, about: "整个街区，他全凭耳朵认得。听脚步声，他就知道谁来了，今天高不高兴。"}
+  ha: {about: 录音师，越南顺化人，到处收集城市的声音。看见盒子，她就想打开。她录的声音里，有一个人的声音从来不出现。}
+  fermin: {about: 修理铺的老板。他跟机器说话，还给它们起名字。他从不说“我不知道”，只说 casi，“差不多”。他的柜台下面有一个盒子。}
+  abril: {about: 骑自行车替铺子送货。谁托她带话，她都要添上一点。她想有一副让人忘不掉的嗓子。有一场考试，她没跟任何人提过。}
+  ofelia: {about: 在隔壁卖纸和笔。整条街的错别字，她都用红铅笔改。她对谁都说 usted，“您”，对猫也一样。而且她说话总是很小声。}
+  reyes: {about: 在市场卖水果。到她摊前的人，走时手里都多了一个袋子，连问路的也一样。}
+  beto: {about: 街角塔可摊的老板。他对谁都问同一句话，然后等着看人家后不后悔。}
+  senor: {about: 一位顾客。他一口咬定，那盏红灯是他的。}
+  nina: {about: 她说话比她的自行车还快。}
+  marisol: {about: Abril 的妈妈。在她的厨房里，谁都不许饿着，谁都不许早走。}
+  memo: {about: 开卡车收旧货。车上的喇叭说了一整天，所以他话很少。}
+  grande: {about: 他姓 Grande，“大”的意思。他个子不大，声音大。}
+  nacho: {about: 整个街区，他全凭耳朵认得。听脚步声，他就知道谁来了，今天高不高兴。}

@@ -1,1 +1,0 @@
-- Fixed: Vietnamese B1 book two, units 7 to 18, after a second reading: cô Tư is Kim and the alley knows it, Leo is the son of her daughter, Anna thanks those who were against the alley for the right thing, the ambulance stops at the right house, and small words. The book for Chinese speakers has the same corrections in units 7 to 12.

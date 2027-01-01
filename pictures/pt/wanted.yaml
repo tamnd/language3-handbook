@@ -39,3 +39,12 @@ face-noivo: {show: "a drawn man of 55, Brazilian, brown skin, black hair combed 
 face-ivo: {show: "a drawn man of 50, Brazilian, dark brown skin, very short black hair, thin round glasses, a white coat, a small lamp in his hand, a calm and friendly look", search: [drawing]}
 face-nair: {show: "a drawn woman of 58, Brazilian, brown skin, grey curly hair under a red cap, thick work gloves, a green work shirt, an old account book under her arm, a friendly look that weighs you", search: [drawing]}
 face-atendente: {show: "a drawn woman of 34, Brazilian, dark brown skin, black hair in a tight bun, dark blue uniform with a scarf, a form in her hand, patient eyes", search: [drawing]}
+face-thuy: {show: "a drawn woman of 55, Vietnamese, grey and black hair in a low knot, a light cotton blouse with small buttons, a brown handbag held with both hands, one eyebrow up, a patient look", search: [drawing]}
+face-jussara: {show: "a drawn woman of 34, Brazilian, dark brown skin, black hair in a tight bun, dark blue uniform with a scarf, behind an airline desk with a small calendar, patient eyes", search: [drawing]}
+face-feirante: {show: "a drawn man of 42, Brazilian, brown skin, short black hair, a white apron, a big silver fish on a scale in front of him, a photo in his hand, a smile that sells", search: [drawing]}
+face-gilberto: {show: "a drawn man of 50, Brazilian, brown skin, grey moustache, a light blue shirt with a name badge, a form on a board under his arm, a bowl of soup in his hand, a strict look and a happy nose", search: [drawing]}
+face-candidato: {show: "a drawn man of 27, Brazilian, light brown skin, black hair with much gel, a new white shirt, both thumbs on his chest, a very sure smile", search: [drawing]}
+face-aline: {show: "a drawn woman of 19, Brazilian, dark brown skin, a big cloud of black curls held by a red band, grey work overall, a screwdriver in her hand, a curious look", search: [drawing]}
+face-funcionario: {show: "a drawn man of 48, Brazilian, light brown skin, thin brown hair, reading glasses at the tip of his nose, a short-sleeved shirt, a big rubber stamp in his hand, a tired look", search: [drawing]}
+face-henrique: {show: "a drawn man of 47, Brazilian, light skin, brown hair with a grey side, a very good white shirt with the sleeves rolled up, a phone in one hand, a polite smile and tired eyes", search: [drawing]}
+face-arlindo: {show: "a drawn man of 27, Mozambican, dark brown skin, very short hair, a green T-shirt, a pile of old newspapers in his arms, dust on his nose, a proud smile", search: [drawing]}

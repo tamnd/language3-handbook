@@ -1,0 +1,67 @@
+Judge a story, and… => Chấm một câu chuyện, rồi viết cái kết của bạn
+sum up a story in two… => tóm tắt một câu chuyện trong hai câu
+say what is good and… => nói chỗ nào hay, chỗ nào yếu
+write the last page… => tự viết trang cuối
+use again what units… => dùng lại những gì đã học ở bài 7 đến bài 11
+Your neighbour: you… => Cô hàng xóm: bạn tin cô ấy.
+Your friend is right… => Bạn của bạn nói gì cũng đúng.
+The suitcase is gone.… => Va li mất rồi. Bạn đoán: họ làm lạc.
+One bucket from everybody.… => Mỗi người một cái xô. Bảo họ đi.
+*Sconti. "Il secondo… => la metà = một nửa
+*Non è una conclusione,… => la conclusione = đoạn kết
+*Lin Mei. "Prima bisogna… => bisogna che ... mangi = phải ăn
+*Questa almeno è originale.* => almeno = ít ra
+*Prevedibile! Quattro!* => prevedibile = đoán trước được; quattro = điểm 4 trên 10
+the competition => cuộc thi
+(PREH-myoh) => (PRE-miô)
+the prize => giải thưởng
+the author => tác giả
+the version => phiên bản, bản viết
+the ending, the conclusion => đoạn kết, kết luận
+the happy ending => kết thúc có hậu
+(kohm-moh-VEHN-teh) => (kôm-mô-VEN-tê)
+moving => cảm động
+original => độc đáo
+trite, banal => nhạt, ai cũng viết được
+(preh-veh-DEE-bee-leh) => (prê-vê-ĐI-bi-lê)
+predictable => đoán trước được
+(ryahs-SOO-meh-reh) => (riax-XU-mê-rê)
+to sum up => tóm tắt
+to criticize => chê, phê bình
+the criticism; the review => lời phê bình; bài bình luận
+She must have left… => Chắc cô ấy đi rồi.
+No filming here. => Ở đây không được quay phim.
+It has to rain. => Trời phải mưa thôi.
+The star is said to… => Nghe nói thứ Bảy ngôi sao sẽ đến.
+She's the person I… => Cô ấy là người mà tôi nghĩ đến.
+*di* (o *con*) => *di* (o *con*)
+*L'avrà dimenticata.* => l'avrà dimenticata = chắc cô ấy quên rồi
+*Al Suo posto scriverei… => al Suo posto = nếu tôi là cô; criticare = chê, phê bình
+*Quello che dice l'uomo,… => quello che = điều mà
+*Allora, che voto le diamo?* => il voto = điểm
+Three dots are a pause.… => Ba chấm là một nhịp nghỉ. Giữ giọng ở trên, rồi mới hạ xuống.
+The missing word => Từ còn thiếu
+*Il conte ha ripreso… => riprendere = lấy lại
+*"Povera Carmela", dicevano… => neanche una parola = không được lấy một chữ
+*"Un attimo": milleduecento… => mai vero = chưa lần nào thật
+I think the ending… => Tôi nghĩ đoạn kết nhạt quá.
+I'd write a happy ending. => Tôi thì tôi viết một kết thúc có hậu.
+It's important that… => Điều quan trọng là có người phê bình chúng ta.
+No prizes are given here. => Ở đây không trao giải.
+It's a story I often… => Đó là câu chuyện mà tôi hay nghĩ đến.
+She has probably lost… => Chắc cô ấy làm mất trang giấy rồi.
+Pinocchio was dead => Pinocchio từng chết
+In Collodi's first… => Trong bản đầu của Collodi, truyện hết khi Pinocchio bị treo trên cây sồi. Các độc giả nhỏ tuổi phản đối, toà báo nói chuyện với tác giả, và ông viết tiếp.
+judge a story => chấm một câu chuyện
+sum up a story => tóm tắt một câu chuyện
+say what I would do => nói nếu là tôi thì tôi làm gì
+Italian Wikipedia, [Le avventure di Pinocchio](https://it.wikipedia.org/wiki/Le_avventure_di_Pinocchio._Storia_di_un_burattino). => Wikipedia tiếng Ý, [Le avventure di Pinocchio](https://it.wikipedia.org/wiki/Le_avventure_di_Pinocchio._Storia_di_un_burattino).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Bisogna che scrivere.
+yes: Bisogna scrivere. / Bisogna che tu scriva.
+why: Có *che* thì động từ phải chia theo người. Không có *che* thì để nguyên *scrivere*.
+:::

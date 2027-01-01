@@ -1,0 +1,199 @@
+Ask and show the way,… => 问路，指路，用眼睛，也用耳朵
+ask the way and understand… => 问路，听懂别人怎么说
+tell somebody how to go => 告诉别人怎么走
+say if a place is near,… => 说近，说远，说在什么旁边
+A toaster on its way => 送一台烤面包机
+Turn where you hear water => 听见水声就转弯
+Don Nacho, how do I… => Nacho 先生，去您家怎么走？
+how do I get to ...? => 去……怎么走？
+You're close. Can you… => 很近了。听见水声了吗？
+near => 近
+Yes. It's a fountain! => 听见了。是个喷泉！
+the fountain => 喷泉
+Turn left and go straight on. => 左转，再一直往前走。
+turn => 转弯
+to the left => 往左
+to the left => 往左，在左边
+to the left => 往左
+go straight on => 一直往前走
+And what's at the corner? => 那街角有什么？
+the corner => 街角
+Hot bread. Walk fast,… => 热面包。走快点，不然你会全买下来。
+hot => 热的
+walk => 走
+Is your house blue or red? => 您家是蓝的还是红的？
+My sister says "blue".… => 我妹妹说“蓝的”。我说“旧的”。那扇门一响，“ñiiic”。
+Left, right, straight on => 左，右，一直走
+Which way? => 往哪边？
+(ah lah deh-REH-chah) => (a la de-RE-cha)
+to the right => 往右，在右边
+(ah lah ees-KYEHR-dah) => (a la is-KIER-da)
+(deh-REH-choh) => (de-RE-cho)
+straight on => 直着，一直往前
+(SEE-geh) => (SI-ge)
+go on, keep going => 继续走
+(dah BWEHL-tah) => (da BUEL-ta)
+(SEHR-kah) => (SER-ka)
+(LEH-hohs) => (LE-jos)
+far => 远
+Where is it? => 在哪儿？
+(ehs-KEE-nah) => (es-KI-na)
+corner => 街角
+(FWEHN-teh) => (FUEN-te)
+fountain => 喷泉
+(PAHR-keh) => (PAR-ke)
+park => 公园
+(MEH-troh) => (ME-tro)
+underground => 地铁
+(ahl LAH-doh deh) => (al LA-do de)
+next to => 在……旁边
+(ehn-FREHN-teh deh) => (en-FREN-te de)
+opposite, across from => 在……对面
+(teh-LEH-foh-noh) => (te-LE-fo-no)
+telephone => 电话
+Six words for the street => 街上的六个词
+Turn, go on, wait => 左转，直走，等一等
+at the corner => 在街角
+*Hasta* is "as far… => 中文先说“在街角”，西语最后才说。*Hasta* 是“到……为止”。*Por* 说路线和办法：*por esta calle*，*por teléfono*。*Para* 说目的：*para la fiesta*。
+*Derecha* is right.… => *Derecha* 是右，*derecho* 是直。
+a + el
+al
+de + el
+del
+A man with good eyes => 眼睛好的人
+Right, right and right => 右转，右转，再右转
+Excuse me, sir. I'm… => 先生，打扰一下。我找一座蓝房子。
+Turn right, right and right. => 右转，右转，再右转。
+Right three times?… => 右转三次？那不就是……左转吗？
+three times => 三次
+Oh, yes. That too. => 哦，对。那也行。
+Is it far? => 远吗？
+I don't live here. => 我不住这儿。
+Hà, wait. I'll open… => Hà，等等。我来开门。
+"Ñiiic"! I can hear… => “Ñiiic”！我听见门响了！
+On the right or on… => 在右边还是左边？
+In front of me. It's you! => 对面。就是您！
+Where to? => 去哪儿？
+Write the place and… => 写下地方和走法。
+bathroom: straight… => 洗手间：直走，在左边
+house: right at the… => 家：到公园右转，在对面
+The last vowel is clear,… => 词尾的元音要念清楚。*cho* 不是“抽”，后面没有 u。
+There you *coger* the… => 那边坐地铁说 *coger el metro*。在墨西哥，*coger* 是很粗的话，要说 *tomar*。
+Nacho's directions => Nacho 的路线
+Who lives in Mango Street? => 芒果街住着谁？
+Radio Three Streets => 三街电台
+speaks quietly => 说话很轻
+it's true => 是真的
+The way to you => 到你家怎么走
+Go by ear => 跟着耳朵走
+Guide a friend to your… => 用声音和气味，把朋友带到你家。
+*Sigue derecho hasta… => *Sigue derecho hasta la fuente. Da vuelta a la izquierda: hay un perro y un piano. Mi casa está al lado. La puerta hace "clac".*
+Wikipedia: [Metro de… => 地铁图案：Wikipedia, [Metro de la Ciudad de México](https://es.wikipedia.org/wiki/Metro_de_la_Ciudad_de_M%C3%A9xico)。Wikcionario：[coger](https://es.wiktionary.org/wiki/coger)、[derecho](https://es.wiktionary.org/wiki/derecho)。
+ask the way => 问路
+tell the way => 指路
+say where a place is => 说在哪儿
+say near or far => 说远近
+After a night in the… => 淋了一夜的雨，Hà 张开嘴。什么也没出来。
+
+@ core recall 1, p 4, exercise 6, mistake 1, h3 2, ladder 1, role 1, try 1, culture 1, task 1
+
+@ recall 1
+::: recall
+你七点起床。 | *Me levanto a las siete.*
+有时候你睡不着。 | *A veces no puedo dormir.*
+桌子上有一盏灯。 | *Hay una lámpara en la mesa.*
+你跑，因为你想要面包。 | *Corro porque quiero pan.*
+:::
+
+@ p 1
+Hà 抱着烤面包机 Toño，去 Nacho 家。Nacho 在电话里带路。
+
+@ exercise 1
+::: exercise Hà 怎么走？
+1. 听见水声，往哪边转？
+2. 为什么要走快点？
+= 1. *A la izquierda.*
+= 2. 不然她会把面包全买下来。
+:::
+
+@ exercise 2
+::: exercise 填空
+1. *Shanghái está muy ___ de México.*
+2. *Mi casa está ___. Son dos minutos.*
+3. *Hablo con mi abuela por ___.*
+= 1. *lejos*
+= 2. *cerca*
+= 3. *teléfono*
+:::
+
+@ after p 2
+对陌生人，要说 *siga*，*dé vuelta*。
+
+@ after mistake 1
+### “旁边”要反过来
+
+@ drop h3 1
+
+@ after ladder 1
+中文说“公园旁边”，西语说“旁边，公园的”。
+
+@ exercise 3
+::: exercise 这条路你熟
+1. 在喷泉那儿右转。
+2. 你家在地铁站旁边。
+3. 问去市场怎么走。
+= 1. *Da vuelta a la derecha en la fuente.*
+= 2. *Mi casa está al lado del metro.*
+= 3. *¿Cómo llego al mercado?*
+:::
+
+@ p 3
+Hà 迷路了，Nacho 还在电话那头。
+
+@ p 4
+再演一遍，一分钟。每说一次 *derecha*，就指一次。
+
+@ h3 2
+### 差一个字母，走错一条街
+
+@ role 1
+::: role
+你迷路了
+- 问 *¿Cómo llego a ...?* 听一步，指一步。
+你闭着眼也认得路
+- 只用三种声音指路。
+:::
+
+@ exercise 5
+::: exercise 照着走
+1. 纸条上为什么没有街名？
+2. 门一响，是“clac”。进去吗？
+= 1. 路牌，Nacho 看不见。
+= 2. 别进。那是 Tomás 家。
+:::
+
+@ try 1
+::: try
+1. *Es la radio.* 为什么是真话？
+= 1. 广播里的那个声音，就是 Ofelia。
+:::
+
+@ exercise 6
+::: exercise 路上的消息
+1. 你在电影院对面等。
+2. 你要买面包。市场远吗？
+= 1. *Espero enfrente del cine.*
+= 2. *Quiero comprar pan. ¿El mercado está lejos?*
+:::
+
+@ culture 1
+::: culture 一站一幅画
+**每一站都不一样。** 墨西哥城的地铁站，各有各的图案。最早的一批，是 Lance Wyman 的团队在 1968 到 1971 年画的。
+
+**你家那一站呢？** 该画什么？
+:::
+
+@ task 1
+::: task 去冰箱的路
+1. 让家里人闭上眼睛，你用西语带他走到冰箱。
+:::

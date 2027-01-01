@@ -1,0 +1,78 @@
+Bốn phút im lặng, một… => 四分钟没说话，一个面包，还有一枚从没花掉的硬币
+kể một chuyện xưa cho… => 把一件往事按先后讲清楚
+nghe một câu chuyện… => 听人讲一个长故事，不打断
+nói về lòng tốt, và… => 说说别人的好心，和挨饿的日子
+Chắc cô ấy mang tên khác. => 她一定用了别的名字。
+Nếu tôi là bạn, tôi… => 我要是你，就再问一遍。
+Tôi đâu có cố ý. => 我不是故意的。
+Có ai nhận ra ông ấy không? => 有人认出他来了吗？
+Bà Bell ơi, bà có biết… => Bell 太太，您知道 Helen Coffey 这个名字吗？
+Không, cháu à. => 不知道，亲爱的。
+Cô ấy là người nhập… => 她是从匈牙利来的移民，以前在这房子里做饭。
+Bà đầu bếp? Người nhỏ… => 那个厨师？小个子，整天哼歌的那个？
+ngân nga => 哼歌
+Bà biết cô ấy! Mà ba… => 你认识她！三十年了，你怎么从来没跟我们说过？
+Có ai hỏi tới lần thứ… => 没人问过第二遍。再说，我觉得丢人。
+Xấu hổ chuyện gì ạ? => 为什么丢人？
+Tôi gặp bà ấy ở cửa… => 我是在后门遇见她的。我是去偷东西的。
+cửa sau => 后门
+ăn trộm => 偷
+Bà? Ăn trộm? => 您？偷东西？
+Cho tôi một phút. => 请给我一分钟。
+/ˌbæk ˈdɔːr/ cửa sau => /ˌbæk ˈdɔːr/ 后门
+/ˈʌvn/ lò nướng => /ˈʌvn/ 烤箱
+/doʊ/ bột nhào => /doʊ/ 面团
+/loʊf/ ổ bánh => /loʊf/ 一整个面包
+/krʌm/ vụn bánh => /krʌm/ 面包渣，碎屑
+/ˈeɪprən/ tạp dề => /ˈeɪprən/ 围裙
+/ˈberfʊt/ chân trần => /ˈberfʊt/ 光着脚
+/ˈstɑːrvɪŋ/ đói lả => /ˈstɑːrvɪŋ/ 饿极了
+/ˈpɑːvərti/ cảnh nghèo => /ˈpɑːvərti/ 贫穷
+/ˈloʊnli/ cô đơn => /ˈloʊnli/ 孤单的，寂寞的
+/ˈpeni/ đồng một xu => /ˈpeni/ 一分钱硬币
+/stiːl/ ăn trộm => /stiːl/ 偷
+/ˈkaɪndnəs/ lòng tốt => /ˈkaɪndnəs/ 好心，善意
+/ˈdʒenərəs/ rộng rãi => /ˈdʒenərəs/ 大方的
+/ˌlʊk ˈæftər/ chăm sóc => /ˌlʊk ˈæftər/ 照顾
+/triːt/ món đãi, chầu => /triːt/ 请客，招待
+/hʌm/ ngân nga => /hʌm/ 哼歌
+/sent/ mùi thơm => /sent/ 香味
+ổ bánh => 一整个面包
+lò nướng => 烤箱
+vụn bánh => 面包渣
+cô đơn => 孤单的
+chân trần => 光着脚
+hồi xưa bà hay ngân nga => 她以前爱哼歌
+trong lúc làm việc => 干活的时候
+Cha tôi mất việc, nhà… => 我父亲丢了工作，家里一分钱也没有。我七岁。
+đồng một xu => 一分钱硬币
+Tôi đói lả, đi chân… => 我饿极了，还光着脚。就从这扇门里，飘出了面包的香味。
+đói lả => 饿极了
+mùi thơm => 香味
+Cửa mở ạ? => 门开着吗？
+Mở toang. Bà ấy vừa… => 大开着。她刚从烤箱里拿出一个面包。我看了看四周，就把它塞到大衣底下。
+Bánh còn nóng ạ? => 还是热的？
+Nóng lắm. Mà không dám la. => 烫极了。可我不敢叫。
+Rồi sao nữa ạ? => 后来呢？
+Rồi sau lưng tôi, tiếng… => 后来，我背后的哼歌声停了。
+Câu bà đã tập => 她练过的那句话
+Chắc bà ấy cô đơn lắm. => 她一定很孤单。
+Nếu tôi đói lả, tôi… => 我要是饿极了，就去敲后门。（我不饿。）
+Bà ấy cho nó một xu… => 她给她一分钱，是为了让她当客人。
+Mặc dù nghèo, họ vẫn… => 他们虽然穷，但是很大方。
+The missing letter => A thousand for a meal
+**Năm 1922, chỉ xưởng… => **“一饭千金”说的也是这样一个人。** 韩信年轻时挨饿，河边一位洗衣服的老妇人，一连几十天分饭给他吃，还说不图报答。后来他当了楚王，送给她一千金。她的名字，《史记》没有记下来。
+Đồng xu năm 1922: Wikipedia,… => 韩信：维基文库, [《史记》卷九十二](https://zh.wikisource.org/wiki/史記/卷092)。
+The new stove is here.… => The new stove is here. It needs a wall, and there's only one.
+
+@ core p 4, mistake 1
+
+@ p 3
+以前常做的事用 *used to*。故事里发生的事用过去式。比这更早的事用 *had*。
+
+@ mistake 1
+::: mistake
+no: I ever stole a loaf.
+why: “曾经”是 *once*。*Ever* 多用在问句里。
+yes: I once stole a loaf.
+:::

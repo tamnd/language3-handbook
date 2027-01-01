@@ -20,5 +20,13 @@ people:
   berger: {name: Frau Berger, age: 77, voice: f3, about: "She has bought her bread here for fifty years. She sees everything, and she says it when somebody asks."}
   ionut: {name: Ionuț, age: 52, voice: m2, about: "A builder from Sibiu in Romania. He repairs everything, also what is not broken."}
   tarek: {name: Tarek, age: 26, voice: m4, about: "Tarek Nasser from Halle, a courier on a bicycle. He laughs a lot, and since Monday with his mouth shut."}
-  hanna: {name: Hanna, age: 48, voice: f3, about: "The shelf in the yard is hers. She has saved a great many bananas."}
-  hannes: {name: Hannes, age: 51, voice: m1, about: "The man with whom Hanna quarrels about bananas, every Saturday."}
+  hanna: {name: Hanna, age: 48, voice: f2, about: "The shelf in the yard is hers. She has saved a great many bananas."}
+  hannes: {name: Hannes, age: 51, voice: m2, about: "The man with whom Hanna quarrels about bananas, every Saturday."}
+  schalter: {name: Der Mann am Schalter, age: 38, voice: m1, about: "He works at the station. He has never met so many questions in one person."}
+  amara: {name: Amara, age: 33, voice: f3, about: "A nurse from Enugu in Nigeria. She helps before anybody asks."}
+  yilmaz: {name: Doktor Yılmaz, age: 45, voice: f4, about: "A doctor. She knows a great deal about backs, and since April also about questions."}
+  wendt: {name: Frau Wendt, age: 55, voice: f2, about: "She works at the chamber. She answers each question perfectly, and then she waits for the next one."}
+  nele: {name: Nele, age: 30, voice: f3, about: "She makes a radio programme for the city. Since May a boy of eight asks the questions."}
+  brandt: {name: Herr Brandt, age: 72, voice: m2, about: "The house of the bakery is his, and forty cactuses too. He writes long letters and sits beside a telephone that never rings."}
+  ueli: {name: Ueli, age: 70, voice: m1, about: "From Zurich, and long in Vienna. He waters Lotte's plants, and he would like to know for how long."}
+  falk: {name: Herr Falk, age: 44, voice: m2, about: "A master baker with an app. The app is better at it."}

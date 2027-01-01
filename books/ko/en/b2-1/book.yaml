@@ -19,7 +19,11 @@ people:
   eunju: {name: 은주, age: 57, voice: f4, about: "이모의 딸이에요. 교과서를 삼십 년 썼어요. 위로하는 말도 교과서 연습 문제처럼 들려요."}
   geumhui: {name: 금희, age: 44, voice: f4, about: "국숫집 주인이에요. 마이신문의 상자가 이 가게에 있어요. 본 것은 많지만 다 말하지는 않아요."}
   park: {name: 박 실장, age: 47, voice: m1, about: "부동산 실장이에요. 집도 팔고, 커피도 팔고, 소식도 팔아요."}
+  captain: {name: 선장님, age: 70, voice: m2, about: "은퇴한 선장이에요. 요즘은 배 대신 붓을 잡아요. 소설을 회마다 다섯 번씩 읽어요."}
+  pupil: {name: 중학생, age: 14, voice: f2, about: "연필로만 그려요. 지우개를 연필보다 많이 써요."}
   bujang: {name: 부장님, age: 52, voice: m2, about: "나나 씨의 부장님이에요. 날씨 이야기만 해요."}
   choe: {name: 최 대리, age: 35, voice: f4, about: "나나 씨의 옆자리 동료예요. 부장님의 날씨 이야기를 한국어로 통역할 수 있어요."}
   son: {name: 손 편집자, age: 41, voice: f4, about: "서울의 출판사에서 일해요. 아주 공손해서, 무슨 말인지 세 번 읽어야 알아요."}
   radio: {name: 라디오, voice: f4}
+  prof: {name: 윤 교수님, age: 61, voice: m1, about: "마이 씨의 교수님이에요. 학생이 쓴 글에서 국 냄새도 맡아요."}
+  lawyer: {name: 변호사, age: 38, voice: f2, about: "구청에서 무료로 상담해요. 제일 많이 쓰는 말은 “보통은”이에요."}

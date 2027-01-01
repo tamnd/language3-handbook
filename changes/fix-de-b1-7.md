@@ -1,0 +1,1 @@
+- Fixed: 29 points of a second reading of units 7 to 18 of German B1, book 1: it is 36 years since 1990, the letter from the office has the sentence that Mai reads, clearer rules for *lassen*, *sich freuen* and nouns with *-n*, livelier exercises in units 7, 8, 9, 12 and 14, and *aufheben* is in the book test.

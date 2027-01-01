@@ -1,11 +1,15 @@
 """Tests of the JSON files for the online lessons."""
 
+import contextlib
+import io
 import json
 import pathlib
+import sys
 import tempfile
 import unittest
+from unittest import mock
 
-from press import lesson, web
+from press import edition, lesson, web
 from press.book import Book
 
 ROOT = pathlib.Path(__file__).parent.parent
@@ -107,6 +111,25 @@ class Units(unittest.TestCase):
                     for b in data["blocks"]:
                         if b["kind"] == "talk":
                             self.assertEqual(len(b["rows"]), len(data["tracks"][b["track"]]["lines"]))
+
+    def test_an_edition(self):
+        """An edition and its complete text give the same files, and no file has a string of the core."""
+        folders = [x for x in FOLDERS if any(x.glob("[0-9][0-9].txt"))][:1]
+        with tempfile.TemporaryDirectory() as t, contextlib.chdir(ROOT):
+            t = pathlib.Path(t)
+            for folder in folders:
+                with contextlib.redirect_stdout(io.StringIO()), mock.patch.object(sys, "argv", ["edition", str(folder.relative_to(ROOT)), "--out", str(t / "books")]):
+                    edition.main()
+                for source, out in ((str(folder.relative_to(ROOT)), "a"), (str(t / "books"), "b")):
+                    with contextlib.redirect_stdout(io.StringIO()), mock.patch.object(sys, "argv", ["web", source, "--out", str(t / out)]):
+                        web.main()
+                files = sorted(x.relative_to(t / "a") for x in (t / "a").rglob("*.json"))
+                self.assertTrue(files)
+                for x in files:
+                    self.assertEqual((t / "a" / x).read_bytes(), (t / "b" / x).read_bytes(), x)
+                with contextlib.chdir(t), mock.patch.object(sys, "argv", ["web", str(folder), "--out", str(t / "c")]), self.assertRaises(SystemExit) as stop:
+                    web.main()
+                self.assertIn("strings are missing", str(stop.exception))
 
     def test_sound(self):
         book = Book(FOLDERS[0])

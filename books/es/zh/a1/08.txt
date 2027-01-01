@@ -1,0 +1,242 @@
+The time, the days,… => 几点，星期几，还有一个靠不住的词：ahorita
+ask and say the time => 问时间，说时间
+say when something happens => 说哪天、几点有什么事
+read the programme… => 看懂广播节目表
+A date with whom? => 跟谁约好了？
+A secret date => 秘密约会
+Hà! What time is it? => Hà！几点了？
+what time is it? => 几点了？
+It's half past seven. => 七点半。
+half past => 半
+half past => （几点）半
+In the evening? => 晚上？
+in the evening => 晚上的
+No, in the morning. => 不，早上。
+in the morning => 早上的
+It's very early! Why… => 太早了！你怎么在这儿？
+early => 早
+why? => 为什么？
+Today is Friday. At… => 今天星期五。八点有……一件事。
+A date! With whom? => 约会！跟谁？
+a date => 约会
+With the radio. => 跟广播。
+When? => 什么时候？
+In one day => 一天里
+(keh OH-rah ehs) => (ke O-ra es)
+(mah-NYAH-nah) => (ma-ÑA-na)
+morning; tomorrow => 早上，上午；明天
+(TAHR-deh) => (TAR-de)
+afternoon => 下午
+(NOH-cheh) => (NO-che)
+evening, night => 晚上，夜里
+(oy) => (oi)
+(tehm-PRAH-noh) => (tem-PRA-no)
+(ee MEH-dyah) => (i ME-dia)
+In one week => 一周里
+(LOO-nehs) => (LU-nes)
+Monday => 星期一
+(BYEHR-nehs) => (BIER-nes)
+Friday => 星期五
+(doh-MEEN-goh) => (do-MIN-go)
+Sunday => 星期天
+(seh-MAH-nah) => (se-MA-na)
+week => 星期，周
+week => 星期
+(RRAH-dyoh) => (RRA-dio)
+radio => 广播
+(YOO-byah) => (YU-bia)
+rain => 雨
+Six words about time… => 时间和天气，六个词
+night => 晚上
+It is eight, or at eight => 现在八点，还是在八点？
+eight o'clock => 八点
+*Es las ocho.* => Son ocho.
+Only *la una* takes *es*. => 少了 *las*，就成了“是八个”。
+Seven days => 星期一到星期天
+Tuesday => 星期二
+Saturday => 星期六
+Wednesday => 星期三
+Thursday => 星期四
+When is "right now"? => “马上”是多久？
+Where is Fermín at eight? => 八点钟，Fermín 在哪儿？
+Don Fermín, do you… => Fermín 师傅，您有收音机吗？
+a radio (the machine) => 一台收音机（墨西哥用 un）
+I have seven. Six are broken. => 有七台。六台是坏的。
+Number seven, please. => 那我要第七台，麻烦您。
+Yes, yes. In a moment. => 好，好。马上。
+right now, or later => 马上，等会儿
+Is *ahorita* now? => “马上”就是现在吗？
+Almost. => 差不多。
+It's for today, at… => 今天要用，晚上八点。
+At eight? I'm not here… => 八点？八点我不在。
+No? Where are you at eight? => 不在？八点您在哪儿？
+Here. => 在这儿。
+Follow the mark => 重音一挪，词就变了
+The clock that nobody repairs => 没人修的钟
+looks for => 找
+the city => 城市
+the shoes => 鞋
+it is true => 真的
+always => 总是
+From when to when does… => Fermín 从几点到几点一动不动？
+What is strange about… => 他最后那句话，哪里奇怪？
+He says *no*, and not *casi*. => 他说了 *no*。平时他说 *casi*。
+Your week => 你的一周
+My week => 我的日程
+Three moments: when,… => 写一周里的三个时间：哪天，几点，你在哪儿，或者有什么。
+Little now => 从月亮到金星
+*Ahora* is "now". The… => **星期二到五** 是火、水、木、金四颗星：*martes* 来自 Marte，火星；*jueves* 来自 Júpiter，木星。*Lunes* 是月亮。
+The little now is at… => **Ahorita** 是 *ahora* 变小了。它跟“马上”一样，长短难说。要准话，就问：*¿A qué hora?*
+Wikcionario: [ahorita](https://es.wiktionary.org/wiki/ahorita).… => Wikcionario：[lunes](https://es.wiktionary.org/wiki/lunes)、[martes](https://es.wiktionary.org/wiki/martes)、[miércoles](https://es.wiktionary.org/wiki/mi%C3%A9rcoles)、[jueves](https://es.wiktionary.org/wiki/jueves)、[viernes](https://es.wiktionary.org/wiki/viernes)、[ahorita](https://es.wiktionary.org/wiki/ahorita)。*El radio*、*la radio*：FundéuRAE, [Claves de redacción](https://www.infobae.com/america/agencias/2024/11/14/fundeurae-centenario-de-la-radio-en-espana-claves-de-redaccion/)。
+ask the time => 问时间
+say the time => 说时间
+fix a day and a time => 约哪天几点
+say morning or evening => 说早上还是晚上
+Hà records the whole… => Hà 去录城市的声音。Abril 听了磁带，发现里面有洞。
+
+@ core recall 1, p 5, exercise 6, table 1, say 1, note 1, role 1, step 6, try 1, task 1
+
+@ recall 1
+::: recall
+这个苹果多少钱？ | *¿Cuánto cuesta esta manzana?*
+你要一斤，就这些。 | *Medio kilo, nada más.*
+说说那个钟：白的，小的。 | *El reloj es blanco y chico.*
+问 Fermín 有没有盒子。 | *¿Usted tiene una caja?*
+:::
+
+@ p 1
+标签上写着 *viernes, 8:00*，星期五八点。今天就是星期五，Hà 一大早到了铺子。
+
+@ exercise 1
+::: exercise 几点？
+1. 现在几点？早上还是晚上？
+2. 八点 Hà 要做什么？
+3. 磁带的事，她告诉 Abril 了吗？
+= 1. 早上七点半：*las siete y media de la mañana*。
+= 2. 听广播。
+= 3. 没有。她只说 *una cosa*。
+:::
+
+@ drop p 2
+
+@ exercise 2
+::: exercise 缺哪个词？
+把每句话念完整。
+1. *Son las diez de la ___.* 街上又黑又静。
+2. *Hoy es domingo. ___ es lunes.*
+3. *¿Son las cinco de la mañana? ¡Es muy ___!*
+4. *Quiero mi paraguas. Hay ___.*
+= 1. *noche*
+= 2. *Mañana*
+= 3. *temprano*
+= 4. *lluvia*
+:::
+
+@ p 3
+中文先说“早上”，西语先说几点。
+
+@ after p 3
+现在几点：*son las ...*。几点有事：*a las ...*。
+
+@ after table 1
+::: examples
+El viernes hay música. | 星期五有音乐。
+El lunes no estoy. | 星期一我不在。
+Abro a la una. | 我一点开门。
+:::
+
+“星期五有音乐”，前面要加 *el*：*el viernes*。
+
+@ exercise 3
+::: exercise 铺子的记事本
+前两题是现在，后三题是约定。
+1. 下午 1:00
+2. 晚上 8:30
+3. 星期一 9:00
+4. 星期五 1:30
+5. 明天 11:00
+= 1. *Es la una de la tarde.*
+= 2. *Son las ocho y media de la noche.*
+= 3. *El lunes a las nueve.*
+= 4. *El viernes a la una y media.*
+= 5. *Mañana a las once.*
+:::
+
+@ p 4
+早上八点，广播里只有新闻。那就是晚上了。Hà 需要一台收音机。
+
+@ p 5
+盖住中文，两个角色都快快地演一遍。
+
+@ exercise 4
+::: exercise 听时间
+写下哪天或什么时段，再写几点。
+listen: Son las nueve y media de la noche. / Es la una de la tarde. / El domingo a las once. / Mañana no. El lunes a las siete y media.
+1. ___
+2. ___
+3. ___
+4. ___
+= 1. 晚上 9:30
+= 2. 下午 1:00
+= 3. 星期天 11:00
+= 4. 星期一 7:30
+:::
+
+@ say 1
+::: say
+está | esta
+sábado | domingo
+miércoles | viernes
+:::
+
+@ note 1
+::: note 在西班牙
+收音机多半叫 *la radio*。
+:::
+
+@ role 1
+::: role
+你是顾客
+- 问 *¿A qué hora?*，*¿Qué día?*
+- 星期五以前，你一定要拿到东西。
+你是 Fermín
+- 只答 *Ahorita* 和 *Mañana*。
+- 有一个钟点你不接待客人。别说为什么。
+:::
+
+@ step 5
+## read: 对着墙的五分钟
+
+@ exercise 5
+::: exercise 什么时候打开？
+这个电台是虚构的。*Noticias*：新闻。
+1. 你不爱听新闻。什么时候打开？
+2. *¿Hay lluvia hoy?* 多久以后才有答案？
+3. 晚上八点有 *¿Quién eres?* 吗？
+= 1. *A las nueve y media.*
+= 2. 半小时后：*a las dos y media*。
+= 3. 没有，只有 *noticias*。
+:::
+
+@ after try 1
+从 *Un minuto* 念到最后，正好用一分钟。
+
+@ exercise 6
+::: exercise 回答客人
+1. 客人问几点了。现在是下午 5:30。
+2. 客人请你吃塔可。你饿了，可是太早了。
+3. 自行车星期六 10:00 能取吗？能。
+4. 红灯卖 90 比索。
+5. 客人说：*Quiero mi reloj ahora.* 学 Fermín 回答。
+= 1. *Son las cinco y media de la tarde.*
+= 2. *Tengo hambre, pero es muy temprano.*
+= 3. *Sí, el sábado a las diez.*
+= 4. *La lámpara roja cuesta noventa pesos.*
+= 5. *Sí, sí. Ahorita.*
+:::
+
+@ task 1
+::: task 会说西语的钟
+1. 今天每次看时间，都大声说：*Son las ...*
+2. 明早下床以前，先说星期几：*Hoy es ...*
+:::

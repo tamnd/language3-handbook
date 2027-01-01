@@ -1,0 +1,188 @@
+Talk about your family,… => 说说家人，问问年纪
+name the people in… => 叫出家里的每个人
+say how old somebody is => 说自己和别人几岁
+say how old somebody is => 说几岁
+say "me too" and "me… => 说“我也是”和“我也不”
+Ask Abril where she lives. => 问 Abril 住在哪儿。
+You do not eat. You… => 你不吃，因为不饿。
+Sunday, half past one. => 约在星期天，一点半。
+Beto asks. No salsa… => Beto 又问你了。你不要酱。
+Half a family => 半个家
+Come in, there is room => 快进来，有地方
+Mum, this is Hà. Hà, my mum. => 妈，这是 Hà。Hà，这是我妈。
+Nice to meet you, Hà.… => 很高兴认识你，Hà。饿了吗？
+Yes, thank you. Is… => 饿了，阿姨，谢谢。全家都在这儿了吗？
+your whole family => 您全家
+No, no. It's half the family. => 没有，没有。这才来了一半。
+Sixteen people! => 有十六个人呢！
+You sit here, Hà, with… => Hà，你坐这儿，挨着我奶奶。
+my grandmother => 我奶奶
+Tacos, bread, juice.… => 有塔可，有面包，有果汁。你吃什么？
+A taco, please. No salsa. => 来一个塔可，谢谢。不要酱。
+Round the table => 围着桌子坐
+The family => 家里人
+(mah-MAH) => (ma-MA)
+mum => 妈妈
+(pah-PAH) => (pa-PA)
+dad => 爸爸
+(ehr-MAH-noh, -nah) => (er-MA-no, -na)
+brother; sister => 兄弟；姐妹
+(EE-hoh, -hah) => (I-jo, -ja)
+son; daughter => 儿子；女儿
+(ah-BWEH-lah) => (a-BUE-la)
+grandmother => 奶奶，姥姥
+(ehs-POH-soh, -sah) => (es-PO-so, -sa)
+husband; wife => 丈夫；妻子
+(fah-MEE-lyah) => (fa-MI-lia)
+family => 家，家人
+More about them => 再说说他们
+(AH-nyoh) => (A-ño)
+year => 年；岁
+(FOH-toh) => (FO-to)
+photo => 照片
+(soo, soos) => (su, sus)
+his, her, your, their => 他的，她的，您的，他们的
+(tahm-POH-koh) => (tam-PO-ko)
+not either => 也不
+Who is that? => 这是谁？
+Spanish years are yours => 岁数，要说“有”
+has => 有
+45 years => 四十五岁
+*Soy veintisiete.* => Yo veintisiete años.
+You *have* years. And… => 中文不用动词，西语要说“有”。
+I'm hungry. Me too! => 我饿了。我也是！
+I'm not hungry. Me… => 我不饿。我也不饿。
+Meet the family => 介绍这家人
+Abril's brother, 25 => Abril 的哥哥，25 岁
+her sisters, 9 and 12 => 她的两个妹妹，9 岁和 12 岁
+her dad: Raúl, 48 => 她爸爸：Raúl，48 岁
+*No tengo hijos.* You… => *No tengo hijos.* 你也没有。
+*Quiero más pan.* You too. => *Quiero más pan.* 你也要。
+A kick under the table => 桌下一脚
+A famous voice => 有名的嗓子
+Are you a famous voice too? => 你也是名嗓？
+famous => 有名的
+Too? => 也是？
+Yes, my daughter is… => 是啊，我女儿给电影配音。才二十二岁！
+of the cinema => 电影的
+Abril? Ow! => Abril？哎哟！
+Sorry. That's my foot. => 对不起，是我的脚。
+the foot => 脚
+Yes... It's a very… => 是……她的嗓门很大。
+Do you have brothers… => Hà，你有兄弟姐妹吗？
+No. And you? How many… => 没有。您呢？您有几个孩子？
+how many? => 几个？
+Five. => 五个。
+Four, mum. => 四个，妈。
+Five, with your dad. => 五个，算上你爸。
+How old? => 几岁？
+49, but he says 40 => 49，可他说 40
+A mark makes the end… => “爸爸”前重后轻，*papá* 前轻后重。
+Marisol's notebook => Marisol 的本子
+The last page has only… => 最后一页只有一个符号
+a notebook => 本子
+a moon => 月亮
+its shadow => 它的影子
+each => 每
+at that hour => 到了那个钟点
+off to bed! => 上床睡觉！
+last => 最后的
+How many are you at home? => 你家几口人？
+Lunch goes on => 饭还没吃完
+Ask how old her mother… => 问 Abril，她奶奶多大年纪。（*¿Cuántos años ...?*）
+Luis wants no juice.… => Luis 不要果汁。你也不要。
+Fermín's things are old. => Fermín 的东西都是旧的。
+*¿Por qué sales?* You… => *¿Por qué sales?* 明天你一早要工作。
+*¿Cuántos años tiene… => *¿Cuántos años tiene tu abuela?*
+Three people in my family => 我家的三个人
+Name, age, and what… => 名字，岁数，还有他们总在做什么。
+Two surnames: Wikipedia,… => 两个姓：Wikipedia, [Apellido](https://es.wikipedia.org/wiki/Apellido)。*Papa*、*patata*：Wikcionario, [papa](https://es.wiktionary.org/wiki/papa)。
+present my family => 介绍家人
+ask about a family => 问家里的事
+say "me neither" => 说“我也不”
+A truck buys old things.… => 收旧货的卡车来了。Abril 喊：“全拿走！”门口正放着一个盒子。
+
+@ core p 6, exercise 6, h3 2, examples 1, note 1, role 1, try 1, culture 1, task 1
+
+@ p 1
+星期天，Hà 走进 Abril 家，先数椅子。
+
+@ exercise 1
+::: exercise 桌边都有谁？
+1. Marisol 是谁？
+2. 十六个人，到齐了吗？
+3. Hà 在 Beto 那儿学会了什么？
+= 1. Abril 的妈妈。
+= 2. 没有，才 *media familia*。
+= 3. 不要酱：*sin salsa*。
+:::
+
+@ p 2
+*Hermano* 是哥哥，也是弟弟。九个女儿加一个儿子，一起叫 *hijos*。
+
+@ p 3
+*Su* 不分“他、她、您”，只看后面有几个：*su hijo*，*sus hijos*。
+
+@ h3 1
+### 我也是，我也不
+
+@ after examples 1
+中文都是“也”。前面有 *no*，西语就换成 *tampoco*。
+
+@ p 4
+最后三句，说得飞快。
+
+@ h3 2
+### 爸爸不是土豆
+
+@ p 5
+*La papa* 是土豆。
+
+@ note 1
+::: note 在西班牙
+土豆叫 *la patata*。爸爸就安全了。
+:::
+
+@ role 1
+::: role
+你是客人
+- 问三个人的名字和岁数。
+- 夹来的菜，推两次。第三次就吃吧。
+你是 Marisol
+- 说孩子的事，说得太多。
+- 老是问：*¿Más pan?*
+:::
+
+@ exercise 5
+::: exercise 照片背面
+1. 谁少报了岁数？少几岁？
+2. Marisol 当奶奶了吗？
+3. 哪个小词，说出了 Abril 的秘密？
+= 1. Marisol，少了六岁。
+= 2. 当了。Luis 有个儿子。
+= 3. *Casi*。
+:::
+
+@ try 1
+::: try
+1. Hà 说 *Soy yo*，谁接了话？谁没接？
+2. 这个钟点，你在哪儿见过？
+= 1. Marisol 和 Raúl 接了，孩子们没接。
+= 2. 在 Fermín 的墙上。
+:::
+
+@ p 6
+一分钟内大声再读一遍。
+
+@ culture 1
+::: culture 一个人，两个姓
+**名在前，姓在后。** *Abril Soto Ríos*：很多人有两个姓，先是爸爸的，再是妈妈的。
+
+在名单上找她，要翻到 S。
+:::
+
+@ task 1
+::: task 今晚的饭桌
+1. 看着每个人，小声说：*Es mi ... Tiene ... años.*
+2. 有人说“不”？你就说 *Yo tampoco.*
+:::

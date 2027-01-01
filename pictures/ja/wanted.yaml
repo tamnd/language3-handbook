@@ -15,6 +15,8 @@ face-kameda: {show: "a drawn man of 78, Japanese, round and friendly, with a sma
 face-tsuruta: {show: "a drawn woman of 55, Japanese, hair tied up, with the apron of a fish shop and a big laugh", search: [drawing]}
 face-akari: {show: "a drawn woman of 20, Japanese, in the plain apron of a small shop, with a rice ball in paper in her hand", search: [drawing]}
 face-ishii: {show: "a drawn woman of 45, Japanese, the manager of a small shop, in a shop apron, very upright and polite", search: [drawing]}
+face-nishimura: {show: "a drawn woman of 84, Japanese, small, in her best summer dress, with a cup of tea in both hands", search: [drawing]}
+face-mark: {show: "a drawn man of 28, a visitor from Canada, short beard, a small towel on his head, a friendly face", search: [drawing]}
 word-kasa: {show: "an icon: an umbrella", search: [icon]}
 word-kagi: {show: "an icon: a key", search: [icon]}
 word-kutsu: {show: "an icon: a shoe", search: [icon]}

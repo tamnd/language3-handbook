@@ -1,0 +1,29 @@
+name: la-from-en-b2-1
+target: la
+learner: en
+level: B2
+own_name: Lingua Latīna
+title: Latin for English speakers
+subtitle: If I were free
+state: draft
+cover: cover
+people:
+  hilara: {name: Hilara, age: 46, voice: f2, about: "The tavern in Ostia is hers. Her name means cheerful, and the man who gave it to her did it for his own fun. She wants to be asked."}
+  felix: {name: Fēlīx, age: 23, voice: m1, about: "He works in the tavern and reads each wall. Now he wants to write two lines of verse with all their feet."}
+  tacita: {name: Tacita, age: 20, voice: f1, about: "She was a slave in the tavern, and she is free. Her name means silent. She talks, and she misses what is in front of her."}
+  albus: {name: Albus, age: 9, voice: m1, about: "He is a raven, and he repeats what he hears at the worst moment. His name means white. He is black."}
+  fortis: {name: Fortis, age: 50, voice: m1, about: "He is a copyist, and his name means brave. Somebody copied his book without asking him, and it is on sale in Rome."}
+  mater: {name: Māter, age: 40, voice: f3, about: "The mother of Tacita is called Tacita, too: silent. She talks so much that nobody asks her anything."}
+  verus: {name: Vērus, age: 30, voice: m2, about: "He is the brother of Fēlīx and sells oil. His name means true. He is sure of each thing that he says."}
+  largus: {name: Largus, age: 55, voice: m2, about: "He is the richest man in the street. His name means generous. He gives advice to everybody, and it is free."}
+  demosthenes: {name: Dēmosthenēs, age: 45, voice: m2, about: "He is the night watchman of the street. He is called after the great speaker of Athens. He whispers."}
+  celsus: {name: Celsus, age: 40, voice: m1, about: "He is the lodger upstairs. His name means tall, and he reaches to Hilara's elbow. He says little, and he comes along."}
+  marcellus: {name: Mārcellus, age: 28, voice: m1, about: "He bakes bread near the harbour. He is the only one in the book whose name means nothing special. A thousand men have it."}
+  pius: {name: Pius, age: 45, voice: m2, about: "He is a polite man from Rome, and his name means dutiful. He really is: that is the trouble."}
+  facundus: {name: Facundus, age: 55, voice: m1, about: "He is the best advocate in Ostia. His name means eloquent. He says three words a day."}
+  festus: {name: Fēstus, age: 52, voice: m2, about: "He keeps rooms in Rome. His name means merry. His mice have moved out, and the guests ask why."}
+  blanda: {name: Blanda, age: 22, voice: f3, about: "She works in the archive of her father. Her name means charming. She tells everybody the truth, and so few people come twice."}
+  iucundus: {name: Iūcundus, age: 52, voice: m2, about: "He keeps the archive, and his name means pleasant. He has one word for everybody, and it is: tomorrow."}
+  lentulus: {name: Lentulus, age: 11, voice: m1, about: "He is a boy from the streets of Rome, and he knows them all. His name means rather slow. Nobody talks faster."}
+  candidus: {name: Candidus, age: 38, voice: m2, about: "He is the advocate of Pius. His name means spotless, and his toga is. He knows something, and he waits for a question."}
+  placidus: {name: Placidus, age: 60, voice: m1, about: "He is the judge. His name means calm. He has thrown a stylus at eleven advocates."}

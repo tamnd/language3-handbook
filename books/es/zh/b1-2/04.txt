@@ -1,0 +1,83 @@
+Cuộc thi có sẵn câu trả lời => 一场先有答案的比赛
+nối câu với *la que*,… => 用前面带小词的 *la que*、*el que*、*quien* 连句子
+đọc thể lệ và tìm thông tin => 看懂比赛规则，找到要的信息
+hỏi người khác và cân… => 问别人的想法，比较几个选择
+Bạn sẵn sàng chưa? => 你准备好了吗？
+Đừng giả vờ. => 别装了。
+Mua cho ai? => 是给谁的？
+Bạn để ý kỹ giọng điệu nhé. => 你留心听那个语气。（用 *fijarse*）
+Chúng ta có câu trả… => 答案我们有了：“明天”。我们找的是它回答的那个问题。
+Các bạn có thể tham… => 一月三十一号截止，谁都可以参加。
+tham gia => 参加
+Cháu ơi, của bà đây:… => 孩子，我的来了：“您什么时候来？”
+Hay quá. Đó là người… => 真美。是您想嫁的那个人吗？
+Là ông thợ sửa mái… => 是给我修屋顶的师傅。
+Chào em, anh là Lautaro,… => 你好，我是 Lautaro，布宜诺斯艾利斯的。我有两个。
+Mỗi người một câu thôi… => 一个人只能交一个。规则上写着。
+thể lệ => 规则
+Thôi được. “Bánh mì… => 好吧。“你夜里做的面包，是给哪天吃的？”
+Câu hỏi này thơm thật. => 这个问题真香。
+Ôi, bánh mì! Cháy mất rồi! => 哎呀，面包！要烤焦了！
+cháy => 烧焦
+cuộc thi => 比赛
+người dự thi => 参赛的人
+ban giám khảo => 评委，评委会
+ban giám khảo => 评委
+kết quả hòa => 平局
+trao giải => 给……发奖
+chọn => 选，挑选
+chọn => 选
+lựa chọn => 选择，选项
+lựa chọn => 选择
+lựa chọn => 选项
+mơ hồ => 模棱两可的
+cách nói => 说法，表达
+sự lười => 懒，懒劲儿
+sự lười => 懒
+cái cớ => 借口
+không ghi tên => 匿名的，没署名的
+không ghi tên => 匿名的
+câu hỏi => 那个问题
+mà cho nó => 对它
+nó trả lời => 作出回答
+Ba trăm mười hai lá… => 三百一十二封信。有一半问的是：“你什么时候还我钱？”
+một nửa => 一半
+Có một lá của anh. => 有一封是我的。
+Có hai lá hòa nhau.… => 有两封打成平局。我们得选一封。
+Có những lựa chọn nào? => 是哪两个？
+Một lá của một bé gái:… => 一封是个小女孩的：“我什么时候能长大？”另一封没署名。
+Cháu đọc đi. => 念念看。
+“Thế bao giờ, tôi sẽ… => “那什么时候，我告诉她？”
+Có dấu phẩy à? => 有逗号？
+Vâng. Ai lại đặt dấu… => 有。谁会在那儿加逗号啊？
+Người cần thêm thời gian. => 一个需要时间的人。
+Thêm cà phê không? => 再来点咖啡？
+Bác Fermín, thế còn tamal? => Fermín 先生，玉米粽呢？
+Mai. => 明天。
+La voz sigue hasta… => *Quien* empieza con *k* y es una sola sílaba. La *u* no suena.
+"Câu này mơ hồ quá.… => “这封太模棱两可了。我选另一封。”
+"Đây là lá thư mà tôi… => “这就是我跟你们说过的那封信。”
+"Ta trao giải cho cả… => “我们给两封都发奖吧。”
+*Vamos a premiar a… => *Vamos a premiar a las dos.* / *Vamos a premiar las dos.*
+Bữa tối cho hai người => 两个人的晚饭
+ho => 咳嗽
+bên cạnh => 隔壁的
+Người mà tôi trông… => 我依靠的那个人是我姐姐。
+Lười thì lười, tôi… => 我懒得动，可我还是要参加。（用 *me da*）
+Hôm nay ban giám khảo… => 今天评委嗓子哑了。
+*La persona con la… => *La persona con la que cuento es mi hermana.* / *La persona con quien cuento es mi hermana.*
+*La persona a la que se… => *La persona a la que se la hago es mi papá. Le pregunto: "¿Cuándo vas al médico?" Tiene una excusa para cada día. El lunes hay mucha gente. El martes llueve. El miércoles ya no le duele. Ayer pedí una cita con su nombre y se la di junto con la cena. "¿Para cuándo es?", me preguntó. "Para mañana", le contesté.*
+**Tiếng Tây Ban Nha… => **早上和明天，在西班牙语里是同一个词。** *Mañana por la mañana*，就是明天早上。中文的“明”，本来是“亮”。《诗经》里的“东方未明”，说的是天还没亮。两种语言的明天，都从天亮开始。
+Wikcionario, [mañana](https://es.wiktionary.org/wiki/ma%C3%B1ana). => Wikcionario，[mañana](https://es.wiktionary.org/wiki/ma%C3%B1ana)。Wiktionary，[明](https://en.wiktionary.org/wiki/明)。
+
+@ core p 4, mistake 1
+
+@ p 2
+动词自己的小词，要放在 *el que*、*la que* 或者 *quien* 前面。*Quien* 只说人。
+
+@ mistake 1
+::: mistake
+no: Es el amigo que te hablé.
+why: 是 *hablar de*，*de* 不能丢。
+yes: Es el amigo del que te hablé.
+:::

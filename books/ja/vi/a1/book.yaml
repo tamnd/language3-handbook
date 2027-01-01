@@ -7,6 +7,9 @@ title: Tiếng Nhật cho người Việt
 subtitle: Nhà tắm công cộng kế bên
 state: draft
 cover: cover
+charts:
+  - {kind: hiragana, title: Bảng hiragana, about: "Các số nhỏ chỉ chỗ bắt đầu và thứ tự của từng nét. Âm trong ngoặc là của chữ cũ, nay chỉ còn gặp trong tên riêng."}
+  - {kind: katakana, title: Bảng katakana, about: "Các số nhỏ chỉ chỗ bắt đầu và thứ tự của từng nét. Âm trong ngoặc là của chữ cũ, nay chỉ còn gặp trong tên riêng."}
 people:
   emma: {name: Emma, age: 29, voice: f1, about: "*エマ*. Chị vẽ tranh cho sách thiếu nhi và thuê nhà ngay cạnh một nhà tắm công cộng ở Tokyo. Phòng tắm nhà chị hỏng rồi. Không hiểu thì chị cũng cứ *はい*, “vâng”. Chị đã khoe với mẹ là mình nói được tiếng Nhật."}
   haru: {name: Haru, age: 22, voice: m1, about: "*はる*. Ban ngày đi học, buổi tối phụ việc ở nhà tắm. Cậu muốn đi thật xa một năm mà chưa dám nói với bà."}

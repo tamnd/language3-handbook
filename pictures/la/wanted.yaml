@@ -34,3 +34,9 @@ face-celsus: {show: "a drawn very short man of 40 with a calm face, who holds a 
 face-marcellus: {show: "a drawn young man of 28 with flour on his arms and an open, tired face", search: [drawing]}
 face-benignus: {show: "a drawn man of 50 with a good beard and a healed cut over one eye, who carries a folded cloak over his arm", search: [drawing]}
 face-spes: {show: "a drawn woman of 50 in a plain dress, tired, with a small smile and her hair tied back", search: [drawing]}
+face-pius: {show: "a drawn man of 45 from the city, very clean and polite, with smooth grey hair and a book roll held in both hands, hurt and friendly", search: [drawing]}
+face-facundus: {show: "a drawn broad man of 55 with a closed mouth and one finger up, who looks at you and says nothing", search: [drawing]}
+face-blanda: {show: "a drawn woman of 22 with dark curly hair, a dusty apron and a calm, straight look, who holds a small lamp", search: [drawing]}
+face-iucundus: {show: "a drawn thin man of 52 with a sour mouth, dust on his shoulders and a large key in his hand", search: [drawing]}
+face-candidus: {show: "a drawn man of 38 in a very white toga, with combed hair, a thin smile and one hand over his bag", search: [drawing]}
+face-placidus: {show: "a drawn heavy man of 60 with white eyebrows, red in the face, who holds a stylus like a dart", search: [drawing]}
