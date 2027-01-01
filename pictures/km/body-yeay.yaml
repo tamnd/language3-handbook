@@ -1,0 +1,33 @@
+id: km/body-yeay
+file: body-yeay.svg
+title: 'Notionists: Yeay'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a checked scarf
+width: 1334
+height: 1418
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Yeay: a woman of 65 with short grey hair, a checked scarf and a telephone in her hand, who rules from her house.'
+  vi: 'Hình vẽ nét Yeay: người phụ nữ 65 tuổi, tóc bạc ngắn, quàng khăn rằn, cầm điện thoại, ở nhà mà việc gì cũng chỉ huy.'
+  zh: Yeay（线条画）：六十五岁的女人，灰白短发，围着格子围巾，手里拿着电话，在家里指挥一切。
+people: 'no'
+language: km
+role: body
+mood: normal
+options:
+  hair: '43'
+  body: '21'
+  nose: '17'
+  brows: '07'
+  eyes: '05'
+  lips: '23'
+  gesture: handPhone
+sha256: e30e60f7a95d67585959d46dedd23ae1e87140c6e4aecd7d59d5390937b47e82
+retrieved: '2027-01-01'
