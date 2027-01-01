@@ -1,1 +1,0 @@
-- Changed: units 11 to 15 of the first German book for English, Vietnamese and Chinese speakers, after a second reading: the word lists show *ich stehe auf* with both parts, the clock in the story of unit 14 is right again, the key of unit 15 accepts *liegt* and *steht*, and some lines are now what people say in German.
