@@ -130,7 +130,7 @@ của em ấy | mẹ | có | 45 tuổi
 ::: examples
 Tengo hambre. ¡Yo también! | Tôi đói. Tôi cũng thế!
 No tengo hambre. Yo tampoco. | Tôi không đói. Tôi cũng không.
-Mi papá no baila. Mi mamá tampoco. | Bố tôi không nhảy. Mẹ tôi cũng không. | baila = nhảy múa
+Mi papá no baila. Mi mamá tampoco. | Bố tôi không nhảy. Mẹ tôi cũng không.
 :::
 
 @ exercise 3

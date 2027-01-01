@@ -125,7 +125,7 @@ Nhờ Abril đợi bạn một phút. | *¿Me esperas un minuto?*
 @ after h3 1
 ::: examples
 La fuente está al lado del parque. | Đài phun nước ở cạnh công viên.
-¿El metro está cerca de la escuela? | Tàu điện ngầm có gần trường không? | la escuela = trường học
+¿El metro está cerca de la escuela? | Tàu điện ngầm có gần trường không?
 ¿Cómo llego al metro? | Đến tàu điện ngầm đi thế nào?
 :::
 

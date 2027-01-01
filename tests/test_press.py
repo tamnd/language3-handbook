@@ -145,6 +145,9 @@ class Talk(unittest.TestCase):
         self.assertEqual(len(self.faults(["::: talk", "an: Dạ. | dạ = yes", ":::"], "B2")), 1)
         self.assertEqual(len(self.faults(["::: story T", "Dạ. | | dạ = yes", ":::"], "B2")), 1)
 
+        self.assertEqual(len(self.faults(["::: talk", "an: Dạ. | dạ = yes", ":::"])), 1)
+        self.assertEqual(len(self.faults(["::: story T", "Dạ. | Yes. | dạ = yes", ":::"])), 1)
+
     def test_the_pages_have_no_empty_translation(self):
         book, b = self.book("B2"), lesson.blocks(self.LINES)[0]
         book.record = lambda name: None
@@ -246,6 +249,40 @@ class Check(unittest.TestCase):
             self.assertEqual([x for x, _ in self.found("vi/en/a1", (end, "\n" + block % line + end))], [line])
         for block in ("::: ladder\na | b | c\n:::\n", "::: real chat\na | me\nb | c = d\n:::\n", "::: try\n1. 2. b\n:::\n"):
             self.assertEqual(self.found("vi/en/a1", (end, "\n" + block + end)), [])
+
+    def raw(self, *lines):
+        """The number of each line with a bar that no page sets, and the message."""
+        found = check.faults(Book(ROOT / "books/vi/en/a1"), lesson.Lesson(pathlib.Path("01.md"), {"unit": 1}, lesson.blocks(list(lines))))
+        return [(n, x) for n, x in found if "prints" in x or "not print" in x]
+
+    def test_a_gloss_in_a_block_that_sets_none(self):
+        line = "Phở nóng. | nóng = hot"
+        for kind in ("first", "next", "culture T", "task T", "note T", "smile T", "role", "write T", "sources", "big", "try T", "exercise T"):
+            (n, message), = self.raw("::: " + kind, "One line.", line, ":::")
+            self.assertEqual(n, 3, kind)
+            self.assertIn(f"a block {kind.split()[0]} sets no gloss, so the page prints `| nóng = hot`", message)
+        for row in ("- " + line, "1. " + line, "= 1. " + line, "= " + line, "listen: " + line, "Nóng. | | nóng = hot"):
+            self.assertEqual([n for n, _ in self.raw("::: exercise T", row, ":::")], [2], row)
+
+    def test_a_gloss_outside_of_the_blocks(self):
+        for row in ("Phở. | phở = soup", "- Phở. | phở = soup", "1. Phở. | phở = soup", "### Phở | phở = soup"):
+            (n, message), = self.raw("", row)
+            self.assertEqual(n, 2, row)
+            self.assertIn("the text of a unit sets no gloss", message)
+
+    def test_a_part_that_the_book_does_not_print(self):
+        for kind, row in (("examples", "a | b | c = d"), ("can", "I can. | a | c = d"), ("tones", "a | b | c | 3 1 | d"), ("pitch", "a | b | c | H | d")):
+            (n, message), = self.raw("::: " + kind, row, ":::")
+            self.assertEqual(n, 2, kind)
+            self.assertIn("the book does not print", message)
+        self.assertEqual([n for n, _ in self.raw("::: real note | Title | c = d", "a", ":::")], [1])
+
+    def test_a_bar_without_a_gloss(self):
+        self.assertIn("the page prints the bar", self.raw("::: culture T", "one | two", ":::")[0][1])
+        for rows in (["::: exercise T", "1. ___", "= 1. *Noc-te di- | ēqu' e-go*", ":::"], ["::: culture T", "| a | b = c |", "| --- | --- |", "| d | e |", ":::"],
+                     ["| a | b = c |", "| --- | --- |"], ["::: note T", "{日本|にほん} a = b", ":::"], ["::: real chat", "a | me", "b | c = d", ":::"],
+                     ["::: mistake", "no: Est meum | mori.", ":::"], ["::: story T", "a | b = c", ":::"], ["::: signs", "女 | nǚ | woman | about | 女人 = woman", ":::"], ["::: words", "a | b | *c* = d", ":::"]):
+            self.assertEqual(self.raw(*rows), [], rows)
 
     def test_a_colon_in_a_goal_needs_quotes(self):
         self.assertEqual([x for x, _ in self.found("vi/en/a1", ("goals:\n", "goals:\n  - say: hello\n"))], ["  - say: hello"])
