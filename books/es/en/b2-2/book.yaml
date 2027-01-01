@@ -34,3 +34,4 @@ people:
   gonzalo: {name: Gonzalo Robles, age: 78, voice: m1, about: "Vive en Santiago de Chile. Guarda las cartas de su padre, también las que volvieron. Sobre todo esas."}
   rocio: {name: Rocío, age: 42, voice: f1, about: "Actriz de Madrid. Hace dos veces la misma pregunta, una en cada acera, y en medio camina mucho."}
   celso: {name: Celso, age: 94, voice: m1, about: "Vive en un campanario torcido del centro de España. Desde ahí oye a todo el mundo y no le da la razón a nadie."}
+  abuela: {name: La abuela, age: 83, voice: f3, about: "La abuela de Hà, en Huế. Habla vietnamita, y Hà lo cuenta en español. Contesta a todo lo que le preguntan, y a nada más."}
