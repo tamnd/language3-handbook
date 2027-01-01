@@ -2,3 +2,4 @@
 - Added: Unit 1 of the first Chinese B2 book for English speakers: one iron box and eight hands that opened it, *既然* and *无论*, and the word for a case in which each witness tells something else.
 - Added: Unit 2 of the first Chinese B2 book for English speakers: a lecture about memory, a word that nobody said, *不管* and *也就是说*, and the sign *像*, which was an elephant for 22 years.
 - Added: Unit 3 of the first Chinese B2 book for English speakers: what a thing becomes and what people take it for, a debate about a machine with the voice of Granny Wu, and an article in the local news.
+- Added: Unit 4 of the first Chinese B2 book for English speakers: *由*, *凭* and *据说*, a chain with sixty shops, and the one line that matters in forty pages.
