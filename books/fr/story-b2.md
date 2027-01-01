@@ -172,7 +172,7 @@ Units 6, 12, 18, 24, 30 and 36 review. Unit 18 has the test of the first book, a
 | 15. Mesdemoiselles | Monday 7 June. Solange comes with a wet cloth: *C'était moi.* It was only chalk. In the same hour Zoé opens the wage book: eleven typographers, and before each name *Mlle*. All look at Vy. *Si tu avais insisté*, says Solange, *je t'aurais encore corrigée.* | *si j'avais su*; *je regrette que personne ne t'ait crue* | un livre de paie, mademoiselle, insister, aveugle, un préjugé, sauter aux yeux, s'obstiner, mal à l'aise, un aveuglement, réhabiliter, à tort, s'incliner devant, une évidence | if-past, subj-past, read-prose |
 | 16. À condition que | Wednesday 9 June. Five sides, one table and Monday at seven the machines. The staircase goes up along the wall behind glass. It costs one flat. Awa looks at the model. *D'accord*, she says, and everybody hears what the word can weigh. | *à condition que, pourvu que, sans que* | une concession, un préavis, une contrepartie, une cage d'escalier, vitré, empiéter, un terrain d'entente, à condition que, pourvu que, un avenant, léser, une impasse, parvenir à | subj-wide, negotiate |
 | 17. La doyenne | Friday 11 June. Madame Fabre rings up the oldest woman of the quarter. Both speak clearly, and each one organises another feast. In the evening Camille cleans the last line, alone. She doesn't sleep. She asks Riri one thing. | *quand le drap sera tombé, on aura…*; *elle aura mal compris* | un quiproquo, sourd, articuler, une invitation again, une doyenne again, prendre au mot, un drap, guetter, un malaise again, une appréhension, faire semblant, hausser le ton, solennel, une canne, sur son trente et un | future-perfect, bridge |
-| 18. Danser (review, test) | Saturday 12 June, eleven o'clock. See "The end of book one". | the whole book | le silence again, un fou rire, une assemblée, valser, une valse, un cavalier, une gréviste, une revendication, un patron, blanchir, soixante fois again, la rancune, à pleins poumons, un siècle again, inouï, essoufflé | read-prose, tell-talk, talk-free |
+| 18. La dernière ligne (review, test) | Saturday 12 June, eleven o'clock. See "The end of book one". | the whole book | le silence again, un fou rire, une assemblée, valser, une valse, un cavalier, une gréviste, une revendication, un patron, blanchir, soixante fois again, la rancune, à pleins poumons, un siècle again, inouï, essoufflé | read-prose, tell-talk, talk-free |
 
 ### Book two: Le futur antérieur
 
@@ -330,6 +330,35 @@ The new words of each unit, as they stand in the blocks:
 - **Unit 10**: un tirage, une manchette, une rubrique, un éditorial, un quotidien, un abonnement, un canard, un envoyé spécial, une envoyée spéciale, une dépêche, ironiser sur, souligner, déformer, déclarer, la francophonie, un néologisme, une commission, se demander, un témoin, mal élevé, mal élevée.
 - **Unit 11**: les archives, un registre, un recensement, consulter, dépouiller, un microfilm, un rayon, une initiale, un descendant, une descendante, une génération, remonter à, la vie privée, le personnel, une trace, introuvable, tomber sur, mettre en ligne, forcément, faire fuir.
 - **Unit 12**: une plaque, la mémoire, un deuil, se recueillir, rendre hommage à, un devoir, l'Occupation, une rafle, déporter, vider, un survivant, une survivante, chuchoter, baisser la voix, étant donné que, une fois, un lien, un raccourci, s'avérer, une supposition, l'inverse.
+
+## What the units 13 to 18 fixed
+
+The units 13 to 18 are written. These points hold for the writers of the units 7 to 12 and of book two:
+
+- **The title of unit 18** is *La dernière ligne* and not *Danser*, because the list of contents stands before the story.
+- **The surname of Léonie** is not known to the street before unit 18. The town hall has her as *Madame Léonie*. On the list of the archives stands *L. Pastorel*. So nobody in units 7 to 17 may say both names together.
+- **Eleven and ten.** Ten women went to the ball, and the eleventh, Léonie, stayed and painted *onze*. She had counted her own place. When she dances in unit 18, the sentence becomes true: *Maintenant, c'est exact.*
+- **The wage book** (unit 15) lay behind the cupboard. Mice have eaten the year, and it ends with the week from 8 to 12 June, 36 hours for each, and *Mlle* before each name. The pages after it are white, and the street takes this as a proof of death. In unit 18 we hear why: the columns were too narrow for the new wages.
+- **Dates and hours**: Tuesday 1, Friday 4, Monday 7, Wednesday 9, Friday 11 and Saturday 12 June. The cloth falls about a quarter past eleven.
+- **The shed.** On Friday 11 June only the roof goes. The walls and the floor stay until September, so the zinc box of book two lies safe.
+- **The staircase** is the idea of Malick. He lets the plastic postwoman climb along the wall of the model: *Elle lit en montant.* So she leaves the counter of the café in unit 16, and Awa puts her into the pocket of her son. The house has five floors, one line for each, and thirteen flats.
+- **The price of a yes.** Awa asks four short questions and says *D'accord*. In the story she says to Malick where they live: *Chez nous.* In unit 18 she still has no flat.
+- **Solange** rubbed the E out with white chalk in the night to Friday 4 June. She says it on Monday, washes the chalk off and keeps her opinion for one more hour. Then the wage book comes. She says *tu* to Vy from then on, and she writes *pardon* into Vy's notebook.
+- **Madame Fabre** says *je* by mistake in unit 13 and takes it back. She says it again in unit 18, before two hundred people, and keeps it. In unit 15 she says *madame* to Vy for the first time.
+- **Riri and his mother.** In units 15 and 18 somebody says *Pas maintenant, Riri*, and then one hears who *M. Ferri* was: Madeleine, his mother. The accordion was hers. No unit before 18 may give her first name or her surname.
+- **The comma.** The policeman in unit 14 misses it, too. On the plaque of unit 17 Solange finds one too many, and Riri asks for it.
+- **The coffee** is at 2 euros from unit 18 on.
+- **Grammar that is done**: nouns for verbs, *prière de, guère, rien que* (13), the passive, *on* and *se* (14), *si j'avais su* and the past of the subjunctive (15), *à condition que, pourvu que, sans que* (16), *quand le drap sera tombé* and *elle aura oublié* (17), the agreement after *être* (18).
+- **The size**: 1,690 to 1,850 words and 15 to 20 new words in a unit.
+
+The new words of each unit, as they stand in the blocks:
+
+- **Unit 13**: une cérémonie, le déroulement, une gerbe, une allocution, une minute de silence, un élu, une élue, le doyen, la doyenne, le protocole, un dépôt, la tenue, une dérogation, prière de, guère, rien que, une estrade, se figer, sobre, bâiller, un brouillon, recopier.
+- **Unit 14**: rectifier, effacer, un vandale, intact, intacte, irréversible, porter plainte, une victime, à mon sens, le pour et le contre, certes, en revanche, nuire à, légitime, une nuance, l'authenticité, une intention, un principe, sacré, sacrée, intervenir, intervenu, un pinceau.
+- **Unit 15**: aveugle, un préjugé, une évidence, sauter aux yeux, s'obstiner à, obstiné, à tort, l'orgueil, mademoiselle, Mlle, la paie, sous-payé, sous-payée, une tache, une marge, la poussière, un chiffon, la craie, présenter ses excuses, donner raison à, prendre au sérieux, pris au sérieux, bouleverser.
+- **Unit 16**: négocier, une concession, une contrepartie, en échange, un terrain d'entente, une impasse, parvenir à, parvenu, à condition que, pourvu que, sans que, un préavis, un avenant, léser, lésé, une cage d'escalier, un palier, vitré, vitrée, le long du, empiéter sur, empiète, visible.
+- **Unit 17**: sourd, sourde, articuler, tendre l'oreille, hausser le ton, un quiproquo, prendre au mot, pris au mot, reformuler, une canne, un drap, guetter, une appréhension, faire semblant, solennel, solennelle, sur son trente et un, en d'autres termes, mettre les choses au clair, un rite, un défunt, une défunte, une commémoration, au pied de la lettre.
+- **Unit 18**: un gréviste, une gréviste, une assemblée, une revendication, une augmentation, blanchir, blanchi, une valse, un cavalier, une cavalière, essoufflé, essoufflée, à pleins poumons, en chair et en os, un fou rire, inouï, inouïe, la rancune, une farce, bouche bée.
 
 ## Not checked
 
