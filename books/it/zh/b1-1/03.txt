@@ -51,7 +51,7 @@ The chariot race of… => 1959 年的电影《宾虚》，光那场战车比赛�
 say what I want from others => 说我想让别人做什么
 say what I hope => 说我希望什么
 name my good side and… => 说我的优点和缺点
-Italian Wikipedia, [Ben-Hur](https://it.wikipedia.org/wiki/Ben-Hur_(film_1959)). => 意大利语维基百科：[Ben-Hur](https://it.wikipedia.org/wiki/Ben-Hur_(film_1959)).
+Italian Wikipedia, [Ben-Hur](https://it.wikipedia.org/wiki/Ben-Hur_(film_1959)). => 意大利语维基百科：[Ben-Hur](https://it.wikipedia.org/wiki/Ben-Hur_%28film_1959%29).
 
 @ core mistake 1
 

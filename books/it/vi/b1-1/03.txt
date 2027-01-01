@@ -51,7 +51,7 @@ The chariot race of… => Cảnh đua xe ngựa trong *Ben-Hur*, bộ phim năm 
 say what I want from others => nói tôi muốn người khác làm gì
 say what I hope => nói điều tôi mong
 name my good side and… => kể ưu điểm và nhược điểm của tôi
-Italian Wikipedia, [Ben-Hur](https://it.wikipedia.org/wiki/Ben-Hur_(film_1959)). => Wikipedia tiếng Ý, [Ben-Hur](https://it.wikipedia.org/wiki/Ben-Hur_(film_1959)).
+Italian Wikipedia, [Ben-Hur](https://it.wikipedia.org/wiki/Ben-Hur_(film_1959)). => Wikipedia tiếng Ý, [Ben-Hur](https://it.wikipedia.org/wiki/Ben-Hur_%28film_1959%29).
 
 @ core mistake 1
 
