@@ -1,0 +1,32 @@
+id: pt/body-noivo
+file: body-noivo.svg
+title: 'Notionists: the bridegroom'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a flower; own drawing of a bow tie
+width: 1413
+height: 1474
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the bridegroom: a man of 55 with flat black hair, an old wedding jacket, a bow tie and a dry flower, who still hopes.'
+  vi: 'Hình vẽ nét chú rể: người đàn ông 55 tuổi, tóc đen chải ép, áo cưới cũ, thắt nơ, cài bông hoa khô, vẫn còn hy vọng.'
+  zh: 新郎（线条画）：五十五岁的男人，黑发梳得很平，穿旧的结婚礼服，系领结，别着一朵干花，还在盼望。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '13'
+  body: '16'
+  nose: '19'
+  brows: '13'
+  eyes: '05'
+  lips: '22'
+sha256: a3870bbc807c1ada43cb3c1d1dda49f7ca8acb8d001041179f9e1b8ba06e8a1e
+retrieved: '2027-01-01'

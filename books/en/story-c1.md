@@ -184,16 +184,18 @@ All are in the public domain in the United States, because they were published b
 - Sherwood Anderson, [Winesburg, Ohio](https://www.gutenberg.org/ebooks/416). Its hero is a young reporter of a town paper
 - Thomas Jefferson to Edward Carrington, [16 January 1787](https://press-pubs.uchicago.edu/founders/documents/amendI_speechs8.html). Most people leave out his next sentence: everybody must get the papers and be able to read them. Unit 9 keeps it
 
+- Thorstein Veblen, [The Theory of the Leisure Class](https://www.gutenberg.org/ebooks/833): "the esteem of men", in unit 18
+- Accents and trust (21): the study of 2010 found that a foreign accent was believed a little less. In 2013 others didn't find it again, and neither did [an Italian study of 2024](https://journalofcognition.org/articles/10.5334/joc.353) with sixty listeners. [A study from Tübingen](https://www.frontiersin.org/journals/language-sciences/articles/10.3389/flang.2023.1292344/full), 2024, found no difference between adults with an accent and children, and children were believed more than adult native speakers. Both are CC BY
+- Speakers of English (21): about 400 million have it as a first language and about 1.1 billion as a second one, [Wikipedia](https://en.wikipedia.org/wiki/English_language), with sources. Estimates differ a lot, and the unit says so
+
 **Found, but not read in full. Open them before the unit is written:**
 
 - [The Plain Writing Act](https://www.govinfo.gov/content/pkg/STATUTE-124/html/STATUTE-124-Pg2861.htm): "clear, concise, well-organized"
 - William Allen White, [Mary White](http://www2.ku.edu/~jschool/school/waw/writings/waw/newspaper/editorials/marywhite.html), 1921
 - Ida B. Wells, [Southern Horrors](https://www.gutenberg.org/ebooks/14975), 1892: "The people must know before they can act". The subject is murder by mobs, so the unit says what it is about and takes care
-- Thorstein Veblen ([text](https://www.gutenberg.org/ebooks/833)), O. Henry ([text](https://www.gutenberg.org/ebooks/2776)), William James ([text](https://www.gutenberg.org/ebooks/16287)) and Bernard Shaw ([text](https://www.gutenberg.org/ebooks/3825)): the files are there, and no passage has been chosen
+- O. Henry ([text](https://www.gutenberg.org/ebooks/2776)), William James ([text](https://www.gutenberg.org/ebooks/16287)) and Bernard Shaw ([text](https://www.gutenberg.org/ebooks/3825)): the files are there, and no passage has been chosen
 - Kate Chopin, *The Story of an Hour*: only an article about it was read. The text is on Wikisource
 - Franklin's letters as Silence Dogood: only an article was read. The letters themselves are on Founders Online
-- Accents and trust (21): a study of 2010 found that people trust a foreign accent less, and later studies didn't all find it again. We have seen only search results and a part of [one article](https://www.frontiersin.org/journals/language-sciences/articles/10.3389/flang.2023.1292344/full). Read at least two before you write a number. Look at the license before you quote
-- How many people who use English learned it later (21): no source yet. Without one the sentence doesn't go in
 
 ## Set in units 1 to 4
 
@@ -222,6 +224,21 @@ A writer of unit 11 needs this.
 - Mr. Hart is Edward Theodore Hart. Nora found his favorite line: "The snow came home and didn't wake us" (10). The guest had marked it in pencil, and nobody knows that. Part two has fourteen pages.
 - The guest sat at the counter in units 7 and 10. His next one is 13.
 
+## Set in units 11 to 16
+
+A writer of unit 17 needs this.
+
+- The old letter (11) is Hazel's, nine years old, and signed "Do". The answer was printed then, and Mrs. Abbott knows it by heart: "Sit down next to him, not across from him, and look in the same direction. Frost on Friday." In the drawer lay the letter itself. Somebody had crossed out one letter with a thick fence pencil, so that "he doesn't care" became "he doesn't dare".
+- Linh learns that her mother's "Have you eaten?" means "I miss you" (11). Her mother says it again on the phone in 16.
+- Dr. Quinn is 58 and has taught language at the college on the hill for thirty years. She digresses. Dale told her "Nice talk", she wrote to Constance as "Professor", and the answer was "He m ant that it was nice. Clear skies." (12). She hears who wrote it and says only: "I hear a lot of things. I don't say all of them."
+- The hole in River Road (13) was filled at night, with gravel, by a truck from the farms. The county now uses Linh's words on a sign. The guest with the pencil crossed out the ninth word, *instead*.
+- Nobody wants to own the newspaper (14). 207 people were at the meeting, and Hazel presided. Everybody chips in forty dollars a year, a steering committee looks after the roof, and one person owns the paper. Unit 14 names nobody on the committee. The goat was put off until fall. Gus has a hardware store and sells buckets.
+- Dale is Constance (15). Mr. Whitlock, Linh and Hazel know it, and Dr. Quinn guesses it. Nora, Wei and Mrs. Bell don't know it. Dale learns on paper that Hazel knows. His wife was ill in the winter when he began, and the night nurse was called Constance.
+- The typewriter stands in the office, under Mr. Whitlock's old coat, so that Nora doesn't see it (15). Dale writes by hand from now on, with the thick pencil, and Linh types.
+- Linh pays one dollar on the first Wednesday in May (16). The masthead says *Linh Trần, editor.* Karen cut *acting*. Mr. Whitlock goes home, but his hat stays on its hook in the office. There are two buckets now.
+- The man with the green cap called about the "mistake" in her name, and it was quiet for a long time. He cancels until Monday. The cup in the diner still says LYNN. Ruth corrects it in unit 32.
+- The guest put his pencil away without using it (16). Linh's own letter, the twelfth, still lies in the drawer, and nobody has read it.
+
 ## Not to do
 
 - No joke about a person's English, accent, age or job. The jokes are about style, pride and offices.
@@ -232,3 +249,16 @@ A writer of unit 11 needs this.
 - No invented quote from a real person, no invented study, no invented rule of grammar. *Whom* is not wrong, and neither is *who*.
 - Nobody says that Linh's English is "so good". Who has read this far knows how that sounds.
 - The guest with the pencil is never explained.
+
+## Set in units 17 to 22
+
+A writer of unit 23 needs this.
+
+- Nora is thirteen since June and pays half a share of the roof. The satire was a dollar for each complaint, half on rainy days, and nothing over ninety (17). Thirty-four of forty people paid. Constance sent fifty cents: "Half price. Rain since noon."
+- The council passed it five to two, and the town took 900 dollars in the first week (18). The box at the town hall had 611 complaints. The man with the green cap fell silent, because he lives on a pension, and Linh called him herself. The fee was repealed in July.
+- The letter lay on the desk on a Tuesday in July, typed, without a stamp (19). It says "for whom" and "Each night I ask myself", and its *e* drops out. Linh said "It isn't Constance!" too fast. Nora wrote "Linh prints what hurts" on the page for evidence, and "Each night", which the guest had underlined, on the left.
+- Who has noticed something: Mr. Whitlock ("Nine people have read us for forty years. I know all of them"), Karen (Linh said "she", and not one of 200 answers asks who it was), Dale (the *e* drops out when one is tired, and not everybody knows how the door opens), Dr. Quinn, and Linh's mother ("It also has no morning. Do you sleep?"). None of them says it to another person. Nora suspects nothing.
+- Two hundred letters on one page (20): Gus Petrakis whole in the middle, and around him one word from each. Nora's word is *known*, from "You could have thrown it away, and nobody would ever have known." His mother hid perfect notes in a drawer. He still doesn't pay for the last page.
+- Dr. Quinn called the nine readers, and nobody said *whom* (21). She knows three people in town who say it without noticing: Mr. Whitlock, the man with the green cap, and a third whom she doesn't name. Only Linh heard it. The guest asked whether anybody had asked the speakers.
+- "American soup" (22) is on page three, the second week of August, as it came. Linh had changed nineteen places and put all of them back. Mrs. Hiền took one spoon from the diner, and Ruth has counted the spoons every night since.
+- The guest sat at the counter in units 19 and 22 and in the hall in 21. His next one is 25.

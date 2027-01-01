@@ -1,0 +1,83 @@
+Say what was done,… => Nói việc gì đã được làm, có hoặc không có người làm
+say what was done to a thing => nói một đồ vật được làm gì, bị làm sao
+ask who did it => hỏi ai đã làm việc đó
+tell the story of a… => kể chuyện một món đồ biến mất
+Snow! You see it only now. => Tuyết! Giờ bạn mới thấy.
+Apparently nobody is there. => Hình như không có ai ở đó.
+You hope that she's… => Bạn mong cô ấy sắp đến.
+You're new here. Say… => Bạn là người mới. Xin phép tự giới thiệu.
+The loaf was a keepsake.… => Ổ bánh ấy là vật kỷ niệm. Nó làm bằng bột muối!
+the keepsake => vật kỷ niệm
+the salt dough => bột muối
+I knocked on it. It… => Cháu gõ thử rồi. Nó rỗng ruột!
+to knock => gõ
+hollow => rỗng
+Who'd like more coffee? => Ai uống thêm cà phê không?
+And where is it now? => Thế bây giờ nó ở đâu?
+It was sold. => Nó được bán rồi ạ.
+was sold => đã được bán
+By whom? => Ai bán?
+At six. => Lúc sáu giờ.
+And to whom? => Thế bán cho ai?
+Fast. => Nhanh lắm.
+(OON-guh-nees-bar) => (UN-gơ-nix-ba)
+not fit to eat => không thể ăn được
+the keepsake, the souvenir => vật kỷ niệm, quà lưu niệm
+the owner => người chủ (của đồ vật)
+to disappear, disappeared => biến mất, đã biến mất
+to steal, stolen => ăn cắp, đã ăn cắp
+the thief => kẻ trộm
+(▲ po-lee-TSIGH) => (▲ pô-li-TXAI)
+the police => cảnh sát
+the trace, the trail => dấu vết
+to miss => nhớ, thấy thiếu
+to blame, at fault => có lỗi
+to admit, admitted => thú nhận, đã thú nhận
+responsible => chịu trách nhiệm
+to report => báo tin
+*einen Unfall melden*… => *einen Unfall melden* (der Unfall = vụ tai nạn)
+secretly => lén lút
+the bread => ổ bánh
+was => được, bị
+at six => lúc sáu giờ
+sold => bán
+*Von* names the person.… => *Von* cho biết ai làm. Bạn có thể bỏ nó đi. *Wurde* dùng cho cả “được” lẫn “bị”. Với *ist* thì có *worden* đứng cuối.
+*Die Tür wurde geöffnet.*… => *Die Tür wurde geöffnet.* (hoặc *ist geöffnet worden*)
+I'm calling the police!… => Chị gọi cảnh sát đây! Có người ăn cắp ổ bánh!
+Not stolen. It was… => Không phải ăn cắp đâu ạ. Nó được trả tiền rồi!
+to pay for => trả tiền
+I've got a trail! Here, flour! => Con có dấu vết! Đây này, bột mì!
+the trail => dấu vết
+Emil, this is a bakery. => Emil, đây là tiệm bánh mà.
+And who's to blame? => Thế lỗi tại ai?
+to blame => có lỗi
+Three rolls were burnt. By me. => Ba cái bánh mì nhỏ bị nướng cháy. Tôi làm cháy.
+burnt => bị cháy
+Thanks. But I'm responsible… => Cảm ơn bác. Nhưng ở đây tôi chịu trách nhiệm, mà chẳng ai nói gì cho tôi cả!
+You didn't ask that. => Điều đó thì chị không hỏi.
+Not now, Herr Kowalski! => Để lúc khác, bác Kowalski!
+The strong word is… => Từ đọc mạnh là tin mới. Trái: không phải bánh ngọt. Phải: không phải bị ăn cắp.
+The bread, too => Cả ổ bánh nữa
+even => thậm chí
+the coat => áo khoác
+*Welche Frage beantwortet… => *Welche Frage beantwortet Lotte nicht?* (*beantworten* = trả lời)
+He didn't admit anything. => Anh ta không thú nhận gì cả.
+The cake was eaten… => Cái bánh ngọt bị ăn vụng.
+I miss the woman who… => Tôi nhớ người đàn bà lúc nào cũng giúp tôi.
+If you see a trace,… => Nếu bạn thấy dấu vết, hãy báo cảnh sát!
+*Wenn du eine Spur… => *Wenn du eine Spur siehst, melde sie der Polizei!* (hoặc *es*)
+Half and half => Một nửa muối, một nửa bột
+Salt dough has as much… => Bột muối có bao nhiêu bột mì thì có bấy nhiêu muối. Vì thế nó để được rất lâu, và không ai ăn được. Trẻ con nặn nó thành con vật và ngôi sao. Nó sợ nước.
+say what was done => nói việc gì đã được làm
+say who did it => nói ai đã làm
+say that I miss something => nói mình nhớ, mình thấy thiếu
+*Dienstag. Mai schreibt… => *Dienstag. Mai schreibt einen Bericht. Nur eine Person kommt darin nicht vor.* (der Bericht = bản báo cáo)
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Das Brot hat verkauft.
+yes: Das Brot wurde verkauft.
+why: “Bánh bán rồi” là đủ trong tiếng Việt. Tiếng Đức cần *wurde*: bánh không tự bán mình.
+:::

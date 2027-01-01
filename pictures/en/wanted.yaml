@@ -1,18 +1,4 @@
 # The pictures that the lessons of this language ask for. `show` says what one sees. The place is a small town in Ohio, in the United States.
-coffee: {show: "an icon: a cup of coffee", search: [icon]}
-tea: {show: "an icon: a cup of tea with a tea bag", search: [icon]}
-soup: {show: "an icon: a bowl of soup", search: [icon]}
-egg: {show: "an icon: a fried egg", search: [icon]}
-sandwich: {show: "an icon: a sandwich", search: [icon]}
-face-linh: {show: a drawn Vietnamese woman of about 30 with a shy smile, search: [drawing]}
-face-ruth: {show: a drawn American woman of almost 60 with short grey hair and an apron, search: [drawing]}
-face-sam: {show: a drawn young American man of 23 with messy hair and an apron, search: [drawing]}
-face-wei: {show: a drawn Chinese man of 36 in the shirt of a bus driver, search: [drawing]}
-# Three people of the second B2 book, units 19 to 36. They need a face, two more moods and a body.
-face-miles: {show: "a drawn American film producer of about 45 with round glasses, a short beard and a scarf, who smiles at everything", search: [drawing]}
-face-vivian: {show: "a drawn Vietnamese American actress of 29 with long hair and big earrings; she must not look like Linh", search: [drawing]}
-face-diane: {show: "a drawn American woman of 71 with white curly hair, glasses and a cardigan", search: [drawing]}
-face-whitlock: {show: "a drawn American newspaper editor of 79 with white hair, a bow tie, an old suit and a hat in his hand", search: [drawing]}
 face-petrakis: {show: "a drawn Greek American shopkeeper of 66 with a gray mustache, a work apron and a pencil behind his ear", search: [drawing]}
 # Five more people of the same book. Each has one talk, in units 25, 27, 28, 30 and 34, so a face is enough.
 face-tess: {show: "a drawn American set designer of about 40 with paint on her shirt and a brush behind her ear", search: [drawing]}
@@ -20,3 +6,4 @@ face-gus: {show: "a drawn American dog trainer of about 50 with a cap and a whis
 face-marsh: {show: "a drawn friendly American businessman of about 45 in a polo shirt", search: [drawing]}
 face-ames: {show: "a drawn American woman of about 55 with straight gray hair and a raincoat, serious", search: [drawing]}
 face-jonas: {show: "a drawn American film editor of about 35 with big headphones around his neck, tired", search: [drawing]}
+face-quinn: {show: "a drawn American professor of 58, a Black woman with short gray hair, big earrings and a long scarf, who listens with her head to one side", search: [drawing]}
