@@ -35,7 +35,7 @@ She was born in the first weeks of 2001 and found at the door of a hospital in N
 - **林美**, 27, turns 28. Her Chinese is now better than her patience. She writes at night, in English and in Chinese, and throws the English away. She has a good question for each person, and she has learned from 吴奶奶 to put the phone away. She says 我的事以后再说.
 - **小梅**, 29, turns 30. Her shop runs, and a chain wants the words on her wall. She learns to be angry in good sentences. She is the last who sees what she should have asked.
 - **小兰**, 36, turns 37, and **汤姆**, 32, turns 33. She has said one 有事 a week since the wedding. In June she has a large one: a child. 汤姆 has begun to dream in Chinese, and he is corrected there too.
-- **爸爸**, 70, turns 71. In level B1 he learned to say what he feels. Now there is something that he did, or did not do.
+- **爸爸**, 71, turns 72. In level B1 he learned to say what he feels. Now there is something that he did, or did not do.
 - **王叔叔**, 70. He has been right for seventy years. In unit 2 he learns from a science lecture that one can be sure and wrong, and he corrects the speaker. He knew about 小竹. He says 不对 when somebody tells it wrong, and nobody understands which word he means.
 - **吴奶奶**, 82, turns 83. She gets a double, a machine that is always friendly. She writes the best sentence of the book on a riddle.
 - **阿明**, 30, turns 31, films the people who tell a story on the boat. He works for two weeks on the machine, and then he must say no to his own firm.
