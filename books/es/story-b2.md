@@ -35,9 +35,9 @@ The news walks down the street, grows, crosses the sea and comes back in the new
 
 ## The end of book one
 
-On 13 February the tent stands in the park, 400 people are coming, and there is no wedding. Ofelia asks Memo, for the first time, the whole question: *¿Quiénes?* Memo says: *Nadie me había preguntado.*
+On 13 February the tent stands in the park, 400 people are coming, and there is no wedding. Hà asks Ofelia a question of grammar: what is the subject of *Se casan*? Then Ofelia asks Memo, for the first time, the whole question: *¿Quiénes?* Memo says: *Nadie me había preguntado.*
 
-*Señor Luna* and *Tere* wanted a wedding without one sound, with four people. On the 14th they get one with 400. Ofelia asks the crowd for one thing: silence. Four hundred people hold their breath for one minute. It is the best silence of his collection, and nobody records it, because Memo has listened to it instead. Then *señor Luna* says one word, and for once it is not two: *Sí.*
+*Señor Luna* and *Tere* wanted a wedding without one sound, with four people. On the 14th they get one with 400. Ofelia asks the crowd for one thing: silence. Four hundred people hold their breath for one minute. It is the best silence of his collection, and nobody records it, because Memo has listened to it instead. It ends with the bell of the refuse lorry. Then *señor Luna* says one word, and for once it is not two: *Sí.*
 
 On the banner stands *SE CASAN*. Nobody has to change it: it never said who. Luz María adds a smaller one with her red pencil: *ELLOS SE CANSAN*. It hangs over the chairs of Fermín and Ofelia.
 
@@ -146,6 +146,19 @@ Units 6, 12, 18, 24, 30 and 36 review. Unit 18 has the test of the first book, a
 | 16. Yo no fui | *A mí no me preguntes.* Fermín and Ofelia drive home from the notary and the truck stops. For the first time they ask each other. Neither wants a wedding. Both are relieved, and both are a little offended. | what stands first: *A ella no le dije nada* | ofenderse, sin rodeos, la sinceridad, terco, la manía, envejecer, bastar, la tregua, halagar, el malhumor, tartamudear, aclararse la garganta | word-order, bridge |
 | 17. ¿Quiénes? | 13 February. Four hundred people will have left home by now. Hà comes from the airport with one question for Memo. Fabiola crosses out two names, writes two others and changes nothing else. | *habrán salido, habrían dicho* | los preparativos, el contratiempo, cancelar, calcular, de sobra, la carpa, el altavoz, la jueza, improvisar, la manta, el discurso, la vajilla | future-perfect, tell-talk |
 | 18. El mejor silencio | Review and test. See "The end of book one". | units 13 to 17 | el acta, el Registro Civil, contener la respiración, la campana, solemne, la ovación, aplaudir, el cónyuge, conmovedor, el puñado, brotar, el discurso again | read-prose, tell-talk, talk-free |
+
+#### What the units 13 to 18 fixed
+
+- **13**: Saturday and Sunday in January. The mattress of Señora Reyes came in by the window twenty years ago and does not pass the stairs. Beto says sorry without *es que*. She puts ten mangos in a pile: six for the sale of the house, three for the fame of the street, one for Beto. Without him she would have had one year more: *Es una primavera.* He keeps the tenth mango and does not sell it.
+- **14**: New: **Jimena**, 21, student of sociology, voice f2. She has 62 newspapers and asked 117 neighbours *¿Quién se lo dijo?* The oldest cutting says *La pareja, cuyo nombre todavía no se conoce*, and Ofelia only corrects the grammar. Nacho says that a shorter question is missing. At the studio Tere asks *¿Cuál boda?*, and *señor Luna* asks himself for a free day in February and grants himself a half one.
+- **15**: 31 January, before midnight. The cooperative of seven shops gets the ground floor for five years and five more at a fixed rent, and mends the beam for 800,000 pesos in eight shares. The money of the postcards (100,035 pesos) pays the eighth share. Its place stays empty for Señora Reyes. Julián corrects the draft and loses his commission. Señora Paz signs when the rain has stopped.
+- **16**: 1 February. The truck of Memo has no petrol, and its needle always says "full". They ask each other, and both say *No* at the same time. The cutting was for the age, 59. The suit was for a customer who wanted a button and silence. The blue dress was *por si acaso, punto*, and she does not say more. A paper of Memo says that nobody ever asks him.
+- **17**: 13 February. They had said three times on the radio that there is no wedding, and people asked for more chairs. The judge expects four people. *Señor Luna* and Tere had believed the rumour too: two weddings on one day, and a good hiding place. The forty envelopes were to tell people afterwards. Ofelia offers him a minute of silence of 400 people, and he says *Medio día*. That is a yes.
+- **18**: 14 February, twelve o'clock. Guest number 400 is Señora Reyes, with a box of mangos. She stays until six, because now it takes her two buses. The chair in the first row was for her. Fermín says *Mañana* to a journalist, and Ofelia gives the man her red pencil: *Esta vez, ponga el sujeto.* The unit has a test of 15 points in four parts.
+
+**Left open for book two**: what the two said in August; the eighth place on the ground floor; whether the journalist has understood.
+
+**What the sources say, units 13 to 18.** Silver and bronze (unit 13, a study of 1995, in [Counterfactual thinking](https://en.wikipedia.org/wiki/Counterfactual_thinking)). Newspapers that name each other ([circular reporting](https://en.wikipedia.org/wiki/Circular_reporting)). The shop of Rochdale, 1844 ([Wikipedia](https://en.wikipedia.org/wiki/Rochdale_Society_of_Equitable_Pioneers)). The dinner that nobody wanted, 1974 ([Abilene paradox](https://en.wikipedia.org/wiki/Abilene_paradox)). February has the most weddings (INEGI, below). In Mexico City a judge can marry people outside the office for another fee ([a guide of 2026](https://tramite.com.mx/registro-civil/matrimonio-civil/cdmx/), not a page of the city). The refuse lorry has a bell ([a recording of 2021](https://jironessonoros.mrj.mx/audio/campana-del-camion-de-la-basura/) from the next quarter, San Rafael). John Cage's piece without notes, 1952 ([4′33″](https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3)).
 
 ### Book two: ¿De quién es esta voz?
 
