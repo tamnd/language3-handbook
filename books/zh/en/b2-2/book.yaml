@@ -31,3 +31,4 @@ people:
   guard: {name: 保安 bǎo'ān, voice: m1}
   waiter: {name: 服务员 fúwùyuán, voice: m1}
   police: {name: 民警 mínjǐng, voice: m2}
+  machine: {name: 机器 jīqì, voice: f3}
