@@ -1,0 +1,1 @@
+- Added: units 1 to 6 of the third Portuguese book for Chinese speakers. The book is an edition of Portuguese B1 for English speakers, with only its own strings.

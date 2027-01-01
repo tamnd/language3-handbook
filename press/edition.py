@@ -27,6 +27,11 @@ PREFIX = re.compile(r"(?:= )?(?:\d+\. |- |### )?")
 # Words of the base language that the other languages of the books do not have. They show that a cell waits for its string.
 SPEAKS = {"en": re.compile(r"\b(?:the|you|your|are|what|which|who|how|does|with|from|and|of|to|this|that|they|she|not|have|has|write|read|answer)\b", re.IGNORECASE),
           "vi": re.compile(r"[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]", re.IGNORECASE)}
+GLOSS = re.compile(r"\([^()]*= [^()]*[^\W\d_][^()]*\)")      # a word with its meaning in brackets: (a escada = stairs)
+OTHER_SCRIPTS = ("zh", "ja", "ko", "hi", "km")
+SOUND = re.compile(r"/[^/\s]+/")      # how an English word sounds: /tə/
+WORD = re.compile(r"[^\W\d_]+(?:['’][^\W\d_]+)?")
+TAUGHT = re.compile(r"\*[^*]+\*")      # a text only in the language that the book teaches
 
 
 def base_of(target, head=()):
@@ -129,7 +134,7 @@ def unit(text, path=""):
     m = re.match(r"---\n(.*?)\n---\n", text, re.DOTALL)
     if not m:
         raise LessonError(f"{path}: the head between two lines --- is missing")
-    return parse(m[1]), chunks(text[m.end():].split("\n"), text[:m.end()].count("\n"), path)
+    return lesson.head(m[1], path), chunks(text[m.end():].split("\n"), text[:m.end()].count("\n"), path)
 
 
 def parts(line):
@@ -146,10 +151,15 @@ def row(line, sorts, shared="m"):
         if sort == "g":
             out += glosses(x)
         elif sort == "r" and (m := re.fullmatch(r"(.+?) (\(.+\))", x)):
-            out += [Cell(m[1], "t"), Cell(" "), Cell(m[2], "r")]
+            out += [Cell(m[1], head_sort(m[1])), Cell(" "), Cell(m[2], "r")]
         else:
-            out.append(Cell(x, "t" if sort == "r" else sort, sort in shared))
+            out.append(Cell(x, head_sort(x) if sort == "r" else sort, sort in shared))
     return out
+
+
+def head_sort(word):
+    """A headword is a text that the book teaches. With a word between two labels, as `l'erede, *m* or *f*`, it is a text of the base language."""
+    return "f" if re.search(r"\*[^*]+\*[^*]*[^\W\d_][^*]*\*[^*]+\*", word) else "t"
 
 
 def glosses(text):
@@ -184,11 +194,11 @@ def cells(chunk, i, target=""):
     if kind == "story":
         return row(line, "vg")
     if kind in ("words", "examples", "ladder", "recall", "can", "pitch", "tones", "signs", "real") or kind == "puzzle" and " | " in line:
-        return row(line, ROWS[kind])
+        return [Cell(x.text) if kind == "real" and x.text == "me" else x for x in row(line, ROWS[kind])]      # `me`: a line of a chat at the right
     if kind == "song":
         return [Cell("by: "), Cell(line[4:], "o")] if line.startswith("by: ") else row(line, "vm", "")
     if kind == "pattern":
-        return [Cell("+ "), *row(line[2:], "o")] if line.startswith("+ ") else row(line, "f" if i == 2 else "t", "f")
+        return [Cell("+ "), *row(line[2:], "o")] if line.startswith("+ ") else row(line, "m" if i == 2 else "t")
     if kind == "strokes":
         if m := re.match(r"(word|hand): (.+)", line):
             n = len(parts(m[2]))
@@ -209,8 +219,8 @@ def cells(chunk, i, target=""):
 class Needs:
     """If a cell of a book must have a string."""
 
-    def __init__(self, head, target):
-        self.target, self.base = target, base_of(target, head)
+    def __init__(self, head, target, speech=frozenset()):
+        self.target, self.base, self.speech = target, base_of(target, head), speech
         self.readings = head.get("readings", "same")
         self.lines = head.get("lines") != "target"
         self.first = head["level"] in (*FIRST_LEVELS, "A2", "F2")
@@ -221,8 +231,8 @@ class Needs:
         """The words outside the stars, without the names of the people and without the signs of the language that the book teaches."""
         def rest(xs):
             return " ".join(v if k == "text" else v[0] if k == "link" else rest(v) if k == "strong" else "" for k, v in xs)
-        text = self.names.sub("", rest(inline(text)))
-        if self.target in ("zh", "ja", "ko", "hi", "km"):
+        text = self.names.sub("", rest(inline(text.replace("**", ""))))      # the bold end of a word is a part of it
+        if self.target in OTHER_SCRIPTS:
             text = re.sub(r"[^\u0000-\u024f\u1e00-\u1eff]", "", text)
         return text
 
@@ -232,11 +242,47 @@ class Needs:
         if cell.sort in "=vtwp" or not cell.text:
             return False
         if cell.sort in "mh":
-            return bool(re.search(r"[^\W\d_]", cell.text))
+            return bool(re.search(r"[^\W\d_]", self.names.sub("", cell.text)))
         if cell.sort == "d":
             return self.lines
         text = self.words(cell.text)
-        return bool(SPEAKS[self.base].search(text)) if cell.sort == "o" or not (self.first and self.lines) else bool(re.search(r"[^\W\d_]", text))
+        if self.first and self.lines and cell.sort == "f":
+            return bool(re.search(r"[^\W\d_]", text))
+        if self.target in OTHER_SCRIPTS and cell.sort == "f":
+            return bool(re.search(r"[^\W\d_]{2}", text))
+        return bool(SPEAKS[self.base].search(text) or GLOSS.search(text)) or any(self.spoken(x) for x in (text, *re.findall(r"\(([^()]*)\)", text)))
+
+    def spoken(self, text):
+        """If a third of the words, or more, are words that only the base language has. One such word in a long text says nothing."""
+        found = [x.lower() for x in WORD.findall(SOUND.sub("", text)) if len(x) > 1]
+        return 3 * sum(x in self.speech for x in found) >= max(1, len(found))
+
+
+def speech_of(core, target):
+    """The words that only the base language has: they stand in a meaning or a translation of a core of this language, and not (or only as a rare quotation) in the texts that the book teaches. They show a short cell that waits for its string, as `One word` or `Now`. All levels give their words, because a short title often has a word that its own book does not explain."""
+    paths = sorted(pathlib.Path(core).parent.glob("*/[0-9][0-9].md"))
+    return _speech(tuple((p, (s := p.stat()).st_mtime_ns, s.st_size) for p in paths), target, base_of(target, head_of(core)))
+
+
+@functools.cache
+def _speech(paths, target, base_language):
+    base, taught = collections.Counter(), collections.Counter()
+
+    def add(to, text):
+        to.update(x.lower() for x in WORD.findall(SOUND.sub("", text)))
+    own = functools.cache(lambda folder: base_of(target, head_of(folder)) == base_language)
+    for path in paths:
+        head, body = _core(*path)
+        add(taught, str(head["title"]))
+        for c in (c for x in body for i in range(len(x.lines)) for c in cells(x, i, target)):
+            if c.sort in "md":
+                if own(path[0].parent):
+                    add(base, TAUGHT.sub("", c.text))
+            elif c.sort in "vtw":
+                add(taught, c.text)
+            for x in TAUGHT.findall(c.text):
+                add(taught, x)
+    return frozenset(w for w, n in base.items() if n > 5 * taught[w])      # a book can quote a word of the base language in stars
 
 
 def key_of(cell):
@@ -259,6 +305,11 @@ class Entry:
     line: int
     used: bool = False
 
+    @property
+    def glosses(self):
+        """If the value has the glosses of a line, `word = meaning`, or takes them away. A text with a gloss behind it, `*text* (word = meaning)`, is a text."""
+        return self.value == "" or " = " in (self.value or "") and " = " not in self.key and not self.value.startswith("*")
+
 
 def entry(line, n, path):
     key, *value = ARROW.split(line, maxsplit=1)
@@ -271,20 +322,24 @@ class Strings:
     """The strings of one unit, and behind them the dictionary of the learners."""
 
     def __init__(self, entries=(), words=None):
-        self.entries, self.words, self.seen = {}, words or {}, {}
+        self.entries, self.words, self.seen = {}, words or {}, collections.Counter()
         for x in entries:
             self.entries.setdefault(x.key, []).append(x)
         self.short = [k for k in self.entries if k.endswith(MORE)]
 
-    def find(self, key):
-        """The entry for a key. A key with more than one line gives its lines in the order of the cells, and the last one counts for the rest."""
-        name = key if key in self.entries else max((k for k in self.short if key.startswith(k[:-1])), key=len, default=None)
-        if name is None:
-            return None
-        n = self.seen[name] = self.seen.get(name, -1) + 1
-        found = self.entries[name][min(n, len(self.entries[name]) - 1)]
-        found.used = True
-        return found
+    def find(self, key, sort="f"):
+        """The entry for a key. A key with more than one line gives its lines in the order of the cells, and the last one counts for the rest. Glosses go only to a line that a voice says, and the same text in another cell does not get them."""
+        voice = sort == "v"
+        rest = sort in "to" or bool(TAUGHT.fullmatch(key))
+        every = [key] * (key in self.entries) + sorted((k for k in self.short if key.startswith(k[:-1])), key=len, reverse=True)
+        for name in every:
+            fit = [x for x in self.entries[name] if x.value is None or not (voice or rest) or voice == x.glosses]
+            if fit:
+                found = fit[min(self.seen[name, voice], len(fit) - 1)]
+                self.seen[name, voice] += 1
+                found.used = True
+                return found
+        return None
 
     def stale(self):
         return [x for xs in self.entries.values() for x in xs if not x.used]
@@ -377,7 +432,7 @@ def translated(line, needs, strings, missing, place):
         if c.sort == "d" and not needs.lines:
             out.append("")
             continue
-        found = strings.find(key_of(c)) if looked(c) else None
+        found = strings.find(key_of(c), c.sort) if looked(c) else None
         if not found and c.shared and needs.string(c) and (found := strings.words.get(c.text)):
             out.append(c.text if found.value is None else found.value)
             continue
@@ -406,11 +461,11 @@ def line_of(chunk, i, needs, strings, missing, place):
     return normal(text) if chunk.kind in ("pattern", "table") else re.sub(r"(?: \|)+$", "", normal(text)), first
 
 
-def merge(core, text, head, target, words=None, path="", core_path=""):
-    """The complete unit from a core (head, chunks) and the text of NN.txt. `head` is the head of the book."""
+def merge(core, text, head, target, words=None, path="", core_path="", speech=frozenset()):
+    """The complete unit from a core (head, chunks) and the text of NN.txt. `head` is the head of the book, and `speech` has the words of the base language."""
     entries, own, size = sections(text, path)
     strings, missing, places = Strings(entries, words), [], []
-    needs = Needs(head, target)
+    needs = Needs(head, target, speech)
     top, body = core
     top = dict(top)
 
@@ -423,7 +478,7 @@ def merge(core, text, head, target, words=None, path="", core_path=""):
     at, stale = {}, []
     for order, kind, n, lines, line in own:
         if kind == "head" and order == "instead":
-            top |= parse("\n".join(lines)) or {}
+            top |= lesson.head("\n".join(lines), path)
             continue
         if (order, kind, n) in at:
             raise LessonError(f"{path}:{line}: this section is there two times")
@@ -459,7 +514,7 @@ def merge(core, text, head, target, words=None, path="", core_path=""):
                 out.append(x)
                 places.append((path, first) if first else (core_path, c.line + i))
         more(("after", c.kind, n))
-    stale = [(x.line, f"no cell of the core has the text {x.key}") for x in strings.stale()]
+    stale = [(x.line, f"no cell of the core has the text {x.key}" + (", or the line is for another cell: `word = meaning` goes only to a line of a talk, a story or a song" if x.key.startswith("*") and x.value is not None else "")) for x in strings.stale()]
     stale += [(line, f"the core has no {kind} {n}") for (_, kind, n), (_, line) in at.items()]
     for kind, line in {kind: line for _, kind, _, _, line in reversed(own) if kind not in ("head", "start")}.items():
         if kind not in size:
@@ -488,7 +543,7 @@ def merged(path, root="learners"):
         raise LessonError(f"{path}: there is no core for this unit in {core or folder}")
     head = head_of(folder)
     source = core / f"{path.stem}.md"
-    return merge(core_unit(source), path.read_text(encoding="utf-8"), head, head["target"], words(dictionary_of(head, root)), path, source)
+    return merge(core_unit(source), path.read_text(encoding="utf-8"), head, head["target"], words(dictionary_of(head, root)), path, source, speech_of(core, head["target"]))
 
 
 def units(folder, root="learners"):
@@ -532,7 +587,7 @@ def needed(folder, numbers=()):
         own = folder / f"{source.stem}.txt"
         if source.stem in numbers or not numbers and own.exists():
             text = own.read_text(encoding="utf-8") if own.exists() else ""
-            m = merge(core_unit(source), text, head, head["target"], shared, own, source)
+            m = merge(core_unit(source), text, head, head["target"], shared, own, source, speech_of(core, head["target"]))
             every = keys_of(core_unit(source), head["target"])
             lines = [f"{short(k, every)} => " for k in dict.fromkeys(k for _, k in m.missing)]
             _, own_sections, size = sections(text, own)

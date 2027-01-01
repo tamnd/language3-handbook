@@ -1,0 +1,81 @@
+Cuốn băng cuối cùng… => 最后一盘磁带上，只有一个词
+chọn đúng *por* hay *para* => 分清 *por* 和 *para*
+nói lý do, mục đích… => 说出原因、目的和给谁
+nghe và đoán qua giọng điệu => 听语气，猜意思
+Báo tôi nếu bạn đến muộn. => 你要是晚到，告诉我一声。
+Bạn đang nghĩ gì thế? => 你在想什么？
+Tôi quên mất tên bạn rồi. => 我忘了你的名字。（用 *se me*）
+Cô ấy nói là cô ấy mệt. => 她说她累了。
+Đây là cuốn cuối cùng.… => 这是最后一盘，没有标签。
+Mai. => 明天。
+Hết rồi ạ? => 完了？
+Hết. Một từ, một tiếng… => 完了。一个词，一个响声，再没有了。
+Cho nghe lại đi chú. => 请再放一遍。
+Trước từ ấy có chỗ… => 那个词前面剪过一刀。为什么要剪呢？
+chỗ cắt => 剪口
+chỗ cắt => 剪口，切口
+chỗ cắt => 剪口
+Thế ông ấy nói cho… => 那话是说给谁听的？
+Quảng cáo xà phòng đấy. => 是肥皂广告。
+xà phòng => 肥皂
+Xà phòng ạ? => 肥皂？
+Mai có xà phòng. Cho… => 明天，肥皂。请再放一遍。
+Ối! Tôi làm rơi quả dừa. => 哎呀！我的椰子掉了。
+giọng điệu => 语气，口气
+giọng điệu => 语气
+tìm cho ra => 查清楚，打听
+tìm cho ra => 查清楚
+giải quyết => 解决
+lý do => 原因，理由
+lý do => 原因
+ý định => 用意，打算
+cố ý => 故意
+điều nghi ngờ => 疑问
+hoãn lại => 往后推，推迟
+còn để đó => 还没办的，搁着的
+bánh vòng => 面包圈
+hình người nhỏ => 小人儿，玩偶
+hình người nhỏ => 小人儿
+bánh ngô gói lá => 玉米粽
+vì sao => 为什么
+người ấy cắt => 他把它剪了
+vì sợ => 因为害怕
+Ai gặp hình người thì… => 谁吃到小人儿，二月二号就请大家吃玉米粽。
+Người đàn ông trong… => 磁带里那个人是着急，还是害怕？
+Để ý giọng điệu ấy.… => 你们听他的语气。他的声音在发抖。
+Sao chú không thắt… => 那您怎么没给它打个结呢？
+Tôi hết chỉ rồi. => 我的线用完了。
+hết => 用完
+Mình phải tìm cho ra… => 我们得查清楚为什么要剪。
+Để làm gì? => 查它做什么？
+Cho chương trình ạ! => 做节目呀！
+Ông Fermín, sao ông… => Fermín，你怎么不吃？
+Tôi có cái gì trong miệng. => 我嘴里有个东西。
+Hình người rồi! Bao… => 小人儿！什么时候吃玉米粽？
+Mai mới mùng bảy tháng… => 明天才一月七号！
+Una palabra, dos tonos.… => Una palabra, dos tonos. La *p* de *por* y *para* sale sin aire.
+"Chúng tôi muốn tìm… => “我们想查清楚他是谁。”
+"Có người cố ý cắt… => “有人故意把磁带剪了。”
+"Giọng ông ấy run.… => “他的声音在发抖。是因为害怕，还是因为冷？”
+Cho chương trình => 为了节目
+hứa => 答应
+không cần => 不用了
+Buổi họp bị hoãn vì… => 会因为下雨推迟了。
+Đừng lo về cái bánh vòng. => 面包圈的事，你别担心。
+Tôi không nghĩ là ông… => 我不觉得他有恶意。（用 *creer*）
+*La junta se aplazó… => *La junta se aplazó por la lluvia.* / *Aplazaron la junta por la lluvia.*
+*Tengo pendiente una… => *Tengo pendiente una cena con mi maestra de la escuela. Cada Año Nuevo le escribo: "Un día de estos comemos juntos". Ella contesta lo mismo, con muy buena intención. Así llevamos nueve años. Ayer averigüé cuánto tarda el metro hasta su casa: once minutos. Le mandé otro mensaje, sin "un día de estos". La cena es el sábado, a las siete.*
+**Ngày 6 tháng 1, nhiều… => **1 月 6 日，墨西哥很多人家切 *rosca de Reyes*，面包圈里藏着小人儿。** 谁切到它，2 月 2 日就请大家吃玉米粽。中国有的人家在除夕的饺子里藏一枚硬币。吃到的人有福气，还不用请客。
+Wikipedia, [Roscón… => Wikipedia，[Roscón de Reyes](https://es.wikipedia.org/wiki/Rosc%C3%B3n_de_Reyes)，[Jiaozi](https://en.wikipedia.org/wiki/Jiaozi)。
+
+@ core p 4, mistake 1
+
+@ p 2
+*Por*：原因、经过的地方、价钱。*Para*：目的、给谁、最晚什么时候。
+
+@ mistake 1
+::: mistake
+no: Estudio español por viajar.
+why: “为了”做一件事，用 *para*。
+yes: Estudio español para viajar.
+:::

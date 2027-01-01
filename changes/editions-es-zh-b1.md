@@ -1,0 +1,6 @@
+- Changed: Spanish B1 for Chinese speakers, books 1 and 2, is now an edition of Spanish B1 for Vietnamese speakers, with only its own strings. The text of the books is the same as before.
+- Added: `python -m press BOOK --units 7-12 --no-epub` makes the PDF of only these units.
+- Fixed: `press.check` now finds a gloss that an edition did not translate in more places: below a pattern, in brackets after a sentence, and in the books for Chinese, Japanese and Korean, where each Latin word outside the stars is a gloss.
+- Fixed: `press.check` and `press.edition --missing` now also find short texts in the language of the core, as `One word` or `Now` in a title, a table or a goal.
+- Fixed: In an edition, the glosses of a spoken line no longer go to an exercise, a word or a goal with the same text.
+- Fixed: A link keeps its whole address when the address has brackets, as the link to Ben-Hur in Italian B1.

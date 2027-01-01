@@ -1,0 +1,1 @@
+- Added: units 7 to 12 of the third Portuguese book for Vietnamese speakers. The book is an edition of Portuguese B1 for English speakers, with only its own strings.

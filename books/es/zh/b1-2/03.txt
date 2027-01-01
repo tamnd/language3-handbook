@@ -1,0 +1,78 @@
+Ngày cô giáo đến lớp… => 那一天，老师只带来一种声音
+chọn *ser* hay *estar*… => 同一个形容词，选 *ser* 还是 *estar*
+nói chuyện trong lớp… => 在课堂上说话，和小组一起做事
+nghe một bài nói ngắn… => 听懂学校里一段短短的发言
+Tôi muốn tìm cho ra lý do. => 我想查清楚原因。
+Cái này để làm gì? => 这是做什么用的？
+Tôi trông cậy vào bạn. => 我指望你了。（用 *contar con*）
+Tôi không dám hỏi. => 我不敢问。
+Chào các em. Các em… => 早上好。请坐。
+Cô ơi... cô ốm ạ? => 老师……您病了吗？
+Không. Cô khỏe. => 没有，我很好。
+Cô bị khàn tiếng ạ? => 您嗓子哑了？
+khàn tiếng => 嗓子哑的
+Cũng không. Đây là… => 也不是。这就是我的声音。
+Giọng nào ạ? => 哪个？
+Giọng này. Mấy giọng… => 这个。别的都是借来的。
+Thế còn bà hay cáu… => 那星期一那位生气的太太呢？
+Cô đóng giả đấy. => 是我装的。
+giả vờ => 假装
+Thế lúc cô bảo bài… => 那您说我的练习很无聊，那回呢？
+bài tập => 练习
+chán => 无聊的
+Không, Iker. Lúc đó… => 那回不是装的，Iker。那就是我。
+phòng học => 教室
+học trò => 学生
+môn học => 科目，课
+điểm số => 分数，成绩
+học bổng => 奖学金
+cách phát âm => 发音
+sửa lỗi => 改正，纠正
+sửa lỗi => 纠正
+lời đe dọa => 威胁
+lanh trí; sẵn sàng => 聪明的；准备好的
+chán; đang chán => 无聊的；觉得无聊的
+chín chắn; chín => 成熟的；熟的
+vốn => 是（一向）
+lanh trí => 聪明的
+Bài tập dễ thôi. Các… => 练习很容易。你们说这个词，别解释。
+Cô có sửa phát âm không ạ? => 您要纠正我们的发音吗？
+Hôm nay không. Hôm… => 今天不纠正。今天我只听。
+Mai! => 明天！
+Đó là lời hứa. Cầm… => 这是答应了。票都拿在手里了。
+Mai... => 明天……
+Thế là không. Ông phụ… => 这是“不行”。管奖学金的先生就这么说话。
+Mai. => 明天。
+Ối! Đó là lời đe dọa.… => 哎呀！这是威胁。要考试吗？
+bài kiểm tra => 考试
+*Eres lista, Ximena.… => lista = 聪明的；准备好的
+Em lanh lắm, Ximena.… => 你很聪明，Ximena。那你准备好了吗？
+Chưa ạ. => 没有，老师。
+La misma palabra sube,… => En chino el tono cambia la palabra. En español cambia la intención.
+"Các bạn sẵn sàng chưa?" => “你们准备好了吗？”
+"Bài này chán. Mình… => “这个练习很无聊。我们把它换掉吧。”
+"Đừng sửa cho mình… => “先别纠正我。让我说完。”
+*¿Están listos?* => *¿Están listos?* / *¿Ya están listos?*
+*¿Están listos?*
+Người không dám => 不敢说的那个人
+cuối phòng => 最里面，最后面
+Hôm nay bạn ít nói… => 你今天话真少。你怎么了？
+Đừng giả vờ. Tôi biết… => 别装了。我知道你听得见。
+Người ta hoãn kỳ thi… => 考试推迟了，因为老师嗓子哑了。
+*Hoy estás muy callado.… => *Hoy estás muy callado. ¿Qué te pasa?* / *Hoy estás muy callada. ¿Qué te pasa?*
+*Aplazaron el examen… => *Aplazaron el examen porque la maestra está ronca.* / *El examen se aplazó porque el maestro está ronco.*
+*Mi maestro de música… => *Mi maestro de deportes era muy fuerte. Corría diez kilómetros cada mañana. Pero en junio, antes de los exámenes, la maestra de matemáticas entraba en el salón y nos decía: "Su maestro está enfermo. Saquen el libro." Un día lo vi por la ventana. Estaba sentado al sol, con un helado. Me saludó y tosió un poco. Fingía bastante mal.*
+**Ở Mexico, từ lớp… => **在墨西哥，从小学二年级到初中，分数从 5 分开始，最高 10 分。** 6 分及格，5 分不及格，谁也得不了零分。在中国，100 分里 60 分及格。两个国家，把线画在同一个地方。
+Wikipedia, [Calificación… => Wikipedia，[Calificación escolar](https://es.wikipedia.org/wiki/Calificaci%C3%B3n_escolar)（México），[Academic grading in China](https://en.wikipedia.org/wiki/Academic_grading_in_China)。
+
+@ core p 4, mistake 1
+
+@ p 2
+*Ser*：一向这样。*Estar*：现在这样。有几个词，连意思也变了。
+
+@ mistake 1
+::: mistake
+no: Soy aburrido. ¿Salimos?
+why: 用 *soy*，意思就成了“我这个人很无趣”。
+yes: Estoy aburrido. ¿Salimos?
+:::
