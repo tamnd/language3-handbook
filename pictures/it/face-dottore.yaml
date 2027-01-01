@@ -1,0 +1,34 @@
+id: it/face-dottore
+file: face-dottore.svg
+title: 'Notionists: Doctor Lojacono'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a stethoscope; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Doctor Lojacono: a man of 60 with short silver hair, a short white beard, glasses and a stethoscope, who gives orders.'
+  vi: 'Hình vẽ nét bác sĩ Lojacono: người đàn ông 60 tuổi, tóc bạc ngắn, râu bạc ngắn, đeo kính và ống nghe, nói câu nào cũng là ra lệnh.'
+  zh: 洛亚科诺医生（线条画）：六十岁的男人，银色短发，短短的白胡子，戴眼镜和听诊器，说话像下命令。
+people: 'no'
+language: it
+role: face
+mood: normal
+options:
+  hair: '55'
+  body: '16'
+  nose: '02'
+  brows: '07'
+  eyes: '05'
+  lips: '24'
+  glasses: 08
+  beard: '02'
+sha256: f4e7547c37ec8ae4b6ba6487bf1773c8a98359839a944762991b9c296570815b
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: it/body-pina
+file: body-pina.svg
+title: 'Notionists: Pina'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a wrench
+width: 1349
+height: 1456
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Pina: a woman of 39 with black hair in a tail, a shirt with a pocket and a wrench, who listens for a drop.'
+  vi: 'Hình vẽ nét Pina: người phụ nữ 39 tuổi, tóc đen buộc cao, áo sơ mi có túi, cầm cờ lê, đang lắng nghe một giọt nước.'
+  zh: Pina（线条画）：三十九岁的女人，扎着黑色马尾，穿有口袋的衬衫，拿着扳手，正在听一滴水的声音。
+people: 'no'
+language: it
+role: body
+mood: normal
+options:
+  hair: '45'
+  body: '25'
+  nose: '16'
+  brows: 08
+  eyes: '05'
+  lips: '14'
+sha256: 4d945ce0b9ba229ecdc9601a728c8035f4286065d3cd5dfc6ab8035e8414f230
+retrieved: '2027-01-01'

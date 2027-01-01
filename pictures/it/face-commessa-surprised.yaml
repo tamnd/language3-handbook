@@ -1,0 +1,32 @@
+id: it/face-commessa-surprised
+file: face-commessa-surprised.svg
+title: 'Notionists: the shop assistant'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the stitches of a jumper; own drawing of a plait; own drawing of a measuring tape
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the shop assistant: a woman of about 30 with a black plait, a plain jumper and a tape measure round her neck, who smiles patiently. The face is surprised.'
+  vi: 'Hình vẽ nét cô bán hàng: người phụ nữ khoảng 30 tuổi, tóc đen tết bím, mặc áo len trơn, quàng thước dây ở cổ, cười kiên nhẫn. Vẻ mặt ngạc nhiên.'
+  zh: 女店员（线条画）：三十岁左右的女人，黑发编成辫子，穿素色毛衣，脖子上挂着软尺，耐心地微笑。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: '24'
+  body: '21'
+  nose: '13'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 9edccb7c56e4574d02b238af4e1ccc2d404b65f509205ddfe82570a1b495c04f
+retrieved: '2026-12-31'
