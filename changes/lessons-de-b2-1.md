@@ -1,0 +1,2 @@
+- Added: units 1 to 6 of the fifth German book for English speakers, *Umfahren* (B2). Two words stand on the paving in front of the bakery, and the street reads them in two ways.
+- Changed: the plan of German B2 has 20 words to use in each unit, and for each unit 20 to 30 words to understand, by topic.

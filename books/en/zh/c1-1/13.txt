@@ -1,0 +1,49 @@
+Ninety-four words, and nobody in them
+find the verb that hides in a noun
+read a notice, and say what it means for the next ten minutes
+write so that nobody falls into a hole
+a person does something
+a noun, and the person is gone
+bằng văn bản này => 特此
+sự thi hành => 实施
+sự khởi đầu => 开始
+sự chấm dứt => 停止
+tạo thuận lợi => 促进
+ổ gà => 路面坑洼
+/ˌpʌblɪk ˈnoʊtɪs/ thông báo công khai => /ˌpʌblɪk ˈnoʊtɪs/ 公告
+/pərˈsuːənt tə/ căn cứ theo => /pərˈsuːənt tə/ 根据，依照
+/ˌhɪrˈbaɪ/ bằng văn bản này => /ˌhɪrˈbaɪ/ 特此
+/kəˈmensmənt/ sự khởi đầu => /kəˈmensmənt/ 开始（正式）
+/seˈseɪʃn/ sự chấm dứt => /seˈseɪʃn/ 停止（正式）
+/ˌɪmpləmenˈteɪʃn/ sự thi hành => /ˌɪmpləmenˈteɪʃn/ 实施
+/ˌnɑːtwɪθˈstændɪŋ/ bất kể, mặc dù có => /ˌnɑːtwɪθˈstændɪŋ/ 尽管，不论
+/ˈbjʊrəkræt/ viên chức giấy tờ, quan liêu => /ˈbjʊrəkræt/ 官僚
+/bjʊˈrɑːkrəsi/ bộ máy hành chính, quan liêu => /bjʊˈrɑːkrəsi/ 官僚机构，官僚作风
+/ˌred ˈteɪp/ thủ tục rườm rà => /ˌred ˈteɪp/ 繁琐手续
+/ˈjuːtəlaɪz/ sử dụng (văn công sở) => /ˈjuːtəlaɪz/ 使用（公文腔）
+/kəmˈplaɪ/ tuân theo => /kəmˈplaɪ/ 遵守，服从
+/kəmˈplaɪəns/ sự tuân thủ => /kəmˈplaɪəns/ 遵守（名词）
+/ˈmændətɔːri/ bắt buộc => /ˈmændətɔːri/ 强制的
+/ˈkloʊʒər/ sự đóng cửa, chặn đường => /ˈkloʊʒər/ 关闭，封闭
+/ˈdiːtʊr/ đường vòng => /ˈdiːtʊr/ 绕行路线
+/ˈpɑːthoʊl/ ổ gà => /ˈpɑːthoʊl/ 路面坑洼
+/fəˈsɪlɪteɪt/ tạo thuận lợi => /fəˈsɪlɪteɪt/ 促进，使便利
+/ˈkɑːnvəluːtɪd/ rối rắm, lòng vòng => /ˈkɑːnvəluːtɪd/ 绕来绕去的
+/ɪnˌkɑːmprɪˈhensəbl/ không thể hiểu nổi => /ɪnˌkɑːmprɪˈhensəbl/ 无法理解的
+/æmˈbɪɡjuəs/ mơ hồ, hiểu được hai nghĩa => /æmˈbɪɡjuəs/ 有歧义的，模棱两可的
+/ˈmɜːrki/ đục; mờ ám => /ˈmɜːrki/ 浑浊的；不清不楚的
+/əbˈskjʊr/ khó hiểu, ít ai biết => /əbˈskjʊr/ 难懂的，鲜为人知的
+/ʌnˈpæk/ dỡ ra; phân tích ra => /ʌnˈpæk/ 拆开；拆解分析
+/ɪn ˌleɪmənz ˈtɜːrmz/ nói cho dễ hiểu => /ɪn ˌleɪmənz ˈtɜːrmz/ 用大白话说
+phân tích ra => 拆解分析
+mờ ám => 不清不楚
+nói cho dễ hiểu => 用大白话说
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: We will make an implementation of the plan next week.
+why: 进行 tempts you to use a noun. With *we*, you don't need it. Give the verb its job back.
+yes: We'll carry out the plan next week.
+:::

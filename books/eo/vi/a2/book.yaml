@@ -1,0 +1,13 @@
+name: eo-from-vi-a2
+learner: vi
+title: Esperanto cho người Việt
+subtitle: Tấm vé thứ hai
+people:
+  kate: {about: "Nha sĩ ở Leeds. Chị học Esperanto để đọc năm tấm thiếp cũ. Giờ khách đến ngủ nhà chị được, và chị vẫn nhận lời quá nhanh."}
+  helen: {about: "Mẹ của Kate. Bà bán giày, và cứ nghe Esperanto là cười. Chuyện gì không muốn nói thì bà bảo bà không nhớ."}
+  petro: {about: "Bác từng đưa thư ở Białystok. Bác sang Potsdam thăm chị một tuần, và đến giờ vẫn ở đó. Ai nói sai bác cũng sửa."}
+  rozo: {about: "Bà sống ở Potsdam và chơi cờ qua thư. Bà rất dễ cười, và không thích đợi."}
+  kofi: {about: "Anh người Togo, làm cho một đài nhỏ trên mạng. Câu hỏi hay nhất anh luôn hỏi vào lúc dở nhất."}
+  mei: {about: "Cô người Trung Quốc, giờ làm việc ở Kraków. Trước cô luôn đến muộn. Giờ cô luôn đến quá sớm."}
+  marek: {about: "Anh có một khách sạn nhỏ với một phòng tắm ở Białystok. Anh muốn được hát trên sân khấu thật."}
+  ana: {about: "Chị người Brazil, có quán cà phê ở Białystok. Chị hay quyết định thay người khác, phần lớn là đúng."}

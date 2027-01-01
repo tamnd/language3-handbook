@@ -1,0 +1,54 @@
+name: la-from-en-b2-2
+target: la
+learner: en
+level: B2
+own_name: Lingua Latīna
+title: Latin for English speakers
+subtitle: Those who come after
+state: draft
+cover: cover
+people:
+  felixsenex: {name: Fēlīx, age: 61, voice: m1, about: "His name means lucky. He copies a book for people who aren't born yet. Once he was in love with a couplet."}
+  hilarula: {name: Hilara, age: 11, voice: f1, about: "She is the granddaughter of Tacita, and she laughs at everything. She is the first in this story whose name fits."}
+  vigilius: {name: Vigilius, age: 10, voice: m1, about: "His name comes from being awake. He sleeps in class, and at night he works: on something else."}
+  clemensmagister: {name: Clēmēns, age: 50, voice: m2, about: "He teaches boys and girls in Rome. His name means mild, and he carries a cane. Nobody has seen him use it."}
+  simplicia: {name: Simplicia, age: 10, voice: f1, about: "Her name means simple. Her questions are not."}
+  quieta: {name: Quiēta, age: 45, voice: f3, about: "Her name means calm. She has been on the road for three years and has not sat down yet."}
+  obodas: {name: Obodās, age: 40, voice: m1, about: "He leads camels to the mountain, and he knows the way. Most books say only that there were camels."}
+  silvanus: {name: Silvānus, age: 70, voice: m2, about: "He was a monk and is now a bishop. His name means man of the woods. There are no woods here."}
+  celerfrater: {name: Celer, age: 25, voice: m1, about: "His name means fast. He copies seven words a day, and they are beautiful."}
+  abbaspatiens: {name: Patiēns, age: 55, voice: m2, about: "The abbot. His name means patient. He counts the words every evening."}
+  memor: {name: Memor, age: 80, voice: m2, about: "He is blind and knows the books of the house by heart. He hears when a pen stops."}
+  hilaris: {name: Hilaris, age: 50, voice: m2, about: "His name means cheerful. He says that he laughs. Nobody has seen it."}
+  lupusfrater: {name: Lupus, age: 30, voice: m1, about: "His name means wolf. He opens the door for sparrows and worries about mice."}
+  silentia: {name: Silentia, age: 60, voice: f2, about: "The abbess of a house of sisters and brothers. Her name means silence, and she talks all day."}
+  clarapuella: {name: Clāra, age: 12, voice: f1, about: "She cuts cabbage in the king's kitchen. Her name means bright and famous. Nobody notices her."}
+  karolus: {name: Karolus, age: 58, voice: m2, about: "The king. He rules half of Europe and cannot make the letter g."}
+  coquaregis: {name: Coqua, age: 55, voice: f3, about: "The king's cook. She knows what everybody eats, and nobody has asked her name."}
+  magisteraulae: {name: Magister, age: 65, voice: m1, about: "He teaches at the king's court and has a riddle for every meal."}
+  tardus: {name: Tardus, age: 30, voice: m1, about: "A messenger. His name means slow. His horse has no name, and it is slow too."}
+  dhuoda: {name: Dhuoda, age: 38, voice: f3, about: "She lives far from her husband and her two sons. She has written a book to be in two places."}
+  willelmus: {name: Willelmus, age: 16, voice: m2, about: "He is at the king's court so that his father behaves. He reads only when nobody looks."}
+  credula: {name: Crēdula, age: 24, voice: f1, about: "A sister in a house of nuns. Her name means that she believes everything. She climbs trees to check."}
+  serena: {name: Serēna, age: 55, voice: f3, about: "The abbess. Her name means calm weather. She has a saint, 200 guests and one pot."}
+  fidelis: {name: Fidēlis, age: 35, voice: m1, about: "A merchant who sells stories and pays tomorrow. His name means faithful."}
+  surdus: {name: Surdus, age: 55, voice: m2, about: "He keeps an inn at Huesca. His name means deaf. He hears every word, and above all numbers."}
+  sobrius: {name: Sōbrius, age: 22, voice: m2, about: "A student on the road. His name means sober. In this tavern it is true."}
+  pura: {name: Pūra, age: 50, voice: f3, about: "She keeps a tavern on the Rhine. Her name means pure. Her wine is mostly rain."}
+  mundus: {name: Mundus, age: 19, voice: m1, about: "A student at Durham. His name means clean. His thumb says something else."}
+  lenis: {name: Lēnis, age: 60, voice: m2, about: "He guards the bishop's books. His name means gentle. He has never been gentle with a wet thumb."}
+  franciscus: {name: Franciscus, age: 41, voice: m1, about: "Petrarch, a poet. He writes letters to people who have been dead for a long time, and he waits."}
+  serus: {name: Sērus, age: 28, voice: m2, about: "He copies letters for Petrarch. His name means late. This time he is 1,200 years late."}
+  garrulus: {name: Garrulus, age: 50, voice: m2, about: "He sells books in Rome. His name means talkative. He knows the first line of everything."}
+  attenta: {name: Attenta, age: 28, voice: f3, about: "Her name means attentive. She reads a letter three times: for the sea, for the gold, and for what isn't there."}
+  promptus: {name: Prōmptus, age: 25, voice: m1, about: "He draws maps. His name means ready, and his pen always is. Then somebody asks him a question."}
+  cautus: {name: Cautus, age: 52, voice: m2, about: "He prints books in Basel. His name means careful. He corrects everything, and some of it was wrong."}
+  sedula: {name: Sēdula, age: 47, voice: f3, about: "She is married to a printer. Her name means always busy. For twenty years nobody has asked what with: she reads the paper that she carries."}
+  lucida: {name: Lūcida, age: 16, voice: f1, about: "Her name means clear. Her sentences are not, but her eyes are good and she has time."}
+  obscurus: {name: Obscūrus, age: 58, voice: m2, about: "He grinds glass in Padua. His name means dark and unclear. He can explain anything with olives."}
+  simplex: {name: Simplex, age: 60, voice: m2, about: "His name means simple. He has fourteen reasons for everything and is fond of most of them."}
+  festina: {name: Festīna, age: 45, voice: f3, about: "Her name means in a hurry. She keeps a tavern in London, and nobody has ever seen her run."}
+  brevis: {name: Brevis, age: 62, voice: m2, about: "Professor in Copenhagen. His name means short. He has written 300 notes on one small book."}
+  levis: {name: Levis, age: 24, voice: m1, about: "He binds books. His name means light, and he lifts the heaviest ones with one hand. He likes a good lie."}
+  prima: {name: Prīma, age: 29, voice: f1, about: "She looks after old pages in a library in Copenhagen. Her name means first, and she always comes last."}
+  ultimus: {name: Ultimus, age: 66, voice: m2, about: "He is the night guard of the library. His name means last, and he is always there first."}
