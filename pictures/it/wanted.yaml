@@ -1,33 +1,7 @@
 # The people of the book and the icons that the lessons of this language ask for. `show` says what one sees.
-face-wen: {show: "a drawn woman of 26, Chinese, black hair in a short ponytail, round glasses, a dark red ticket seller's jacket with a badge that says BENE, lips that count", search: [drawing]}
-face-nico: {show: "a drawn boy of 11, Italian, messy brown curls, a paper bag of popcorn, a finger up because he knows the end", search: [drawing]}
-face-vito: {show: "a drawn man of 68, Italian, white moustache, combed white hair, grey hat, dark coat, an old ticket between two fingers", search: [drawing]}
-face-carmela: {show: "a drawn woman of 58, Italian, dark hair with a white strand, large earrings, a cloth over her shoulder, red eyes and a smile", search: [drawing]}
-face-rocco: {show: "a drawn brass speaking tube in a wall with one eye behind it, and later the face of a man of 69 with thick grey hair that is cut very badly", search: [drawing]}
-face-ute: {show: "a drawn woman of 47, a tourist, short grey blond hair, sunglasses on her head, a big bag held in both arms", search: [drawing]}
-face-sconti: {show: "a drawn man of 45, Italian, short dark hair, tidy grey suit, an open tape measure in his hand, a friendly smile", search: [drawing]}
-face-madre: {show: "a drawn woman of 52, Chinese, short black hair with some grey, a good red coat, a telephone at her ear, a proud smile", search: [drawing]}
-face-signora: {show: "a drawn woman of 63, Italian, white curls, a pearl necklace, a red umbrella that is not hers", search: [drawing]}
-face-farmacista: {show: "a drawn woman of 41, Italian, dark hair in a bun, a white coat, a finger on her lips and a small smile", search: [drawing]}
-face-commessa: {show: "a drawn woman of 30, Italian, brown skin, black hair in a braid, a grey jumper, a tape measure round her neck, a patient smile", search: [drawing]}
-face-conte: {show: "a drawn man of 84, Italian, long white hair combed back, thin moustache, a black cape with a red lining, one hand on his heart", search: [drawing]}
-face-portiere: {show: "a drawn man of 52, Italian, bald, short beard, a waistcoat and a tie, a large key in his hand, a very serious look", search: [drawing]}
-face-controllore: {show: "a drawn man of 45, Italian, short black curls, a railway cap and a dark jacket, a ticket reader in his hand, a tired and friendly look", search: [drawing]}
-face-dottore: {show: "a drawn man of 60, Italian, short grey beard, thick glasses, a white coat, a stethoscope round his neck, a finger that points to a chair", search: [drawing]}
-face-archivista: {show: "a drawn woman of 49, Italian, red short hair, glasses on a chain, a grey cardigan, a telephone at her ear and a tower of film cans behind her", search: [drawing]}
-face-rosa1: {show: "a drawn woman of 36, Italian, dark curls, much make-up, big sunglasses pushed up, one hand on her heart, a smile that is too sure", search: [drawing]}
-face-rosa2: {show: "a drawn woman of 55, Italian, a long blonde wig that sits crooked, short dark hair under it, arms wide open, mouth open to act", search: [drawing]}
-face-pina: {show: "a drawn woman of 39, Italian, black hair under a blue scarf, blue work clothes, a wrench in one hand, one ear against a wall", search: [drawing]}
-face-porta: {show: "a drawn round glass door of a bank with a small loudspeaker and a red light, nobody in it", search: [drawing]}
-face-impiegata: {show: "a drawn woman of 50, Italian, short dark curls, reading glasses on her nose, a blue jacket, a stamp in her hand, behind a glass counter", search: [drawing]}
-face-zia: {show: "a drawn woman of 60, Chinese, permed short black hair, a red silk jacket, eyebrows up, a cup of tea in one hand and one finger up", search: [drawing]}
-face-teresa: {show: "a drawn woman of 55, Italian, straight grey hair to the chin, a dark blue suit, a thick folder held in both arms, one eyebrow up, lips closed", search: [drawing]}
-face-vigile: {show: "a drawn man of 40, Italian, short brown beard, a white police cap and a dark blue jacket, a small book open in one hand, the other hand up to say stop", search: [drawing]}
-face-giornalista: {show: "a drawn man of 34, Italian, short fair hair, round glasses, a light raincoat, a pencil behind his ear, a small notebook in his hand, already turned to go", search: [drawing]}
-face-professoressa: {show: "a drawn woman of 47, Italian, long brown hair with a pencil in it, a green jacket, a red pen in her hand, a strict look with a small smile", search: [drawing]}
-face-pubblicitario: {show: "a drawn man of 36, Italian, dark hair tied back, a white shirt and a thin yellow scarf, a small cup of coffee held up to the light, a smile that sells it", search: [drawing]}
 face-ada: {show: "a drawn woman of 70, Italian, short white hair wet from the rain, a beige raincoat, a handbag held in front of her, one finger pointing", search: [drawing]}
 face-direttrice: {show: "a drawn woman of 51, Italian, red hair pinned up, a black dress and a long green scarf, a small stack of cards in one hand, a warm smile", search: [drawing]}
 face-passeggera: {show: "a drawn woman of 62, Italian, grey hair in a bun, a flowered blouse, a large paper bag open in both hands, a strict look that says eat", search: [drawing]}
 face-passeggero: {show: "a drawn man of 48, Italian, round face, a brown moustache, a cap and a light jacket, a steaming paper cone in his hand", search: [drawing]}
 face-sindaca: {show: "a drawn woman of 49, Italian, short wavy dark hair with one grey curl, a red jacket, a pen already open in her hand, a quick smile, a paper that she has not read", search: [drawing]}
+face-turista: {show: "a drawn woman of 52, Italian, short straight blonde hair, a white sun hat, a small backpack, one finger on a closed guide book, an honest and curious look", search: [drawing]}
