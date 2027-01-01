@@ -7,6 +7,9 @@ title: Japanese for English speakers
 subtitle: The bathhouse next door
 state: draft
 cover: cover
+charts:
+  - {kind: hiragana, title: Hiragana, about: "The small numbers show where each stroke starts, in order. A sound in brackets belongs to an old sign that you meet only in names."}
+  - {kind: katakana, title: Katakana, about: "The small numbers show where each stroke starts, in order. A sound in brackets belongs to an old sign that you meet only in names."}
 people:
   emma: {name: Emma, age: 29, voice: f1, about: "*エマ*. She draws for children's books and lives next to a bathhouse in Tokyo. Her own bath is broken. She says *はい*, \"yes\", also when she did not understand. She told her mother that she speaks Japanese."}
   haru: {name: Haru, age: 22, voice: m1, about: "*はる*. He helps at the bathhouse and studies in the daytime. He wants to go far away for a year, and he cannot say it at home."}
