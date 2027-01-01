@@ -1,6 +1,6 @@
 # The third German book: Gut aufgehoben
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *Zu wenig Salz*. No unit is written. The place, the kind of German, the three signs and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *Zu wenig Salz*. Units 1 to 6 are written. The place, the kind of German, the three signs and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
 
 Level B1 has 36 units in two books, `b1-1`, *Gut aufgehoben*, and `b1-2`, which has no title yet. This file plans only `b1-1`. The last section says what is left for `b1-2`.
 
@@ -163,7 +163,20 @@ The story runs from Monday 30 March to Monday 22 June. Units 6, 12 and 18 review
 
 The cast keeps its voices: Mai f1, Jana f2, Amara f3, Helga f4, Lotte f5, Herr Kowalski m1, Ionuț and Herr Brandt m2, Emil m3. Helga and Lotte speak with each other in many units, so these two must be easy to tell apart. Tarek needs a fourth male voice. If there is none, he takes m2 and is never in one talk with Ionuț or Herr Brandt. Frau Wendt takes f2 and speaks only with Mai. Doktor Yılmaz takes f4, and Nele f3. The audio tool has no German voices yet. A voice made for the German of Germany must not play Vienna or Zurich.
 
-New faces: Tarek, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
+New faces: Tarek, Hanna, Hannes, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
+
+## What units 1 to 6 fixed for the later units
+
+- Number 42 stood in the *Schaufenster* from Monday. It was sold at 6:12 for 4.80 euros, the price of a normal loaf, and the receipt says only *Kasse 1*. Jana hung a sign outside for half an hour.
+- Helga and Lotte baked the loaf together 50 years ago. A dog stole it once and brought it back after three minutes. It went to Vienna with Lotte. Helga says that she has missed it, and then: *Das Brot auch.* Emil has knocked on it and knows that it is hollow. When he says so, Lotte offers coffee.
+- Lotte wears Helga's dressing gown, with forty yellow ducks. Somebody offers coffee each time a question comes too near: Lotte in unit 2, Mai three times in unit 4. Emil has written it down: *Drei Kaffee. Zufall?*
+- Frau Berger saw the whole sale and began to say so in unit 3. Mai gave her cake. Nobody has asked her again.
+- The shop door now opens to the outside, and one must pull. Ionuț did it: *Die Ladentür wurde repariert.*
+- The contract of Tarek ended on Tuesday 31 March. He came on Thursday for his tools, and he looks for something better. The notebook of Mai has the word *aufheben*, without a meaning beside it.
+- The shelf in the yard is Hanna Kern's. Hannes Krüger quarrels with her about bananas. In their street are eleven names with H, and Herr Brandt does not live there. Hannes spoke of *ein Herr, dem immer alles zu weich ist*, and nobody asked for his name. Mai was already at Heike's door.
+- The letter of Herr Brandt stands whole in unit 6. He signs *Ihr Brandt*, without a first name. The loaf stands between cactus 20 and 21, and number 17 has grown. He asks for an answer. Jana has crossed out his Friday loaf, and she never saw the letter itself, only the envelope.
+- Jana must not say *wurde* without *von* about the theft, because she did not do it. She says *jemand*.
+- Voices: Frau Berger and Hanna have f3, as Amara has, and Hannes has m1, as Herr Kowalski has. None of them is in one talk with the other person of that voice.
 
 ## Sources, opened in December 2026 and January 2027
 
@@ -175,6 +188,7 @@ New faces: Tarek, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
 - **The second copy**: the Handwerkskammer zu Leipzig has a page to order one, [Bestellung von Zweitschriften](https://www.hwk-leipzig.de/artikel/bestellung-von-zweitschriften-3,0,8041.html), for the certificate of a master too. It asks for papers that show who one is. Frau Wendt and the chamber of the book are invented. Do not use the real name.
 - **The shelf for food**: Wikipedia, [Foodsharing.de](https://de.wikipedia.org/wiki/Foodsharing.de). It calls the open shelves *Fairteiler*. The shelf of the book is invented, and its list too.
 - **Found things**: Wikipedia, [Fundbüro](https://de.wikipedia.org/wiki/Fundbüro), if unit 2 or 5 needs an office for them.
+- **Units 1 to 6**: Wikipedia, [Präteritum](https://de.wikipedia.org/wiki/Präteritum), [Fahrradhelm](https://de.wikipedia.org/wiki/Fahrradhelm), [Foodsharing.de](https://de.wikipedia.org/wiki/Foodsharing.de) and [Grußformel](https://de.wikipedia.org/wiki/Grußformel_%28Korrespondenz%29).
 
 ## To check before writing
 
