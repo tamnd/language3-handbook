@@ -1,0 +1,37 @@
+name: es-from-en-b2-1
+target: es
+learner: en
+level: B2
+own_name: Español
+title: Spanish
+subtitle: "Dicen que se casan"
+state: draft
+cover: cover
+# The voices speak the Spanish of Mexico City, also Hà. Rocío speaks the Spanish of Madrid, Lautaro that of Buenos Aires and Chayo that of Veracruz.
+# A core book: the text is in Spanish only. English stands only for the meaning of a word and in a gloss.
+narrator: ofelia
+about: "Este libro enseña el español de la Ciudad de México. Cada unidad tiene una línea sobre lo que cambia en España. Es el quinto libro, y casi todo está en español: el inglés solo explica palabras. La historia empieza unos días después del cuarto. La colonia Santa María la Ribera existe. La calle Mango, la radio, los periódicos y las personas son inventados."
+people:
+  beto: {name: Beto, age: 42, voice: m2, about: "Tiene un puesto de tacos en la esquina. Sabe guardar un secreto. Su marca es de once minutos."}
+  memo: {name: Memo, age: 43, voice: m2, about: "Antes compraba cosas viejas. Ahora es técnico en Estudio Luna. Contesta todo lo que le preguntan, y nada más."}
+  fermin: {name: Fermín, age: 70, voice: m1, about: "Repara cualquier cosa en una tarde. Para hablar de lo que siente necesita más tiempo. Unos treinta años."}
+  ofelia: {name: Ofelia, age: 73, voice: f3, about: "Vende papel y lápices, y es la Voz de la radio. Encuentra todos los errores de un texto, menos el más grande."}
+  ha: {name: Hà, age: 29, voice: f2, about: "Técnica de sonido. Volvió a Huế, donde siempre es unas horas más tarde. Por eso se entera de todo desde mañana."}
+  abril: {name: Abril, age: 24, voice: f1, about: "Hace el programa de las ocho. Le gustan las historias buenas, y le cuesta corregirlas."}
+  nacho: {name: Don Nacho, age: 53, voice: m3, about: "Cuida la radio de noche. No ve, pero oye hasta lo que la gente no termina de decir."}
+  nina: {name: Luz María, age: 9, voice: f1, about: "Tiene un lápiz rojo y buena memoria. Los adultos hablan delante de ella como si no tuviera orejas."}
+  marisol: {name: Marisol, age: 48, voice: f3, about: "Es la mamá de Abril. En su cocina siempre hay café, noticias y jabón."}
+  reyes: {name: Señora Reyes, age: 46, voice: f1, about: "Vende fruta en la calle donde nació. Si está contenta, la regala."}
+  chayo: {name: Chayo, age: 75, voice: f3, about: "Fue maestra en Veracruz. Solo llama por teléfono cuando es importante, así que llama cada día."}
+  lautaro: {name: Lautaro, age: 41, voice: m2, about: "Panadero de Buenos Aires. Tiene una clienta que escucha muy bien. Demasiado bien."}
+  rocio: {name: Rocío, age: 42, voice: f1, about: "Actriz de Madrid. Lee las noticias en voz alta, con todos los personajes."}
+  eusebio: {name: Don Eusebio, age: 85, voice: m2, about: "Apunta en un cuaderno la fecha de todo. Su cuaderno nunca se equivoca. Él, a veces."}
+  tere: {name: Tere, age: 57, voice: f3, about: "Lleva veinte años en Estudio Luna. Hace quince quiso irse y se quedó por el café. El café es malísimo."}
+  fabiola: {name: Fabiola, age: 36, voice: f1, about: "Organiza bodas. Habla de todo en pequeño: la bodita, el pastelito. La cuenta nunca es pequeña."}
+  doctora: {name: La doctora, age: 38, voice: f1, about: "Es la médica de Fermín. Se entera de la salud de la calle por la farmacia, y del resto también."}
+  paz: {name: Señora Paz, age: 64, voice: f3, about: "Es la dueña de la casa de la radio. Cuando algo le gusta, se pone roja. Con los contratos se pone seria."}
+  julian: {name: Julián Paz, age: 33, voice: m3, about: "Sobrino de la señora Paz. Vende casas y dice la verdad sobre los techos. Por eso vende pocas."}
+  jefe: {name: Señor Luna, age: 59, voice: m1, about: "Es el dueño de Estudio Luna. Colecciona silencios y habla de dos en dos palabras. Tres ya son un discurso."}
+  jimena: {name: Jimena, age: 21, voice: f2, about: "Estudia sociología. Tiene una pregunta para cada persona y una tabla para cada pregunta."}
+  visitante: {name: Una visitante, age: 51, voice: f1, about: "Vino en autobús para ver a los novios. Del diario lee la primera página y el horóscopo."}
+  nora: {name: Nora, age: 40, voice: f3, about: "Es maestra. Resume cualquier pelea en dos frases, y las dos partes se ofenden un poco."}

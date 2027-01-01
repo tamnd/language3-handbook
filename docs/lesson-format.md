@@ -5,12 +5,14 @@ A lesson is one Markdown file. The program in `press/` makes the PDF, the EPUB a
 ## The files
 
 - `books/<target>/<learner>/<level>/book.yaml`: the title, the level, the people and the voices of the book.
-- `books/<target>/<learner>/<level>/NN.md`: unit NN.
+- `books/<target>/<learner>/<level>/NN.md`: unit NN, complete.
+- `books/<target>/<learner>/<level>/NN.txt`: unit NN of an edition for other learners. It has only the translations of the texts of the core. Read [editions.md](editions.md) before you write one.
+- `learners/<learner>/words.txt`: the translations that all books for these learners share.
 - `pictures/<target>/<name>.yaml` or `pictures/all/<name>.yaml`: the record of a drawing, with the person who made it, the licence and the source.
 - `pictures/<target>/wanted.yaml`: the people of the book, and the icons for things that one can see. The books have no photos. A person without a drawing has a quiet outline of a head.
 - `audio/<name of the book>/NN-NN.m4a`: the sound of a track. A program makes it. It is not in git.
 
-The versions of a unit for different learners have the same dialogues and the same story, and a check compares them. The new words are the same too. The exercises, the pairs of sounds and the explanation are for the learner of that version: a speaker of Vietnamese has other problems with English than a speaker of Chinese.
+The versions of a unit for different learners have the same dialogues and the same story, and a check compares them. The new words are the same too. The first version is the core, and the other versions follow its exercises and its explanation. A tip, a pair of sounds or a mistake can be for the learner of one version only: a speaker of Vietnamese has other problems with English than a speaker of Chinese. An edition replaces these blocks.
 
 ## The head
 
@@ -27,7 +29,9 @@ covers: [a1-greet, a1-name]
 
 `covers` names what the unit teaches, with the short names from [levels/](../levels/README.md). `python -m press.levels` looks at it.
 
-`title` is in the target language. `subtitle` and `goals` are in the language of the learner. A goal is a thing that the learner can do.
+`title` is in the target language. `subtitle` and `goals` are in the language of the learner. A goal is a thing that the learner can do. Put a title or a goal with a colon between two `"`, or it is not text in YAML.
+
+From B2 a book can have one text for all learners. Then the subtitle, the goals, the instructions, the items, the notes and the culture are in simple sentences of the target language, and a talk and the title of a story have no translation. Only the meanings of words, the glosses, the block `mistake` and at most one line for a hard rule are in the language of the learner.
 
 ## The text
 
@@ -40,7 +44,7 @@ One paragraph is one line. `## skill: Title` starts a step of the unit, for exam
 | `_word_` | italic text |
 | `{日本\|にほん}` | the reading above the signs |
 | `___` | a gap to fill |
-| `[text](https://...)` | a link |
+| `[text](https://...)` | a link; its address can have a pair of brackets |
 
 Lists start with `- ` or `1. `. A table is a normal Markdown table.
 
@@ -52,18 +56,18 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | --- | --- | --- |
 | `first` | normal text | one guess before unit 1 starts |
 | `recall` | `situation \| answer` | the start of each unit from unit 2: four questions about older units. From level A2 it can also stand in unit 1, after `first`, with questions about the book before. The answers go into the key |
-| `talk Title` | `person: line \| meaning \| word = gloss; word = gloss` | a dialogue. The person is a key of `people` in `book.yaml`. Gloss each word that is new |
+| `talk Title` | `person: line \| meaning \| word = gloss; word = gloss` | a dialogue. The person is a key of `people` in `book.yaml`. Gloss each word that is new. In books of the levels B2, C1, C2, F3 and F4, and in a book with `lines: target` in `book.yaml`, a line has no meaning: `person: line` or `person: line \| \| word = gloss` |
 | `words Title` | `word (reading) \| meaning \| example \| picture` | new words. The example has the target language between stars. The picture is the name of a record |
 | `big` | normal text | one idea in very large letters. The last line is small |
 | `note Title` | normal text | a warning or a piece of advice |
 | `pattern` | `part \| part \| part`, then the meanings of the parts, then lines `+ part \| part \| part` | the plan of a sentence with parts that you can change. A part can be empty, for example `+ \| part \| part` or `+ part \| \| part` |
-| `ladder` | `word \| meaning \| note` | words in an order, for example from polite to close |
+| `ladder` | `word \| meaning \| note` | words in an order, for example from polite to close. A line has at most three parts |
 | `examples` | `sentence \| meaning` | sentences for a rule |
 | `mistake` | `no: ...`, `yes: ...`, `why: ...` | a mistake that this learner makes |
 | `tones` | `word \| meaning \| name \| heights` | tones. The heights are 1 to 5 in time, such as `3 1 4` |
 | `pitch` | `word \| meaning \| parts with spaces \| H and L` | the pitch of a Japanese word, such as `はし \| bridge \| は し が \| LHL` |
 | `signs Title` | `sign \| reading \| meaning \| help for the memory \| words with it` | Chinese characters and kanji |
-| `strokes Title` | `sign \| sound \| meaning \| help`, then `word: word \| reading \| meaning` or `hand: sentence \| reading \| meaning` | how to write 2 to 6 signs, stroke by stroke. Only for Chinese, Japanese and Sindarin |
+| `strokes Title` | `sign \| sound \| meaning \| help \| word with it`, then `word: word \| reading \| meaning` or `hand: sentence \| reading \| meaning` | how to write 2 to 6 signs, stroke by stroke. Only for Chinese, Japanese, Korean and Sindarin |
 | `say` | `word \| word` | pairs to say. Only the first line can have no ` \| `: it is the instruction |
 | `try` | an exercise | one to four questions at once after new things |
 | `exercise Title` | an exercise | the practice part |
@@ -71,7 +75,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `song Title \| meaning of the title` | `line \| translation`, with an empty line between two verses, then `by: maker, licence` | a short song or poem that is free, with 2 to 16 lines. The translation stands beside each line, and the sound has a pause for breath after each line |
 | `culture Title` | normal text | the page about life |
 | `role` | the name of a card, then lines `- ` | two cards for two people who play the scene |
-| `real kind \| title` | `text \| second part` | a thing from life. The kind is `sign`, `menu`, `chat`, `ticket` or `note`. In a menu the second part is the price. In a chat a line with ` \| me` is from the reader. A sign is one panel: the title stands small above the lines, and it goes away if the first line says the same |
+| `real kind \| title` | `text \| second part` | a thing from life. The kind is `sign`, `menu`, `chat`, `ticket` or `note`. In a menu the second part is the price. In a chat a line with ` \| me` is from the reader. A sign is one panel: the title stands small above the lines, and it goes away if the first line says the same. The meanings of words stand after the text or after the second part, for example `text \| word = meaning`, and the press puts them in small letters below the text |
 | `write Title` | normal text, `start: ...`, `lines: 4`, `= an example` | a text to write by hand. The example goes into the key |
 | `puzzle Title` | `word \| meaning` | a square of letters with 5 to 8 hidden words. The program makes the square. For Chinese and Japanese the words have two or more signs, or use kana. In Hindi and Khmer a square has one whole written sign |
 | `smile Title` | normal text | one funny true thing. At most one in a unit |
@@ -93,7 +97,7 @@ hand: 我叫小兰。 | Wǒ jiào Xiǎolán. | I am Xiaolan.
 :::
 ```
 
-The program draws each sign large with a number at the start of each stroke, one small picture for each stroke, and a line of practice squares. The sound is necessary. For kana the meaning is a word with the sign, as `はは = mother`. The help has at most eight words. A `word` line gives a word to trace, so each sign in it needs data. A `hand` line shows a word or a short sentence as a person writes it, and a line to copy it.
+The program draws each sign with a number at the start of each stroke, one small picture for each stroke, and practice squares. A sign is low, and it grows if the page has room. The sound is necessary. The help has at most eight words, and it does not say what the pictures show. The last field is an example, as `はは = mother`, and you can leave it out. A `word` line gives a word to trace, so each sign in it needs data. A `hand` line shows a word or a short sentence as a person writes it, and a line to copy it.
 
 In Sindarin the first field is the name of the letter or of the vowel mark, and the last field of a `word` or a `hand` line gives the letters in their order. ` / ` stands between two words.
 
@@ -104,6 +108,13 @@ the mark for e | e | | One short stroke. Pull it up.
 word: mellon | a friend | malta, lambe with e and the line inside, númen with o
 hand: mellon nín | my friend | malta, lambe with e and the line inside, númen with o / númen, ára with i, númen
 :::
+```
+
+A script can also have a table at the end of the book, after the word list. Write it in `book.yaml`. The kinds are `hiragana` and `katakana`:
+
+```yaml
+charts:
+  - {kind: hiragana, title: Hiragana, about: "The small numbers show where each stroke starts, in order."}
 ```
 
 [strokes.md](strokes.md) has the names of the letters, the form of the data, and the way to add a sign.
@@ -118,7 +129,7 @@ A unit has six steps, always in this order. Each step trains one skill, takes 10
 4. `## build`: one rule, and at most one small second rule. The examples come first (`pattern`, `ladder`, `examples`), then the rule in one line. One `mistake` that this learner makes. One exercise.
 5. `## speak`: the second scene, with something new that goes a little further. Then one or two sounds with `tones`, `pitch` or `say`, and `role` cards to play.
 6. `## read`: one `real` thing from life with two or three questions, and the `story` of 50 to 120 words with a small surprise at the end, and a `try`. One line asks the learner to read or say a known text again, faster.
-7. `## write`: write what you hear, a `real chat` or note as a model, and `write` for a short own text. In Chinese, Japanese and Sindarin also `strokes`, with 2 to 6 signs of the unit in each block. Use `signs` only for a sign that the learner reads and does not write yet: a sign stands in one of the two, not in both.
+7. `## write`: write what you hear, a `real chat` or note as a model, and `write` for a short own text. In Chinese, Japanese, Korean and Sindarin also `strokes`, with 2 to 6 signs of the unit in each block. Use `signs` only for a sign that the learner reads and does not write yet: a sign stands in one of the two, not in both.
 8. `culture`: one page about life, with facts that are true, and `sources` after it if the facts need them.
 9. `task`, `can` and `next`. The last line of `next` makes the reader want to know what happens.
 

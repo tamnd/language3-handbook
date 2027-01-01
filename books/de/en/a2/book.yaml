@@ -24,10 +24,12 @@ people:
   vermieter: {name: Vermieter, voice: m2, about: "A man with a room to let. He says that the room is quiet."}
   berger: {name: Frau Berger, voice: f3, about: "She has bought her bread here for fifty years, and she knows why Lotte left."}
   otto: {name: Herr Otto, voice: m1, about: "He stands behind Frau Berger in the queue. He knows better."}
-  stimme: {name: Stimme, voice: f4, about: "A friendly voice on the phone."}
+  stimme: {name: Stimme, voice: f5, about: "A friendly voice on the phone."}
   schalter: {name: Am Schalter, voice: m2, about: "The man at the ticket desk. One number, one question, one answer."}
   zug: {name: Stimme im Zug, voice: f2, about: "The voice in the train. It is always friendly, and always late."}
   fahrer: {name: Busfahrer, voice: m1, about: "The driver of the last bus. He likes his coffee hot."}
   ueli: {name: Ueli, age: 70, voice: m1, about: "From Zurich, and long in Vienna. He plays cards with Lotte and never locks his Velo."}
   verkaeuferin: {name: Verkäuferin, voice: f2, about: "She sells bread in Vienna. She knows two words for a bag and hears only one."}
-  lotte: {name: Lotte, age: 80, voice: f4, about: "Lotte Lindner, in Vienna for 35 years. She finds too much salt in everything, and she never writes first."}
+  lotte: {name: Lotte, age: 80, voice: f5, about: "Lotte Lindner, in Vienna for 35 years. She finds too much salt in everything, and she never writes first."}
+  brandt: {name: Herr Brandt, age: 72, voice: m2, about: "He owns the house of the bakery. He writes letters of three pages and is afraid of the telephone."}
+  lehrerin: {name: Lehrerin, voice: f2, about: "The teacher at the school for bakers. She wants a number."}

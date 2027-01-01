@@ -1,0 +1,20 @@
+name: ja-from-vi-a2
+target: ja
+learner: vi
+level: A2
+own_name: 日本語
+title: Tiếng Nhật cho người Việt
+subtitle: Bức tường bên kia
+state: draft
+cover: cover
+about: "Từ cuốn này, chữ Hán nào bạn đã học đọc thì trong truyện, thư, tin nhắn và bài bạn tự viết không còn phiên âm ở trên nữa. Hội thoại, bảng từ và bài tập vẫn còn. Trong bảng từ, động từ đứng ở thể ngắn, thể lịch sự nằm trong ngoặc. Âm Hán Việt in nghiêng trong ngoặc. Nhà tắm, con phố và các nhân vật đều do chúng tôi nghĩ ra."
+people:
+  emma: {name: Emma, age: 29, voice: f1, about: "*エマ*. Chị vẽ tranh cho sách thiếu nhi, nhà ở ngay cạnh một nhà tắm công cộng tại Tokyo. Chị vẫn hay *はい*. Chỉ khác là bây giờ chị hiểu mình vừa nhận lời chuyện gì."}
+  haru: {name: Haru, age: 22, voice: m1, about: "*はる*. Cậu sang York một năm, ở căn phòng cũ của Emma. Thư nào cậu cũng viết là mọi thứ ổn cả, y như bà."}
+  tanaka: {name: Tanaka, age: 71, voice: f2, about: "*{田中|たなか}さん*. Nhà tắm là của bà. Việc gì bà cũng quyết một mình rồi mới báo. Sổ sách của bà bao giờ cũng lệch một chút."}
+  mori: {name: Mori, age: 74, voice: m2, about: "*{森|もり}さん*. Ông là người vẽ ngọn núi trên tường phòng nữ. Chiều nào ông cũng là khách đầu tiên, và ông nói câu nào cũng ngắn ngủn."}
+  ruth: {name: Ruth, age: 61, voice: f3, about: "*ルース*. Mẹ của Emma, từ York sang chơi. Bà làm ở ngân hàng. Bà biết đúng một từ tiếng Nhật và dùng nó cho mọi chuyện."}
+  tsuruta: {name: Tsuruta, age: 55, voice: f3, about: "*{鶴田|つるた}さん*. Cô bán cá bên kia đường. Cô nói to, nói nhanh, và chuyện gì cũng chắc như đinh đóng cột."}
+  kumada: {name: Kumada, age: 40, voice: m2, about: "*{熊田|くまだ}さん*. Anh rất to, còn con chó *チビ* của anh thì bé tí. Người ta hay sợ nhầm."}
+  kameda: {name: Kameda, age: 78, voice: m3, about: "*{亀田|かめだ}さん*. Ban ngày ông là bác sĩ. Buổi tối ông là một người đội chiếc khăn nhỏ trên đầu."}
+  ekiin: {name: Nhân viên nhà ga, age: 45, voice: m3, about: "Anh làm ở nhà ga. Chuyến tàu nào anh cũng biết, nhưng hỏi gì anh chỉ đáp đúng điều ấy."}

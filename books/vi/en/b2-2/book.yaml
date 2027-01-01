@@ -1,0 +1,39 @@
+name: vi-from-en-b2-2
+target: vi
+learner: en
+level: B2
+own_name: Tiếng Việt
+title: Vietnamese for English speakers
+subtitle: See you tomorrow
+state: draft
+cover: cover
+people:
+  anna: {name: Anna, age: 31, voice: f1, about: "She came from England and stayed. She carries words from one side to the other, and she adds nothing. Now a whole novel lies in her hands, and a secret in it."}
+  tu: {name: Cô Tư, age: 57, voice: f3, about: "She sells bread and asks everybody where they go. Nobody has ever asked her why she asks."}
+  lien: {name: Liên, age: 57, voice: f2, about: "She has written a novel in Australia, 212 pages, about an alley that she left as a child. She has an answer, and she has carried it for a long time."}
+  maiuc: {name: Mai, age: 31, voice: f2, about: "Her name has two meanings, and she has known it since the last day of the old year. She reads her mother's handwriting better than anybody."}
+  minh: {name: Minh, age: 41, voice: m1, about: "He had the only café, and now he wants to have the best. When something is important, he turns off the coffee machine."}
+  hanh: {name: Chị Hạnh, age: 39, voice: f1, about: "She is married to Minh, and Mét is their second daughter. She asks five questions, and then a paper has no more secrets."}
+  bay: {name: Chú Bảy, age: 59, voice: m1, about: "He argues for each side, and with pleasure. Then a page of a novel speaks of his own house, and it is no longer a pleasure."}
+  basau: {name: Bà Sáu, age: 79, voice: f2, about: "The mother of Hạnh. She never calls anybody. One evening she calls the radio."}
+  thao: {name: Thảo, age: 28, voice: f2, about: "The reporter from Huế. She says what she knows, and she also says what she does not know."}
+  hai: {name: Bác Hai, age: 61, voice: m1, about: "The brother of cô Tư. He speaks as people speak in the north, and one word is often enough for him."}
+  hoa: {name: Hoa, age: 36, voice: f3, about: "She loves rules, tables and coloured pens. She has a table for the meanings of a word too."}
+  ben: {name: Ben, age: 23, voice: m1, about: "He asks what the others only think. That helps more often than it hurts."}
+  duy: {name: Duy, age: 33, voice: m2, about: "He speaks for the company, and he now sits down when he eats."}
+  tram: {name: Trâm, age: 27, voice: f2, about: "She rents a room at chú Bảy's. She hears through the wall when he cannot sleep."}
+  ti: {name: Tí, age: 8, voice: f1, about: "The son of chị Thu. He sells information, and he knows who hides what, and where."}
+  leo: {name: Leo, age: 9, voice: f2, about: "The grandson of cô Tư, in Australia. His school teaches him to be polite in Vietnamese. He finds that this is only half of a language."}
+  yen: {name: Chị Yến, age: 35, voice: f1, about: "The daughter of cô Tư and the mother of Leo. She has not come home for eleven years. Nobody has asked her why, and she has noticed it."}
+  nga: {name: Cô Nga, age: 50, voice: f3}
+  ba: {name: Bác Ba, age: 58, voice: m2, about: "The second brother lives in Huế. He reads so slowly that a person in a novel needs a whole chapter to fall."}
+  vu: {name: Vũ, age: 24, voice: m1}
+  phuc: {name: Phúc, age: 21, voice: m1, about: "He once forgot the last line of a song on a train. Now he has a stage, a guitar and a cable."}
+  nhan: {name: Cô Nhàn, age: 70, voice: f2, about: "She teaches cải lương and has forbidden the cable. Her highest praise has one syllable, and it does not sound like praise."}
+  lanh: {name: Bà Lành, age: 71, voice: f3, about: "She makes up the lines that others forget. This time she forgets something herself, or so she says."}
+  thu: {name: Chị Thu, age: 45, voice: f3, about: "The mother of Tí. She sells clothes for school, and she does not complain. That is how one line of a report stays empty."}
+  toan: {name: Anh Toàn, age: 40, voice: m2}
+  khoa: {name: Khoa, age: 37, voice: m2, about: "He measures bridges, and today he measures trays. He says only what is on the paper. Then he takes off his watch."}
+  ut: {name: Cô Út, age: 47, voice: f3, about: "The youngest of the four. She speaks for the side of the bride, and she says everything but what she wants."}
+  mekhoa: {name: Mẹ Khoa, age: 62, voice: f1, about: "She comes from Đà Nẵng with six red trays. She is too polite to say that six are enough."}
+  loa: {name: Loa, voice: f2}

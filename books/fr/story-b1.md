@@ -1,6 +1,6 @@
 # The third French book: Point de doute
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *Le passé composé*. Units 1 to 12 are written. The place, the kind of French, the rules of the sound and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *Le passé composé*. All 18 units are written. The place, the kind of French, the rules of the sound and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
 
 Level B1 has 36 units in two books, `b1-1`, *Point de doute*, and `b1-2`, *Reviens, Josette* (a working title). This file plans only `b1-1`. The last section says what is left for `b1-2`.
 
@@ -158,7 +158,18 @@ The mark is not in Unicode, so a normal font does not have it. The units need a 
 - **The flight** from Marseille to Montréal on a Sunday, and what Josette needs to get in. She must have the paper for it before unit 18, so let her ask Madame Fabre for a passport in unit 13, "for the cat".
 - **Names.** Inès Carle, *Monsieur Roumestan*, *docteur Lormel*, Madame Perrin, the radio and the paper are invented. One search each on 31 December 2026 found no journalist with the name Inès Carle, but a person in another trade has it, and no expert with the name Roumestan. The first plan had another name for the expert. A real expert for old books has it, so it is gone. The name comes from a novel by Alphonse Daudet, *Numa Roumestan*, about a man of the south who promises much. The first plan called the doctor by another name, too: a real orthopaedic surgeon in Marseille has it as half of his. One search on 1 January 2027 found no surgeon Lormel in Marseille, and no restorer Perrin at the museum in Lyon.
 
+## What units 13 to 18 changed
+
+- **13**: the letter for the site is from Josette, and it says *Elle chante faux.* Madame Fabre is only in the story and has no voice.
+- **14 and 15**: the price of 12 330 € is that of the new quote for the whole roof, so the cheque is exactly the roof. Hugo's message comes on Thursday 15 October.
+- **16**: the six marks are named in a chat: irony, love, conviction, authority, acclamation, doubt. We read them at Ponctuaire and in Wikipédia, not in the book of Bazin.
+- **17**: Simone remembers the sentence, and Josette lays out the thirty-two cards. Madame Costa closes the worst place for 900 euros until spring, and the first orders for the new sign come in.
+- **18**: *Monsieur Roumestan* hears the truth one hour before the programme and not in front of others. He leaves the piece of lead in the shop, and that is how Simone has it at midnight. The flight is *ce matin, à neuf heures*, because it is already Sunday. The last line has the wide space and no mark. Its next line says that somebody rings on a Monday: it is Madame Costa, see the next plan.
+
 ## Not checked
+
+- If a flight leaves at nine on a Sunday. The direct one from Marseille to Montréal leaves about midday, so Josette and Simone take one with a change.
+- If a clock that is put back at three by hand is a thing that shops still do.
 
 - Nobody who grew up with French has read this plan. A person from Québec, one from Dakar, one from Brussels and one from Lausanne must read unit 12.
 - A script compared the words of the table with the lists of the first two books. They are a first choice. A word that a unit does not need can go.
@@ -166,6 +177,14 @@ The mark is not in Unicode, so a normal font does not have it. The units need a 
 - The second book gives 13 July as the evening when Simone left, and its unit 22 does not say that Paul was there. The storm of that evening is new.
 - `story-a2.md` calls the seventh piece "a letter from an alphabet that nobody can name". This stays true for the people. The truth stands here.
 
+## Checked after the book was written
+
+- **The taxi**: 27 km from the old port to the airport, 25 to 35 minutes, with the higher fare of night and Sunday. A taxi at six for a flight at nine is right.
+- **The papers for Canada**: a visitor from France who comes by plane needs a passport and an electronic permit, which costs 7 Canadian dollars. Most people get it in minutes.
+- **The sale**: a mistake about an essential quality can undo a sale, also if it is the mistake of the seller, and for five years (Code civil, articles 1132 and 1133). If both sides knew that there was a doubt, it can not. The book gives no advice.
+- **The cheque** is good for one year and eight days, so Monsieur Roumestan could still have cashed it.
+- **The hour that comes twice**: we found no page that says that planes avoid it. Unit 18 does not say it any more.
+
 ## What is left for the second book
 
-`b1-2` has units 19 to 36 and no plan yet. Open threads: Josette is in Montréal in the winter, and it is her first journey. She finds out what Simone's life was, and that forty-one years are not a hole in the life of the other one. Who runs the shop? Vy, with a full hand of Riri's work, a roof until spring, and the box on the form still empty. Her father has bought a ticket, one way. Everybody wants the new sign now, and the street has too much doubt: the pharmacy puts it after *OUVERT*. Hugo has found somebody to eat with. *Monsieur Roumestan* has begun to ask questions and can not stop. The song of Simone needs a last line, and this time it is a line for two.
+The plan of `b1-2`, units 19 to 36, is in [story-b1-2.md](story-b1-2.md). This was the list before that plan. Open threads: Josette is in Montréal in the winter, and it is her first journey. She finds out what Simone's life was, and that forty-one years are not a hole in the life of the other one. Who runs the shop? Vy, with a full hand of Riri's work, a roof until spring, and the box on the form still empty. Her father has bought a ticket, one way. Everybody wants the new sign now, and the street has too much doubt: the pharmacy puts it after *OUVERT*. Hugo has found somebody to eat with. *Monsieur Roumestan* has begun to ask questions and can not stop. The song of Simone needs a last line, and this time it is a line for two.

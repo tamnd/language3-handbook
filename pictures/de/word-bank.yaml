@@ -1,0 +1,23 @@
+id: de/word-bank
+file: word-bank.svg
+title: 'Phosphor: bank'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a bank.'
+  vi: 'Biểu tượng: ngân hàng.'
+  zh: 图标：银行。
+people: 'no'
+language: de
+role: icon
+sha256: 0f075e9fb52e6824efc73ae2ff0bc4612354b38b70494eb117cf18975b38faaf
+retrieved: '2026-12-30'

@@ -1,11 +1,15 @@
 """Tests of the JSON files for the online lessons."""
 
+import contextlib
+import io
 import json
 import pathlib
+import sys
 import tempfile
 import unittest
+from unittest import mock
 
-from press import lesson, web
+from press import edition, lesson, web
 from press.book import Book
 
 ROOT = pathlib.Path(__file__).parent.parent
@@ -46,6 +50,10 @@ class Blocks(unittest.TestCase):
     def test_talk(self):
         b = one("::: talk Hello\nanna: Dạ! | Yes! | dạ = yes\n:::")
         self.assertEqual(b["rows"], [{"who": "anna", "text": ["Dạ!"], "meaning": ["Yes!"], "glosses": [{"text": ["dạ"], "meaning": ["yes"]}]}])
+
+    def test_talk_without_a_translation(self):
+        b = one("::: talk Hello\nanna: Dạ! | | dạ = yes\nanna: Chào!\n:::")
+        self.assertEqual([(x["text"], x["meaning"], x["glosses"]) for x in b["rows"]], [(["Dạ!"], [], [{"text": ["dạ"], "meaning": ["yes"]}]), (["Chào!"], [], [])])
 
     def test_words(self):
         b = one("::: words People\n你好 (nǐ hǎo) | hello | *你好！* | hello-1\n:::")
@@ -88,6 +96,11 @@ class Blocks(unittest.TestCase):
         b = one("::: real chat | Lan\nChào!\nChào em! | me\n:::")
         self.assertEqual((b["form"], b["title"], b["rows"]), ("chat", ["Lan"], [{"text": ["Chào!"]}, {"text": ["Chào em!"], "me": True}]))
 
+    def test_the_meaning_of_a_word_in_a_real(self):
+        """The meaning is not the second part of the line."""
+        rows = one("::: real menu | Trà\ntrà đá | 5.000 | đá = ice\ntrà | trà = tea\n:::")["rows"]
+        self.assertEqual(rows, [{"text": ["trà đá"], "second": ["5.000"], "glosses": [{"text": ["đá"], "meaning": ["ice"]}]}, {"text": ["trà"], "glosses": [{"text": ["trà"], "meaning": ["tea"]}]}])
+
 
 class Units(unittest.TestCase):
     def test_all_units(self):
@@ -103,6 +116,25 @@ class Units(unittest.TestCase):
                     for b in data["blocks"]:
                         if b["kind"] == "talk":
                             self.assertEqual(len(b["rows"]), len(data["tracks"][b["track"]]["lines"]))
+
+    def test_an_edition(self):
+        """An edition and its complete text give the same files, and no file has a string of the core."""
+        folders = [x for x in FOLDERS if any(x.glob("[0-9][0-9].txt"))][:1]
+        with tempfile.TemporaryDirectory() as t, contextlib.chdir(ROOT):
+            t = pathlib.Path(t)
+            for folder in folders:
+                with contextlib.redirect_stdout(io.StringIO()), mock.patch.object(sys, "argv", ["edition", str(folder.relative_to(ROOT)), "--out", str(t / "books")]):
+                    edition.main()
+                for source, out in ((str(folder.relative_to(ROOT)), "a"), (str(t / "books"), "b")):
+                    with contextlib.redirect_stdout(io.StringIO()), mock.patch.object(sys, "argv", ["web", source, "--out", str(t / out)]):
+                        web.main()
+                files = sorted(x.relative_to(t / "a") for x in (t / "a").rglob("*.json"))
+                self.assertTrue(files)
+                for x in files:
+                    self.assertEqual((t / "a" / x).read_bytes(), (t / "b" / x).read_bytes(), x)
+                with contextlib.chdir(t), mock.patch.object(sys, "argv", ["web", str(folder), "--out", str(t / "c")]), self.assertRaises(SystemExit) as stop:
+                    web.main()
+                self.assertIn("strings are missing", str(stop.exception))
 
     def test_sound(self):
         book = Book(FOLDERS[0])

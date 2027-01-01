@@ -31,3 +31,7 @@ people:
   leo: {name: Leo, age: 8, voice: f2, about: "Tư 阿姨的孙子，住在澳大利亚。越南语是 Anna 在电话里教的，如今他用越南语给她出主意。"}
   thu: {name: Chị Thu, age: 44, voice: f3, about: "在巷口卖衣服。大家都忘了问的那句，她问了：这两个月，我们家吃什么？"}
   sau: {name: Chú Sáu, age: 50, voice: m2, about: "卖鱼的，话很少。从来没人等他把话想好。Ben 等了，四分钟。"}
+  loc: {name: Chú Lộc, age: 52, voice: m2, about: "当了三十年泥瓦匠。午休时谁的主意也不听，抬起墙来，却像端着一个奶油蛋糕。"}
+  thay: {name: Thầy Phong, age: 45, voice: m2}
+  thao: {name: Thảo, age: 27, voice: f2, about: "从顺化来的记者。上一回，回答全是她自己说的。如今她学会了等。"}
+  lai: {name: Chú Dũng, age: 55, voice: m2, about: "开火车去顺化的司机。汽笛该拉多轻，拉给谁听，他心里有数。"}

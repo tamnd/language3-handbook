@@ -9,6 +9,7 @@ import yaml
 
 from press import guide
 from press.book import AUTHOR
+from press.edition import files, text_of
 from scripts import books
 
 ROOT = pathlib.Path(__file__).parent.parent
@@ -85,7 +86,7 @@ class Books(unittest.TestCase):
                     continue
                 course = ROOT / "books" / p.lang / g.lang
                 course = course if course.is_dir() else course.with_name("en")  # There is no such course yet, and the page says so.
-                text = bare("\n".join(f.read_text(encoding="utf-8") for f in sorted(course.rglob("*.md"))))
+                text = bare("\n".join(text_of(f) for b in sorted(course.glob("*/book.yaml")) for f in files(b.parent)))
                 rows = [r for _, _, xs in p.parts for b in xs if b[:2] == ("draw", "sentences") for r in b[3]]
                 self.assertEqual(len(rows), 10, p.id)
                 self.assertEqual([r[0] for r in rows if bare(r[0]).rstrip(".") not in text], [], p.id)

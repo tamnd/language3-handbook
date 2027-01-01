@@ -35,3 +35,7 @@ people:
   benedito: {name: Seu Benedito, age: 66, voice: m1, about: "He is a fisherman in Vigia. He came for the cake, and he woke up in time."}
   # The voice of Duarte is the Portuguese of Lisbon, not of Brazil.
   duarte: {name: Duarte, age: 45, voice: m1, about: "He is from Lisbon and has a restaurant on a beach of Marajó. He answers each question exactly, and nobody believes him."}
+  nair: {name: Dona Nair, age: 58, voice: f4, about: "She has the scrapyard of her grandfather. She weighs all that comes in, also visitors."}
+  nonato: {name: Seu Nonato, age: 55, voice: m1, about: "He sells ice cream in Belém. He brings his own to each meeting, and nobody votes against him."}
+  graca: {name: Dona Graça, age: 72, voice: f4, about: "She has a boatyard in Abaetetuba. She remembers each boat, and one person."}
+  atendente: {name: Atendente, age: 34, voice: f1, about: "She looks for lost bags at the airport. She asks short questions and gets shorter answers."}

@@ -22,3 +22,7 @@ people:
   pina: {name: Pina, age: 39, voice: f4, about: "The plumber of the town. She hears one drop through a wall, so she records the sound. She makes the rain, too, if somebody brings the water."}
   sconti: {name: Sconti, age: 45, voice: m2, about: "An engineer. He sells everything with thirty per cent off. He gives money for the film, and he wants a tape measure in it."}
   teresa: {name: Teresa Vela, age: 55, voice: f4, about: "A tax adviser in Rome. Her father wrote and directed films, and she reads the rights before the lines. She often says: Direi di no."}
+  vigile: {name: Il vigile, age: 40, voice: m2, about: "The town policeman knows a rule against everything. He is right more often than one would like."}
+  giornalista: {name: Il giornalista, age: 34, voice: m1, about: "He comes from Milan and writes for a newspaper in Lecce. He asks good questions, and he does not wait for the answers."}
+  dottore: {name: Il dottore, age: 60, voice: m1, about: "Doctor Lojacono speaks in commands, and he writes so that nobody can read it. All the town obeys, except the count."}
+  professoressa: {name: La professoressa, age: 47, voice: f4, about: "She teaches Nico Italian. She gave him a 4 for an essay without an end, and she has come to see whether the film has one."}

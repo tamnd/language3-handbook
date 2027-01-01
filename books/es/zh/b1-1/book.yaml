@@ -1,30 +1,25 @@
 name: es-from-zh-b1-1
-target: es
 learner: zh
-level: B1
-own_name: Español
+base: vi
 title: 写给中文读者的西班牙语
 subtitle: 老房子里有人吗？
-state: draft
-cover: cover
-# The voices speak the Spanish of Mexico City, also Hà. In Spain some sounds and words are different: the notes "En España" say which.
-narrator: ofelia
-about: "本书教墨西哥城的西班牙语。每一课有一条“En España”，说说西班牙哪里不同。这是第三本，故事从 A2 结束后的第二天讲起。从这一本起，练习的说明用简单的西班牙语写，需要的地方才用中文。Santa María la Ribera 街区和公园里的铁亭子是真的。芒果街、两家铺子、电台和书里的人物是虚构的。"
+about: 本书教墨西哥城的西班牙语。每一课有一条“En España”，说说西班牙哪里不同。这是第三本，故事从 A2 结束后的第二天讲起。从这一本起，练习的说明用简单的西班牙语写，需要的地方才用中文。Santa María la Ribera 街区和公园里的铁亭子是真的。芒果街、两家铺子、电台和书里的人物是虚构的。
 people:
-  ha: {name: Hà, age: 28, voice: f2, about: "录音师，越南顺化人。现在谁打来电话，她都马上接。所以有一天晚上，她跟三个人约了同一个钟点。"}
-  abril: {name: Abril, age: 23, voice: f1, about: "她快要当配音演员了，还做了一个播客，从头到尾只用一种声音。她盼着房子里有鬼。有鬼，播客才好听。"}
-  fermin: {name: Fermín, age: 69, voice: m1, about: "修理铺的老板。他跟 Ofelia 说话用 *tú*，每次说到这个字，都要停一下。他告诉整条街，他不担心。"}
-  ofelia: {name: Ofelia, age: 72, voice: f3, about: "在隔壁卖纸和笔。从前，她是 Radio Tres Calles 的那个声音。谁的信她都要改错，买房子的人写来的也不例外。"}
-  beto: {name: Beto, age: 41, voice: m2, about: "街角塔可摊的老板。什么消息都先到他的摊子上，吃完两个塔可再接着传。"}
-  nacho: {name: Don Nacho, age: 52, voice: m3, about: "他住在几条街以外，每天晚上在 Beto 的摊子上吃饭。你问什么，他答什么，一个字也不多。"}
-  mostrador: {name: La empleada, age: 34, voice: f1, about: "机场托运柜台的职员。她什么都称，连祝福也称。"}
-  pasajero: {name: El pasajero, age: 55, voice: m2, about: "他在 Hà 旁边坐了十四个小时。飞机还没动，他就开始晕了。"}
-  memo: {name: Memo, age: 42, voice: m2, about: "开卡车收旧货。他话很少。可从别人那儿听来的事，他说得特别肯定。"}
-  marisol: {name: Marisol, age: 45, voice: f3, about: "Abril 的妈妈。她给整条街做饭。她说她从来不夸张，这句话她说得多了一点。"}
-  agente: {name: El agente, age: 36, voice: m2, about: "房屋中介。在他眼里，每个地方都有优点。没有屋顶，就有天空。"}
-  duena: {name: La dueña, age: 48, voice: f1, about: "第六个铺面的房东。她要押金，要担保人，还要有人解释一下那两半椰子壳。"}
-  abuela: {name: La abuela, age: 81, voice: f3, about: "Hà 的奶奶，住在顺化。她说的是越南语，书里的西班牙语是 Hà 转述的。每天晚上，她都在窗边留一盏灯。"}
-  tere: {name: Tere, age: 49, voice: f3, about: "在 Estudio Luna 工作了二十年。她一个人说两个人的话：她自己的，和 Luna 先生的。"}
-  jefe: {name: Señor Luna, age: 58, voice: m1, about: "Estudio Luna 的老板。他卖给电影的是安静。他说话太少，谁想听见“可以”，就听成“可以”。"}
-  arquitecto: {name: El arquitecto, age: 40, voice: m2, about: "他画得很漂亮。他的图纸上一个人也没有，所以哪儿都安静。"}
-  nina: {name: Luz María, age: 8, voice: f1, about: "她有一张嫌疑人名单，和一支从 Ofelia 那儿借来的红铅笔。一行字写得下的事，她才信。"}
+  ha: {about: 录音师，越南顺化人。现在谁打来电话，她都马上接。所以有一天晚上，她跟三个人约了同一个钟点。}
+  abril: {about: 她快要当配音演员了，还做了一个播客，从头到尾只用一种声音。她盼着房子里有鬼。有鬼，播客才好听。}
+  fermin: {about: 修理铺的老板。他跟 Ofelia 说话用 *tú*，每次说到这个字，都要停一下。他告诉整条街，他不担心。}
+  ofelia: {about: 在隔壁卖纸和笔。从前，她是 Radio Tres Calles 的那个声音。谁的信她都要改错，买房子的人写来的也不例外。}
+  beto: {about: 街角塔可摊的老板。什么消息都先到他的摊子上，吃完两个塔可再接着传。}
+  nacho: {about: 他住在几条街以外，每天晚上在 Beto 的摊子上吃饭。你问什么，他答什么，一个字也不多。}
+  mostrador: {about: 机场托运柜台的职员。她什么都称，连祝福也称。}
+  pasajero: {about: 他在 Hà 旁边坐了十四个小时。飞机还没动，他就开始晕了。}
+  memo: {about: 开卡车收旧货。他话很少。可从别人那儿听来的事，他说得特别肯定。}
+  marisol: {about: Abril 的妈妈。她给整条街做饭。她说她从来不夸张，这句话她说得多了一点。}
+  agente: {about: 房屋中介。在他眼里，每个地方都有优点。没有屋顶，就有天空。}
+  duena: {about: 第六个铺面的房东。她要押金，要担保人，还要有人解释一下那两半椰子壳。}
+  abuela: {about: Hà 的奶奶，住在顺化。她说的是越南语，书里的西班牙语是 Hà 转述的。每天晚上，她都在窗边留一盏灯。}
+  tere: {about: 在 Estudio Luna 工作了二十年。她一个人说两个人的话：她自己的，和 Luna 先生的。}
+  jefe: {about: Estudio Luna 的老板。他卖给电影的是安静。他说话太少，谁想听见“可以”，就听成“可以”。}
+  arquitecto: {about: 他画得很漂亮。他的图纸上一个人也没有，所以哪儿都安静。}
+  nina: {about: 她有一张嫌疑人名单，和一支从 Ofelia 那儿借来的红铅笔。一行字写得下的事，她才信。}
+  paz: {about: 电台创办人的遗孀。她答应保守一个秘密，也守得很好。只有她的脸守不住。}

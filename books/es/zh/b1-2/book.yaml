@@ -1,0 +1,31 @@
+name: es-from-zh-b1-2
+target: es
+learner: zh
+level: B1
+own_name: Español
+title: 写给中文读者的西班牙语
+subtitle: 那个问题是什么？
+state: draft
+cover: cover
+# The voices speak the Spanish of Mexico City, also Hà. In Spain some sounds and words are different: the notes "En España" say which.
+narrator: ofelia
+about: "本书教墨西哥城的西班牙语。每一课有一条“En España”，说说西班牙哪里不同。这是第四本，故事就从上一本结束的那个晚上讲起。练习的说明用简单的西班牙语写，需要的地方才用中文。Santa María la Ribera 街区是真的。芒果街、电台和书里的人物是虚构的。"
+people:
+  ha: {name: Hà, age: 28, voice: f2, about: "录音师，越南顺化人。今年八月她要回国。这一回她早早就说了，早得谁都没来得及问。"}
+  abril: {name: Abril, age: 23, voice: f1, about: "她给电影配音，还主持八点的节目。节目都需要一个谜。有了谜，她就想全播出去。"}
+  fermin: {name: Fermín, age: 69, voice: m1, about: "修理铺的老板，现在跟 Ofelia 共用一个柜台。机器坏了，他马上修。让他害怕的事，他留到明天。"}
+  ofelia: {name: Ofelia, age: 72, voice: f3, about: "卖纸和笔，也是电台的那个声音。她问过的每一个问题，她都记得。她在等，看有没有别人也记得。"}
+  nacho: {name: Don Nacho, age: 52, voice: m3, about: "电台的守夜人。一千二百盘磁带，他用手就认得出来。你问什么，他答什么。没人问的，他就留着。"}
+  beto: {name: Beto, age: 41, voice: m2, about: "街角塔可摊的老板。什么消息都先到他的摊子上，吃完两个塔可再接着传。"}
+  memo: {name: Memo, age: 42, voice: m2, about: "开卡车收旧货。他话很少。可从别人那儿听来的事，他说得特别肯定。"}
+  nina: {name: Luz María, age: 8, voice: f1, about: "她有一支红铅笔，还有一个改不了的毛病：看见什么，就说什么。"}
+  cinta: {name: La cinta, voice: m1, about: "第一千二百盘磁带。它有四秒钟长，只会说一个词。"}
+  maestra: {name: La maestra Ríos, age: 39, voice: f3, about: "Nora 教配音。三十年来，她用的都是别人的声音。现在她带着自己的声音来上课，全班都去给她找止咳药。"}
+  ximena: {name: Ximena, age: 20, voice: f1, about: "Nora 的学生。一个词，她一听就知道人家瞒着什么，除非那个人是老师。"}
+  iker: {name: Iker, age: 21, voice: m2, about: "Nora 的学生。不该问的问题，Iker 总是第一个问。"}
+  chayo: {name: Chayo, age: 74, voice: f3, about: "从前在 Veracruz 当老师。去年雨季起，她家的屋顶就漏，她到现在还在等人来修。"}
+  lautaro: {name: Lautaro, age: 40, voice: m2, about: "布宜诺斯艾利斯的面包师。他打电话很有意思，炉子里的面包最清楚。"}
+  rocio: {name: Rocío, age: 41, voice: f1, about: "马德里的演员。跟她住在一起的，有另一个演员，和一摞没洗的盘子。"}
+  jefe: {name: Señor Luna, age: 58, voice: m1, about: "Estudio Luna 的老板。他一次只说两个词。合同他倒是写得完整，可是没有人看。"}
+  eusebio: {name: Don Eusebio, age: 84, voice: m2, about: "他从年轻时就听电台，每个谜语都记下来。有一行空了三十年，笔还夹在那一页。"}
+base: vi

@@ -7,6 +7,9 @@ title: Tiếng Nhật cho người Việt
 subtitle: Nhà tắm công cộng kế bên
 state: draft
 cover: cover
+charts:
+  - {kind: hiragana, title: Bảng hiragana, about: "Các số nhỏ chỉ chỗ bắt đầu và thứ tự của từng nét. Âm trong ngoặc là của chữ cũ, nay chỉ còn gặp trong tên riêng."}
+  - {kind: katakana, title: Bảng katakana, about: "Các số nhỏ chỉ chỗ bắt đầu và thứ tự của từng nét. Âm trong ngoặc là của chữ cũ, nay chỉ còn gặp trong tên riêng."}
 people:
   emma: {name: Emma, age: 29, voice: f1, about: "*エマ*. Chị vẽ tranh cho sách thiếu nhi và thuê nhà ngay cạnh một nhà tắm công cộng ở Tokyo. Phòng tắm nhà chị hỏng rồi. Không hiểu thì chị cũng cứ *はい*, “vâng”. Chị đã khoe với mẹ là mình nói được tiếng Nhật."}
   haru: {name: Haru, age: 22, voice: m1, about: "*はる*. Ban ngày đi học, buổi tối phụ việc ở nhà tắm. Cậu muốn đi thật xa một năm mà chưa dám nói với bà."}
@@ -16,3 +19,5 @@ people:
   tsuruta: {name: Tsuruta, age: 55, voice: f3, about: "*{鶴田|つるた}さん*. Cô bán cá bên kia đường. Cô nói to, nói nhanh, và chuyện gì cũng chắc như đinh đóng cột."}
   ekiin: {name: Nhân viên nhà ga, age: 45, voice: m3, about: "Anh làm ở nhà ga. Chuyến tàu nào anh cũng biết, nhưng hỏi gì anh chỉ đáp đúng điều ấy."}
   kumada: {name: Kumada, age: 40, voice: m2, about: "*{熊田|くまだ}さん*. Anh rất to, còn con chó *チビ* của anh thì bé tí. Người ta hay sợ nhầm."}
+  sensei: {name: Bác sĩ, age: 78, voice: m3, about: "*{先生|せんせい}*. Ông có phòng khám nhỏ cạnh hàng cá. Ông đeo khẩu trang trắng, mà giọng thì Emma nghe quen lắm."}
+  ruth: {name: Ruth, age: 61, voice: f3, about: "*ルース*. Mẹ của Emma, sống ở York. Gặp ai bà cũng khoe con gái giỏi tiếng Nhật."}

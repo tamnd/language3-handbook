@@ -1,0 +1,226 @@
+Order food and drink, and pay => 点吃的，点喝的，付钱
+order food and drink,… => 点吃的和喝的，说清楚要几份
+ask for more of a thing,… => 说要加什么，不要什么
+count from one to ten => 从一数到十
+Something strange lies… => 桌上有样东西，你没见过。
+It rains, but you are… => 下雨了，你带着伞。告诉 Abril。
+Ask doña Ofelia how she is. => 在街上碰见 Ofelia，问候她。
+You do not know. Say… => 有人问你是哪里人。
+*No sé.* => *Soy de China.*
+Hà says yes too soon => 答应得太快了
+With everything? => 都放吗？
+Good afternoon. What… => 下午好。给你来点什么？
+good afternoon => 下午好
+what do I give you? => 给你来点什么？
+I'd like a taco, please. => 我要一个塔可，谢谢。
+I want => 我要
+with => 带，加
+with => 带，加；和……一起
+everything => 全部
+Yes, with everything.… => 好，都放。辣吗？
+it burns, it is spicy => 辣
+Hardly. => 几乎不辣。
+Mmm... OW! Water, please! => 嗯……啊！水，快给我水！
+The water with everything too? => 水也都放吗？
+*¡No! ¡Sin salsa!* => sin = 不带，没有; salsa = 酱
+No! No salsa! => 不！不要辣酱！
+At Beto's stall => 站在摊子前
+Talk to the taco man => 跟老板说
+(KYEH-roh) => (KIE-ro)
+I want, I'd like => 我要，我想要
+(kohn) => (kon)
+(seen) => (sin)
+without => 不带，没有
+(TOH-doh) => (TO-do)
+everything, all => 全部，什么都
+(mahs) => (mas)
+more => 再，更多
+(AHM-breh) => (TEN-go AM-bre)
+I'm hungry => 我饿了
+(KWAHN-toh ehs) => (KUAN-to es)
+how much is it? => 一共多少钱？
+On the counter => 摊子上
+(TAH-koh) => (TA-ko)
+taco => 塔可，玉米饼卷
+(SAHL-sah) => (SAL-sa)
+sauce, salsa => 酱，辣酱
+(AH-gwah) => (A-gua)
+(HOO-goh) => (JU-go)
+juice => 果汁
+(kah-FEH) => (ka-FE)
+coffee => 咖啡
+(pahn) => (pan)
+bread, not a pan => 面包
+_Hot_ is two words:… => “我饿了”，西语说“我有饿”：*Tengo hambre*。*Agua* 前面用 *el, un*，其实是 *la* 那一类：*mucha agua*。
+Two, without salsa => 两个，不要酱
+two tacos => 两个塔可
+without salsa => 不要酱
+*Soy hambre.* => Quiero dos taco.
+*Tengo hambre.* => Quiero dos tacos.
+You *have* hunger. => 从二开始，东西后面要加 _-s_。
+One to ten => 一到十
+uno
+dos
+tres
+cuatro
+cinco
+seis
+siete
+ocho
+nueve
+diez
+Five for everybody? => 五个，给大家？
+Abril is hungry => Abril 饿了
+Abril, I'm with Beto.… => Abril，我在 Beto 这儿。你要什么？
+you want => 你要
+I'm hungry! Five tacos! => 我饿了！五个塔可！
+everybody => 大家
+No, five for me. Don… => 不，五个给我。Fermín 师傅要两个。
+me => 我
+he wants => 他要，她要
+*Los de él, sin salsa.* =>
+His, without salsa. => 他的不要酱。
+Beto, can I have seven… => Beto，麻烦给我七个塔可。再加一个，我的。
+That's eight. And water? => 八个。水呢？
+Yes! Lots of water! => 要！多来点水！
+a lot of => 很多
+Beto takes the orders => Beto 接电话
+Write the numbers. => 记下数字。
+7 and 3 => 7 和 3
+Tongue on the teeth… => _t_ 一放开，舌尖马上弹 _r_。别念成“特雷斯”。
+The knife stops => 刀停住了
+An answer that nobody ordered => 自己跑出来的一句话
+the knife => 刀
+does not move => 不动了
+why do I say that? => 我怎么会说这个？
+Your lunch => 你的午饭
+What do you say? => 这时候说什么？
+Answer in a whole sentence. => 用整句回答。
+*¿Con todo?* You cannot… => Beto 问：*¿Con todo?* 你吃不了辣酱。
+Something green lies… => 桌上有样绿色的东西，你没见过。
+You have eaten three.… => 吃完三个，你还饿。
+You cannot see your phone. => 你的手机不见了。
+You want to pay. => 你想付钱。
+A message to the lunch buyer => 给买饭的人发消息
+Say that you are hungry,… => 写你饿了，要什么，要几个，不要什么。
+Taco: Wikipedia, [Taco](https://es.wikipedia.org/wiki/Taco).… => 塔可的配料：Wikipedia, [Taco](https://es.wikipedia.org/wiki/Taco)。*Pica*：Wikcionario, [picar](https://es.wiktionary.org/wiki/picar)，第 17 义。*Zumo*：Wikcionario, [jugo](https://es.wiktionary.org/wiki/jugo)。
+order food => 点吃的
+leave a thing out => 不要某样东西
+ask for more => 再要一份
+ask what it costs => 问一共多少钱
+Abril writes a notice… => Abril 替铺子写告示。她觉得 Fermín 的话不够好，改成了：*¡TODO GRATIS!*
+
+@ core p 6, exercise 6, ladder 1, h3 2, note 1, role 1, try 1, culture 1, task 1
+
+@ p 1
+下午两点。Hà 站在 Beto 的塔可摊前。
+
+@ exercise 1
+::: exercise Hà 点了什么？
+1. Hà 点了几个塔可？
+2. Beto 说辣不辣？其实呢？
+3. Hà 要什么样的水？
+= 1. 一个：*Un taco, por favor.*
+= 2. 他说 *Casi no*，可 Hà 马上要水。
+= 3. 不加酱的：*¡Sin salsa!*
+:::
+
+@ drop p 3
+
+@ exercise 2
+::: exercise 点单，再猜一猜
+前三题用 *Quiero ...*，后三题说出名字，带 *el* 或 *la*。
+1. 一个塔可，不要酱。
+2. 再来一杯果汁。
+3. 全都要！
+4. 它让 Hà 大喊 *¡AY!*
+5. 又黑又烫，叫醒整个铺子。
+6. Toño 把它弹到屋子另一头。
+= 1. *Quiero un taco sin salsa.*
+= 2. *Quiero un jugo más.*
+= 3. *¡Quiero todo!*
+= 4. *La salsa.*
+= 5. *El café.*
+= 6. *El pan.*
+:::
+
+@ p 4
+*¿Me da ...?* 是“能给我……吗？”，比 *quiero* 客气。*Para llevar* 是“带走”。
+
+@ after ladder 1
+“两杯咖啡”是 *dos cafés*：没有“杯”，却多了 _-s_。
+
+@ exercise 3
+::: exercise 替全队点单
+用 *¿Me da ...?* 大声说。
+1. 两个塔可，都放
+2. 四杯咖啡，带走
+3. 三个塔可，不要酱
+4. 十个塔可，一杯果汁
+5. 一瓶水，六杯果汁
+= 1. *¿Me da dos tacos con todo?*
+= 2. *¿Me da cuatro cafés para llevar?*
+= 3. *¿Me da tres tacos sin salsa?*
+= 4. *¿Me da diez tacos y un jugo?*
+= 5. *¿Me da un agua y seis jugos?*
+:::
+
+@ p 5
+Hà 眼泪还没干，就打电话回铺子，问大家吃什么。
+
+@ p 6
+合上书演 Hà。塔可的数目，你还记得吗？
+
+@ h3 2
+### tr 中间没有元音
+
+@ note 1
+::: note 在西班牙
+果汁叫 *el zumo*。
+:::
+
+@ role 1
+::: role
+你是 Beto
+- 问好：*¿Qué te doy? ¿Con todo?*
+- 客人要几个，你就大声数。
+你是客人
+- 你饿了。点吃的，也点喝的。
+- 有一样东西你不能吃：*sin ...*
+- 问 *¿Cuánto es?*
+:::
+
+@ exercise 5
+::: exercise 你有 60 比索
+在墨西哥，$ 是比索。*Queso*：奶酪。
+1. 你又饿又渴。点单，别超过 60。
+2. 不要酱，会便宜些吗？
+3. 客客气气地点一样最贵的。
+= 1. 比如 *¿Me da dos tacos con todo y un agua?* 55 比索。
+= 2. 不会，还是 20。
+= 3. *¿Me da un taco con queso, por favor?* 或 *un jugo*，一样贵。
+:::
+
+@ try 1
+::: try
+1. Hà 说了哪句话，Beto 就像机器一样接了下去？
+2. 这句话你在哪儿听过？
+= 1. *Hola. Soy yo.*
+= 2. 磁带里，从第 1 课起。
+:::
+
+@ after try 1
+一分钟内大声再读一遍。
+
+@ culture 1
+::: culture todo 里有什么？
+**常见的是** 切碎的洋葱和香菜。青柠和辣酱多半也有。
+
+**不吃香菜？** 香菜叫 *cilantro*，你已经会说了：*sin cilantro*。
+:::
+
+@ task 1
+::: task 用西语点单
+1. 下一顿饭前，先说：*Tengo hambre. Quiero ...*
+2. 上楼梯时，从 *uno* 数到 *diez*；下楼时倒着数。
+:::

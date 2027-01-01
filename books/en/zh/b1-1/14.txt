@@ -1,0 +1,74 @@
+Ba trăm cái ly giấy,… => 三百个纸杯，还有藏在桌子底下的一个
+bàn chuyện chung, và… => 大家的事，一起商量，说出自己的看法
+nói vì sao nên hay… => 讲清楚为什么该，为什么不该
+đề nghị một cách làm khác => 提出另一个办法
+Nếu tôi là bạn, tôi sẽ hỏi. => 朋友不知道该不该问。换了你，你会问。
+Tôi không đủ tiền mua nó. => 那辆车你很喜欢，可是太贵了。
+Ai phụ trách mấy cái ly? => 杯子归谁管？问一声。
+Tôi ủng hộ. => 这个计划，你赞成。
+Sao trong bếp có 300… => 我厨房里怎么有三百个湿纸杯？
+Mẹ tôi rửa đấy. Mẹ… => 是我妈洗的。她什么都不扔。
+vứt => 扔掉
+Nhưng đấy là rác mà!… => 可这是垃圾啊！纸杯又不能再用。
+rác => 垃圾
+dùng lại => 再用
+Mẹ hỏi ai nói vậy. => 她问，这话是谁说的。
+Con gái ông Dale cân… => Dale 的女儿称过我们的垃圾。一个星期的杯子，跟一只山羊一样重。
+cân => 称
+con dê => 山羊
+Sao chị ấy biết? => 她怎么知道？
+Con dê đứng ở đầu cân… => 秤的另一头站着那只山羊。
+Mẹ tôi thích chị đó đấy. => 我妈喜欢这个女人。
+/træʃ/ rác => /træʃ/ 垃圾
+/ˌθroʊ əˈweɪ/ vứt đi => /ˌθroʊ əˈweɪ/ 扔掉
+/weɪst/ phí, sự lãng phí => /weɪst/ 浪费
+/ˈplæstɪk/ nhựa => /ˈplæstɪk/ 塑料
+/weɪ/ cân, nặng => /weɪ/ 称，有……重
+/ɪnˈvaɪrənmənt/ môi trường => /ɪnˈvaɪrənmənt/ 环境
+/rɪˈduːs/ giảm bớt => /rɪˈduːs/ 减少
+/ˌriːˈjuːz/ dùng lại => /ˌriːˈjuːz/ 再用，重复使用
+/ˌriːˈsaɪkl/ tái chế => /ˌriːˈsaɪkl/ 回收利用
+/ɪnˈsted əv/ thay vì => /ɪnˈsted əv/ 而不是，代替
+/seɪv/ tiết kiệm => /seɪv/ 节省
+/kənˈviːniənt/ tiện => /kənˈviːniənt/ 方便的
+/ˌbrænd ˈnuː/ mới tinh => /ˌbrænd ˈnuː/ 全新的
+phí => 浪费
+nhựa => 塑料
+giảm bớt => 减少
+tái chế => 回收利用
+mình hãy => 咱们
+rửa ly => 洗杯子
+thay vì => 而不是
+mua => 买杯子
+Ly giấy có hại cho… => 纸杯对环境不好。要是不用了，一个月能省四百美元。
+môi trường => 环境
+tiết kiệm => 节省
+Nhưng ly giấy tiện… => 可是纸杯方便。谁也不用洗。
+tiện => 方便
+Cháu hiểu ý bác. Ai… => 有道理。可是一天三百个杯子，谁来洗？
+Mẹ tôi bảo là bà bắt… => 我妈说，她已经开始洗了。
+Rồi kiếm đâu ra 300… => 那三百个杯子上哪儿弄去？贵着呢。
+Đừng mua. Nhà bếp nào… => 别买。镇上哪家厨房里都有一个难看的杯子。
+Đúng thật. Tôi có bốn… => 这倒是。我有四十个。
+Dưới gầm bàn => 桌子底下
+Tiếng Anh không có… => 英语字母不戴帽子。HIỀN 有一顶。
+Thay vì vứt nó đi,… => 别扔，咱们再用一次吧。
+Nếu mình giảm rác,… => 要是垃圾少一点，我们就能省钱。
+Tôi quen rửa ly bằng… => 用手洗杯子，我已经习惯了。
+*If we reduced our… => *If we reduced our trash, we would save money.* 用 *reduce* 和 *we'll* 也行。
+*Every day we throw away twenty… => *Every day we throw away thirty takeout boxes in our office. They're convenient, but it's such a waste. If everybody brought a lunch box from home, we would reduce our trash and save money. I know that somebody has to wash the boxes. Let's split up the work instead of leaving it all to the youngest person.*
+Paper cups aren't only paper => Goat or sheep?
+**Ly giấy không chỉ… => **中文一个“羊”字就够了，英语得选。** 山羊是 *goat*，绵羊是 *sheep*。所以“羊年”有两种译法，谁也说服不了谁。Gloria 当然投 *Year of the Goat*。
+Ly giấy: Wikipedia,… => 羊年：Wikipedia, [Goat (zodiac)](https://en.wikipedia.org/wiki/Goat_%28zodiac%29)。纸杯里有塑料：Wikipedia, [Paper cup](https://en.wikipedia.org/wiki/Paper_cup)。
+
+@ core p 4, mistake 1
+
+@ p 2
+*Instead of* 后面用名词，或者动词加 **-ing**。
+
+@ mistake 1
+::: mistake
+no: Let's wash cups instead of buy new ones.
+why: 中文动词不变样，*of* 后面却要加 *-ing*。
+yes: Let's wash cups instead of buying new ones.
+:::

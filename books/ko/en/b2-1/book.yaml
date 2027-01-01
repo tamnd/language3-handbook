@@ -1,0 +1,29 @@
+name: ko-from-en-b2-1
+target: ko
+learner: en
+level: B2
+own_name: 한국어
+title: Korean for English speakers
+subtitle: "이 이야기는 누구 거예요?"
+state: draft
+cover: cover
+# The text of the units is the same for all learners: only meanings, glosses and the block `mistake` are in English.
+narrator: nana
+about: "이 책부터는 설명도 한국어로 해요. 대화하고 이야기에는 번역이 없어요. 이제 읽을 수 있거든요. 새 단어 옆에만 영어가 있어요. 이 책에서 누가 소설을 써요. 이모 집하고 아주 비슷한 집 이야기예요. 작가가 누군지 책 안에 답이 있어요. 집, 신문, 소설, 회사, 사람은 모두 지어낸 거예요. 영도는 부산에 정말 있어요."
+people:
+  mai: {name: 마이, age: 25, voice: f1, about: "대학교에서 신문을 공부하고, 부엌에서 신문을 만들어요. 좋은 이야기가 있으면 먼저 인쇄하고 나중에 생각해요."}
+  nana: {name: 나나, age: 27, voice: f2, about: "작은 배 회사에 다녀요. 이제 정규직이에요. 틀린 글자, 틀린 숫자, 틀린 띄어쓰기를 금방 찾아요."}
+  noah: {name: 노아, age: 28, voice: m1, about: "아이들한테 영어를 가르치고, 가끔 통역도 해요. 제일 먼저 알고 제일 늦게 말해요. “어...”"}
+  taeo: {name: 태오, age: 31, voice: m2, about: "지하철 유실물 센터에서 일해요. 동네 사람을 다 알아요. 비밀은 믿는 사람한테만 말해요. 그런데 모두를 믿어요."}
+  imo: {name: 이모, age: 76, voice: f3, about: "집주인이에요. 이제 글을 다 읽어요. 빨간 연필을 들고 읽어요. 국은 언제나 넉넉해요."}
+  eunju: {name: 은주, age: 57, voice: f4, about: "이모의 딸이에요. 교과서를 삼십 년 썼어요. 위로하는 말도 교과서 연습 문제처럼 들려요."}
+  geumhui: {name: 금희, age: 44, voice: f4, about: "국숫집 주인이에요. 마이신문의 상자가 이 가게에 있어요. 본 것은 많지만 다 말하지는 않아요."}
+  park: {name: 박 실장, age: 47, voice: m1, about: "부동산 실장이에요. 집도 팔고, 커피도 팔고, 소식도 팔아요."}
+  captain: {name: 선장님, age: 70, voice: m2, about: "은퇴한 선장이에요. 요즘은 배 대신 붓을 잡아요. 소설을 회마다 다섯 번씩 읽어요."}
+  pupil: {name: 중학생, age: 14, voice: f2, about: "연필로만 그려요. 지우개를 연필보다 많이 써요."}
+  bujang: {name: 부장님, age: 52, voice: m2, about: "나나 씨의 부장님이에요. 날씨 이야기만 해요."}
+  choe: {name: 최 대리, age: 35, voice: f4, about: "나나 씨의 옆자리 동료예요. 부장님의 날씨 이야기를 한국어로 통역할 수 있어요."}
+  son: {name: 손 편집자, age: 41, voice: f4, about: "서울의 출판사에서 일해요. 아주 공손해서, 무슨 말인지 세 번 읽어야 알아요."}
+  radio: {name: 라디오, voice: f4}
+  prof: {name: 윤 교수님, age: 61, voice: m1, about: "마이 씨의 교수님이에요. 학생이 쓴 글에서 국 냄새도 맡아요."}
+  lawyer: {name: 변호사, age: 38, voice: f2, about: "구청에서 무료로 상담해요. 제일 많이 쓰는 말은 “보통은”이에요."}

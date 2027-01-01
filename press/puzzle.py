@@ -1,5 +1,6 @@
 """A square of letters with hidden words. The same words give the same square."""
 
+import functools
 import random
 
 from .script import clusters
@@ -14,6 +15,11 @@ def letters(word):
 
 def square(words):
     """The rows of the square, and for each word its row, its column and its way, counted from 1."""
+    return _square(tuple(words))
+
+
+@functools.cache
+def _square(words):
     found = [letters(w) for w in words]
     if short := [w for w, x in zip(words, found) if len(x) < 2]:
         raise ValueError(f"a word to hide has two or more written signs, and these have one: {', '.join(short)}")
@@ -26,7 +32,12 @@ def square(words):
             for dy, dx, way in WAYS:
                 for y in range(size - dy * (len(word) - 1)):
                     for x in range(size - dx * (len(word) - 1)):
-                        if all(grid[y + dy * k][x + dx * k] in ("", c) for k, c in enumerate(word)):
+                        a, b = y, x
+                        for c in word:
+                            if grid[a][b] not in ("", c):
+                                break
+                            a, b = a + dy, b + dx
+                        else:
                             options.append((y, x, dy, dx, way))
             if not options:
                 break
@@ -40,15 +51,22 @@ def square(words):
         grid = [[c or rng.choice(pool) for c in row] for row in grid]
         if all(count(grid, w) == 1 for w in found):
             return grid, [places[i] for i in range(len(found))]
-    raise ValueError(f"no square for the words {words}")
+    raise ValueError(f"no square for the words {list(words)}")
 
 
 def count(grid, word):
-    size, n = len(grid), 0
-    ways = [(dy, dx) for dy in (-1, 0, 1) for dx in (-1, 0, 1) if dy or dx]
-    for y in range(size):
-        for x in range(size):
-            for dy, dx in ways:
-                if 0 <= y + dy * (len(word) - 1) < size and 0 <= x + dx * (len(word) - 1) < size:
-                    n += all(grid[y + dy * k][x + dx * k] == c for k, c in enumerate(word))
+    size, far, n = len(grid), len(word) - 1, 0
+    for y, row in enumerate(grid):
+        for x, first in enumerate(row):
+            if first != word[0]:
+                continue
+            for dy, dx in ((-1, -1), (-1, 0), (-1, 1), (0, -1), (0, 1), (1, -1), (1, 0), (1, 1)):
+                if 0 <= y + dy * far < size and 0 <= x + dx * far < size:
+                    a, b = y, x
+                    for c in word:
+                        if grid[a][b] != c:
+                            break
+                        a, b = a + dy, b + dx
+                    else:
+                        n += 1
     return n // 2 if len(word) > 1 and word == word[::-1] else n

@@ -28,7 +28,7 @@ By opening a pull request you confirm that the work is your own, and you give it
 - Do not use an em dash or an en dash. Use a colon, a comma, "to" or two sentences.
 - Write one paragraph on one line. Do not break a line in a sentence.
 
-For a unit of a course book, read [docs/lesson-format.md](docs/lesson-format.md) first. The command `uv run python -m press.check` checks the form of the units.
+For a unit of a course book, read [docs/lesson-format.md](docs/lesson-format.md) first. For a version of a unit for other learners, read [docs/editions.md](docs/editions.md) too: such a unit has only its translations. The command `uv run python -m press.check` checks the form of the units.
 
 The script `scripts/style.py` checks the dashes and the line breaks.
 

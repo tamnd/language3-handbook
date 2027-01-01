@@ -24,6 +24,26 @@ It is the morning of 29 March. Haru is in the air, on the way to York, and he wi
 
 From unit 1 a short text without a name stands in the guest book, once in each unit that has a real text of this kind (units 1, 5, 9, 13, 17, 21). It is in the plain form, it is funny, and it is long. All the street guesses. **It is Mr Mori.** The man of two words writes whole pages. The clues: the writer always comes first in the afternoon, he never writes a loud word, and his signs shake a little. The reader can know it from unit 9. Emma finds it out in unit 21.
 
+## The calendar
+
+The days of units 18 to 24 follow one calendar. It begins on a Saturday, 28 November. Do not write the year.
+
+| Day | Unit | Open? | Men's side |
+| --- | --- | --- | --- |
+| Saturday 28 November, 5 December | 18: the two meetings in the lobby | No baths on the evening of the meeting | left |
+| The middle of December | 20: the list of helpers, from Sunday to Saturday without Monday | Tuesday to Sunday, until the end of December | left |
+| By 31 December | The repair of the chimney is done. It is paid a little each year, because the milk costs what it must (20), and the sign of January says so (22). | | |
+| Thursday 31 December | 21: the last guest goes at half past ten, then they paint | the last evening | left |
+| The first week of January | 22: Mrs Tanaka decides to change the sides | From now on Tuesday, Thursday, Saturday, Sunday | left |
+| The week from Monday 11 January | 22: the sign. Monday 11 January is the day of the new adults, and the bath opens as an exception | and this Monday | right |
+| Saturday 20 February | 23: Mr Ogawa asks the guests | open | left |
+| Thursday 25 February | 23: the article | open | right |
+| Saturday 27 March | 24: Haru comes home | open | right |
+| Sunday 28 March | 24: the repair man at half past three, and the page of Mr Mori | open. The next day is a Monday, closed | right |
+| Tuesday 30 March | 24: the last line of the book | open | left |
+
+The sides change with the week, from Monday to Sunday. The sea is always on the left wall and the mountain on the right, so the men see the mountain when they are on the right.
+
 ## The people
 
 | Person | Wants | Fault | Secret |

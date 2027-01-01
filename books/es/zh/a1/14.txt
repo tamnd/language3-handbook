@@ -1,0 +1,203 @@
+Describe a person,… => 说人长什么样，说人觉得怎么样
+describe what a person… => 说一个人长什么样
+say that you are tired,… => 说累，说高兴，说难过
+hear from the ending… => 听词尾，分出男女
+Ask Abril: does she… => 问 Abril 喜不喜欢跳舞。
+You like old songs. => 你喜欢老歌。
+Abril's mum is forty-five. => Abril 的妈妈四十五岁。
+Point at a bag. The price? => 指着一个袋子问价钱。
+The giant => 来了个巨人
+A customer! => 有客人！
+Hà! A giant! Very tall,… => Hà！来了个巨人！很高，很严肃，气坏了！
+a giant => 巨人
+tall => 高
+serious => 严肃
+furious => 气坏了的
+Where? => 在哪儿？
+At the door! => 在门口！
+Good afternoon, ladies. => 下午好，两位小姐。
+Good afternoon. Come… => 下午好。请进。
+Thank you, how kind.… => 谢谢，您真和气。我姓 Grande，叫 Pablo Grande。
+kind => 和气
+kind => 和气，亲切
+Abril... He's very short. => Abril……他很矮。
+short, not tall => 矮
+On the phone he's very tall. => 电话里他很高。
+What are they like? => 他是什么样的人？
+Tall or short? => 高还是矮？
+(AHL-toh, -tah) => (AL-to, -ta)
+(BAH-hoh, -hah) => (BA-jo, -ja)
+(HOH-behn) => (JO-ben)
+young => 年轻
+(LAHR-goh, -gah) => (LAR-go, -ga)
+long => 长
+(KOHR-toh, -tah) => (KOR-to, -ta)
+short, not long => 短
+(SEH-ryoh, -ryah) => (SE-rio, -ria)
+(ah-MAH-bleh) => (a-MA-ble)
+More about people => 再说几句
+(PEH-loh) => (PE-lo)
+hair => 头发
+(KAH-rah) => (KA-ra)
+(kahn-SAH-doh, -dah) => (kan-SA-do, -da)
+tired => 累
+(kohn-TEHN-toh, -tah) => (kon-TEN-to, -ta)
+happy => 高兴
+(TREES-teh) => (TRIS-te)
+sad => 难过
+(AH-seh kah-LOHR) => (A-se ka-LOR)
+(AH-seh FREE-oh) => (A-se FRI-o)
+it is cold => 天冷
+Six words about a person => 说人的六个词
+short => 矮
+Two words for "is" => “很高”和“很累”
+is => 是
+tall and kind => 又高又和气
+Tomorrow it is over:… => 累是眼下的状态，不是性格，用 *estar*。
+He has short black hair. => 他头发又短又黑。
+He has a very big voice. => 他声音很大。
+Hot, isn't it? => 真热，是吧？
+The woman at the microphone => 麦克风前的女人
+Don Fermín, who is she? => Fermín 师傅，她是谁？
+Who? => 谁？
+The woman in the photo.… => 照片上这位女士。又年轻又高，黑头发，很长。
+A... friend. => 一个……朋友。
+She has a microphone.… => 她有麦克风。她唱歌吗？
+a microphone => 麦克风
+No. She speaks. => 不。她说话。
+And this clock is the… => 这个钟就是墙上那个钟！照片里是八点。
+No, don Fermín. It's cold. => 不，Fermín 师傅。很冷。
+Ah. A coffee? => 哦。来杯咖啡？
+Your friend is very happy. => 您这位朋友很高兴。
+In the photo, yes. => 照片里，是的。
+A man or a woman? => 男的还是女的？
+a woman => 女的
+a man => 男的
+nobody can tell => 听不出来
+Say the end clearly. => 词尾别吞掉。是男是女，全听它。
+Fair hair is *rubio*,… => 金头发的人叫 *rubio*，*rubia*。墨西哥人说 *güero*，*güera*。
+Señor Grande's cat => Grande 先生的猫
+What is in the box? => 盒子里有什么？
+it moves => 它在动
+a little => 一点
+Wanted => 寻人
+The telephone of the shop => 铺子里的电话
+Fermín? Yes, but he… => 找 Fermín？他在，可是累了。
+What is Abril like?… => Abril 是什么样的人？年轻，话很多。
+It is hot. Ask Beto… => 天热。请 Beto 给你开门。
+Se busca
+Describe a friend,… => 写一个朋友，别写名字。
+Wikcionario: [güero](https://es.wiktionary.org/wiki/g%C3%BCero),… => Wikcionario：[güero](https://es.wiktionary.org/wiki/g%C3%BCero)，两个意思都有；[rubio](https://es.wiktionary.org/wiki/rubio)。Wiktionary：[美女](https://en.wiktionary.org/wiki/美女)、[帥哥](https://en.wiktionary.org/wiki/帥哥)。
+describe a person => 说人的样子
+say how I am => 说自己怎么样
+ask how somebody is => 问别人怎么样
+talk about the weather => 说天气
+*Cansado* or *cansada*?… => *Cansado* 还是 *cansada*？Hà 整夜守在铺子里，等着听。
+
+@ core p 5, exercise 6, mistake 1, h3 2, examples 1, role 1, try 1, culture 1, task 1
+
+@ p 1
+Abril 接完电话，跑了进来。
+
+@ exercise 1
+::: exercise 好一个巨人
+1. Abril 以为来的是什么人？
+2. Hà 看见的是什么人？
+3. Abril 怎么会弄错？
+= 1. 又高又凶的人。
+= 2. 又矮又和气的人。
+= 3. 他声音大，姓也“大”。
+:::
+
+@ p 2
+天冷是 *hace frío*，你冷是 *tengo frío*。
+
+@ exercise 2
+::: exercise 少了一个词
+1. *Quiero un jugo con hielo. ___.*（*hielo*：冰）
+2. *Su gato no está en casa. El señor Grande está ___.*
+3. *Es una película de cinco horas. Es muy ___.*
+= 1. *Hace calor*，*Tengo calor* 也对
+= 2. *triste*
+= 3. *larga*
+:::
+
+@ p 3
+中文都说“很”，西语要分。长相、年纪、性格用 *es*；累不累、高兴不高兴用 *está*。
+
+@ after mistake 1
+::: exercise 三个“很”
+1. Mei 很高。（她是女的）
+2. Mei 今天很难过。
+3. 猫很严肃，今天也很累。
+= 1. *Mei es muy alta.*
+= 2. *Hoy Mei está muy triste.*
+= 3. *El gato es muy serio, y hoy está muy cansado.*
+:::
+
+@ h3 1
+### 头发长，脸和气
+
+@ after examples 1
+中文说“他头发短”，西语说“他有短头发”。
+
+@ exercise 3
+::: exercise 讲给没见过的人听
+1. Ofelia：高，严肃
+2. Abril：黑头发，很长
+3. 问 Hà 高不高兴。
+4. 天冷。你想要一杯咖啡。
+= 1. *Doña Ofelia es alta y seria.*
+= 2. *Abril tiene el pelo negro y muy largo.*
+= 3. *Hà, ¿estás contenta?*
+= 4. *Hace frío. Quiero un café.*
+:::
+
+@ p 4
+Hà 在抽屉里翻出一张老照片。
+
+@ p 5
+再演一遍，一分钟。Fermín 急着换话题。
+
+@ h3 2
+### 最后一个音
+
+@ role 1
+::: role
+你在找一个人
+- 说头发，说脸，说高矮。别说名字。
+你在门口
+- 问 *¿Tiene ...? ¿Es ...? ¿Está ...?* 然后猜。
+:::
+
+@ exercise 5
+::: exercise 电线杆上的纸
+*Doy*：我给。*¿Me llama?*：您给我打电话好吗？
+1. *Tigre* 是老虎。猫像它的名字吗？
+2. 你找到了猫。该做什么？
+3. 两样谢礼，你要哪一样？
+= 1. 不像，它很小。
+= 2. 给 Grande 先生打电话。
+= 3. *Quiero un café con pan, por favor.*
+:::
+
+@ try 1
+::: try
+1. 谁打开了录音机？
+2. 谁是 *cansado*？
+= 1. Tigre，它躺在上面。
+= 2. 猫。可 Hà 问的是那个声音。
+:::
+
+@ culture 1
+::: culture 人人都是金头发
+**Güero，güera** 是金头发的人。可墨西哥的摊主也这样招呼客人：*¿Qué quiere, güera?* 你一头黑发，叫的也是你。
+
+**听着耳熟？** 中文喊“美女”“帅哥”，也不用先看脸。
+:::
+
+@ task 1
+::: task 照镜子
+1. 明天早上对自己说：*Hoy estoy ...*
+2. 在公交车上小声说：*Es ... Tiene el pelo ...*
+:::

@@ -1,0 +1,38 @@
+name: pt-from-vi-b1-1
+target: pt
+learner: vi
+level: B1
+own_name: Português
+title: Tiếng Bồ Đào Nha cho người Việt
+subtitle: Chủ ngữ ẩn
+state: draft
+cover: cover
+# The voices speak the Portuguese of Brazil, as in Belém. Domingas (from unit 4) speaks the Portuguese of Luanda and Duarte that of Lisbon, and voices for these are not there.
+narrator: nazare
+about: "Sách này dạy tiếng Bồ Đào Nha của Brazil, như người miền bắc nước này nói. Đây là cuốn thứ ba. Từ cuốn này, trang sách hỏi bạn bằng tiếng Bồ Đào Nha. Từ nào bạn chưa thể biết thì nghĩa nằm ngay bên cạnh. Belém, Breves và Peixe-Boi là có thật. Những con tàu, công ty, đài phát thanh, mẩu giấy và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  hai: {name: Hải, age: 28, voice: m2, about: "Anh là thợ máy, quê ở Cần Thơ. Anh đã viết cho mẹ rằng anh có việc làm và có nhà. Thứ anh có là một cái sofa."}
+  bia: {name: Bia, age: 10, voice: f1, about: "Em có quyển sổ mới, Vụ án số 3. Bằng chứng nào em cũng dán vào sổ, để không mất thứ gì."}
+  raimundo: {name: Raimundo, age: 70, voice: m1, about: "Ngày trước ông lái tàu trên sông. Ông đã học được cách hỏi. Giờ ông hỏi một hơi ba câu, rồi tự trả lời luôn."}
+  socorro: {name: Socorro, age: 63, voice: f3, about: "Bà nấu ăn, và bà đếm không sai bao giờ. Bà luôn đúng, nên chẳng ai kiểm tra lại."}
+  nazare: {name: Nazaré, age: 31, voice: f2, about: "Chị là mẹ của Bia và là ca sĩ. Chị mong có một bài hát mà ai cũng thuộc."}
+  hanh: {name: Hạnh, age: 30, voice: f2, about: "Chị là chị gái của Hải. Có chuyện gì không ổn thì chị bảo là không có gì."}
+  danilo: {name: Danilo, age: 33, voice: m2, about: "Anh là chồng của Hạnh, làm thầy giáo dạy tiếng Bồ Đào Nha. Anh giảng ngữ pháp. Anh giảng đúng, và chẳng giúp được ai."}
+  celia: {name: Professora Célia, age: 49, voice: f2, about: "Cô giáo của Bia. Cô có một cái đồng hồ, và dùng đến nó. Câu nào không có chủ ngữ thì cô vui."}
+  caio: {name: Caio, age: 10, voice: f1, about: "Em ngồi bàn đầu. Việc gì Bia cần mười một trang thì em cần một câu."}
+  alcides: {name: Seu Alcides, age: 74, voice: m3, about: "Giờ ông chơi domino với ông Raimundo. Ông lịch sự, nên mấy tuần nay ông chưa nói trọn được một câu."}
+  edson: {name: Edson, age: 38, voice: m1, about: "Anh lái xe buýt. Anh chưa mất bình tĩnh bao giờ. Hôm nay anh mất một cái lốp."}
+  zuleide: {name: Dona Zuleide, age: 79, voice: f3, about: "Bà có quán ăn nhẹ trong nhà ga cũ ở Peixe-Boi. Hỏi gì bà đáp nấy, không thêm một chữ."}
+  renata: {name: Renata, age: 39, voice: f1, about: "Chị là kỹ sư, đóng tàu điện chở học sinh. Chị đã hỏi chín người cùng một câu, và tám người biết câu trả lời."}
+  domingas: {name: Domingas, age: 35, voice: f4, about: "Chị người Luanda, làm cùng Renata. Chị bảo người khác mới là người nói giọng lạ."}
+  vizinho: {name: Vizinho, age: 60, voice: m1, about: "Bác hàng xóm ở tầng trên nhà Bia. Bác chỉ muốn ngủ. Bác chỉ khóc ở cầu thang."}
+  lucio: {name: Lúcio, age: 44, voice: m2, about: "Anh là phát thanh viên của Rádio Toró. Anh yêu khách mời, và chưa để ai nói hết câu."}
+  dentista: {name: Dentista, age: 62, voice: m3, about: "Ông nha sĩ đến căn bếp vì một mẩu giấy. Bạn nói chuyện thì ông cũng ngó luôn răng của bạn."}
+  noivo: {name: Noivo, age: 55, voice: m2, about: "Chú rể. Bác đợi cô dâu đã ba mươi năm. Cô ấy bảo chỉ một phút thôi."}
+  jonas: {name: Jonas, age: 36, voice: m2, about: "Anh muốn có cái chuông. Anh thề rất nhanh, và áo sơ mi của anh không có một nếp nhăn."}
+  ivo: {name: Doutor Ivo, age: 50, voice: m2, about: "Bác sĩ đo mắt. Ông nói chậm, và chỗ nào người khác sẽ cười thì ông ngừng một nhịp."}
+  iracema: {name: Iracema, age: 50, voice: f2, about: "Cô bán vé ở bến xe. Ở đó từng có chuyện gì cô cũng biết, và cô đợi người ta hỏi."}
+  benedito: {name: Seu Benedito, age: 66, voice: m1, about: "Ông đánh cá ở Vigia. Ông đến vì cái bánh, và đã dậy kịp giờ."}
+  # The voice of Duarte is the Portuguese of Lisbon, not of Brazil.
+  duarte: {name: Duarte, age: 45, voice: m1, about: "Anh người Lisboa, có nhà hàng trên một bãi biển ở Marajó. Hỏi gì anh cũng trả lời chính xác, và chẳng ai tin anh."}
+readings: own
