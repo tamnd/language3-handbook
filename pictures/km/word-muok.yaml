@@ -1,0 +1,23 @@
+id: km/word-muok
+file: word-muok.svg
+title: 'Phosphor: baseball-cap'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a cap.'
+  vi: 'Biểu tượng: một cái mũ lưỡi trai.'
+  zh: 图标：一顶棒球帽。
+people: 'no'
+language: km
+role: icon
+sha256: 8f5373f7bfd07faef82a15083f39dbd353c018792c3d447178a1fb073f2b505b
+retrieved: '2026-12-30'
