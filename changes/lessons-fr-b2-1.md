@@ -1,0 +1,1 @@
+- Added: French for English speakers, level B2, book 1 (Faute d'accord), units 1 to 6, and the plan of both B2 books.
