@@ -39,3 +39,16 @@ people:
   lenis: {name: Lēnis, age: 60, voice: m2, about: "He guards the bishop's books. His name means gentle. He has never been gentle with a wet thumb."}
   franciscus: {name: Franciscus, age: 41, voice: m1, about: "Petrarch, a poet. He writes letters to people who have been dead for a long time, and he waits."}
   serus: {name: Sērus, age: 28, voice: m2, about: "He copies letters for Petrarch. His name means late. This time he is 1,200 years late."}
+  garrulus: {name: Garrulus, age: 50, voice: m2, about: "He sells books in Rome. His name means talkative. He knows the first line of everything."}
+  attenta: {name: Attenta, age: 28, voice: f3, about: "Her name means attentive. She reads a letter three times: for the sea, for the gold, and for what isn't there."}
+  promptus: {name: Prōmptus, age: 25, voice: m1, about: "He draws maps. His name means ready, and his pen always is. Then somebody asks him a question."}
+  cautus: {name: Cautus, age: 52, voice: m2, about: "He prints books in Basel. His name means careful. He corrects everything, and some of it was wrong."}
+  sedula: {name: Sēdula, age: 47, voice: f3, about: "She is married to a printer. Her name means always busy. For twenty years nobody has asked what with: she reads the paper that she carries."}
+  lucida: {name: Lūcida, age: 16, voice: f1, about: "Her name means clear. Her sentences are not, but her eyes are good and she has time."}
+  obscurus: {name: Obscūrus, age: 58, voice: m2, about: "He grinds glass in Padua. His name means dark and unclear. He can explain anything with olives."}
+  simplex: {name: Simplex, age: 60, voice: m2, about: "His name means simple. He has fourteen reasons for everything and is fond of most of them."}
+  festina: {name: Festīna, age: 45, voice: f3, about: "Her name means in a hurry. She keeps a tavern in London, and nobody has ever seen her run."}
+  brevis: {name: Brevis, age: 62, voice: m2, about: "Professor in Copenhagen. His name means short. He has written 300 notes on one small book."}
+  levis: {name: Levis, age: 24, voice: m1, about: "He binds books. His name means light, and he lifts the heaviest ones with one hand. He likes a good lie."}
+  prima: {name: Prīma, age: 29, voice: f1, about: "She looks after old pages in a library in Copenhagen. Her name means first, and she always comes last."}
+  ultimus: {name: Ultimus, age: 66, voice: m2, about: "He is the night guard of the library. His name means last, and he is always there first."}
