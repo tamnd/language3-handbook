@@ -1,0 +1,32 @@
+id: en/body-dana
+file: body-dana.svg
+title: 'Notionists: Dana'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a necklace
+width: 1413
+height: 1424
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dana: a woman of 41 with wavy black hair, a jacket and a necklace, who smiles and has an answer.'
+  vi: 'Hình vẽ nét Dana: người phụ nữ 41 tuổi, tóc đen gợn sóng, mặc áo vest, đeo dây chuyền, luôn cười và luôn có câu trả lời.'
+  zh: Dana（线条画）：四十一岁的女人，黑色波浪发，穿西装外套，戴项链，总是微笑，总有回答。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '37'
+  body: '16'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 9964586f61f6499e66ae26de994263f392f9b30a6b5c64ffae99f595206f0e57
+retrieved: '2027-01-01'

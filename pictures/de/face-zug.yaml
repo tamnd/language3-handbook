@@ -1,0 +1,23 @@
+id: de/face-zug
+file: face-zug.svg
+title: 'Drawing: the voice in the train'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the voice in the train: the front of a train with a friendly face in its window and two lamps, which speaks to all passengers.'
+  vi: 'Hình vẽ nét giọng nói trên tàu: đầu tàu hỏa có khuôn mặt thân thiện trên kính và hai cái đèn, đang nói với mọi hành khách.'
+  zh: 火车广播（线条画）：火车头，车窗上有友善的笑脸，下面有两盏灯，正在对所有乘客说话。
+people: 'no'
+language: de
+role: face
+mood: normal
+sha256: 9095fd83523e94941a2cef8d6e5738443e3aec6f4c02d10323439e559da1d316
+retrieved: '2027-01-01'
