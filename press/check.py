@@ -1,6 +1,8 @@
 """Check the lessons of the course books: the form of each block, the answers, and that all versions of a unit have the same dialogues and story.
 
 usage: python3 -m press.check [FOLDER ...]
+
+With folders, it checks only these books, and it compares their dialogues and stories with the other versions of the same book.
 """
 
 import collections
@@ -132,24 +134,34 @@ def faults(book, lesson):
 
 def main(folders):
     count, sound, missing = 0, {}, set()
-    for folder in folders or sorted(x.parent for x in pathlib.Path("books").glob("*/*/*/book.yaml")):
+    every = folders or sorted(x.parent for x in pathlib.Path("books").glob("*/*/*/book.yaml"))
+    others = {x.parent for f in folders for x in f.parent.parent.glob(f"*/{f.name}/book.yaml")} - set(folders)
+    for folder in sorted({*every, *others}):
         try:
             book = Book(folder)
         except (LessonError, KeyError, ValueError) as e:
-            print(e if isinstance(e, LessonError) else f"{folder}: {type(e).__name__} {e}")
-            count += 1
+            if folder not in others:
+                print(e if isinstance(e, LessonError) else f"{folder}: {type(e).__name__} {e}")
+                count += 1
             continue
         for lesson in book.lessons:
-            for line, message in faults(book, lesson):
-                print(f"{lesson.path}:{line}: {message}")
+            for line, message in faults(book, lesson) if folder not in others else ():
+                print(f"{lesson.at(line)}: {message}")
                 count += 1
+            if lesson.strings and folder not in others:
+                lost = [f"{lesson.path}:1: no string for `{key}`, see {place}" for place, key in lesson.strings.missing]
+                old = [f"{lesson.path}:{line}: {text}" for line, text in lesson.strings.stale]
+                print(*lost, *old, sep="\n", end="\n" if lost or old else "")
+                count += len(lost) + len(old)
             unit = lesson.head["unit"]
             said = [(t["kind"], x["speaker"], x["text"]) for t in book.tracks.values() if t["id"].startswith(f"{unit:02}-") and t["kind"] in ("talk", "story", "song") for x in t["lines"]]
             other, first = sound.setdefault((book.target, folder.name, unit), (lesson.path, said))
-            if first != said:
+            if first != said and not {folder, other.parent} <= others:
                 a, b = next(((a, b) for a, b in zip(first, said) if a != b), (f"{len(first)} lines", f"{len(said)} lines"))
                 print(f"{lesson.path}: the voice says {b}, and in {other} it says {a}")
                 count += 1
+            if folder in others:
+                continue
             names = [book.word(x)[4] for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip()]
             names += [f"face-{x.partition(': ')[0]}" for b in lesson.blocks if b.kind == "talk" for x in b.lines if x.strip()]
             missing |= {f"{book.target}/{n}" for n in names if n and not book.record(n)}
