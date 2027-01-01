@@ -1,0 +1,67 @@
+Plan with others, and decide => 跟大家商量，然后决定
+say what is necessary,… => 说什么事非做不可，怎么做更好
+make a proposal and… => 提个建议，再投票
+say no in a group,… => 当着大家说不，可还是去帮忙
+Tell them that one… => 告诉他们：这儿不准拍片。
+The milk was good until… => 牛奶昨天过期了。
+Somebody rings. You… => 有人按铃。你猜是 Vito。
+The script? He gave… => 剧本？是他亲手交给你的。
+*Bisogna che piova. Chi ha una proposta?* => bisogna che = 必须; la proposta = 提议
+*È meglio che aspettiamo. Forse piove ad aprile.* => è meglio che = 最好
+*Io propongo l'acqua dei piatti. Oggi la buttiamo via.* => l'acqua dei piatti = 洗碗水; buttare via = 倒掉
+*Vito, per favore.… => quanta ce ne vuole? = 需要多少？
+*Trenta secchi.* => il secchio = 桶
+*Ma c'è dentro il sapone!* => il sapone = 肥皂
+the bucket => 桶
+(SEHK-kyoh) => (SEK-kio)
+to pour => 倒
+(rahk-KOH-lyeh-reh) => (rak-KO-lie-re)
+to collect, to pick up => 收集，捡起来
+to throw away => 扔掉
+to use again => 再利用
+the environment => 环境
+the proposal => 提议
+to propose => 提议
+to vote => 投票
+the majority => 多数
+the solution => 解决办法
+to work together => 合作
+the turn; the shift => 轮次；班次
+the effort => 努力
+it's necessary => 必须
+that => （连接两句）
+all => 大家
+vote => 投票
+One has to vote. => 得投票。
+It's better to wait. => 最好等一等。
+*Io propongo secchi… => con lo sconto = 打折的
+*Io sto sotto la… => versare = 倒
+*Chi vota per l'acqua… => la maggioranza = 多数
+the shift => 班次
+*Adesso stanno tutti zitti.* => stare zitto = 不出声
+Do not stop after *che*.… => 说到 *che* 别停。要换气，就往后挪一挪。
+The six o'clock shift => 六点那一班
+*"È lo sforzo che… => lo sforzo = 努力; contare = 算数，重要
+the barrel => 大木桶
+*"La mia valigia è… => sulla luna = 在月亮上
+You have to bring a… => 你得带一只桶。（*tu*）
+It's better to vote. => 最好投票。
+It's important that everybody… => 重要的是大家都出力。
+Plates are not washed here. => 这儿不洗盘子。
+She's probably annoyed. => 她大概不高兴了。
+I can't manage to find… => 我找不出解决办法。
+Thirsty Puglia => 口渴的普利亚
+Two thousand years… => 两千年前，诗人贺拉斯就说普利亚是一片干渴的土地。一百多年来，一条输水道穿过亚平宁山脉底下的隧道，把塞莱河的水送到这里。
+say what is necessary => 说什么事必须做
+make a proposal => 提一个建议
+say what is better => 说怎么做更好
+Italian Wikipedia, [Acquedotto pugliese](https://it.wikipedia.org/wiki/Acquedotto_pugliese). => 意大利语维基百科：[Acquedotto pugliese](https://it.wikipedia.org/wiki/Acquedotto_pugliese).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: È meglio noi aspettiamo.
+yes: È meglio che aspettiamo. / È meglio aspettare.
+why: “我们最好等一等”。意大利语里有两条路：说出是谁，就加 *che*；不说是谁，就用原形。
+:::

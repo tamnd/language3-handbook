@@ -1,0 +1,23 @@
+name: it-from-vi-b1-1
+learner: vi
+readings: own
+lines: target
+title: Tiếng Ý cho người Việt
+subtitle: Hai vé, như mọi khi
+about: "Từ quyển này, trang sách hỏi bạn bằng tiếng Ý. Từ nào bạn chưa thể biết thì có nghĩa ở bên cạnh. Lecce, Rome, các bài hát và các quyển sách trong phần ghi chú là có thật. Thị trấn Acquasecca, rạp phim, bộ phim và mọi nhân vật ở đó là do chúng tôi nghĩ ra."
+people:
+  wen: {about: "Cô quê ở Ôn Châu, Trung Quốc, và làm giám đốc rạp Futuro. Giờ cô còn phải tìm tiền làm phim. Vé nào cô cũng đếm. Cô nhìn con số, không nhìn chỗ ngồi."}
+  carmela: {about: "Rạp phim và quầy cà phê là của cô. Năm 1988 có một đạo diễn viết phim cho cô, mà bây giờ cô mới đọc thư của ông. Cô bán vé trong phim mới hai mươi tuổi."}
+  vito: {about: "Ông thợ cắt tóc đã có lại cây kéo tốt, và ông muốn một vai trong phim. Vai nhỏ thôi, nhưng phải có mũ."}
+  rocco: {about: "Bác chiếu phim. Với bác, phim làm bằng ánh sáng chứ không phải bằng điện thoại. Bác bao giờ cũng tìm ra thủ phạm trước."}
+  nico: {about: "Cháu của Carmela, giờ là đạo diễn. Em ra lệnh cho những người già gấp bảy lần em, và có người nghe thật."}
+  conte: {about: "Aldo Neri, diễn viên. Ông đã chết trong ba mươi hai bộ phim. Lời thoại nào ông cũng nhớ, tên người thì không. Ông ở nhờ nhà Vito, với một cái va li nặng."}
+  signora: {about: "Khách quen của rạp Futuro, có cái ô đỏ. Tối nào bà cũng hỏi đúng một chỗ ngồi, và tối nào chỗ ấy cũng bán rồi."}
+  farmacista: {about: "Cô làm ở hiệu thuốc trên quảng trường. Lỗi nào cô cũng thấy, nên đoàn phim giao cho cô một cây bút chì và một bản danh sách."}
+  pina: {about: "Thợ sửa ống nước của thị trấn. Cách một bức tường chị vẫn nghe ra giọt nước, nên chị lo phần thu âm. Chị làm cả mưa, nếu có ai mang nước tới."}
+  sconti: {about: "Kỹ sư. Cái gì anh cũng bán giảm ba mươi phần trăm. Anh góp tiền cho phim, và muốn trong phim có một cái thước dây."}
+  teresa: {about: "Cố vấn thuế ở Rome. Cha cô viết và đạo diễn phim. Cô đọc phần bản quyền trước, lời thoại sau. Cô hay nói: Direi di no."}
+  vigile: {about: "Cảnh sát thị trấn. Việc gì anh cũng có sẵn một điều cấm. Khổ nỗi anh thường nói đúng."}
+  giornalista: {about: "Anh quê ở Milan, viết cho một tờ báo ở Lecce. Anh hỏi câu nào cũng hay, và không đợi nghe trả lời."}
+  dottore: {about: "Bác sĩ Lojacono nói toàn mệnh lệnh, và viết chữ không ai đọc nổi. Cả thị trấn nghe lời ông, trừ ông bá tước."}
+  professoressa: {about: "Cô dạy tiếng Ý cho Nico. Cô đã cho em điểm 4 vì bài văn không có kết, và cô đến xem phim của em có kết không."}

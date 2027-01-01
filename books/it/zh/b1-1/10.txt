@@ -1,0 +1,62 @@
+Read the news, and… => 读新闻，也打个问号
+see what a newspaper… => 看出报纸知道什么，又只是听说了什么
+give advice => 给人建议
+tell in a few lines… => 用几行字讲一件不一定是真的事
+You all need a vote. Say so. => 你们大家得投票。说出来。
+Don't throw it away! => 别把它扔了！
+He knows it. Who told… => 他知道了。谁告诉他的？问问他。
+Teresa is quiet. You… => Teresa 不说话。你猜她累了。
+*E con una star,… => costerebbe = （要是有的话）得花多少
+*"Due ... milioni." E… => dove sarebbe? = （据说）在哪儿？
+*Io, una pagina così,… => la metterei in banca = 要是我，就把它存进银行
+*Benissimo! Il titolo… => il titolo = 标题; ce l'ho già = 我已经有了
+the reporter => 记者
+(TEE-toh-loh) => (TI-to-lo)
+the title, the headline => 书名，片名；新闻标题
+the source => 来源
+the reader => 读者
+to publish => 发表，出版
+the opinion => 意见，看法
+according to => 根据，据……说
+the figure, the sum => 数字，金额
+the million => 百万
+to exaggerate => 夸大
+to deny a piece of news => 辟谣，否认一条消息
+to spread => 散布，传播
+the crowd => 人群
+to attract => 吸引
+the film => 电影
+is said to cost => 据说要花
+two million => 两百万
+In the news it means… => 在新闻里，这种形式就是“据说”“据传”。写的人自己也不敢保证。
+You should deny it. => 你应该辟谣。
+I would laugh. => 要是我，我就笑。
+*Non c'è scritto. "Secondo… => secondo = 据; la fonte = 来源
+*Ma io ho detto "la metterei"!* => la metterei = “我会存”，只是假设
+*Dovremmo smentire.* => dovremmo = 我们应该; smentire = 辟谣
+*Direi di no. Qui tutto… => direi di no = 我看不用
+*Senti questa! "Il regista… => avrebbe undici anni = 据说十一岁
+The *b* of *sarebbe*… => *Sarebbe* 里有两个 *b*：双唇先闭住，停一拍再放开。它前面那个音最重。
+One litre each => 每人一升
+*Trecento litri per trecento… => a testa = 每人
+*Silenzio. Poi una donna… => gridare = 喊
+*E trecento persone bagnate… => bagnato = 湿透的; applaudire = 鼓掌
+According to the newspaper,… => 据报纸说，有位明星在莱切。
+You should deny the… => 你应该否认这条消息。（*tu*）
+I wouldn't exaggerate. => 要是我，就不会夸大。
+It has to rain. => 非下雨不可。
+We had already thrown… => 我们当时已经把票扔了。
+I hope they publish it. => 我希望他们登出来。
+The news steps back => 报纸往后退一步
+When an Italian paper… => 意大利的报纸如果只是听别人说，就用 *condizionale*。《特雷卡尼百科全书》把它叫作表示 *dissociazione* 的 *condizionale*：写的人跟消息保持距离。
+Treccani, La grammatica… => Treccani, La grammatica italiana, [Condizionale](https://www.treccani.it/enciclopedia/condizionale_%28La-grammatica-italiana%29/).
+tell news that isn't sure => 讲一条没有证实的消息
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Costerebbe duecento diecimila euro.
+yes: Costerebbe due milioni di euro.
+why: 中文按“万”数，意大利语按“千”和“百万”数。两百万是 *due milioni*，后面还要有 *di*。
+:::

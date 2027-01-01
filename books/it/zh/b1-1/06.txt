@@ -1,0 +1,64 @@
+Work in a group, and… => 大家一起干活，再把经过写下来
+stop others politely,… => 打断别人：客气地，或者不那么客气地
+tell a day in which… => 讲一天，什么事都不顺
+write a short report => 写一份简短的记录
+use again what units… => 把第一到第五单元学的再用一遍
+How do you know? From… => 你怎么知道的？看报纸知道的。
+Vito: *"Ho fame."*… => Vito: *"Ho fame."* 把这话转告别人。
+For the rain you need… => 要下雨，得有三根水管。
+It's the last line,… => 你觉得这是最后一行。
+*Voglio che nessuno parli.… => motore! = 录音开始！
+*Partito! No, un attimo.… => partito! = 开了！; un rumore = 一个响声
+*Una goccia. La conosco.* => una goccia = 一滴水
+*Ciak due! Azione!* => ciak due = 第二条; azione! = 开始演！
+*Ecco, signore ...… => mi viene da ridere = 我忍不住要笑
+*Zia, non riesci a… => non riesci a ...? = 你就不能……吗？; seria = 严肃的
+the set, the place… => 片场
+the clapper; the take => 场记板；一条（拍一次）
+(ree-PREH-sah) => (ri-PRE-sa)
+the take, the shot => 拍摄，镜头
+(een-kwah-drah-TOO-rah) => (in-kwa-dra-TU-ra)
+the frame, the picture => 取景，画面
+the big lamp => 聚光灯
+the background => 背景
+the editing => 剪辑
+the noise => 响声，噪音
+to interrupt => 打断
+to ruin => 毁掉，弄坏
+to manage to => 做得到，能做成
+the break => 休息
+to check => 检查
+the written record => 会议记录，笔录
+I think he's right. => 我觉得他是对的。
+She had already gone out. => 她当时已经出去了。
+I hope you come. => 我希望你来。
+We need a break. => 得休息一下了。
+I've told him. => 我跟他说过了。
+*Nella ripresa di prima… => la ripresa di prima = 刚才那一条
+*Ciak* is one short… => *Ciak* 只有一拍，很像“恰”，可是后面还有一个 *k*，要轻轻弹出来。
+Take twenty-seven => 第二十七条
+*Nessuno aveva spento il telefono.* => spegnere, spento = 关掉
+*"È la ripresa migliore",… => la migliore = 最好的
+exactly => 正是这样
+A dog has ruined the take. => 一条狗把这一条毁了。
+I can't manage to sleep. => 我睡不着。
+I hope that nobody… => 我希望谁也别打断。
+We need a break and… => 我们需要休息一下，再来两杯咖啡。
+The script? I've already… => 剧本？我已经给他了。
+When we arrived, they… => 我们到的时候，他们已经开始了。
+Four words before a scene => 开拍前的四个词
+On an Italian set the… => 在意大利的片场，导演先喊 *Motore!*，录音师回答 *Partito!*，接着是 *Ciak!* 和 *Azione!*
+say that I can't manage => 说我做不到
+tell what went wrong => 讲哪里出了问题
+ask the group for a break => 请大家休息一下
+write down a day => 把一天记下来
+Italian Wikipedia, [Ciak](https://it.wikipedia.org/wiki/Ciak). => 意大利语维基百科：[Ciak](https://it.wikipedia.org/wiki/Ciak).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Non posso dormire, c'è rumore.
+yes: Non riesco a dormire, c'è rumore.
+why: “睡不着”是想睡却做不到，用 *riuscire a*。*Non posso* 是不允许，或者没有时间。
+:::
