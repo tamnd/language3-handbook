@@ -1,0 +1,74 @@
+Follow a story on the… => Nghe truyện trên đài và kiểm tra xem có đúng không
+follow a chapter that… => theo một chương truyện do người khác đọc to
+talk about weather… => nói về thời tiết và khí hậu
+find the facts in a… => tìm thông tin trong một bài báo ngắn
+A child cries in the… => Một đứa bé khóc trong bóng tối. Bạn làm gì?
+You and your friend… => Bạn và người kia cùng một ý.
+Your shoes stood in… => Giày của bạn để ngoài mưa.
+You want each new podcast… => Podcast vừa ra tập mới là bạn muốn có ngay.
+The night train stood… => Chuyến tàu đêm dừng ở Lomé, bên bờ biển. Karlo mở cửa. Tuyết phủ trên những cây cọ.
+coast => bờ biển
+palm => cây cọ
+He put the lantern… => Anh đặt cây đèn xuống tuyết và lắng nghe. “Suỵt,” biển nói. Con sóng nào cũng thong thả.
+wave => sóng
+The market was next… => Ngay cạnh đó là chợ. Các bà rao giá, chẳng ai thì thầm.
+market => chợ
+Then rain came. On… => Rồi mưa xuống. Trên mái tôn, tiếng mưa nghe như tiếng vỗ tay.
+metal => bằng kim loại
+A man without a coat… => Một người đàn ông không áo khoác bước đến bên tàu. “Thời tiết gì thế này!” Karlo nói. “Ở đây có hay có tuyết không?”
+weather => thời tiết
+"It never snows here,"… => “Ở đây không bao giờ có tuyết,” người đàn ông nói thật hiền. Trên mũi ông có tuyết.
+The three minutes passed.… => Ba phút trôi qua. Tàu chuyển bánh, và Karlo tưởng tượng ra mặt trời.
+imagine => tưởng tượng
+Dear listeners, I was… => Các bạn nghe đài thân mến, tôi sinh ra ở chính thành phố ấy. Đến giờ tôi vẫn còn cười.
+the weather => thời tiết
+a climate => khí hậu
+a season => mùa
+great heat => cái nóng bức
+the north => phương bắc, miền bắc
+the south => phương nam, miền nam
+a coast => bờ biển
+a palm tree => cây cọ
+a market => chợ
+a station => đài, trạm
+a radio set, a receiver => máy thu thanh, cái đài
+a wave => sóng
+a short wave => sóng ngắn
+the writer => người viết
+has written already => đã viết rồi
+Put *-o* on a participle,… => Thêm *-o* vào phân từ là thành một con người. Còn thứ để đọc thì là *legotaĵo*.
+*-isto* makes it his job. => *-isto* biến việc ấy thành nghề.
+Kofi, a hundred listeners… => Anh Kofi, một trăm người nghe đã viết thư. Ai cũng cười!
+Me too. Our climate… => Anh cũng thế. Khí hậu chỗ anh có nóng có mưa và nóng không mưa. Làm gì có mùa nào khác.
+climate => khí hậu
+heat => cái nóng bức
+season => mùa
+So the author was never there. => Vậy là tác giả chưa đến đó bao giờ.
+I know that he made… => Anh biết là ông ấy bịa hết. Nhưng em nhắm mắt lại đi. Anh đọc lại nhé.
+make up, invent => bịa ra, nghĩ ra
+I hear waves. Now the… => Em nghe thấy sóng. Giờ là chợ. Giờ là mưa... Anh Kofi, tuyết đâu rồi?
+What do you mean? => Ý em là sao?
+Snow makes no sound!… => Tuyết có kêu đâu! Nếu chỉ nghe thôi thì cái gì cũng đúng.
+Forty degrees! What… => Bốn mươi độ! Bạn kêu lên thế nào?
+How did they hear Warsaw… => Ở xa thế, làm sao họ nghe được Warszawa?
+A friend cannot sleep.… => Một người bạn không ngủ được. Kể cho bạn ấy về một bãi biển.
+The mother of Kofi => Mẹ của Kofi
+*Legu la historion… => *Legu la historion denove*, trong một phút.
+The listeners know… => Người nghe thuộc từng chữ cái trong bài.
+The pump makes a strange sound. => Cái máy bơm kêu nghe lạ lắm.
+Kofi published the… => Kofi đăng tập ấy hôm chủ nhật.
+In the south the weather… => Ở miền nam, trời ẩm ướt.
+Rain without snow => Có mưa, không có tuyết
+Lomé is the capital… => Lomé là thủ đô của Togo, nằm bên bờ Đại Tây Dương. Ở đó quanh năm ấm, mỗi năm có khoảng 59 ngày mưa.
+Wikipedia, [Lomé](https://en.wikipedia.org/wiki/Lom%C3%A9),… => Wikipedia, [Lomé](https://en.wikipedia.org/wiki/Lom%C3%A9), [Shortwave radio](https://en.wikipedia.org/wiki/Shortwave_radio) và [Skywave](https://en.wikipedia.org/wiki/Skywave).
+name a person by what he did => gọi một người theo việc đã làm
+talk about the weather => nói về thời tiết
+say what I hear => nói mình nghe thấy gì
+
+@ core real 1
+
+@ real 1
+::: real note | Kiel vojaĝas kurtondo?
+Kurtondo iras supren. Alte super ni la aero (không khí) sendas ĝin reen al la tero (mặt đất).
+Tial eĉ malgranda ricevilo povas aŭdi alian kontinenton. Por multaj stacioj la nokto estas la plej bona tempo.
+:::
