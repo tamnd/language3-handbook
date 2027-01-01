@@ -1,0 +1,22 @@
+name: fr-from-zh-a2
+target: fr
+learner: zh
+level: A2
+own_name: Français
+title: 写给中文读者的法语
+subtitle: 六个字母的名字
+state: draft
+cover: cover
+# The voices speak the French of France. Josette has the sound of Marseille, Awa that of Dakar, Monsieur Claes that of Brussels.
+narrator: helene
+about: "本书教今天法国人说的法语。马赛、比利时、瑞士和魁北克有什么不同，书里会注明。这是第二本，故事从 A1 结尾那场聚会的第二天早上讲起。马赛的老城区 Le Panier 是真的。印刷店、咖啡馆、那条街和所有人物都是虚构的。"
+people:
+  vy: {name: Vy, age: 26, voice: f1, about: "从越南顺化来，排铅字，现在是正式员工了。她以前什么都信，现在没有两个证人，她什么都不信。"}
+  josette: {name: Josette, age: 63, voice: f3, about: "印刷店的老板。问她从前什么样，她讲得很精彩。问她出了什么事，她就谈天气。"}
+  riri: {name: Riri, age: 71, voice: m1, about: "排字师傅，会拉手风琴。他现在一天说七个词。你问什么，他就答什么，多一个词也没有。"}
+  helene: {name: Hélène, age: 38, voice: f2, about: "她的咖啡馆就在印刷店对面。她学会了好好听，现在传话一字不差。这下更糟。"}
+  hugo: {name: Hugo, age: 18, voice: m2, about: "Josette 的外孙，骑自行车送货。从六月起他每天准时，而且逢人就说。"}
+  awa: {name: Awa, age: 34, voice: f4, about: "从达喀尔来的邮递员。她看见什么说什么，只说一遍。没听清，是你的事。"}
+  claes: {name: Monsieur Claes, age: 52, voice: m3, about: "布鲁塞尔人，在市场上卖奶酪。他有一张别人都没有的卡片。"}
+  haddad: {name: Monsieur Haddad, age: 45, voice: m3, about: "他的药店在 8 号。他认识很多朋友的朋友。"}
+  fanny: {name: Fanny, age: 24, voice: f4, about: "在港口附近卖鞋。她从不说哪双鞋不好。难看的，她就说“有意思”。"}
