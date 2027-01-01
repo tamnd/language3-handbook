@@ -1,0 +1,6 @@
+- Added: Unit 11 of the first Vietnamese C1 book for English speakers: a lost voice, an old letter, and one word that is read wrongly for the second time.
+- Added: Unit 12 of the first Vietnamese C1 book for English speakers: the right name for a thing, with a debate on the porch and a newspaper text of 1930 about the camel and the bicycle.
+- Added: Unit 13 of the first Vietnamese C1 book for English speakers: a long story told from the middle, and a page of a southern novel of 1929.
+- Added: Unit 14 of the first Vietnamese C1 book for English speakers: commas, broken sentences and a text that flows, with a longer piece to write from a plan.
+- Added: Unit 15 of the first Vietnamese C1 book for English speakers: page two of the letter, and how to cut a text until a person speaks in it.
+- Added: Unit 16 of the first Vietnamese C1 book for English speakers: the accounts of twenty-eight years, and the test of the book.
