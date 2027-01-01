@@ -96,6 +96,11 @@ class Blocks(unittest.TestCase):
         b = one("::: real chat | Lan\nChào!\nChào em! | me\n:::")
         self.assertEqual((b["form"], b["title"], b["rows"]), ("chat", ["Lan"], [{"text": ["Chào!"]}, {"text": ["Chào em!"], "me": True}]))
 
+    def test_the_meaning_of_a_word_in_a_real(self):
+        """The meaning is not the second part of the line."""
+        rows = one("::: real menu | Trà\ntrà đá | 5.000 | đá = ice\ntrà | trà = tea\n:::")["rows"]
+        self.assertEqual(rows, [{"text": ["trà đá"], "second": ["5.000"], "glosses": [{"text": ["đá"], "meaning": ["ice"]}]}, {"text": ["trà"], "glosses": [{"text": ["trà"], "meaning": ["tea"]}]}])
+
 
 class Units(unittest.TestCase):
     def test_all_units(self):

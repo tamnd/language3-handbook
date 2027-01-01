@@ -43,12 +43,16 @@
 // Devanagari and Khmer: Noto Sans for the text, Baloo 2 and Noto Sans Khmer for titles, Playpen Sans Deva and Fasthand for the hand.
 #let deva(font) = (name: font, covers: regex("[\u{0900}-\u{097f}]"))
 #let khmer(font) = (name: font, covers: regex("[\u{1780}-\u{17ff}]"))
-// A font for Latin letters must not touch a Khmer sign, or a sign before its letter (U+17C1, U+17C2) is an empty circle.
+// A font for Latin letters must not touch a sign of these scripts, or a vowel sign before its letter (U+17C1, U+17C2, U+093F) is an empty circle. Baloo 2 has Devanagari of its own.
+#let latin(font) = (name: font, covers: regex("[^\u{0900}-\u{097f}\u{1780}-\u{17ff}]"))
 #let not-khmer(font) = (name: font, covers: regex("[^\u{1780}-\u{17ff}]"))
-#let sans = (not-khmer("Source Sans 3"), hangul("Noto Sans KR"), deva("Noto Sans Devanagari"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
+#let sans = (latin("Source Sans 3"), hangul("Noto Sans KR"), deva("Noto Sans Devanagari"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
 #let display = (not-khmer("Baloo 2"), hangul("Noto Sans KR"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
-#let hand = (not-khmer("Playpen Sans"), hangul("Poor Story"), deva("Playpen Sans Deva"), khmer("Fasthand"), cjk, "Klee One", "LXGW WenKai GB")
+#let hand = (latin("Playpen Sans"), hangul("Poor Story"), deva("Playpen Sans Deva"), khmer("Fasthand"), cjk, "Klee One", "LXGW WenKai GB")
 #let kana(body) = text(font: ("Klee One", "LXGW WenKai GB"), body)   // Japanese in a book for people who read Chinese
+
+// ！ and ？ before a closing bracket: Typst cuts the right half of the mark. Klee One has the mark in the middle, so it keeps its room as in Japanese, and LXGW WenKai GB gets a little room back.
+#let before-bracket(x) = context if "klee one" in lower(repr(text.font)).split("lxgw").first() { text(lang: "ja", x) } else { text(tracking: 0.12em, x) }
 
 #let line-grey = rgb("#d5dade")
 #let pale(c, p) = color.mix((c, p), (white, 100% - p), space: rgb)
@@ -74,6 +78,7 @@
   set text(font: sans, size: 9.7pt, lang: lang, fill: ink, number-type: "lining")
   set par(leading: 0.58em, spacing: 0.95em, justify: false)
   set list(marker: context text(fill: accent.get(), weight: 700, [•]), indent: 0pt, body-indent: 0.5em, spacing: 0.6em)
+  show regex("[！？]+[」』）》〉】]"): before-bracket
   show regex("[\u{AC00}-\u{D7A3}]+[.,?!]*"): box       // a line does not end inside a Korean word
   show: it => if target == none { it } else {
     tall-book.update(true)

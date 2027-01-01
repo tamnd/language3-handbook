@@ -1,0 +1,3 @@
+- Fixed: a Hindi vowel sign that stands alone prints with its circle, also in the hand font and in the EPUB, and a Khmer one in the EPUB.
+- Fixed: a "！" or "？" before a closing bracket in a Chinese or Japanese line does not touch the bracket.
+- Fixed: the web lessons give the meaning of a word in a sign, a menu or a chat as a gloss, and not as the second part of the line.
