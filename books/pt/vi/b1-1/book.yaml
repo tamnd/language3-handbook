@@ -27,3 +27,12 @@ people:
   domingas: {name: Domingas, age: 35, voice: f4, about: "Chị người Luanda, làm cùng Renata. Chị bảo người khác mới là người nói giọng lạ."}
   vizinho: {name: Vizinho, age: 60, voice: m1, about: "Bác hàng xóm ở tầng trên nhà Bia. Bác chỉ muốn ngủ. Bác chỉ khóc ở cầu thang."}
   lucio: {name: Lúcio, age: 44, voice: m2, about: "Anh là phát thanh viên của Rádio Toró. Anh yêu khách mời, và chưa để ai nói hết câu."}
+  dentista: {name: Dentista, age: 62, voice: m3, about: "Ông nha sĩ đến căn bếp vì một mẩu giấy. Bạn nói chuyện thì ông cũng ngó luôn răng của bạn."}
+  noivo: {name: Noivo, age: 55, voice: m2, about: "Chú rể. Bác đợi cô dâu đã ba mươi năm. Cô ấy bảo chỉ một phút thôi."}
+  jonas: {name: Jonas, age: 36, voice: m2, about: "Anh muốn có cái chuông. Anh thề rất nhanh, và áo sơ mi của anh không có một nếp nhăn."}
+  ivo: {name: Doutor Ivo, age: 50, voice: m2, about: "Bác sĩ đo mắt. Ông nói chậm, và chỗ nào người khác sẽ cười thì ông ngừng một nhịp."}
+  iracema: {name: Iracema, age: 50, voice: f2, about: "Cô bán vé ở bến xe. Ở đó từng có chuyện gì cô cũng biết, và cô đợi người ta hỏi."}
+  benedito: {name: Seu Benedito, age: 66, voice: m1, about: "Ông đánh cá ở Vigia. Ông đến vì cái bánh, và đã dậy kịp giờ."}
+  # The voice of Duarte is the Portuguese of Lisbon, not of Brazil.
+  duarte: {name: Duarte, age: 45, voice: m1, about: "Anh người Lisboa, có nhà hàng trên một bãi biển ở Marajó. Hỏi gì anh cũng trả lời chính xác, và chẳng ai tin anh."}
+readings: own
