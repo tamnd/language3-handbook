@@ -104,7 +104,7 @@ The story runs from Saturday 2 January to Tuesday 9 February. The cinema is clos
 
 ## Lines that stay the same
 
-These lines are in units 1 to 18. Other units and other versions lean on them, so keep the Italian word for word.
+These lines are in units 1 to 24. Other units and other versions lean on them, so keep the Italian word for word.
 
 - Unit 1: *Io ho sempre pulito*, says Carmela about the first night of the year. The scissors carry a small letter, and nobody looks at it.
 - Unit 2: *È caduta.* *Da sola.* The hand in the film is a left hand. There were 24 cups, and now there are 21.
@@ -124,13 +124,19 @@ These lines are in units 1 to 18. Other units and other versions lean on them, s
 - Unit 16: the notebook of the director says *14 gennaio 1988. Lettera a Rosa Bianchi. Cinema Futuro, Acquasecca.* *Qui?* *Qui*, says the attachment. Nobody knows what stood in the letter. Mrs Vela has no copy of the film.
 - Unit 17: the evening is on Tuesday 9 February at nine, *con Rosa o senza Rosa*, with masks. *Verrà Rosa.* *Sarà già qui.* Three flakes. *Nevicherà domani.*
 - Unit 18: *Rosa sono io*, says number one, born in 1990. Number two loses her wig. Number three laughs badly: *Rosa rideva così.* *E tu come lo sai?* *Lo ... lo dice il conte.* He has not said a word, and he smiles.
+- Unit 19: *La macchina perde*, and the plumber says *Allora chiami un meccanico.* *È una goccia che conosco.* Nobody has moved the coffee machine since 1987. *C'è posta per Rosa.* The letter stays closed, with a stamp of 600 lire and the sender Vela, Rome. *Un attimo* of this unit lasts a week.
+- Unit 20: *Si entra uno alla volta*, says the door of the bank. The parcel is the invitation for Mrs Vela. The whole queue knows that Wen goes to Prato. Vito waits without a parcel: *Niente. Si sta bene qui.*
+- Unit 21: *Hai conosciuto qualcuno?* *Conosco un conte.* *Manca qualcosa.* *Un gatto.* *La ringrazio. Ho già un posto. È unico.* Four seconds, then *Tre biglietti. La zia vuole vedere il conte.* The big parade is a week later.
+- Unit 22: *Rosa sono io*, says Carmela, and this time *Un attimo* is Wen's. The film is in *l'orlo della tenda*. On the back of ticket 87 stands *Brava, Rosina*, in pencil. *Lo sapeva. Era fiero. E aspettava me.* She weeps, and nobody says *allergia*.
+- Unit 23: the cat sleeps on the speech, and only two words stay. *Quindi non ho tagliato io.* *Potrei. Ma prima incolliamo.* *È venuta in cabina. Ma non per te.* *Lo so. Però era un bel guanto.* The note of the evening says *5. Dottore???*
+- Unit 24: the two words are *Sono Rosa.* The real count is *quello che non beve il caffè*, until the end. Vito has his scissors: *Le avevo io. Scusa.* *È buono.* *Trentatré.* The letter is opened after midnight: *La bigliettaia*, a script of 120 pages, for Rosa Bianchi, and the last page is missing. Nico: *Giriamo?*
 
 ## What must be in it
 
 - **Topics**: last weekend and trips 1, 8, 9 and 21, childhood and memories 4 and 22, shopping and changing 5, hotel, bank and post 8 and 20, trains and buses 8 and 9, food and recipes 10, health and advice 14, school and work 12 and 15, the home and problems in it 19, films and music 2, 11 and 24, feasts and invitations 4, 12, 17, 21 and 24, phone calls and voice messages 6 and 7, nature and weather 17, people and character 11, 13 and 18, rules in public places 20.
 - **Music** has no unit of its own. In unit 11 the two old men compare singers, without a real name. In unit 21 there are drums.
 - **Texts**: email 16, letter 12 and 19, advertisement 5 and 19, timetable 8, recipe 10, label of a medicine 14, story of one page 6, 12, 18 and 24.
-- **Sound**: *parlo* and *parlò* to understand it, 9 and 22. The long letter at the seam of two words, *a casa*, *è caduta*, 2 and 8. Open and closed *e* and *o*, and that they differ from region to region: the count speaks as one learns it on the stage, and Lin Mei as in Prato, 7 and 21. The voice of a question, a surprise and a doubt 6, 13 and 18.
+- **Sound**: *parlo* and *parlò* wait for the third book, because no unit has the *passato remoto*. The long letter at the seam of two words, *a casa*, *è caduta*, 2 and 8. Open and closed *e* and *o*, and that they differ from region to region: the count speaks as one learns it on the stage, and Lin Mei as in Prato, 7 and 21. The voice of a question, a surprise and a doubt 6, 13 and 18.
 - **Script**: *po', da', fa', va'* 10 and 14, linked sentences in a paragraph 9, 12 and 22, *Lei, La* and *Le* with a capital 16.
 - **The end of the participle** is the detective of this book. *È andata*: a woman. *L'ho vista*: a woman or a thing with *la*. Carmela says in unit 13 *Chi l'ha tagliata?* about the film, and the film is *il film*. She means *la scena*, and nobody has told her that a whole scene is gone. Wen writes it down.
 - **The past**: tell the events of the first book again in units 1, 2 and 4. The reader knows them, so only the form is new.
@@ -152,9 +158,9 @@ Read a source for each of these, and name it in the unit. The first four have on
 - The last day of Carnival is the Tuesday before Lent. We counted it as 9 February 2027, from Easter on 28 March.
 - Eleven seconds of film are 264 pictures, and on 35 mm film about five metres: 24 pictures in a second and 19 millimetres for one, says Wikipedia, [35 mm movie film](https://en.wikipedia.org/wiki/35_mm_movie_film). Unit 1 says it. Still open: can one sew such a strip into a curtain, and is it still good after 39 years?
 - The *befana* and the coal on 6 January: Wikipedia, [Befana](https://it.wikipedia.org/wiki/Befana). The coal of sugar: [a recipe](https://www.soniaperonaci.it/carbone-della-befana/).
-- The train from Lecce to Bari and from Lecce to Prato: how long, and where one changes.
-- How the feast in Prato looks, from a page of the city.
-- Price of a letter in January 1988, for the stamp. The 600 lire of unit 19 are a guess.
+- The train from Lecce to Prato takes about eight to nine hours with one change.
+- The feast in Prato: the parade of 2026 came five days after the new year, with six dragons. Sources stand in unit 21.
+- Price of a letter in January 1988, for the stamp. It was 600 lire from November 1986 to February 1988. The source stands in unit 19.
 - A recipe from Puglia with onions, and who says that it is one.
 - Coffee machines that leak, and what one does first.
 - The label of a real cream: which rules stand on it. Give no advice of our own.
