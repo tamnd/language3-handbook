@@ -1,2 +1,0 @@
-- Added: units 7 to 12 of the fourth English course (B1, part 2) for Chinese speakers: a missed connection, a street that has changed, a list behind the counter, a name that a clerk wrote by ear, a loaf at the back door, and a stove against a wall.
-- Fixed: in units 1 to 12 of the same course, for Vietnamese and for Chinese speakers, the points of a second reading: days and numbers that did not agree, "the stove is paid for", and the link to the building that was turned in 1930.

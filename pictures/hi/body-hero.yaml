@@ -1,0 +1,33 @@
+id: hi/body-hero
+file: body-hero.svg
+title: 'Notionists: the film star'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1581
+height: 1494
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the film star: a man of 32 with thick wavy hair, a dark open jacket and a famous smile, who waves.'
+  vi: 'Hình vẽ nét ngôi sao điện ảnh: người đàn ông 32 tuổi, tóc dày gợn sóng, áo khoác đen mở cúc, nụ cười ai cũng biết, đang vẫy tay.'
+  zh: 男主角（线条画）：三十二岁的男人，浓密的波浪头发，敞开的深色外套，人人都认识的笑容，正在挥手。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '26'
+  body: '10'
+  nose: '12'
+  brows: 08
+  eyes: '05'
+  lips: '22'
+  gesture: waveLongArm
+sha256: adb944f0e1318f30a1bb6dee4637e5a5045f9bf6efe8cd42053277f80237b15a
+retrieved: '2027-01-01'
