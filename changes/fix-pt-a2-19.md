@@ -1,1 +1,0 @@
-- Changed: units 19 to 24 of the second Portuguese book after a second reading: the thank-you note begins with the words of a guest, the exercises ask only for taught words, and the cues of the test lead to one answer. The page on the ribbon of the Círio is now one that everybody can open.

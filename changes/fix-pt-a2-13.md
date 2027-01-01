@@ -1,1 +1,0 @@
-- Changed: units 13 to 18 of the second Portuguese book after a second reading: the wheel in unit 18 stays in one room, the test asks only for taught words, and several exercises have one clear answer.
