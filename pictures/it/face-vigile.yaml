@@ -7,7 +7,7 @@ licence: CC0 1.0
 licence_url: https://creativecommons.org/publicdomain/zero/1.0/
 made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
 made_with_url: https://github.com/dicebear/dicebear
-changes: Parts put together, cut to size; own drawing of a whistle; own drawing of a cap
+changes: Parts put together, cut to size; own drawing of a cap
 width: 990
 height: 990
 focus:
@@ -29,5 +29,5 @@ options:
   eyes: '05'
   lips: '23'
   beard: '02'
-sha256: 266fa64f69f0dab56c66eff8740b38e44f1dca310681b679dca4c7a69c469570
+sha256: ea6d2daaadd5dc597e59fb9fece264a0eab0af63e1f561db078a2e975a72efe8
 retrieved: '2027-01-01'

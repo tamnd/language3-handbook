@@ -1,0 +1,33 @@
+id: la/body-magisteraulae
+file: body-magisteraulae.svg
+title: 'Notionists: the teacher at the court'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age
+width: 1575
+height: 1413
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the teacher at the court: a thin teacher of 65 with white hair and a dark cloak, who holds up a finger because he has a riddle.'
+  vi: 'Hình vẽ nét thầy giáo trong cung: thầy giáo gầy 65 tuổi, tóc bạc, khoác áo choàng sẫm màu, giơ một ngón tay vì có câu đố.'
+  zh: 宫廷老师（线条画）：六十五岁的瘦老师，白头发，披着深色斗篷，举着一根手指，因为他有一个谜语。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '06'
+  body: cloak
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '23'
+  gesture: pointLongArm
+sha256: 123e866f77db6df3ecaaf3a9b6ad620188920f51142a875b83750709706efe76
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: es/face-celso-happy
+file: face-celso-happy.svg
+title: 'Notionists: Celso'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a walking stick; own drawing of a beret
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Celso: a man of 94 with a dark beret, white hair, a dark jacket and a stick. The face is happy.'
+  vi: 'Hình vẽ nét Celso: ông cụ 94 tuổi, đội mũ nồi sẫm màu, tóc bạc, áo khoác sẫm màu, chống gậy. Vẻ mặt vui.'
+  zh: Celso（线条画）：九十四岁的老人，戴深色贝雷帽，白头发，穿深色外套，拄着拐杖。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '60'
+  body: '10'
+  nose: '20'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: 3ea08843320a0e64cf540dc574e67b7ea2de5654723ed411fb744082350c82d6
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: ja/body-toshi
+file: body-toshi.svg
+title: 'Notionists: Kikuchi Toshi'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a hot mug
+width: 1418
+height: 1418
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Kikuchi Toshi: a woman of 66 with short grey hair, a warm dark waistcoat and a cup of tea, who tells old tales.'
+  vi: 'Hình vẽ nét Kikuchi Toshi: người phụ nữ 66 tuổi, tóc bạc ngắn, áo gi lê ấm sẫm màu, cầm cốc trà, hay kể chuyện cổ.'
+  zh: Kikuchi Toshi（线条画）：六十六岁的女人，灰白短发，穿暖和的深色背心，端着一杯茶，会讲老故事。
+people: 'no'
+language: ja
+role: body
+mood: normal
+options:
+  hair: '43'
+  body: '17'
+  nose: '17'
+  brows: '12'
+  eyes: '04'
+  lips: '21'
+sha256: 30ebd4250642d5017a31ef972f88c02aba87163471ee205a496516e80d40fb81
+retrieved: '2027-01-01'

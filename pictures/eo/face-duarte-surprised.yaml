@@ -1,0 +1,33 @@
+id: eo/face-duarte-surprised
+file: face-duarte-surprised.svg
+title: 'Notionists: Duarte'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of headphones
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Duarte: a man of 83 with white curls, a white moustache and large headphones, who laughs at his own stories. The face is surprised.'
+  vi: 'Hình vẽ nét Duarte: ông cụ 83 tuổi, tóc bạc xoăn, ria mép bạc, đeo tai nghe to, tự cười chuyện mình kể. Vẻ mặt ngạc nhiên.'
+  zh: Duarte（线条画）：八十三岁的老人，白色卷发，白胡子，戴着大耳机，讲自己的故事自己笑。表情惊讶。
+people: 'no'
+language: eo
+role: face
+mood: surprised
+options:
+  hair: '31'
+  body: '05'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '07'
+sha256: eeaa5075403b3b1a35560d943f5a9840eda1861e6988dd71efd44ef6d3510cc4
+retrieved: '2027-01-01'

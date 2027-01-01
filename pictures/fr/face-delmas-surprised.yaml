@@ -1,0 +1,33 @@
+id: fr/face-delmas-surprised
+file: face-delmas-surprised.svg
+title: 'Notionists: Maître Delmas'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a folder; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Maître Delmas: a man of 58 with flat grey hair, glasses, a white shirt, a black tie and a folder, who can prove everything. The face is surprised.'
+  vi: 'Hình vẽ nét Maître Delmas: người đàn ông 58 tuổi, tóc hoa râm chải ép, đeo kính, áo sơ mi trắng, cà vạt đen, cầm cặp hồ sơ, chuyện gì cũng chứng minh được. Vẻ mặt ngạc nhiên.'
+  zh: Maître Delmas（线条画）：五十八岁的男人，灰白头发梳得很平，戴眼镜，穿白衬衫，系黑领带，拿着文件夹，什么都能证明。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '13'
+  body: '20'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: 08
+sha256: 35aecd0ff0e9508e7b4dc07fef5f3b7d21984dd0954a2044beeeed083047fcee
+retrieved: '2027-01-01'

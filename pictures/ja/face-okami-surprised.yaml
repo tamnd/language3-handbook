@@ -1,0 +1,32 @@
+id: ja/face-okami-surprised
+file: face-okami-surprised.svg
+title: 'Notionists: the host of the inn'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age; own drawing of a lantern
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the host of the inn: a woman of 58 with black hair in a knot, a plain kimono and a lantern. The face is surprised.'
+  vi: 'Hình vẽ nét bà chủ quán trọ: người phụ nữ 58 tuổi, tóc đen búi, mặc kimono giản dị, xách đèn lồng. Vẻ mặt ngạc nhiên.'
+  zh: 旅馆老板娘（线条画）：五十八岁的女人，黑发盘起，穿朴素的和服，提着灯笼。表情惊讶。
+people: 'no'
+language: ja
+role: face
+mood: surprised
+options:
+  hair: '30'
+  body: kimono
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: cefc36ca529e8b261b70fd449ef93d1ac32a706cec5b54ea40a1ece51923a64b
+retrieved: '2027-01-01'

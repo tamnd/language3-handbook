@@ -1,0 +1,33 @@
+id: la/body-silentia
+file: body-silentia.svg
+title: 'Notionists: Silentia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age; own drawing of a veil
+width: 1575
+height: 1520
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Silentia: an abbess of 60 with a plain veil and a dark cloak, who talks all day.'
+  vi: 'Hình vẽ nét Silentia: nữ tu viện trưởng 60 tuổi, trùm khăn giản dị, khoác áo choàng sẫm màu, nói suốt ngày.'
+  zh: Silentia（线条画）：六十岁的女修道院院长，戴朴素的头巾，披着深色斗篷，整天说话。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '13'
+  body: cloak
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  gesture: waveLongArm
+sha256: 14ae43c94d0d538d957b211f920c11219e94cfae527e50e82888d4e90b99bb1c
+retrieved: '2027-01-01'

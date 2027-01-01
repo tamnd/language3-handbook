@@ -1,0 +1,32 @@
+id: fr/face-camille
+file: face-camille.svg
+title: 'Notionists: Camille Dorval'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of paint spots; own drawing of a paint brush
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Camille Dorval: a woman of 41 with long smooth black hair, a hooded sweater with spots of paint and a brush.'
+  vi: 'Hình vẽ nét Camille Dorval: người phụ nữ 41 tuổi, tóc đen dài mượt, mặc áo nỉ có mũ dính sơn, cầm cọ vẽ.'
+  zh: Camille Dorval（线条画）：四十一岁的女人，黑色直发很长，穿沾了颜料的连帽衫，拿着画笔。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: '41'
+  body: '23'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 36009d1a666007faf0ceb39fcc37c8cc8c726124783a7e2558e41486712fbd64
+retrieved: '2027-01-01'

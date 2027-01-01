@@ -1,0 +1,32 @@
+id: ja/face-junsa-happy
+file: face-junsa-happy.svg
+title: 'Notionists: the policeman of the village'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the policeman of the village: a man of 38 with a police cap, a white shirt and a black tie. The face is happy.'
+  vi: 'Hình vẽ nét chú cảnh sát làng: người đàn ông 38 tuổi, đội mũ cảnh sát, áo sơ mi trắng, cà vạt đen. Vẻ mặt vui.'
+  zh: 村里的警察（线条画）：三十八岁的男人，戴警帽，穿白衬衫，系黑领带。表情高兴。
+people: 'no'
+language: ja
+role: face
+mood: happy
+options:
+  hair: '15'
+  body: '20'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 480446cc9e08c8136d5f38fc28c039d62abbe0432019f6ba581b6d1af03868b5
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: la/face-hilaris
+file: face-hilaris.svg
+title: 'Notionists: Hilaris'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age; own drawing of a cowl
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hilaris: a monk of 50 with smooth black hair, heavy eyebrows and a dark hood, whose name means cheerful and who never laughs.'
+  vi: 'Hình vẽ nét Hilaris: thầy tu 50 tuổi, tóc đen mượt, lông mày rậm, áo có mũ trùm sẫm màu, tên nghĩa là vui vẻ mà không bao giờ cười.'
+  zh: Hilaris（线条画）：五十岁的修士，黑发整齐，眉毛很浓，披着深色兜帽，名字的意思是快乐，却从来不笑。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '25'
+  body: tunic
+  nose: '20'
+  brows: '07'
+  eyes: '05'
+  lips: '24'
+sha256: 59f7db1cc74800a346c1b615f3886eb336b5b660c78ad5e34dc65b13cd6ba759
+retrieved: '2027-01-01'

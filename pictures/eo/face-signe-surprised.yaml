@@ -1,0 +1,32 @@
+id: eo/face-signe-surprised
+file: face-signe-surprised.svg
+title: 'Notionists: Signe'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of the stitches of a jumper; own drawing of a hot mug
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Signe: a woman of 66 with a light ponytail, a knitted sweater and a mug of something hot. The face is surprised.'
+  vi: 'Hình vẽ nét Signe: người phụ nữ 66 tuổi, tóc sáng màu buộc đuôi ngựa, mặc áo len, cầm cốc đồ uống nóng. Vẻ mặt ngạc nhiên.'
+  zh: Signe（线条画）：六十六岁的女人，浅色头发扎成马尾，穿毛衣，端着一杯热饮。表情惊讶。
+people: 'no'
+language: eo
+role: face
+mood: surprised
+options:
+  hair: '39'
+  body: '21'
+  nose: '03'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 582782c0a4b187744a0e2f0c44beab1f2f99c37f62e4ffa6f7bc464dc12cf8cd
+retrieved: '2027-01-01'
