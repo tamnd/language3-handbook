@@ -1,2 +1,0 @@
-- Added: Korean B2, units 13 to 18, the end of the first book. Somebody climbs 82 steps and is hungry.
-- Fixed: The check of the method finds the line for getting faster in a Korean book that gives its instructions in Korean.
