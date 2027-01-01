@@ -18,5 +18,6 @@ people:
   delfina: {name: Delfina Brusco, age: 44, voice: f1, about: "Escribe subtítulos. Es de Montevideo, y lleva la cuenta de quienes la creen argentina. Cuando habla en serio, todos se asustan."}
   wilber: {name: Wilber Huanca, age: 39, voice: m1, about: "Traduce contratos. Es de Juliaca, en el sur del Perú. Es tan cortés que sus bromas llegan un minuto después. No tira ningún papel."}
   evaristo: {name: Don Evaristo Puga, age: 67, voice: m3, about: "Fundó la oficina y todavía riega la planta. Nunca ha dicho que no. La gente se entera al día siguiente."}
+  mensajero: {name: El mensajero, age: 24, voice: m2, about: "Es de Veracruz. Sube y baja escaleras todo el día, con noticias que no ha leído."}
   pardo: {name: Licenciada Pardo, age: 49, voice: f3, about: "Escribe las cartas de la compañía de gas. Le gusta que se entiendan, pero no tanto."}
   beto: {name: Beto, age: 42, voice: m2, about: "Tiene un puesto de tacos en la calle Mango. Tardó cinco libros en aprender a preguntar, y ahora no para."}
