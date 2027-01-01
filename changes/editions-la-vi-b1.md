@@ -1,1 +1,0 @@
-- Added: Latin B1 for Vietnamese speakers, book 1, "Cái tên cũ", with 18 units. It is an edition of the book for English speakers.

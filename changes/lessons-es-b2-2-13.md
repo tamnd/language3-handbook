@@ -1,1 +1,0 @@
-- Added: Units 13 to 18 of the second Spanish book of level B2, "¿De quién es esta voz?", a core book that is in Spanish only.

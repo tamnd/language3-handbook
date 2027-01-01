@@ -1,0 +1,1 @@
+- Fixed: Portuguese B1, book 1, units 13 to 18: clearer cues, one right answer where there were two, titles that do not tell the end, and a better source for the whistle of the train.

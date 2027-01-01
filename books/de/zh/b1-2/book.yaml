@@ -1,0 +1,29 @@
+name: de-from-zh-b1-2
+target: de
+learner: zh
+level: B1
+own_name: Deutsch
+title: 写给中文读者的德语
+subtitle: Bis Mai
+state: draft
+cover: cover
+# The voices speak the standard German of Germany. Lotte has lived in Vienna for 36 years, and Ueli comes from Zurich. A voice made for Germany does not play them.
+narrator: jana
+about: "故事接着上一本，已经过了两个月。莱比锡西边的 Lindenau 是真的。面包店、Mondgasse 这条街和书里的人物是虚构的。"
+people:
+  mai: {name: Mai, age: 24, voice: f1, about: "越南海防人，在学做面包。现在别人说的话，她一字不漏地转告。只少了一个问题，她自己也知道。"}
+  schulz: {name: Helga, age: 80, voice: f4, about: "Helga Schulz 掌管烘焙房，为期一年。她喜欢话说一半，然后看大家的脸。"}
+  lotte: {name: Lotte, age: 80, voice: f5, about: "维也纳来的 Lotte Lindner 还要再住一阵子。这话她从四月说到现在。"}
+  jana: {name: Jana, age: 41, voice: f2, about: "面包店的老板。她很会做计划，没人告诉她的事，她也有计划。"}
+  emil: {name: Emil, age: 9, voice: m3, about: "Jana 的儿子。他会问。"}
+  kowalski: {name: Herr Kowalski, age: 65, voice: m1, about: "从前是这里的面包师傅，波兰波兹南人。现在他是常客，有的是时间。你问什么，他就答什么。"}
+  amara: {name: Amara, age: 33, voice: f3, about: "护士，尼日利亚埃努古人。现在她白天上班，夜里想睡觉。"}
+  ionut: {name: Ionuț, age: 52, voice: m2, about: "建筑工人，罗马尼亚锡比乌人。他以为他知道的事，人人都知道。"}
+  tarek: {name: Tarek, age: 26, voice: m4, about: "Tarek Nasser，哈勒人，给面包店开车。有时候他的玩笑会多开一个。"}
+  brandt: {name: Herr Brandt, age: 72, voice: m2, about: "这栋房子是他的，四十盆仙人掌也是他的。他写很长的信，现在有人读了。"}
+  ueli: {name: Ueli, age: 70, voice: m1, about: "苏黎世人，在维也纳住了很久。他替 Lotte 浇花，是这本书里最有礼貌的人。"}
+  nguyen: {name: Frau Nguyen, age: 51, voice: f3, about: "Mai 的妈妈，住在海防。她笑着说，有件事她忘了。"}
+  wendt: {name: Frau Wendt, age: 55, voice: f2, about: "她在手工业协会上班。以前她等着下一个问题。现在她自己来问。"}
+  berger: {name: Frau Berger, age: 77, voice: f3, about: "她从自己的窗口什么都看得见。她一开口讲，就有人请她吃蛋糕。"}
+  makler: {name: Der Makler, age: 46, voice: m2, about: "房产中介。每套房子，他都有一个漂亮的形容词。"}
+  beamtin: {name: Die Beamtin, age: 50, voice: f2, about: "她坐在办事处的四号窗口。每个问题，她都有一张表格。"}

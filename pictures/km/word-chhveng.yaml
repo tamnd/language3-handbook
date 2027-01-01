@@ -1,0 +1,23 @@
+id: km/word-chhveng
+file: word-chhveng.svg
+title: 'Phosphor: arrow-bend-up-left'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an arrow to the left.'
+  vi: 'Biểu tượng: mũi tên rẽ trái.'
+  zh: 图标：向左的箭头。
+people: 'no'
+language: km
+role: icon
+sha256: 089e6d60b388f43475898f128bfc53a1c3c890763f716e8ec94d4264f1065f84
+retrieved: '2027-01-01'
