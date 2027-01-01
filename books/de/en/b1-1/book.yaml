@@ -20,3 +20,5 @@ people:
   berger: {name: Frau Berger, age: 77, voice: f3, about: "She has bought her bread here for fifty years. She sees everything, and she says it when somebody asks."}
   ionut: {name: Ionuț, age: 52, voice: m2, about: "A builder from Sibiu in Romania. He repairs everything, also what is not broken."}
   tarek: {name: Tarek, age: 26, voice: m4, about: "Tarek Nasser from Halle, a courier on a bicycle. He laughs a lot, and since Monday with his mouth shut."}
+  hanna: {name: Hanna, age: 48, voice: f3, about: "The shelf in the yard is hers. She has saved a great many bananas."}
+  hannes: {name: Hannes, age: 51, voice: m1, about: "The man with whom Hanna quarrels about bananas, every Saturday."}

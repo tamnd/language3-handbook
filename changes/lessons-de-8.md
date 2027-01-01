@@ -1,1 +1,1 @@
-- Added: units 1 to 4 of the third German book for English speakers, *Gut aufgehoben* (B1).
+- Added: units 1 to 5 of the third German book for English speakers, *Gut aufgehoben* (B1).
