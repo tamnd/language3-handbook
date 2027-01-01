@@ -28,3 +28,4 @@ people:
   jefe: {name: Señor Luna, age: 58, voice: m1, about: "Estudio Luna 的老板。他卖给电影的是安静。他说话太少，谁想听见“可以”，就听成“可以”。"}
   arquitecto: {name: El arquitecto, age: 40, voice: m2, about: "他画得很漂亮。他的图纸上一个人也没有，所以哪儿都安静。"}
   nina: {name: Luz María, age: 8, voice: f1, about: "她有一张嫌疑人名单，和一支从 Ofelia 那儿借来的红铅笔。一行字写得下的事，她才信。"}
+  paz: {name: Señora Paz, age: 63, voice: f3, about: "电台创办人的遗孀。她答应保守一个秘密，也守得很好。只有她的脸守不住。"}
