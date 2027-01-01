@@ -122,7 +122,7 @@ def finder(word, target):
             if len(parts) > 1 and parts[0] in ARTICLES.get(target, ()):
                 parts = parts[1:]
             cut = [x if len(x) < 4 else x[:-1] if len(x) < 6 else x[:-2] for x in parts]
-            out.append(r"\b" + r"\w*\W+".join(re.escape(x) + ("" if x != y else r"\b") for x, y in zip(cut, parts)) + (r"\w*" if len(parts[-1]) > 3 else ""))
+            out.append(r"\b" + r"\w*(?:['’]\w+)?\W+".join(re.sub("['’]", "['’]", re.escape(x)) + ("" if x != y else r"\b") for x, y in zip(cut, parts)) + (r"\w*" if len(parts[-1]) > 3 else ""))      # an apostrophe is straight or curly, and the end of a word can have one: devil's advocate
         else:
             out.append(r"\b" + r"\W+".join(map(re.escape, parts)) + r"\b")
     return re.compile("|".join(out) or r"(?!)", re.I)

@@ -56,7 +56,13 @@
 
 #let line-grey = rgb("#d5dade")
 #let pale(c, p) = color.mix((c, p), (white, 100% - p), space: rgb)
-#let big-type(size, fill: ink, body) = text(font: display, size: size, weight: 800, fill: fill, hyphenate: false, body)
+// The lines of a title stand close together. A letter with a mark above or below it (Ý, Ổ, ế, ệ) takes its real height, so the mark does not touch the line or the label next to it.
+#let with-marks(body) = {
+  show regex("[\\p{Lu}&&\\p{Latin}&&[^A-Z]]|[ấầẩẫắằẳẵếềểễốồổỗ]"): set text(top-edge: "bounds")
+  show regex("[ạặậẹệịọộợụựỵẠẶẬẸỆỊỌỘỢỤỰỴ]"): set text(bottom-edge: "bounds")
+  body
+}
+#let big-type(size, fill: ink, body) = text(font: display, size: size, weight: 800, fill: fill, hyphenate: false, with-marks(body))
 #let small(body) = text(size: 7.9pt, body)
 
 // These two scripts have signs above and below the line, so a line needs more room below it: `deep` for each script. A text with exact edges keeps them.
@@ -109,7 +115,7 @@
 // A title with the code for the sound at its right side.
 #let headline(qr, body) = if qr == none { body } else { grid(columns: (1fr, 11mm), column-gutter: 3mm, align: horizon, body, qr) }
 
-#let h2(body, qr: none) = block(sticky: true, above: 8mm, below: 4mm, context big-type(20pt, fill: accent.get(), body))
+#let h2(body, qr: none) = block(sticky: true, above: 8mm, below: 4mm, { set par(leading: 0.36em); context big-type(20pt, fill: accent.get(), body) })
 #let h3(body) = block(sticky: true, above: 5mm, below: 3.4mm, { set par(leading: 0.3em); context big-type(13.5pt, fill: accent.get(), body) })
 
 // ---- The parts of a page
@@ -123,12 +129,6 @@
 #let label-of(unit, n) = std.label("u" + str(unit) + "-" + str(n))
 #let step(unit: 1, n: 0, skill: "listen", name: [], title: []) = ((kind: "step", unit: unit, n: n, skill: skill, name: name, title: title),)
 
-// The room between a small label and the title below it. A capital with a tone mark (Ý, Số, Ảnh) is higher than other letters, so the title goes down and the mark does not touch the label. Use it in a context.
-#let under-label(room, size, title) = {
-  let line(edge) = measure(text(font: display, size: size, weight: 800, top-edge: edge, bottom-edge: "baseline", title)).height
-  calc.max(room, line("bounds") - line("cap-height") + 2mm)
-}
-
 // The head of a step: one tile of colour with the icon, and the title on white paper.
 #let band-high(s, top) = if top { 31mm } else { 15mm }
 #let band(s, high, top: false) = {
@@ -140,7 +140,7 @@
     place(bottom + left, dy: -2mm, block(width: 12.6mm, height: 12.6mm, fill: k.at(0), align(center + horizon, icon(k.at(3), k.at(2), size: 9mm))))
     place(bottom + left, dx: 17mm, dy: -2mm, block(width: FULL - 17mm, height: 12.6mm, align(horizon, context {
       text(size: 8.6pt, weight: 700, fill: quiet, if s.n > 0 [#s.n #h(0.6mm) #s.name] else { s.name })
-      v(under-label(2.6mm, 19pt, s.title))
+      v(2.6mm)
       big-type(19pt, fill: k.at(1), s.title)
     })))
   })
@@ -347,9 +347,9 @@
     v(if stands { 9mm } else if volume != "" { 15mm } else { 11mm })
     fit(136pt, FULL, 80mm, x => big-type(x, fill: white, text(top-edge: "bounds", bottom-edge: "bounds", name)))
     v(9mm)
-    text(size: 23pt, weight: 700, title)
+    text(size: 23pt, weight: 700, with-marks(title))
     v(4mm)
-    text(size: 16pt, subtitle)
+    text(size: 16pt, with-marks(subtitle))
   }))
 })
 
@@ -375,11 +375,11 @@
     let above = block(width: FULL, {
       set par(leading: 0.28em, spacing: 0pt)
       text(size: 11pt, weight: 700, fill: c, name)
-      v(under-label(if tall-book.get() { 9mm } else { 5mm }, 44pt, title))
+      v(if tall-book.get() { 9mm } else { 5mm })
       show heading: it => big-type(44pt, fill: c, it.body)
       heading(level: 1, title)
       v(5mm)
-      text(size: 14pt, weight: 600, subtitle)
+      text(size: 14pt, weight: 600, with-marks(subtitle))
     })
     // The people stand on a line over the full page. The line goes up if the part below it needs more room.
     let high = calc.min(158mm, H - 12mm - 12mm - measure(block(width: FULL, below)).height)
