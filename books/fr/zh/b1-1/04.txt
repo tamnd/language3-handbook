@@ -1,0 +1,64 @@
+Say what must happen,… => 说必须做什么，再排好顺序
+say what is necessary,… => 说自己和别人必须做什么
+stand between two people… => 两个人语言不通，你站在中间传话
+organise a group, and… => 安排一群人，客气地抱怨
+The news isn't confirmed:… => 这个消息没证实：那个字母很古老。
+Ask politely for the… => 客气地请人再说一遍。
+Pass on: *« J'ai faim… => Vy 说：*« J'ai faim. »* 转告别人。
+Tell a friend: come,… => 对朋友说：你一定得来！
+each one => 每个人
+give out => 发
+it's better => 最好
+a line => 一队人
+(KUH) => (KE)
+to queue => 排队
+to wait calmly => 耐心等
+everybody in turn => 一个一个来
+the pavement => 人行道
+a group => 一群人，小组
+a tourist => 游客
+to organise => 安排，组织
+to give out => 分发
+to translate => 翻译
+a piece of information => 一条信息
+a misunderstanding => 误会
+the bakery => 面包店
+necessary => 必要的
+urgent => 紧急的
+it's better to => 最好，还是……好
+to complain => 抱怨
+to demand => 要求，非要不可
+it's necessary that => 必须
+I => 我
+wait => 等
+*Ils attendent*: drop… => 从 *ils attendent* 去掉 *-ent*，加上 *-e, -es, -e, -ions, -iez, -ent*。
+I must be there and… => 我得在场，还得有号。
+I want him to do that,… => 我想让他做这件事，也想让我们一起去。
+Hugo should organise… => Hugo 得把这群人安排好。（*Josette veut que*）
+Everybody must have… => 人人都得有号。（*Il faut que*）
+We'd better go. (*Il… => 我们还是去吧。（*Il vaut mieux que*）
+a bakery => 面包店
+Say it to the other… => 用法语告诉另一边。
+"Where's the bakery?"… => “面包店在哪儿？” *Il demande ...*
+"We were here first!"… => “是我们先来的！” *Ils disent ...*
+One breath for each line. => 每一行一口气说完。
+Sixty-one => 六十一
+a tooth => 一颗牙
+on it => 在上面
+You must (*vous*) wait… => 您（*vous*）得在人行道上等。
+I want you (*tu*) to… => 我想让你（*tu*）把这个翻译给他们听。
+He asked if it was urgent. => 他问急不急。
+The tail => 尾巴
+_La queue_ is a tail.… => _La queue_ 就是尾巴。中文的队也有尾巴：来晚了，请到队尾去。法国人说“做尾巴”。
+say what must happen => 说必须做什么
+say what I want from others => 说我想让别人做什么
+pass a message between… => 在两个人中间传话
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Je veux toi venir.
+yes: Je veux que tu viennes.
+why: 中文说“我要你来”，“你”两头都管。法语分成两句：中间加 *que*，后面说 *tu viennes*。
+:::

@@ -1,0 +1,75 @@
+Say what you would… => Nói bạn sẽ làm gì nếu mọi chuyện khác đi
+talk about a wish,… => nói về một mong ước, và về điều không có thật
+get through a day at… => xoay xở được một ngày ở nhà ga
+give a reason for a… => nêu lý do cho một quyết định
+He writes that he's… => Anh ấy viết rằng mai anh ấy đến.
+Ask if he says it word… => Hỏi xem đó có đúng nguyên văn không.
+It's the man I work with. => Đó là người đàn ông mà tôi làm cùng.
+It's raining. You're… => Trời mưa. Dù vậy bạn vẫn đi.
+Your train's already… => Tàu của bà đang đỗ kia rồi. Nó đúng giờ!
+Well, that's never… => Ồ, xưa nay chưa từng có chuyện đó. Vé về của tôi còn dùng được không?
+the journey back => chuyến về
+valid => còn giá trị
+Yes. But only today. => Còn. Nhưng chỉ hôm nay thôi.
+Could you extend it? => Anh gia hạn cho tôi được không?
+to extend => gia hạn
+What for? You're leaving now! => Để làm gì ạ? Bà đi ngay bây giờ mà!
+And is there a discount? => Thế có giảm giá không?
+the discount => sự giảm giá
+For old age? => Cho người già ạ?
+age, old age => tuổi, tuổi già
+For youth. => Cho tuổi trẻ.
+youth => tuổi trẻ
+Lotte! Two minutes! => Bà Lotte! Còn hai phút!
+And if I miss the connection? => Thế nếu tôi lỡ chuyến nối thì sao?
+the connection => chuyến tàu nối
+the platform => sân ga, ke
+the track, the platform => đường ray, đường số
+(▲ air-MAY-si-goong) => (▲ e-MÊ-xi-gung)
+to dream (with *von*) => mơ (đi với *von*)
+to regret => hối tiếc
+content => hài lòng, mãn nguyện
+to say goodbye => chào từ biệt
+homesickness => nỗi nhớ nhà
+the chance => cơ hội
+the decision => quyết định
+if I => nếu tôi
+time => thời gian
+had => có (mà thật ra không)
+would => sẽ
+I come => tôi đến
+*Hätte* and *wäre*… => *Hätte* và *wäre* báo rằng: thật ra không phải thế. Tiếng Việt chỉ cần “nếu”, tiếng Đức đổi cả động từ.
+maybe => có thể lắm
+I haven't => tiếc là không có
+I wish I had => ước gì tôi có
+Lotte! You didn't hurry! => Bà Lotte! Bà chẳng nhanh lên gì cả!
+I did! But slowly. => Có chứ! Nhưng mà chậm.
+There's another train today! => Hôm nay còn một chuyến nữa!
+No, no. A decision… => Không, không. Quyết định như thế cần thời gian.
+You're sitting on your… => Bà đang ngồi trên va li kìa!
+If I were younger,… => Nếu bà trẻ hơn thì bà đã chạy.
+And you look quite… => Mà trông bà mãn nguyện thế!
+That's old age. => Tuổi già nó thế.
+Aren't you homesick, then? => Thế bà không nhớ nhà ạ?
+Yes, I am. But in Vienna, too. => Có chứ. Nhưng ở Viên bà cũng nhớ nhà.
+Left, you hit the tree.… => Bên trái, bạn đâm đổ cái cây. Bên phải, bạn đi vòng qua nó.
+The suitcase => Chiếc va li
+hot => nóng
+If the weather were… => Nếu thời tiết đẹp hơn thì chúng tôi đã ăn ngoài ban công.
+The ticket was extended.… => Vé đã được gia hạn. Ai gia hạn?
+That's the city I dream of. => Đó là thành phố mà tôi mơ tới.
+Apparently she doesn't… => Hình như cô ấy không hối tiếc điều gì.
+The Swiss illness => Căn bệnh Thuỵ Sĩ
+In 1688 Johannes Hofer,… => Năm 1688, Johannes Hofer, bác sĩ ở Basel, mô tả *Heimweh* như một căn bệnh, tiếng Hy Lạp là *nostalgia*. Người ta cũng gọi nó là “bệnh Thuỵ Sĩ”.
+say what I'd do => nói mình sẽ làm gì nếu có thể
+say where I'd like to be => nói mình ước được ở đâu
+ask at the station => hỏi ở nhà ga
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Wenn ich Geld habe, würde ich bleiben.
+yes: Wenn ich Geld hätte, würde ich bleiben.
+why: “Nếu có tiền” không đổi động từ. Tiếng Đức đổi cả hai bên.
+:::
