@@ -1,0 +1,22 @@
+id: en/corn
+file: corn.svg
+title: 'Drawing: corn'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an ear of corn with its leaves.'
+  vi: 'Biểu tượng: một bắp ngô còn lá.'
+  zh: 图标：一根带叶子的玉米。
+people: 'no'
+language: en
+role: icon
+sha256: bdb3a3e42baea3c654fdaf502ab1f480f11eea54a609462be9f69acb4f8d82f7
+retrieved: '2027-01-01'

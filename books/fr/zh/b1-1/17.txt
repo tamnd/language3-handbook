@@ -1,0 +1,48 @@
+Tell an evening with… => 用各种过去时讲一个晚上
+tell a story with three… => 用三种过去时讲故事
+say what each person… => 说每个人知道什么、以为什么、不知道什么
+say that you're angry,… => 说你生气了，然后和好
+Here's the letter that… => 这就是 Paul 做的那个字母。
+We sold it to him.… => 我们把它卖给他了。（*la lettre*）
+If he knew, he'd be sad. => 他要是知道了，会难过的。
+I was there before… => 你到以前，我就在那儿了。（*ton arrivée*）
+hold it against => 怪，怨
+once was enough => 一次就够了
+anger => 怒气
+to hold it against… => 怪某人，怨某人
+a reproach => 责备
+to quarrel => 吵架
+to make up => 和好
+tenderness => 温柔，柔情
+not to know => 不知道
+to suppose => 猜想，估计
+a coincidence => 巧合
+a confession => 承认，坦白
+to sigh => 叹气
+wishes => 祝愿
+a space => 空格，空位
+a row => 一排
+a widow, a widower => 寡妇；鳏夫
+a place, a spot => 地方，位置
+It was raining => 正下着雨
+when => 的时候
+she left => 她走了
+*Il pleuvait* paints,… => *Il pleuvait* 画背景，*elle est partie* 是发生的事，*il avait lu* 回头看更早的事。
+One push, on the second verb. => 只重读一次，在第二个动词上。
+There were four of us => 我们有四个人
+I thought that you were asleep. => 我以为你睡着了。（*dormir*）
+He had understood,… => 他早就明白了，可他什么也没说。
+I gave already => 我已经给过了
+You can say _J'ai déjà… => 你可以只说 _J'ai déjà donné_，别的都不用说。意思就是“不”。
+say what I thought => 说我原来以为什么
+say that I'm angry… => 说我在生他的气
+tell what came before => 讲更早发生的事
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Je croyais que tu sais.
+yes: Je croyais que tu savais.
+why: 中文“我以为你知道”，“知道”不变。法语前面是 *croyais*，后面也要用过去时。
+:::

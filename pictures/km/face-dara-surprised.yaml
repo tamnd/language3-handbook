@@ -1,0 +1,32 @@
+id: km/face-dara-surprised
+file: face-dara-surprised.svg
+title: 'Notionists: Dara'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a banana
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dara: a man of 19 with untidy black hair, a T-shirt and a banana, who has a plan. The face is surprised.'
+  vi: 'Hình vẽ nét Dara: chàng trai 19 tuổi, tóc đen bù xù, mặc áo thun, cầm quả chuối, đã có kế hoạch. Vẻ mặt ngạc nhiên.'
+  zh: Dara（线条画）：十九岁的年轻男人，头发乱蓬蓬的，穿T恤，拿着香蕉，心里有个计划。表情惊讶。
+people: 'no'
+language: km
+role: face
+mood: surprised
+options:
+  hair: '52'
+  body: '13'
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: f81b779ae50cba6a34bf417e8e2d4f0021828e17e282999770695666c53de416
+retrieved: '2027-01-01'

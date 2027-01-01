@@ -1,0 +1,32 @@
+id: ko/face-lawyer-happy
+file: face-lawyer-happy.svg
+title: 'Notionists: the lawyer'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a necklace; own drawing of a folder
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the lawyer: a woman of 38 with wavy black hair, a jacket, a necklace and a folder, who often says usually. The face is happy.'
+  vi: 'Hình vẽ nét cô luật sư: người phụ nữ 38 tuổi, tóc đen gợn sóng, mặc áo vest, đeo dây chuyền, ôm cặp hồ sơ, hay nói thông thường thì. Vẻ mặt vui.'
+  zh: 女律师（线条画）：三十八岁的女人，黑色波浪发，穿西装外套，戴项链，拿着文件夹，总爱说“一般来说”。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '37'
+  body: '16'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: b3b675fa925c79cd2dda1e577b6312841b2532f13426876d9e7863d2b0864c57
+retrieved: '2027-01-01'

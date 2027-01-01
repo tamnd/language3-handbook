@@ -60,8 +60,8 @@ Nó hỏi tôi cửa ở đâu. Ngượng! => 他问我车门在哪儿。真尴�
 Mẹ chị biết tôi một… => 你妈妈认识我一个星期，就肯说实话。你认识我都两年了！
 Nora, xóa ứng dụng… => Nora，这个应用怎么删？
 Không xóa ạ. Đây là… => 不能删。它是我最好的消息来源。
-*cool = mát* => cool = 凉
-*intestines = ruột* => intestines = 肠子
+mát => 凉
+ruột => 肠子
 What was the Vietnamese? => What did she mean?
 The app didn't translate… => The app translated each word alone. Find the meaning: 手顺, 心急, 心好.
 Tốt bụng: *He's kind.* => 心好：*He's kind.*
