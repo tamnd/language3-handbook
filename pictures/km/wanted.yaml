@@ -8,3 +8,4 @@ word-chek: {show: "an icon: a banana", search: [icon]}
 word-tuu: {show: "an icon: a tall cupboard with two doors", search: [icon]}
 word-moan: {show: "an icon: a hen", search: [icon]}
 face-tuman: {show: "a drawn man of 45, Khmer, round face, short hair, a pencil behind his ear, one hand on a tall old cupboard", search: [drawing]}
+face-yeay: {show: "a drawn woman of 65, Khmer, short grey hair, a checked scarf round her neck, a telephone at her ear, one finger up", search: [drawing]}

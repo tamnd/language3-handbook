@@ -1,0 +1,23 @@
+id: km/word-lue
+file: word-lue.svg
+title: 'Phosphor: ear'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an ear.'
+  vi: 'Biểu tượng: một cái tai.'
+  zh: 图标：一只耳朵。
+people: 'no'
+language: km
+role: icon
+sha256: a0bb11dddd7f34055f98e7f92ad83abe00a977d1f49499f6227da1a40558bb63
+retrieved: '2026-12-30'
