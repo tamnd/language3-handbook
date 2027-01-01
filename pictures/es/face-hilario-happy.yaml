@@ -1,0 +1,32 @@
+id: es/face-hilario-happy
+file: face-hilario-happy.svg
+title: 'Notionists: Hilario Quispe'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a waistcoat
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hilario Quispe: a man of 58 with short black hair, a dark waistcoat and a telephone in his hand, who teaches twelve pupils. The face is happy.'
+  vi: 'Hình vẽ nét Hilario Quispe: người đàn ông 58 tuổi, tóc đen ngắn, mặc áo gi lê sẫm màu, cầm điện thoại, dạy mười hai học trò. Vẻ mặt vui.'
+  zh: Hilario Quispe（线条画）：五十八岁的男人，黑色短发，穿深色马甲，手里拿着电话，教着十二个学生。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '56'
+  body: '25'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 022a930fe1178afef8951ff5e246fc2fce76030ba9e186579ce57829f1acf145
+retrieved: '2027-01-01'

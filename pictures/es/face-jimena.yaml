@@ -1,0 +1,33 @@
+id: es/face-jimena
+file: face-jimena.svg
+title: 'Notionists: Jimena'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sheet of paper; own drawing of a pencil; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Jimena: a woman of 21 with black hair in a high tail, glasses, a pencil behind her ear and a table of questions.'
+  vi: 'Hình vẽ nét Jimena: cô gái 21 tuổi, tóc đen buộc cao, đeo kính, cài bút chì bên tai, cầm bảng câu hỏi.'
+  zh: Jimena（线条画）：二十一岁的年轻女人，黑发高高扎起，戴眼镜，耳边别着铅笔，拿着一张问题表。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: '45'
+  body: '24'
+  nose: '03'
+  brows: 08
+  eyes: '05'
+  lips: '21'
+  glasses: 08
+sha256: f52edc99b4f4c32d87186b781a57ed738a461f287ade00159b4f351c522d64a2
+retrieved: '2027-01-01'

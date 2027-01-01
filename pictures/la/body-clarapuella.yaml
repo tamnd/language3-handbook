@@ -1,0 +1,32 @@
+id: la/body-clarapuella
+file: body-clarapuella.svg
+title: 'Notionists: Clāra'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of the head; own drawing of the clothes; own drawing of a cabbage
+width: 968
+height: 1383
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Clāra: a girl of 12 with a kitchen cloth round her hair, a tunic and a cabbage.'
+  vi: 'Hình vẽ nét Clāra: cô bé 12 tuổi, quấn khăn bếp quanh tóc, mặc áo dài La Mã, ôm cái bắp cải.'
+  zh: Clāra（线条画）：十二岁的女孩，用厨房的布包着头发，穿古罗马长衣，抱着一棵圆白菜。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: headwrap
+  body: tunic
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 33cfbd9635629a5938bab42c2e2c759963980cb63da9cdb683d17f6f751bcaa7
+retrieved: '2027-01-01'

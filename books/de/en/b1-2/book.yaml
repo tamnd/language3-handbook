@@ -1,0 +1,28 @@
+name: de-from-en-b1-2
+target: de
+learner: en
+level: B1
+own_name: Deutsch
+title: German for English speakers
+subtitle: Bis Mai
+state: draft
+cover: cover
+# The voices speak the standard German of Germany. Lotte has lived in Vienna for 36 years, and Ueli comes from Zurich. A voice made for Germany does not play them.
+narrator: jana
+about: "The story goes on two months after the last book. Lindenau, in the west of Leipzig, is real. The bakery, Mondgasse and all people are invented."
+people:
+  mai: {name: Mai, age: 24, voice: f1, about: "She comes from Hải Phòng in Vietnam and learns to be a baker. She passes on every word now. One question is missing, and she knows it."}
+  schulz: {name: Helga, age: 80, voice: f4, about: "Helga Schulz leads the bakehouse, for one year. She likes to say half a sentence and look at the faces."}
+  lotte: {name: Lotte, age: 80, voice: f5, about: "Lotte Lindner from Vienna is staying a little longer. She has said so since April."}
+  jana: {name: Jana, age: 41, voice: f2, about: "The bakery is hers. She makes good plans, also for things that nobody has told her."}
+  emil: {name: Emil, age: 9, voice: m3, about: "Jana's son. He asks."}
+  kowalski: {name: Herr Kowalski, age: 65, voice: m1, about: "He was the master baker, and he comes from Poznań in Poland. Now he is a regular and has time. He answers exactly what you asked."}
+  amara: {name: Amara, age: 33, voice: f3, about: "A nurse from Enugu in Nigeria. She works by day now and would like to sleep at night."}
+  ionut: {name: Ionuț, age: 52, voice: m2, about: "A builder from Sibiu in Romania. He thinks that everybody knows what he knows."}
+  tarek: {name: Tarek, age: 26, voice: m4, about: "Tarek Nasser from Halle. He drives for the bakery, and sometimes he makes a joke too many."}
+  brandt: {name: Herr Brandt, age: 72, voice: m2, about: "The house is his, and forty cactuses too. He writes long letters, and somebody reads them now."}
+  ueli: {name: Ueli, age: 70, voice: m1, about: "From Zurich, and long in Vienna. He waters Lotte's plants, and he is the most polite man in this book."}
+  berger: {name: Frau Berger, age: 77, voice: f3, about: "She sees everything from her window. When she starts to tell it, somebody gives her cake."}
+  makler: {name: Der Makler, age: 46, voice: m2, about: "An estate agent. He knows a beautiful adjective for every flat."}
+  beamtin: {name: Die Beamtin, age: 50, voice: f2, about: "She sits at window four of the office. She has a form for every question."}
+  nguyen: {name: Frau Nguyen, age: 51, voice: f3, about: "Mai's mother, from Hải Phòng. She smiles, and she says that she has forgotten something."}

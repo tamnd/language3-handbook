@@ -1,0 +1,32 @@
+id: zh/body-girl
+file: body-girl.svg
+title: 'Notionists: the girl with the hen'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of a hen
+width: 947
+height: 1308
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the girl with the hen: a girl of about 8 with two knots of black hair and her hen Xiaohua in her arms.'
+  vi: 'Hình vẽ nét bé gái có con gà mái: bé gái khoảng 8 tuổi, tóc đen búi hai bên, ôm con gà mái Tiểu Hoa.'
+  zh: 抱母鸡的女孩（线条画）：八岁左右的女孩，扎着两个黑色的小发髻，怀里抱着母鸡小花。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '59'
+  body: '13'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 21a76f28f09430895175d02d8530230f32f906587022517e1cbaa0132c0dd3c9
+retrieved: '2027-01-01'

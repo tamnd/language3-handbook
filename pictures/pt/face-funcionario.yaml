@@ -1,0 +1,33 @@
+id: pt/face-funcionario
+file: face-funcionario.svg
+title: 'Notionists: the clerk'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a stamp and a paper; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the clerk: a man of 48 with thin black hair, flat glasses, a shirt with pens in the pocket and a stamp for the stamp.'
+  vi: 'Hình vẽ nét anh nhân viên văn phòng: người đàn ông 48 tuổi, tóc đen thưa, đeo kính dẹt, áo sơ mi cài bút ở túi, cầm con dấu để đóng lên con dấu.'
+  zh: 办事员（线条画）：四十八岁的男人，黑发稀疏，戴扁眼镜，衬衫口袋里插着笔，拿着印章，章上还要再盖章。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '53'
+  body: '25'
+  nose: '17'
+  brows: '13'
+  eyes: '04'
+  lips: '24'
+  glasses: '03'
+sha256: 8169b4e67c790dd672bbdd57a9f9110b0b57d2230ad846e302a2aa4aace36ca4
+retrieved: '2027-01-01'
