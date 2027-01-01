@@ -1,1 +1,0 @@
-- Added: Drawings of the clerk and the bus driver of Chinese B1, and of Duy and Mai of Vietnamese B2.
