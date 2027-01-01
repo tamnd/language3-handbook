@@ -16,6 +16,18 @@ def s(text):
     return json.dumps(text, ensure_ascii=False)
 
 
+# The marks „ and “ around German words. In Chinese, “ opens a quote, and in a Chinese book the typesetter breaks the line before this sign and never after it.
+GERMAN = re.compile(r"(?<=‚)([^‚‘’]*)(‘)"), re.compile(r"(?<=„)([^„“”]*)(“)")
+GOES_ON = re.compile(r"[*_]*(?:\s|[^\W_]|[（(„‚“‘])")
+
+
+def german(text):
+    """The closing mark of a German quote stays at its word (U+2060), and the line can end after it (U+200B)."""
+    for quote in GERMAN:
+        text = quote.sub(lambda m: f"{m[1]}\u2060{m[2]}" + ("\u200b" if GOES_ON.match(m.string, m.end()) else ""), text)
+    return text
+
+
 # The blocks for the sounds.
 SOUNDS = ("say", "tones", "pitch")
 # The blocks that a sentence before them leads to.
@@ -59,12 +71,15 @@ class Writer:
                 out.append(f"#blank({v})")
         return "".join(out)
 
+    def text(self, text):
+        return self.parts(inline(german(text) if self.book.learner == "zh" else text))
+
     def x(self, text):
-        return "[" + self.parts(inline(text)) + "]"
+        return "[" + self.text(text) + "]"
 
     def target(self, text):
         """A line that is only the language of the book."""
-        return f"[#text(lang: {s(self.book.tag)})[{self.own(self.parts(inline(text)))}]]"
+        return f"[#text(lang: {s(self.book.tag)})[{self.own(self.text(text))}]]"
 
     def own(self, text):
         """Japanese and Chinese share signs, but each has its own shapes."""
@@ -103,10 +118,10 @@ class Writer:
         return f"#h3({self.x(b.title)})"
 
     def b_p(self, b, u):
-        return self.parts(inline(b.lines[0])) + "\n"
+        return self.text(b.lines[0]) + "\n"
 
     def b_ul(self, b, u):
-        return "\n".join("- " + self.parts(inline(x)) for x in b.lines) + "\n"
+        return "\n".join("- " + self.text(x) for x in b.lines) + "\n"
 
     def b_ol(self, b, u):
         return "#items(" + ", ".join(self.x(x) for x in b.lines) + ")\n"
@@ -179,7 +194,7 @@ class Writer:
             target, mean, notes = fields(rest, 3)[:3]
             lines.append(f"(person: {people.index(who)}, target: {self.target(target)}, notes: {self.notes(notes)})")
             if mean:
-                meaning.append(f"#text(weight: 700)[{self.parts(inline(self.book.people[who]['name']))}] {self.parts(inline(mean))}")
+                meaning.append(f"#text(weight: 700)[{self.text(self.book.people[who]['name'])}] {self.text(mean)}")
         head = f"#label({self.x(self.labels['translation'])}) #linebreak()"
         return (f"talk(title: {self.target(b.title) if b.args and b.args[0] == 'target' else self.x(b.title)}, qr: {self.qr(b)}, people: {self.list(self.person(x) for x in people)}, lines: {self.list(lines)}, "
                 + (f"translation: [{head}\n{' #linebreak() '.join(meaning)}])" if meaning else "translation: [])"))
@@ -374,7 +389,7 @@ class Writer:
             out.append(f"#flow(unit: {s(str(u))}, own: {self.x(l['own'])}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in OPEN], u)})")
             out.append("#pagebreak(weak: true)")
         out.append(f"#paint(rgb({s(b.colour)}))\n#conf.update(c => (:))")
-        part = lambda name, *about: f"[#conf.update(c => c + (running: {self.x(l[name])}))\n#part({self.x(l[name])})\n{' '.join(self.parts(inline(x)) for x in about)}]"
+        part = lambda name, *about: f"[#conf.update(c => c + (running: {self.x(l[name])}))\n#part({self.x(l[name])})\n{' '.join(self.text(x) for x in about)}]"
         answers, last = [], None
         for u, title, xs in self.key:
             body = f"answers(title: {self.x(title)}, items: {self.list(self.x(re.sub(r'^[0-9]+[.] ', '', a)) for a in xs)})"
@@ -384,13 +399,13 @@ class Writer:
         out.append(f"#back-pages(key: {part('key', l['key_about'], l['other'])}, answers: {self.list(answers)}, words: {part('allwords', l['wordlist_about'])}, items: {self.list(words)})" + ("[]\n#pagebreak(weak: true)" if b.head.get("charts") else "["))
         for c in b.head.get("charts", []):
             columns = self.list(self.list(self.list(self.list("none" if x is None else f"(data: json(bytes({s(json.dumps(strokes.sign(x[0], b.target)))})), name: {self.x(x[1])})" for x in row) for row in rows) for rows in groups) for groups in strokes.chart(c["kind"]))
-            out.append(f"#conf.update(c => c + (running: {self.x(c['title'])}))\n#part({self.x(c['title'])})\n{self.parts(inline(c['about']))}\n#v(3mm)\n#script-chart(columns: {columns})\n#pagebreak(weak: true)")
+            out.append(f"#conf.update(c => c + (running: {self.x(c['title'])}))\n#part({self.x(c['title'])})\n{self.text(c['about'])}\n#v(3mm)\n#script-chart(columns: {columns})\n#pagebreak(weak: true)")
         if b.head.get("charts"):
             out.append("#[")
-        out.append(f"#conf.update(c => c + (running: {self.x(l['about'])}))\n#part({self.x(l['about'])})\n" + "\n\n".join(self.parts(inline(x)) for x in b.about()))
+        out.append(f"#conf.update(c => c + (running: {self.x(l['about'])}))\n#part({self.x(l['about'])})\n" + "\n\n".join(self.text(x) for x in b.about()))
         if self.sources:
             out.append(f"\n#h3({self.x(l['sources'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(f"*{self.unit(u)}.* " + self.flow(lines, u) for u, lines in self.sources))
         if b.used:
-            out.append(f"\n#h3({self.x(l['pictures'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(self.parts(inline(x)) for x in b.credits()))
+            out.append(f"\n#h3({self.x(l['pictures'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(self.text(x) for x in b.credits()))
         out.append("]")
         return "\n".join(out)
