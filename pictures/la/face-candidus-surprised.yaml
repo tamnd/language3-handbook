@@ -1,0 +1,32 @@
+id: la/face-candidus-surprised
+file: face-candidus-surprised.svg
+title: 'Notionists: Candidus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a bag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Candidus: a man of 38 with combed black hair, a clean toga and a thin smile, who waits for a question. The face is surprised.'
+  vi: 'Hình vẽ nét Candidus: người đàn ông 38 tuổi, tóc đen chải gọn, áo choàng La Mã sạch bóng, cười nhạt, chờ người ta hỏi. Vẻ mặt ngạc nhiên.'
+  zh: Candidus（线条画）：三十八岁的男人，黑发梳得整齐，穿一尘不染的托加长袍，淡淡地笑着，等别人来问。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '27'
+  body: tunic-mantle
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 6bd17d30ba25458644b4efd6f8cbddf907b07059ede5e2657efce6904ff50638
+retrieved: '2027-01-01'

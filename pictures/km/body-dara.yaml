@@ -1,0 +1,32 @@
+id: km/body-dara
+file: body-dara.svg
+title: 'Notionists: Dara'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a banana
+width: 1360
+height: 1453
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dara: a man of 19 with untidy black hair, a T-shirt and a banana, who has a plan.'
+  vi: 'Hình vẽ nét Dara: chàng trai 19 tuổi, tóc đen bù xù, mặc áo thun, cầm quả chuối, đã có kế hoạch.'
+  zh: Dara（线条画）：十九岁的年轻男人，头发乱蓬蓬的，穿T恤，拿着香蕉，心里有个计划。
+people: 'no'
+language: km
+role: body
+mood: normal
+options:
+  hair: '52'
+  body: '13'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 4225bc931bc4a8878b7b7ff88740f42594048e5d1e9bea6c7ffc5d79736b4f35
+retrieved: '2027-01-01'

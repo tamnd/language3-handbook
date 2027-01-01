@@ -9,7 +9,7 @@ state: draft
 cover: cover
 # The voices speak the French of France. Josette has the sound of Marseille, Awa that of Dakar.
 # A core book: the text is in French only. English stands only for the meaning of a word and in a gloss.
-# Never two people with one voice in one talk. Madame Fabre shares f2 with Hélène, Camille shares f4 with Inès, Simone, Awa and Madame Costa, and Solange shares f3 with Josette and Zoé.
+# Never two people with one voice in one talk. Madame Fabre shares f2 with Hélène, Malick shares f1 with Vy, Papa shares m1 with Riri, and five men share m3. Camille shares f4 with Inès, Simone, Awa, Madame Costa and Madame Léonie, and Solange shares f3 with Josette, Zoé and Aïssatou.
 narrator: helene
 about: "Ce livre enseigne le français de France, avec quelques lignes sur celui d'ailleurs. C'est le cinquième livre, et presque tout est en français : l'anglais explique seulement des mots. L'histoire commence deux semaines après la fin du quatrième. Le Panier, à Marseille, existe. La rue de la Virgule, l'imprimerie, le café, les journaux et les personnes sont inventés."
 people:
@@ -26,7 +26,13 @@ people:
   delmas: {name: Maître Delmas, age: 58, voice: m3, about: "Avocat. Il peut tout prouver, et aussi le contraire. Il suffit de demander."}
   ines: {name: Inès Carle, age: 32, voice: f4, about: "Elle fait une émission de radio. Elle téléphone avant de parler, et maintenant tout le monde lui répond."}
   fabre: {name: Madame Fabre, age: 51, voice: f2, about: "Elle travaille à la mairie, seule derrière son guichet. Elle dit « nous »."}
-  zoe: {name: Zoé, age: 20, voice: f3, about: "Apprentie chez Josette. Elle dit cinq mille mots par jour, et de temps en temps le bon."}
   yanis: {name: Yanis Morel, age: 33, voice: m2, about: "Architecte. Il a compté les appartements plusieurs fois. Il y en a toujours quatorze."}
+  malick: {name: Malick, age: 8, voice: f1, about: "Le fils d'Awa. Il cherche une porte qu'on peut fermer. En attendant, il pousse le sucre."}
   pere: {name: Thành, age: 62, voice: m1, about: "Le père de Vy, facteur à Huế. Tout le monde l'appelle Papa. Il a peu de mots en français, et il les choisit bien."}
+  claes: {name: Monsieur Claes, age: 52, voice: m3, about: "Il vient de Bruxelles et vend du fromage au marché. Il lit toujours l'emballage."}
+  aissatou: {name: Aïssatou, age: 61, voice: f3, about: "La mère d'Awa, institutrice à la retraite, à Dakar. Elle pose une question, et elle attend la réponse."}
+  denis: {name: Denis, age: 71, voice: m3, about: "Le voisin de Simone à Montréal. Il arrose onze plantes qui ne sont pas à lui. Quand il est midi ici, chez lui il est six heures du matin."}
+  roumestan: {name: Monsieur Roumestan, age: 59, voice: m3, about: "Il cherche des noms depuis longtemps. Aux archives, il enlève sa veste, et il reste."}
+  archiviste: {name: L'archiviste, age: 47, voice: f4, about: "Elle parle tout bas, même chez elle. Elle trouve ce qu'on demande, et elle attend qu'on demande bien."}
+  zoe: {name: Zoé, age: 20, voice: f3, about: "Apprentie chez Josette. Elle dit cinq mille mots par jour, et de temps en temps le bon."}
   leonie: {name: Madame Léonie, age: 104, voice: f4, about: "La doyenne du quartier. Elle est sourde, pas loin. Elle aime les roses et n'aime pas les discours."}

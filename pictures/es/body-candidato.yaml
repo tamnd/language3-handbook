@@ -1,0 +1,33 @@
+id: es/body-candidato
+file: body-candidato.svg
+title: 'Notionists: the candidate'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1590
+height: 1421
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the candidate: a man of 31 with thick black hair combed up and a dark tie, who has no faults at all.'
+  vi: 'Hình vẽ nét anh ứng viên: chàng trai 31 tuổi, tóc đen dày chải ngược, thắt cà vạt đen, tự thấy mình không có khuyết điểm nào.'
+  zh: 男应聘者（线条画）：三十一岁的男人，浓密的黑发向上梳，系黑领带，觉得自己没有任何缺点。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '03'
+  body: '20'
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  gesture: okLongArm
+sha256: 35d41ba131d8359aafc9d886cb7266aa6e33a8bbc84691cd727d7241d9b36efc
+retrieved: '2027-01-01'

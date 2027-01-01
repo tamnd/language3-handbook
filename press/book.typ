@@ -43,16 +43,27 @@
 // Devanagari and Khmer: Noto Sans for the text, Baloo 2 and Noto Sans Khmer for titles, Playpen Sans Deva and Fasthand for the hand.
 #let deva(font) = (name: font, covers: regex("[\u{0900}-\u{097f}]"))
 #let khmer(font) = (name: font, covers: regex("[\u{1780}-\u{17ff}]"))
-// A font for Latin letters must not touch a Khmer sign, or a sign before its letter (U+17C1, U+17C2) is an empty circle.
+// A font for Latin letters must not touch a sign of these scripts, or a vowel sign before its letter (U+17C1, U+17C2, U+093F) is an empty circle. Baloo 2 has Devanagari of its own.
+#let latin(font) = (name: font, covers: regex("[^\u{0900}-\u{097f}\u{1780}-\u{17ff}]"))
 #let not-khmer(font) = (name: font, covers: regex("[^\u{1780}-\u{17ff}]"))
-#let sans = (not-khmer("Source Sans 3"), hangul("Noto Sans KR"), deva("Noto Sans Devanagari"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
+#let sans = (latin("Source Sans 3"), hangul("Noto Sans KR"), deva("Noto Sans Devanagari"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
 #let display = (not-khmer("Baloo 2"), hangul("Noto Sans KR"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
-#let hand = (not-khmer("Playpen Sans"), hangul("Poor Story"), deva("Playpen Sans Deva"), khmer("Fasthand"), cjk, "Klee One", "LXGW WenKai GB")
+#let hand = (latin("Playpen Sans"), hangul("Poor Story"), deva("Playpen Sans Deva"), khmer("Fasthand"), cjk, "Klee One", "LXGW WenKai GB")
 #let kana(body) = text(font: ("Klee One", "LXGW WenKai GB"), body)   // Japanese in a book for people who read Chinese
+
+// ！ and ？ before a closing bracket: Typst cuts the right half of the mark. Klee One has the mark in the middle, so it keeps its room as in Japanese, and LXGW WenKai GB gets a little room back.
+#let before-bracket(x) = context if "klee one" in lower(repr(text.font)).split("lxgw").first() { text(lang: "ja", x) } else { text(tracking: 0.12em, x) }
 
 #let line-grey = rgb("#d5dade")
 #let pale(c, p) = color.mix((c, p), (white, 100% - p), space: rgb)
-#let big-type(size, fill: ink, body) = text(font: display, size: size, weight: 800, fill: fill, hyphenate: false, body)
+// The lines of a title stand close together. A letter with a mark above or below it (Ý, Ổ, ế, ệ) takes its real height, so the mark does not touch the line or the label next to it.
+#let with-marks(body) = {
+  show regex("[\\p{Lu}&&\\p{Latin}&&[^A-Z]]|[ấầẩẫắằẳẵếềểễốồổỗ]"): set text(top-edge: "bounds")
+  show regex("[ạặậẹệịọộợụựỵẠẶẬẸỆỊỌỘỢỤỰỴ]"): set text(bottom-edge: "bounds")
+  body
+}
+#let tight-type(size, fill: ink, body) = text(font: display, size: size, weight: 800, fill: fill, hyphenate: false, body)      // for the guide, where each page has its own room for the marks
+#let big-type(size, fill: ink, body) = tight-type(size, fill: fill, with-marks(body))
 #let small(body) = text(size: 7.9pt, body)
 
 // These two scripts have signs above and below the line, so a line needs more room below it: `deep` for each script. A text with exact edges keeps them.
@@ -74,6 +85,7 @@
   set text(font: sans, size: 9.7pt, lang: lang, fill: ink, number-type: "lining")
   set par(leading: 0.58em, spacing: 0.95em, justify: false)
   set list(marker: context text(fill: accent.get(), weight: 700, [•]), indent: 0pt, body-indent: 0.5em, spacing: 0.6em)
+  show regex("[！？]+[」』）》〉】]"): before-bracket
   show regex("[\u{AC00}-\u{D7A3}]+[.,?!]*"): box       // a line does not end inside a Korean word
   show: it => if target == none { it } else {
     tall-book.update(true)
@@ -104,7 +116,7 @@
 // A title with the code for the sound at its right side.
 #let headline(qr, body) = if qr == none { body } else { grid(columns: (1fr, 11mm), column-gutter: 3mm, align: horizon, body, qr) }
 
-#let h2(body, qr: none) = block(sticky: true, above: 8mm, below: 4mm, context big-type(20pt, fill: accent.get(), body))
+#let h2(body, qr: none) = block(sticky: true, above: 8mm, below: 4mm, { set par(leading: 0.36em); context big-type(20pt, fill: accent.get(), body) })
 #let h3(body) = block(sticky: true, above: 5mm, below: 3.4mm, { set par(leading: 0.3em); context big-type(13.5pt, fill: accent.get(), body) })
 
 // ---- The parts of a page
@@ -118,12 +130,6 @@
 #let label-of(unit, n) = std.label("u" + str(unit) + "-" + str(n))
 #let step(unit: 1, n: 0, skill: "listen", name: [], title: []) = ((kind: "step", unit: unit, n: n, skill: skill, name: name, title: title),)
 
-// The room between a small label and the title below it. A capital with a tone mark (Ý, Số, Ảnh) is higher than other letters, so the title goes down and the mark does not touch the label. Use it in a context.
-#let under-label(room, size, title) = {
-  let line(edge) = measure(text(font: display, size: size, weight: 800, top-edge: edge, bottom-edge: "baseline", title)).height
-  calc.max(room, line("bounds") - line("cap-height") + 2mm)
-}
-
 // The head of a step: one tile of colour with the icon, and the title on white paper.
 #let band-high(s, top) = if top { 31mm } else { 15mm }
 #let band(s, high, top: false) = {
@@ -135,7 +141,7 @@
     place(bottom + left, dy: -2mm, block(width: 12.6mm, height: 12.6mm, fill: k.at(0), align(center + horizon, icon(k.at(3), k.at(2), size: 9mm))))
     place(bottom + left, dx: 17mm, dy: -2mm, block(width: FULL - 17mm, height: 12.6mm, align(horizon, context {
       text(size: 8.6pt, weight: 700, fill: quiet, if s.n > 0 [#s.n #h(0.6mm) #s.name] else { s.name })
-      v(under-label(2.6mm, 19pt, s.title))
+      v(2.6mm)
       big-type(19pt, fill: k.at(1), s.title)
     })))
   })
@@ -266,8 +272,18 @@
     let write = signs.filter(k => atoms.at(k).chain == "strokes")
     if write.len() > 0 { signs = write }
     let growth-of(a, b) = signs.filter(k => a <= k and k < b).map(k => atoms.at(k).large.h - atoms.at(k).h).sum(default: 0)
-    let growth = runs.map(g => calc.max(growth-of(g.a, g.k), growth-of(g.k, g.b))).sum(default: 0)
+    let long(a, b) = range(a, b).map(k => atoms.at(k).h + if k > a { atoms.at(k).gap * s } else { 0 }).sum(default: 0)
+    // A sign grows and a word does not, so the second column of a run with large signs can start at another place. `was` is the height of the run before.
+    let after(g, k) = calc.max(long(g.a, k) + growth-of(g.a, k), long(k, g.b) + growth-of(k, g.b))
+    let grow(g) = {
+      if g.kind != "run" or growth-of(g.a, g.b) == 0 { return g }
+      let score(k) = after(g, k) + if k < g.b { column-cut.at(k) } else { 0 }
+      (..g, was: calc.max(long(g.a, g.k), long(g.k, g.b)), k: range(g.a + 1, g.b + 1).fold(g.k, (best, k) => if score(k) < score(best) { k } else { best }))
+    }
+    let larger = segs.map(grow)
+    let growth = larger.filter(g => "was" in g).map(g => after(g, g.k) - g.was).sum(default: 0)
     let large = signs.len() > 0 and signs.len() == atoms.at(signs.first()).of and y + growth < area - 10
+    if large { segs = larger }
     if large { y += growth }
     let gaps(a, b) = range(a + 1, b).filter(k => atoms.at(k).gap > 0).len()
     let units = segs.map(g => if g.kind == "run" { calc.max(gaps(g.a, g.k), gaps(g.k, g.b)) } else { 0 }).sum(default: 0) + 2.5 * (segs.len() - 1)
@@ -288,7 +304,7 @@
             out.push((x: x, y: at * 1mm, w: if g.b == g.a + 1 and one.alone { FULL } else { COL }, body: one.body))
             at += one.h
           }
-          grown = calc.max(grown, gaps(a, b) * more + if large { growth-of(a, b) } else { 0 })
+          grown = calc.max(grown, gaps(a, b) * more + if "was" in g { long(a, b) + growth-of(a, b) - g.was } else { 0 })
         }
         down += grown
       }
@@ -342,9 +358,9 @@
     v(if stands { 9mm } else if volume != "" { 15mm } else { 11mm })
     fit(136pt, FULL, 80mm, x => big-type(x, fill: white, text(top-edge: "bounds", bottom-edge: "bounds", name)))
     v(9mm)
-    text(size: 23pt, weight: 700, title)
+    text(size: 23pt, weight: 700, with-marks(title))
     v(4mm)
-    text(size: 16pt, subtitle)
+    text(size: 16pt, with-marks(subtitle))
   }))
 })
 
@@ -370,11 +386,11 @@
     let above = block(width: FULL, {
       set par(leading: 0.28em, spacing: 0pt)
       text(size: 11pt, weight: 700, fill: c, name)
-      v(under-label(if tall-book.get() { 9mm } else { 5mm }, 44pt, title))
+      v(if tall-book.get() { 9mm } else { 5mm })
       show heading: it => big-type(44pt, fill: c, it.body)
       heading(level: 1, title)
       v(5mm)
-      text(size: 14pt, weight: 600, subtitle)
+      text(size: 14pt, weight: 600, with-marks(subtitle))
     })
     // The people stand on a line over the full page. The line goes up if the part below it needs more room.
     let high = calc.min(158mm, H - 12mm - 12mm - measure(block(width: FULL, below)).height)

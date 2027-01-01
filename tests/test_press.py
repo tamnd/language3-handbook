@@ -8,12 +8,13 @@ import tempfile
 import unicodedata
 import unittest
 import zipfile
+from unittest import mock
 
 import typst
 import yaml
 
 from press import check, lesson, order, puzzle, script, strokes, tracks
-from press.__main__ import cause_first, some
+from press.__main__ import FACES, cause_first, small_fonts, some
 from press.book import AUTHOR, Book, translated
 from press.epub import OWN, Epub
 from press.typ import Writer
@@ -37,6 +38,12 @@ class Lesson(unittest.TestCase):
 
     def test_inline(self):
         self.assertEqual(lesson.plain("Say *{日本|にほん}* **now**, ___!"), "Say 日本 now,  !")
+        self.assertEqual(lesson.inline("***Mày***: you"), [("strong", [("target", [("text", "Mày")])]), ("text", ": you")])
+        self.assertEqual(lesson.inline("***Mày* is you.**"), [("strong", [("target", [("text", "Mày")]), ("text", " is you.")])])
+
+    def test_a_star_with_no_partner(self):
+        for text, loose in (("*a* and **b *c***", False), ("***a***", False), ("**a***b* c", False), ("**a *b***", False), ("* word | *Le suilon.*", False), ("[a](https://x.org/10*.html)", False), ("*a* and *b", True), ("**a* b", True), ("= 1. a*", True)):
+            self.assertEqual(check.loose_star(text), loose, text)
 
     def test_a_link_with_brackets_in_its_address(self):
         url = "https://it.wikipedia.org/wiki/Ben-Hur_(film_1959)"
@@ -319,6 +326,7 @@ class Script(unittest.TestCase):
             with tempfile.TemporaryDirectory() as t:
                 root = pathlib.Path(t)
                 shutil.copytree(ROOT / "press/icons", root / "icons")
+                shutil.copytree(ROOT / "pictures" / target, root / "pictures" / target)
                 shutil.copy(ROOT / "press/book.typ", root)
                 shutil.copy(ROOT / "press/strokes.typ", root)
                 (root / "main.typ").write_text(Writer(book).write(), encoding="utf-8")
@@ -328,6 +336,12 @@ class Script(unittest.TestCase):
                     self.assertIn("Own3", z.read("book/book.css").decode())
                     self.assertIn('<ruby><span class="base">', z.read("book/unit-01.xhtml").decode())
             self.assertIn(font, OWN[target].values())
+
+    def test_the_small_font_of_hindi_has_the_circle_for_a_sign_that_stands_alone(self):
+        fake = mock.MagicMock()
+        with mock.patch.dict("sys.modules", {"fontTools": fake}):
+            self.assertEqual(set(small_fonts(ROOT, "hi")("ि")), {*FACES, *OWN["hi"]})
+        self.assertEqual([x.kwargs["text"] for x in fake.subset.Subsetter.return_value.populate.call_args_list], ["ि"] * len(FACES) + ["ि\u25cc"] * 2)
 
     def test_a_mark_stays_at_its_word_and_not_at_the_end_of_a_wide_reading(self):
         parts = [("ruby", ("है", "hai")), ("text", "। "), ("ruby", ("ये", "ye")), ("text", " वह")]
@@ -394,15 +408,28 @@ class Pages(unittest.TestCase):
         self.assertLess(abs(x3 - x1), 3)
         self.assertGreater(y4, y3 + 5)
 
-    def test_a_latin_font_has_no_khmer_sign(self):
-        """A Latin font with an empty circle for a vowel sign would put the sign before the wrong letter."""
-        code = r'#for x in (sans, display, hand) [#metadata(("\u{17c1}", "\u{1780}", "a").map(y => y.contains(x.at(0).covers))) <x>]'
-        self.assertEqual(self.typst(code), [[False, False, True]] * 3)
+    def test_a_latin_font_has_no_khmer_or_hindi_sign(self):
+        """A Latin font with an empty circle would print only the circle for a vowel sign that stands alone. Baloo 2 draws the Hindi titles."""
+        code = r'#for x in (sans, display, hand) [#metadata(("\u{17c1}", "\u{1780}", "\u{93f}", "a").map(y => y.contains(x.at(0).covers))) <x>]'
+        self.assertEqual(self.typst(code), [[False, False, False, True], [False, False, True, True], [False, False, False, True]])
 
-    def test_a_tone_mark_has_room_below_the_label(self):
-        """The mark on a capital vowel stands above the line, so its title starts lower."""
-        plain, tall = self.typst('#context for x in ([Y kien], [Ý kiến]) [#metadata(under-label(2.6mm, 19pt, x).pt()) <x>]')
-        self.assertGreater(tall, plain + 1)
+    def test_a_mark_before_a_bracket_keeps_its_room(self):
+        """Klee One has ！ in the middle of its room, so the bracket stood on the mark."""
+        code = '#for x in (("Klee One", "LXGW WenKai GB"), ("LXGW WenKai GB", "Klee One")) { set text(font: x, lang: "en"); before-bracket(context [#metadata((text.lang, text.tracking.em)) <x>]) }'
+        self.assertEqual(self.typst(code), [["ja", 0], ["en", 0.12]])
+
+    def test_each_line_of_book_yaml_has_a_reader(self):
+        """An old or misspelled line does nothing, and nobody sees it."""
+        for folder in [*(ROOT / "books").glob("*/*/*"), *(ROOT / "tests/books").glob("*/*/*")]:
+            self.assertEqual(set(yaml.safe_load((folder / "book.yaml").read_text(encoding="utf-8"))) - check.LINES, set(), folder)
+
+    def test_a_mark_of_a_title_has_its_own_room(self):
+        """A mark above or below a letter touches neither the label above the title nor the next line of it. A title without such marks stays as it was."""
+        code = '#set par(leading: 0.3em)\n#context for x in ([O], [gà], [Ổ], [Ý], [ọ], [O\\ O], [Ọ\\ Ổ]) [#metadata(measure(big-type(20pt, x)).height.pt()) <x>]'
+        plain, same, *marks, two, far = self.typst(code)
+        self.assertAlmostEqual(same, plain)
+        self.assertGreater(min(marks), plain + 3)
+        self.assertGreater(far, two + 8)
 
     def test_the_epub_names_the_language_of_an_instruction(self):
         """From level B1 an instruction can be in the language that the book teaches, with no stars around it."""
@@ -593,6 +620,11 @@ class Quotes(unittest.TestCase):
         """A cell of a pattern in the second English book is only 'm going to. It is not a quote, so the sign does not open."""
         for text, good in (("'m going to", "’m going to"), ("*'ll*, *'s* and *'m*.", "’ll, ’s and ’m."), ("Tell 'em, 'cause it's late.", "Tell ’em, ’cause it’s late."), ("('Tis the '90s)", "(’Tis the ’90s)"),
                            ("'Where's the bus?'", "‘Where’s the bus?’"), ("*'Some tea?'*", "‘Some tea?’"), ("The word 'cause' and the letter 's'.", "The word ‘cause’ and the letter ‘s’."), ("\"'Hola', he says.\"", "“‘Hola’, he says.”")):
+            self.assertEqual(lesson.plain(text), good)
+
+    def test_a_quote_after_the_spanish_marks(self):
+        """A Spanish question or shout can start with a quote. The quote opens there too."""
+        for text, good in (('¿"Nos"?', "¿“Nos”?"), ('¡"Ñiiic"! ¡Oigo la puerta!', "¡“Ñiiic”! ¡Oigo la puerta!"), ("¿'Nos'?", "¿‘Nos’?"), ('*¿"Mañana"?*', "¿“Mañana”?"), ('Dijo: "¿Qué?"', "Dijo: “¿Qué?”")):
             self.assertEqual(lesson.plain(text), good)
 
     def test_the_pdf_and_the_epub(self):
