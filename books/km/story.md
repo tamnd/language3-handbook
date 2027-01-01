@@ -216,8 +216,8 @@ Units 6, 13 and 20 review and have no new rule. A `puzzle` stands in the units w
 - Happens: Lan looks for the hospital. She asks if it is far (*ឆ្ងាយ*), and people hear "delicious" (*ឆ្ងាញ់*) and send her to a noodle stall. She eats three times and arrives late.
 - Pattern: *ទៅ​ត្រង់ បត់​ឆ្វេង។* Small thing: *ពី ... ដល់*.
 - Words: *ផ្លូវ, ឆ្ងាយ, ជិត, ឆ្វេង, ស្ដាំ, ត្រង់, បត់, ឈប់, ដើរ, ដល់, ពី, មន្ទីរពេទ្យ, ម៉ូតូ*.
-- Sound: *-យ* and *-ញ* at the end. Real: a small map. Culture: streets with numbers.
-- Surprise: At the gate of the hospital stands a sign with a picture of a car. *ឡាន!* "Yes", says Lan.
+- Sound: *-យ* and *-ញ* at the end. Real: the way on a small piece of paper, a map in words. Culture: streets with numbers.
+- Surprise: At the gate of the hospital a car comes, and somebody calls *ឡាន!* "Yes", says Lan.
 
 ### 15. កុំ!
 
@@ -226,7 +226,7 @@ Units 6, 13 and 20 review and have no new rule. A `puzzle` stands in the units w
 - Pattern: *ខ្ញុំ​ឈឺ​ពោះ។* *កុំ​ញ៉ាំ!*
 - Words: *ឈឺ, ក្បាល, ពោះ, ដៃ, ជើង, ភ្នែក, ថ្នាំ, គ្រូពេទ្យ, កុំ, ឲ្យ, ម្ហូប, ធ្វើម្ហូប, សម្រាក*.
 - Sound: *-ឺ* and *-ឹ*. Real: a box of medicine. Culture: rice soup for a sick person.
-- Surprise: The whole note. Lan took his food away for a week for nothing. Ta says only: "My soup was good."
+- Surprise: The whole note. Lan took his food away for a week for nothing. Ta says only: "My food is very good."
 
 ### 16. ភ្លៀង​ហើយ!
 
@@ -298,3 +298,15 @@ Nobody who grew up with Khmer has read this plan or a unit. The project looks fo
   - Five in the afternoon is *ល្ងាច* in Kheng.info and *រសៀល* in Basic Khmer. Unit 9 takes six, where both say *ល្ងាច*.
 - **Units 5 to 10, is it natural?** *ទូ​ថ្លៃ​ប៉ុន្មាន?* without a word for "sell". *អាវ​មាន​ផ្កា* for a shirt with flowers. *មើល​ទូ* for "look after the cupboard". *កុំ​ឲ្យ​តា ... ម្ហូប* with a hole in the middle. *ឃ្លាន* and *គេង* for a duck.
 - **The prices** in units 5 and 7 are invented. Is twenty dollars for an old cupboard, and five thousand for a small boat, possible?
+- **Units 11 to 15, one way to write or say it out of two.**
+  - *អ៊ុំ* as in Wikipedia. Basic Khmer writes *អ៊ំ*. Older aunts and uncles stand only in one line of unit 11.
+  - *ស្ដាំ* with a small *ដ*, as in Kheng.info and Tatoeba. Both also show *ស្តាំ*.
+  - *ឈឺ​ពោះ* stands in several articles of the Khmer Wikipedia. Tatoeba and Kheng.info have *ចុកពោះ* for the same pain. Unit 15 takes *ឈឺ​ពោះ*, because *ឈឺ* then serves for each part of the body.
+  - *ឈឺ​អ្វី?* stands in "Survival Khmer" (2008) in the spoken form with *អី*.
+- **Units 11 to 15, is it natural?**
+  - *ចៅ​ម្នាក់* and *បង​ប្អូន 20 នាក់* (unit 11). *អាយុ 67 ឆ្នាំ* without *មាន*.
+  - *ចម្រៀង​មួយ​ទៀត!* without the counting word *បទ*, *មក​រាំ!*, and the titles of the five songs (unit 12). They are invented.
+  - *យើង* for "our" in *ក្រុម​យើង*, and the names of the teams (unit 13). They are invented.
+  - *ផ្លូវ​អ្វី?* for "which street?", *បត់​ឆ្វេង​ហើយ​ទៅ​ឯណា?*, and *ម៉ូតូឌុប* as the name of the man in a talk (unit 14).
+  - *អ្នកណា​ហៅ* in the stories for "somebody calls" (unit 14). Until unit 19 the reader has no other word for "somebody".
+  - *ឲ្យ* in the order *កុំ​ឲ្យ​តា​ធ្វើម្ហូប!* has a source for the form (*កុំ​ឲ្យ* before a noun and a verb), but not for this sentence. *កូន​យក​ថ្នាំ* for a child that takes medicine (unit 15).
