@@ -34,3 +34,5 @@ people:
   alcides: {name: Seu Alcides, age: 74, voice: m1, about: "一个人住在贝伦的另一头。船卖了十年，广告一直没撤。多亏它，家里有客人，桌上有蛋糕。"}
   duda: {name: Duda, age: 9, voice: f1, about: "她捧着一条小木船，走过 Pará 最大的人群，没让它掉下来。她的话只说一遍，也不等烟花响完。"}
   vizinho: {name: Vizinho, age: 60, voice: m1, about: "住在 Bia 家楼上。自从 Bia 有了本子，他没睡过一个好觉。"}
+  celia: {name: Professora Célia, age: 49, voice: f2, about: "Bia 的老师。她有一块手表，而且真的会看。她还没坐过一次船。"}
+  caio: {name: Caio, age: 10, voice: f1, about: "坐在第一排。别人只在心里想的，他开口就问。"}
