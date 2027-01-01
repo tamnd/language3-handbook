@@ -1,0 +1,49 @@
+Five people remember one cup of coffee, and only two of them were there
+say what must have happened and what can't have happened
+explain an experiment in simple words
+say how sure you are, and admit that you might be wrong
+person
+modal + have + third form
+the rest
+như thể => 好像
+thề => 发誓
+chắc chắn => 确定的
+cá, cược => 打赌
+lờ mờ => 模糊地
+/rɪˈkɔːl/ nhớ lại => /rɪˈkɔːl/ 回想起
+/ˌrekəˈlekʃn/ ký ức, sự nhớ lại => /ˌrekəˈlekʃn/ 记忆，回忆
+/ˈaɪˌwɪtnəs/ nhân chứng tận mắt => /ˈaɪˌwɪtnəs/ 目击者
+/ˈdiːteɪl/ chi tiết => /ˈdiːteɪl/ 细节
+/ɪmˈpreʃn/ ấn tượng => /ɪmˈpreʃn/ 印象
+/ˈveɪɡli/ lờ mờ => /ˈveɪɡli/ 模糊地
+/əz ˈɪf/ như thể => /əz ˈɪf/ 好像
+/kræʃ/ đâm, vụ đâm xe => /kræʃ/ 撞，撞车
+/smæʃ/ đâm nát, đập tan => /smæʃ/ 撞碎，猛撞
+/ˈtrɪɡər/ kích hoạt, gợi ra => /ˈtrɪɡər/ 触发，引起
+/dɪˈstɔːrt/ bóp méo => /dɪˈstɔːrt/ 歪曲
+/ˈθɪri/ giả thuyết, lý thuyết => /ˈθɪri/ 推测，理论
+/ˌriːkənˈstrʌkt/ dựng lại => /ˌriːkənˈstrʌkt/ 还原，重建
+/ɪnˈækjərət/ không chính xác => /ɪnˈækjərət/ 不准确的
+/swer/ thề => /swer/ 发誓
+/ˈsɜːrtn/ chắc chắn => /ˈsɜːrtn/ 确定的
+/bet/ cá, cược => /bet/ 打赌
+/sɪnˈsɪr/ chân thành, thật lòng => /sɪnˈsɪr/ 真诚的
+/mɪˈsteɪkən/ nhầm => /mɪˈsteɪkən/ 弄错的
+/kənˈvɪns wʌnˌself/ tự thuyết phục mình => /kənˈvɪns wʌnˌself/ 说服自己
+chi tiết => 细节
+giả thuyết => 推测
+đâm nát => 撞碎
+thật lòng => 真诚的
+nhớ lại => 回想起
+đâm, tai nạn => 撞
+tự thuyết phục mình => 说服自己
+dựng lại => 还原
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: He must be tired yesterday.
+why: 中文加个“昨天”就够了。英语猜过去的事，要用 *have* 加第三种形式。
+yes: He must have been tired yesterday.
+:::
