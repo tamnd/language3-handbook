@@ -1,0 +1,32 @@
+id: zh/face-qian-surprised
+file: face-qian-surprised.svg
+title: 'Notionists: Qián zǒng'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring; own drawing of a bowl
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Qián zǒng: a woman of 41 with very long black hair, earrings, a dark waistcoat and a bowl of soup like her mother''s. The face is surprised.'
+  vi: 'Hình vẽ nét Qián zǒng: người phụ nữ 41 tuổi, tóc đen rất dài, đeo khuyên tai, áo gi lê sẫm màu, bưng bát canh giống của mẹ mình. Vẻ mặt ngạc nhiên.'
+  zh: Qián zǒng（线条画）：四十一岁的女人，黑发很长，戴耳环，穿深色马甲，端着一碗像妈妈做的汤。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '28'
+  body: '17'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 8474a52fc1cbb8a30c92901df4d60c0b7f9ce7b204a118015887f0c5a388ae45
+retrieved: '2027-01-01'

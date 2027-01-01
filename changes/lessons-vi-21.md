@@ -1,7 +1,0 @@
-- Changed: Unit 3 of the second Vietnamese B2 book for English speakers names the month of its news about the 77 pages, December 2026, so that the sentence stays true.
-- Added: Unit 7 of the second Vietnamese B2 book for English speakers: *cứ tưởng ... hoá ra*, a class in which children learn to quarrel, and a question that a daughter has missed for eleven years.
-- Added: Unit 8 of the second Vietnamese B2 book for English speakers: one proverb in the voices of the north, the centre and the south, the small words *nhé*, *nghe* and *nha*, and a recording in a wardrobe.
-- Added: Unit 9 of the second Vietnamese B2 book for English speakers: *không những không ... mà còn*, the family of *cải*, and a teacher of *cải lương* who forbids a cable and then asks for one more evening.
-- Added: Unit 10 of the second Vietnamese B2 book for English speakers: *phải thừa nhận là ... tuy vậy*, a critic who praises for two pages, and an answer that gets shorter three times.
-- Added: Unit 11 of the second Vietnamese B2 book for English speakers: *tức là ... chứ không phải là*, a report read from its last page, an empty line, and a shop that irons shirts.
-- Added: Unit 12 of the second Vietnamese B2 book for English speakers: the review of units 7 to 11, *nói vậy thì chẳng lẽ*, an evening about who may tell a story, and a quarrel that nobody translates.

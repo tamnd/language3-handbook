@@ -1,0 +1,32 @@
+id: pt/face-atendente-happy
+file: face-atendente-happy.svg
+title: 'Notionists: the woman at the desk'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sheet of paper; own drawing of a name tag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the woman at the desk: a woman of 34 with black hair in a high bun with two sticks, a uniform with a dark tie and a form. The face is happy.'
+  vi: 'Hình vẽ nét chị nhân viên ở quầy: người phụ nữ 34 tuổi, tóc đen búi cao cài hai que, mặc đồng phục thắt cà vạt sẫm màu, cầm tờ đơn. Vẻ mặt vui.'
+  zh: 柜台女职员（线条画）：三十四岁的女人，黑发高高盘起，插着两根簪子，穿制服，系深色领带，拿着一张表格。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '57'
+  body: '20'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: de83d4da970035431011eac58f4380d3cf5238d343d0d11fef9cdc65cacad427
+retrieved: '2027-01-01'

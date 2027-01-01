@@ -1,0 +1,33 @@
+id: vi/face-diep-happy
+file: face-diep-happy.svg
+title: 'Notionists: Cô Diệp'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a paint brush; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cô Diệp: a woman of 52 with short black curls, round glasses, a jacket and a paint brush, who trusts no picture where everybody smiles. The face is happy.'
+  vi: 'Hình vẽ nét Cô Diệp: người phụ nữ 52 tuổi, tóc đen ngắn xoăn, đeo kính tròn, mặc áo vest, cầm cọ vẽ, không tin bức tranh nào mà ai cũng cười. Vẻ mặt vui.'
+  zh: Cô Diệp（线条画）：五十二岁的女人，黑色短卷发，戴圆眼镜，穿西装外套，拿着画笔，不相信人人都在笑的画。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '22'
+  body: '16'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '11'
+sha256: 332ef610bddc813b2b1442a12644b68b1faf45962b482029c324c154fe75fda0
+retrieved: '2027-01-01'
