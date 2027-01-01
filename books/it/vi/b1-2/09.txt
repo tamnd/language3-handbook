@@ -1,0 +1,62 @@
+Lost, stolen or found,… => Mất, bị trộm hay nhặt được? Tin này chắc đến đâu?
+say what was done without… => nói việc gì đã bị làm mà không nói ai làm
+understand news that… => hiểu một tin chưa chắc chắn
+ask for a thing that… => đòi lại món đồ của mình
+I knew it already. => Tôi biết chuyện đó rồi.
+Vito found it out yesterday. => Hôm qua Vito mới biết ra.
+He asks me if it's… => Anh ấy hỏi tôi trời có mưa không.
+The bag? Give it to… => Cái túi à? Bà đưa tôi đi ạ!
+*Mi è stato rubato due anni fa.… => mi è stato rubato = tôi bị mất trộm nó; denunciare = trình báo; il furto = vụ trộm
+*Rubato? No, signora.… => è stato trovato = người ta nhặt được nó
+*Il giornale ha scritto:… => sarebbe stato rubato = nghe nói là bị trộm
+to belong to => thuộc về
+(ohd-JEHT-toh) => (ôj-JET-tô)
+the object, the item => đồ vật, món đồ
+the owner => chủ, người chủ
+(leh-JEET-tee-moh) => (lê-JIT-ti-mô)
+rightful => hợp pháp, chính đáng
+generous => hào phóng, rộng lượng
+(soh-mee-LYAHN-tsah) => (xô-mi-LIAN-txa)
+the likeness => nét giống nhau
+the theft => vụ trộm
+the thief => kẻ trộm
+(deh-noon-CHAH-reh) => (đê-nun-CHA-rê)
+to report to the police => trình báo công an
+secretly => lén lút
+the umbrella => cái ô
+was => đã được
+found => tìm thấy
+yesterday => hôm qua
+It is said to have… => Nghe nói nó bị trộm.
+The thief is said to be sixty. => Nghe nói tên trộm sáu mươi tuổi.
+*Me ne sono accorta. Io non… => me ne sono accorta = tôi có nhận ra; mai = chưa hề
+*Ecco, signora. Era nella scatola,… => tutto solo = lẻ loi một mình
+*Ma tutti chiamano Ada anche… => chiamano = người ta gọi
+To claim a thing, put… => Muốn nhận một món đồ thì nhấn vào người chủ.
+In the mirror => Trong gương
+to love => yêu, thương
+*L'altra signora si era alzata.… => si era alzata = bà đã đứng dậy
+*"Lo tenga", ha detto Ada.… => lo tenga = bà cứ giữ lấy; sta meglio = hợp hơn
+*Pina ha tagliato il filo,… => il filo = sợi chỉ
+My bag was stolen yesterday. => Hôm qua tôi bị mất trộm cái túi.
+The keys were found here. => Người ta tìm thấy chìa khoá ở đây.
+Who does this hat belong to? => Cái mũ này của ai?
+The thief is said to be a count. => Nghe nói tên trộm là một bá tước.
+One year to come back => Cho một năm để quay lại
+In Italy you take a… => Ở Ý, nhặt được của rơi thì đem nộp toà thị chính. Sau một năm mà người chủ không đến, món đồ là của bạn. Nhưng một cái hộp các tông trong rạp phim thì đâu phải toà thị chính.
+Brocardi, [Codice civile,… => Brocardi, [Codice civile, art. 929](https://www.brocardi.it/codice-civile/libro-terzo/titolo-ii/capo-iii/sezione-i/art929.html); Toà thị chính Alba, [Oggetti smarriti](https://www.comune.alba.cn.it/index.php/it/page/registro-degli-oggetti-e-documenti-smarriti).
+say what was done => nói việc gì đã bị làm
+pass on news that isn't certain => báo lại một tin chưa chắc
+say whose it is => nói món đồ của ai
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: La mia borsa ha rubato.
+yes: La mia borsa è stata rubata.
+why: “Túi của tôi lấy trộm mất rồi”, ta nghe vẫn hiểu. Tiếng Ý mà thiếu *è stata* thì cái túi thành kẻ trộm.
+:::
+
+@ after mistake 1
+Hai từ sau cùng theo *la borsa*: *stata*, *rubata*.

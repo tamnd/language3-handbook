@@ -1,0 +1,64 @@
+Time, money and work,… => Thời gian, tiền bạc, công việc, và cách chia nhau
+say how long it takes and… => nói mất bao lâu và cần bao nhiêu
+find the money for… => cùng nhau gom tiền cho một chuyến đi
+say again what a group… => nhắc lại điều cả nhóm đã quyết
+It was found here.… => Người ta tìm thấy nó ở đây. (*l'ombrello*)
+The thief is said to… => Nghe nói tên trộm là một bá tước.
+the evening when I met her => buổi tối tôi gặp cô lần đầu
+What he says isn't true. => Điều ông ấy nói không đúng.
+*Andiamo lo stesso. Tutti!… => lo stesso = vẫn cứ; quanto ci vuole? = cần bao nhiêu?
+whole => trọn, cả
+*Siamo in quattordici.… => siamo in quattordici = mình có mười bốn người; novecentodieci = 910
+*E ne abbiamo quarantasei.* => ne abbiamo = mình có (chừng ấy)
+*Ce la facciamo. Ognuno fa… => ce la facciamo = mình làm được; ognuno = mỗi người
+(kee-LOH-meh-troh) => (ki-LO-mê-trô)
+the kilometre => ki lô mét
+the fare, the rate => giá vé, biểu giá
+the estimate, the quotation => bảng báo giá
+the booking => việc đặt chỗ
+good value => hời, đáng tiền
+the list => danh sách
+the group => nhóm, đoàn
+the collection => việc quyên góp, gom góp
+the sum => tổng số, số tiền
+to contribute => đóng góp
+to hand out, to share out => phân phát, chia
+(KOHM-pee-toh) => (KÔM-pi-tô)
+the task, homework => việc được giao; bài tập về nhà
+it takes => mất, cần
+an hour => một tiếng
+*Ci vuole* is for everybody.… => *Ci vuole* nói cho mọi người. *Ci metto* là thời gian của riêng tôi: *Io ci metto tre ore.*
+Two hours, so the verb… => “Mất hai tiếng” hay “mất một tiếng” ta nói như nhau. Tiếng Ý thì hai tiếng là số nhiều, nên động từ là *vogliono*.
+Money? We haven't got much. => Tiền à? Mình có ít lắm.
+I'll see to the trip. => Chuyến đi thì để tôi lo.
+We can do it! => Mình làm được!
+*È una tariffa per gruppi.… => purtroppo = tiếc là
+*Un momento! Articolo quattro:… => l'articolo = điều khoản
+*Ah. Peccato!* => peccato! = tiếc quá!
+One *mille*, two *mila*.… => *Mille* là một nghìn, từ hai nghìn trở đi là *mila*. Số dài thì đọc làm hai hơi.
+An envelope => Một chiếc phong bì
+*Dal nonno c'era la fila… => c'era la fila = người ta xếp hàng; la fontana = đài phun nước
+*Il conte insegnava a cadere.… => cadere = ngã; io ci ho messo = riêng tôi thì mất
+*Sconti vendeva l'aria.… => leggero = nhẹ
+the coffee machine => máy pha cà phê
+*Tutti hanno guardato la grafia.… => la grafia = nét chữ; la firma = chữ ký
+to fold => gấp lại
+It takes two hours. => Mất hai tiếng.
+I take an hour. => Tôi thì mất một tiếng.
+We need a list. => Cần có một danh sách.
+Money? We've got enough.… => Tiền à? Mình có đủ. (*abbastanza*)
+I'll see to the booking. => Việc đặt chỗ thì để tôi lo.
+The Roman way => Trả kiểu Rome
+Italian friends often… => Bạn bè người Ý hay trả *alla romana*: một hoá đơn, chia đều. Vì sao gọi là kiểu Rome thì không ai chứng minh được. Có một từ cổ, *romanata*, chỉ bữa ăn mà ai trả phần nấy.
+say how long it takes => nói mất bao lâu
+say how much there is => nói có bao nhiêu
+sum up for a group => tóm lại cho cả nhóm
+
+@ core mistake 1
+
+@ after mistake 1
+::: mistake
+no: Io perdo un'ora per arrivare.
+yes: Io ci metto un'ora per arrivare.
+why: “Mất một tiếng” ở đây là cần một tiếng. *Perdere un'ora* là phí mất một tiếng.
+:::

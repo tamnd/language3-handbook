@@ -1,0 +1,68 @@
+A night on the train,… => Một đêm trên tàu, và đoán cho trúng
+get through a night… => xoay xở qua một đêm trên tàu
+say what people do in a place => nói ở một nơi người ta thường làm gì
+make a guess about… => đoán chuyện bây giờ và chuyện trước đó
+We need 910 euros. => Cần 910 euro.
+Money? We haven't got any! => Tiền à? Mình chẳng có đồng nào!
+The suitcase was seen here. => Có người thấy cái va li ở đây.
+He's telling us to… => Ông bảo chúng tôi lên đường. (*partire*)
+the compartment => khoang tàu
+the couchette => giường nằm trên tàu
+*Sarà in ritardo.… => sarà in ritardo = chắc bà ấy trễ; avrà perso = chắc bà ấy lỡ
+the train window => cửa sổ tàu
+to snore => ngáy
+*Si dice sempre così.* => si dice = ai cũng nói
+(koot-CHEHT-tah) => (kut-CHÊT-ta)
+(fee-neh-STREE-noh) => (phi-nê-XTRI-nô)
+the window of a train or car => cửa sổ xe, cửa sổ tàu
+to get on, to go up => lên (tàu, xe), đi lên
+(SHEHN-deh-reh) => (SÊN-đê-rê)
+to get off, to go down => xuống (tàu, xe), đi xuống
+the north => miền Bắc, phía bắc
+the south => miền Nam, phía nam
+the coast => bờ biển
+(pyah-NOO-rah) => (pia-NU-ra)
+the plain => đồng bằng
+to cross => băng qua
+(oo-ZAHN-tsah) => (u-ZAN-txa)
+the custom => phong tục, tục lệ
+here => ở đây
+is made => người ta làm
+the bread => bánh mì
+like this => như thế này
+It must be about three. => Chắc bây giờ ba giờ.
+He's probably hungry. => Chắc nó đói.
+He must have slept badly. => Chắc anh ấy ngủ không ngon.
+She must have got off already. => Chắc cô ấy xuống tàu rồi.
+*Sarà* guesses about… => *Sarà* đoán chuyện bây giờ. *Avrà dormito* đoán chuyện trước đó.
+Many olives, so *si… => “Người ta ăn” thì động từ đứng yên. Tiếng Ý nhìn vào món ăn: nhiều quả ô liu, nên là *si mangiano*.
+small hard rings of dough => bánh vòng nhỏ, nướng giòn
+*Poverino! Allora mangi, mangi.* => poverino! = tội nghiệp chưa!
+*Che ore saranno?* => che ore saranno? = chắc mấy giờ rồi nhỉ?
+*Io sono ancora vivo.… => vivo = còn sống; assaggiare = nếm thử
+Four small parts, one… => Bốn mẩu nhỏ ghép thành một từ dài.
+A suitcase on platform three => Chiếc va li ở sân ga số ba
+*Alle sei, in pianura, Rocco… => si è svegliato = ông thức giấc
+had => có
+*"Teresa!", ha gridato Nico,… => appoggiare = đặt lên; il discorso = bài phát biểu
+*Il controllore ha fischiato.… => il controllore = nhân viên soát vé; fischiare = thổi còi; tirare = kéo
+towards => về phía
+It must be about five. => Chắc bây giờ năm giờ.
+She must have got off at Foggia. => Chắc cô ấy xuống ở Foggia rồi.
+Here the olives are… => Ở đây người ta ăn ô liu nóng.
+We're crossing the plain. => Chúng tôi đang băng qua đồng bằng.
+Who was snoring? => Lúc nãy ai ngáy thế?
+Three millimetres => Ba mi li mét
+In Rimini the *piadina*… => Ở Rimini, bánh *piadina*, thứ bánh mì dẹt của vùng này, dày nhiều nhất ba mi li mét. Ngược bờ biển lên Ravenna, bánh dày từ bốn mi li mét trở lên. Một quy định của Liên minh châu Âu bảo hộ cả hai, nên bên nào cũng đúng.
+guess about now => đoán chuyện bây giờ
+guess about before => đoán chuyện trước đó
+say what people do here => nói ở đây người ta làm gì
+
+@ core mistake 1
+
+@ after mistake 1
+::: mistake
+no: Lei avrà già scesa.
+yes: Lei sarà già scesa.
+why: “Chắc đã xuống rồi” thì chữ “đã” nào cũng như nhau. *Scendere* đi với *essere*, nên là *sarà*.
+:::

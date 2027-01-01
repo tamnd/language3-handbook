@@ -1,0 +1,58 @@
+A talk without a page,… => 没有讲稿的演讲，第 7 到第 11 单元又回来了
+give a short talk,… => 做个简短的发言，再回答一个问题
+follow what is said… => 听懂颁奖礼上说的话
+use units 7 to 11 in… => 在一个故事里用上第 7 到第 11 单元
+It must be about five. => 现在大概五点。
+Here the olives are… => 这里的橄榄是趁热吃的。
+We can do it! => 我们行的！
+He asks me where I live. => 他问我住在哪儿。
+that is, I mean => 也就是说
+the guest => 客人
+*Guardo? Da quale parte si entra?* => da quale parte = 从哪边
+the stage => 舞台
+*Il mio discorso è stato… => il discorso = 讲稿; spedito = 寄走了
+l'ospite, *m* or *f* => l'ospite, *m* 或 *f*
+(OHS-pee-teh) => (OS-pi-te)
+the winner => 获奖者，赢家
+(foh-TOH-grah-foh) => (fo-TO-gra-fo)
+the photographer => 摄影师
+the ceremony => 典礼
+the carpet => 地毯
+to give a prize to => 给……颁奖
+the category => 类别，奖项
+(mehn-TSYOH-neh) => (men-TSYO-ne)
+the special mention => 提名表扬
+to stammer => 结结巴巴地说
+I found out the reason… => 我知道了他不说话的原因。
+The film was shot here. => 电影是在这里拍的。
+It took two months. => 花了两个月。
+He must have forgotten… => 他大概全忘了。
+*Per il film ci sono voluti… => ci sono voluti = 用了
+the beginning => 开头
+*E quanto ci avete messo,… => girarlo = 拍这部电影
+Stop before the important… => 在重要的词前面停一下。全场都会等你。
+Yes? => 在？
+*Poi la luce si è spenta.… => si è spenta = 灯灭了
+to take off => 脱下，摘下
+*Seicento persone hanno riso,… => hanno riso = 大家笑了; piangere = 哭
+*Hanno vinto altri.… => hanno vinto altri = 得奖的是别人; contro = 对，输给
+It took three days. => 花了三天。
+The film was shot in Turin. => 电影是在都灵拍的。
+He says he's a guest. => 他说他是客人。
+They must have lost… => 他们大概把讲稿弄丢了。
+A tower of films => 装满电影的塔
+Turin's tall tower,… => 都灵有座高塔，叫 Mole。它 1863 年动工，本来要盖的是一座犹太会堂。建筑师越盖越高，钱也盖光了。从 2000 年起，它是电影博物馆。
+pass on a question (7) => 转述一个问题（7）
+say what I found out (8) => 说我得知了什么（8）
+say what was done (9) => 说什么事被做了（9）
+say how long it took (10) => 说花了多长时间（10）
+make a guess (11) => 猜一猜（11）
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Ha voluto due mesi.
+yes: Ci sono voluti due mesi.
+why: “花了两个月”里没有人，也没有复数。意大利语的主语就是 *due mesi*，而且 *volerci* 的过去时用 *essere*。
+:::

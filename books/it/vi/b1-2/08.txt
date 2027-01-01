@@ -1,0 +1,68 @@
+Tell something that… => Kể điều chưa từng kể với ai
+choose between what… => phân biệt điều đã biết sẵn và điều vừa biết ra
+tell a long story,… => kể một chuyện dài, và nói lúc đó mình thấy thế nào
+join two sentences… => nối hai câu bằng *in cui* và *per cui*
+He's asking if you're… => Ông hỏi bạn có mệt không. (*tu*)
+Who stands between… => Ai đứng giữa hai thứ tiếng mà nói?
+She has read the label. => Cô ấy đã đọc cái nhãn.
+the evening before => tối hôm trước
+it's your turn => tới lượt ông
+*Ha visto la tua nuca. Dice… => la nuca = cái gáy; soffrire = khổ sở
+the razor => dao cạo
+*Cinquant'anni, e mai un cerotto.* => il cerotto = băng dán vết thương
+the back of the neck => cái gáy
+to suffer => khổ, chịu đau
+the dance => buổi khiêu vũ
+to dance => khiêu vũ, nhảy
+(kohr-tehd-JAH-reh) => (kôr-têj-JA-rê)
+to court => tán tỉnh, theo đuổi
+the refusal => lời từ chối
+(rah-ZOH-yoh) => (ra-ZÔ-iô)
+(NOO-kah) => (NU-ka)
+to open one's heart to => trút bầu tâm sự với
+something told in private => điều chỉ nói riêng với nhau
+(oh-ree-LYAH-reh) => (ô-ri-LIA-rê)
+to listen at the door => nghe lén
+I knew the truth. => Tôi biết sự thật.
+I found it out yesterday. => Hôm qua tôi mới biết ra.
+I already knew Lucia. => Hồi đó tôi biết Lucia rồi.
+I met Lucia at a dance. => Tôi quen Lucia trong một buổi khiêu vũ.
+*Sapevo* lasts. *Ho… => *Sapevo* kéo dài. *Ho saputo* xảy ra đúng một lúc.
+the evening when I met her => buổi tối tôi gặp cô lần đầu
+the reason why I keep silent => lý do khiến tôi im lặng
+*Era il 1979, e avevo vent'anni.… => ne aveva ventidue = cô hai mươi hai
+*La corteggiavo da un anno,… => da lontano = từ xa
+*Poi ho saputo che aspettava… => il dentista = nha sĩ
+*Da allora compro due posti.… => da allora = từ đó
+Say a year long, or… => Đọc cả năm, hoặc chỉ đọc hai số cuối.
+The tube => Cái ống
+*Alla parola "dentista"… => continuare = làm tiếp
+on the floor => xuống sàn
+*Sopra lo specchio c'era un vecchio… => la cabina = phòng máy chiếu
+*"Niente febbre", diceva la farmacista.… => grave = nặng, nghiêm trọng
+to show => cho xem
+*"Ti stanno bene",… => ti stanno bene = hợp với ông đấy
+I already knew it.… => Tôi biết chuyện đó rồi. (*sapere*)
+We met Lucia at a dance. => Chúng tôi quen Lucia trong một buổi khiêu vũ.
+He opened his heart… => Anh ấy trút bầu tâm sự với một người bạn.
+A scent of December => Mùi hương tháng Chạp
+At Christmas a barber… => Ngày trước, dịp Giáng sinh, thợ cắt tóc tặng mỗi khách một cuốn lịch bé xíu. Lịch thơm mùi nước hoa, mà các cô trong lịch thì ăn mặc phong phanh. Thế nên nó nằm trong ví, không treo trên tường bếp.
+say what I found out => nói điều tôi vừa biết ra
+name a moment => chỉ ra một thời điểm
+tell my story in order => kể chuyện của tôi theo thứ tự
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Ieri sapevo la notizia da Pina.
+yes: Ieri ho saputo la notizia da Pina.
+why: Ta nói “biết” cho cả hai. Tiếng Ý tách ra: đến lúc ấy mới biết thì nói *ho saputo*.
+:::
+
+@ after mistake 1
+::: mistake
+no: È il motivo perché taccio.
+yes: È il motivo per cui taccio.
+why: “Lý do vì sao” không dịch là *perché*. Sau *il motivo* thì dùng *per cui*.
+:::

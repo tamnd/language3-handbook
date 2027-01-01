@@ -1,0 +1,64 @@
+Time, money and work,… => 时间、钱和活儿，大家怎么分
+say how long it takes and… => 说要多长时间、需要多少
+find the money for… => 大家一起凑旅费
+say again what a group… => 把大家的决定再说一遍
+It was found here.… => 是在这里找到的。（*l'ombrello*）
+The thief is said to… => 据说小偷是一位伯爵。
+the evening when I met her => 我认识她的那个晚上
+What he says isn't true. => 他说的不是真的。
+*Andiamo lo stesso. Tutti!… => lo stesso = 照样; quanto ci vuole? = 需要多少？
+whole => 整个的
+*Siamo in quattordici.… => siamo in quattordici = 我们一共十四个人; novecentodieci = 910
+*E ne abbiamo quarantasei.* => ne abbiamo = 我们有（这么多）
+*Ce la facciamo. Ognuno fa… => ce la facciamo = 我们行的; ognuno = 每个人
+(kee-LOH-meh-troh) => (ki-LO-me-tro)
+the kilometre => 公里
+the fare, the rate => 票价，收费标准
+the estimate, the quotation => 报价单
+the booking => 预订
+good value => 划算的
+the list => 名单，清单
+the group => 一群人，团体
+the collection => 筹集，募捐
+the sum => 总数，金额
+to contribute => 出一份力，出钱
+to hand out, to share out => 分发，分配
+(KOHM-pee-toh) => (KOM-pi-to)
+the task, homework => 任务；作业
+it takes => 需要
+an hour => 一个小时
+*Ci vuole* is for everybody.… => *Ci vuole* 说的是谁都要这么久。*Ci metto* 是我自己花的时间：*Io ci metto tre ore.*
+Two hours, so the verb… => “要一个小时”“要两个小时”，中文的“要”不变。意大利语里两个小时是复数，所以用 *vogliono*。
+Money? We haven't got much. => 钱？我们没多少。
+I'll see to the trip. => 旅行的事交给我。
+We can do it! => 我们行的！
+*È una tariffa per gruppi.… => purtroppo = 可惜
+*Un momento! Articolo quattro:… => l'articolo = 条款
+*Ah. Peccato!* => peccato! = 真可惜！
+One *mille*, two *mila*.… => 一千是 *mille*，两千起用 *mila*。长的数字分两口气念。
+An envelope => 一个信封
+*Dal nonno c'era la fila… => c'era la fila = 排着队; la fontana = 喷泉
+*Il conte insegnava a cadere.… => cadere = 摔倒; io ci ho messo = 我花了
+*Sconti vendeva l'aria.… => leggero = 轻的
+the coffee machine => 咖啡机
+*Tutti hanno guardato la grafia.… => la grafia = 笔迹; la firma = 签名
+to fold => 折起来
+It takes two hours. => 要两个小时。
+I take an hour. => 我要一个小时。
+We need a list. => 需要一份名单。
+Money? We've got enough.… => 钱？我们够了。（*abbastanza*）
+I'll see to the booking. => 预订的事交给我。
+The Roman way => 罗马式付账
+Italian friends often… => 意大利朋友一起吃饭，常常 *alla romana*：一张账单，大家平摊，跟 AA 制差不多。为什么叫“罗马式”，谁也证明不了。有个老词叫 *romanata*，指各付各的那种聚餐。
+say how long it takes => 说要多长时间
+say how much there is => 说有多少
+sum up for a group => 替大家总结
+
+@ core mistake 1
+
+@ after mistake 1
+::: mistake
+no: Biglietti? Ho due.
+yes: Biglietti? Ne ho due.
+why: 中文说“有两张”就够了。意大利语只说数字时，少不了 *ne*。
+:::
