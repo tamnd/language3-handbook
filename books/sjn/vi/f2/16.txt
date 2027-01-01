@@ -70,7 +70,7 @@ a harbour => bến cảng
 sí
 hi
 here, now => ở đây, bây giờ
-Tolkien wrote all of… => Tất cả đều do Tolkien viết. Ông làm tiếng Sindarin trong nhiều năm, và nhiều lần đổi ý. Tiếng Việt cũng có “trời” và “giời”: hai dạng, không dạng nào là lỗi. Vậy gặp dạng nào cũng hỏi: nó ở chỗ nào, và ông viết khi nào?
+Tolkien wrote all of… => Tolkien làm tiếng Sindarin trong nhiều năm, và nhiều lần đổi ý. Tiếng Việt cũng có “trời” và “giời”: không dạng nào là lỗi. Vậy gặp dạng nào cũng hỏi: nó ở chỗ nào, và ông viết khi nào?
 Brother or mistake? => Anh em hay lỗi?
 A brother of *thent*. => Anh em của *thent*.
 A mistake: *Lond Mair*. => Lỗi: *Lond Mair*.
@@ -130,3 +130,6 @@ Open a word on Eldamo.… => Mở một từ trên Eldamo. Nói xem nó ở ch�
 *and, ann*
 say that I was wrong => nói rằng mình đã sai
 Twelve cups are dirty.… => Mười hai cái tách bẩn. Nora rửa, Carys lau, và người nào cũng thiếu một từ.
+*ANN, "long"* => ANN, “dài”
+*1930s, his list: ann* => Những năm 1930, danh sách của ông: ann
+*1959, Parma 17, page 40: ann, and* => 1959, Parma 17, trang 40: ann, and

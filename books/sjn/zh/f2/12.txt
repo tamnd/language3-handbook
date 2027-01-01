@@ -134,3 +134,4 @@ name a whole people => 说出整个民族
 say some or all => 说几个或全部
 read line ten => 读第十行
 Mair speaks. She misses… => Mair开口了。她想念一个唱歌很难听的男人，然后她看见了第十一行。
+*In Mair's window* => Mair家的窗户上

@@ -140,3 +140,4 @@ say which one in the row => nói cái thứ mấy trong hàng
 go round a missing word => đi vòng qua một từ không có
 read line eight => đọc dòng tám
 Mair draws a map to… => Mair vẽ bản đồ ra bến cảng. Owen đặt tên cho từng ngọn đồi, còn Idris ôm đầu.
+*Huw's paper, in pencil* => Tờ giấy của Huw, bút chì

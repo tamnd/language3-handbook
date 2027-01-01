@@ -140,3 +140,4 @@ say which one in the row => 说是一排里的第几个
 go round a missing word => 绕过一个没有的词
 read line eight => 读第八行
 Mair draws a map to… => Mair画了一张去港口的地图。Owen给每座小山起名字，Idris抱着头。
+*Huw's paper, in pencil* => Huw的纸，铅笔字

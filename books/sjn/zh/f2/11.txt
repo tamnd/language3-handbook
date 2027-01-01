@@ -129,3 +129,4 @@ cut an old name => 切开一个老名字
 say what lies on the way => 说路上有什么
 read line nine => 读第九行
 Five friends walk to… => 五个朋友走路去海边。路上站着一百只羊。
+*A ticket, made by Owen* => Owen自己做的票

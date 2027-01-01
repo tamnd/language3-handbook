@@ -144,3 +144,4 @@ say what I want to do => 说我想做什么
 ask what a friend wants to do => 问朋友想做什么
 read line eleven => 读第十一行
 Carys comes in two… => 两个小时后Carys就到。她说她一个词也没学过。
+*Owen paints it for Mair's door* => Owen给Mair的门画的牌子

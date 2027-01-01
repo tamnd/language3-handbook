@@ -144,3 +144,4 @@ greet as the king does => 像国王一样问候
 write a day => 写一个日期
 give a source or a star => 写上出处或星号
 Midsummer. The wall… => 仲夏节。墙是白的，面包是热的，Mair许过诺言。可是Carys迟到了。
+*Mair's letter, in red* => Mair的信，红色的字

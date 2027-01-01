@@ -129,3 +129,4 @@ cut an old name => cắt một cái tên cổ
 say what lies on the way => nói có gì trên đường
 read line nine => đọc dòng chín
 Five friends walk to… => Năm người bạn đi bộ ra biển. Một trăm con cừu đứng giữa đường.
+*A ticket, made by Owen* => Tấm vé Owen tự làm

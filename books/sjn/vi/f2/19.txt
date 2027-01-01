@@ -144,3 +144,4 @@ greet as the king does => chào như nhà vua
 write a day => viết một ngày
 give a source or a star => ghi nguồn hoặc ngôi sao
 Midsummer. The wall… => Giữa hè. Bức tường trắng, bánh mì ấm, và Mair đã hứa một điều. Nhưng Carys đến muộn.
+*Mair's letter, in red* => Lá thư của bà Mair, mực đỏ

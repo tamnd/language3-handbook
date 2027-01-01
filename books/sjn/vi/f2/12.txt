@@ -134,3 +134,4 @@ name a whole people => gọi tên cả một dân tộc
 say some or all => nói vài hay tất cả
 read line ten => đọc dòng mười
 Mair speaks. She misses… => Mair nói. Bà nhớ một người đàn ông hát rất dở. Rồi bà nhìn thấy dòng mười một.
+*In Mair's window* => Trên cửa sổ nhà bà Mair

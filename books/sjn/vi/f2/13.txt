@@ -144,3 +144,4 @@ say what I want to do => nói tôi muốn làm gì
 ask what a friend wants to do => hỏi bạn mình muốn làm gì
 read line eleven => đọc dòng mười một
 Carys comes in two… => Hai tiếng nữa Carys đến. Chị nói mình chưa từng học một từ nào.
+*Owen paints it for Mair's door* => Owen vẽ cho cửa nhà bà Mair
