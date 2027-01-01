@@ -1,0 +1,23 @@
+id: km/word-kit
+file: word-kit.svg
+title: 'Phosphor: brain'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a brain.'
+  vi: 'Biểu tượng: bộ não.'
+  zh: 图标：大脑。
+people: 'no'
+language: km
+role: icon
+sha256: 93df019e04f4e7b47245b7b53fd517e11541851ffee45e2c2038544d863215ec
+retrieved: '2027-01-01'
