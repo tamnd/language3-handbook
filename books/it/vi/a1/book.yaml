@@ -17,3 +17,7 @@ people:
   carmela: {name: Carmela, age: 58, voice: f3, about: "Rạp phim là của cô, quầy cà phê cũng vậy. Cô bảo “một phút thôi”, rồi đi một tiếng. Phim nào cô cũng khóc, và cô nói đó là do dị ứng."}
   rocco: {name: Rocco, age: 69, voice: m2, about: "Bác chiếu phim. Không ai thấy bác: bác chỉ là giọng nói trong cái ống trên tường. Bác bảo bác luôn đúng."}
   ute: {name: Ute, age: 47, voice: f3, about: "Cô là khách du lịch, chỉ có mặt một tối, ở bài 3. Cô đọc vé kỹ từng chữ."}
+  sconti: {name: Sconti, age: 45, voice: m2, about: "Anh là kỹ sư, xuất hiện từ bài 4, lúc nào cũng có cái thước dây. Anh lịch sự, uống cà phê không đường. Chưa ai hỏi anh đo cái gì."}
+  madre: {name: Lin Mei, age: 52, voice: f3, about: "Mẹ của Wen. Bà sống ở Prato, tập nói tiếng Ý qua điện thoại, và cái gì cũng đếm. Bà rất tự hào về một cô giám đốc không có thật."}
+  signora: {name: La signora, age: 63, voice: f3, about: "Khách quen của rạp Futuro. Bà gọi cô bán vé là Bene. Bà mang về nhà một cái ô đẹp hơn ô của mình."}
+  farmacista: {name: La farmacista, age: 41, voice: f3, about: "Cô làm ở hiệu thuốc trên quảng trường. Cô biết ai đau ở đâu, và rất giỏi giữ bí mật."}
