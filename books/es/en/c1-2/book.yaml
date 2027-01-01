@@ -21,3 +21,5 @@ people:
   bolero: {name: El bolero, age: 61, voice: m2, about: "Limpia zapatos en el parque desde hace treinta años. Lo ha visto todo, y dice que no."}
   jacinta: {name: Jacinta Olmedo, age: 27, voice: f1, about: "Heredó un libro envuelto en una toalla. Solo quería vaciar un desván."}
   chelo: {name: Doña Chelo, age: 81, voice: f3, about: "Abuela de Jacinta. Dice que nunca tuvo modales. Se enoja con su difunto marido, pero con cariño."}
+  librero: {name: El librero, age: 55, voice: m2, about: "Vende libros de viejo en la calle de Donceles. Cuando algo le gusta a alguien, sube de precio."}
+  beto: {name: Beto, age: 42, voice: m2, about: "Tiene un puesto de tacos en la calle Mango. Aprendió a preguntar, y a veces estropea una buena historia."}
