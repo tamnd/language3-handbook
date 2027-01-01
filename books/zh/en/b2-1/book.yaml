@@ -35,3 +35,5 @@ people:
   official: {name: 主任 zhǔrèn, voice: m1}
   mother: {name: 小雨妈妈 Xiǎoyǔ māma, voice: f1}
   painter: {name: 画家 huàjiā, voice: f2}
+  qian: {name: 钱总 Qián zǒng, age: 41, voice: f1, about: "She founded sixty shops and a rule: who does not pay cannot buy. Her mother had one shop and no rule."}
+  mediator: {name: 调解员 tiáojiěyuán, voice: f2}
