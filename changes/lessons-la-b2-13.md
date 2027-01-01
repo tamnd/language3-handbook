@@ -1,1 +1,0 @@
-- Added: Latin B2, units 13 to 18, the end of the first story. An archive burns only in a shout, a man says nothing false and is asked at last, and the second tablet says more than the law wanted. The units read Ovid, the letters of Cicero and his brother, the speech for Archias, De officiis and the Digest, and unit 18 is the review of the book.

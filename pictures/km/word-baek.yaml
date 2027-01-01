@@ -1,0 +1,23 @@
+id: km/word-baek
+file: word-baek.svg
+title: 'Phosphor: door-open'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an open door.'
+  vi: 'Biểu tượng: một cánh cửa mở.'
+  zh: 图标：一扇开着的门。
+people: 'no'
+language: km
+role: icon
+sha256: 8aaf2621f9eb32caf735929efa70de52c0d6c383d56d3fdada6bce4030b78a3e
+retrieved: '2027-01-01'
