@@ -1,0 +1,27 @@
+name: ko-from-en-c1-1
+target: ko
+learner: en
+level: C1
+own_name: 한국어
+title: Korean for English speakers
+subtitle: "그 사람은 뭐라고 했을까?"
+state: draft
+cover: cover
+# The text of the units is the same for all learners: only meanings, glosses and the block `mistake` are in English.
+narrator: nana
+about: "이 책도 처음부터 끝까지 한국어예요. 새 단어 옆에만 영어가 있어요. 2030년 1월, 지하철 종점에서 오래된 필름이 나와요. 그림은 있는데 소리가 없어요. 마지막 장면에서 한 여자가 바다 앞에서 뭐라고 말해요. 그 사람은 뭐라고 했을까요? 영화, 사람, 회사, 보관소는 모두 지어낸 거예요. 영도는 부산에 정말 있고, 옛날 소설, 법, 숫자도 진짜예요. 과마다 출처가 있어요."
+people:
+  mai: {name: 마이, age: 27, voice: f1, about: "대학교 4학년이고, 졸업 논문을 써요. 누가 지나가는 말을 하면 벌써 신문 제목을 들어요."}
+  nana: {name: 나나, age: 29, voice: f2, about: "배 회사에 다니고, 셀 수 있는 것은 다 세요. 셀 수 없는 것은 표에서 ‘그 밖에’ 칸에 넣어요."}
+  noah: {name: 노아, age: 30, voice: m1, about: "영어를 가르치고 통역도 해요. 다른 사람의 말을 옮기면 말이 조금 더 아름다워져요. 그게 문제예요."}
+  taeo: {name: 태오, age: 33, voice: m2, about: "지하철 유실물센터에서 일해요. 아무것도 안 버려요. 대구에서 태어났으니까 부산말도 잘 안다고 생각해요."}
+  imo: {name: 이모, age: 78, voice: f3, about: "집주인이에요. 중요한 말은 두 번 해요. 안 하고 싶은 말이 있으면 국이 끓는다고 해요."}
+  eunju: {name: 은주, age: 59, voice: f4, about: "이모의 딸이고 교과서를 써요. 이번에는 영화의 대본을 써요. 어부도 교과서처럼 말해요."}
+  geumhui: {name: 금희, age: 46, voice: f4, about: "국숫집 주인이에요. 고향이 함흥이라서, 사람들이 말보다 말씨를 먼저 듣는다는 것을 알아요."}
+  bujang: {name: 부장님, age: 54, voice: m2, about: "나나 씨의 부장님이고 소설가예요. 이제는 날씨 말고 다른 것도 말해요. 아주 길게 말해요."}
+  park: {name: 박 실장, age: 49, voice: m1, about: "부동산 실장이에요. 무슨 이야기를 들어도 얼마냐고 먼저 물어요."}
+  cha: {name: 차 연구원, age: 35, voice: f2, about: "작은 영상 보관소에서 일해요. 필름은 보기 전에 냄새부터 맡아요."}
+  chunja: {name: 춘자 씨, age: 81, voice: f4, about: "영도 바다에서 일하는 해녀예요. 금희 씨 가게에 미역을 팔아요. 빠르게 말하고, 안 들으면 두 번 말하지 않아요."}
+  oh: {name: 통역사, age: 45, voice: f3, about: "오 선생님의 수어를 소리로 옮겨요. 이 사람이 말하면, 그것은 오 선생님의 말이에요."}
+  yeok: {name: 역무원, age: 52, voice: f4, about: "종점에서 밤에 일해요. 금요일마다 같은 손님을 깨워요."}
+  mun: {name: 문 사장님, age: 65, voice: m1, about: "언덕 아래에서 문구점을 해요. 글씨를 보면 펜을 알아요."}

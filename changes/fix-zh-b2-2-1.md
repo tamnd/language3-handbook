@@ -1,0 +1,1 @@
+- Fixed: Chinese B2 book two, units 1 to 6: each cue now leads to one answer, the rules of 没说不, 宁可 and 从而 are right, the three letters now come to the sisters in the same way in both units, and words of earlier units come back.

@@ -1,0 +1,23 @@
+id: km/word-monus
+file: word-monus.svg
+title: 'Phosphor: person'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a person.'
+  vi: 'Biểu tượng: một người.'
+  zh: 图标：一个人。
+people: 'no'
+language: km
+role: icon
+sha256: e90b00a6d8baf358cde926f0098727663211a1a0820a9a81f2b0984ffde6d319
+retrieved: '2027-01-01'

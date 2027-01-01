@@ -1,0 +1,23 @@
+id: km/word-chhnam
+file: word-chhnam.svg
+title: 'Phosphor: calendar'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a calendar.'
+  vi: 'Biểu tượng: một tờ lịch.'
+  zh: 图标：一本日历。
+people: 'no'
+language: km
+role: icon
+sha256: eeedca392794bc753ae51c2c25f53bb6603f6cbefd108cf3bebc63fb1d34568a
+retrieved: '2027-01-01'
