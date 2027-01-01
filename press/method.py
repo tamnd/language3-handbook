@@ -355,8 +355,8 @@ def report(book):
     before = [(0, plain(w[0]), finder(w[0], book.target)) for b in map(Book, earlier(book.folder)) for u in b.lessons for w in words(b, u)]
     for unit in book.lessons:
         bad, see = check(book, unit, before)
-        faults += [f"{unit.path}:{line}: {text}" for line, text in sorted(bad)]
-        look += [f"{unit.path}:{line}: look: {text}" for line, text in sorted(see)]
+        faults += [f"{unit.at(line)}: {text}" for line, text in sorted(bad)]
+        look += [f"{unit.at(line)}: look: {text}" for line, text in sorted(see)]
         n = unit.head["unit"]
         finders[n] = [(plain(w[0]), finder(w[0], book.target)) for w in words(book, unit)]
         before += [(n, w, f) for w, f in finders[n]]

@@ -5,12 +5,14 @@ A lesson is one Markdown file. The program in `press/` makes the PDF, the EPUB a
 ## The files
 
 - `books/<target>/<learner>/<level>/book.yaml`: the title, the level, the people and the voices of the book.
-- `books/<target>/<learner>/<level>/NN.md`: unit NN.
+- `books/<target>/<learner>/<level>/NN.md`: unit NN, complete.
+- `books/<target>/<learner>/<level>/NN.txt`: unit NN of an edition for other learners. It has only the translations of the texts of the core. Read [editions.md](editions.md) before you write one.
+- `learners/<learner>/words.txt`: the translations that all books for these learners share.
 - `pictures/<target>/<name>.yaml` or `pictures/all/<name>.yaml`: the record of a drawing, with the person who made it, the licence and the source.
 - `pictures/<target>/wanted.yaml`: the people of the book, and the icons for things that one can see. The books have no photos. A person without a drawing has a quiet outline of a head.
 - `audio/<name of the book>/NN-NN.m4a`: the sound of a track. A program makes it. It is not in git.
 
-The versions of a unit for different learners have the same dialogues and the same story, and a check compares them. The new words are the same too. The exercises, the pairs of sounds and the explanation are for the learner of that version: a speaker of Vietnamese has other problems with English than a speaker of Chinese.
+The versions of a unit for different learners have the same dialogues and the same story, and a check compares them. The new words are the same too. The first version is the core, and the other versions follow its exercises and its explanation. A tip, a pair of sounds or a mistake can be for the learner of one version only: a speaker of Vietnamese has other problems with English than a speaker of Chinese. An edition replaces these blocks.
 
 ## The head
 
