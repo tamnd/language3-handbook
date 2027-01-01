@@ -1,0 +1,21 @@
+name: eo-from-vi-b1-1
+learner: vi
+title: Esperanto cho người Việt
+subtitle: Chương cuối cùng
+about: "Từ cuốn này, trang sách hỏi bạn bằng Esperanto. Từ nào bạn chưa thể biết thì có nghĩa ngay bên cạnh. Mỗi bài hỏi một câu nhỏ và tự trả lời, nên đọc riêng bài nào cũng được. Câu lạc bộ, ngôi nhà, cuốn tiểu thuyết và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  kate: {about: "Nha sĩ ở Leeds. Chị nhận lời quá nhanh. Giờ chị còn nhận lời hộ cả người khác."}
+  edith: {about: "Bà đứng đầu câu lạc bộ Esperanto ở Leeds từ năm 1971. Buổi họp nào bà cũng viết biên bản, kể cả khi chỉ có một mình bà. Bà không để lộ điều gì, kể cả tin vui."}
+  dev: {about: "Đồng nghiệp của Kate. Anh học nhanh và hay hỏi những câu đơn giản. Anh sửa cái gì là cái ấy hỏng."}
+  helen: {about: "Mẹ của Kate. Bà bán giày. Suốt bốn mươi năm bà không muốn nói. Giờ bà không muốn ngừng."}
+  kofi: {about: "Anh người Togo, làm podcast. Anh thích một câu chuyện hay hơn một câu chuyện thật."}
+  petro: {about: "Bác từng đưa thư ở Białystok, nay sống ở Potsdam. Ai nói sai bác cũng sửa, chỉ trừ một người."}
+  rozo: {about: "Bà sống ở Potsdam và chơi cờ qua thư. Bà rất dễ cười, và không thích đợi."}
+  mei: {about: "Cô người Trung Quốc, làm việc ở Kraków. Trước cô luôn đến muộn, sau lại luôn đến quá sớm. Cô vẫn đang tìm cái khoảng ở giữa."}
+  lena: {about: "Cô sống ở tầng trên nhà bác Petro. Cô mới học Esperanto năm ngoái và đọc từng chữ cái một."}
+  ana: {about: "Chị người Brazil, có một quán cà phê chín bàn ở Białystok. Chị hay quyết định thay người khác, phần lớn là đúng."}
+  marek: {about: "Anh có một khách sạn nhỏ ở Białystok và một giọng nói to. Anh thích đóng vai kẻ xấu."}
+  najbaro: {about: "Ông hàng xóm cũ của Kate. Từ mùa hè ông nấu ăn ở quán của Ana. Ông cứ đợi đến khi có người hỏi."}
+  iara: {about: "Cô dạy học ở Brazil và nghe podcast của Kofi. Nghĩ gì cô nói nấy, kể cả với người mình quý."}
+  viro: {about: "Một người đàn ông ở Lyon, tự xưng là N. Ajbaro. Ông bán đèn, và chưa biết kết thúc thì chưa ngủ được."}
+  priya: {about: "Chị mua ngôi nhà của câu lạc bộ để mở nhà trẻ cho bốn mươi đứa bé. Chị có lý do chính đáng và tiếng cười to. Esperanto chị biết đúng một từ."}

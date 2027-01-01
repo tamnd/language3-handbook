@@ -1,0 +1,55 @@
+Sell something, and… => 卖一样东西，把一条短消息读两遍
+say who gives what to whom => 说谁把什么给谁
+buy and sell => 买和卖
+write a message that… => 写一条只有一个意思的消息
+If we sold the letter,… => 我们要是卖了那封信，就会有屋顶。
+And yet it belongs to you. => 可它是你的。（*elle*）
+You're going out in… => 下着雨你还出去。（*malgré*）
+Read it after eating. (*le*) => 吃完饭再读它。（*le*）
+*Jeudi 15 octobre.… => *Jeudi 15 octobre. Monsieur Roumestan est venu avec un étui vide.*（un étui = 盒子，套子）
+to sell => 卖
+a buyer => 买主
+to close a deal; to… => 成交；下结论
+to take away => 带走
+to deliver => 送货
+to shake hands with => 跟……握手
+genuine => 真的，不是假货
+a certificate => 证书
+final => 定下来的，不能改的
+trust => 信任
+suspicious => 多疑的，小心的
+with two senses => 有两种意思的
+a text message => 短信
+short => 简短的
+a battery => 电池
+per cent => 百分之……
+a case => 盒子，套子
+I => 我
+to you => 给您
+it => 它
+sell => 卖
+*Me, te, nous, vous*… => *Me, te, nous, vous* 站在最前面。*Lui* 和 *leur* 站在最后。没有 *ne* 的命令句里，都放在动词后面，先说东西：*dis-le-moi*。
+Tell me! => 告诉我吧！
+Show it to her. => 把它给她看看。
+He told me about it. => 他跟我说起过这件事。
+One push, on the last word. => 只重读一次，在最后一个词上。
+There is a word missing => 少了一个词
+hold => 拿着，抱着
+a bottle => 瓶子
+I'm selling it to you.… => 我把它卖给您。（*la, vous*）
+Give it to him! (*la*) => 把它给他！（*la*）
+More, or no more? => 更多，还是没有了？
+_Il pleut plus_: with… => _Il pleut plus_：听得见 _s_，是雨下得更大了。听不见，人家是说雨停了。写在纸上，谁也分不出来。
+Wiktionnaire, [plus](https://fr.wiktionary.org/wiki/plus).… => Wiktionnaire：[plus](https://fr.wiktionary.org/wiki/plus)。这桩买卖是故事，本单元不是法律建议。
+sell a thing to you => 把东西卖给对方
+say who told me => 说是谁告诉我的
+say that a line has… => 说一句话有两种意思
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Je la donne à lui.
+yes: Je la lui donne.
+why: 中文“我把它给他”，“它”在前，“他”在后。法语两个小词都放在动词前面，*lui* 也不用 *à*。
+:::

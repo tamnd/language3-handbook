@@ -182,6 +182,15 @@ class Files(unittest.TestCase):
         row = edition.cells(edition.Chunk("pattern", ["::: pattern", "A ponte | da | Ana", "opened | | Ana"]), 2)
         self.assertEqual([needs.string(c) for c in row], [True, False, False, False, False])
 
+    def test_the_second_part_of_a_thing_from_life(self):
+        """A price and `me` need no string, and each word with its meaning has one cell for the meaning."""
+        def sorts(line):
+            return [(x.text, x.sort) for x in edition.cells(edition.Chunk("real", ["::: real chat", line]), 1) if x.sort != "="]
+        self.assertEqual(sorts("Sí. | me"), [("Sí.", "t")])
+        self.assertEqual(sorts("Café | 2 €"), [("Café", "t"), ("2 €", "o")])
+        self.assertEqual(sorts("Café | 2 € | la casa = house; aquí = here"), [("Café", "t"), ("2 €", "o"), ("la casa", "w"), ("house", "m"), ("aquí", "w"), ("here", "m")])
+        self.assertEqual(sorts("Sí. | sí = yes | me"), [("Sí.", "t"), ("sí", "w"), ("yes", "m")])
+
     def test_a_gloss_in_brackets_always_needs_its_string(self):
         needs = edition.Needs({"level": "B1"}, "pt")
         self.assertEqual([needs.string(edition.Cell(x, "f")) for x in ("*Alguém chora na escada.* (a escada = stairs)", "*Quando você ___, toque o sino.* (chegar)")], [True, False])
@@ -209,8 +218,54 @@ class Files(unittest.TestCase):
         self.assertFalse({"Casa => ", "me => "} & set(lines))
 
     def test_one_word_by_chance_says_nothing(self):
-        needs = edition.Needs({"level": "B1"}, "es", frozenset({"do", "once"}))
+        needs = edition.Needs({"level": "B1"}, "es", edition.Speech(frozenset({"do", "once"}), frozenset({"son", "las", "once", "noche"})))
         self.assertEqual([needs.string(edition.Cell(x, "f")) for x in ("Son las once de la noche.", "habl**o** ahora", "Once (*una vez*)", "Dilo otra vez, muy despacio. (do it)")], [False, False, True, True])
+
+    def test_a_cell_that_stays_in_the_base_language_is_missing(self):
+        core = CORE + """
+::: say
+The voice falls.
+はしが | down
+はしが | {箸|はし}が
+:::
+
+::: signs Signs
+洗 | あら | wash | Water. | 洗います = wash
+静 | しず | quiet | Blue. | 静か
+:::
+
+::: real sign | A door
+押 | Push here
+:::
+
+::: exercise Where?
+bank: India / Canada
+1. *x*
+= 1. India
+:::
+"""
+        self.write("books/ja/en/a1/book.yaml", split.head_text(HEAD | {"target": "ja"}))
+        self.write("books/ja/en/a1/01.md", core)
+        self.write("books/ja/vi/a1/book.yaml", "name: ja-from-vi-a1\nlearner: vi\n")
+        folder = pathlib.Path("books/ja/vi/a1")
+        cells = ("*down* => ", "*洗います = wash* => ", "*A door* => ", "*Push here* => ", "*India / Canada* => ")
+        (_, lines), = edition.needed(folder, ["01"])
+        self.assertTrue({*cells, "wash => ", "quiet => "} <= set(lines), lines)
+        self.assertFalse([x for x in lines if x.startswith(("*静か", "*{箸", "*はしが", "*あら", "あら"))])
+        self.write("books/ja/vi/a1/01.txt", "wash => giặt\n*洗います = wash* => 洗います = giặt\n*A door* => *A door*\n*Push here*\n")      # a string of another cell is not enough, and a text can stay on purpose
+        (_, lines), = edition.needed(folder, ["01"])
+        self.assertEqual([x for x in cells if x in lines], ["*down* => ", "*India / Canada* => "])
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            check.main([folder])
+        self.assertIn("no string for `*down*`", out.getvalue())
+        self.assertNotIn("no string for `*Push here*`", out.getvalue())
+
+    def test_short_forms_and_short_parts_of_the_base_language(self):
+        needs = edition.Needs({"level": "B1", "people": {"ana": {"name": "Ana"}}}, "la", edition.Speech(frozenset({"let", "somebody", "map", "wall", "under"}), frozenset({"est", "omnia", "stat"})))
+        self.assertTrue(all(needs.string(edition.Cell(x, "o")) for x in ("Let's!", "Let’s!", "Ana's list", "Somebody's hidden my keys!", "Under a statue in Pompeii", "fēlēs (map)", "In assēs, on a wall")))
+        self.assertTrue(needs.string(edition.Cell("*Aqua in urceo (jug) est.*", "f")))       # a meaning in brackets, in a text that is all in stars
+        self.assertFalse(any(needs.string(edition.Cell(x, "f")) for x in ("*Aqua (omnia) est.*", "[Aqua (film)](https://a.org/Aqua_(film))")))
+        self.assertFalse(any(needs.string(edition.Cell(x, "o")) for x in ("Omnia stat in map est.", "Ana est.", "va_ca_ta map_pa")))
 
     def test_a_short_key_with_another_text_behind_it(self):
         def git(*args):

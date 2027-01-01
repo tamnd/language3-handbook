@@ -1,0 +1,1 @@
+- Added: the first German B1 book, units 1 to 18, for Vietnamese speakers and for Chinese speakers.
