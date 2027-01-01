@@ -1,0 +1,23 @@
+id: km/word-kdav
+file: word-kdav.svg
+title: 'Phosphor: thermometer-hot'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a thermometer, hot.'
+  vi: 'Biểu tượng: nhiệt kế nóng.'
+  zh: 图标：高温的温度计。
+people: 'no'
+language: km
+role: icon
+sha256: 9d1ed22a464fb717be1485c0ad204e0b2fecce3ad2c050367ba32ee6b995ea94
+retrieved: '2027-01-01'
