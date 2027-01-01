@@ -19,3 +19,5 @@ people:
   conte: {name: Il conte, age: 84, voice: m3, about: "Aldo Neri, actor. He died in thirty-two films. He remembers every word and not one name, and he lives at Vito's with one heavy suitcase."}
   signora: {name: La signora, age: 63, voice: f3, about: "A guest of the Futuro with a red umbrella. Each evening she asks for the same seat, and each evening it is sold."}
   farmacista: {name: La farmacista, age: 41, voice: f4, about: "She works at the chemist's on the square. She sees each mistake, so the film gives her a pencil and a list."}
+  pina: {name: Pina, age: 39, voice: f4, about: "The plumber of the town. She hears one drop through a wall, so she records the sound. She makes the rain, too, if somebody brings the water."}
+  sconti: {name: Sconti, age: 45, voice: m2, about: "An engineer. He sells everything with thirty per cent off. He gives money for the film, and he wants a tape measure in it."}
