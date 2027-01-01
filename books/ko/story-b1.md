@@ -1,8 +1,8 @@
 # The third book of Korean: who says so?
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *The first letter*. All 18 units are written for Vietnamese speakers, and units 1 to 6 for Chinese speakers. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. The story and the words are the same in the books for Vietnamese, English and Chinese speakers. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *The first letter*. All 18 units are written for Vietnamese speakers, and units 1 to 6 for Chinese speakers too. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. The story and the words are the same in the books for Vietnamese, English and Chinese speakers. If a unit changes something, change this file too.
 
-Level B1 has 36 units in two books, `b1-1`, *누가 그래요?* (Who says so?), and `b1-2`, *다리에서 만나자* (Let us meet at the bridge). This file plans only `b1-1`. The last section says what is left for `b1-2`.
+Level B1 has 36 units in two books, `b1-1`, *누가 그래요?* (Who says so?), and `b1-2`, *다리에서 만나자* (Let us meet at the bridge). This file plans only `b1-1`. The plan of `b1-2` is [story-b1-2.md](story-b1-2.md).
 
 ## The question of the book
 
@@ -117,4 +117,4 @@ Units 6, 12 and 18 review and have a test, and unit 18 has the test of the book.
 
 ## What is left for the second book
 
-`b1-2` has units 19 to 36 and no plan yet. Open threads: the voice on the telephone, who knows about the shoe, and the way to her, which gives `travel`. She is 85 or older. She must not be a miracle: perhaps she is 영순, perhaps she is a girl who sat beside her on the ship. 은주 thinks about Busan and has said until when. All rooms are full. Mai starts at the university, 금희 looks for a place for her noodles, and 박 실장 knows an empty shop with no view at all. Noah has something to say about himself, *사실은 제가...*, and has written it down this time. The point `causative` belongs there: who makes whom eat, wear, wait and speak.
+`b1-2` has units 19 to 36, and [story-b1-2.md](story-b1-2.md) is its plan. The open threads of this book go on there: the voice on the telephone, who knows about the shoe, the answer of 은주, the shop of 금희, the university, and the sentence of Noah, *사실은 제가...*. The point `causative` waits for it too.
