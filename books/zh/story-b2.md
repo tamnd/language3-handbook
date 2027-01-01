@@ -42,7 +42,7 @@ She was born in the first weeks of 2001 and found at the door of a hospital in N
 - **陈阿姨** sells the truth too early. **方东** has three lifts, and all of them go. **陈医生** leads meetings in four minutes. **对面老板** and **鞋店老板** stay in the street.
 - **丁一**, 34, is the editor. His name has three strokes, and he cuts each text until it looks like his name. He is right about half of the time, and he says which half.
 - **钱小满**, 41, called 钱总, has founded the chain 正宗一碗 with 60 shops. Her mother had a small shop and gave credit to everybody, and the shop died of it. So her slips 欠一碗 come from a printer and mean: buy one, get one later. She has a good reason, and she has never said it in a meeting.
-- **罗律师**, 50, is a lawyer and eats at 小梅's. She explains a paper in three sentences and does not say what will happen.
+- **罗律师**, 50, is a lawyer and eats at 小梅's. He explains a paper in three sentences and does not say what will happen.
 - **关爷爷**, 81, comes back in unit 15 with his northern mouth. **苏珊** now gives a course in Chinese in England. **彼得** learns one sentence a month.
 - In book two: the old head nurse (25), the parents of 林美, **凯伦 (Karen)** and **大卫 (David)**, and her grandmother with the chocolate (27).
 
