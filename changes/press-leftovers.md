@@ -1,0 +1,4 @@
+- Fixed: the marks of a letter in a title (Ổ, ế, ọ) do not touch the label above the title or the next line of it, also on the cover.
+- Fixed: an edition gives its own meanings for the words in a sign, a menu or a chat, one string for each meaning.
+- Fixed: the check of the method finds a phrase with an apostrophe, such as "devil's advocate", straight or curly.
+- Added: the check of the lessons reports a line of `book.yaml` that no program reads.
