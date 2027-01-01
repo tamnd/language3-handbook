@@ -1,0 +1,85 @@
+Understand an article… => Hiểu một bài báo và kể lại trong năm câu
+say how two things… => nói hai việc cùng tăng với nhau ra sao
+name the cause of a problem => nêu nguyên nhân của một vấn đề
+explain a hard text… => giải thích một bài khó bằng lời đơn giản
+Thank a family that… => Cảm ơn một gia đình đã cho bạn ở cùng.
+Your friend looks at… => Khách đang nói mà bạn của bạn nhìn đồng hồ.
+The big plane is standing.… => Máy bay lớn còn đỗ. Máy bay nhỏ đi rồi.
+Somebody wants to see… => Có người muốn xem hộ chiếu của bạn.
+Where were you born, Ama? => Bà sinh ra ở đâu, bà Ama?
+Ask my uncle. He is… => Bà hỏi bác tôi ấy. Bác làm nghề đánh cá.
+uncle => chú, bác, cậu
+fisherman => người đánh cá
+He is pointing down! => Ông ấy chỉ xuống dưới kìa!
+down => xuống dưới
+Yes. He is standing… => Đúng rồi. Bác đang đứng trong bếp nhà tôi đấy.
+Did the sea destroy… => Biển phá mất ngôi nhà ạ?
+destroy => phá huỷ
+The whole street. First… => Cả con phố. Đầu tiên là hàng cọ, sau đến nền móng.
+foundation => nền móng
+One could build a sea… => Có thể xây một con đê bê tông!
+sea wall, dike => đê, kè biển
+concrete => bê tông
+A sea wall protects… => Một con đê che được một làng. Thế còn làng bên cạnh?
+protect => bảo vệ, che chở
+Nobody has the solution.… => Chẳng ai có cách giải quyết. Tôi chỉ có ông bác. Sáng nào bác cũng đứng đó.
+What does he do? => Ông ấy làm gì vậy?
+He says good morning… => Bác chào mẹ mình buổi sáng.
+a fisherman => người đánh cá
+a storm => cơn bão
+a sea wall, a dike => đê, kè biển
+a level => mức, mực nước
+get lower => hạ xuống
+erosion => sự xói mòn
+a ruin => tàn tích, đống đổ nát
+a catastrophe => thảm hoạ
+the population => dân cư
+a scientist => nhà khoa học
+explore, study => khảo sát, nghiên cứu
+cause => gây ra
+the higher => càng cao
+the sea is, => biển
+the smaller the beach => bãi biển càng nhỏ
+*Pro* gives any reason.… => *Pro* nêu lý do nào cũng được. *Dank' al* nêu lý do tốt. *Kaŭze de* nghe như trong bản báo cáo.
+One: the sea is taking land. => Một: biển đang lấn mất đất.
+land, earth => đất
+Two: scientists have… => Hai: các nhà khoa học đã đo việc đó bằng ảnh chụp từ vệ tinh.
+scientist => nhà khoa học
+measure => đo
+satellite => vệ tinh
+Three: where land disappears,… => Ba: ở những chỗ mất đất, trung bình mỗi năm biển lấy đi hơn hai mét.
+on average => trung bình
+metre => mét
+Two metres! That is my bed. => Hai mét! Bằng cái giường của tôi.
+Four: both people and… => Bốn: cả con người lẫn khí hậu gây ra việc đó.
+Five: nobody has a… => Năm: chẳng ai có cách giải quyết đơn giản.
+simple => đơn giản
+That was a good article.… => Bài báo hay đấy. Sao nó lại cần đến hai mươi trang?
+*Ŭ* is short. It makes… => *Ŭ* đọc ngắn. Đi với *a* hoặc *e*, nó làm thành một âm tiết.
+The coast of Togo => Bờ biển Togo
+compare => so sánh
+result => kết quả
+grow => lớn lên, tăng
+partly => một phần
+change => thay đổi
+push => đẩy
+*Legu la artikolon… => *Legu la artikolon denove*, trong hai phút.
+The sea destroyed the… => Biển đã phá ngôi nhà của người đánh cá.
+Thanks to the cloud… => Nhờ đám mây mà chúng tôi không đổ mồ hôi.
+The more they chat,… => Họ càng tán gẫu lâu thì càng ăn muộn.
+The storm was a catastrophe.… => Cơn bão là một thảm hoạ. Khu chợ là một đống đổ nát.
+One number => Một con số
+Reports give very different… => Các bản báo cáo đưa ra những con số rất khác nhau. Con số ở đây chỉ tính những nơi mất đất, tức là khoảng một nửa bờ biển. Ở chỗ khác biển không lấy gì cả. Gặp con số nào cũng nên hỏi: ở đâu, và khi nào?
+World Bank, [The Cost…
+compare two changes => so sánh hai thay đổi
+name a cause => nêu nguyên nhân
+say that nobody knows => nói rằng chẳng ai biết
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Des pli malfrue, des pli bone.
+why: Tiếng Việt lặp lại “càng”. Ở đây là hai từ khác nhau: *ju* trước, *des* sau.
+yes: Ju pli malfrue, des pli bone.
+:::
