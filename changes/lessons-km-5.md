@@ -1,0 +1,1 @@
+- Added: units 5 to 10 of `km-from-en-f1`, Khmer for English speakers: a cupboard for too much money, a deaf duck, lost glasses, a shirt with flowers, a crow, and Phnom Penh.

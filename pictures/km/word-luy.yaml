@@ -1,0 +1,23 @@
+id: km/word-luy
+file: word-luy.svg
+title: 'Phosphor: money'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a banknote.'
+  vi: 'Biểu tượng: một tờ tiền.'
+  zh: 图标：一张钞票。
+people: 'no'
+language: km
+role: icon
+sha256: 9efe6688cfbf61abea431f3bcf5d3a1c450f26211efad99b80a920431798343c
+retrieved: '2026-12-30'

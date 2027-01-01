@@ -14,3 +14,4 @@ people:
   dara: {name: ដារ៉ា, age: 19, voice: m1, about: "The grandson of Ta. He works on the boat and is always hungry. His plan is always bigger than the problem."}
   neary: {name: នារី, age: 24, voice: f2, about: "A niece of Ta in Phnom Penh. She rows in a team of twenty women. She speaks fast, and on the telephone her last letters get lost."}
   seller: {name: អ្នកលក់, age: 50, voice: f3, about: "She sells fruit, fish and eggs on the quay. She hears what a customer says, and she never asks why."}
+  tuman: {name: អ្នកលក់​ទូ, age: 45, voice: m3, about: "He sells old furniture on a quay. He has one cupboard that is larger than most boats, and he is happy to lose it."}
