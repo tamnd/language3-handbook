@@ -31,3 +31,5 @@ people:
   willelmus: {name: Willelmus, age: 16, voice: m2, about: "He is at the king's court so that his father behaves. He reads only when nobody looks."}
   credula: {name: Crēdula, age: 24, voice: f1, about: "A sister in a house of nuns. Her name means that she believes everything. She climbs trees to check."}
   serena: {name: Serēna, age: 55, voice: f3, about: "The abbess. Her name means calm weather. She has a saint, 200 guests and one pot."}
+  fidelis: {name: Fidēlis, age: 35, voice: m1, about: "A merchant who sells stories and pays tomorrow. His name means faithful."}
+  surdus: {name: Surdus, age: 55, voice: m2, about: "He keeps an inn at Huesca. His name means deaf. He hears every word, and above all numbers."}

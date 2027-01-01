@@ -61,3 +61,5 @@ face-dhuoda: {show: "a drawn noble lady of 38 in a veil of the ninth century, a 
 face-willelmus: {show: "a drawn boy of 16 in the short cloak of a Frankish noble, chin up, a little lost", search: [drawing]}
 face-credula: {show: "a drawn nun of 24 with a leaf on her veil, a scratched cheek and very sharp eyes", search: [drawing]}
 face-serena: {show: "a drawn abbess of 55 with both hands on her cheeks, worried and friendly", search: [drawing]}
+face-fidelis: {show: "a drawn merchant of 35 in a good cloak with one hand on his heart and the other on his empty purse", search: [drawing]}
+face-surdus: {show: "a drawn innkeeper of 55 with very large ears, an apron and a raised eyebrow", search: [drawing]}
