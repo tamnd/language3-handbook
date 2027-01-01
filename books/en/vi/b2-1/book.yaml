@@ -21,6 +21,7 @@ people:
   hazel: {name: Hazel, age: 52, voice: f1, about: "Bao năm nay ai cũng gọi chị là con gái ông Dale. Chị giữ nông trại, sổ sách và con dê Gloria. Chị muốn bán đất."}
   frank: {name: Frank, voice: m3}
   nora: {name: Nora, voice: f1}
+  hien: {name: Mrs. Hiền, voice: f1}
   bell: {name: Mrs. Bell, voice: f1}
   dale: {name: Dale, voice: m2}
   daughter: {name: "Dale's daughter", voice: f1}
