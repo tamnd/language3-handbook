@@ -22,5 +22,6 @@ people:
   bujang: {name: 부장님, age: 51, voice: m2, about: "娜娜公司的部长。他从来不说自己想要什么，只谈天气。"}
   choe: {name: 최 대리, age: 34, voice: f4, about: "崔代理，坐在娜娜旁边。部长的话才说一半，她已经起身去开窗了。"}
   park: {name: 박 실장, age: 45, voice: m1, about: "朴室长，房产中介。不让他打电话，他就亲自上门，一手名片，一手卷尺。"}
+  geumhui: {name: 금희, age: 42, voice: f4, about: "福利馆的厨师。九年前从咸兴来到釜山，粥熬得一流，话说得很短。有几个词，她说的是一个意思，釜山人听成了另一个意思。"}
   jik1: {name: 직원 1, age: 28, voice: f2, about: "印刷公司的总机。她永远乐意替你转接，也永远转回她自己。"}
   jik2: {name: 직원 2, age: 38, voice: m2, about: "印刷公司的送货员。谁要找印刷部门，总是先碰到他。"}
