@@ -13,3 +13,6 @@ people:
   vigilius: {name: Vigilius, age: 10, voice: m1, about: "His name comes from being awake. He sleeps in class, and at night he works: on something else."}
   clemens: {name: Clēmēns, age: 50, voice: m2, about: "He teaches boys and girls in Rome. His name means mild, and he carries a cane. Nobody has seen him use it."}
   simplicia: {name: Simplicia, age: 10, voice: f1, about: "Her name means simple. Her questions are not."}
+  quieta: {name: Quiēta, age: 45, voice: f3, about: "Her name means calm. She has been on the road for three years and has not sat down yet."}
+  obodas: {name: Obodās, age: 40, voice: m1, about: "He leads camels to the mountain, and he knows the way. Most books say only that there were camels."}
+  silvanus: {name: Silvānus, age: 70, voice: m2, about: "He was a monk and is now a bishop. His name means man of the woods. There are no woods here."}

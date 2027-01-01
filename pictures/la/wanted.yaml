@@ -43,3 +43,6 @@ face-hilarula: {show: "a drawn girl of 11 with brown hair tied back, who laughs 
 face-vigilius: {show: "a drawn boy of 10 with untidy black hair and eyes half closed, his chin on his hand", search: [drawing]}
 face-clemens: {show: "a drawn man of 50 with a short grey beard and a cane under his arm, who tries hard to look strict", search: [drawing]}
 face-simplicia: {show: "a drawn girl of 10 with a dark braid and a straight look, one finger up to ask something", search: [drawing]}
+face-quieta: {show: "a drawn woman of 45 with a travel cloak, a sunburnt nose and quick eyes, already half turned to go", search: [drawing]}
+face-obodas: {show: "a drawn man of 40 with a headscarf against the sun and a patient face", search: [drawing]}
+face-silvanus: {show: "a drawn man of 70 with a long white beard and a friendly smile, in a plain robe", search: [drawing]}
