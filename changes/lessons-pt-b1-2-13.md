@@ -1,0 +1,1 @@
+- Added: Units 13 to 18 of the second Portuguese B1 book for English speakers, with a review in unit 18, the test of the book and the end of the story.
