@@ -21,3 +21,4 @@ people:
   farmacista: {name: La farmacista, age: 41, voice: f4, about: "She works at the chemist's on the square. She sees each mistake, so the film gives her a pencil and a list."}
   pina: {name: Pina, age: 39, voice: f4, about: "The plumber of the town. She hears one drop through a wall, so she records the sound. She makes the rain, too, if somebody brings the water."}
   sconti: {name: Sconti, age: 45, voice: m2, about: "An engineer. He sells everything with thirty per cent off. He gives money for the film, and he wants a tape measure in it."}
+  teresa: {name: Teresa Vela, age: 55, voice: f4, about: "A tax adviser in Rome. Her father wrote and directed films, and she reads the rights before the lines. She often says: Direi di no."}
