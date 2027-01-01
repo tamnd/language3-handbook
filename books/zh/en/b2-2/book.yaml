@@ -29,3 +29,4 @@ people:
   david: {name: 大卫 Dàwèi, age: 64, voice: m2, about: "The father of 林美. He learned one Chinese sentence in 2002, and he still uses it."}
   grandma: {name: 奶奶 nǎinai, age: 86, voice: f3, about: "The grandmother of 林美. Her suitcase holds eleven kilos of chocolate and one dress."}
   guard: {name: 保安 bǎo'ān, voice: m1}
+  waiter: {name: 服务员 fúwùyuán, voice: m1}
