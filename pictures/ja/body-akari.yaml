@@ -1,0 +1,32 @@
+id: ja/body-akari
+file: body-akari.svg
+title: 'Notionists: Kikuchi'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron; own drawing of a rice ball
+width: 1360
+height: 1456
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Kikuchi: a woman of 20 with a black high tail, the apron of a small shop and a rice ball.'
+  vi: 'Hình vẽ nét Kikuchi: cô gái 20 tuổi, tóc đen buộc cao, đeo tạp dề của cửa hàng tiện lợi, cầm một nắm cơm.'
+  zh: Kikuchi（线条画）：二十岁的年轻女人，黑发高高扎起，围着便利店的围裙，拿着一个饭团。
+people: 'no'
+language: ja
+role: body
+mood: normal
+options:
+  hair: '45'
+  body: '13'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '21'
+sha256: e70bde43bf0ef35d963f41b83e222c19287ed20eb3c589fdb5a14b2d02d7d6c1
+retrieved: '2027-01-01'
