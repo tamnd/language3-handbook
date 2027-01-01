@@ -46,3 +46,5 @@ face-gilberto: {show: "a drawn man of 50, Brazilian, brown skin, grey moustache,
 face-candidato: {show: "a drawn man of 27, Brazilian, light brown skin, black hair with much gel, a new white shirt, both thumbs on his chest, a very sure smile", search: [drawing]}
 face-aline: {show: "a drawn woman of 19, Brazilian, dark brown skin, a big cloud of black curls held by a red band, grey work overall, a screwdriver in her hand, a curious look", search: [drawing]}
 face-funcionario: {show: "a drawn man of 48, Brazilian, light brown skin, thin brown hair, reading glasses at the tip of his nose, a short-sleeved shirt, a big rubber stamp in his hand, a tired look", search: [drawing]}
+face-henrique: {show: "a drawn man of 47, Brazilian, light skin, brown hair with a grey side, a very good white shirt with the sleeves rolled up, a phone in one hand, a polite smile and tired eyes", search: [drawing]}
+face-arlindo: {show: "a drawn man of 27, Mozambican, dark brown skin, very short hair, a green T-shirt, a pile of old newspapers in his arms, dust on his nose, a proud smile", search: [drawing]}
