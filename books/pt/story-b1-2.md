@@ -204,9 +204,39 @@ Read for this plan:
 
 Not read yet, and needed: a formal email in Brazil and the closing line (7). Rain and tide in Belém, for example [O Liberal](https://www.oliberal.com/belem/chuva-gera-alagamentos-na-tarde-desta-segunda-feira-16-em-belem-1.1097561) (8). The three months of trial and the thirteenth salary in the law of work (9, 11). What a *cartório* does (11). History of the *marchinha* (12). Ash Wednesday (13). Vaccines for travellers (14). Health posts and the SUS (15). Where *vaquinha* comes from (17), for the internet has several stories.
 
+## What the units 13 to 18 fixed
+
+Keep this.
+
+- **The proof.** In 13 Bia finds that *hai* is "two" and rules out Hạnh, *convicta*. She does not ask Dona Thủy, for the lady is "the owner of the puzzle". In 14 the list on the stairs has a fifth name that somebody wrote and rubbed out. Nobody speaks of it.
+- **Seu Raimundo** confesses in 14: *Pintei o sino. Duas vezes.* Dona Socorro has known it since the first time, for his hand was blue. She will take **him** out on a boat.
+- **Hạnh** sleeps three hours a night since December (15). She went to the health post because of it. To eleven questions she said *nada* eight times. The first who asks how she is, is Hải: *Você já comeu?* Danilo asks in front of all in 17.
+- **Names of children** in the south of Vietnam: Hạnh is *Hai*, "two", Hải is *Ba*, "three" (16). Who is "one" has many stories, and no unit tells one as a fact.
+- **The mango tree** (16): Hạnh, 7, peeled the mangoes, Hải, 5, ate them, and she kept the stone. Photo of 2003. She left Vietnam a week after the wedding. In 16 her mother peels a mango for her for the first time.
+- **The collection** (17): two tickets back are 2 x 212 bowls. The street has 530, a coat and a coin of Vietnam. The other 106 are for the next visit of Dona Thủy. Hạnh bought the flight of Esperança herself. Seu Gilberto brings the permit for the kitchen.
+- **The thick red envelope** of 12 has the key of the house in Cần Thơ in it (17).
+- **The name on the ticket** is corrected free of charge on 1 April, before the check-in: HAI becomes HANH (18). *Hai é só para a minha mãe.*
+- **The raincoat** of 5 fits Esperança (18).
+- **The tickets back**: HANH / ESPERANCA, CAN THO - BELEM, 06/05/2027. Which date it is, nobody says. Do not solve it in B2 without a plan for it. That she is well at home stands only in the model of a writing task, not in the story.
+- Left for B2: *mesmo que*, the past subjunctive (*se eu fosse*), *alguém que saiba*.
+- New in `book.yaml`: *Enfermeira Marta*, 45, f3, and *Iracema*, 50, f2.
+
+### How long a visitor may stay
+
+[Decreto 9.199/2017, article 20](https://www.legisweb.com.br/legislacao/?id=352659): a visit visa is for up to 90 days. The Polícia Federal can make it longer by up to 90 days, and no more than 180 days in a year. Paragraph 2: only for people of countries that give Brazilians the same. The [table of visas](https://www.gov.br/pf/pt-br/assuntos/imigracao/prorrogar-estada-no-brasil/qgrv-simples-port-140120.pdf) of the foreign ministry (14 January 2020) asks a visa of people from Vietnam and has no note of a shorter limit for them. Law 47/2014 of Vietnam, [articles 31 and 35](https://vietnambased.com/laws/entry-exit-transit-residence/), lets foreigners ask for a longer stay. So Dona Thủy asked in February with one word, *Mais?*, and got a stamp (14, culture).
+
+### Sources of the units 13 to 18
+
+- **Ash Wednesday** (13): Wikipédia, [Quarta-feira de Cinzas](https://pt.wikipedia.org/wiki/Quarta-feira_de_Cinzas).
+- **The SUS** (15): Wikipédia, [Sistema Único de Saúde](https://pt.wikipedia.org/wiki/Sistema_%C3%9Anico_de_Sa%C3%BAde). The level tone and the one that falls and rises: [Vietnamese phonology](https://en.wikipedia.org/wiki/Vietnamese_phonology).
+- **Caçula** (16): Wikcionário, [caçula](https://pt.wiktionary.org/wiki/ca%C3%A7ula), from *kasula* in Kimbundu.
+- **Vaquinha** (17): [Diário do Rio](https://diariodorio.com/expressao-fazer-uma-vaquinha-nasceu-por-conta-do-futebol-carioca-e-do-jogo-do-bicho/). Other stories exist, and the unit says so.
+- **The year first** (18): Wikipedia, [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601).
+- Not read: vaccines for travellers. Unit 14 has the word and no rule.
+
 ## Not checked
 
-- Dona Thủy stays 92 days. How long a visitor from Vietnam may stay, and if the time can be made longer, has not been read. Do not write a number of days or a rule for it. If a unit needs it, read the page of the foreign ministry first.
+- Dona Thủy stays 92 days (30 December to 1 April). That is more than the 90 days of a visit visa, and allowed with an extension: see "How long a visitor may stay". No page gives a number of days for her. That the extension is open to people from Vietnam follows from the two laws, but no official page that names the country has been found.
 - If a small agency would really print such a slip. In the story it is a slip and not the ticket, and the lady at the airline says that the name must be completed.
 - The price of a flight. Write it without a claim, or as a number of bowls.
 - No person who grew up with the language has read this plan.

@@ -1,0 +1,67 @@
+Follow a long story,… => 读懂一个长故事，讲一个有转折的故事
+follow the feelings… => 看懂长故事里的感情
+clear up a misunderstanding => 把误会说清楚
+tell a story with all… => 讲故事，各种时间都用上
+You did not know that… => 你不知道这位客人要来。
+A jar has no name on it. => 罐子上没有名字。
+Nobody can see the thread. => 谁也看不见那根线。
+Somebody took you for… => 有人把你当成了小偷。
+Karlo found a house… => 卡尔洛找到一座房子，每扇窗都亮着灯。门后面有人在笑，用的是他爱的那种语言。
+light => 光，灯光
+He stood on the threshold,… => 他站在门槛上，小心得像个小偷。他几乎不敢喘气。
+threshold => 门槛
+careful => 小心的
+breathe => 呼吸
+"If I knock, they will… => “我要是敲门，他们就会看我，”他想，“我要是不敲，就永远不会有人看我。”
+Inside somebody read… => 里面有人念了点儿什么，大家又笑了。是在笑话他吗？他觉得难为情，自己也不知道为什么。
+mock => 嘲笑
+be ashamed => 害羞，惭愧
+Behind him the train… => 火车在他身后鸣笛。三分钟过去了。
+He raised his hand. => 他举起了手。
+raise => 举起
+That is all. Lena,… => 到这儿就完了。莱娜，最后一页你来念！
+a threshold => 门槛
+raise, lift => 举起，抬起
+mock, make fun of => 嘲笑，取笑
+despair => 绝望
+a syllable => 音节
+letter by letter => 一个字母一个字母地
+disappear => 消失，不见
+say goodbye to => 跟……告别
+grief, upset => 伤心，难过
+a misunderstanding => 误会
+having read the word => 念出那个词以后
+Lena raised her head => 莱娜抬起了头
+First an action before… => 先是一个动作在另一个前面，然后是结果，再是心里的想法，用它自己的时间，最后是只在想象里的事。
+I am ashamed. You all… => 我真难为情。你们念得都那么快，我是一个字母一个字母地念。
+I know that you read… => 我知道你念得慢。所以你什么都看得见。
+But there are no more… => 可是没有下一页了！只剩封面了。
+Then read the cover.… => 那就念封面。一个音节一个音节地念。
+syllable => 音节
+Fi-ne. N, a, j... naj.…
+N full stop Ajbaro. => N，点，Ajbaro。
+No. Naj-ba-ro. Neighbour!… => 不对。Naj-ba-ro。邻居！这个词我认识！
+A friend laughs about… => 朋友笑话你的新鞋。
+You want to speak in… => 会上坐满了人，你想发言。
+A child runs with a… => 孩子端着满满一杯水在跑。
+Nobody breathed => 谁也不敢喘气
+The telephone => 电话
+*Legu la unuan historion… => *Legu la unuan historion denove*，一分钟。
+He raised his hat and… => 他抬了抬帽子，跟我们告别。
+Having signed the form,… => 在表格上签了字，海关人员打了个哈欠。
+Her grief was a misunderstanding. => 她伤心，原来是一场误会。
+In his despair he sat… => 他绝望地在门槛上坐了下来。
+Rule nine => 第九条规则
+Lena reads as the official… => 莱娜念书，正是官方语法要求的念法。十六条规则里的第九条说：每个词怎么写就怎么念。世界语没有不发音的字母。
+Akademio de Esperanto,… => 世界语学院 [Fundamento 里的英语版语法](https://www.akademio-de-esperanto.org/fundamento/gramatiko_angla.html)。
+say that I feel ashamed => 说我觉得难为情
+tell two actions in order => 按顺序说两个动作
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Mi hontas por mia voĉo.
+why: 中文说“为自己的声音难为情”，世界语不用 *por*，用 *pri*，就是“关于”。
+yes: Mi hontas pri mia voĉo.
+:::
