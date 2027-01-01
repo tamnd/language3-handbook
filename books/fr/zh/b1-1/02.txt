@@ -1,0 +1,59 @@
+Pass on what somebody said => 转告别人说的话
+pass on what somebody… => 转告别人说了什么、问了什么
+follow a rumour back… => 顺着传言，找到它开始的地方
+say who is right and… => 说谁对谁错
+You came too late.… => 你来得太晚了。火车呢？
+Such a sign! It's new to you. => 这样的符号！你以前从没见过。
+You are nearly sure,… => 你说出了看法，不过说不定是你弄错了。
+Ask how it works. => 问问这个机器怎么用。
+touch => 摸
+a notch => 凹口
+a box, a square => 格子
+a label => 标签
+a century => 世纪
+to found => 建立，创建
+Greek => 希腊的
+a sailor => 水手
+logical => 合乎道理的
+to touch => 摸，碰
+(ã-TIE) => (aⁿ-TAI)
+a notch, a cut => 凹口，刻痕
+a box on a form, or… => 表格上的一格，也指放铅字的格子
+a detail => 细节
+to say firmly => 肯定地说
+to pass on => 转达，传递
+to mix up => 弄混
+to be right => 说得对，有道理
+to be wrong => 不对，错了
+obvious => 很明显
+a proof, a reason to… => 证据
+he said => 他说
+that => （连接两句）
+it => 它
+was => 是
+from here => 这儿的
+After *il a dit*, *est*… => 中文转告时动词不变。法语在 *il a dit* 后面，*est* 变成 *était*，*a* 变成 *avait*。
+say firmly => 肯定地说
+Glue *est* to a vowel.… => *Est* 和后面的元音连着读。*Et* 从来不连。
+Almost => 差不多
+a hat => 帽子
+proud => 骄傲，得意
+she doesn't look it => 看不出有这么大年纪
+She said that she had… => 她说她已经付过钱了。
+He asked if we had… => 他问我们看见标签了没有。
+I want to know what… => 我想知道他跟你说了什么。
+The sailor and the… => 水手和公主
+An old story: Protis,… => 老故事里说，希腊水手 Protis 到的那天，公主正好出嫁。丈夫由她自己挑，她把酒杯递给了他。国王给了他一块地，他就建了一座城。
+Wikipédia, [Marseille](https://fr.wikipedia.org/wiki/Marseille)… => Wikipédia：[Marseille](https://fr.wikipedia.org/wiki/Marseille) 和 [Mythe fondateur de Marseille](https://fr.wikipedia.org/wiki/Mythe_fondateur_de_Marseille).
+pass on a sentence => 转告一句话
+pass on a question => 转告一个问题
+say who is right => 说谁对
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Il a demandé j'avais faim ou pas.
+yes: Il a demandé si j'avais faim.
+why: 中文说“他问我饿不饿”，中间什么也不加。法语要加 *si*，后面只说“饿”，不说“不饿”。
+:::
