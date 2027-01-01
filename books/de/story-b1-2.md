@@ -218,4 +218,4 @@ The cast keeps its voices: Mai f1, Jana f2, Amara, Frau Berger and Nele f3, Helg
 
 ## What is left for level B2
 
-Mai is in the second year, and the real examination is far away. Helga has signed without a date. Frau Nguyen has a date on the back of her hand. Ueli has all plants, and nobody to play cards with. Herr Kowalski has written down his recipe for the crescents, on one sheet, with each number. One thing has no number.
+Mai is in the second year, and the real examination is far away. Helga has signed without a date. Frau Nguyen has a date on the back of her hand. Ueli has all plants, and nobody to play cards with. Herr Kowalski has written down his recipe for the crescents, on one sheet, with each number. One thing has no number. The plan of the next level is [story-b2.md](story-b2.md).
