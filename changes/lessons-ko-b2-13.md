@@ -1,0 +1,1 @@
+- Fixed: The check of the method finds the line for getting faster in a Korean book that gives its instructions in Korean.
