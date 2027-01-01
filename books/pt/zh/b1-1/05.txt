@@ -1,0 +1,92 @@
+It has an owner, but… => 它有主人，可是它很美
+say what you hope and… => 说你盼望什么，害怕什么
+say that you are glad… => 说你为一件事高兴
+give a good reason… => 两边各说一个好理由，再说自己的看法
+At the counter. You… => 在柜台前。你想要咖啡，客气点。
+Your boss sings badly.… => 上司唱得难听。你会怎么说？
+Who is Renata? You… => Renata 是谁？你和她一起工作。
+A song touched your heart. => 一首歌打动了你。
+*Sábado à noite. A… => *Sábado à noite. A Nazaré canta. Alguém está sentado na escada.* (a escada = 楼梯)
+*When you arrive, ring… => *当你到来的时候，请把钟慢慢敲响……*
+Who composed this? => 这是谁写的曲子？
+compose => 作曲
+Sorry! The noise, I know. => 对不起！我知道，太吵了。
+No, no. Sing the chorus again. => 不，不。副歌再唱一遍。
+chorus => 副歌
+Are you crying? => 您在哭吗？
+It's the dust on the stairs. => 是楼梯上的灰尘。
+dust => 灰尘
+I'm so glad you liked it! => 您喜欢，真是太好了！
+I do hope he arrives. => 但愿他能到。
+let's hope that => 但愿
+Who's he?! => 他？哪个他？！
+line of a song or poem => 一行诗，一行歌词
+tune => 旋律
+(HEE-chee-moo) => (HI-qi-mu)
+rhythm => 节奏
+to compose => 作曲
+to record => 录音，录像
+version => 版本
+*Prefiro a versão antiga.* => *Prefiro a versão antiga.* (preferir = 更喜欢)
+*Na lei* (a lei = law) => *Na lei* (a lei = 法律)
+right; law as a subject => 权利；也指法律专业
+permission => 许可
+to publish => 出版，发表
+to respect => 尊重
+somebody else's => 别人的
+*No coração* (o coração… => *No coração* (o coração = 心)
+private, close => 私密的；亲近的
+anonymous => 匿名的
+to move, to touch => 打动
+to discuss, to argue => 讨论；争论
+I hope => 我希望
+that => （连词）
+comes today => 今天来
+It's a wish, not news. => 这是愿望，还不是消息。
+*Finalmente o bebê… => *Finalmente o bebê dormiu.* (finalmente = 终于)
+Those words have an… => 这歌词是有主人的，Nazaré。这是私密的东西。
+private => 私密的
+Then let him come! => 那就让他来嘛！
+The law says: a letter,… => 法律说：别人的信，要作者许可才行。
+The author is anonymous.… => 作者匿名。我怎么问他？
+And if he hears the… => 要是他听到这首歌呢？他就会知道，有人找到了纸条！
+I'm afraid that he'll… => 我怕他听了会哭。
+hear => 听到
+I'll say it every time:… => 我每次都会说：“这歌词不是我写的。”
+That way we respect… => 这样就是尊重作者。
+respect => 尊重
+Left: a wish, up and… => 左边：愿望，声音往上扬。右边：事实，往下落。
+*Desejo ou fato?* => *Desejo ou fato?* (o desejo = 愿望)
+Ring the bell => 敲响那口钟
+When you arrive, => 当你到来的时候，
+ring the bell slowly. => 请把钟慢慢敲响。
+The river knows how… => 河水懂得等待，
+and I don't any more. => 我却再也等不了。
+Let's hope for an arrival => 但愿会来，
+on the six o'clock boat. => 坐六点的那条船。
+If not today, => 今天若是不来，
+I'll sing again. => 我就再唱一遍。
+*written for this book,… => 为本书而写，CC BY-SA 4.0
+Only the chorus => 只听副歌
+mind => 介意
+stop => 车站
+*Cada pessoa mandou… => *Cada pessoa mandou a gravação para outra.* (a gravação = 录音)
+I hope she comes on… => 我希望她坐六点的船来。
+I'm afraid that the… => 我怕老板会听到这首歌。
+I'd like to publish… => 我想发表一个新版本。
+The neighbour had never… => 邻居从来没有点过副歌。
+Câmara dos Deputados,… => Câmara dos Deputados, [Lei 9610 de 1998](https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html)。
+say what I hope => 说我盼望什么
+say what I'm afraid of => 说我害怕什么
+say I'm glad => 说我很高兴
+
+*Sexta, dia 13, ao vivo na rádio. A Nazaré só precisa dizer uma frase.* (ao vivo = live) => *Sexta, dia 13, ao vivo na rádio. A Nazaré só precisa dizer uma frase.* (ao vivo = 直播)
+@ core p 3, culture 1
+
+@ p 2
+愿望和担心都要用这种形式。事实不用：*Que bom que você veio!*
+
+@ culture 1
+::: culture 没提到钟
+在巴西，要发表一封信，得有写信人的许可：第 9610 号法律第 34 条。钟里的纸条，法律没有提。
+:::
