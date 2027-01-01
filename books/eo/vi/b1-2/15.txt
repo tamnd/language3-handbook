@@ -34,11 +34,9 @@ betray => phản bội
 delicate => tế nhị
 sensible => khôn ngoan, biết điều
 a compromise => sự thoả hiệp
-Ni
-dev**us**
-silenti.
-we should => chúng ta nên
-*nobody would have… => không ai có quyền cả
+You could ask him. => Bạn có thể hỏi anh ấy.
+We should be silent. => Chúng ta nên im lặng.
+Nobody would have the right to speak. => Không ai có quyền nói cả.
 *Devas* is an order.… => *Devas* là bắt buộc. *Devus* chỉ là lời khuyên.
 You are late. Where… => Cháu đến muộn đấy. Mọi người đi đâu cả thế?
 At Helen's. She has… => Ở nhà mẹ cháu ạ. Mẹ cháu có... giày mới.
@@ -75,7 +73,6 @@ Silver and gold => Bạc và vàng
 Zamenhof published… => Năm 1910, Zamenhof xuất bản 2.630 câu tục ngữ, dựa trên bộ sưu tập của cha mình. Một câu viết: *Parolo estas arĝento, oron similas silento.* Lời nói là bạc, còn im lặng thì giống như vàng.
 stay out of it => không dính vào
 name a dilemma => nêu một tình thế khó xử
-*you could* => *bạn có thể (nói nhẹ)*
 
 @ core mistake 1
 
