@@ -145,6 +145,13 @@ class Sign(unittest.TestCase):
         self.assertIn("ミルク</span> = 牛奶</p>", page)
 
 
+class NoTitle(unittest.TestCase):
+    def test_the_title_of_a_story_can_stand_alone(self):
+        book, b = Book(ROOT / "books/en/vi/b2-1"), lesson.blocks(["::: story Snow", "It snowed.", ":::"])[0]
+        self.assertIn("translation: []", Writer(book).b_story(b, 1))
+        self.assertNotIn('<p class="m">', Epub(book).b_story(b, book.lessons[0]))
+
+
 class Pattern(unittest.TestCase):
     def test_a_part_can_be_empty(self):
         rows = lesson.pattern_rows(["Tôi | uống | trà", "I | drink | tea", "+ | uống | trà", "+  |  | trà", "+ Tôi |  | trà", "+ Tôi | uống |", "+ {茶|ちゃ} | を"])
