@@ -3,3 +3,4 @@
 - Added: Unit 3 of the second Vietnamese B2 book for English speakers: *tới nay vẫn chưa rõ*, a broadcast about two bundles of paper that went through a war, and a caller who never calls.
 - Added: Unit 4 of the second Vietnamese B2 book for English speakers: *không hẳn là ... mà gần với*, seven drafts for the word *nhà*, two different *bản*, and a building that has a fever.
 - Added: Unit 5 of the second Vietnamese B2 book for English speakers: one wish as *yêu cầu*, *mong* and *rảnh thì ... nha*, a harsh letter that a dog hears first, and a gecko behind the lamp.
+- Added: Unit 6 of the second Vietnamese B2 book for English speakers: the first review, *mãi tới ... mới*, a walk at four in the morning, and three words that come forty-seven years late.
