@@ -118,3 +118,5 @@ word-jeogeoyo: {show: "an icon: a pencil", search: [icon]}
 word-hwasalpyo: {show: "an icon: a sign for the way", search: [icon]}
 face-son: {show: "a drawn woman of 41, Korean, shoulder length hair, round glasses, a dark green jacket, a pile of paper in her arms, a very polite smile", search: [drawing]}
 face-radio: {show: "a drawn small old radio with a round dial and a handle, seen from the front", search: [drawing]}
+face-captain: {show: "a drawn man of 70, Korean, short white beard, a dark blue cap, a paint brush in his hand, a calm look into the distance", search: [drawing]}
+face-pupil: {show: "a drawn girl of 14, Korean, short hair with a fringe, a school uniform, a pencil behind her ear, a serious look", search: [drawing]}
