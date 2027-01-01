@@ -1,0 +1,231 @@
+Read a letter, tell… => 读信，说习惯，说为什么
+tell your habits, with… => 用 -er 和 -ir 动词说习惯
+ask why, and answer => 问为什么，会回答
+read a short letter => 读一封短信
+Ask Abril where she works. => 问 Abril 在哪儿工作。
+You are always early. Say so. => 你总是到得很早。说出来。
+Ask the price of these eggs. => 这些鸡蛋多少钱？
+You have eaten. One… => 吃完了，你还想再来一个塔可。
+It is only a verb => 原来是个动词
+Hà turns red => Hà 脸红了
+Doña Ofelia, a question.… => Ofelia 女士，请教一下。*Abrir* 是什么？
+I open the box. You… => 我打开盒子。您打开门。猫张开嘴。
+I open => 我打开
+the mouth => 嘴
+And *no abrir*? => 那 *no abrir* 呢？
+Then you do not open… => 那您就不打开盒子。
+It's not a person?… => 不是一个人？不是……Abril？
+No, miss. It's a verb. => 不是，小姐。是个动词。
+a verb => 一个动词
+Oh! => 哎呀！
+You are very red. Would… => 您脸很红。要喝水吗？
+Letters and habits => 信和习惯
+What do they do? => 做什么？
+(ah-BREER) => (a-BRIR)
+open => 打开；开门营业
+open => 打开
+(leh-EHR) => (le-ER)
+read => 读，看
+read => 读
+(ehs-kree-BEER) => (es-kri-BIR)
+write => 写
+(bee-BEER) => (bi-BIR)
+live => 住，生活
+(koh-MEHR) => (ko-MER)
+eat => 吃
+(behn-DEHR) => (ben-DER)
+sell => 卖
+(sah-LEER) => (sa-LIR)
+go out => 出去，出来
+go out => 出去
+In a letter => 信里
+(KAHR-tah) => (KAR-ta)
+letter => 信
+(LAH-pees) => (LA-pis)
+pencil => 铅笔
+(eh-RROHR) => (e-RROR)
+mistake => 错误
+(ohs-KOO-roh, -rah) => (os-KU-ro, -ra)
+dark => 暗，黑
+(POHR-keh) => (POR-ke)
+because => 因为
+*El gato sale*: the… => *Papel* 是纸。*Salir* 有个特别的样子：*yo salgo*。“从盒子里出来”要加 *de*：*sale de la caja*。
+Six words in an envelope => 信封里的六个词
+Open, read, eat => 打开，读，吃
+yo
+-o
+tú
+-es
+él, ella, usted
+-e
+nosotros
+-imos, -emos
+ellos, ustedes
+-en
+Why? Because. => 为什么？因为……
+I don't eat => 我不吃
+I'm not hungry => 我不饿
+Hà tells the truth => Hà 认错
+For whom is the label? => 标签写给谁的？
+Don Fermín, the box… => Fermín 师傅，盒子上写着“请勿打开”。
+Yes. => 是啊。
+And I open the box… => 可我每天晚上都打开。
+every night => 每天晚上
+Why? => 为什么？
+Because I read badly.… => 因为我读错了。我又不是 Abril！
+No. You're Ja. => 不是。你是“哈”。
+I'm sorry, don Fermín. => 对不起，Fermín 师傅。
+The label isn't for… => 标签不是写给你的。是写给我的。
+the label => 标签
+For you? => 给您的？
+I write "Do not open".… => 我写“请勿打开”。我也就不打开。
+Who? => 谁？
+Write I, you, we or they. => 听词尾，写“我、你、我们”或“他们”。
+I => 我
+they => 他们，也可以是“你们”
+you => 你
+we => 我们
+*J* is the _ch_ of… => _j_，还有 _e_、_i_ 前面的 _g_，像拼音 h，气再足一点。*Gente* 是“人们”。
+To several friends:… => 对几个朋友，多半说 *vosotros abrís*，*vosotros coméis*。看得懂就够了。
+He knows the next words => 比磁带先说出口
+Fermín and the box => Fermín 和盒子
+a place => 一个地方
+know => 您知道
+A letter to Fermín => 给 Fermín 写信
+A short letter => 一封短信
+Where do you live?… => 写给 Fermín：你住在哪儿，什么东西坏了，为什么你需要它。
+Wiktionary: [embarazado](https://en.wiktionary.org/wiki/embarazado),… => 字母的名称：Wikipedia, [V](https://es.wikipedia.org/wiki/V)。_j_ 和 _g_：Wikipedia, [Spanish orthography](https://en.wikipedia.org/wiki/Spanish_orthography)。*Vosotros*：Instituto Cervantes, [Plan curricular: Gramática](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm)。
+tell my habits => 说习惯
+ask why => 问为什么
+say why => 说因为什么
+read a letter => 读一封信
+On Sunday, Abril takes… => 星期天，Abril 请 Hà 回家吃饭。一张桌子，十六个人。
+
+@ core p 7, exercise 5, mistake 1, h3 2, role 1, try 1, culture 1, task 1
+
+@ p 1
+Ofelia 的文具店里有个包裹：*ABRIR AQUÍ*。Hà 想起了自己那个盒子。
+
+@ exercise 1
+::: exercise Hà 为什么脸红？
+1. *Abrir* 是什么意思？
+2. 第 1 课里，她把 *NO ABRIR* 当成了什么？
+3. 盒子上的标签，到底在说什么？
+= 1. 打开。
+= 2. “不是 Abril”。
+= 3. 请勿打开。可她早就打开了。
+:::
+
+@ after p 2
+::: exercise 说的是谁？
+答案都在故事里。
+1. *Vende papel y come poco.*
+2. *Vive en una caja de cosas viejas.*
+3. *Siempre abre todo.*
+4. *Vende tacos y pregunta: “¿Con todo?”*
+= 1. *Doña Ofelia.*
+= 2. *La grabadora.*
+= 3. *Hà.*
+= 4. *Beto.*
+:::
+
+@ p 3
+跟 *hablar* 比，_a_ 换成了 _e_。_-er_ 和 _-ir_ 只在“我们”那里不同。
+
+@ drop mistake 1
+
+@ p 4
+问的时候分开写：*¿por qué?*。回答连着写：*porque*。
+
+@ after p 4
+::: mistake
+no: Porque pica, entonces no como.
+yes: No como porque pica.
+why: “因为”放中间，“所以”不用说。
+:::
+
+@ exercise 2
+::: exercise 说一句，讲个理由
+1. *abrir*：Beto，下午一点
+2. *vivir*：问 Abril 住哪儿
+3. *leer*：我们，这封信
+4. *comer*：你不吃，因为辣
+5. *salir*：你不出去，因为天黑
+= 1. *Beto abre a la una.*
+= 2. *¿Dónde vives?*
+= 3. *Leemos la carta.*
+= 4. *No como porque pica.*
+= 5. *No salgo porque está oscuro.* 或 *porque es de noche*
+:::
+
+@ p 5
+Hà 一口气跑回去，找到 Fermín。
+
+@ p 6
+演 Hà，一口气说完，像刚跑回来一样。
+
+@ h3 2
+### 很高兴，很多果汁
+
+@ p 7
+念错了，你就会对新朋友说“很多果汁”。
+
+@ role 1
+::: role
+你是 Hà
+- 承认一件事：*Yo abro ... Yo leo ...*
+- 说理由：*Porque ...*
+你是 Fermín
+- 问两次 *¿Por qué?*
+- 别生气。告诉 Hà 你自己的一件事。
+:::
+
+@ exercise 4
+::: exercise 红铅笔
+写信的人听见什么就写什么。Ofelia 数过错字了。
+1. 找出三个错误，改过来。
+2. 收音机怎么了？
+3. 签名的 *O* 是谁？
+= 1. *Vivo*，*habla*，*gente*。
+= 2. 它不出声：*no habla*。
+= 3. Ofelia。
+:::
+
+@ try 1
+::: try
+1. *Y salgo* 是谁先说的？
+2. 对那句 *casi*，红灯怎么看？
+= 1. Fermín，比磁带还早。
+= 2. 它灭了：有人没说实话。
+:::
+
+@ after try 1
+合上书，一分钟内用西语讲这一幕。
+
+@ exercise 5
+::: exercise 给客人回信
+1. 客人问星期天开不开门。开，十点。
+2. 客人想星期一来取。问他几点。
+3. 客人问价钱：85 比索。
+4. 收音机为什么不出声？没电池了（*batería*）。
+5. 有人送来两块黑手表。问是谁的。
+= 1. *Sí, abrimos el domingo a las diez.*
+= 2. *¿A qué hora, el lunes?* 或 *¿El lunes a qué hora?*
+= 3. *Cuesta ochenta y cinco pesos.*
+= 4. *No habla porque no tiene batería.*
+= 5. *¿De quién son estos relojes negros?*
+:::
+
+@ culture 1
+::: culture 大 b，小 v
+**听不出来，就说大小。** _b_ 和 _v_ 是一个音，拼名字时要讲清楚。在美洲，很多人管 _b_ 叫 *be grande*，管 _v_ 叫 *ve chica*。
+
+**像“弓长张”。** 中国人报姓，也要多说一句。
+:::
+
+@ task 1
+::: task 家里的标签
+1. 写两张标签，*ABRIR AQUÍ* 和 *NO ABRIR*，贴在两个盒子上。
+2. 有人问，就回答：*Porque ...*
+3. 大声念你的信，用红铅笔找错字。
+:::
