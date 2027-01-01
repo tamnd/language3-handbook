@@ -33,3 +33,5 @@ people:
   prisca: {name: Prisca, age: 47, voice: f3, about: "She is married to a printer. Her name means old-fashioned. She has carried paper for twenty years and read all of it."}
   lucida: {name: Lūcida, age: 16, voice: f1, about: "Her name means clear. Her sentences are not, but her eyes are good and she has time."}
   obscurus: {name: Obscūrus, age: 58, voice: m2, about: "He grinds glass in Padua. His name means dark and unclear. He can explain anything with olives."}
+  simplex: {name: Simplex, age: 60, voice: m2, about: "His name means simple. He has fourteen reasons for everything and is fond of most of them."}
+  festina: {name: Festīna, age: 45, voice: f3, about: "Her name means in a hurry. She keeps a tavern in London, and nobody has ever seen her run."}
