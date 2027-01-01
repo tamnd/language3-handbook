@@ -1,0 +1,1 @@
+- Added: Units 13 to 18 of the second book of Latin B2, *Posterī*. The book of Hilara goes from Rome in 1493 to Basel, Padua, London and Copenhagen, with a report by Columbus, a talk by Erasmus, the stars of Galileo, the first rule of Newton and the hole of Niels Klim. Unit 18 has the test, and the reader finds his own page on the back of the piglet.

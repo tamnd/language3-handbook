@@ -75,10 +75,12 @@ face-garrulus: {show: "a drawn bookseller of 50 in the dress of Rome in 1493, a 
 face-attenta: {show: "a drawn woman of 28 in the dress of Rome in 1493, her finger on a line of a small book, a serious look", search: [drawing]}
 face-promptus: {show: "a drawn young map maker of 25 with ink on his cheek and a pen behind his ear", search: [drawing]}
 face-cautus: {show: "a drawn printer of 52 in an apron of 1524, a metal letter held close to his eye, a worried look", search: [drawing]}
-face-prisca: {show: "a drawn woman of 47 with a linen cap of 1524, a pile of paper on her arm and a very small smile", search: [drawing]}
+face-sedula: {show: "a drawn woman of 47 with a linen cap of 1524, a pile of paper on her arm and a very small smile", search: [drawing]}
 face-lucida: {show: "a drawn girl of 16 in the dress of Padua in 1610, a round lens in front of one eye, which looks very large", search: [drawing]}
 face-obscurus: {show: "a drawn lens maker of 58 with a short grey beard and a cap, an olive between two fingers", search: [drawing]}
 face-simplex: {show: "a drawn man of 60 in a wig and coat of 1726, fingers of both hands spread to count, a happy look", search: [drawing]}
 face-festina: {show: "a drawn woman of 45 with a cap and apron of 1726, leaning on a table, calm eyes, one eyebrow up", search: [drawing]}
 face-brevis: {show: "a drawn professor of 62 in a wig of 1741, almost hidden behind a very thick book", search: [drawing]}
 face-levis: {show: "a drawn bookbinder of 24 with rolled sleeves, a huge book on one flat hand, laughing", search: [drawing]}
+face-prima: {show: "a drawn woman of 29 in a grey work coat, a small brush behind her ear, out of breath", search: [drawing]}
+face-ultimus: {show: "a drawn guard of 66 with a big bunch of keys and a thermos flask, a kind tired face", search: [drawing]}
