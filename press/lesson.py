@@ -8,11 +8,13 @@ import unicodedata
 
 import yaml
 
+from .data import parse
 from .script import BREAK, sounds
 
 BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story", "song",
           "culture", "task", "can", "next", "signs", "strokes", "sources", "role", "real", "write", "puzzle", "smile"}
 FIRST_LEVELS = ("A1", "F1")      # no book of the same language comes before a book of these levels
+LATER_LEVELS = ("B2", "C1", "C2", "F3", "F4")      # the lines of a dialogue need no translation, and the instructions can be in the language of the book
 SKILLS = ("listen", "words", "build", "speak", "read", "write")      # the steps of a unit
 QUOTES = {"en": "“”‘’", "vi": "“”‘’", "zh": "“”‘’"}
 
@@ -36,13 +38,23 @@ class Lesson:
     path: pathlib.Path
     head: dict
     blocks: list
+    places: list = dataclasses.field(default_factory=list)      # for an edition: the file and the line where each line comes from
+    strings: object = None                                      # for an edition: its strings, see edition.py
+
+    def at(self, line):
+        """The place of a line, as `file:line`."""
+        path, line = self.places[line - 1] if 0 < line <= len(self.places) else (self.path, line)
+        return f"{path}:{line}"
 
     def steps(self):
         return [b for b in self.blocks if b.kind == "step"]
 
 
 def read(path):
-    text = path.read_text(encoding="utf-8")
+    return unit(path.read_text(encoding="utf-8"), path)
+
+
+def unit(text, path):
     m = re.match(r"---\n(.*?)\n---\n", text, re.S)
     if not m:
         raise LessonError(f"{path}: the head between two lines --- is missing")
@@ -56,7 +68,7 @@ OPEN = re.compile(r"""(?m)^(title: |subtitle: |\s*- )([^\s"'\[{].*?:(?: .*)?)$""
 def head(text, path=""):
     """The head of a unit. A title and a goal are plain text, so a colon in them is a colon and not YAML. The check asks for the quotes, because other programs read the head too."""
     try:
-        out = yaml.safe_load(OPEN.sub(lambda m: m[1] + json.dumps(m[2].strip(), ensure_ascii=False), text))
+        out = parse(OPEN.sub(lambda m: m[1] + json.dumps(m[2].strip(), ensure_ascii=False), text)) or {}
     except yaml.YAMLError as e:
         mark = getattr(e, "problem_mark", None)
         raise LessonError(f"{path}:{mark.line + 2 if mark else 1}: the head has a fault in this line; put a text with marks between two \"") from None
@@ -119,8 +131,8 @@ def blocks(lines, path="", start=0):
 
 
 def fields(line, n):
-    """The parts of a line between ` | `, filled up to n."""
-    parts = [x.strip() for x in line.split(" | ")]
+    """The parts of a line between ` | `, filled up to n. A part can be empty: `line | | word = gloss`."""
+    parts = [x.strip() for x in re.split(r" \|(?= )", line)]
     return parts + [""] * (n - len(parts))
 
 

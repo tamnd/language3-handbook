@@ -14,7 +14,7 @@ import yaml
 
 from press import check, lesson, order, puzzle, script, strokes, tracks
 from press.__main__ import cause_first
-from press.book import AUTHOR, Book
+from press.book import AUTHOR, Book, translated
 from press.epub import OWN, Epub
 from press.typ import Writer
 
@@ -107,6 +107,41 @@ class Song(unittest.TestCase):
         self.assertTrue(any("title" in x for x in self.faults(["::: song", *self.TEXT[1:]])))
 
 
+class Talk(unittest.TestCase):
+    LINES = ["::: talk On the bus", "an: Chào em.", "minh: Dạ, em chào anh. | | dạ = yes", ":::"]
+
+    def book(self, level="A1", **head):
+        book = Book(ROOT / "books/vi/en/a1")
+        book.people = dict(zip(("an", "minh"), book.people.values()))
+        book.level, book.translated = level, translated(level, head)
+        return book
+
+    def faults(self, rows, *level, **head):
+        return [text for _, text in check.faults(self.book(*level, **head), lesson.Lesson(pathlib.Path("01.md"), {"unit": 1}, lesson.blocks(rows))) if "gloss" in text or "meaning" in text]
+
+    def test_the_first_levels_need_a_translation(self):
+        self.assertEqual(self.faults(self.LINES), ["this line has no meaning"] * 2)
+        self.assertEqual(self.faults(self.LINES, "B1"), ["this line has no meaning"] * 2)
+
+    def test_the_later_levels_need_none(self):
+        self.assertEqual([self.faults(self.LINES, x) for x in ("B2", "C1", "C2", "F3", "F4")], [[]] * 5)
+        self.assertEqual(self.faults(self.LINES, "B1", lines="target"), [])
+
+    def test_a_gloss_in_the_place_of_the_meaning(self):
+        self.assertEqual(len(self.faults(["::: talk", "an: Dạ. | dạ = yes", ":::"], "B2")), 1)
+        self.assertEqual(len(self.faults(["::: story T", "Dạ. | | dạ = yes", ":::"], "B2")), 1)
+
+    def test_the_pages_have_no_empty_translation(self):
+        book, b = self.book("B2"), lesson.blocks(self.LINES)[0]
+        book.record = lambda name: None
+        self.assertTrue(Writer(book).b_talk(b, 1).endswith(", translation: [])"))
+        self.assertIn("yes", Writer(book).b_talk(b, 1))
+        page = Epub(book).b_talk(b, book.lessons[0])
+        self.assertNotIn('class="meaning"', page)
+        self.assertIn("yes", page)
+        self.assertEqual([x for _, x, _ in tracks.lines_of(b, book)], ["Chào em.", "Dạ, em chào anh."])
+
+
 class Sign(unittest.TestCase):
     def test_the_title_does_not_stand_two_times(self):
         def title(head):
@@ -121,6 +156,13 @@ class Sign(unittest.TestCase):
         page = "".join(Epub(book).b_signs(lesson.blocks(["::: signs", "ミ | mi | 米 |  | ミルク = 牛奶", ":::"])[0], book.lessons[0]))
         self.assertIn("</strong> 米</p>", page)
         self.assertIn("ミルク</span> = 牛奶</p>", page)
+
+
+class NoTitle(unittest.TestCase):
+    def test_the_title_of_a_story_can_stand_alone(self):
+        book, b = Book(ROOT / "books/en/vi/b2-1"), lesson.blocks(["::: story Snow", "It snowed.", ":::"])[0]
+        self.assertIn("translation: []", Writer(book).b_story(b, 1))
+        self.assertNotIn('<p class="m">', Epub(book).b_story(b, book.lessons[0]))
 
 
 class Pattern(unittest.TestCase):

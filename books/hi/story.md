@@ -271,7 +271,7 @@ A few letters in each unit, by use. A unit shows its words also when a letter co
 ## The next levels in outline
 
 - **F2, one book, 24 units, "Line 21".** Tara stays for a year. The past with *ने* comes in unit 8, when somebody asks who painted the wrong board. *तुम* with Bablu. Trains, repairs, a film, cricket, feasts of all neighbours. The question: who buys the street?
-- **F3, two books, 36 units, "The office of small papers".** Naina goes to an office to get her shop into her own name. Two verbs as one (*कर दिया, खा लिया*), the words of offices from Sanskrit, and the words of courts and songs from Persian. From here people write and the program only checks.
+- **F3, two books, 36 units, "The office of small papers".** Naina goes to an office to get her shop into her own name. Two verbs as one (*कर दिया, खा लिया*), the words of offices from Sanskrit, and the words of courts and songs from Persian. From here people write and the program only checks. The plan is [story-f3.md](story-f3.md).
 - **F4, two books, 36 units, "The archive of painted words".** Tara collects painted signs of the city. News, short stories, a debate about signs and languages with good arguments on each side. No person in the book wins it.
 
 ## Not checked
