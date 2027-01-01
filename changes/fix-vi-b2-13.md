@@ -1,2 +1,0 @@
-- Fixed: Units 13 to 18 of the first Vietnamese B2 book for English speakers, after a second reading: the word game stands where the wall with "L 134" stands, the contract says what each house gets, the eggs can burn because the pan is hot, the last day is the day before Tết, and exercises with two right answers give both.
-- Changed: Four culture boxes of the same units say exactly what their sources say, and the share of Hán Việt words has both numbers of its source, 60 to 80 percent and 35.

@@ -12,9 +12,10 @@ import sys
 
 from . import strokes
 from .book import Book
-from .lesson import FIRST_LEVELS, SKILLS, LessonError, fields, plain, song_parts, task_parts, write_parts
+from .lesson import FIRST_LEVELS, OPEN, SKILLS, LessonError, fields, plain, song_parts, task_parts, write_parts
 from .puzzle import square
 from .script import TALL, faults as typing
+from .tracks import lines_of, spoken
 
 REAL = ("sign", "menu", "chat", "ticket", "note")
 EVERY = ("talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
@@ -27,6 +28,10 @@ def faults(book, lesson):
             yield 1, f"the head has no {name}"
     if lesson.head.get("picture") or any(len(b.args) > 1 for b in lesson.steps()):
         yield 1, "the books have no photos; take the name of the picture away"
+    if lesson.path.suffix == ".md" and lesson.path.exists():
+        top = lesson.path.read_text(encoding="utf-8").split("\n---", 1)[0]
+        for m in OPEN.finditer(top):
+            yield top[:m.start(2)].count("\n") + 1, 'a title or a goal with a colon stands between two "'
     if lesson.path.stem != f"{lesson.head['unit']:02}":
         yield 1, "the name of the file is not the number of the unit"
     kinds = collections.Counter(b.kind for b in lesson.blocks)
@@ -51,6 +56,19 @@ def faults(book, lesson):
         yield from ((n, message) for n, x in lines for message in typing(x, book.target))
     for b in lesson.blocks:
         rows = [(b.line + i, x) for i, x in enumerate(b.lines, 1) if isinstance(x, str) and x.strip()]
+        if b.kind in ("exercise", "try"):
+            for n, x in rows:
+                if re.match(r"(?:= )?(\d+)\. \1\. \S", x):
+                    yield n, "the number stands two times; the book prints the number itself"
+        if b.kind == "ol":
+            for i, x in enumerate(b.lines, 1):
+                if x.startswith(f"{i}. "):
+                    yield b.line + i - 1, "the number stands two times; the book prints the number itself"
+        if book.target == "ko":
+            for n, x in rows:
+                part = type(b)(**{**vars(b), "lines": [x]})
+                if any(re.search("[a-zA-Z]", spoken(text, "ko")["text"]) for _, text, _ in lines_of(part, book)):
+                    yield n, "the voice says this line, and it has Latin letters; write the word in Hangul"
         if b.kind == "talk":
             for n, x in rows:
                 who, _, rest = x.partition(": ")
@@ -104,8 +122,19 @@ def faults(book, lesson):
                 yield b.line, "an exercise has answers"
             if b.kind == "exercise" and not b.title:
                 yield b.line, "an exercise has a title"
-        elif b.kind == "real" and b.title not in REAL:
-            yield b.line, "the kind is one of " + ", ".join(REAL)
+        elif b.kind == "ladder":
+            for n, x in rows:
+                if len(x.split(" | ")) > 3:
+                    yield n, "a line of a ladder has at most three parts, `word | meaning | note`; the book does not print more"
+        elif b.kind == "real":
+            if b.title not in REAL:
+                yield b.line, "the kind is one of " + ", ".join(REAL)
+            for n, x in rows:
+                second = [y for y in fields(x, 1)[1:] if y and " = " not in y]
+                if len(second) > 1:
+                    yield n, "after the text comes one second part, and the meaning of a word as `word = meaning`"
+                if b.title == "chat" and second not in ([], ["me"]):
+                    yield n, "in a chat the second part is `me`, for a line of the reader"
         elif b.kind == "song":
             verses, by = song_parts(b.lines)
             count = sum(map(len, verses))

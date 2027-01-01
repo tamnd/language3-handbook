@@ -1,1 +1,0 @@
-- Added: an edition of a book for other learners can have only its own strings, and the lesson itself stands in one place. `press.edition` writes the complete units, and `press.split` makes the strings from a complete version. The new page `docs/editions.md` describes the files.

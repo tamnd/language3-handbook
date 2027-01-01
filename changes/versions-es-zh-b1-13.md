@@ -1,2 +1,0 @@
-- Added: Units 13 to 18 of the first Spanish B1 book for Chinese speakers. The book is now complete.
-- Fixed: Spanish B1 book 1, units 7 to 18, after a second reading, in the books for Vietnamese and for Chinese speakers: the meeting of unit 10 is at six in the evening, two points of the test have a clearer cue, and more keys show a second right answer.

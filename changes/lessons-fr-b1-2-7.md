@@ -1,2 +1,0 @@
-- Added: French for English speakers, level B1, book 2 (La voix passive), units 7 to 12.
-- Fixed: French for English speakers, level B1, book 1, unit 18: the culture line makes no claim about trains and planes any more.

@@ -25,3 +25,5 @@ people:
   blanda: {name: Blanda, age: 22, voice: f3, about: "She works in the archive of her father. Her name means charming. She tells everybody the truth, and so few people come twice."}
   iucundus: {name: Iūcundus, age: 52, voice: m2, about: "He keeps the archive, and his name means pleasant. He has one word for everybody, and it is: tomorrow."}
   lentulus: {name: Lentulus, age: 11, voice: m1, about: "He is a boy from the streets of Rome, and he knows them all. His name means rather slow. Nobody talks faster."}
+  candidus: {name: Candidus, age: 38, voice: m2, about: "He is the advocate of Pius. His name means spotless, and his toga is. He knows something, and he waits for a question."}
+  placidus: {name: Placidus, age: 60, voice: m1, about: "He is the judge. His name means calm. He has thrown a stylus at eleven advocates."}
