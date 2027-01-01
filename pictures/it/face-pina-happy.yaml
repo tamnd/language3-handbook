@@ -1,0 +1,32 @@
+id: it/face-pina-happy
+file: face-pina-happy.svg
+title: 'Notionists: Pina'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a wrench
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Pina: a woman of 39 with black hair in a tail, a shirt with a pocket and a wrench, who listens for a drop. The face is happy.'
+  vi: 'Hình vẽ nét Pina: người phụ nữ 39 tuổi, tóc đen buộc cao, áo sơ mi có túi, cầm cờ lê, đang lắng nghe một giọt nước. Vẻ mặt vui.'
+  zh: Pina（线条画）：三十九岁的女人，扎着黑色马尾，穿有口袋的衬衫，拿着扳手，正在听一滴水的声音。表情高兴。
+people: 'no'
+language: it
+role: face
+mood: happy
+options:
+  hair: '45'
+  body: '25'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 3b3b900e74b0413836d31baa01e8bf06006934f5e1625f5d68d5ce7a47506457
+retrieved: '2027-01-01'

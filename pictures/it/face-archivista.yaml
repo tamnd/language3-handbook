@@ -1,0 +1,33 @@
+id: it/face-archivista
+file: face-archivista.svg
+title: 'Notionists: the archivist'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a reel of film; own drawing of a cord; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the archivist: a woman of 49 with black hair in a knot with two sticks, glasses on a cord, a white jacket and a reel of film.'
+  vi: 'Hình vẽ nét cô giữ kho phim: người phụ nữ 49 tuổi, tóc đen búi cài hai que, đeo kính có dây, mặc áo khoác trắng, cầm một cuộn phim.'
+  zh: 档案管理员（线条画）：四十九岁的女人，黑发用两根簪子盘起，戴着有挂绳的眼镜，穿白色外套，拿着一卷胶片。
+people: 'no'
+language: it
+role: face
+mood: normal
+options:
+  hair: '57'
+  body: 09
+  nose: '17'
+  brows: 08
+  eyes: '04'
+  lips: '24'
+  glasses: '03'
+sha256: 9c5ca12b838b556304de6bc2d1a423a06e2713a3622c36944b1dbaaea4544a7c
+retrieved: '2027-01-01'

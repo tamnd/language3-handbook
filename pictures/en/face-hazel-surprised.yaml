@@ -1,0 +1,32 @@
+id: en/face-hazel-surprised
+file: face-hazel-surprised.svg
+title: 'Notionists: Hazel'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of the head of a goat
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hazel: a woman of 52 with black hair to her shoulders, a shirt with short sleeves and a goat at her side. The face is surprised.'
+  vi: 'Hình vẽ nét Hazel: người phụ nữ 52 tuổi, tóc đen ngang vai, áo sơ mi ngắn tay, bên cạnh là một con dê. Vẻ mặt ngạc nhiên.'
+  zh: Hazel（线条画）：五十二岁的女人，黑发及肩，穿短袖衬衫，身边有一只山羊。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '02'
+  body: '13'
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 6c43d8cd06d8fea062a272cb130b28c75b0b37b71f0963f929977631a21ed08d
+retrieved: '2027-01-01'
