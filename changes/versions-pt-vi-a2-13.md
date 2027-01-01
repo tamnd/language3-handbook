@@ -1,1 +1,0 @@
-- Added: units 13 to 24 of the second Portuguese book for Vietnamese speakers.
