@@ -6,6 +6,7 @@ A folder with several books in it, such as books/, gives all of them.
 """
 
 import argparse
+import contextlib
 import json
 import pathlib
 import re
@@ -13,7 +14,7 @@ import sys
 
 from . import strokes
 from .book import TAGS, Book
-from .lesson import blocks, changes, fields, glosses, inline, task_parts, write_parts
+from .lesson import blocks, changes, fields, glosses, inline, plain, task_parts, write_parts
 from .tracks import tracks
 
 FORM = 1
@@ -284,6 +285,23 @@ def unit(book, lesson):
     return out
 
 
+def drawn(lesson, target):
+    """The strokes of the signs that a learner writes in a unit: {text of the sign: {strokes, under}}. A sign in a `signs` block may have no data, and then it is not here."""
+    found = {}
+    for b in lesson.blocks:
+        for text in [x[0] for x in strokes.block(b.lines, target)[0]] if b.kind in ("signs", "strokes") else []:
+            name = plain(text)
+            with contextlib.suppress(strokes.Missing):
+                sign = strokes.sign(name, target)
+                found[name] = {k: sign[k] for k in ("strokes", "under") if k in sign}
+    return found
+
+
+def put(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("folder", nargs="+", type=pathlib.Path)
@@ -301,10 +319,11 @@ def main():
                 place, key = lesson.strings.missing[0]
                 sys.exit(f"{lesson.path}: {len(lesson.strings.missing)} strings are missing, the first is `{key}`, see {place}. Start the command in the folder with learners/.")
         out = a.out / f"{book.target}-from-{book.learner}-{level(book)}"
-        out.mkdir(parents=True, exist_ok=True)
         for lesson in book.lessons:
-            path = out / f"{lesson.head['unit']:02}.json"
-            path.write_text(json.dumps(unit(book, lesson), ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+            name = f"{lesson.head['unit']:02}.json"
+            put(out / name, unit(book, lesson))
+            if signs := drawn(lesson, book.target):
+                put(out / "strokes" / name, signs)
         print(f"{out}: {len(book.lessons)} units", flush=True)
 
 

@@ -1,0 +1,1 @@
+- Added: `press.web` writes the strokes of the signs of a unit into `strokes/`, so that the online lessons can show how the hand moves.

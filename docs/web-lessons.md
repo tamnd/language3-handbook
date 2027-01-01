@@ -60,7 +60,7 @@ Each block has a `kind`. It can have a `title` and a `track`. The kinds are the 
 | `ladder` | `rows` with `text`, `meaning`, `note` |
 | `examples` | `rows` with `text`, `meaning` |
 | `signs` | `rows` with `text`, `reading`, `meaning`, `about`, `words` |
-| `strokes` | `rows` with `text`, `reading`, `meaning`, `about`, and `words` with `form` (`word` or `hand`), `text`, `reading`, `meaning`, `letters`. [strokes.md](strokes.md) describes the data of the strokes, which are not in this file |
+| `strokes` | `rows` with `text`, `reading`, `meaning`, `about`, and `words` with `form` (`word` or `hand`), `text`, `reading`, `meaning`, `letters`. The strokes are in a [file of their own](#the-strokes-of-the-signs) |
 | `recall` | `rows` with `text`, the situation, and `answer`. It stands before the first `step`, and the online lesson starts with it |
 | `can` | `rows` with `goal`, `text` |
 | `tones` | `rows` with `text`, `meaning`, `name` and `heights`, numbers from 1 to 5 |
@@ -77,3 +77,13 @@ Each block has a `kind`. It can have a `title` and a `track`. The kinds are the 
 An item of an exercise has its `text`. It has `heard` when a voice says something, and `answer` when the key has one. An answer has the whole `text` of the key, and `right`.
 
 `right` is what a program can check: one list for each way to answer, with one text for each gap. The program takes the text between stars at the start of the answer, and each text between stars after "Also right:", "or", "Cũng đúng:", "hoặc", "也对" or "或". When the answer starts with other words, `right` is empty, and only a person can compare. Put an answer that is also right after one of these words. If the key speaks about another word in another way, as in "many women choose *cô*", the app does not use that word as a wrong answer.
+
+## The strokes of the signs
+
+A unit of a Chinese, Japanese, Korean or Sindarin book with signs to write has a second file with their strokes, as `build/web/ja-from-en-a1/strokes/01.json`. Its keys are the texts of the rows in the blocks `signs` and `strokes`:
+
+```json
+{"一": {"strokes": [{"shape": "M506 506Q559 503 608 499...Z", "line": [[118, 495], [168, 512], [898, 487]], "number": [47, 476]}]}}
+```
+
+[strokes.md](strokes.md) describes the three fields of a stroke, the way to move them on a page, and the licence of each language. `under` is there for a mark of Tengwar that stands alone. It has the strokes of the pale letter below the mark. A sign in a `signs` block that has no data is not in the file.
