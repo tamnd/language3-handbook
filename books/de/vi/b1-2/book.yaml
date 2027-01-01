@@ -23,6 +23,7 @@ people:
   brandt: {name: Herr Brandt, age: 72, voice: m2, about: "Ông là chủ nhà, và chủ của bốn mươi cây xương rồng. Ông viết thư dài, và bây giờ đã có người đọc."}
   ueli: {name: Ueli, age: 70, voice: m1, about: "Ông người Zürich, ở Viên đã lâu. Ông tưới cây cho Lotte, và không ai trong cuốn sách này lịch sự bằng ông."}
   nguyen: {name: Frau Nguyen, age: 51, voice: f3, about: "Mẹ của Mai, ở Hải Phòng. Bà cười, và bà bảo bà quên mất một chuyện."}
+  wendt: {name: Frau Wendt, age: 55, voice: f2, about: "Bà làm ở phòng nghề thủ công. Trước đây bà đợi câu hỏi tiếp theo. Bây giờ bà tự hỏi."}
   berger: {name: Frau Berger, age: 77, voice: f3, about: "Từ cửa sổ nhà mình, cái gì bà cũng thấy. Bà vừa bắt đầu kể thì có người mời bà ăn bánh ngọt."}
   makler: {name: Der Makler, age: 46, voice: m2, about: "Anh làm môi giới nhà đất. Căn hộ nào anh cũng có sẵn một tính từ thật đẹp."}
   beamtin: {name: Die Beamtin, age: 50, voice: f2, about: "Bà ngồi ở quầy số bốn của cơ quan. Câu hỏi nào bà cũng có một tờ đơn."}
