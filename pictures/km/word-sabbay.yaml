@@ -1,0 +1,23 @@
+id: km/word-sabbay
+file: word-sabbay.svg
+title: 'Phosphor: smiley'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a smiling face.'
+  vi: 'Biểu tượng: khuôn mặt cười.'
+  zh: 图标：笑脸。
+people: 'no'
+language: km
+role: icon
+sha256: dfd2c1a596b5070829d2c07e57fb857b816ade8cff4dbb39ce0fb0cfea61185d
+retrieved: '2027-01-01'
