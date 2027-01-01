@@ -1,0 +1,23 @@
+name: fr-from-vi-b1-1
+learner: vi
+readings: own
+lines: target
+title: Tiếng Pháp cho người Việt
+subtitle: Point de doute
+about: "Từ cuốn này, trang sách hỏi bạn bằng tiếng Pháp. Từ nào bạn chưa thể biết thì có nghĩa ở bên cạnh. Khu phố cổ Le Panier của Marseille là có thật. Tiệm in, quán cà phê, con phố ấy và mọi nhân vật là do chúng tôi nghĩ ra."
+people:
+  vy: {about: "Cô quê ở Huế, làm thợ xếp chữ chì. Cô đã giải được hai câu đố ở tiệm này. Giờ cô tin là mình có tài giải đố."}
+  josette: {about: "Tiệm in là của cô. Bốn mươi mốt năm liền chuyện gì cô cũng bảo là không sao. Từ 14 tháng 7, nghĩ gì trong đầu cô nói ra hết."}
+  simone: {about: "Cô viết lời hát cho cả nhóm bốn người, rồi sống ở Montréal bốn mươi mốt năm. Cô về chơi đến thứ hai. Thứ hai nào thì cô không nói."}
+  riri: {about: "Bác xếp chữ và chơi đàn accordéon. Bây giờ mỗi ngày bác nói mười hai từ. Bạn cứ đếm thử."}
+  helene: {about: "Quán cà phê của chị ở ngay trước tiệm in. Chuyện gì chị truyền đi cũng đúng, chỉ có đoạn đầu là sai."}
+  hugo: {about: "Cháu ngoại của Josette, đi xe đạp giao hàng. Tháng chín cậu vào một trường dạy nghề in ở Bruxelles."}
+  haddad: {about: "Hiệu thuốc của chú ở số 8. Cả phố chỉ có chú chịu nói rằng có thể mình nhầm."}
+  ines: {about: "Cô làm chương trình cho một đài phát thanh nhỏ, và trước sáu giờ phải có chuyện hay. Cô nói *serait* rồi ngủ rất ngon."}
+  roumestan: {about: "Ông sưu tầm chữ in của các bảng chữ cái xưa, sống ở Aix. Ông lịch sự, trả tiền sòng phẳng, và không bao giờ đặt câu hỏi."}
+  costa: {about: "Cô là thợ sửa ống nước, và rành cả mái nhà. Cô cho bạn một con số, không kèm lời an ủi."}
+  perrin: {about: "Cô làm ở bảo tàng ngành in tại Lyon. Cô nhìn rất lâu rồi nói điều mình biết. Điều không biết, cô không nói."}
+  lormel: {about: "Cô là bác sĩ bệnh viện và nói rất nhanh. Khi không ai hiểu, cô vẽ."}
+  awa: {about: "Chị quê ở Dakar, làm nghề đưa thư. Thấy gì chị nói nấy, đúng một lần. Sau đó là việc của bạn."}
+  claes: {about: "Chú là người Bruxelles, bán phô mai ở chợ. Không ai biết chờ giỏi như chú."}
+  rochat: {about: "Bà sống ở Lausanne, thứ sáu nào cũng gọi điện. Bà có tám mươi tám cái hộp, và chưa bao giờ vứt một tờ giấy nào."}

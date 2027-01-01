@@ -1,0 +1,55 @@
+Sell something, and… => Bán một thứ, và đọc một tin nhắn ngắn hai lần
+say who gives what to whom => nói ai đưa gì cho ai
+buy and sell => mua và bán
+write a message that… => viết một tin nhắn chỉ có một nghĩa
+If we sold the letter,… => Nếu bán lá thư thì mình sẽ có mái nhà.
+And yet it belongs to you. => Vậy mà nó là của bạn. (*elle*)
+You're going out in… => Mưa thế mà bạn vẫn ra ngoài. (*malgré*)
+Read it after eating. (*le*) => Ăn xong rồi hãy đọc nó. (*le*)
+*Jeudi 15 octobre.… => *Jeudi 15 octobre. Monsieur Roumestan est venu avec un étui vide.* (un étui = cái bao, cái hộp đựng)
+to sell => bán
+a buyer => người mua
+to close a deal; to… => chốt (việc mua bán); kết luận
+to take away => mang đi
+to deliver => giao tận nơi
+to shake hands with => bắt tay
+genuine => thật, không phải đồ giả
+a certificate => giấy chứng nhận
+final => dứt khoát, không đổi nữa
+trust => lòng tin
+suspicious => hay ngờ, cảnh giác
+with two senses => hiểu được hai nghĩa
+a text message => tin nhắn
+short => ngắn gọn
+a battery => pin
+per cent => phần trăm
+a case => cái bao, cái hộp đựng
+I => tôi
+to you => cho ông
+it => nó
+sell => bán
+*Me, te, nous, vous*… => *Me, te, nous, vous* đứng đầu. *Lui* và *leur* đứng cuối. Trong câu ra lệnh không có *ne*, tất cả đứng sau động từ, vật đứng trước: *dis-le-moi*.
+Tell me! => Nói cho tôi biết đi!
+Show it to her. => Đưa cái đó cho cô ấy xem.
+He told me about it. => Anh ấy có kể với tôi chuyện đó.
+One push, on the last word. => Chỉ nhấn một lần, ở từ cuối.
+There is a word missing => Thiếu một từ
+hold => cầm, ôm
+a bottle => cái chai
+I'm selling it to you.… => Tôi bán nó cho ông. (*la, vous*)
+Give it to him! (*la*) => Đưa nó cho anh ấy đi! (*la*)
+More, or no more? => Còn nữa hay hết rồi?
+_Il pleut plus_: with… => _Il pleut plus_: nghe rõ âm _s_ thì là mưa to hơn. Không có âm ấy thì người ta muốn nói là hết mưa rồi. Trên giấy thì không ai biết được.
+Wiktionnaire, [plus](https://fr.wiktionary.org/wiki/plus).… => Wiktionnaire, [plus](https://fr.wiktionary.org/wiki/plus). Chuyện mua bán là hư cấu, và bài này không phải lời khuyên về luật.
+sell a thing to you => bán một vật cho người đối diện
+say who told me => nói ai đã cho tôi biết
+say that a line has… => nói một câu có hai nghĩa
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Je donne la à lui.
+yes: Je la lui donne.
+why: “Tôi đưa nó cho anh ấy”: tiếng Việt để cả hai sau động từ. Tiếng Pháp đưa cả hai lên trước, và *lui* thì không cần *à*.
+:::

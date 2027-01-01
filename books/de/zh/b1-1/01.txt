@@ -1,0 +1,91 @@
+Say the same thing… => 同一句话，换一种口气
+follow a talk in which… => 听懂一段谁也不知道答案的对话
+show surprise, doubt… => 用一个小词表示惊讶、怀疑或者真心想知道
+say what you guess => 说出你的猜测
+Forty-two loaves lie… => 架子上有四十二个面包。有一个亮闪闪的，什么味儿也没有。你会买吗？
+You listen to your… => 你听奶奶的话。
+Three years ago you… => 三年前你在维也纳。
+You don't know if she's coming. => 她来不来，你不知道。
+This bread is better! => 这个面包更好！
+Forty, forty-one...… => 四十，四十一……四十二？Emil，你来数！
+to count => 数
+But I've counted twice… => 我都数过两遍了！
+Forty are on the plan.… => 计划上是四十个。第 41 个是 Helga 的。那这个呢？
+That's not mine! => 这又不是我的！
+Not mine, either. => 也不是我的。
+Strange. Oh, it shines! => 奇怪。呀，它还发亮！
+strange => 奇怪
+to shine => 发亮
+And it smells of nothing.… => 而且什么味儿也没有。这真的是面包吗？
+to smell of => 有……的气味
+It's beautiful, anyway.… => 反正挺好看。放到橱窗里去！
+anyway => 反正
+the shop window => 橱窗
+the counter => 柜台
+the goods => 货，商品
+left over => 剩下的
+odd => 古怪
+(● guh-ROOKH) => (● ɡəˈʁʊx)
+the smell => 气味
+the difference => 区别
+pale => 脸色苍白
+to suppose => 猜测，估计
+apparently => 看来，显然
+in any case, anyway => 反正，不管怎样
+the coincidence => 巧合
+the dressing gown => 浴袍
+that => 这
+is => 是
+but => （你知道的）
+not mine => 不是我的
+Without the small word,… => 去掉小词，事情还是一样，口气就不同了。中文的“嘛、呀、呢”放在句尾，德语的小词放在动词后面。
+you should know that => 你应该知道嘛
+I see it now => 我这才看见
+I really want to know => 我真的想知道
+just quickly => 就一下
+*Was machst du ___… => *Was machst du ___ da?*（你真的想知道。）
+*Oh, es schneit ___!*… => *Oh, es schneit ___!*（你这才看见。）
+*Heute ist ___ Montag,… => *Heute ist ___ Montag, nicht Dienstag!*（他应该知道。）
+*Halt ___ kurz die… => *Halt ___ kurz die Tür!*（就一小会儿。）
+A child looks for something.… => 一个孩子在找东西。(*denn*)
+You open the door.… => 你打开门。下雪了！(*ja*)
+"Ring Mum!" But you… => “给妈妈打个电话！”可你昨天打过了！(*doch*)
+But the window's empty!… => 橱窗怎么空了！我才出去一会儿啊！
+empty => 空的
+outside => 在外面
+You hung up a sign… => 你挂一块牌子，挂了半小时。
+Well, it wasn't straight.… => 它没挂正嘛。那第 42 个呢？
+The goods are sold.… => 货卖完了，全卖了。
+The odd loaf, too?… => 那个古怪的面包也卖了？谁会买这种东西啊？
+Apparently somebody… => 看来是个没鼻子的人。
+You're quite red, Mai! => 你的脸好红啊，Mai！
+It's just so warm! => 太热了嘛！
+Anyway, nothing's left… => 反正什么也没剩下。我就喜欢这样！
+Left: hard. Right:… => 左边生硬，右边友好。小词要念得轻。
+*Was ist hier offenbar… => *Was ist hier offenbar passiert?* (*anfassen* = 用手摸)
+Forty ducks => 四十只鸭子
+picks up => 捡起来
+the same place => 同一个地方
+yellow => 黄色的
+the duck => 鸭子
+*Ich vermute, ...* (Wait.) => *Ich vermute, ...*（等着看吧。）
+You're looking for… => 你在找钥匙。问一问！(*denn*)
+Apparently nothing… => 看来什么也没剩下。
+When I was small, I… => 我小时候总爱数汽车。
+Words that add no fact => 什么也没多说的词
+Grammars call these… => 语法书管它们叫 *Modalpartikeln*。有没有 *ja*，句子都一样是真的。*Denn* 和 *doch* 在古高地德语里就有了。
+show that I see it now => 表示我这才看见
+say "but you know that" => 说“你明明知道嘛”
+ask with real interest => 真心想知道地问
+say what I guess => 说出我的猜测
+*Komm her!*
+*Komm mal her!*
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Komm her mal!
+yes: Komm mal her!
+why: “过来一下”的“一下”在最后，*mal* 紧跟着动词。
+:::

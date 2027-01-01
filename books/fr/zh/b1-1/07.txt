@@ -1,0 +1,57 @@
+Say how you do a thing,… => 说怎么做一件事，同时又在做什么
+talk about nature and a walk => 谈大自然和一次徒步
+say when and how with… => 用 *en marchant* 说什么时候、用什么办法
+tell about a day out => 讲讲出门玩的一天
+You read something… => 你在报上看到一个错误。
+You (*vous*) must check. => 您（*vous*）得核实。
+You doubt that it's open. => 你不觉得那儿开着门。
+They say that it's… => 听说那儿关了。（*serait*）
+the drought => 干旱
+smoke => 抽烟
+a sign => 牌子
+run, running => 跑，跑着
+beside => 在……边上
+a narrow bay between… => 高高的岩石中间的窄海湾
+a path => 小路
+a rock => 岩石，大石头
+a plant => 植物，盆栽
+a cicada => 蝉，知了
+nature => 大自然
+a big fire => 火灾
+a risk => 风险，危险
+drought => 干旱
+to protect => 保护
+a piece of rubbish => 垃圾
+a long walk => 徒步，长途步行
+a drinking bottle => 随身水壶
+to sweat => 出汗
+to go into the water, to swim => 下水，游泳
+to whistle => 吹口哨
+to water => 浇水
+we => 我们
+can eat => 可以吃
+while walking => 一边走
+*Nous march-ons* gives… => 从 *nous march-ons* 得到 *en march-ant*：说明什么时候，或者用什么办法。两件事是同一个人做的。
+the weekend (Québec) => 周末（魁北克）
+it looks like => 看着真像
+The *n* of *en* joins… => *en* 的 *n* 和后面的音连着读。
+The bottle => 水壶
+sing out of tune => 唱歌跑调
+She whistled while… => 她一边浇花一边吹口哨。（花：*les plantes*）
+You learn by making… => 人是犯着错误学会的。
+We must take our rubbish… => 我们得把自己的垃圾带走。（*emporter* = 带走）
+Please don't look => 请别看
+Only male cicadas sing,… => 只有雄蝉才叫，而且天热才叫。你一走近，它就不出声了。你走开，它又叫起来。
+Wikipédia, [Cigale](https://fr.wikipedia.org/wiki/Cigale).… => Wikipédia：[Cigale](https://fr.wikipedia.org/wiki/Cigale). Parc national des Calanques：[火灾风险和入园规定](https://calanques-parcnational.fr/fr/actualites/risque-incendie-et-acces-aux-calanques-renseignez-vous-et-adoptez-les-bons-gestes).
+say what I do meanwhile => 说我同时在做什么
+say how to do a thing => 说用什么办法做一件事
+say why a place is shut => 说一个地方为什么关门
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Je marche en parle.
+yes: Je marche en parlant.
+why: 中文“边走边说”，两个动词都不变。法语只有第一个照常变位，*en* 后面的要用 *-ant*。
+:::
