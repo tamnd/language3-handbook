@@ -14,7 +14,7 @@ So the level asks: **有什么用？** One can ask it of a tree, a poem, a retir
 
 At C1 the reader knows the words. What he must learn now is the tone: what is meant and not said, when 罢了 is modest and when it is an insult, why an official text has no 我, and why a joke in a diary can move a street.
 
-**Both sides are right.** The lift is not a whim of an office. 韦护士长 is 84 and sits in a wheelchair, and since last autumn four men carry her up 32 steps. The tree is not a whim of romantics. Under it the street is cool in August, and there is no second place where 对面老板 and 鞋店老板 have ever agreed about anything. Nobody is a villain, no office is stupid, and no person becomes good by losing.
+**Both sides are right.** The lift is not a whim of an office. 韦护士长 is 85 and sits in a wheelchair, and since this winter four men carry her up 32 steps. The tree is not a whim of romantics. Under it the street is cool in August, and there is no second place where 对面老板 and 鞋店老板 have ever agreed about anything. Nobody is a villain, no office is stupid, and no person becomes good by losing.
 
 **No politics, no real case.** In no unit stands a party, a real firm, a real station, or a real quarrel over trees in a real city. The station is called 老船街站 and is invented.
 
@@ -63,14 +63,14 @@ It is not the law that solves it, and not a hero. It is a hole. 方东 has never
 
 - 方东 gives the place, and so he may no longer bid for the lift. It would have been the largest order of his life. And he must let go of each thing.
 - 黄工 has to tell her office that her own plan, on which she worked for two years, was not the best one.
-- 韦护士长 waits nine months more, and she is 85 by then. The street carries her, and now each carrier must sit below the tree with her for ten minutes and may not help her with anything.
+- 韦护士长 waits nine months more, and she is 86 by then. The street carries her, and now each carrier must sit below the tree with her for ten minutes and may not help her with anything.
 - The street loses its quiet corner for a winter.
 
 故有之以为利，无之以为用 (《道德经》, chapter eleven): what is there makes the profit, and what is not there makes the use.
 
 ## The end
 
-On 12 March 2031 the lift opens, a Wednesday. First passenger is 韦护士长. She has thanked people for eighteen months, and now she presses the button herself and thanks nobody. Before the tree stands a plate. The street has quarrelled for three weeks about the text, 王叔叔 wanted eleven lines, and what stands there now has four signs: **无用。请坐。**
+On 12 March 2031 the lift opens, a Wednesday. First passenger is 韦护士长. She has thanked people for more than a year, and now she presses the button herself and thanks nobody. Before the tree stands a plate. The street has quarrelled for three weeks about the text, 王叔叔 wanted eleven lines, and what stands there now has four signs: **无用。请坐。**
 
 The last line belongs to the guest on the red chair. He has written one piece in each unit, and never his name. 小兰 asks once more what she asked on the evening before the New Year: 你叫什么名字？ The line after it is empty, and the reader writes.
 
@@ -85,7 +85,7 @@ Ages in book one, and in book two.
 - **小梅**, 30, turns 31. She wants the lift on Monday and the tree on Tuesday, and she says both loudly.
 - **小兰**, 37, **汤姆**, 33, and **小月**, born on 16 January 2030. They live in Guangzhou until the summer. At the shop in Nanning hangs a sign: 老板当妈妈去了. 汤姆 sleeps in any position and explains it in two languages.
 - **吴奶奶**, 83, turns 84. She is for the lift, and everybody is surprised. 树我看了八十年，地铁我一次还没坐过呢.
-- **韦护士长**, 84, turns 85. In the autumn she broke her hip, and her grandson brought her from Nanning to his flat above the shoe shop. She hears with one ear and gives orders to her carriers as to young nurses. What she hates is not the steps. She hates to say thank you eight times a day.
+- **韦护士长**, 85 since December, turns 86. On her birthday she broke her hip, because she hung up a lantern, and her grandson brought her from Nanning to his flat above the shoe shop. She hears with one ear and gives orders to her carriers as to young nurses. What she hates is not the steps. She hates to say thank you eight times a day.
 - **黄工 (黄静)**, 36, engineer of the metro. Each of her sentences has a number in it. She likes trees. Nobody asks her that until unit 15.
 - **莫老师**, 67, a doctor for trees. She has a small hammer and speaks of patients. She says out loud what she does not know, and this makes people angry.
 - **方东**, 50. Three lifts, one storehouse, and a firm that could build the new one.
@@ -120,7 +120,7 @@ Units 8, 16, 24 and 32 review. Unit 16 has the test of the first book, and unit 
 | Unit | What happens, and the surprise | Pattern | Real text | New words | Covers |
 | --- | --- | --- | --- | --- | --- |
 | **1. 少了一棵树** | 15 February. A letter from a reader: in your book there is everything, only not the tree. 林美 laughs, then she looks it up. Ten people draw the corner from memory. Nine forget the tree, and 王叔叔 draws it on the wrong side. They go out and look up for the first time in years. Below it somebody is measuring, and not the tree: 我量的是地. | 凡是 … 都 | 嵇含, 《南方草木状》, on the banyan | 树干, 树梢, 树荫, 藤蔓, 扎根, 茂密, 司空见惯, 随处可见, 不经意, 留意, 打量, 唯独, 难怪, 提及, 挑剔, 不愧, 冒昧, 街坊, 往常, 诧异, 异口同声, 恍然大悟, 哭笑不得, 断定, 哄堂大笑 | conditions, talk-easy, tell-complex |
-| **2. 三十二级台阶** | 黄工 unrolls her plan. Gas to the left, a main cable to the right, and in the middle the tree. Four men carry 韦护士长 up, and she counts. Everybody speaks of the 32 steps. She speaks of something else: 我等的不是电梯。我等的是不用说谢谢的那一天. | 以便, 以免, 为 … 所 | the law on a world without barriers, articles 18 and 21 | 竣工, 图纸, 勘探, 动工, 地段, 狭窄, 宽敞, 拐杖, 骨折, 颠簸, 吃力, 喘息, 手脚, 难为情, 体面, 过意不去, 劳驾, 心安理得, 没辙, 届时, 敬请, 须知, 公示, 绕行, 事宜 | aim, read-special, hear-long |
+| **2. 三十二级台阶** | 黄工 unrolls her plan. Gas to the left, a main cable to the right, and in the middle the tree. Four men carry 韦护士长 up, and she counts. Everybody speaks of the 32 steps. She speaks of a button: one presses it and has to thank nobody. Then a leaf of the tree falls into her lap, and she says 谢谢. | 以便, 以免, 为 … 所 | the law on a world without barriers, articles 18 and 21 | 竣工, 图纸, 勘探, 动工, 地段, 狭窄, 宽敞, 拐杖, 骨折, 颠簸, 吃力, 喘息, 手脚, 难为情, 体面, 过意不去, 劳驾, 心安理得, 没辙, 届时, 敬请, 须知, 公示, 绕行, 事宜 | aim, read-special, hear-long |
 | **3. 树的日记** | Monday, 25 February. Page one hangs at the fence, and the tree complains, very politely. All are amused, and each finds that only the line about the others is funny. 王叔叔 corrects the page in red. On the next Monday there is a second line below his: 谢谢王先生。树不识字，难免写错. | 嘛, 罢了, 而已 | 庄子, 《人间世》, the carpenter and the tree | 笔墨, 张贴, 工整, 潦草, 字体, 讽刺, 调侃, 挖苦, 自以为是, 画蛇添足, 神气, 揣测, 推敲, 谜团, 迹象, 八成, 没准儿, 不见得, 无所事事, 无忧无虑, 无济于事, 不屑, 任性, 罢了, 而已 | feeling, write-style, hear-voices |
 | **4. 差一岁** | 12 March. 莫老师 says: between 80 and 120. The register of 1981 says 约五十年. So the tree is 99, and from 100 on it would be an old tree by law. For the missing year 王叔叔 is ready to fight anybody. 约, he shouts, 约是什么意思？ The same man has a hole of 9 cm in his own sum, and somebody has measured it. | 至于, 就 … 而言, 对于 | 胡适, 《差不多先生传》, 1924 | 年轮, 估算, 测算, 偏差, 把关, 确凿, 据悉, 条例, 界限, 依照, 档次, 一概而论, 较劲, 争辩, 理直气壮, 针锋相对, 不相上下, 不折不扣, 凑合, 敷衍, 含糊, 何苦, 差错, 大同小异, 过关 | as-for, argue, hear-long |
 | **5. 一把尺子** | 罗律师 reads two lines further. In this city a trunk of 80 cm is enough, and the age does not matter. Three weeks of quarrel, and 黄工 has had the tape in her pocket all the time: 1.42 m. Nobody may fell it now. 黄工, astonished: 谁说要砍？我们说的是移. | 性, 化, 式, 者, 率 | the rules of the city for its trees, articles 45 and 51 | 直径, 尺度, 砍伐, 移植, 迁移, 搬迁, 徒劳, 当真, 一目了然, 附带, 法治, 避让 | word-parts, read-special, pass-long |

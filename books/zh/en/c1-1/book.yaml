@@ -18,7 +18,7 @@ people:
   father: {name: 爸爸 bàba, age: 72, voice: m1, about: "He comes on Sunday evening to see his granddaughter, and on Tuesday morning he is gone. He washes the cups."}
   wu: {name: 吴奶奶 Wú nǎinai, age: 83, voice: f3, about: "She lives on the fourth floor and has looked at the tree for eighty years. She has never been on the metro."}
   wang: {name: 王叔叔 Wáng shūshu, age: 71, voice: m2, about: "A machine does his accounts now. So he has time to correct the rest of the world."}
-  wei: {name: 韦护士长 Wéi hùshizhǎng, age: 84, voice: f3, about: "She was head nurse for thirty years. Since the autumn she sits in a wheelchair and gives orders to the four men who carry it."}
+  wei: {name: 韦护士长 Wéi hùshizhǎng, age: 85, voice: f3, about: "She was a nurse for 36 years. Since December she sits in a wheelchair and gives orders to the four men who carry it."}
   huang: {name: 黄工 Huáng gōng, age: 36, voice: f2, about: "An engineer of the metro. Each of her sentences has a number in it. Her name is 黄静, and nobody asks for it."}
   mo: {name: 莫老师 Mò lǎoshī, age: 67, voice: f3, about: "A doctor for trees. She says out loud what she does not know, and this makes people angry."}
   aming: {name: 阿明 Āmíng, age: 32, voice: m1, about: "He films people who tell a story. This time nobody can find the one who tells it."}
