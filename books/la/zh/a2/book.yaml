@@ -1,0 +1,29 @@
+name: la-from-zh-a2
+target: la
+learner: zh
+level: A2
+own_name: Lingua Latīna
+title: 中国人学拉丁语
+subtitle: 刻着名字的罐子
+state: draft
+cover: cover
+people:
+  felix: {name: Fēlīx, age: 23, voice: m1, about: "他从西班牙的Gādēs来，在酒馆干活。今年夏天刚学会读书，如今见什么念什么，声音还很大。"}
+  tacita: {name: Tacita, age: 20, voice: f1, about: "昨天她还是酒馆里的奴隶。名字的意思是“不出声”，嘴却从早说到晚。她不知道自己生在哪儿。"}
+  hilara: {name: Hilara, age: 45, voice: f2, about: "酒馆是她的。名字的意思是“快活”，她只笑过一回。她心里有件事，一直没说。"}
+  albus: {name: Albus, age: 9, voice: m1, about: "一只渡鸦，学人说话，专挑最不该说的时候。名字的意思是“白”，他是黑的。"}
+  verus: {name: Vērus, age: 30, voice: m2, about: "Fēlīx的哥哥，卖橄榄油。名字的意思是“真的”。债还清了，见人就爱聊天气。"}
+  lentulus: {name: Lentulus, age: 11, voice: m1, about: "罗马街上的孩子，哪条路都认得。名字的意思是“慢吞吞”，说话却没人比他快。"}
+  festus: {name: Fēstus, age: 52, voice: m2, about: "他在罗马开客店。名字的意思是“喜气洋洋”。屋里全是老鼠，他夜里睡不着。"}
+  argus: {name: Argus, age: 35, voice: m1, about: "他在浴场看衣服。神话里的Argus有一百只眼睛，他只有两只，都闭着。"}
+  clemens: {name: Clēmēns, age: 48, voice: m2, about: "罗马的教书先生。名字的意思是“温和”，隔一条街都听得见他。"}
+  prudens: {name: Prūdēns, age: 8, voice: m1, about: "小学生。名字的意思是“懂事”。他总是先回答，再动脑筋。"}
+  valens: {name: Valēns, age: 55, voice: m2, about: "当了二十五年兵。名字的意思是“身强体壮”，他却感冒了二十年。"}
+  pulcher: {name: Pulcher, age: 41, voice: m1, about: "他在Neāpolis的集市上卖衣服。名字的意思是“漂亮”。他见谁都夸漂亮，先从自己夸起。"}
+  tranquillus: {name: Tranquillus, age: 63, voice: m2, about: "他天天泡在剧场。名字的意思是“安静”。每出戏他都看过，还要把结局告诉你。"}
+  firmus: {name: Firmus, age: 38, voice: m1, about: "他在维苏威山下修车。名字的意思是“结实”。他修过的东西都会再坏，他从不难过。"}
+  clarus: {name: Clārus, age: 44, voice: m2, about: "Neāpolis的传令人。名字的意思是“响亮”，他却哑了嗓子。他一小声说钱，全城都跑来听。"}
+  rufus: {name: Rūfus, age: 47, voice: m1, about: "Puteolī的陶匠，Prūdēns的父亲。名字的意思是“红头发”，头上却一根也没有。他喜欢死人：邻居里数他们最安静。"}
+  iuvenalis: {name: Iuvenālis, age: 80, voice: m2, about: "Puteolī最老的陶匠。名字的意思是“年轻”。他常给一块石头献花，还把一封信藏了十年。"}
+  mater: {name: Māter, age: 40, voice: f3, about: "Tacita的母亲也叫Tacita，“不出声”。二十年了，街坊跟她说话，没有谁说完过一句。她做过一只罐子，刻上了自己的名字。"}
+  serenus: {name: Serēnus, age: 50, voice: m2, about: "最后一班船的舵手。名字的意思是“晴天”。他怕了三十年暴风雨，一次也没碰上。"}

@@ -1,0 +1,23 @@
+id: pt/word-garrafa
+file: word-garrafa.svg
+title: 'Phosphor: beer-bottle'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a bottle.'
+  vi: 'Biểu tượng: một cái chai.'
+  zh: 图标：一个瓶子。
+people: 'no'
+language: pt
+role: icon
+sha256: 43b9547062f94b9bc51f4eee639fdbb1b2104849a9af6984eadde0c00ffe0679
+retrieved: '2026-12-30'

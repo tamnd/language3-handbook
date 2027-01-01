@@ -20,3 +20,4 @@ people:
   ekiin: {name: Station man, age: 45, voice: m3, about: "He works at the station. He knows every train, and he answers only what you ask."}
   yui: {name: Yui, age: 6, voice: f1, about: "*ゆいちゃん*. She is in the kindergarten of Mr Kumada. She asks why, and then she asks why."}
   risa: {name: Lisa, age: 24, voice: f3, about: "*リサ*. She lives in the house in York and studies Japanese. She hears everything, and she says it."}
+  ogawa: {name: Ogawa, age: 35, voice: m1, about: "*{小川|おがわ}さん*. He writes for a small newspaper. On the phone he is so polite that nobody knows who does what."}
