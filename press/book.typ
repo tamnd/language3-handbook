@@ -460,7 +460,6 @@
   { set par(leading: 0.42em, spacing: 0.5em); x.meaning; if x.example != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.example) } }, ..if x.wide { (grid.cell(colspan: 2, align(center, image(x.icon, width: 100%, height: 15mm, fit: "contain"))),) } else if x.icon != none { (align(horizon, image(x.icon, width: 8mm)),) }))
 // A list in a column has one part for each word, so it can go on in the next column.
 #let wordrows(title: [], qr: none, items: ()) = (narrow(wordhead(title, qr), glue: true), ..items.map(x => narrow(wordrow(x), gap: 0mm, chain: "words"))).flatten()
-
 // ---- Boxes
 
 #let panel(body) = block(width: 100%, breakable: false, spacing: 0pt, body)
@@ -587,7 +586,7 @@
     set par(leading: 0.3em, spacing: 0pt)
     grid(columns: (12mm, 1fr), align: horizon, icon("cards-three", color, size: 9mm), context {
       text(size: 8.6pt, weight: 700, fill: quiet, name)
-      v(under-label(2.6mm, 19pt, title))
+      v(2.6mm)
       big-type(19pt, fill: color, title)
       if gloss != [] { h(3mm); text(size: 10.5pt, fill: quiet, gloss) }
     })
