@@ -210,7 +210,7 @@ Read on 1 January 2027, unless a date stands beside it.
 - **Advice from a lawyer** (10): the court of Busan has lawyers from Monday to Friday, 13:00 to 15:00 ([court of Busan](https://busan.scourt.go.kr/busan/civil_complaint/civil_03/civil_03_01/lawadvice_01.html)). The hour in the office of our district is invented.
 - **The schoolbook of 1948** (11): *바둑이와 철수* begins "이리 와. 이리 와. 바둑아, 이리 와." ([Wikisource](https://ko.wikisource.org/wiki/페이지:바둑이와_철수(국어_1-1)(문교부,_1948).pdf/4)).
 - **갑, 을, 갑질** (12): [Korean Learners' Dictionary](https://krdict.korean.go.kr/). That the names stand in contracts is common knowledge and has no source here.
-- **Not checked yet**: numbers of people who live alone and of fathers who send money abroad (16), what a journalist may keep silent about (17), what a paper of 1983 from a letter writer looked like (23, invented after the style of contracts), what a film company pays for a house (22, so the unit names no usual fee). Each unit reads its sources before it is written.
+- **Not checked yet**: numbers of people who live alone and of fathers who send money abroad (16), what a journalist may keep silent about (17), what a paper of 1983 from a letter writer looked like (23, invented after the style of contracts) and what it is worth (26), what a film company pays for a house (22, so the unit names no usual fee). Each unit reads its sources before it is written.
 - **The bridge of Yeongdo** was not lifted at the end of 2026. No scene needs it.
 - The house, the paper, the novel, the publisher, the radio, the film and all people are invented.
 
