@@ -1,0 +1,34 @@
+name: it-from-vi-a2
+target: it
+learner: vi
+level: A2
+own_name: Italiano
+title: Tiếng Ý cho người Việt
+subtitle: Ai đã thấy cô ấy?
+state: draft
+cover: cover
+# The voices speak clear standard Italian. Nobody speaks dialect. The count speaks as one learns it on the stage.
+narrator: carmela
+about: "Sách này dạy tiếng Ý mà cả nước Ý dùng ngày nay. Điều gì chỉ có ở miền Nam nước Ý, sách ghi rõ. Lecce, Bari, Prato và các bộ phim trong mục “Tối nay ở rạp Futuro” là có thật. Thị trấn Acquasecca, rạp phim ở đó, bộ phim trinh thám năm 1987 và mọi nhân vật là do chúng tôi nghĩ ra."
+people:
+  wen: {name: Wen, age: 26, voice: f2, about: "Cô quê ở Ôn Châu, Trung Quốc. Từ đầu năm nay cô là giám đốc thật của rạp Futuro. Cái gì cô cũng đếm và ghi vào sổ. Việc của người khác, cô quyết rất nhanh."}
+  carmela: {name: Carmela, age: 58, voice: f3, about: "Rạp phim là của cô, quầy cà phê cũng vậy. Phim nào cô cũng khóc, và cô nói đó là do dị ứng. Cô bảo “một phút thôi” thì bạn hãy nhìn đồng hồ."}
+  vito: {name: Vito, age: 68, voice: m1, about: "Ông là thợ cắt tóc. Hỏi ông chuyện hôm nay, ông kể chuyện hôm qua. Ông tìm cây kéo tốt của mình từ năm 1987."}
+  rocco: {name: Rocco, age: 69, voice: m2, about: "Bác chiếu phim. Sau 39 năm, bác đã xuống khỏi buồng chiếu. Bác tìm ra thủ phạm trước, rồi mới tìm bằng chứng."}
+  nico: {name: Nico, age: 11, voice: f1, about: "Cháu của Carmela. Em rang bắp và quay phim mọi thứ bằng điện thoại. Giờ em biết giữ bí mật rồi. Em giữ rất to tiếng."}
+  signora: {name: La signora, age: 63, voice: f3, about: "Khách quen của rạp Futuro, có cái ô đỏ vốn không phải của bà. Chuyện bà không biết, bà cũng kể cho bạn nghe."}
+  farmacista: {name: La farmacista, age: 41, voice: f4, about: "Cô làm ở hiệu thuốc trên quảng trường. Em gái cô không phải là Rosa. Dạo này ngày nào cô cũng phải nói thế."}
+  commessa: {name: La commessa, age: 30, voice: f4, about: "Cô bán áo khoác ở Lecce. Nhìn là cô biết ai làm giám đốc, nhưng có hỏi cô mới nói."}
+  conte: {name: Il conte, age: 84, voice: m3, about: "Aldo Neri, diễn viên. Ông đã chết trong ba mươi hai bộ phim, và nhớ từng cái chết. Tên người thì ông không nhớ."}
+  portiere: {name: Il portiere, age: 52, voice: m1, about: "Ông giữ chìa khoá của một khách sạn nhỏ ở Bari. Gặp ai ông cũng hỏi giấy tờ, và chưa bao giờ làm mất chìa khoá."}
+  controllore: {name: Il controllore, age: 45, voice: m2, about: "Anh soát vé trên chuyến tàu đi Lecce. Với anh, tàu trễ bao lâu cũng là mười phút."}
+  sconti: {name: Sconti, age: 45, voice: m2, about: "Kỹ sư, có cái thước dây. Anh so cái gì với cái gì cũng được, rồi ghi giá bên cạnh."}
+  madre: {name: Lin Mei, age: 52, voice: f3, about: "Mẹ của Wen, sống ở Prato. Bà cũng thích đếm. Bà từng tự hào về một cô giám đốc không có thật, giờ thì bà tự hào về cô thật."}
+  dottore: {name: Il dottore, age: 60, voice: m1, about: "Bác sĩ Lojacono chỉ nói bằng mệnh lệnh, và viết chữ không ai đọc nổi. Cả thị trấn nghe lời ông, trừ ông bá tước."}
+  archivista: {name: L'archivista, age: 49, voice: f4, about: "Chị giữ phim cũ ở Rome. Muốn xem phim thì phải có giấy phép, muốn có giấy phép thì phải gặp chị."}
+  rosa1: {name: Rosa uno, age: 36, voice: f4, about: "Cô bảo mình là Rosa. Cô ra đời ba năm sau khi có bộ phim."}
+  rosa2: {name: Rosa due, age: 55, voice: f1, about: "Cô bảo mình là Rosa. Ai cô cũng đóng được, miễn là có vai."}
+  pina: {name: Pina, age: 39, voice: f4, about: "Thợ sửa ống nước. Cách một bức tường chị vẫn nghe ra giọt nước, và biết tên gần hết các giọt."}
+  porta: {name: La porta, age: 12, voice: f3, about: "Cánh cửa kính của ngân hàng. Nó nói với tất cả mọi người và chẳng nghe ai."}
+  impiegata: {name: L'impiegata, age: 50, voice: f4, about: "Buổi sáng cô làm ở ngân hàng, sau đó cô làm ở bưu điện. Acquasecca nhỏ lắm, mai bạn đi đâu cô cũng biết."}
+  zia: {name: La zia, age: 60, voice: f1, about: "Một người dì của Wen ở Prato. Gặp ai dì cũng hỏi một câu, và năm nào cũng là câu ấy."}
