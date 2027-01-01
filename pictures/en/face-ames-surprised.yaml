@@ -1,0 +1,32 @@
+id: en/face-ames-surprised
+file: face-ames-surprised.svg
+title: 'Notionists: Ms. Ames'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ms. Ames: a woman of 55 with a straight grey bob, a light raincoat and a serious face. The face is surprised.'
+  vi: 'Hình vẽ nét Ms. Ames: người phụ nữ 55 tuổi, tóc bạc thẳng ngang cằm, áo khoác đi mưa sáng màu, nét mặt nghiêm. Vẻ mặt ngạc nhiên.'
+  zh: Ms. Ames（线条画）：五十五岁的女人，灰白直发齐下巴，穿浅色雨衣，神情严肃。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '43'
+  body: '07'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 20860b7fd035cdcf5d0fe002e7a424e5a333df815aec0bce35611cfa61759a38
+retrieved: '2027-01-01'

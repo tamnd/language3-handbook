@@ -1,0 +1,33 @@
+id: it/face-vigile-happy
+file: face-vigile-happy.svg
+title: 'Notionists: the town policeman'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the town policeman: a man of 40 with a white cap, a short beard, a jacket and a whistle, who knows a rule against everything. The face is happy.'
+  vi: 'Hình vẽ nét anh cảnh sát thị trấn: người đàn ông 40 tuổi, đội mũ kê pi trắng, râu ngắn, mặc áo vest, đeo còi, chuyện gì cũng có luật cấm. Vẻ mặt vui.'
+  zh: 市政警察（线条画）：四十岁的男人，戴白色制服帽，短胡子，穿制服外套，挂着哨子，什么事都能找出一条禁令。表情高兴。
+people: 'no'
+language: it
+role: face
+mood: happy
+options:
+  hair: '18'
+  body: '16'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '02'
+sha256: bcf471d1e25bb950519211fc0acf127247c9be0a88081379f862fc30f163bcd1
+retrieved: '2027-01-01'

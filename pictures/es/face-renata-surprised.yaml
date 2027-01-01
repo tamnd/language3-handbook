@@ -1,0 +1,33 @@
+id: es/face-renata-surprised
+file: face-renata-surprised.svg
+title: 'Notionists: Renata'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a pencil; own drawing of a laptop; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Renata: a woman of 35 with a short straight bob, a pencil behind her ear, round glasses and a laptop. The face is surprised.'
+  vi: 'Hình vẽ nét Renata: người phụ nữ 35 tuổi, tóc đen thẳng ngắn, cài bút chì bên tai, đeo kính tròn, ôm máy tính xách tay. Vẻ mặt ngạc nhiên.'
+  zh: Renata（线条画）：三十五岁的女人，黑色短直发，耳边别着铅笔，戴圆眼镜，抱着笔记本电脑。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '43'
+  body: '14'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 0617540556c6ce6fc678f9e1d8c75ead15ef1eb210a82a02191821b55ed12ff0
+retrieved: '2027-01-01'
