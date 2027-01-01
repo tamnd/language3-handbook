@@ -1,0 +1,32 @@
+id: de/body-yilmaz
+file: body-yilmaz.svg
+title: 'Notionists: Doktor Yılmaz'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope
+width: 1413
+height: 1401
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Doktor Yılmaz: a woman of 45 with long black hair, a white coat and a stethoscope.'
+  vi: 'Hình vẽ nét Doktor Yılmaz: người phụ nữ 45 tuổi, tóc đen dài, mặc áo blouse trắng, có ống nghe.'
+  zh: Doktor Yılmaz（线条画）：四十五岁的女人，黑色长发，穿白大褂，挂着听诊器。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '23'
+  body: '16'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: d2bede04ceb94cf4188588efa46d5718f3ddce4a669308853164a9ae075a71b6
+retrieved: '2027-01-01'

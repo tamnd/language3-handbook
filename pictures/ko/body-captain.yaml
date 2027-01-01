@@ -1,0 +1,33 @@
+id: ko/body-captain
+file: body-captain.svg
+title: 'Notionists: the captain'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a paint brush; own drawing of a cap
+width: 1340
+height: 1482
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the captain: a man of 70 with a cap, white hair, a short white beard, a dark jacket and a paint brush.'
+  vi: 'Hình vẽ nét ông thuyền trưởng: người đàn ông 70 tuổi, đội mũ, tóc bạc, râu bạc ngắn, áo khoác sẫm màu, cầm cọ vẽ.'
+  zh: 老船长（线条画）：七十岁的男人，戴着帽子，白头发，短短的白胡子，穿深色外套，拿着画笔。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '54'
+  body: '10'
+  nose: '20'
+  brows: '13'
+  eyes: '05'
+  lips: '22'
+  beard: '02'
+sha256: df78c4705cca882c6679cd6d732b81b53dbf2ed10c8e49091248c25fce392621
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: la/face-simplicia
+file: face-simplicia.svg
+title: 'Notionists: Simplicia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of the clothes; own drawing of two plaits with bows
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Simplicia: a girl of 10 with a dark plait and a tunic, who holds up a finger to ask something.'
+  vi: 'Hình vẽ nét Simplicia: cô bé 10 tuổi, tóc đen tết bím, mặc áo dài La Mã, giơ một ngón tay để hỏi.'
+  zh: Simplicia（线条画）：十岁的女孩，梳着黑色的辫子，穿古罗马长衣，举着一根手指要提问。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '02'
+  body: tunic
+  nose: '03'
+  brows: 08
+  eyes: '05'
+  lips: '23'
+sha256: 49da004113d0f43c6273e6daa232d65aab765f8f1108a51cf95de7089df16b05
+retrieved: '2027-01-01'

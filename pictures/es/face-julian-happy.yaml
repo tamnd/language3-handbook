@@ -1,0 +1,33 @@
+id: es/face-julian-happy
+file: face-julian-happy.svg
+title: 'Notionists: Julián Paz'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a bunch of keys
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Julián Paz: a man of 33 with short black hair, a thin moustache, a jacket and the keys of a house. The face is happy.'
+  vi: 'Hình vẽ nét Julián Paz: người đàn ông 33 tuổi, tóc đen ngắn, ria mép mỏng, mặc áo vest, cầm chùm chìa khóa nhà. Vẻ mặt vui.'
+  zh: Julián Paz（线条画）：三十三岁的男人，黑色短发，薄薄的小胡子，穿西装，拿着一串房子的钥匙。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '52'
+  body: '16'
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '05'
+sha256: 9cf1916c2086d3f72d8d36cb578c6b5f2acce1c3b9be7357fc74f4d471e6fd31
+retrieved: '2027-01-01'

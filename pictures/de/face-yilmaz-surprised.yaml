@@ -1,0 +1,32 @@
+id: de/face-yilmaz-surprised
+file: face-yilmaz-surprised.svg
+title: 'Notionists: Doktor Yılmaz'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Doktor Yılmaz: a woman of 45 with long black hair, a white coat and a stethoscope. The face is surprised.'
+  vi: 'Hình vẽ nét Doktor Yılmaz: người phụ nữ 45 tuổi, tóc đen dài, mặc áo blouse trắng, có ống nghe. Vẻ mặt ngạc nhiên.'
+  zh: Doktor Yılmaz（线条画）：四十五岁的女人，黑色长发，穿白大褂，挂着听诊器。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+options:
+  hair: '23'
+  body: '16'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 70912e198ab836b581bd5c031bf81920e70042edb71f1ae08d71db7d7dd3e8fb
+retrieved: '2027-01-01'
