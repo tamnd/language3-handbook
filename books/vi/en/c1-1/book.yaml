@@ -21,3 +21,4 @@ people:
   churre: {name: Chú rể, voice: m1}
   mecodau: {name: Mẹ cô dâu, voice: f3}
   bachure: {name: Ba chú rể, voice: m2}
+  karaoke: {name: Anh Vang, age: 48, voice: m1, about: "Chủ quán karaoke Vang Vang. Anh nói gì cũng nghe như đang cầm micro. Anh chưa hề nghĩ giọng mình lớn."}
