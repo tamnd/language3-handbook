@@ -123,6 +123,6 @@ January, and it rains.… => Tháng Giêng, trời mưa. Cả quán chỉ có m�
 (TES-tis) => (TES-tis)
 (NAHR-roh) => (NAR-rô)
 (KWEE-dam, KWAI-dam) => (KWI-đăm, KWAI-đăm)
-In court => Ở tòa
+In court => Ở toà
 Felix paints => Fēlīx vẽ
 describe a person => tả một người
