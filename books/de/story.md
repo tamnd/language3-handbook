@@ -82,7 +82,7 @@ Each unit has at most one such note, with the title **Elsewhere**. Take it from 
 
 The story is in **Lindenau**, a quarter in the west of Leipzig. The quarter is real. It had many factories, lost most of them after 1990 and has grown again since about 2000. The *Bäckerei Lindner*, the street *Mondgasse* (Moon Lane) and all people are invented. Say so in the book. Do not use the name of a real bakery.
 
-- *Mondgasse 7* has the shop on the street, the bakehouse behind it, and between both a small passage with the house door, *die Haustür*. Frau Schulz lives at *Mondgasse 9*. The tram stop is at the end of the lane.
+- *Mondgasse 7* has the shop on the street, the bakehouse behind it, and between both a small passage with the house door, *die Haustür*. Frau Schulz lives at *Mondgasse 9*. The bus stop is at the end of the lane.
 - Leipzig was in the GDR until 1990. Frau Schulz learned her job there. Mai's aunt came from Vietnam to work there in the 1980s, as many people did. The book says such a thing in one plain line, with a source, and only when the story needs it. No line about "the East", no nostalgia, no pity.
 - A person who came from another country has a job, a joke and a will. Nobody is "integrated" and nobody is thankful all day.
 - Mai is a helper on trial. She wants to learn the trade. Do not describe a visa or a rule for it: we have not read the rules.
@@ -98,7 +98,7 @@ The story is in **Lindenau**, a quarter in the west of Leipzig. The quarter is r
 
 Units 18 and 19 are both on Saturday 20 September, the first at noon and the second in the evening.
 
-A day at the bakery: Herr Kowalski begins at half past three, Mai at four, Jana at half past five. The shop opens at six. Amara comes at six, Ionuț at half past six, Frau Schulz at seven. Work ends at noon.
+A day at the bakery: Herr Kowalski begins at half past three, Mai at four, Jana at half past five. The shop opens at six. Amara comes at six, Ionuț at half past six, Frau Schulz at seven. Work ends at noon. In the night Frau Schulz wakes up at two, and she is at the oven a little after half past two.
 
 ## The people
 
