@@ -135,9 +135,9 @@ def strings_of(pairs, needs, words, every, long):
     """The lines for the strings. A key with different values has one line for each cell, in their order."""
     by = {}
     for c, value in pairs:
-        by.setdefault(key_of(c), []).append((c, value))
+        by.setdefault((key_of(c), c.sort == "v"), []).append((c, value))
     out, shared = {}, []
-    for key, xs in by.items():
+    for (key, voice), xs in by.items():
         values = [SAME if x == c.text else x for c, x in xs]
         if all(c.shared and needs.string(c) for c, _ in xs) and len(set(map(str, values))) == 1:
             value = xs[0][1]
@@ -151,7 +151,7 @@ def strings_of(pairs, needs, words, every, long):
         while len(values) > 1 and values[-1] == values[-2]:
             values.pop()
         name = key if long else edition.short(key, every)
-        out[key] = [name if x is SAME else f"{name} => {x[0] if isinstance(x, list) else x}".rstrip() for x in values]
+        out[key, voice] = [name if x is SAME else f"{name} => {x[0] if isinstance(x, list) else x}".rstrip() for x in values]
     return [line for lines in out.values() for line in lines], shared
 
 

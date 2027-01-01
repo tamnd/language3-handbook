@@ -1,0 +1,74 @@
+Lá thư tháng Ba, và… => 三月的信，和早就发生的事
+kể việc đã xảy ra trước… => 说一件事之前的事：*había llegado*
+nói về nỗi nhớ, tuổi… => 聊聊想家、年老和习惯
+đọc một truyện dài… => 读一篇长一点的故事，看懂里面的人
+Tôi không nghĩ là nó… => 我看它放不下。
+Có thể là đắt. => 可能很贵。
+Cô ấy hỏi tôi có sợ không. => 她问我怕不怕。
+Tôi đã ăn sáng rồi. => 我已经吃过早饭了。
+Es agosto. En Huế,…
+Con nghe tiếng bước… => 你听见脚步声了吗？是邮递员。
+bước chân => 脚步
+Có thư của con không ạ? => 有我的信吗？
+Không. Có thư thì bác… => 没有。有信的时候，他走得快。
+Thư đi từ tháng Ba cơ mà! => 三月就寄出来了！
+Xa lắm chứ. Kể lại… => 路远嘛。风的事，再给我讲一遍。
+khoảng cách => 距离
+chuyện cơn gió => 风的那件事
+Đầu tiên nó cuốn cái… => 先是吹走一顶帽子，然后是一张地图。
+Rồi cái chìa khóa. => 还有钥匙。
+Vâng, rồi... Bà ơi,… => 对，还有……奶奶，钥匙的事，我没跟你讲过啊。
+(trước đó) chưa kể => （之前）没讲过
+Chưa à? Chắc tại tuổi già. => 没有吗？大概是老了。
+tuổi già => 老年
+Tuổi già thì quên.… => 人老了会忘事，可不会猜事啊。
+Vào đi. Canh chín rồi. => 进来吧。汤好了。
+ngăn kéo => 抽屉
+ghế bập bênh => 摇椅
+giấu => 藏
+thừa kế => 继承
+cháu (của ông bà) => 孙女，孙子
+trí nhớ => 记性，记忆
+thị lực => 视力
+niềm tự hào => 骄傲，自豪
+nỗi nhớ => 想家，思念
+thói quen => 习惯
+quen với => 对……习惯了
+đã (từ trước) => （那时）已经
+đến => 到了
+*Había* + *llegado*:… => 过去的两件事，先发生的用 *había* + *llegado*，词尾总是 *-o*。单背：*abierto, dicho, escrito, hecho, visto*。
+Hà llegó cansada a Huế.
+Thế lá thư tháng Ba… => 三月那封信呢？
+Chưa thấy. Chị nói… => 没影儿。我小点声，这儿晚上十一点了。奶奶在摇椅上睡着了，窗边点着灯。
+Bên ấy cũng có à? Có… => 那边也有灯？有影子吗？
+Có một. Bà chị đấy. => 有一个，是我奶奶。
+Sao bà để đèn ạ? => 她为什么留着灯？
+Bà bảo đó là thói quen.… => 她说是习惯，从她妈妈那儿继承来的。
+Chẳng ai để đèn chỉ… => 没有人只因为习惯就留一盏灯。
+Mắt bà kém, nhưng nghe… => 她眼睛不好，可一听脚步，就知道是谁。
+Chị nói nghe tự hào ghê. => 听你说得真自豪。
+Chị thừa kế cả cái đó. => 这个我也继承了。
+Thế tháng Chín thì… => 那九月呢？离得这么远，你会习惯吗？
+Không. Chị đã quen… => 不会。我已经习惯过一次了。那是个错误。
+"Bà thừa kế cái ghế… => “这把摇椅是我妈妈传给我的。”
+"Bà không quen với… => “我用不惯电话。”
+"Khi bà dậy, con bé… => “我起床的时候，她已经走了。”
+Ngăn kéo thứ ba => 第三个抽屉
+chính chị => 她自己
+mềm => 柔软的
+Bà bảo thư chưa đến. => 奶奶说，信还没到。
+Tôi không nghĩ là cái… => 我看那把摇椅放不下。
+Có thể cháu gái bà… => 可能她孙女想家了。
+Tôi thừa kế một món nợ. => 我继承了一笔债。
+*De mi abuelo heredé un… => *De mi abuelo heredé un ábaco chino. Mi mamá lo había escondido en un cajón. Mi abuelo lo había usado cuarenta años en su tienda, y nunca había perdido un peso. Yo uso el teléfono, y siempre me faltan dos.*
+**Trong tiếng Tây Ban… => **西班牙语里，生孩子是“送到光里”。** *Dio a luz a una niña*：她生了一个女儿。要说 *a luz*，不说 *a la luz*。
+Wiktionary: [dar a… => Wiktionary，[dar a luz](https://en.wiktionary.org/wiki/dar_a_luz)，[gafas](https://en.wiktionary.org/wiki/gafas)。
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Cuando llegué, el camión ya salió.
+why: 车先开走的，用 *había*。
+yes: Cuando llegué, el camión ya había salido.
+:::
