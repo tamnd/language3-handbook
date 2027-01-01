@@ -6,3 +6,4 @@ face-david: {show: "a drawn man of 64 from the USA with a grey beard and glasses
 face-grandma: {show: "a drawn woman of 86 from the USA with white hair, a flower brooch and a small hat", search: [drawing]}
 face-guard: {show: "a drawn man of 60 in the uniform of a guard with a flat cap and a torch", search: [drawing]}
 face-waiter: {show: "a drawn man of 25 in the black apron of a waiter with a small notebook", search: [drawing]}
+face-music: {show: "a drawn woman of 51 who leads a choir, with short black hair, a red scarf and a small stick in her hand", search: [drawing]}

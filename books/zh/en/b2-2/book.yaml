@@ -32,3 +32,4 @@ people:
   waiter: {name: 服务员 fúwùyuán, voice: m1}
   police: {name: 民警 mínjǐng, voice: m2}
   machine: {name: 机器 jīqì, voice: f3}
+  music: {name: 何老师 Hé lǎoshī, age: 51, voice: f2, about: "She leads a choir of forty people in Nanning. She can hear half a tone through a wall."}
