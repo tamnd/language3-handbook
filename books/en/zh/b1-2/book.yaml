@@ -1,35 +1,12 @@
 name: en-from-zh-b1-2
-target: en
 learner: zh
-level: B1
-own_name: English
 title: 写给中文读者的英语
 subtitle: 谁在墙上写了字？
-state: draft
-cover: cover
-# The voices speak American English (General American), also for Linh and Wei. The spelling is American too.
-english: en-US
-narrator: ruth
-about: "本书教美国英语：拼写、音标和所有人物的录音都是美国的。Cedar Bend 小镇和书里的人物都是虚构的。这是第四册，接着 B1 的第一册往下讲。说明用浅显的英语写，需要的地方才用中文。"
+about: 本书教美国英语：拼写、音标和所有人物的录音都是美国的。Cedar Bend 小镇和书里的人物都是虚构的。这是第四册，接着 B1 的第一册往下讲。说明用浅显的英语写，需要的地方才用中文。
 people:
-  linh: {name: Linh, age: 33, voice: f2, about: "会计，也是餐馆的老板。妈妈回岘港了，Karen 靠窗的那把椅子，马上就轮到她坐。她还是不太会说“不”。"}
-  sam: {name: Sam, age: 25, voice: m1, about: "厨师，也是餐馆的老板，和 Linh 合伙。他想换一间新厨房，可是那面旧墙正好挡着。"}
-  wei: {name: Wei, age: 38, voice: m2, about: "九路公交车司机，成都人，一边开车一边唱歌。Theo 那辆车上的小船是他画的，他说谁也猜不出来。"}
-  ruth: {name: Ruth, age: 60, voice: f1, about: "她在这家餐馆干了三十年，就住在楼上。谁的名字到了她笔下，都会写错。她不老。"}
-  karen: {name: Karen, age: 46, voice: f3, about: "Linh 的上司，每一条规定都背得出。今年秋天，她要回纽约陪年老的父亲。"}
-  kofi: {name: Kofi, age: 35, voice: m3, about: "护士，加纳人。一面老墙上忽然冒出了他的名字，那面墙可比他老得多。"}
-  frank: {name: Frank, voice: m3}
-  nora: {name: Nora, voice: f1}
-  host: {name: The host, voice: m2}
-  machine: {name: The machine, voice: f3}
-  agent: {name: The agent, voice: m3}
-  vy: {name: Vy, voice: f1}
-  hien: {name: Mrs. Hiền, voice: f1}
-  tourist: {name: The tourist, voice: f3}
-  librarian: {name: The librarian, voice: f3}
-  bell: {name: Mrs. Bell, voice: f1}
-  app: {name: The app, voice: f3}
-  szabo: {name: Mr. Szabó, voice: m3}
-  hart: {name: Mr. Hart, voice: m2}
-  theo: {name: Theo, voice: m3}
-  father: {name: Karen's father, voice: m2}
+  linh: {about: 会计，也是餐馆的老板。妈妈回岘港了，Karen 靠窗的那把椅子，马上就轮到她坐。她还是不太会说“不”。}
+  sam: {about: 厨师，也是餐馆的老板，和 Linh 合伙。他想换一间新厨房，可是那面旧墙正好挡着。}
+  wei: {about: 九路公交车司机，成都人，一边开车一边唱歌。Theo 那辆车上的小船是他画的，他说谁也猜不出来。}
+  ruth: {about: 她在这家餐馆干了三十年，就住在楼上。谁的名字到了她笔下，都会写错。她不老。}
+  karen: {about: Linh 的上司，每一条规定都背得出。今年秋天，她要回纽约陪年老的父亲。}
+  kofi: {about: 护士，加纳人。一面老墙上忽然冒出了他的名字，那面墙可比他老得多。}
