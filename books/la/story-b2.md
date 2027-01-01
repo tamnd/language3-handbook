@@ -106,6 +106,26 @@ The writer of units 7 to 18 keeps to these facts.
 - **Voices.** `book.yaml` has the people of units 1 to 6. Add Blanda (f1 or f3), Iūcundus, Candidus and Placidus there when they come. Two people with one voice do not speak in one talk.
 - **No early use.** A word of a later unit may not stand in an earlier one without a gloss: look at *clāmor, vōx magna et clāra, pulsō, cupiō, iūdicium, respōnsum, doleō*.
 
+## Checked for units 13 to 18
+
+I opened these places on the Latin Library before I wrote the units, and read around them.
+
+- **The judge (units 15 to 17).** The question at the end is not "was the will good?" but "does the heir owe her the freedom?" For that Rome had its own judge: a praetor for trusts. Claudius made two of them, and Titus took one away (Pomponius, Digest 1.2.2.32). So Placidus is a *praetor*, and the units may say so for the year 132. Who sat in other trials about freedom I still do not know, and no unit says it.
+- **The judgement (unit 17).** A decree of the Senate under Trajan, so before our year: the praetor calls the heirs and says if the freedom is owed. If they do not come, she is free all the same (Digest 40.5.26.7). Pius comes.
+- **Whose freedwoman is she?** A person whom the heir frees because of a trust is the freedwoman of the heir, and not of the dead man (Gaius 2.266). So the law makes Pius her patron. She has lost the uncle and got the nephew.
+- **"Lībera estō"** is the form for a will (Gaius 2.267). In unit 17 Pius says the words of his uncle aloud. This is ours. Before a praetor one freed a slave with a touch of the rod (*vindicta*), and the praetor could do it on his way to the bath (Digest 40.2.7).
+- **If the votes are equal,** or the witnesses, the judge speaks for freedom (Digest 40.1.24). The first half is from the lex Iunia Petronia, the second has no date. One praetor does not need it, so it stands only in a culture note.
+- **While the trial goes on** she counts as free: Digest 40.12.24 says it so.
+- **The second time for Tacita (unit 18).** One could free a person *inter amicos*, among friends, without a judge (Gaius 1.41 and 1.44). The freedom was a smaller one than before a praetor (Gaius 1.17 and 1.22). No unit says that the first time was not good, and Hilara does it "to be sure".
+- **The archive.** A will was opened before its witnesses, copied, sealed again and put into the archive, so that one could find the first one if the copy was lost (Sentences of Paulus 4.6.1). I read this in the English of Scott and not in Latin.
+- **For Archias.** The archive of Heraclea burned in the Italian war, and everybody knew it (8). The words on books as a friend for all ages are in 16. The archive of Iūcundus does not burn. In unit 14 Vērus only shouts so, people come with water, and Iūcundus must take out each chest to dry it. This is how the second tablet is found in unit 16.
+- **On duties 3.50 to 57.** The plan had only 50 to 53. Cicero decides in 57: to be silent is not yet to hide, but it is if you want the others not to know it, for your own gain, and it matters to them. Unit 15 needs this line.
+- **Cui bono** is not Cicero's own: he takes it from the judge Lucius Cassius (For Roscius 84).
+- **The shaking hand.** Cicero writes to Tiro, who is ill: *Accepi tuam epistulam vacillantibus litterulis, nec mirum, tam gravi morbo* (To his friends 16.15). It is the real text of unit 17.
+- **The feast of Vesta.** Fasti 6.311 and 347 have the donkeys, the bread and the mills that stand still. In 324 Silenus comes, "although nobody had called him". Vērus is in good company.
+
+**What these units say, for the second book.** Pius knows the first name of Hilara: *Litugena*. He is 45, and as a boy of seven he saw her, eight years old, laugh at the table of his uncle. The joke of Facētus: he knocks at a nut, asks *Estne dominus domī?*, breaks it, eats it and says *Iam nōn est*.
+
 ## The units of the second book
 
 | Unit | What happens | Pattern | New words | Covers |

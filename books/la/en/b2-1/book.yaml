@@ -21,3 +21,9 @@ people:
   marcellus: {name: Mārcellus, age: 28, voice: m1, about: "He bakes bread near the harbour. He is the only one in the book whose name means nothing special. A thousand men have it."}
   pius: {name: Pius, age: 45, voice: m2, about: "He is a polite man from Rome, and his name means dutiful. He really is: that is the trouble."}
   facundus: {name: Facundus, age: 55, voice: m1, about: "He is the best advocate in Ostia. His name means eloquent. He says three words a day."}
+  festus: {name: Fēstus, age: 52, voice: m2, about: "He keeps rooms in Rome. His name means merry. His mice have moved out, and the guests ask why."}
+  blanda: {name: Blanda, age: 22, voice: f3, about: "She works in the archive of her father. Her name means charming. She tells everybody the truth, and so few people come twice."}
+  iucundus: {name: Iūcundus, age: 52, voice: m2, about: "He keeps the archive, and his name means pleasant. He has one word for everybody, and it is: tomorrow."}
+  lentulus: {name: Lentulus, age: 11, voice: m1, about: "He is a boy from the streets of Rome, and he knows them all. His name means rather slow. Nobody talks faster."}
+  candidus: {name: Candidus, age: 38, voice: m2, about: "He is the advocate of Pius. His name means spotless, and his toga is. He knows something, and he waits for a question."}
+  placidus: {name: Placidus, age: 60, voice: m1, about: "He is the judge. His name means calm. He has thrown a stylus at eleven advocates."}
