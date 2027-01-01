@@ -38,6 +38,10 @@ class Lesson(unittest.TestCase):
     def test_inline(self):
         self.assertEqual(lesson.plain("Say *{日本|にほん}* **now**, ___!"), "Say 日本 now,  !")
 
+    def test_a_link_with_brackets_in_its_address(self):
+        url = "https://it.wikipedia.org/wiki/Ben-Hur_(film_1959)"
+        self.assertEqual(lesson.inline(f"See [Ben-Hur]({url}) (1959)."), [("text", "See "), ("link", ("Ben-Hur", url)), ("text", " (1959).")])
+
     def test_exercise(self):
         intro, items, answers, bank, heard = lesson.task_parts(["Choose.", "bank: a / b", "1. ___ x", "2. y", "= 1. a", "= 2. b"])
         self.assertEqual((intro, items, answers, bank, heard), (["Choose."], ["___ x", "y"], ["1. a", "2. b"], ["a", "b"], []))

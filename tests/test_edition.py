@@ -187,6 +187,30 @@ class Files(unittest.TestCase):
         needs = edition.Needs({"level": "B1", "base": "vi"}, "ko")
         self.assertEqual([needs.string(edition.Cell(x, "f")) for x in ("*국이 탔어요* (cháy)*.*", "*국이 탔어요.* 국")], [True, False])
 
+    def test_glosses_go_only_to_the_line_of_a_voice(self):
+        self.write("books/es/en/a1/01.md", CORE.replace("*Es mi casa.*", "*Sí.*").replace("1. *Hola* ___", "1. *Sí.*"))
+        m = self.merged(STRINGS + "*Sí.* => sí = vâng\n")
+        for line in ("leo: Sí. | Vâng. | sí = vâng", "la casa (KA-xa) | nhà | *Sí.* | word-casa", "1. *Sí.*"):
+            self.assertIn(line, m.text.split("\n"))
+        m = self.merged(STRINGS + "*Sí.* => Có.\n*Sí.* => sí = vâng\n")      # one line for the exercise, and one for the voice
+        for line in ("leo: Sí. | Vâng. | sí = vâng", "1. Có."):
+            self.assertIn(line, m.text.split("\n"))
+        self.assertIn("1. *Sí.* (sí = vâng)", self.merged(STRINGS + "*Sí.* => *Sí.* (sí = vâng)\n").text)      # a text with a gloss behind it
+        self.assertIn("another cell", self.merged(STRINGS + "*Ana* => ana = A Na\n").stale[0][1])
+
+    def test_short_cells_of_the_base_language_need_a_string(self):
+        head = HEAD | {"level": "B1"}
+        self.write("books/es/en/b1-1/book.yaml", split.head_text(head))
+        self.write("books/es/en/b1-1/01.md", CORE + "\n| house | Casa |\n| --- | --- |\n| *casa* | Yes |\n\n::: real chat | Ana\nSí. | me\n:::\n\n::: words\nel guía, *m* or *f* (GEE-a) | one house or two\n:::\n\n::: culture One *casa*\nText.\n:::\n\n::: can\nyes or no | Casa\n:::\n")
+        self.write("books/es/vi/b1-1/book.yaml", "name: es-from-vi-b1-1\nlearner: vi\n")
+        (_, lines), = edition.needed(pathlib.Path("books/es/vi/b1-1"), ["01"])
+        self.assertTrue({"house => ", "Yes => ", "el guía, *m* or *f* => ", "One *casa* => ", "yes or no => "} <= set(lines))
+        self.assertFalse({"Casa => ", "me => "} & set(lines))
+
+    def test_one_word_by_chance_says_nothing(self):
+        needs = edition.Needs({"level": "B1"}, "es", frozenset({"do", "once"}))
+        self.assertEqual([needs.string(edition.Cell(x, "f")) for x in ("Son las once de la noche.", "habl**o** ahora", "Once (*una vez*)", "Dilo otra vez, muy despacio. (do it)")], [False, False, True, True])
+
     def test_one_form_for_a_unit(self):
         self.merged()
         self.write("books/es/vi/a1/01.md", CORE)

@@ -44,7 +44,7 @@ One paragraph is one line. `## skill: Title` starts a step of the unit, for exam
 | `_word_` | italic text |
 | `{日本\|にほん}` | the reading above the signs |
 | `___` | a gap to fill |
-| `[text](https://...)` | a link |
+| `[text](https://...)` | a link; its address can have a pair of brackets |
 
 Lists start with `- ` or `1. `. A table is a normal Markdown table.
 
