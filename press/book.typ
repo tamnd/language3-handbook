@@ -560,7 +560,7 @@
 #let more-page(unit: 1, color: black, name: [], title: [], gloss: [], groups: (), ask: [], xs: ()) = tight => {
   // The rows of each group, as (gap above, body, height). The first row has the title of its group.
   let rows = groups.map(g => {
-    let head = { wordhead({ g.title; if g.gloss != [] { h(2mm); text(font: sans, size: 9pt, weight: 400, fill: quiet, g.gloss) } }, none); for p in g.phrases { block(above: 2mm, below: 1mm, text(size: 9.4pt, p)) } }
+    let head = { wordhead({ g.title; if g.gloss != [] { h(2mm); text(font: sans, size: 9pt, weight: 400, fill: quiet, g.gloss) } }, none); for p in g.phrases { block(above: 2mm, below: 1mm, text(size: 9.4pt, p)) }; if g.phrases.len() > 0 { v(1.2mm) } }
     for (i, x) in g.items.enumerate() {
       let row = wordrow(x, pad: if tight { 1mm } else { 1.75mm })
       if i == 0 { row = block(spacing: 0pt, { block(spacing: 0pt, width: 100%, head); row }) }

@@ -420,8 +420,8 @@ class Pages(unittest.TestCase):
 
     def test_each_line_of_book_yaml_has_a_reader(self):
         """An old or misspelled line does nothing, and nobody sees it."""
-        for folder in [*(ROOT / "books").glob("*/*/*"), *(ROOT / "tests/books").glob("*/*/*")]:
-            self.assertEqual(set(yaml.safe_load((folder / "book.yaml").read_text(encoding="utf-8"))) - check.LINES, set(), folder)
+        for file in [*(ROOT / "books").glob("*/*/*/book.yaml"), *(ROOT / "tests/books").glob("*/*/*/book.yaml")]:
+            self.assertEqual(set(yaml.safe_load(file.read_text(encoding="utf-8"))) - check.LINES, set(), file)
 
     def test_a_mark_of_a_title_has_its_own_room(self):
         """A mark above or below a letter touches neither the label above the title nor the next line of it. A title without such marks stays as it was."""
