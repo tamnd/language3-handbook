@@ -310,6 +310,12 @@ Opened in January 2027. All people, newspapers, firms and sums in the story are 
 - **The rule that turned round**: in 1796 the Academy called only *le* right for a masculine object. It began to accept *lo* in 1854, and today it tolerates *le vi* for one man ([Leísmo](https://es.wikipedia.org/wiki/Le%C3%ADsmo)). Unit 29.
 - **People in another country**: about 300 million people, 3.7 percent ([Our World in Data](https://ourworldindata.org/migration)). The page of the United Nations did not open. The comedy of 1988: [Ni de aquí, ni de allá](https://es.wikipedia.org/wiki/Ni_de_aqu%C3%AD,_ni_de_all%C3%A1). Unit 30.
 - **Not opened**: a page of the rules on weddings outside the office in Mexico City (17, 18), and a page on rents in the quarter (9).
+- **One hundred years of radio** and **summer time**: [Radio en México](https://es.wikipedia.org/wiki/Radio_en_M%C3%A9xico). Mexico had summer time from 7 April 1996 to 2022 ([Horario de verano](https://es.wikipedia.org/wiki/Horario_de_verano)). The gerund names what happens at the same time or before, not later ([Gerundio](https://es.wikipedia.org/wiki/Gerundio)). Unit 31.
+- **A record that is read by photographs**: [IRENE](https://en.wikipedia.org/wiki/IRENE_(technology)). Spoken letters on discs by the post of Argentina, from 1939: [Fonopost](https://en.wikipedia.org/wiki/Fonopost). Unit 32.
+- **Rest for the voice**: [Whispering](https://en.wikipedia.org/wiki/Whispering) and [Vocal rest](https://en.wikipedia.org/wiki/Vocal_rest). Unit 33.
+- **The first paid advertisement on the radio**: [Queensboro Corporation](https://en.wikipedia.org/wiki/Queensboro_Corporation). Unit 34.
+- **One man with many voices**: [Mel Blanc](https://en.wikipedia.org/wiki/Mel_Blanc). *En directo* in Spain is *en vivo* in Latin America ([Wiktionary](https://en.wiktionary.org/wiki/en_directo)). Unit 35.
+- **How many people speak Spanish**: Instituto Cervantes, [Anuario 2025](https://cvc.cervantes.es/lengua/anuario/anuario_25/presentacion.htm). Unit 36.
 
 ## Not to do
 
