@@ -1,0 +1,23 @@
+id: km/word-aan
+file: word-aan.svg
+title: 'Phosphor: book-open'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an open book.'
+  vi: 'Biểu tượng: quyển sách đang mở.'
+  zh: 图标：一本打开的书。
+people: 'no'
+language: km
+role: icon
+sha256: 8c085ebf51ca8a3e2420d96d4e32b1597dc78b9663baf162628a9010d168633c
+retrieved: '2026-12-30'
