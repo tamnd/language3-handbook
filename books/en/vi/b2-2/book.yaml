@@ -34,3 +34,4 @@ people:
   tess: {name: Tess, voice: f3}
   gus: {name: Gus, voice: m2}
   marsh: {name: Mr. Marsh, voice: m1}
+  ames: {name: Ms. Ames, voice: f1}
