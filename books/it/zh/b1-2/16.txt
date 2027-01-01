@@ -1,0 +1,64 @@
+Two columns, and a choice => 两栏，一个选择
+weigh two plans => 权衡两个打算
+say what something is for => 说清楚做一件事的目的
+turn down an offer… => 礼貌地谢绝一份工作
+I dedicate it to you.… => 这首歌献给你。（*la canzone, tu*）
+Please sit down! (*Lei*) => 请坐！（*Lei*）
+In spite of the heat,… => 尽管天热，他还是戴着帽子。
+When I got there, she'd… => 我到的时候，她已经走了。
+*Questa è di Torino. "Le offriamo… => l'incarico = 职位; definitivo = 长期的
+the post, the task => 职位，任务
+*Il doppio. E in sala… => il doppio = 两倍
+(SHEHL-tah) => (SHEL-ta)
+the choice => 选择
+the advantage => 好处，优点
+the disadvantage => 坏处，缺点
+the column => 栏，柱子
+(een-KAH-ree-koh) => (in-KA-ri-ko)
+final, permanent => 最终的；长期的
+(deh-CHEE-dehr-see) => (de-CHI-der-si)
+to make up one's mind => 下决心，拿定主意
+(reem-PYAHN-jeh-reh) => (rim-PIAN-je-re)
+to regret => 后悔，惋惜
+the tie, the bond => 纽带，情分
+(rah-DEE-chee) => (ra-DI-chi)
+to put down roots => 扎根
+for a long time => 很久
+If I stay, I'll earn less. => 留下的话，我挣得少。
+If I leave, I'll miss… => 走的话，我会想你们的。
+If you make up your… => 你要是决定了，就告诉我！
+I'm telling you so that you know. => 我告诉你，好让你知道。
+Decide before it's late. => 趁还不晚，快决定吧。
+I'm staying, even though… => 虽然热，我还是留下。
+*Perché* with a purpose… => *Perché* 表示“好让”，用 *sappia*；表示“因为”，用 *sai*。*Anche se* 后面说的是事实。
+*Io una volta ho chiesto,… => dire di no = 拒绝
+The voice goes up at… => *se* 那半句，结尾往上扬；后半句落下来。
+One word only => 只有一个词
+*Alle tre di notte è sceso… => il pigiama = 睡衣
+*"Se parto, rimpiango questo… => nella loro lingua = 用他们自己的话
+*Il nonno ha risposto in… => unica = 唯一的; la sentiva = 他听见它
+*"Fra un attimo", ha detto.… => si è tolta = 她摘下了
+I'm telling you so that you know. (*tu*) => 我告诉你，好让你知道。（*tu*）
+I've made up my mind. => 我决定了。
+A job for life => 一辈子的工作
+A *posto fisso* is… => *Posto fisso* 就是铁饭碗。喜剧片 *Quo vado?*（2016）里有个人，为了保住饭碗，调到哪儿他都去。意大利人买票看他，花了大约六千五百万欧元。
+MYmovies, [Quo vado?](https://www.mymovies.it/film/2016/quovado/);… => MYmovies：[Quo vado?](https://www.mymovies.it/film/2016/quovado/)；Cinefilos：[剧情](https://www.cinefilos.it/tutto-film/approfondimenti/quo-vado-trama-cast-streaming-453136)。
+weigh a plan => 权衡一个打算
+say what it's for => 说明目的
+say no politely => 礼貌地说不
+
+@ core examples 2, mistake 1
+
+@ after examples 1
+::: mistake
+no: Se parto, vi mancherò.
+yes: Se parto, mi mancherete.
+why: “我会想你们”，主语是我。意大利语的主语是你们，像是说“你们对我来说少了”。第一句的意思是你们会想我。
+:::
+
+@ mistake 1
+::: mistake
+no: Resto, anche se faccia caldo.
+yes: Resto, anche se fa caldo.
+why: 这里的“虽然热”是真的热。说的是事实，就用 *fa*。
+:::

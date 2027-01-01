@@ -1,0 +1,62 @@
+Soften your voice,… => 把话说软一点，再卖一样东西
+give advice that nobody… => 给人出主意，谁听了都不生气
+talk about a job and its pay => 谈一份工作和它的报酬
+understand an advertisement => 听懂一则广告
+You're thirsty. Ask… => 你渴了。要点喝的。
+You have to sign. (*È… => 您必须签字。（*È necessario che Lei ...*）
+The card has run out.… => 卡过期了。快去办！（*tu*）
+She's taller than me. => 她比我高。
+*Conte, vorrei offrirLe un ruolo.… => offrirLe = 请您接受; lo spot = 广告片
+*E in che modo muoio?* => in che modo = 怎么，用什么方式; muoio = 我死
+the slogan => 广告语
+the fee => 酬劳
+to negotiate => 商量，讨价还价
+retired => 退休了
+unemployed => 失业的
+*Scusi, sarebbe meglio mettere… => sarebbe meglio = 最好; il tappeto = 地毯
+(poob-blee-chee-TAH) => (pub-bli-chi-TA)
+advertising, the advertisement => 广告
+the advertisement on… => 电视或电台上的广告
+the brand => 牌子，品牌
+(ahs-SAHD-joh) => (as-SAJ-jo)
+the taste, the sample => 试吃，试喝
+(sah-POH-reh) => (sa-PO-re)
+the flavour => 味道
+bitter => 苦的
+the pension, retirement => 养老金；退休
+to take offence => 生气，觉得受了冒犯
+I'd like a less bitter coffee. => 我想要一杯不那么苦的咖啡。
+You should drink more slowly. => 您应该喝慢一点。
+We could negotiate. => 我们可以商量商量。
+It'd be better not… => 最好别摔倒。
+*Deve* is an order.… => *Deve* 是命令，“必须”。*Dovrebbe* 是建议，“应该”。
+After *meglio* the… => “最好等一等”，中间什么也不加。意大利语也一样：*meglio* 后面直接跟动词。
+sitting => 坐着
+*Fra un ciak e l'altro dovrebbe… => il ciak = 一次拍摄; respirare = 呼吸
+poisoned => 下了毒的
+*E che sapore ha, questo?* => che sapore ha? = 是什么味道？
+*Mi offendo! "Buono"… => mi offendo = 我可要生气了
+First a fact, then… => 第一遍说事实，第二遍提问，第三遍撒谎。
+I don't understand it => 我看不懂
+*Moriva bene. La prima volta… => un discorso = 一番演讲; l'orzo = 大麦茶，不含咖啡因
+*"Dovrebbe restare vivo",… => vivo = 活着的
+*Ciak trentadue. Il conte… => è caduto = 他摔了下来; l'occhio = 眼睛
+a clock => 一座钟
+You should negotiate. (*tu*) => 你应该讲讲价。（*tu*）
+It'd be better to wait. => 最好等一等。
+Don't take offence! (*tu*) => 你别生气！（*tu*）
+What brand would you… => 你会买什么牌子？（*tu*）
+To bed after the adverts => 看完广告就睡觉
+From 1957 to 1977 Italy… => 从 1957 年到 1977 年，全意大利晚上都看 *Carosello*：十分钟逗人的小短片，要卖什么，到最后才说。孩子们听惯了一句话：*A letto dopo Carosello*，看完 Carosello 就上床。
+give advice => 给人建议
+talk about pay => 谈报酬
+ask softly => 问得客气一点
+
+@ core mistake 1
+
+@ after mistake 1
+::: mistake
+no: Vorrei bevo un caffè.
+yes: Vorrei bere un caffè.
+why: 中文“想喝”里的“喝”不变。意大利语在 *vorrei* 后面要用原形 *bere*。
+:::

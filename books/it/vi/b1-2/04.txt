@@ -1,0 +1,64 @@
+Get through an office,… => Một buổi ở cơ quan, việc gì cũng còn phải làm
+say what is still to be done => nói việc gì còn phải làm
+say politely what somebody… => lịch sự nói ai đó phải làm gì
+answer at a counter with… => đứng trước quầy mà trả lời dài hơn một chữ
+I bet one euro. => Tôi cược một euro.
+She's the most punctual of all. => Bà ấy đúng giờ nhất trong tất cả.
+He's more shy than… => Anh ấy nhút nhát hơn là kín đáo.
+Don't do it! (*tu*) => Đừng làm thế! (*tu*)
+*No, ho ancora un modulo… => da compilare = phải điền
+the registered address => địa chỉ thường trú
+the stay => việc lưu trú
+*Centoventi. Li ho contati.* => li ho contati = tôi đếm rồi
+*È necessario che tu ne… => è necessario che = cần phải; scegliere = chọn
+(eem-pyeh-GAH-toh) => (im-piê-GA-tô)
+the clerk => nhân viên văn phòng
+the appointment, the date => cuộc hẹn, lịch hẹn
+(foh-toh-KOH-pyah) => (phô-tô-KÔ-pia)
+the photocopy => bản photo
+to renew => gia hạn, làm lại
+(sohd-JOHR-noh) => (xôj-JOR-nô)
+the citizen => công dân
+(strah-NYEH-roh) => (xtra-NIE-rô)
+foreign => nước ngoài, ngoại
+necessary => cần thiết
+to adapt, to get used to => thích nghi, quen dần
+I've got a form to… => Tôi có một tờ đơn phải điền.
+Do you want something to drink? => Bạn có muốn uống gì không?
+There's nothing to… => Chẳng có việc gì để làm.
+*Da* and a verb say… => *Da* đi với động từ cho biết vật ấy dùng vào việc gì, hay phải làm gì với nó.
+You have to sign. => Bà cần phải ký.
+You have to wait. => Bà phải đợi.
+One has to wait. => Phải đợi thôi.
+A person after it,… => Có người làm thì dùng *che* và thức giả định. Không nói ai làm thì để động từ nguyên thể.
+*Ottantuno! Ah, noi ci conosciamo.* => ci conosciamo = ta biết nhau mà
+*Mi sono adattata. È un… => il vetro = tấm kính
+the place, the seat, the job => chỗ; chỗ ngồi; chỗ làm
+neutral => trung lập
+*E non posso dire che… => il Suo film = phim của cô
+In a list the voice… => Kể một dãy thì giữ giọng lên. Đến từ cuối mới hạ xuống.
+One line => Một dòng
+*"Numero sette: qui tutti… => la nostalgia = nỗi nhớ nhà; più piano = khẽ hơn
+*L'impiegata ha letto la riga:… => si è tolta gli occhiali = cô tháo kính ra
+*"Mi manca una fotocopia",… => mi manca = tôi còn thiếu; ha pianto = cô khóc
+*"Motivo della richiesta?",… => la richiesta = việc xin, lời đề nghị
+the mouth => cái miệng
+*"Niente da compilare",… => restituire = trả lại
+I've got a letter to write. => Tôi có một lá thư phải viết.
+Do you want something to eat? (*tu*) => Bạn có muốn ăn gì không? (*tu*)
+You have to sign here.… => Bà phải ký ở đây. (*È necessario che Lei ...*)
+I've got used to the noise. => Tôi quen với tiếng ồn rồi.
+A kit for a paper => Một bộ hồ sơ trong phong bì
+People from outside… => Người đến từ ngoài Liên minh châu Âu thường xin *permesso di soggiorno*, giấy phép cư trú, bằng một bộ *kit* lấy ở bưu điện. Quy định hay thay đổi, mà đây chỉ là truyện. Hãy hỏi *questura*, sở cảnh sát, đừng hỏi thợ cắt tóc.
+say what is still to do => nói việc gì còn phải làm
+say what somebody has to do => nói ai đó phải làm gì
+answer at a counter => trả lời trước quầy
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Vuoi qualcosa per mangiare?
+yes: Vuoi qualcosa da mangiare?
+why: “Cái gì để ăn” không dịch là *per*. Sau *qualcosa* và trước động từ thì dùng *da*.
+:::

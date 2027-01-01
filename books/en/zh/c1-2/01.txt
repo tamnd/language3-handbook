@@ -1,0 +1,49 @@
+What a complaint should cost, and why half of it is rain
+put a strong *no* in front, with *not until* and *under no circumstances*
+hear a joke that nobody announces
+propose something absurd in the style of an office
+a strong *no*
+the order of a question
+the rest
+càu nhàu, ca cẩm => 发牢骚
+than vãn => 抱怨个没完
+vô lý hết sức => 荒谬透顶的
+mặt tỉnh bơ => 一本正经地
+/ɡraɪp/ càu nhàu, ca cẩm => /ɡraɪp/ 发牢骚，抱怨
+/ˈɡrʌmbl/ cằn nhằn, lầm bầm => /ˈɡrʌmbl/ 嘟囔，小声抱怨
+/waɪn/ than vãn, rên rỉ => /waɪn/ 哭诉，哼哼唧唧地抱怨
+/ˈnɪtpɪk/ bới lông tìm vết => /ˈnɪtpɪk/ 挑刺，吹毛求疵
+/ɪɡˈzæspəreɪtɪd/ bực đến phát cáu => /ɪɡˈzæspəreɪtɪd/ 气急败坏的，恼火的
+/ˌhɪt ə ˈnɜːrv/ chạm đúng chỗ nhạy cảm => /ˌhɪt ə ˈnɜːrv/ 戳中痛处
+/ˈlevi/ khoản thu; đánh (thuế) => /ˈlevi/ 征收的税费；征收
+/ɪɡˈzempt/ được miễn => /ɪɡˈzempt/ 免除的，豁免的
+/ˈsɜːrtʃɑːrdʒ/ phụ phí => /ˈsɜːrtʃɑːrdʒ/ 附加费
+/ˈriːbeɪt/ tiền hoàn lại, giảm bớt => /ˈriːbeɪt/ 退款，返还的钱
+/əbˈsɜːrd/ phi lý => /əbˈsɜːrd/ 荒唐的
+/ˈluːdɪkrəs/ nực cười => /ˈluːdɪkrəs/ 滑稽可笑的，离谱的
+/prɪˈpɑːstərəs/ vô lý hết sức => /prɪˈpɑːstərəs/ 荒谬透顶的
+/aʊtˈreɪdʒəs/ quá đáng, gây phẫn nộ => /aʊtˈreɪdʒəs/ 过分的，令人愤慨的
+/ɔːˈdeɪʃəs/ táo bạo => /ɔːˈdeɪʃəs/ 大胆的
+/ˈsætaɪər/ trào phúng, châm biếm => /ˈsætaɪər/ 讽刺作品，讽刺
+/ˈpærədi/ bài nhại => /ˈpærədi/ 戏仿作品，恶搞
+/læmˈpuːn/ đả kích bằng tiếng cười => /læmˈpuːn/ 用笑话抨击，讽刺
+/mɑːk/ chế nhạo => /mɑːk/ 嘲笑
+/ˌpoʊk ˈfʌn ət/ trêu chọc => /ˌpoʊk ˈfʌn ət/ 拿……开玩笑，取笑
+/ət ði ɪkˈspens əv/ lấy (ai) ra làm trò; gây hại cho => /ət ði ɪkˈspens əv/ 拿（某人）取笑；以……为代价
+/ˈkɔːstɪk/ chua cay => /ˈkɔːstɪk/ 尖酸刻薄的
+/slaɪ/ ranh mãnh, tinh quái => /slaɪ/ 狡黠的
+/kəmˈpelɪŋ/ thuyết phục, cuốn hút => /kəmˈpelɪŋ/ 有说服力的，引人入胜的
+/wɪð ə ˌstreɪt ˈfeɪs/ mặt tỉnh bơ => /wɪð ə ˌstreɪt ˈfeɪs/ 一本正经地，绷着脸
+trêu chọc => 取笑
+phi lý => 荒唐的
+tiền giảm bớt => 退款
+bài nhại => 戏仿作品
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Not until June she lost her patience.
+why: 直到……才 keeps the order. After *not until* and its time, the helper verb comes before the person.
+yes: Not until June did she lose her patience.
+:::

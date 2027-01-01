@@ -1,0 +1,68 @@
+Tell something that… => 讲一件从来没讲过的事
+choose between what… => 分清“早就知道”和“刚刚得知”
+tell a long story,… => 讲一个长故事，也讲自己当时的感受
+join two sentences… => 用 *in cui* 和 *per cui* 连接两句话
+He's asking if you're… => 他问你累不累。（*tu*）
+Who stands between… => 谁站在两种语言中间说话？
+She has read the label. => 她看过标签了。
+the evening before => 前一天晚上
+it's your turn => 轮到你了
+*Ha visto la tua nuca. Dice… => la nuca = 后脖子; soffrire = 受苦
+the razor => 剃刀
+*Cinquant'anni, e mai un cerotto.* => il cerotto = 创可贴
+the back of the neck => 后脖子
+to suffer => 受苦
+the dance => 舞会，舞蹈
+to dance => 跳舞
+(kohr-tehd-JAH-reh) => (kor-tej-JA-re)
+to court => 追求
+the refusal => 拒绝
+(rah-ZOH-yoh) => (ra-ZO-io)
+(NOO-kah) => (NU-ka)
+to open one's heart to => 对……说心里话
+something told in private => 私下说的心里话
+(oh-ree-LYAH-reh) => (o-ri-LIA-re)
+to listen at the door => 偷听
+I knew the truth. => 我那时候知道真相。
+I found it out yesterday. => 我昨天才知道。
+I already knew Lucia. => 那时我已经认识 Lucia 了。
+I met Lucia at a dance. => 我是在舞会上认识 Lucia 的。
+*Sapevo* lasts. *Ho… => *Sapevo* 是一直知道。*Ho saputo* 只发生在一个时刻。
+the evening when I met her => 我认识她的那个晚上
+the reason why I keep silent => 我不说话的原因
+*Era il 1979, e avevo vent'anni.… => ne aveva ventidue = 她二十二岁
+*La corteggiavo da un anno,… => da lontano = 远远地
+*Poi ho saputo che aspettava… => il dentista = 牙医
+*Da allora compro due posti.… => da allora = 从那以后
+Say a year long, or… => 年份可以全念出来，也可以只念最后两位。
+The tube => 那根管子
+*Alla parola "dentista"… => continuare = 接着做
+on the floor => 地上
+*Sopra lo specchio c'era un vecchio… => la cabina = 放映室
+*"Niente febbre", diceva la farmacista.… => grave = 严重的
+to show => 给……看
+*"Ti stanno bene",… => ti stanno bene = 很适合你
+I already knew it.… => 这事我早就知道。（*sapere*）
+We met Lucia at a dance. => 我们是在舞会上认识 Lucia 的。
+He opened his heart… => 他跟一个朋友说了心里话。
+A scent of December => 十二月的香味
+At Christmas a barber… => 从前一到圣诞节，理发师就送每位顾客一本小小的年历。年历洒了香水，里面的女士穿得很少。所以它住在钱包里，不挂在厨房墙上。
+say what I found out => 说我得知了什么
+name a moment => 说出是哪个时刻
+tell my story in order => 按顺序讲我的故事
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Ieri sapevo la notizia da Pina.
+yes: Ieri ho saputo la notizia da Pina.
+why: 中文一个“知道”管两件事。昨天才听说，那是一个时刻，用 *ho saputo*。
+:::
+
+@ after mistake 1
+::: mistake
+no: la sera in che l'ho conosciuta
+yes: la sera in cui l'ho conosciuta
+why: “我认识她的那个晚上”，一个“的”就行。意大利语要说 *in*，而 *in* 后面不能用 *che*，只能用 *cui*。
+:::

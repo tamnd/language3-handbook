@@ -1,0 +1,74 @@
+Give advice, and say… => Khuyên người khác, và nói bạn đã thử gì
+say what you try, forget… => nói bạn thử gì, quên gì và thấy gì là quan trọng
+give advice, and explain… => đưa ra lời khuyên, và giải thích vì sao nó không giúp được
+find good advice in… => tìm lời khuyên hay trong một bài ngắn
+Perhaps she's at home. => Có thể cô ấy ở nhà.
+It was a mistake. One noun! => Đó là một sự nhầm lẫn. Một danh từ thôi!
+You fall asleep while… => Bạn ngủ quên trong lúc đọc.
+You've got used to it. => Bạn đã quen với việc ấy.
+Sorry for yawning.… => Xin lỗi, em cứ ngáp mãi. Em đã thử ngủ mà vô ích.
+to yawn => ngáp
+in vain => vô ích, uổng công
+Drink warm milk! => Uống sữa nóng đi!
+Anything but milk! => Gì cũng được, trừ sữa!
+Try counting sheep!… => Cô thử đếm cừu đi! Cháu đếm được đến 900.
+the sheep => con cừu
+And then? => Rồi sao nữa?
+Then it was time for school. => Rồi đến giờ đi học.
+Just think of nothing. => Cháu cứ nghĩ đến “không có gì” thôi.
+I tried that yesterday.… => Hôm qua cháu thử rồi. Cháu nghĩ đến nó suốt cả đêm.
+Then you need a new pillow. => Thế thì em cần một cái gối mới.
+the pillow => cái gối
+I've got five already. => Em có năm cái rồi.
+the sleep => giấc ngủ
+the pillow, the cushion => cái gối, cái đệm dựa
+to lie down => nằm xuống
+to sleep in => ngủ cho đã giấc
+the noise => tiếng ồn
+tiring, hard work => mệt, vất vả
+to concentrate => tập trung
+the habit => thói quen
+the rhythm => nhịp, nhịp điệu
+to relax => thư giãn
+to say *du* to => xưng hô bằng *du*
+I => Tôi
+try => thử
+to sleep => ngủ
+*Zu* stands right before… => *Zu* đứng ngay trước động từ cuối, có khi còn chui vào giữa: *hin-zu-legen*.
+no *zu* => không có *zu*
+with *zu* => có *zu*
+I sleep very well.… => Tôi ngủ rất ngon. Buổi tối tôi nói chuyện với xương rồng.
+And the cactuses? => Còn xương rồng thì sao ạ?
+They're always the… => Bao giờ chúng cũng ngủ trước.
+That's presumably the rhythm! => Chắc là nhờ nhịp điệu đấy ạ!
+Thank you, Hubert!… => Cảm ơn ông Hubert! Bọn cháu sẽ thử!
+Emil! We don't say… => Emil! Không được gọi ông Brandt bằng “du”!
+to say du to => xưng hô bằng “du”
+Hubert... It's late.… => Hubert... Muộn rồi. Giờ tôi thử đi về nhà đây.
+He's forgotten his hat! => Ông ấy quên mũ rồi!
+Is he angry now? => Ông ấy giận rồi à?
+Somebody ought to ask him. => Phải có ai hỏi ông ấy một tiếng chứ nhỉ.
+One small *l*, and… => Thêm một chữ *l* nhỏ, và con cừu ngủ say.
+Something to do => Có việc để làm
+the baking tray => cái khay nướng
+I tried in vain to… => Tôi đã thử thư giãn mà vô ích. (*sich entspannen*)
+Stop stacking the empty… => Đừng xếp mấy cái thùng rỗng nữa! (nói với bạn bè)
+Because of the noise,… => Vì tiếng ồn nên chẳng ai được ngủ cho đã giấc.
+He's probably lying… => Chắc là anh ấy đang nằm nghỉ. (*dürfte*, *sich hinlegen*)
+Hubert, but *Sie* => Hubert, nhưng vẫn *Sie*
+There is a way between… => Giữa *du* và *Sie* còn một lối nữa: gọi tên riêng, nhưng vẫn dùng *Sie*. Lối ấy gọi là *Hamburger Sie*. *Hubert, haben Sie Ihren Hut?*
+Wikipedia, [Pronominale… => Wikipedia, [Pronominale Anrede](https://de.wikipedia.org/wiki/Pronominale_Anrede). Tấm biển theo gesundheitsinformation.de, [Schlafprobleme und Schlafstörungen](https://www.gesundheitsinformation.de/schlafprobleme-und-schlafstoerungen-insomnie.html).
+say what I've tried => nói tôi đã thử gì
+say what matters => nói điều gì là quan trọng
+give advice => đưa ra lời khuyên
+(kon-tsen-TREE-ren) => (côn-txen-TRI-rần)
+(● RÜT-mus) => (● RÜT-mux)
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Ich versuche schlafen.
+yes: Ich versuche zu schlafen.
+why: “Tôi thử ngủ”: tiếng Việt không cần gì ở giữa. Sau *versuchen* phải có *zu*.
+:::

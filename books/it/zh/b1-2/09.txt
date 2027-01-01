@@ -1,0 +1,59 @@
+Lost, stolen or found,… => 丢了，偷了，还是捡到了？消息有多可靠？
+say what was done without… => 说什么事被做了，不说是谁做的
+understand news that… => 听懂不确定的消息
+ask for a thing that… => 要回自己的东西
+I knew it already. => 这事我早就知道。
+Vito found it out yesterday. => Vito 昨天才知道。
+He asks me if it's… => 他问我在不在下雨。
+The bag? Give it to… => 包吗？请您给我，女士！
+*Mi è stato rubato due anni fa.… => mi è stato rubato = 我被人偷走了; denunciare = 报案; il furto = 盗窃
+*Rubato? No, signora.… => è stato trovato = 是捡到的
+*Il giornale ha scritto:… => sarebbe stato rubato = 据说是被偷的
+to belong to => 属于
+(ohd-JEHT-toh) => (oj-JET-to)
+the object, the item => 东西，物品
+the owner => 主人，失主
+(leh-JEET-tee-moh) => (le-JIT-ti-mo)
+rightful => 合法的，真正的
+generous => 慷慨的
+(soh-mee-LYAHN-tsah) => (so-mi-LIAN-tsa)
+the likeness => 相像的地方
+the theft => 盗窃
+the thief => 小偷
+(deh-noon-CHAH-reh) => (de-nun-CHA-re)
+to report to the police => 报案
+secretly => 偷偷地
+the umbrella => 伞
+was => 被
+found => 找到
+yesterday => 昨天
+It is said to have… => 据说是被偷的。
+The thief is said to be sixty. => 据说小偷六十岁。
+*Me ne sono accorta. Io non… => me ne sono accorta = 我发觉了; mai = 从来没有
+*Ecco, signora. Era nella scatola,… => tutto solo = 孤零零的
+*Ma tutti chiamano Ada anche… => chiamano = 大家叫
+To claim a thing, put… => 要认领东西，就把“谁的”说重。
+In the mirror => 镜子里
+to love => 爱
+*L'altra signora si era alzata.… => si era alzata = 已经站起来了
+*"Lo tenga", ha detto Ada.… => lo tenga = 您留着吧; sta meglio = 更相配
+*Pina ha tagliato il filo,… => il filo = 线
+My bag was stolen yesterday. => 昨天我的包被偷了。
+The keys were found here. => 钥匙是在这里找到的。
+Who does this hat belong to? => 这顶帽子是谁的？
+The thief is said to be a count. => 据说小偷是一位伯爵。
+One year to come back => 等失主一年
+In Italy you take a… => 在意大利，捡到东西要交到市政厅。过了一年失主还不来，东西就归你。可是电影院里的一个纸箱不是市政厅。
+Brocardi, [Codice civile,… => Brocardi：[Codice civile, art. 929](https://www.brocardi.it/codice-civile/libro-terzo/titolo-ii/capo-iii/sezione-i/art929.html)；阿尔巴市政厅：[Oggetti smarriti](https://www.comune.alba.cn.it/index.php/it/page/registro-degli-oggetti-e-documenti-smarriti).
+say what was done => 说什么事被做了
+pass on news that isn't certain => 转告一个不确定的消息
+say whose it is => 说东西是谁的
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Sono stato rubato la borsa.
+yes: Mi è stata rubata la borsa.
+why: 中文说“我被偷了一个包”。意大利语里被偷的是包，不是我，所以 *stata*、*rubata* 都跟着 *la borsa*。
+:::

@@ -1,0 +1,26 @@
+name: it-from-vi-b1-2
+learner: vi
+readings: own
+lines: target
+title: Tiếng Ý cho người Việt
+subtitle: Bà tên là gì?
+about: "Sách mở đầu đúng vào giây mà quyển “Hai vé, như mọi khi” khép lại. Trang sách hỏi bạn bằng tiếng Ý. Từ nào bạn chưa thể biết thì có nghĩa ở bên cạnh. Turin, bảo tàng ở đó, các bài hát, món ăn và phong tục trong phần ghi chú là có thật. Thị trấn Acquasecca, liên hoan phim, loại cà phê và mọi nhân vật là do chúng tôi nghĩ ra. Bài 4 vào một phòng giấy tờ. Đó là chuyện kể, không phải lời tư vấn."
+people:
+  wen: {about: "Cô quê ở Ôn Châu, Trung Quốc, và làm giám đốc rạp Futuro. Vé, tiền, ngày tháng, cô đếm hết rồi. Giờ có tờ đơn hỏi cô một lý do thôi, mà cô thì có quá nhiều."}
+  carmela: {about: "Rạp phim và quầy cà phê là của cô, và trong phim cô là cô bán vé. Câu *Un attimo* cô đã vứt đi. Giờ cô nói *Subito*, với tất cả mọi người cùng một lúc."}
+  vito: {about: "Ông thợ cắt tóc của thị trấn. Cả đời ông nói được một lời thật lòng, và nói đúng lúc không nên nói."}
+  rocco: {about: "Bác chiếu phim, và nghe được khối chuyện qua một cái ống cũ trong tường. Bác thích mình đúng. Có người làm chứng thì bác càng thích."}
+  nico: {about: "Cháu của Carmela, đã làm một bộ phim dài ba mươi hai phút. Em nổi tiếng trong đúng một con phố, và em biết điều đó."}
+  conte: {about: "Aldo Neri, diễn viên. Ông biết ba mươi hai cách chết, và tối nào cũng ngạc nhiên vì mình vẫn còn đây."}
+  signora: {about: "Khách quen của rạp Futuro, có cái ô đỏ. Bà thích chuyện trò và nói rất nhiều. Có một điều bà không nói ra, mà chẳng ai để ý."}
+  farmacista: {about: "Cô làm ở hiệu thuốc trên quảng trường. Lỗi nào cô cũng thấy, và cô biết nhiều hơn những gì cô được phép nói."}
+  pina: {about: "Thợ sửa ống nước của thị trấn. Cách một bức tường chị vẫn nghe ra giọt nước, và cái gì đóng kín chị cũng mở."}
+  sconti: {about: "Kỹ sư. Cái gì anh cũng bán giảm ba mươi phần trăm, và giờ anh bán cả tên."}
+  vigile: {about: "Cảnh sát thị trấn. Việc gì anh cũng có sẵn một điều cấm. Anh còn giữ một cuốn sổ, và không được đọc to những gì trong đó."}
+  impiegata: {about: "Trước kia cô ngồi sau tấm kính ở ngân hàng. Giờ cô ngồi sau một tấm kính khác, ở một phòng phải lấy số, và cô phải giữ trung lập."}
+  pubblicitario: {about: "Anh từ Milan xuống, chuyên làm quảng cáo. Anh có một loại cà phê phải bán, và đang tìm một gương mặt ai nhìn cũng tin."}
+  ada: {about: "Hai năm trước bà để mất một cái ô đỏ trong rạp phim, và bà muốn lấy lại. Cái tên của bà ở Acquasecca lâu hơn chính bà."}
+  teresa: {about: "Con gái của nhà văn Vela, sống ở Rome. Hợp đồng nào cô cũng đọc từng dòng rồi mới nói không. Va li của cô đi chơi không có cô."}
+  passeggera: {about: "Bà lên tàu ở Foggia với một túi bánh *taralli*. Không ai làm bánh được như bà, nhất là những người ở hai trăm cây số về phía nam."}
+  passeggero: {about: "Ông lên tàu lúc nửa đêm, mang theo ô liu nóng kiểu Ascoli."}
+  direttrice: {about: "Cô điều hành liên hoan phim ở Turin. Cô thuộc sáu trăm bộ phim, mà chưa bao giờ có nhiều khách không tên đến thế."}

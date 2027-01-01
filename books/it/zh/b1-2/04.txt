@@ -1,0 +1,64 @@
+Get through an office,… => 闯一趟办公室，样样都还没办
+say what is still to be done => 说还有什么事要办
+say politely what somebody… => 礼貌地说某人得做什么
+answer at a counter with… => 在窗口前答得出不止一个词
+I bet one euro. => 我赌一欧元。
+She's the most punctual of all. => 所有人里她最准时。
+He's more shy than… => 与其说他内向，不如说他害羞。
+Don't do it! (*tu*) => 别这么做！（*tu*）
+*No, ho ancora un modulo… => da compilare = 要填的
+the registered address => 登记住址
+the stay => 停留，居留
+*Centoventi. Li ho contati.* => li ho contati = 我数过了
+*È necessario che tu ne… => è necessario che = 必须; scegliere = 选
+(eem-pyeh-GAH-toh) => (im-pie-GA-to)
+the clerk => 办事员，职员
+the appointment, the date => 预约，约会
+(foh-toh-KOH-pyah) => (fo-to-KO-pia)
+the photocopy => 复印件
+to renew => 更新，续办
+(sohd-JOHR-noh) => (soj-JOR-no)
+the citizen => 公民
+(strah-NYEH-roh) => (stra-NIE-ro)
+foreign => 外国的
+necessary => 必要的
+to adapt, to get used to => 适应，习惯
+I've got a form to… => 我有一张表要填。
+Do you want something to drink? => 你想喝点什么吗？
+There's nothing to… => 没什么可做的。
+*Da* and a verb say… => *Da* 加动词，说明这样东西是用来做什么的，或者还要拿它怎么办。
+You have to sign. => 您必须签字。
+You have to wait. => 您得等一等。
+One has to wait. => 得等。
+A person after it,… => 后面说出是谁，用 *che* 加虚拟式。不说是谁，用动词原形。
+*Ottantuno! Ah, noi ci conosciamo.* => ci conosciamo = 我们认识
+*Mi sono adattata. È un… => il vetro = 玻璃
+the place, the seat, the job => 地方；座位；职位
+neutral => 中立的
+*E non posso dire che… => il Suo film = 您的电影
+In a list the voice… => 列举时声音一直往上扬，到最后一个才落下来。
+One line => 一行字
+*"Numero sette: qui tutti… => la nostalgia = 乡愁; più piano = 声音小一点
+*L'impiegata ha letto la riga:… => si è tolta gli occhiali = 她摘下了眼镜
+*"Mi manca una fotocopia",… => mi manca = 我少了; ha pianto = 她哭了
+*"Motivo della richiesta?",… => la richiesta = 申请，请求
+the mouth => 嘴
+*"Niente da compilare",… => restituire = 还回去
+I've got a letter to write. => 我有一封信要写。
+Do you want something to eat? (*tu*) => 你想吃点什么吗？（*tu*）
+You have to sign here.… => 您必须在这里签字。（*È necessario che Lei ...*）
+I've got used to the noise. => 我已经习惯这种吵闹了。
+A kit for a paper => 一个叫 *kit* 的信封
+People from outside… => 欧盟以外的人要办 *permesso di soggiorno*，也就是居留许可，常常先去邮局领一个 *kit*，里面装着申请表。规定会变，这里又只是个故事。有事请问 *questura*（警察局），别问理发师。
+say what is still to do => 说还有什么事要办
+say what somebody has to do => 说某人得做什么
+answer at a counter => 在窗口前回答
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Ho tre lettere scrivere.
+yes: Ho tre lettere da scrivere.
+why: 中文说“有三封信要写”，动词跟上去就行。意大利语中间要有 *da*。
+:::

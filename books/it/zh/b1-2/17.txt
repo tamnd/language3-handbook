@@ -1,0 +1,71 @@
+A cinema in the square,… => 广场上的电影，和一句要练习的问话
+compare two things that… => 比较两件一起变化的事
+give reasons, and see… => 说出理由，并看出哪些只是借口
+solve a problem together => 一起解决一个问题
+I've made up my mind. => 我决定了。
+I'm telling you so… => 我告诉你，好让你知道。（*tu*）
+Bring it to me! (*la… => 给我拿过来！（*la sedia, tu*）
+I can't do it any more! => 我受不了了！
+*All'aperto non ci sono né… => all'aperto = 露天; la fila = 排; né ... né = 既没有……也没有
+outdoors => 露天，户外
+*Dipende. Più siete, meno… => più siete = 你们人越多
+to lend => 借给，借出
+(ahl-lah-PEHR-toh) => (al-la-PER-to)
+(ZDRAH-yoh) => (ZDRA-io)
+the deckchair => 躺椅，沙滩椅
+(dzahn-DZAH-rah) => (dzan-DZA-ra)
+the mosquito => 蚊子
+(vehn-TAH-lyoh) => (ven-TA-lio)
+the fan for the hand => 扇子
+the hammer => 锤子
+(KYOH-doh) => (KIO-do)
+the nail => 钉子
+to practise => 练习
+to blush => 脸红
+(SKOO-zah) => (SKU-za)
+the excuse, the apology => 借口；道歉
+(tehn-tah-TEE-voh) => (ten-ta-TI-vo)
+the attempt => 尝试
+the more => 越
+you wait => 等
+it's difficult => 难
+Better late than never. => 迟做总比不做好。
+It's more an excuse… => 这更像借口，不像理由。
+It's less difficult… => 没有你想的那么难。
+*Allora, tu sei lei. Entra!* => tu sei lei = 你来演她
+*Scusa! Non lo ripeto.* => ripetere = 再说一遍
+*Z* buzzes like the… => *Z* 有时像蚊子一样嗡嗡响，有时只是从牙缝里咝的一声。
+On time => 准点到达
+*"Molto pratico", ha detto… => pratico = 方便; di solito = 平时
+*Giovedì, alle quattro,… => in orario = 准点; grigio = 灰色的
+*Vito ha preso il martello… => muoversi = 动，摇晃
+The more you wait,… => 你越等越难。（*tu*）
+Will you lend me a… => 你借我一把椅子好吗？（*tu*）
+The guest from Genoa => 热那亚来的客人
+The tiger mosquito… => 1990 年，亚洲花蚊子第一次在意大利被发现，是在热那亚一家幼儿园的花园里。从那以后，露天的夜晚再也不只属于两个人。
+compare two things => 比较两件事
+judge a reason => 判断一个理由
+solve it together => 一起想办法
+
+@ core mistake 1, words 2, examples 1
+
+@ mistake 1
+::: mistake
+no: Più aspetti, più difficile.
+yes: Più aspetti, più è difficile.
+why: *Più ... più* 就是“越……越”。不过“越难”里没有动词，意大利语少不了 *è*。
+:::
+
+@ after words 2
+::: mistake
+no: Ho prestato un martello da Pina.
+yes: Pina mi ha prestato un martello.
+why: 中文“借”可以借进来，也可以借出去。*Prestare* 只管借出去，所以主语是东西的主人。
+:::
+
+@ after examples 1
+::: mistake
+no: Ho più scuse di motivi.
+yes: Ho più scuse che motivi.
+why: 中文比什么都用“比”。意大利语拿两个名词比多少，用 *che*。
+:::

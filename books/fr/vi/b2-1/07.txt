@@ -1,0 +1,43 @@
+# books/fr/vi/b2-1/07.txt
+L'autre côté du mur…
+reconnaître un bon…
+opposer deux faits dans…
+défendre un côté, puis…
+architect => kiến trúc sư
+scale model => mô hình thu nhỏ
+cooperative => hợp tác xã
+home with a low, regulated rent => nhà ở xã hội, giá thuê thấp
+partition wall => vách ngăn
+moving in => việc dọn vào nhà mới
+tenant => người thuê nhà
+shortage => sự thiếu hụt
+to be crammed in => chen chúc
+cramped, short of space => chật chội
+overcrowded => quá đông người ở
+to put up, to give… => cho ở nhờ
+waiting list => danh sách chờ
+priority => quyền ưu tiên
+dilemma => tình thế khó xử
+to defend; to forbid => bảo vệ; cấm
+to put forward, to argue => nêu ra, viện lẽ
+to resign oneself to => cam chịu
+to do something in vain => dù có ... cũng vô ích
+malgré cela
+ce verbe est au subjonctif
+le fait ne change rien
+a registered letter => thư bảo đảm
+
+*Awa, ne l'encourage pas !* => encourager = khuyến khích
+*Le lendemain matin, la factrice… => le plastique = nhựa; debout = đứng
+*« Elle se ferme de l'intérieur ? »* => l'intérieur = bên trong
+*Malick a mangé mon dernier… => frapper = gõ cửa
+*Le soir, il a rangé… => ranger = cất đi; recompter = đếm lại
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Bien qu'il ait raison, mais je suis contre.
+why: En vietnamien, *tuy* et *nhưng* vont ensemble. En français, *bien que* suffit.
+yes: Bien qu'il ait raison, je suis contre.
+:::

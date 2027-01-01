@@ -267,6 +267,59 @@ bank: India / Canada
         self.assertFalse(any(needs.string(edition.Cell(x, "f")) for x in ("*Aqua (omnia) est.*", "[Aqua (film)](https://a.org/Aqua_(film))")))
         self.assertFalse(any(needs.string(edition.Cell(x, "o")) for x in ("Omnia stat in map est.", "Ana est.", "va_ca_ta map_pa")))
 
+    def test_a_bank_in_the_base_language_is_missing(self):
+        for target, bank in (("es", "one house / two tables"), ("km", "let / food")):
+            self.write(f"books/{target}/en/a1/book.yaml", split.head_text(HEAD | {"target": target}))
+            self.write(f"books/{target}/en/a1/01.md", CORE + f"\n::: exercise Where?\nbank: {bank}\n1. *x*\n= 1. y\n:::\n")
+            self.write(f"books/{target}/vi/a1/book.yaml", f"name: {target}-from-vi-a1\nlearner: vi\n")
+            self.write(f"books/{target}/vi/a1/01.txt", STRINGS + "Where? => Ở đâu?\n")
+            with contextlib.redirect_stdout(io.StringIO()) as out:
+                check.main([pathlib.Path(f"books/{target}/vi/a1")])
+            self.assertIn(f"no string for `*{bank}*`", out.getvalue())
+
+    def test_a_word_of_the_base_language_between_two_texts_in_stars(self):
+        en = edition.Needs({"level": "B1"}, "es")
+        self.assertEqual([en.string(edition.Cell(x, "f")) for x in ("*Ser* or *estar*", "*Ser*, not *estar*", "*hay*", "**or** *ser*", "*ser* o *estar*")], [True, True, False, False, False])
+        vi = edition.Needs({"level": "B1", "base": "vi"}, "es")
+        self.assertEqual([vi.string(edition.Cell(x, "f")) for x in ("*Ser* hay *estar*", "*No* *hay* *pan*", "*hay*")], [True, False, False])
+
+    def test_a_short_title_with_a_name_or_a_number(self):
+        head = HEAD | {"level": "A2"}
+        self.write("books/es/en/a2/book.yaml", split.head_text(head))
+        for n in ("01", "02"):
+            self.write(f"books/es/en/a2/{n}.md", CORE + "\n::: exercise She reads it aloud\nUse your *casa* radio.\n1. *La radio.*\n= 1. *a*\n:::\n")
+        self.write("books/es/en/b1-1/book.yaml", split.head_text(head | {"level": "B1"}))
+        self.write("books/es/en/b1-1/01.md", CORE + "\n::: culture Ana reads aloud\nText.\n:::\n\n::: culture Leo, La radio\nText.\n:::\n\n::: can\nreads aloud (11) | La radio\n:::\n")
+        self.write("books/es/vi/b1-1/book.yaml", "name: es-from-vi-b1-1\nlearner: vi\n")
+        folder = pathlib.Path("books/es/vi/b1-1")
+        speech = edition.speech_of(edition.core_of(folder), "es")
+        self.assertLessEqual({"reads", "aloud"}, speech.free)
+        self.assertNotIn("radio", speech.free)
+        (_, lines), = edition.needed(folder, ["01"])
+        self.assertLessEqual({"Ana reads aloud => ", "reads aloud (11) => "}, set(lines))
+        self.assertFalse([x for x in lines if "radio" in x])
+        needs = edition.Needs(head | {"level": "B1"}, "es", edition.Speech(taught=frozenset({"ist"}), free=frozenset({"still", "by", "verse"})))
+        self.assertEqual([needs.string(edition.Cell(x, "o")) for x in ("Ana ist still", "still", "By Phaedrus, in verse")], [False, False, True])       # one word can also be a word of the taught language
+
+    def test_the_translation_of_the_title_of_a_talk_is_missing(self):
+        self.write("books/es/en/a1/01.md", CORE.replace("::: talk At the door", "::: talk *En la puerta* | At the door"))
+        self.write("books/es/en/a1/02.md", CORE.replace("::: talk At the door", "::: talk *En la puerta* | target"))
+        one, two = (lines for _, lines in edition.needed(pathlib.Path("books/es/vi/a1"), ["01", "02"]))
+        self.assertIn("At the door => ", one)
+        self.assertNotIn("target => ", two)
+
+    def test_a_string_that_still_has_a_text_of_the_core(self):
+        core = CORE.replace("Read.\n1. *Hola* ___", "Read.\n1. *¿Dónde está la casa?* (casa = _house_)")
+        key = "*¿Dónde está la casa?* (casa = _house_)"
+        self.write("books/es/en/a1/01.md", core)
+        (_, lines), = edition.needed(pathlib.Path("books/es/vi/a1"), ["01"])
+        self.assertIn(f"{key} => ", lines)      # the key is not cut in the brackets
+        self.assertIn("still has `(casa = _house_)`", " ".join(x for _, x in self.merged(STRINGS + f"{key} => *¿Dónde está?* (casa = _house_)\n").stale))
+        for right in (f"{key} => *¿Dónde está la casa?* (casa = _nhà_)", key):
+            self.assertEqual(self.merged(STRINGS + right + "\n").stale, [])
+        needs = edition.Needs(HEAD, "es", edition.Speech(frozenset({"reads", "aloud", "podcast"})))
+        self.assertEqual([needs.copied(edition.Entry(x, x, 1, {x})) for x in ("Hoa reads aloud", "podcast", "(NOT)", "*casa* (Ana = Ana)")], ["Hoa reads aloud", None, None, None])
+
     def test_a_short_key_with_another_text_behind_it(self):
         def git(*args):
             subprocess.run(["git", "-c", "user.name=test", "-c", "user.email=test@example.com", "-c", "commit.gpgsign=false", *args], check=True, capture_output=True)

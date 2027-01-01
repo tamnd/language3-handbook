@@ -1,0 +1,64 @@
+A cinema in the square,… => Chiếu phim ngoài quảng trường, và một câu hỏi phải tập trước
+compare two things that… => so sánh hai việc cùng tăng, cùng giảm
+give reasons, and see… => nêu lý do, và nhận ra lý do nào chỉ là cái cớ
+solve a problem together => cùng nhau gỡ một chuyện khó
+I've made up my mind. => Tôi quyết rồi.
+I'm telling you so… => Tôi nói để bạn biết. (*tu*)
+Bring it to me! (*la… => Mang nó lại cho tôi! (*la sedia, tu*)
+I can't do it any more! => Tôi chịu hết nổi rồi!
+*All'aperto non ci sono né… => all'aperto = ngoài trời; la fila = hàng ghế; né ... né = không ... cũng không
+outdoors => ngoài trời
+*Dipende. Più siete, meno… => più siete = càng đông
+to lend => cho mượn
+(ahl-lah-PEHR-toh) => (al-la-PER-tô)
+(ZDRAH-yoh) => (ZĐRA-iô)
+the deckchair => ghế nằm, ghế xếp đi biển
+(dzahn-DZAH-rah) => (đzan-ĐZA-ra)
+the mosquito => con muỗi
+(vehn-TAH-lyoh) => (vên-TA-liô)
+the fan for the hand => cái quạt cầm tay
+the hammer => cái búa
+(KYOH-doh) => (KIO-đô)
+the nail => cái đinh
+to practise => tập, tập luyện
+to blush => đỏ mặt
+(SKOO-zah) => (XKU-za)
+the excuse, the apology => cái cớ; lời xin lỗi
+(tehn-tah-TEE-voh) => (tên-ta-TI-vô)
+the attempt => lần thử
+the more => càng
+you wait => đợi
+it's difficult => khó
+Better late than never. => Muộn còn hơn không.
+It's more an excuse… => Đó là cái cớ hơn là lý do.
+It's less difficult… => Không khó như bạn nghĩ đâu.
+*Allora, tu sei lei. Entra!* => tu sei lei = ông đóng vai bà ấy
+*Scusa! Non lo ripeto.* => ripetere = nói lại
+*Z* buzzes like the… => *Z* kêu vo ve như con muỗi, hoặc rít khẽ giữa hai hàm răng.
+On time => Đúng giờ
+*"Molto pratico", ha detto… => pratico = tiện lợi; di solito = thường thì
+*Giovedì, alle quattro,… => in orario = đúng giờ; grigio = xám
+*Vito ha preso il martello… => muoversi = lung lay
+The more you wait,… => Bạn càng đợi thì càng khó. (*tu*)
+Will you lend me a… => Bạn cho tôi mượn một cái ghế nhé? (*tu*)
+The guest from Genoa => Vị khách từ Genoa
+The tiger mosquito… => Năm 1990, muỗi vằn châu Á xuất hiện lần đầu ở Ý, trong vườn một trường mẫu giáo ở Genoa. Từ đó, chẳng buổi tối ngoài trời nào còn là của riêng hai người.
+compare two things => so sánh hai việc
+judge a reason => đánh giá một lý do
+solve it together => cùng nhau gỡ rối
+
+@ core mistake 1, examples 1
+
+@ mistake 1
+::: mistake
+no: Più aspetti, più difficile.
+yes: Più aspetti, più è difficile.
+why: *Più ... più* đúng là “càng ... càng”. Nhưng “càng khó” không cần động từ, còn tiếng Ý thì cần *è*.
+:::
+
+@ after examples 1
+::: mistake
+no: Ho più scuse di motivi.
+yes: Ho più scuse che motivi.
+why: Ta chỉ có một chữ “hơn”. Tiếng Ý đặt hai danh từ lên cân với nhau thì dùng *che*.
+:::

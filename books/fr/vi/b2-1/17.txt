@@ -1,0 +1,45 @@
+# books/fr/vi/b2-1/17.txt
+Deux personnes, un…
+parler de ce qui sera…
+deviner ce qui s'est passé
+expliquer une personne…
+deaf => điếc
+to speak distinctly => nói rõ từng tiếng
+to listen hard, to… => dỏng tai nghe
+to raise one's voice => lên giọng
+mix-up, comic misunderstanding => sự hiểu lầm buồn cười
+to take at one's word => tin đúng theo lời ai nói
+to put in other words => nói lại cách khác
+walking stick => gậy chống
+sheet (for a bed) => tấm ga giường
+to watch for, to lie in wait => rình, ngóng chờ
+worry about what will come => nỗi lo trước
+to pretend => giả vờ
+solemn => trang nghiêm
+dressed up to the nines => diện bộ đẹp nhất
+in other words => nói cách khác
+to clear things up => nói cho rõ ràng
+ritual, rite => nghi lễ
+the deceased => người đã khuất
+commemoration => lễ tưởng niệm
+literally, to the letter => đúng từng chữ, theo nghĩa đen
+d'abord
+futur antérieur
+puis le futur
+ce que je vois
+ce que je devine
+
+*Il n'y en aura pas. Êtes-vous… => allergique à = dị ứng với
+*Ce vendredi-là, toute la rue… => repasser = là quần áo
+*Monsieur Haddad essayait… => une cravate = cà vạt
+*Elle aura attrapé froid… => attraper froid = bị cảm lạnh
+*J'ai repassé deux mouchoirs… => un mouchoir = khăn tay
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Dès que j'ai fini, je t'appellerai.
+why: Le vietnamien dit *sẽ* une seule fois. Le français met les deux verbes dans le futur.
+yes: Dès que j'aurai fini, je t'appellerai.
+:::

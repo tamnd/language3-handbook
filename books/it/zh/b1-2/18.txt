@@ -1,0 +1,62 @@
+The night of San Lorenzo,… => 圣洛伦佐之夜，和一次水平测试
+read the end of a long story => 读完一个长故事的结尾
+tell what happens after the end => 讲一讲结尾之后发生了什么
+test myself on the… => 用全书的内容考考自己
+The more you wait,… => 你越等越难。（*tu*）
+Will you lend me a… => 你借我一把椅子好吗？（*tu*）
+She must have got off… => 她大概在 Foggia 下车了。
+Here the olives are… => 这里的橄榄是趁热吃的。
+*Arriverà. Eccone un altro!* => eccone un altro = 又来了一个
+the young man => 年轻人
+(kah-DEHN-teh) => (ka-DEN-te)
+the shooting star => 流星
+(deh-zee-DEH-ryoh) => (de-zi-DE-rio)
+the wish => 愿望
+the universe => 宇宙
+to flow, to go by => 流动，流过
+the blanket => 毯子
+to whisper => 悄声说
+to come nearer => 走近
+(PYEH-dee) => (PIE-di)
+on one's feet => 站着
+to be moved => 感动
+to introduce oneself => 自我介绍
+Ask her before it's late. => 趁还不晚，快去问她。
+She must have missed… => 她大概没赶上公共汽车。
+It took forty-eight years. => 花了四十八年。
+*Silenzio! Si comincia.* => si comincia = 开始了
+The words are the same.… => 词是一样的。只有问句，结尾才往上扬。
+The second one => 第二个座位
+*Undici persone avevano chiesto,… => il miracolo = 奇迹
+*Poi la luce si è spenta.… => vuota = 空的
+*Qualcuno si è avvicinato,… => nel buio = 在黑暗中
+In spite of the heat,… => 尽管天热，我还是留下。
+She asks if it's free.… => 她问这个座位有没有人。（*il posto*）
+I'd like to introduce myself. => 请允许我自我介绍一下。
+Two nights late => 晚了两夜
+On 10 August Italians… => 8 月 10 日晚上，意大利人抬头看天，看见一颗流星就许一个愿。他们把流星叫作 *lacrima di San Lorenzo*，圣洛伦佐的眼泪。两百年前，那正是流星最多的一夜。现在最多的是 12 日夜里。这事还没人通知那些愿望。
+follow a talk and the radio => 听懂旁人聊天和广播
+see a writer's view => 看懂作者的观点
+read a long story => 读一个长故事
+help two people to talk => 帮两个人谈话
+plan and solve => 做计划，解决问题
+talk about a choice => 谈一个选择
+give a talk => 当众发言
+give reasons => 说明理由
+write a polite mail => 写一封客气的邮件
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Mi avvicino il palco.
+yes: Mi avvicino al palco.
+why: “走近舞台”，中间什么也没有。*Avvicinarsi* 后面要加 *a*。
+:::
+
+@ after mistake 1
+::: mistake
+no: Permette? Presento: sono Vito.
+yes: Permette? Mi presento: sono Vito.
+why: 中文说“介绍一下，我是 Vito”，已经很清楚。意大利语少了 *mi*，别人还在等你介绍谁。
+:::

@@ -48,7 +48,8 @@ Ramón
 
 - The key is one cell of the core: a title, a goal, the meaning of a word, one meaning of a gloss, the translation of a line, an item or an answer of an exercise, or a line of text.
 - A long key can stop after some words with the sign `…`. No other cell of the unit can start with the same words.
-- A line without an arrow says that the text stays the same, for example a name.
+- A line without an arrow says that the text stays the same, for example a name. Do not write the same text on the two sides of an arrow.
+- A meaning in brackets, `*text* (word = _meaning_)`, is for the learner too. Write the meaning in the language of the learner.
 - If a text is in the core more than one time and needs different translations, write one line for each, in the order of the unit. The last line counts for all that follow.
 - A line that starts with `# ` is a comment.
 
@@ -105,7 +106,7 @@ When a unit has no string for a key, the dictionary can give it. This is only fo
 2. Write the list of the strings of a unit: `python -m press.edition books/es/vi/a2 --missing 09 > books/es/vi/a2/09.txt`. The strings that the dictionary has are not in the list. The last line is `@ core`, with the blocks of the core.
 3. Fill in the translations. Read the core next to it.
 4. Replace the blocks that are wrong for your learners.
-5. Run `python -m press.check books/es/vi/a2`. It finds missing strings, and strings that no cell of the core uses. Read the complete unit with `python -m press.edition books/es/vi/a2 --out build/units`.
+5. Run `python -m press.check books/es/vi/a2`. It finds missing strings, strings that no cell of the core uses, and strings that still have a text in the language of the core. It cannot find each short title that stays in the language of the core, so read the titles of the complete unit. Read the complete unit with `python -m press.edition books/es/vi/a2 --out build/units`.
 
 From B1 and F3, a text of the core in the target language needs no string. When you change a core, run `python -m press.check` for all books: it shows each edition that needs a new string. A key with `…` still fits when only the text behind the sign changes. `python -m press.edition --changed origin/main` finds these strings and shows the text before and after, and the CI of a pull request does the same. Read the two texts: correct the string, or, if it is still right, write more words of the core in the key. When you move a block in a core, or replace it with another one, look at the numbers after `@` in the editions of that unit too.
 

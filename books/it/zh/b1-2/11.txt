@@ -1,0 +1,68 @@
+A night on the train,… => 火车上的一夜，再来猜一猜
+get through a night… => 在火车上过一夜
+say what people do in a place => 说一个地方的人怎么做
+make a guess about… => 猜现在的事，也猜之前的事
+We need 910 euros. => 需要 910 欧元。
+Money? We haven't got any! => 钱？我们一分也没有！
+The suitcase was seen here. => 有人在这里看到过那只箱子。
+He's telling us to… => 他叫我们动身。（*partire*）
+the compartment => 包厢
+the couchette => 卧铺
+*Sarà in ritardo.… => sarà in ritardo = 她大概迟到了; avrà perso = 大概没赶上
+the train window => 车窗
+to snore => 打呼噜
+*Si dice sempre così.* => si dice = 人人都说
+(koot-CHEHT-tah) => (kut-CHET-ta)
+(fee-neh-STREE-noh) => (fi-ne-STRI-no)
+the window of a train or car => 车窗
+to get on, to go up => 上（车），往上走
+(SHEHN-deh-reh) => (SHEN-de-re)
+to get off, to go down => 下（车），往下走
+the north => 北方
+the south => 南方
+the coast => 海岸
+(pyah-NOO-rah) => (pia-NU-ra)
+the plain => 平原
+to cross => 穿过
+(oo-ZAHN-tsah) => (u-ZAN-tsa)
+the custom => 习俗
+here => 这里
+is made => 做
+the bread => 面包
+like this => 这样
+It must be about three. => 现在大概三点。
+He's probably hungry. => 他大概饿了。
+He must have slept badly. => 他大概没睡好。
+She must have got off already. => 她大概已经下车了。
+*Sarà* guesses about… => *Sarà* 猜现在。*Avrà dormito* 猜之前。
+Many olives, so *si… => 中文说“这里吃橄榄”，动词不变。意大利语要看吃的是什么：橄榄有好多颗，所以用 *si mangiano*。
+small hard rings of dough => 又小又硬的圆圈饼干
+*Poverino! Allora mangi, mangi.* => poverino! = 可怜的孩子！
+*Che ore saranno?* => che ore saranno? = 现在大概几点了？
+*Io sono ancora vivo.… => vivo = 活着的; assaggiare = 尝一尝
+Four small parts, one… => 四小段，连成一个长词。
+A suitcase on platform three => 三号站台上的箱子
+*Alle sei, in pianura, Rocco… => si è svegliato = 醒了
+had => 有
+*"Teresa!", ha gridato Nico,… => appoggiare = 放在上面; il discorso = 讲稿
+*Il controllore ha fischiato.… => il controllore = 列车员; fischiare = 吹哨; tirare = 拉
+towards => 朝，向
+It must be about five. => 现在大概五点。
+She must have got off at Foggia. => 她大概在 Foggia 下车了。
+Here the olives are… => 这里的橄榄是趁热吃的。
+We're crossing the plain. => 我们正穿过平原。
+Who was snoring? => 刚才谁在打呼噜？
+Three millimetres => 三毫米
+In Rimini the *piadina*… => *Piadina* 是当地的一种薄面饼。在里米尼，它最厚三毫米。沿着海岸往北到拉文纳，它至少四毫米。欧盟的一条规定两种都保护，所以两边都对。
+guess about now => 猜现在的事
+guess about before => 猜之前的事
+say what people do here => 说这里的人怎么做
+
+@ core mistake 1
+
+@ after mistake 1
+::: mistake
+no: Forse sarà le tre.
+yes: Saranno le tre.
+why: “大概”已经在 *saranno* 里面了，不必再说 *forse*。三点是复数，所以不是 *sarà*。
+:::

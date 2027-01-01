@@ -1,0 +1,32 @@
+name: it-from-en-b2-1
+target: it
+learner: en
+level: B2
+own_name: Italiano
+title: Italian for English speakers
+subtitle: "Falso d'autore"
+state: draft
+cover: cover
+# A core book: the text is in Italian only. English stands only for the meaning of a word, in a gloss and in the block mistake.
+# The voices speak clear standard Italian. Nobody speaks dialect. Never two people with one voice in one talk.
+# f1 Nico, the mayor and the geologist; f2 Wen and Ada; f3 Rosa and Carmela; f4 Teresa, Pina, the chemist, the tourist and the researcher; m1 Vito; m2 Rocco, Sconti and the vigile; m3 the count.
+narrator: carmela
+about: "Questo è il quinto libro, e quasi tutto è in italiano: l'inglese spiega solo qualche parola. La storia comincia un mese dopo la fine di *Come si chiama?*. I luoghi, i film e le regole nelle note sono veri. Acquasecca, la sua fontana, il bando e le persone sono inventati, e il libro non dà consigli di legge."
+people:
+  wen: {name: Wen, age: 27, voice: f2, about: "Viene da Wenzhou, in Cina, e dirige il Cinema Futuro. Conta tutto, e si fida dei numeri. Dei numeri degli altri, un po' meno."}
+  vito: {name: Vito, age: 68, voice: m1, about: "Il barbiere del paese. Da trent'anni racconta la fontana ai turisti, e ogni anno la storia è un po' più lunga."}
+  signora: {name: Rosa, age: 63, voice: f3, about: "La signora con l'ombrello rosso. Parla volentieri e molto. Se ha dimenticato di dire una cosa importante, la dice quando è tardi."}
+  carmela: {name: Carmela, age: 58, voice: f3, about: "Il bar è suo, e anche il cinema. Dice *Subito* a tutti, e sempre nello stesso momento."}
+  sindaca: {name: La sindaca, age: 49, voice: f1, about: "Vuole un tetto nuovo per la scuola. Prima firma e poi legge."}
+  conte: {name: Il conte, age: 85, voice: m3, about: "Aldo Neri, attore. È morto trentadue volte al cinema. Ricorda ogni scena, e nessun luogo."}
+  nico: {name: Nico, age: 11, voice: f1, about: "Il nipote di Carmela. Se una cosa è vietata, vuole sapere perché, e di solito lo scopre."}
+  rocco: {name: Rocco, age: 69, voice: m2, about: "Ha mostrato film per quarant'anni. Gli piace avere ragione, e di più se c'è un testimone."}
+  sconti: {name: Sconti, age: 45, voice: m2, about: "Un ingegnere. Vende tutto con il trenta per cento di sconto, anche quello che non esiste."}
+  farmacista: {name: La farmacista, age: 41, voice: f4, about: "Lavora in piazza. Sa molte cose, e non può dirle. Questo lo dice a tutti."}
+  turista: {name: Una turista, age: 52, voice: f4, about: "Viene da Udine e fa domande semplici. Sono le peggiori."}
+  vigile: {name: Il vigile, age: 40, voice: m2, about: "Conosce una regola contro ogni cosa, e le rispetta tutte, anche quelle che non capisce."}
+  pina: {name: Pina, age: 39, voice: f4, about: "L'idraulica del paese. Crede solo a quello che ha aperto con le sue mani."}
+  ada: {name: Ada Colacicco, age: 70, voice: f2, about: "È in pensione. Cammina piano, ascolta molto e ha sempre le mani in tasca."}
+  teresa: {name: Teresa, age: 55, voice: f4, about: "La figlia dello scrittore Giulio Vela. Legge tutto due volte, anche le carte di suo padre."}
+  geologa: {name: La geologa, age: 33, voice: f1, about: "Viene da Sassari. La sua parola preferita è *circa*, e nessuno la sente mai."}
+  ricercatrice: {name: La ricercatrice, age: 46, voice: f4, about: "Una voce alla radio, da Perugia. Studia il silenzio, e ne parla per mezz'ora."}

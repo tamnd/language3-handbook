@@ -1,0 +1,70 @@
+A song in the past… => Một bài hát kể bằng thì quá khứ của sách
+read a song in the… => đọc một bài hát viết bằng thì quá khứ của sách
+follow the radio when… => nghe hiểu đài nói về một bài hát
+write a few lines that rhyme => viết vài câu có vần
+I'll read it to you.… => Tôi đọc cho bạn nghe. (*il tema, tu*)
+I want you to be happy. (*tu*) => Tôi muốn bạn hạnh phúc. (*tu*)
+He must have forgotten… => Chắc anh ấy quên hết rồi.
+the evening when I met her => buổi tối tôi gặp cô lần đầu
+*In cabina sono quarantuno.… => la cabina = phòng máy chiếu; il proiettore = máy chiếu
+*Un ventilatore? Subito!… => il ventilatore = quạt máy
+*È il tubo nove. Se lo giro… => girare = vặn; la nota = nốt nhạc
+*Ma questo è un ritmo!… => il ritmo = nhịp điệu; ci vogliono = phải có
+*Non sulla morte, La prego.* => la morte = cái chết
+(STROH-fah) => (XTRO-pha)
+the verse => đoạn, khổ (của bài hát, bài thơ)
+the chorus => điệp khúc
+the line of a song or poem => câu hát, câu thơ
+the rhyme => vần
+the rhythm => nhịp điệu
+(meh-loh-DEE-ah) => (mê-lô-ĐI-a)
+the melody => giai điệu
+(kohm-POHR-reh) => (kôm-PÔR-rê)
+to compose => sáng tác (nhạc)
+to dedicate => đề tặng, dành tặng
+in tune => hát đúng giọng
+to sing out of tune => hát lạc giọng
+the choir => dàn đồng ca
+to sit down => ngồi xuống
+the electric fan => quạt máy
+she => cô
+smiled => mỉm cười
+and asked for => rồi xin
+a seat => một chỗ
+Still only to read… => Thì này vẫn chỉ để đọc và để hát. Khi kể chuyện, bạn nói *ha sorriso*.
+*Per una signora. Ci vorrebbe… => ci vorrebbe = cần có
+Hold the vowel, then… => Ngân nguyên âm một chút, rồi bật mạnh phụ âm đôi.
+The night of the chorus => Đêm của điệp khúc
+*Quella sera nessuno poteva dormire,… => vennero = họ đến
+*Il conte cantò le strofe,… => cantò = ông hát; morì = ông chết
+*Alla prima strofa il bar… => capì = hiểu ra; disse = nói
+*Il ritornello lo cantarono… => in quaranta = bốn mươi người cùng nhau; aprì = mở; uscì = thoát ra
+*"Com'è triste!", disse… => commossa = xúc động; fece = đã làm
+*Nessuno rispose. Sentirono… => rispose = trả lời; sentirono = họ nghe thấy
+*"Non lo so", disse il conte.… => dipendere da = tuỳ ở
+She came, and nobody smiled. => Cô ấy đến, mà chẳng ai cười.
+I dedicate it to you.… => Tôi tặng bạn. (*la canzone, tu*)
+He's composed a melody. => Anh ấy đã sáng tác một giai điệu.
+Please sit down! (*Lei*) => Mời ông ngồi! (*Lei*)
+The great torment => Nỗi khổ lớn
+The song that follows… => Có bài hát cả mùa hè cứ đuổi theo bạn từ bãi biển này sang bãi biển khác. Tiếng Ý gọi nó là *tormentone*, nỗi khổ lớn. Đến tháng Mười bạn mới hay mình thuộc từng chữ.
+Treccani, [Tormentone](https://www.treccani.it/vocabolario/tormentone/);… => Treccani, [Tormentone](https://www.treccani.it/vocabolario/tormentone/); Romanica Cracoviensia, [một bài viết năm 2020](https://ejournals.eu/pliki_artykulu_czasopisma/pelny_tekst/edf94182-03c8-4392-9fa5-b1f597974cca/pobierz).
+read a tale of long ago => đọc một chuyện ngày xưa
+say who it's for => nói bài này tặng ai
+talk about a song => nói về một bài hát
+
+@ core mistake 1, words 2
+
+@ mistake 1
+::: mistake
+no: Lei venne e ha sorriso.
+yes: Lei venne e sorrise.
+why: “Đến” với “cười” của ta không đổi theo thì, nên dễ trộn. Một câu chuyện chỉ dùng một thì quá khứ thôi.
+:::
+
+@ after words 2
+::: mistake
+no: La canzone manca un verso.
+yes: Alla canzone manca un verso.
+why: Ta nói “bài hát thiếu một câu”. Tiếng Ý thì câu hát mới là chủ ngữ, còn bài hát có *a* đi trước.
+:::

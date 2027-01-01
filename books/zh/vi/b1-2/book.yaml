@@ -1,0 +1,17 @@
+name: zh-from-vi-b1-2
+learner: vi
+title: Tiếng Trung cho người Việt
+subtitle: "Tôi mời"
+about: "Trang sách hỏi bạn bằng tiếng Trung, như cuốn trước. Từ nào bạn chưa thể biết thì nghĩa nằm ngay bên cạnh. Pinyin chỉ đứng trên một từ trong hai bài đầu tiên có từ ấy, tính chung tất cả các cuốn. Biển hiệu, tin nhắn, giấy nhắn và lời trong bài nghe thì không có pinyin. Bảng từ ở cuối sách ghi cách đọc của mọi từ mới. Đám cưới, những tờ giấy và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  xiaomei: {about: "Cô có một tiệm phở ở Quảng Châu. Xe đạp của A Minh dựng trước cửa tiệm. Cô bảo chỉ là vì nó cần bơm hơi thôi."}
+  xiaolan: {about: "Chị trông tiệm của gia đình ở Nam Ninh. Chị muốn một đám cưới nhỏ, và chị có một câu muốn hỏi bố. Chị sẽ hỏi mặt đối mặt."}
+  tom: {about: "Anh dạy tiếng Anh ở Nam Ninh. Anh đã học được cách nói đồng ý bằng tiếng Trung. Giờ anh phải học cách nói không."}
+  wu: {about: "Bà nấu ăn trên thuyền bốn mươi năm. Trong túi bà có một tờ giấy, và khi nào được lật tờ giấy ấy là do bà quyết định."}
+  wang: {about: "Ai nói gì chú cũng sửa. Bốn mươi năm nay, có một chỗ sai chú giữ riêng cho mình."}
+  aming: {about: "Anh quay phim về người bình thường cho một công ty ở Thâm Quyến. Anh bảo tuần nào cũng sẽ về."}
+  chen: {about: "Mẹ của A Minh. Dì mời hai trăm người tới một đám cưới không phải của dì, và từng người vì sao phải tới, dì đều kể được."}
+  landlord: {about: "Ông là chủ toà nhà ở phố 老船街. Ông vẫn còn hơn hai ngàn cái đinh."}
+  linmei: {about: "Cô sinh viên người Mỹ. Cô viết về những người sống trên sông, và mùa đông này phải viết xong."}
+  father: {about: "Bố của hai chị em. Ông nói chuyện thời tiết, chuyện măng, chuyện xe buýt. Rồi ông bày ra ba cái tách."}
+  peter: {about: "Em trai của bà Susan. Ông không biết tiếng Trung, và không biết rằng cái bát không cũng là một câu hỏi."}
