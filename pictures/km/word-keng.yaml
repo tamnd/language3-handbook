@@ -1,0 +1,23 @@
+id: km/word-keng
+file: word-keng.svg
+title: 'Phosphor: bed'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a bed.'
+  vi: 'Biểu tượng: một cái giường.'
+  zh: 图标：一张床。
+people: 'no'
+language: km
+role: icon
+sha256: edd42259f1257a26d02dcbdab813fb185d957173bc274efbc1c683a8f5621c53
+retrieved: '2026-12-30'

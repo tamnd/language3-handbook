@@ -1,0 +1,23 @@
+id: km/word-phteah
+file: word-phteah.svg
+title: 'Phosphor: house'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a house.'
+  vi: 'Biểu tượng: một ngôi nhà.'
+  zh: 图标：一座房子。
+people: 'no'
+language: km
+role: icon
+sha256: 27485915dfdf984f72d6c4dace7525ef5766b4e92998f6c9991100ccb31f3a58
+retrieved: '2026-12-30'
