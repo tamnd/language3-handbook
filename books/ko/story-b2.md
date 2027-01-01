@@ -88,7 +88,7 @@ All of them are a year older since January 2028.
 - **문영**, 82, is the witness of everything and remembers it in the wrong year.
 - **영순**, 87, calls on Wednesdays. The novel never has her, and that is a promise (unit 12).
 - **손 편집자**, about 40, from a publisher in Seoul, so polite that she cannot be understood. Voice f4.
-- **변호사** (f2), the speaker of the radio (f4), professors, callers and visitors have one unit or two, and never the voice of a second person in the same talk.
+- **변호사** (f2), **윤 교수님** (m1), the speaker of the radio (f4), callers and visitors have one unit or two, and never the voice of a second person in the same talk.
 
 ## The language of the book
 
@@ -203,9 +203,25 @@ Read on 1 January 2027, unless a date stands beside it.
 - **Private life and art**: articles 17 and 22 of the constitution ([law.go.kr](https://www.law.go.kr/법령/대한민국헌법)).
 - **The expressions with the body**: each was looked up in the [Korean-English Learners' Dictionary](https://krdict.korean.go.kr/eng/).
 - **The weather in the novel** is invented, because 2028 has none yet. No unit may say that it was so.
-- **Not checked yet**: the free hours of law in a district and what a novel may take from a life (10), numbers of people who live alone and of fathers who send money abroad (16), what a journalist may keep silent about (17), what a paper of 1983 from a letter writer looked like (23, invented after the style of contracts) and what it is worth (26), what a film company pays for a house (22, so the unit names no usual fee). Each unit reads its sources before it is written.
+- **Square metres and pyeong** (7): since 1 July 2007 the size of a flat on sale is given in square metres ([Gyeongsang Ilbo](https://www.ksilbo.co.kr/news/articleView.html?idxno=188366)).
+- **Whose is the footprint of a cat** (8): a work is what expresses the thought or the feeling of a human being ([copyright law, article 2](https://www.law.go.kr/lsLinkProc.do?lsClsCd=L&lsNm=저작권법&joNo=000200&mode=11)).
+- **Sources without a name** (9): the rules of the Korean papers, article 5, ask for the source and protect the one who would be in danger ([Korea Press Ethics Commission](https://www.ikpec.or.kr/m2/sub1_2.asp)). The word *관계자* stood in 10,488 articles of eight daily papers in the month from 1 December 2024 ([Danbi News](https://www.danbinews.com/news/articleView.html?idxno=30092)).
+- **A novel after a real person** (10): a court in Seoul let two novels about a dead scientist go on sale in 1995. One family photo and two sentences of the preface had to go. One side appealed, and what came of it was not looked up ([94카합9230](https://www.law.go.kr/LSW/precInfoP.do?precSeq=145881)).
+- **Advice from a lawyer** (10): the court of Busan has lawyers from Monday to Friday, 13:00 to 15:00 ([court of Busan](https://busan.scourt.go.kr/busan/civil_complaint/civil_03/civil_03_01/lawadvice_01.html)). The hour in the office of our district is invented.
+- **The schoolbook of 1948** (11): *바둑이와 철수* begins "이리 와. 이리 와. 바둑아, 이리 와." ([Wikisource](https://ko.wikisource.org/wiki/페이지:바둑이와_철수(국어_1-1)(문교부,_1948).pdf/4)).
+- **갑, 을, 갑질** (12): [Korean Learners' Dictionary](https://krdict.korean.go.kr/). That the names stand in contracts is common knowledge and has no source here.
+- **Not checked yet**: numbers of people who live alone and of fathers who send money abroad (16), what a journalist may keep silent about (17), what a paper of 1983 from a letter writer looked like (23, invented after the style of contracts) and what it is worth (26), what a film company pays for a house (22, so the unit names no usual fee). Each unit reads its sources before it is written.
 - **The bridge of Yeongdo** was not lifted at the end of 2026. No scene needs it.
 - The house, the paper, the novel, the publisher, the radio, the film and all people are invented.
+
+## What units 7 to 12 fixed
+
+- Unit 7: Imo puts out a seventh bowl, to be sure. In part four (10) the man of room 6 comes down at night, eats it and washes the bowl. 태오 had told the hairdresser of the bowl, so nobody wonders. Behind Nana a window lights up in the flats below.
+- Unit 8: the words of Noah, *늦잠권, 비월요일, 무우산인, 국꾼*. Professor 윤 (m1, `prof`) teaches Mai in units 8 and 9.
+- Unit 9: the best sentence of the essay is from Imo: "이름 없는 글이 상처를 주면 누가 책임을 지는가." So she goes to the lawyer.
+- Unit 10: the lawyer (f2, `lawyer`) reads the novel herself. Her guess, somebody who writes each day for a living, is right, and the house looks at the wrong person.
+- Unit 11: for five minutes 은주 was taken for a novelist, and she liked it. "이것은 집입니다" is the first sentence of her schoolbook and the first that Imo read alone.
+- Unit 12: the seven conditions are 1 the voice of the aunt, 2 one umbrella in each part (two when it rains), 3 the spaces, 4 who the man of room 6 is, 5 wait until 조나 has finished, 6 one exclamation mark for 은정, 7 nothing of the Saturday on the bridge. Number 4 waits until the last part, in July. The writer signs the paper with *6호*.
 
 ## Not to do
 

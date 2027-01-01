@@ -24,10 +24,12 @@ people:
   vermieter: {name: Vermieter, voice: m2, about: "Một ông có phòng cho thuê. Ông bảo phòng yên tĩnh."}
   berger: {name: Frau Berger, voice: f3, about: "Bà mua bánh ở đây năm mươi năm rồi, và bà biết vì sao Lotte bỏ đi."}
   otto: {name: Herr Otto, voice: m1, about: "Ông xếp hàng sau bà Berger. Ông biết rõ hơn."}
-  stimme: {name: Stimme, voice: f4, about: "Một giọng nói thân thiện trên điện thoại."}
+  stimme: {name: Stimme, voice: f5, about: "Một giọng nói thân thiện trên điện thoại."}
   schalter: {name: Am Schalter, voice: m2, about: "Ông bán vé ở quầy. Một số, một câu hỏi, một câu trả lời."}
   zug: {name: Stimme im Zug, voice: f2, about: "Giọng nói trên tàu. Lúc nào cũng thân thiện, và lúc nào cũng trễ."}
   fahrer: {name: Busfahrer, voice: m1, about: "Bác tài của chuyến xe buýt cuối. Bác thích cà phê thật nóng."}
   ueli: {name: Ueli, age: 70, voice: m1, about: "Ông người Zürich, ở Viên đã lâu. Ông đánh bài với Lotte, và không bao giờ khoá chiếc Velo của mình."}
   verkaeuferin: {name: Verkäuferin, voice: f2, about: "Cô bán bánh mì ở Viên. Cô biết hai từ cho cái túi, nhưng chỉ nghe thấy một."}
-  lotte: {name: Lotte, age: 80, voice: f4, about: "Lotte Lindner, ở Viên đã 35 năm. Món nào bà cũng chê nhiều muối, và bà không bao giờ viết thư trước."}
+  lotte: {name: Lotte, age: 80, voice: f5, about: "Lotte Lindner, ở Viên đã 35 năm. Món nào bà cũng chê nhiều muối, và bà không bao giờ viết thư trước."}
+  brandt: {name: Herr Brandt, age: 72, voice: m2, about: "Ông là chủ căn nhà có tiệm bánh. Ông viết những lá thư dài ba trang, và ông sợ điện thoại."}
+  lehrerin: {name: Lehrerin, voice: f2, about: "Cô giáo ở trường dạy làm bánh. Cô muốn nghe một con số."}

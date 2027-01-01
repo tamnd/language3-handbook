@@ -24,3 +24,11 @@ people:
   controllore: {name: Il controllore, age: 45, voice: m2, about: "Anh soát vé trên chuyến tàu đi Lecce. Với anh, tàu trễ bao lâu cũng là mười phút."}
   sconti: {name: Sconti, age: 45, voice: m2, about: "Kỹ sư, có cái thước dây. Anh so cái gì với cái gì cũng được, rồi ghi giá bên cạnh."}
   madre: {name: Lin Mei, age: 52, voice: f3, about: "Mẹ của Wen, sống ở Prato. Bà cũng thích đếm. Bà từng tự hào về một cô giám đốc không có thật, giờ thì bà tự hào về cô thật."}
+  dottore: {name: Il dottore, age: 60, voice: m1, about: "Bác sĩ Lojacono chỉ nói bằng mệnh lệnh, và viết chữ không ai đọc nổi. Cả thị trấn nghe lời ông, trừ ông bá tước."}
+  archivista: {name: L'archivista, age: 49, voice: f4, about: "Chị giữ phim cũ ở Rome. Muốn xem phim thì phải có giấy phép, muốn có giấy phép thì phải gặp chị."}
+  rosa1: {name: Rosa uno, age: 36, voice: f4, about: "Cô bảo mình là Rosa. Cô ra đời ba năm sau khi có bộ phim."}
+  rosa2: {name: Rosa due, age: 55, voice: f1, about: "Cô bảo mình là Rosa. Ai cô cũng đóng được, miễn là có vai."}
+  pina: {name: Pina, age: 39, voice: f4, about: "Thợ sửa ống nước. Cách một bức tường chị vẫn nghe ra giọt nước, và biết tên gần hết các giọt."}
+  porta: {name: La porta, age: 12, voice: f3, about: "Cánh cửa kính của ngân hàng. Nó nói với tất cả mọi người và chẳng nghe ai."}
+  impiegata: {name: L'impiegata, age: 50, voice: f4, about: "Buổi sáng cô làm ở ngân hàng, sau đó cô làm ở bưu điện. Acquasecca nhỏ lắm, mai bạn đi đâu cô cũng biết."}
+  zia: {name: La zia, age: 60, voice: f1, about: "Một người dì của Wen ở Prato. Gặp ai dì cũng hỏi một câu, và năm nào cũng là câu ấy."}
