@@ -1,0 +1,33 @@
+id: la/face-clemensmagister-surprised
+file: face-clemensmagister-surprised.svg
+title: 'Notionists: Clēmēns'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age; own drawing of a walking stick
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Clēmēns: a teacher of 50 with flat grey hair, a short grey beard, a mantle and a cane that nobody has seen him use. The face is surprised.'
+  vi: 'Hình vẽ nét Clēmēns: thầy giáo 50 tuổi, tóc hoa râm chải ép, râu hoa râm ngắn, khoác áo choàng La Mã, mang cây gậy mà chưa ai thấy thầy dùng. Vẻ mặt ngạc nhiên.'
+  zh: Clēmēns（线条画）：五十岁的老师，灰白头发梳得很平，留着短短的灰白胡子，披着古罗马披风，带着一根从来没人见他用过的棍子。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '13'
+  body: tunic-mantle
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: d120e8aa63626612e4993a8ab97d9075c0af80af42501b4758954203a6e2102b
+retrieved: '2027-01-01'

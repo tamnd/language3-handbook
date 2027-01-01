@@ -1,0 +1,33 @@
+id: pt/face-gilberto-happy
+file: face-gilberto-happy.svg
+title: 'Notionists: Seu Gilberto'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of a bowl
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Seu Gilberto: a man of 50 with short grey hair, a grey moustache, a tie and a bowl of soup that he only checks. The face is happy.'
+  vi: 'Hình vẽ nét Seu Gilberto: người đàn ông 50 tuổi, tóc hoa râm ngắn, ria mép hoa râm, thắt cà vạt, bưng bát súp chỉ để kiểm tra. Vẻ mặt vui.'
+  zh: Seu Gilberto（线条画）：五十岁的男人，灰白短发，灰白胡子，系领带，端着一碗汤，说只是检查一下。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '27'
+  body: '19'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '10'
+sha256: 03e3ea6250f5a1007f701130d2e0cc6d893be3b3d760353b4ceb67508a7c373d
+retrieved: '2027-01-01'

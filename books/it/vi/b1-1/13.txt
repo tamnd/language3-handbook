@@ -1,0 +1,66 @@
+Look after somebody… => Chăm một người không muốn ai chăm
+talk about an illness… => nói chuyện bệnh tình với bác sĩ
+say what must happen… => nói việc gì phải làm cho kịp, và để làm gì
+calm somebody who worries => trấn an một người đang lo
+You knew the end after… => Mới xem một phút bạn đã biết cái kết.
+You would write a happy ending. => Bạn thì bạn viết kết thúc có hậu.
+Your neighbour: you… => Cô hàng xóm: bạn hay nói chuyện với cô ấy.
+He has to come. Use… => Anh ấy phải đến. Dùng *bisogna*.
+*Trentanove e due! Da… => trentanove e due = 39,2 độ; da quanto tempo ...? = bao lâu rồi?
+*Tre giorni! Perché non… => non ce l'ha detto = không nói cho chúng tôi
+*Bisogna ricoverarlo, prima… => ricoverare = cho nhập viện; peggiorare = nặng thêm
+*Ma io filmo perché resti… => perché resti qualcosa = để còn lại chút gì
+to take into hospital => cho nhập viện
+to get worse => nặng thêm, xấu đi
+(VEE-zee-tah) => (VI-zi-ta)
+the visit; the examination => cuộc thăm; buổi khám bệnh
+(SEEN-toh-moh) => (XIN-tô-mô)
+the symptom => triệu chứng
+the (blood) pressure => huyết áp; áp lực
+the treatment, the care => sự chữa trị, sự chăm sóc
+to get better => đỡ hơn, tốt lên
+(DEH-boh-leh) => (ĐÊ-bô-lê)
+weak => yếu
+(reh-ZEES-teh-reh) => (rê-ZIX-tê-rê)
+to hold out, to resist => cầm cự, chịu đựng
+the recovery, the weeks after => thời gian dưỡng bệnh
+to worry => lo lắng
+to calm, to reassure => trấn an
+to bear, to stand => chịu được
+(FRAH-jee-leh) => (PHRA-ji-lê)
+fragile => dễ vỡ, mong manh
+call the doctor => gọi bác sĩ đi
+before => trước khi
+he gets worse => ông ấy nặng thêm
+*Perché dorme* is a… => *Perché dorme* là “vì ông ấy ngủ”. *Perché dorma* là “để ông ấy ngủ”.
+Tell me, Nico! => Nói cô nghe đi, Nico!
+Tell me, doctor! => Bác sĩ nói cho tôi biết đi!
+*No, peggiora. Gli ho… => gli ho portato = tôi mang cho ông ấy
+*È un sintomo grave.* => il sintomo = triệu chứng; grave = nặng, đáng lo
+*Non preoccupatevi! La… => la pressione = huyết áp; resiste = vẫn cầm cự được
+In a short order the… => Câu sai khiến có thêm *-lo*, *-ne* ở đuôi vẫn đọc mạnh ở động từ. Đừng dồn giọng xuống cuối như trong tiếng Việt.
+All the names => Đủ hết các tên
+*"Grazie, Carmela. Buonanotte,… => spegnere = tắt đi; riuscire a = (làm) được
+*"Signor conte, e io?",… => chi sono? = tôi là ai?
+*Il conte ci ha pensato.… => ci ha pensato = ông ấy nghĩ một lúc; la caramella = cái kẹo
+Call me before it gets… => Gọi tôi trước khi nặng thêm. (*tu*)
+He's working, even… => Anh ấy vẫn làm việc, dù còn yếu.
+I can't stand this noise. => Tôi không chịu nổi tiếng ồn này.
+Don't worry! (*Lei*) => Ông đừng lo! (*Lei*)
+He must have a fever. => Chắc ông ấy bị sốt.
+She's a doctor I trust. => Cô ấy là một bác sĩ mà tôi tin.
+The doctor for the night => Bác sĩ trực đêm
+At night and on Sundays,… => Ban đêm và Chủ nhật, *guardia medica* lo những việc không đợi được đến sáng. Cấp cứu thì không gọi họ.
+do it in time => làm cho kịp
+say what I do it for => nói tôi làm để làm gì
+calm somebody => trấn an một người
+Italian Wikipedia, [Guardia medica](https://it.wikipedia.org/wiki/Guardia_medica). => Wikipedia tiếng Ý, [Guardia medica](https://it.wikipedia.org/wiki/Guardia_medica).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Anche se è debole, ma lavora.
+yes: Anche se è debole, lavora.
+why: “Tuy yếu nhưng vẫn làm”: ta cần cả đôi. Tiếng Ý đã có *anche se* thì không thêm *ma*.
+:::
