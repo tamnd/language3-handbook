@@ -47,6 +47,10 @@ class Blocks(unittest.TestCase):
         b = one("::: talk Hello\nanna: Dạ! | Yes! | dạ = yes\n:::")
         self.assertEqual(b["rows"], [{"who": "anna", "text": ["Dạ!"], "meaning": ["Yes!"], "glosses": [{"text": ["dạ"], "meaning": ["yes"]}]}])
 
+    def test_talk_without_a_translation(self):
+        b = one("::: talk Hello\nanna: Dạ! | | dạ = yes\nanna: Chào!\n:::")
+        self.assertEqual([(x["text"], x["meaning"], x["glosses"]) for x in b["rows"]], [(["Dạ!"], [], [{"text": ["dạ"], "meaning": ["yes"]}]), (["Chào!"], [], [])])
+
     def test_words(self):
         b = one("::: words People\n你好 (nǐ hǎo) | hello | *你好！* | hello-1\n:::")
         self.assertEqual(b["rows"], [{"text": ["你好"], "reading": ["nǐ hǎo"], "meaning": ["hello"], "example": [{"target": ["你好！"]}], "picture": "hello-1"}])
