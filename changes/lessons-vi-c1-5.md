@@ -1,2 +1,4 @@
 - Added: Unit 5 of the first Vietnamese C1 book for English speakers: an apology in two sizes, *nếu có điều gì ..., thì ...* and *đành rằng ..., nhưng ...*, and a rooster that crows at nine in the evening.
 - Added: Unit 6 of the first Vietnamese C1 book for English speakers: *có ... mới có ...* and *bao nhiêu ..., bấy nhiêu*, a speech of forty minutes, and three sentences in the rain.
+- Added: Unit 7 of the first Vietnamese C1 book for English speakers: *nào là ..., nào là ...* and *quý hoá thay, ...!*, a joke that three hundred people share as news, and a true notice that nobody believes.
+- Added: Unit 8 of the first Vietnamese C1 book for English speakers: a review with *không ... thì thôi, đã ... thì phải ...*, words that join sentences, and a stamp without a postmark.
