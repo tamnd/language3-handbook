@@ -174,7 +174,7 @@ def glosses(text):
     return out
 
 
-ROWS = {"words": "rmfp", "examples": "tf", "ladder": "fff", "puzzle": "tm", "recall": "ff", "can": "fo", "real": "to", "pitch": "rm==", "tones": "rmo=", "signs": "toffo"}
+ROWS = {"words": "rmfp", "examples": "tf", "ladder": "fff", "puzzle": "tm", "recall": "ff", "can": "fo", "pitch": "rm==", "tones": "rmo=", "signs": "toffo"}
 TITLES = {"story": "tm", "song": "tm", "real": "=o"}
 
 
@@ -198,7 +198,9 @@ def cells(chunk, i, target=""):
     if kind == "story":
         return row(line, "vg")
     if kind in ("words", "examples", "ladder", "recall", "can", "pitch", "tones", "signs", "real") or kind == "puzzle" and " | " in line:
-        return [Cell(x.text) if kind == "real" and x.text == "me" else x for x in row(line, ROWS[kind])]      # `me`: a line of a chat at the right
+        if kind == "real":      # after the text: a price, `me` for a line of a chat at the right, or the words that the row explains
+            return row(line, "t" + "".join("=" if x == "me" else "g" if " = " in x else "o" for x in parts(line)[1:]))
+        return row(line, ROWS[kind])
     if kind == "song":
         return [Cell("by: "), Cell(line[4:], "o")] if line.startswith("by: ") else row(line, "vm", "")
     if kind == "pattern":
@@ -262,8 +264,8 @@ class Needs:
         return 3 * sum(x in self.speech.sure for x in found) >= max(1, len(found))
 
     def mostly(self, text):
-        """If more words are from the base language than from the language that the book teaches: `discuss a plan` in a book that never explains these words."""
-        found = [x.lower() for x in WORD.findall(SOUND.sub("", text)) if len(x) > 1]
+        """If more words are from the base language than from the language that the book teaches: `discuss a plan` in a book that never explains these words. In a book about another script, one or two letters are a sound."""
+        found = [x.lower() for x in WORD.findall(SOUND.sub("", text)) if len(x) > 1 + (self.target in OTHER_SCRIPTS)]
         return sum(x in self.speech.base for x in found) > sum(x in self.speech.taught for x in found)
 
 

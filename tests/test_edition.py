@@ -182,6 +182,15 @@ class Files(unittest.TestCase):
         row = edition.cells(edition.Chunk("pattern", ["::: pattern", "A ponte | da | Ana", "opened | | Ana"]), 2)
         self.assertEqual([needs.string(c) for c in row], [True, False, False, False, False])
 
+    def test_the_second_part_of_a_thing_from_life(self):
+        """A price and `me` need no string, and each word with its meaning has one cell for the meaning."""
+        def sorts(line):
+            return [(x.text, x.sort) for x in edition.cells(edition.Chunk("real", ["::: real chat", line]), 1) if x.sort != "="]
+        self.assertEqual(sorts("Sí. | me"), [("Sí.", "t")])
+        self.assertEqual(sorts("Café | 2 €"), [("Café", "t"), ("2 €", "o")])
+        self.assertEqual(sorts("Café | 2 € | la casa = house; aquí = here"), [("Café", "t"), ("2 €", "o"), ("la casa", "w"), ("house", "m"), ("aquí", "w"), ("here", "m")])
+        self.assertEqual(sorts("Sí. | sí = yes | me"), [("Sí.", "t"), ("sí", "w"), ("yes", "m")])
+
     def test_a_gloss_in_brackets_always_needs_its_string(self):
         needs = edition.Needs({"level": "B1"}, "pt")
         self.assertEqual([needs.string(edition.Cell(x, "f")) for x in ("*Alguém chora na escada.* (a escada = stairs)", "*Quando você ___, toque o sino.* (chegar)")], [True, False])
@@ -209,8 +218,23 @@ class Files(unittest.TestCase):
         self.assertFalse({"Casa => ", "me => "} & set(lines))
 
     def test_one_word_by_chance_says_nothing(self):
-        needs = edition.Needs({"level": "B1"}, "es", frozenset({"do", "once"}))
+        needs = edition.Needs({"level": "B1"}, "es", edition.Speech(frozenset({"do", "once"})))
         self.assertEqual([needs.string(edition.Cell(x, "f")) for x in ("Son las once de la noche.", "habl**o** ahora", "Once (*una vez*)", "Dilo otra vez, muy despacio. (do it)")], [False, False, True, True])
+
+    def test_words_that_only_the_books_of_other_languages_explain(self):
+        """`discuss a plan` stood in English in two French books, because no French book gave the meaning of `discuss`."""
+        head = HEAD | {"level": "B1", "lines": "target"}
+        for target, lines in (("fr", "discuter | to discuss\nle plan | plan\nneutre | neutral"), ("it", "discutere | to discuss\nil piano | plan\nneutro | neutral"), ("de", "der Pirat | pirate")):
+            self.write(f"books/{target}/en/a1/01.md", f"---\nunit: 1\ntitle: X\nsubtitle: X\ngoals: [x]\n---\n\n::: words\n{lines}\n:::\n")
+        self.write("books/es/en/b1-1/book.yaml", split.head_text(head))
+        self.write("books/es/en/b1-1/01.md", CORE + "\n::: story El barco | Plop\nEs un plan neutral.\n:::\n\n::: can\ndiscuss a plan | *El mapa.*\nun plan neutral | *Es neutral.*\npirate | *El barco.*\nWikipedia, [Discuss](https://example.org/a_(b)) | *Hay más.*\n:::\n")
+        self.write("books/es/vi/b1-1/book.yaml", "name: es-from-vi-b1-1\nlearner: vi\n")
+        folder = pathlib.Path("books/es/vi/b1-1")
+        (_, lines), = edition.needed(folder, ["01"])
+        self.assertTrue({"discuss a plan => ", "Plop => "} <= set(lines))
+        self.assertFalse({"un plan neutral => ", "pirate => "} & set(lines) or [x for x in lines if "Wikipedia" in x])      # one book with a word says nothing
+        self.write("books/es/vi/b1-1/01.txt", "discuss a plan\nPlop => Tõm\n")
+        self.assertFalse({"discuss a plan", "Plop"} & {k for _, k in edition.merged(folder / "01.txt").missing})      # a line without an arrow: the text stays
 
     def test_a_short_key_with_another_text_behind_it(self):
         def git(*args):
