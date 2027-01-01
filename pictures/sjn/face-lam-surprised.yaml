@@ -1,0 +1,23 @@
+id: sjn/face-lam-surprised
+file: face-lam-surprised.svg
+title: 'Drawing: the echo'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 860
+height: 860
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the echo: a hill with a friendly face and one tree on its slope, and its voice goes out over the land. The face is surprised.'
+  vi: 'Hình vẽ nét tiếng vọng: ngọn đồi có khuôn mặt thân thiện, bên sườn có một cái cây, tiếng vang đi xa. Vẻ mặt ngạc nhiên.'
+  zh: 回声（线条画）：长着友善笑脸的小山，山坡上有一棵树，声音传向远方。表情惊讶。
+people: 'no'
+language: sjn
+role: face
+mood: surprised
+sha256: b806398dcbf6185ace2843105add0bb638f618cef58ede20a6e44938a95eb1c7
+retrieved: '2027-01-01'

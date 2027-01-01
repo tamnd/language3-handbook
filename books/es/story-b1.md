@@ -135,14 +135,4 @@ The test of the book is in unit 18: 15 points in the exercises, and the numbers 
 
 ## What is left for the second book
 
-`b1-2` has units 19 to 36 and no plan yet. Open threads: 1,200 tapes, and on one of them is the answer to a riddle that nobody remembers. Hà's year at the studio ends in August, and she must say it early this time. Nora speaks with her own voice, and her pupils do not know what to do with it. *Señor Luna* wants to record the silence of other cities, so a journey is possible. The grandmother says that she has never seen a taco. Someone must tell Nacho how long the light was on. `b1-2` begins in the same night, at the door.
-
-These new words of `b1-1` stand in few places and do not come back before its end. Bring them back early in `b1-2`, in this order:
-
-- **First**: *la soledad* (16), *el letrero* and *el logro* (18). They stand only in the word list and the puzzle.
-- **7 to 9**: *aconsejar, cobarde, el riesgo, alejarse*; *enchufar, el reglamento, obedecer, el silbido*; *la inversión, ocultar, el compromiso, la conciencia, la lealtad, renunciar*.
-- **10 to 12**: *votar, la mayoría, el argumento, convencer, negociar*; *derramar, el ronquido, crujir, insoportable, rebobinar*; *el doblaje, el informe, el resumen, la hipótesis, evidente*.
-- **13 to 15**: *el relámpago, inundarse, el impermeable, el generador, desperdiciar, la escasez, el medio ambiente, renovable*; *el olfato, el tacto, distinguir, orientarse, el recorrido, la confianza, prudente*; *la antena, restaurar, la hemeroteca, el archivo*.
-- **16 to 18**: *sonrojarse, consolar, el matrimonio, la confesión, ofrecer*; *la estantería, la etiqueta, el polvo, el taller, acariciar, desenredar, asombrado*; *el carrito, la inauguración, brindar por, la audiencia*.
-
-The rule of unit 17 names three past times: *llovía, llegamos, se habían ido*. A unit of `b1-2` can show all four together, with *he ordenado*.
+`b1-2` has units 19 to 36, and its plan is [story-b1-2.md](story-b1-2.md). That plan also lists the words of this book that did not come back. Open threads: 1,200 tapes, and on one of them is the answer to a riddle that nobody remembers. Hà's year at the studio ends in August, and she must say it early this time. Nora speaks with her own voice, and her pupils do not know what to do with it. *Señor Luna* wants to record the silence of other cities, so a journey is possible. The grandmother says that she has never seen a taco. Someone must tell Nacho how long the light was on. `b1-2` begins in the same night, at the door.

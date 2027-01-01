@@ -1,0 +1,33 @@
+id: zh/face-oldman-happy
+file: face-oldman-happy.svg
+title: 'Notionists: Grandfather Guan'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a bag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Grandfather Guan: a man of about 78 with short white hair, a white moustache, a scarf and a bag for a long journey. The face is happy.'
+  vi: 'Hình vẽ nét ông Quan: ông cụ khoảng 78 tuổi, tóc bạc ngắn, ria mép bạc, quàng khăn, khoác túi đi đường xa. Vẻ mặt vui.'
+  zh: 关爷爷（线条画）：七十八岁左右的老人，白色短发，白胡子，围着围巾，背着出远门的包。表情高兴。
+people: 'no'
+language: zh
+role: face
+mood: happy
+options:
+  hair: '55'
+  body: '12'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '10'
+sha256: 27000b9eb3244ba26acebd15c30057219089f514a2f518ff25312f7d908a20ed
+retrieved: '2027-01-01'
