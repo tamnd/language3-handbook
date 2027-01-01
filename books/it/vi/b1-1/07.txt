@@ -1,0 +1,68 @@
+Guess, and travel without… => Đoán, và đi đường khi mất va li
+guess who, where and how old => đoán ai, ở đâu, bao nhiêu tuổi
+get through a journey… => xoay xở trong một chuyến đi bị mất đồ
+write a mail to an… => viết thư cho một văn phòng chẳng tìm thấy gì
+You want a break. Ask… => Bạn muốn nghỉ một lát. Hỏi cả nhóm.
+The door doesn't open… => Bạn mở mãi mà cửa không mở.
+Coffee? You can't live… => Cà phê à? Thiếu nó bạn không sống nổi.
+Snow is coming tomorrow. => Mai có tuyết.
+*Il treno è qui, ma… => il binario = đường ray, sân ga; affollato = đông nghịt
+*E com'è, lei?* => com'è? = trông thế nào?
+*Non lo so! Avrà… => avrà = chắc khoảng; sarà arrabbiata = chắc đang giận
+*Nico, il treno aveva… => due ore di ritardo = trễ hai tiếng
+*Ecco! Cappotto blu,… => sarà lei! = chắc là cô ấy!
+(bah-GAH-lyoh) => (ba-GAL-liô)
+the luggage => hành lý
+to lose, on forms and signs => đánh mất, từ dùng trên giấy tờ
+the lawyer => luật sư
+annoyed => bực mình
+the impression => cảm giác, ấn tượng
+the stop => bến xe, trạm dừng
+the seat, in a vehicle => ghế trên xe, trên tàu
+(SKOH-moh-doh) => (XKO-mô-đô)
+uncomfortable => không thoải mái
+crowded => đông nghịt
+the lift, the free ride => chuyến đi nhờ xe
+to set off => lên đường
+(pah-eh-ZAHD-joh) => (pa-ê-ZAJ-jô)
+the landscape => phong cảnh
+the olive tree => cây ô liu
+(ahk-koh-LYEHN-tsah) => (ak-kôl-LIEN-txa)
+the welcome => sự đón tiếp
+that must be => chắc là
+her => cô ấy
+It is the future, but… => Đây là thì tương lai, mà bạn đang nói về bây giờ. Nó giống chữ “chắc” ở đầu câu.
+*Lei sarà la signorina… => Lei sarà = cô chắc là; c'è scritto = có ghi
+*"Teresa Vera." L'ha scritto… => vera = thật
+*Vela. Con la elle.* => la elle = chữ L
+*Certo. E il Suo bagaglio?* => il bagaglio = hành lý
+*Smarrito. A Bari… => smarrito = thất lạc; scendere, sceso = xuống tàu
+*E con la lettera del… => l'avvocato = luật sư
+*Lo saprà la valigia.* => lo saprà = chắc nó biết
+*Sarà* and *avrà* are… => Dấu trên *sarà* không phải dấu huyền. Nó báo chỗ đọc mạnh, đừng xuống giọng. *Saranno* thì mạnh ở *RAN*.
+Four words => Bốn từ
+*Fuori passava il paesaggio:… => il paesaggio = phong cảnh; storto = cong queo
+*Poi il silenzio è… => è durato = kéo dài
+*All'ultima fermata aspettava… => mezza Acquasecca = nửa thị trấn; un cartello = tấm biển
+*"Che accoglienza",… => l'accoglienza = sự đón tiếp
+She's probably tired. => Chắc cô ấy mệt.
+They must have taken… => Chắc họ đi nhầm xe buýt. (*sbagliare*)
+I had forgotten my… => Lúc đó tôi đã để quên hành lý.
+I hope there's a lift for us. => Tôi mong có ai cho chúng tôi đi nhờ xe.
+Who told you? => Ai nói với bạn điều đó?
+She was annoyed, but… => Cô ấy bực mình, nhưng vẫn lên đường.
+Grey olive trees => Những cây ô liu xám
+Since about 2009 a… => Từ khoảng năm 2009, vi khuẩn *Xylella* đã làm chết rất nhiều cây ô liu ở Salento, vùng đất quanh Lecce. Ngồi trên xe buýt, Teresa nhìn thấy chúng.
+guess about somebody => đoán về một người
+guess what has happened => đoán chuyện gì đã xảy ra
+say that I've lost… => báo tôi mất hành lý
+Italian Wikipedia, [Xylella fastidiosa](https://it.wikipedia.org/wiki/Xylella_fastidiosa). => Wikipedia tiếng Ý, [Xylella fastidiosa](https://it.wikipedia.org/wiki/Xylella_fastidiosa).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Non lo so, sicuro ha cinquant'anni.
+yes: Non lo so, avrà cinquant'anni.
+why: “Chắc” của ta có khi chỉ là đoán. *Sicuro* là biết rõ. Đoán thì nói *avrà*.
+:::

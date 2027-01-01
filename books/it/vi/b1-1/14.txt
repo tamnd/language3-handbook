@@ -1,0 +1,66 @@
+Leave in anger, or… => Giận thì bỏ đi, hoặc tìm một cớ để ở lại
+say that you are leaving,… => nói bạn đi đây, hoặc bạn làm được
+talk about something… => nói tiếp về một chuyện mà không nhắc lại tên nó
+clear up a misunderstanding => gỡ một chuyện hiểu lầm
+Calm the count. (*Lei*) => Trấn an ông bá tước. (*Lei*)
+It's raining, and you… => Trời mưa mà bạn vẫn ra ngoài.
+In an office: how is… => Ở văn phòng: làm thế nào bây giờ?
+By now you're too old… => Giờ bạn già quá rồi.
+*Il film finisce qui.… => e basta = thế thôi
+*Ci penso da una settimana.… => ci penso = tôi nghĩ về chuyện đó; per nome = bằng tên
+*Sarà un malinteso.* => il malinteso = sự hiểu lầm
+*Allora ne parli!* => ne parli! = vậy ông nói về nó đi!
+*Ho il mio orgoglio. Me… => l'orgoglio = lòng tự trọng; me ne vado = tôi đi đây
+the clash => cuộc đụng độ
+(ohr-GOH-lyoh) => (ôr-GÔ-liô)
+the pride => lòng tự trọng, sĩ diện
+stubborn => bướng bỉnh
+(een-SEES-teh-reh) => (in-XIX-tê-rê)
+to insist => nài, khăng khăng
+to leave, to go away => đi, bỏ đi
+the farewell, for ever => lời từ biệt, đi hẳn
+to hold back, to keep => giữ lại
+to pretend => giả vờ
+by chance => tình cờ
+the misunderstanding => sự hiểu lầm
+to clear up => làm rõ, gỡ ra
+(kohn-VEEN-cheh-reh) => (kôn-VIN-chê-rê)
+to convince => thuyết phục
+(CHEH-deh-reh) => (CHE-đê-rê)
+to give in => nhượng bộ, chịu thua
+to manage, to make it => làm được, kịp
+me from here => tôi, khỏi đây
+I go => đi
+Do you think about… => Bạn có nghĩ về bộ phim không? Tôi nghĩ suốt.
+About the film? We'll… => Về bộ phim à? Mai mình nói chuyện đó.
+*Ci* stands for *a*… => *Ci* thay cho *a* và một thứ. *Ne* thay cho *di* và một thứ.
+*Anche Lei? È il quarantesimo.* => il quarantesimo = người thứ bốn mươi
+*Ci sto pensando.* => ci sto pensando = tôi đang nghĩ
+*Non insistete! Io non cedo.* => insistere = nài; cedere = nhượng bộ
+*L'addio. Non me l'hai… => l'addio = lời từ biệt
+The small words have… => Các chữ nhỏ không mang dấu gì cả. Đọc lướt qua chúng, chạy tới động từ.
+Three buses => Ba chuyến xe buýt
+*Al terzo il conte ha… => si è aperta = bị bật ra
+*Un secondo, non di più.… => una camicia = áo sơ mi; l'angolo = góc
+*L'autobus se n'è andato… => ce la poteva fare = đáng lẽ ông ấy kịp; fare finta = giả vờ
+I can't take any more. => Tôi chịu hết nổi rồi.
+Why are you leaving? (*tu*) => Sao bạn lại bỏ đi? (*tu*)
+I met her by chance. => Tôi tình cờ gặp cô ấy.
+Let's talk about it… => Mình nói chuyện đó trước khi anh ấy đi.
+There must have been… => Chắc đã có một sự hiểu lầm.
+He's pretending to read. => Anh ấy giả vờ đọc.
+The great goodbye => Lời từ biệt nổi tiếng
+In Manzoni's *I promessi… => Trong *I promessi sposi* của Manzoni, cô Lucia phải trốn đi trong đêm trên một chiếc thuyền nhỏ. Cô thầm chào những ngọn núi quê mình. Người Ý gọi trang này là *l'Addio ai monti*.
+leave, and say so => bỏ đi, và nói ra
+say that it's too much => nói tôi chịu hết nổi
+clear something up => gỡ một chuyện
+Italian Wikipedia, [I promessi sposi](https://it.wikipedia.org/wiki/I_promessi_sposi). => Wikipedia tiếng Ý, [I promessi sposi](https://it.wikipedia.org/wiki/I_promessi_sposi).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Il film? Ne penso sempre.
+yes: Il film? Ci penso sempre.
+why: Ta nói “nghĩ về” và “nói về”, cùng một chữ “về”. Tiếng Ý chia hai: *pensare a* thì *ci*, *parlare di* thì *ne*.
+:::
