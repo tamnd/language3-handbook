@@ -12,13 +12,24 @@ import sys
 
 from . import strokes
 from .book import Book
-from .lesson import FIRST_LEVELS, OPEN, SKILLS, LessonError, fields, plain, song_parts, task_parts, write_parts
+from .lesson import FIRST_LEVELS, OPEN, SKILLS, LessonError, fields, inline, plain, song_parts, task_parts, write_parts
 from .puzzle import square
 from .script import TALL, faults as typing
 from .tracks import lines_of, spoken
 
 REAL = ("sign", "menu", "chat", "ticket", "note")
 EVERY = ("talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
+
+
+def loose_star(text):
+    """Is there a `*` with no partner, so that the page prints it? A star with a space after it is a mark of its own: `* word` is a word that learners made."""
+    def texts(parts):
+        for kind, v in parts:
+            if kind == "text":
+                yield v
+            elif kind in ("strong", "target", "em"):
+                yield from texts(v)
+    return any("*" in x for x in texts(inline(re.sub(r"(?<![^ (])\* ", "", text))))
 
 
 def faults(book, lesson):
@@ -51,8 +62,13 @@ def faults(book, lesson):
         yield 1, f"{new} new words; a unit has 12 to {most}"
     if not 4 <= kinds["exercise"] <= 8:
         yield 1, f"{kinds['exercise']} exercises; a unit has five to seven"
+    notes = {id(b) for b in lesson.blocks if b.kind == "real" and any(x.startswith("(* ") for x in b.lines)}      # a real text with a footnote of its own
+    lines = [(b.line + i, y, b) for b in lesson.blocks for i, x in enumerate([" ".join([b.title, *b.args]), *b.lines]) for y in (x if isinstance(x, list) else [x])]
+    for n, x in [(1, str(x)) for x in (lesson.head.get("title", ""), lesson.head.get("subtitle", ""), *(lesson.head.get("goals") or []))] + [(n, x) for n, x, b in lines if id(b) not in notes]:
+        if loose_star(x):
+            yield n, "a * has no partner, and the page prints it"
     if book.target in TALL:
-        lines = [(1, str(lesson.head.get("title", "")))] + [(b.line + i, y) for b in lesson.blocks for i, x in enumerate([" ".join([b.title, *b.args]), *b.lines]) for y in (x if isinstance(x, list) else [x])]
+        lines = [(1, str(lesson.head.get("title", "")))] + [(n, x) for n, x, _ in lines]
         yield from ((n, message) for n, x in lines for message in typing(x, book.target))
     for b in lesson.blocks:
         rows = [(b.line + i, x) for i, x in enumerate(b.lines, 1) if isinstance(x, str) and x.strip()]
