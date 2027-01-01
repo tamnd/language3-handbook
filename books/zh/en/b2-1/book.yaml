@@ -34,3 +34,4 @@ people:
   teacher: {name: 老师 lǎoshī, voice: m2}
   official: {name: 主任 zhǔrèn, voice: m1}
   mother: {name: 小雨妈妈 Xiǎoyǔ māma, voice: f1}
+  painter: {name: 画家 huàjiā, voice: f2}
