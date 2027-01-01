@@ -1,0 +1,40 @@
+name: zh-from-en-b1-2
+target: zh
+learner: en
+level: B1
+own_name: 中文
+title: Chinese for English speakers
+subtitle: I invite you
+state: draft
+cover: cover
+narrator: xiaolan
+about: "The page asks you in Chinese, as in the book before. A word that you cannot know has its meaning beside it. Pinyin stands above a word only in the first two units that use it, and all books count together. Signs, chats, notes and what the voice says have no pinyin. The word list at the end has each new word with its sound. The wedding, the papers and the people are our invention."
+people:
+  xiaomei: {name: 小梅 Xiǎoméi, age: 29, voice: f2, about: "She has a noodle shop in Guangzhou. The bicycle of 阿明 stands before it. She says that this is only because it needs air."}
+  xiaolan: {name: 小兰 Xiǎolán, age: 36, voice: f1, about: "She runs the shop of the family in Nanning. She wants a small wedding, and she has a question for her father. She asks it face to face."}
+  tom: {name: 汤姆 Tāngmǔ, age: 32, voice: m1, about: "He teaches English in Nanning. He has learned to say yes in Chinese. Now he must learn to say no."}
+  wu: {name: 吴奶奶 Wú nǎinai, age: 82, voice: f3, about: "She cooked on a boat for forty years. She has a paper in her pocket, and she decides when somebody may turn it."}
+  wang: {name: 王叔叔 Wáng shūshu, age: 69, voice: m2, about: "He corrects everybody. For forty years he has kept one correction to himself."}
+  aming: {name: 阿明 Āmíng, age: 30, voice: m1, about: "He films ordinary people for a firm in Shenzhen. He will come back each weekend, he said."}
+  chen: {name: 陈阿姨 Chén āyí, age: 62, voice: f3, about: "The mother of 阿明. She has invited two hundred people to a wedding that is not hers, and she can tell you why each of them must come."}
+  landlord: {name: 房东 fángdōng, age: 48, voice: m2, about: "He owns the house in 老船街. He still has more than two thousand nails."}
+  linmei: {name: 林美 Lín Měi, age: 27, voice: f1, about: "The American student. She writes about the people of the river, and the work must be finished this winter."}
+  father: {name: 爸爸 bàba, age: 70, voice: m1, about: "The father of the two sisters. He speaks of the weather, of the bamboo and of the bus. Then he puts out three cups."}
+  susan: {name: 苏珊 Sūshān, voice: f1}
+  rival: {name: 对面老板 duìmiàn lǎobǎn, voice: m2}
+  seller: {name: 鞋店老板 xiédiàn lǎobǎn, voice: f3}
+  student: {name: 学生 xuésheng, voice: m1}
+  passer: {name: 路人 lùrén, voice: f3}
+  window: {name: 窗口 chuāngkǒu, voice: f3}
+  guest: {name: 客人 kèrén, voice: m2}
+  host: {name: 民宿老板 mínsù lǎobǎn, voice: f3}
+  boatman: {name: 船老大 chuánlǎodà, voice: m2}
+  teacher: {name: 老师 lǎoshī, voice: m2}
+  clerk: {name: 工作人员 gōngzuò rényuán, voice: f3}
+  stranger: {name: 外国人 wàiguórén, voice: m2}
+  peter: {name: 彼得 Bǐdé, age: 58, voice: m2, about: "The brother of Susan. He speaks no Chinese, and he does not know that an empty bowl is a question."}
+  doctor: {name: 陈医生 Chén yīshēng, voice: f1}
+  manager: {name: 经理 jīnglǐ, voice: f2}
+  reporter: {name: 记者 jìzhě, voice: f2}
+  official: {name: 办公室的人 bàngōngshì de rén, voice: m1}
+  oldman: {name: 关爷爷 Guān yéye, voice: m2}

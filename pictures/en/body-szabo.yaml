@@ -1,0 +1,33 @@
+id: en/body-szabo
+file: body-szabo.svg
+title: 'Notionists: Mr. Szabó'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a small scarf
+width: 1352
+height: 1503
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr. Szabó: a very old man with white curls, a white moustache, a dark scarf at his neck and tired, clever eyes.'
+  vi: 'Hình vẽ nét ông Szabó: cụ ông rất già, tóc bạc xoăn, ria mép bạc, quàng khăn sẫm màu ở cổ, đôi mắt mệt mỏi mà tinh anh.'
+  zh: 绍博先生（线条画）：年纪很大的老人，白色卷发，白胡子，脖子上围着深色围巾，眼神疲倦却聪明。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '22'
+  body: '14'
+  nose: '20'
+  brows: '13'
+  eyes: '04'
+  lips: '14'
+  beard: '07'
+sha256: 7cb1982a75225b48166aa2e6b6897d80e9bd88a6b99502a8f60fe13c47c7e443
+retrieved: '2027-01-01'

@@ -1,2 +1,0 @@
-- Added: Units 7 to 12 of the second Korean course book for Chinese speakers: a bag that goes by train without its owner, a chair with three legs, a picture frame that is too thick, a way to the market with three meals, an octopus that catches a person, and twenty-nine wet letters on a clothes line.
-- Fixed: Unit 2 of the second Korean course book for Vietnamese speakers explains 오빠 and 언니 as two words, not as one.

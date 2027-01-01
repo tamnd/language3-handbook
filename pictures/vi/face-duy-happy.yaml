@@ -1,0 +1,32 @@
+id: vi/face-duy-happy
+file: face-duy-happy.svg
+title: 'Notionists: Duy'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Duy: a man of about 33 with smooth black hair and a very clean white shirt with a tie, who holds a telephone and smiles politely. The face is happy.'
+  vi: 'Hình vẽ nét Duy: người đàn ông khoảng 33 tuổi, tóc đen chải mượt, áo sơ mi trắng tinh, thắt cà vạt, cầm điện thoại, cười lịch sự. Vẻ mặt vui.'
+  zh: Duy（线条画）：三十三岁左右的男人，黑发梳得光滑，白衬衫非常干净，系着领带，拿着手机，礼貌地微笑。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '21'
+  body: '19'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 1323d06f43c754764bc48e7d973d671f54327f07355e5624a6aac044f5fc4e62
+retrieved: '2026-12-31'

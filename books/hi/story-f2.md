@@ -1,6 +1,6 @@
 # The second book of Hindi: line 21
 
-This is the plan of level F2: 24 units for a reader who has finished the first book. Units 1 to 6 are being written. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same for all learners. If a unit changes something, change this file too.
+This is the plan of level F2: 24 units for a reader who has finished the first book. Units 1 to 18 are written. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same for all learners. If a unit changes something, change this file too.
 
 ## The question of the book
 
@@ -17,6 +17,8 @@ Tara stays, for one week. The week becomes a year. Bablu tells everybody that th
 - The bill of the printer says "five words" (6). The board has four.
 - In unit 8 everybody says what he did that night. Naina is the only one who is not asked. She says it herself: *मुझसे किसी ने नहीं पूछा*, "nobody asked me".
 - Nana sees the gap in unit 10 and says *बाद में*. He knows that a painter leaves no gap.
+- In unit 15 Tara leaves out a *नहीं* when she reads a recipe, and Naina believes the reader more than herself.
+- In unit 17 the stranger steps into the cheap red of Pinku. In the morning the rain has taken the red marks, and Naina looks at the board.
 
 ## The people
 
@@ -57,7 +59,7 @@ The units 6, 12, 18 and 24 review and have a test. A unit has 14 new words. With
 | **8. किसने लिखा?** | Bablu plays the detective. Everybody says what he did at the wedding: *मैंने मिठाई खाई*. Nobody asks Naina. | *मैंने चाय पी, मैंने समोसा खाया* | किसने, चोर, पुलिस, गवाह, झूठ, नाटक, रखना, उठाना, खोलना, बंद, गुम, पकड़ना, मेहमान, रोटी | ne, tell-past |
 | **9. तीन कॉपी में** | The office. To ask who sells the street, one must fill in a form that asks who sells the street. The man at the desk has eaten at the wedding, and he helps. | *ने* with *नहीं* and questions; numbers of a form | दफ़्तर, फ़ॉर्म, भरना, अफ़सर, लाइन, नक़ल, हस्ताक्षर, तारीख़, जन्म, पहचान, बारी, मेहरबानी, छुट्टी, कुर्सी | ne, read-notice, write-message |
 | **10. यहाँ एक पेड़ था** | Nana tells how the street was, with one sentence for each shop. He looks at the gap in the board for a long time. *बाद में.* | *जाता था, करते थे* | पेड़, छाया, ज़माना, बचपन, खेलना, रोना, तालाब, चिड़िया, धीरे, मशहूर, कहानी, दादी, क़लम, बदलना | was-doing, read-story |
-| **11. आप क्या कर रहे थे?** | The night of the wedding again, minute by minute. Everybody was dancing. The cat was sitting under the board, and it has red feet on the photo. | *नाच रहा था, हो रही थी* | पल, अचानक, शोर, भागना, गिरना, खड़ा, अँधेरा, पैर, जूता, भीगना, सूखना, तस्वीर, कैमरा, निशान | was-doing, hear-talk |
+| **11. आप क्या कर रहे थे?** | The night of the wedding again, minute by minute. Everybody was dancing. The cat was standing by the wall, and it has red feet on the second photo. | *नाच रहा था, हो रही थी* | पल, अचानक, शोर, भागना, गिरना, खड़ा, अँधेरा, पैर, जूता, भीगना, सूखना, तस्वीर, कैमरा, निशान | was-doing, hear-talk |
 | **12. कट!** (review) | A film team needs an old street. The hero cannot read a board, and Naina teaches him. Bablu has one line in the film and forgets it. | units 7 to 11 | फ़िल्म, हीरो, डायरेक्टर, दृश्य, रिहर्सल, हिम्मत, डरना, अमीर, ग़रीब, पर्दा, ताली, चेहरा, किरदार, आख़िर | read-story, write-story |
 | **13. हमसे तेज़ कौन?** | Cricket: the street against the printers. Pinku plays better than all, so the street wants him. The ball breaks the window of the jeweller. | *से ज़्यादा, से अच्छा, सबसे* | क्रिकेट, गेंद, बल्ला, टीम, जीतना, हारना, तेज़, मैदान, खिलाड़ी, दौड़ना, मज़बूत, कमज़ोर, बराबर, काँच | compare, tell-compare |
 | **14. लोग कहते हैं कि...** | Bablu says that the street is sold. By the evening he hears it from another person, and believes it. | *कि*; *मुझे लगता है* | कि, कहना, सोचना, लगना, यक़ीन, अफ़वाह, अख़बार, ख़बर, दुनिया, समझना, मानना, ख़ास, वैसे, बेवक़ूफ़ | hear-talk, talk-friend |

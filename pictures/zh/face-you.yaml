@@ -1,0 +1,23 @@
+id: zh/face-you
+file: face-you.svg
+title: 'Drawing: you'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of you: a person as an open dashed outline with a small smile, for the learner.'
+  vi: 'Hình vẽ nét bạn: một người chỉ có đường viền nét đứt và nụ cười nhỏ, dành cho người học.'
+  zh: 你（线条画）：用虚线画出的人，带着浅浅的微笑，留给学习者自己。
+people: 'no'
+language: zh
+role: face
+mood: normal
+sha256: 31a197bd14d0554c0df9a7520ec53e7e63683c9325e178fdecd81864c6336eb3
+retrieved: '2027-01-01'

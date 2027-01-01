@@ -1,0 +1,27 @@
+name: de-from-zh-a2
+target: de
+learner: zh
+level: A2
+own_name: Deutsch
+title: 写给中文读者的德语
+subtitle: 老样子，是多少？
+colour: "#5A4A42"
+state: draft
+cover: cover
+# The voices speak the standard German of Germany. Herr Kowalski has a little Polish in his r, Amara and Ionuț the sound of their first languages.
+narrator: jana
+about: "本书教德国的标准德语，就是人们上班时、在柜台前说的那种。别的地方，还有奥地利和瑞士，说法不同的，书里会提一句。这是第二本，故事从 A1 结束后的那天夜里讲起。莱比锡西边的 Lindenau 是真的。面包店、月亮巷和书里的人物是虚构的。"
+people:
+  mai: {name: Mai, age: 24, voice: f1, about: "越南海防人，在学夜里烤面包。她现在会问了，可是只在没把握的时候问。偏偏她常常很有把握。"}
+  schulz: {name: Frau Schulz, age: 79, voice: f4, about: "名字叫 Helga。当了 50 年面包师，到现在还是两点就醒。她从来不说好吃，只说缺了什么。"}
+  kowalski: {name: Herr Kowalski, age: 64, voice: m1, about: "面包师傅，波兰波兹南人。他不再说“问得好”了。现在他有问必答，问什么答什么，多一个字也不说。"}
+  jana: {name: Jana, age: 41, voice: f2, about: "面包店的老板。她不会拒绝人，碰到难吃的东西，也不敢说难吃。"}
+  amara: {name: Amara, age: 33, voice: f3, about: "护士，尼日利亚埃努古人，还在上夜班。随便哪把椅子她都能睡着，随便哪趟火车也能。"}
+  ionut: {name: Ionuț, age: 52, voice: m2, about: "建筑工人，罗马尼亚锡比乌人。他总是晚到一小时，因为别人话没说完，他就不走。"}
+  emil: {name: Emil, age: 8, voice: m3, about: "Jana 的儿子。哪个词用 der、die、das，他全知道。这一回，光知道这个还不够。"}
+  kunde: {name: Kunde, voice: m1, about: "一位男顾客。他很有礼貌，也很渴。"}
+  kundin: {name: Kundin, voice: f3, about: "一位女顾客。什么她都觉得有意思。"}
+  vermieter: {name: Vermieter, voice: m2, about: "有房间出租的先生。他说房间很安静。"}
+  berger: {name: Frau Berger, voice: f3, about: "她在这里买了五十年面包，知道 Lotte 为什么走。"}
+  otto: {name: Herr Otto, voice: m1, about: "排队时站在 Berger 太太后面。他知道得更清楚。"}
+  stimme: {name: Stimme, voice: f4, about: "电话里一个和气的声音。"}

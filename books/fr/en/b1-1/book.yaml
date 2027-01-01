@@ -1,0 +1,28 @@
+name: fr-from-en-b1-1
+target: fr
+learner: en
+level: B1
+own_name: Français
+title: French for English speakers
+subtitle: Point de doute
+state: draft
+cover: cover
+# The voices speak the French of France. Simone has lived in Montréal for forty-one years, and a voice for that is not there. Josette has the sound of Marseille, Awa that of Dakar.
+narrator: helene
+about: "From this book on, the page asks you in French. A word that you cannot know has its meaning beside it. Le Panier, the old quarter of Marseille, is real. The print shop, the café, their street and all people are invented."
+people:
+  vy: {name: Vy, age: 26, voice: f1, about: "She comes from Huế in Vietnam and sets metal letters. She has solved two riddles in this shop. Now she thinks that she is good at it."}
+  josette: {name: Josette, age: 63, voice: f3, about: "The print shop is hers. For forty-one years she said that nothing mattered. Since 14 July she says everything that comes into her head."}
+  simone: {name: Simone, age: 64, voice: f4, about: "She wrote the songs of the four and lived in Montréal for forty-one years. She is back until Monday. She does not say which one."}
+  riri: {name: Riri, age: 71, voice: m1, about: "He sets the letters and plays the accordion. He says twelve words a day now. You can count them."}
+  helene: {name: Hélène, age: 38, voice: f2, about: "Her café is opposite the shop. Everything that she passes on is correct. Only the beginning is not."}
+  hugo: {name: Hugo, age: 18, voice: m2, about: "Josette's grandson brings the orders by bicycle. In September he starts at a school for printers in Brussels."}
+  haddad: {name: Monsieur Haddad, age: 45, voice: m3, about: "His pharmacy is at number 8. He is the only one in the street who says that he may be wrong."}
+  ines: {name: Inès Carle, age: 31, voice: f4, about: "She makes a programme on a small radio and needs a good story before six. She says *serait* and sleeps well."}
+  roumestan: {name: Monsieur Roumestan, age: 58, voice: m3, about: "He collects the letters of old alphabets and lives in Aix. He is polite, he pays well, and he never asks a question."}
+  costa: {name: Madame Costa, age: 45, voice: f4, about: "She is a plumber and knows roofs, too. She gives a number and no comfort."}
+  perrin: {name: Madame Perrin, age: 44, voice: f2, about: "She works in the museum of printing in Lyon. She looks for a long time and says what she knows. The rest she does not say."}
+  lormel: {name: Docteur Lormel, age: 49, voice: f2, about: "She is a doctor in the hospital and speaks fast. When nobody understands her, she draws."}
+  awa: {name: Awa, age: 34, voice: f4, about: "She comes from Dakar and brings the post. She says what she sees, one time. Then it is your problem."}
+  claes: {name: Monsieur Claes, age: 52, voice: m3, about: "He is from Brussels and sells cheese at the market. He can wait longer than anybody."}
+  rochat: {name: Madame Rochat, age: 80, voice: f3, about: "She lives in Lausanne and telephones on Fridays. She has eighty-eight boxes, and she has never thrown a paper away."}

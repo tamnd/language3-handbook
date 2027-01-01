@@ -1,0 +1,32 @@
+id: es/face-ximena
+file: face-ximena.svg
+title: 'Notionists: Ximena'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a pile of notebooks
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ximena: a woman of 20 with wavy black hair, a hooded sweater with a pattern and a pile of notebooks, who hears what people hide.'
+  vi: 'Hình vẽ nét Ximena: cô gái 20 tuổi, tóc đen gợn sóng, mặc áo nỉ có mũ và hoa văn, ôm chồng vở, nghe là biết người ta giấu gì.'
+  zh: Ximena（线条画）：二十岁的年轻女人，黑色波浪发，穿有花纹的连帽衫，抱着一摞本子，听得出别人在隐瞒什么。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: '37'
+  body: '24'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+sha256: dfc8a09040993d79f34f4f7a90574e1c831ebdf525479f6494e88ac62b6b645c
+retrieved: '2027-01-01'

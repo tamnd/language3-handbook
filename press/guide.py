@@ -161,7 +161,9 @@ class Typ:
             if kind == "text":
                 out.append("#" + s(v) + ";")
             elif kind == "target":
-                out.append(f"#target({s(self.page.lang or self.g.lang)}, [{self.parts(v)}])")
+                word = f"#target({s(self.page.lang or self.g.lang)}, [{self.parts(v)}])"
+                tail = len(v) == 1 and v[0][0] == "text" and re.fullmatch(r"-\w+", v[0][1])
+                out.append(f"#box[{word}]" if tail else word)     # an ending as -as stays in one line
             elif kind in ("strong", "em"):
                 out.append(f"#{ {'strong': 'strong', 'em': 'emph'}[kind] }[{self.parts(v)}]")
             elif kind == "link":
@@ -249,7 +251,7 @@ class Typ:
     def cover(self):
         g = self.g
         people = "(" + "".join(s(self.picture(k)) + ", " for k in g.head["cover"]) + ")"
-        return f"#cover(people: {people}, name: {s(g.title)}, title: {s(g.head['subtitle'])}, subtitle: {s(g.head['about'])}, author: {s(AUTHOR)}, color: rgb(\"#0F7C78\"))"
+        return f"#cover(people: {people}, name: {s(g.title)}, title: {s(g.head['subtitle'])}, subtitle: {s(g.head['about'])}, author: {s(AUTHOR)}, color: rgb(\"#0F7C78\"), gap: 0.02)"
 
     def write(self):
         g = self.g
