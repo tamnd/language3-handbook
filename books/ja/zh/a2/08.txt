@@ -134,7 +134,7 @@ Two evenings. => 跟中文一样写。
 *人が多い = many people* => 人が多い = 人多
 A heart below. => 是赶快，不是着急。
 *急いで！ = hurry!* => 急いで！ = 快点儿！
-*そっち = there, on your side* => そっち = 你那边
+there, on your side => 你那边
 A note for somebody else => 给别人留张纸条
 A friend called, but… => 有人来电话，不是找你的。记下谁打的、几点、要做什么。
 If, and other things => 要是，还有别的
