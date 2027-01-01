@@ -35,3 +35,5 @@ people:
   obscurus: {name: Obscūrus, age: 58, voice: m2, about: "He grinds glass in Padua. His name means dark and unclear. He can explain anything with olives."}
   simplex: {name: Simplex, age: 60, voice: m2, about: "His name means simple. He has fourteen reasons for everything and is fond of most of them."}
   festina: {name: Festīna, age: 45, voice: f3, about: "Her name means in a hurry. She keeps a tavern in London, and nobody has ever seen her run."}
+  brevis: {name: Brevis, age: 62, voice: m2, about: "Professor in Copenhagen. His name means short. He has written 300 notes on one small book."}
+  levis: {name: Levis, age: 24, voice: m1, about: "He binds books. His name means light, and he lifts the heaviest ones with one hand. He likes a good lie."}

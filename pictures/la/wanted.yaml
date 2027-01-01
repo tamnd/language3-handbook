@@ -65,3 +65,5 @@ face-lucida: {show: "a drawn girl of 16 in the dress of Padua in 1610, a round l
 face-obscurus: {show: "a drawn lens maker of 58 with a short grey beard and a cap, an olive between two fingers", search: [drawing]}
 face-simplex: {show: "a drawn man of 60 in a wig and coat of 1726, fingers of both hands spread to count, a happy look", search: [drawing]}
 face-festina: {show: "a drawn woman of 45 with a cap and apron of 1726, leaning on a table, calm eyes, one eyebrow up", search: [drawing]}
+face-brevis: {show: "a drawn professor of 62 in a wig of 1741, almost hidden behind a very thick book", search: [drawing]}
+face-levis: {show: "a drawn bookbinder of 24 with rolled sleeves, a huge book on one flat hand, laughing", search: [drawing]}
