@@ -1,0 +1,23 @@
+name: vi-from-en-c1-1
+target: vi
+learner: en
+level: C1
+own_name: Tiếng Việt
+title: Vietnamese for English speakers
+subtitle: Lời nói có giá
+state: draft
+cover: cover
+# From C1 on the text is in Vietnamese. English stands only in the meanings of words, in the glosses and in the block "mistake".
+about: "Phường Bến Gió, Tiệm Chữ và những người trong sách là do chúng tôi đặt ra. Văn bản cũ của các tác giả có thật là văn bản thật, và mỗi bài ghi rõ nguồn. Người miền Nam, miền Trung và miền Bắc nói khác nhau trong sách này, và không ai nói sai. Quyển này hỏi: một lời nói đáng giá bao nhiêu, và ai trả?"
+people:
+  lua: {name: Bà Lựa, age: 76, voice: f3, about: "Bà viết thuê, đọc thuê đã năm mươi năm. Ai tới cũng được bà cho đúng câu họ muốn nghe. Đó là cái tài của bà, và cũng là cái tật."}
+  en: {name: Én, age: 27, voice: f1, about: "Cô tên thật là Ellen, từ xa đến để nghiên cứu lời nói lịch sự. Cô học tiếng Việt từ sách luật và Truyện Kiều, nên cô xin ly nước như đọc công văn."}
+  vinh: {name: Vĩnh, age: 34, voice: m2, about: "Anh người Hà Nội, mười năm viết báo cáo cho người khác ký. Anh viết được mười hai trang mà không nói gì, và anh biết điều đó."}
+  dieu: {name: Chị Diệu, age: 41, voice: f2, about: "Chị người Huế, viết bài cho đám cưới và đám tang. Chị chưa bao giờ nói không. Người ta thường hôm sau mới biết."}
+  bao: {name: Bảo, age: 16, voice: m1, about: "Cháu của bà Lựa. Em nhắn tin bốn chữ, sưu tập tem, và hay hỏi đúng câu mà người lớn đang tránh."}
+  thom: {name: Bà Thơm, age: 76, voice: f2, about: "Bà bán vé số ở bến phà. Mỗi tháng một lần, bà trả tiền để nghe đọc thư của con gái."}
+  kiet: {name: Anh Kiệt, age: 45, voice: m1, about: "Phó chủ tịch phường. Trong câu của anh không ai làm gì cả. Ngoài đời thì anh làm nhiều, và giày lúc nào cũng ướt."}
+  codau: {name: Cô dâu, voice: f1}
+  churre: {name: Chú rể, voice: m1}
+  mecodau: {name: Mẹ cô dâu, voice: f3}
+  bachure: {name: Ba chú rể, voice: m2}
