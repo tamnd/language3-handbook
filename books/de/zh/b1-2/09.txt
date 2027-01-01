@@ -36,7 +36,7 @@ to criticize => 批评
 factual, calm => 客观冷静的，就事论事的
 *Das ist sicher. Man… => *Das ist sicher. Man kann es prüfen.* (prüfen = 检查，核实)
 Despite => 尽管
-the rain => 有雨
+the rain => 下雨
 were => 到了
 all there => 所有人
 *Trotz* and *während*… => *Trotz* 和 *während* 后面用 *des* 或 *der*，跟 *wegen* 一样。*Laut* 后面常常没有冠词。
@@ -44,7 +44,7 @@ I know it => 我知道
 people say so => 人家这么说
 people say so, and… => 人家这么说，我不太信
 *Weder* and *noch*… => “既没有……也没有”里有两个“没”。*Weder* 和 *noch* 自己就是否定，不用再加。
-Frau G. is sad. Our… => G. 女士很难过。她说，我们的蛋糕听说好吃极了。
+Frau G. is sad. Our… => G. 女士很难过。听说我们的蛋糕好吃极了。
 And the other letter? => 那另一封信呢？
 Herr D. takes another… => D. 先生看法不同。他批评面包。
 What about the bread? => 面包怎么了？
