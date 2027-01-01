@@ -179,9 +179,11 @@ class Epub:
             name = self.x(self.book.people[who]["name"])
             side = "" if who == first else " other"
             out.append(f'<div class="line p{people.index(who) % 6}{side}">{self.face(who)}<div class="says"><p class="who">{name}</p><p class="say3">{self.t(target)}</p></div>{self.notes(notes)}</div>')
-            meaning.append(f"<p><strong>{name}</strong> {self.x(mean)}</p>")
+            if mean:
+                meaning.append(f"<p><strong>{name}</strong> {self.x(mean)}</p>")
         title = self.t(b.title) if b.args and b.args[0] == "target" else self.x(b.title)
-        return f'<h3>{title}</h3>{self.sound(b)}{"".join(out)}<div class="meaning">{self.lab(self.labels["translation"])}{"".join(meaning)}</div>'
+        below = f'<div class="meaning">{self.lab(self.labels["translation"])}{"".join(meaning)}</div>' if meaning else ""
+        return f'<h3>{title}</h3>{self.sound(b)}{"".join(out)}{below}'
 
     def b_role(self, b, u):
         cards = []
