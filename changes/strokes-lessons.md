@@ -1,4 +1,0 @@
-- Added: The first books of Chinese, Japanese and Sindarin show signs to write stroke by stroke in nearly every unit, and not only in the units 1 to 3. The first Korean book does this in the units 1 to 4.
-- Added: The block `strokes` works for Korean, and a sign can have an example as in the block `signs`.
-- Added: The key `charts` in `book.yaml` puts a table of the hiragana or the katakana at the end of a book. The three Japanese A1 books have both.
-- Changed: A sign in a `strokes` block takes less space, and it grows if the page has room.
