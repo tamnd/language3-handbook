@@ -188,7 +188,7 @@ New faces: Tarek, Hanna, Hannes, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
 - **The second copy**: the Handwerkskammer zu Leipzig has a page to order one, [Bestellung von Zweitschriften](https://www.hwk-leipzig.de/artikel/bestellung-von-zweitschriften-3,0,8041.html), for the certificate of a master too. It asks for papers that show who one is. Frau Wendt and the chamber of the book are invented. Do not use the real name.
 - **The shelf for food**: Wikipedia, [Foodsharing.de](https://de.wikipedia.org/wiki/Foodsharing.de). It calls the open shelves *Fairteiler*. The shelf of the book is invented, and its list too.
 - **Found things**: Wikipedia, [Fundbüro](https://de.wikipedia.org/wiki/Fundbüro), if unit 2 or 5 needs an office for them.
-- **Units 1 to 6**: Wikipedia, [Präteritum](https://de.wikipedia.org/wiki/Präteritum), [Fahrradhelm](https://de.wikipedia.org/wiki/Fahrradhelm), [Foodsharing.de](https://de.wikipedia.org/wiki/Foodsharing.de) and [Grußformel](https://de.wikipedia.org/wiki/Grußformel_(Korrespondenz)).
+- **Units 1 to 6**: Wikipedia, [Präteritum](https://de.wikipedia.org/wiki/Präteritum), [Fahrradhelm](https://de.wikipedia.org/wiki/Fahrradhelm), [Foodsharing.de](https://de.wikipedia.org/wiki/Foodsharing.de) and [Grußformel](https://de.wikipedia.org/wiki/Grußformel_%28Korrespondenz%29).
 
 ## To check before writing
 
