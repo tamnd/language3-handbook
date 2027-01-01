@@ -1,0 +1,23 @@
+id: km/word-mek
+file: word-mek.svg
+title: 'Phosphor: cloud'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a cloud in the sky.'
+  vi: 'Biểu tượng: đám mây trên trời.'
+  zh: 图标：天上的云。
+people: 'no'
+language: km
+role: icon
+sha256: 5ac229e4c5c3316d387edc914b6088825d7380decdb23a6ecbe6e7f146cac615
+retrieved: '2027-01-01'

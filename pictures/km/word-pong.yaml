@@ -1,0 +1,23 @@
+id: km/word-pong
+file: word-pong.svg
+title: 'Phosphor: egg'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an egg.'
+  vi: 'Biểu tượng: một quả trứng.'
+  zh: 图标：一个鸡蛋。
+people: 'no'
+language: km
+role: icon
+sha256: 89f33918390bfd390b0ebff7d113e6e502f6d8d322fc4899080218c9b7b8e634
+retrieved: '2026-12-30'
