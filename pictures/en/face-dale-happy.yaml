@@ -1,0 +1,33 @@
+id: en/face-dale-happy
+file: face-dale-happy.svg
+title: 'Notionists: Dale'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of work trousers with a bib
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dale: a man of 80 with a cap, white hair, a white moustache and work trousers with a bib, who looks at his field and says little. The face is happy.'
+  vi: 'Hình vẽ nét Dale: ông lão 80 tuổi, đội mũ, tóc bạc, ria mép bạc, mặc quần yếm, ngồi nhìn cánh đồng và ít nói. Vẻ mặt vui.'
+  zh: Dale（线条画）：八十岁的老人，戴着帽子，白头发，白胡子，穿背带工作裤，望着自己的地，话很少。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: hat
+  body: '14'
+  nose: '20'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  beard: '07'
+sha256: 210a206dac67f440b329621a1050d752ca124f376447d5da40cdbe38005a91e3
+retrieved: '2027-01-01'

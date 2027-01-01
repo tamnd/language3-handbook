@@ -21,3 +21,7 @@ people:
   emil: {name: Emil, age: 8, voice: m3, about: "Con trai chị Jana. Từ nào der, từ nào die, từ nào das, cậu biết hết. Lần này biết hết cũng chưa đủ."}
   kunde: {name: Kunde, voice: m1, about: "Một ông khách. Ông lịch sự, và khát nước."}
   kundin: {name: Kundin, voice: f3, about: "Một bà khách. Cái gì bà cũng thấy thú vị."}
+  vermieter: {name: Vermieter, voice: m2, about: "Một ông có phòng cho thuê. Ông bảo phòng yên tĩnh."}
+  berger: {name: Frau Berger, voice: f3, about: "Bà mua bánh ở đây năm mươi năm rồi, và bà biết vì sao Lotte bỏ đi."}
+  otto: {name: Herr Otto, voice: m1, about: "Ông xếp hàng sau bà Berger. Ông biết rõ hơn."}
+  stimme: {name: Stimme, voice: f4, about: "Một giọng nói thân thiện trên điện thoại."}

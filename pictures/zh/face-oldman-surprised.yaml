@@ -1,0 +1,33 @@
+id: zh/face-oldman-surprised
+file: face-oldman-surprised.svg
+title: 'Notionists: Grandfather Guan'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a bag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Grandfather Guan: a man of about 78 with short white hair, a white moustache, a scarf and a bag for a long journey. The face is surprised.'
+  vi: 'Hình vẽ nét ông Quan: ông cụ khoảng 78 tuổi, tóc bạc ngắn, ria mép bạc, quàng khăn, khoác túi đi đường xa. Vẻ mặt ngạc nhiên.'
+  zh: 关爷爷（线条画）：七十八岁左右的老人，白色短发，白胡子，围着围巾，背着出远门的包。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '55'
+  body: '12'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: 43afaec1928bb1dc2aa604687a5aa6f22d34d921cce2c7fd5b77e36712518b94
+retrieved: '2027-01-01'
