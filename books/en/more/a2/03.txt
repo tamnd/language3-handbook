@@ -1,0 +1,30 @@
+# Animals and thieves
+
+## Animals
+dog (/dɔːɡ/) | The dog is on my bed again!
+bird (/bɜːrd/) | A bird sings outside my window.
+mouse (/maʊs/) | There's a mouse in the kitchen!
+horse (/hɔːrs/) | The horse walked home alone.
+cow (/kaʊ/) | His *cows* are behind the gate.
+
+## Outside
+hill (/hɪl/) | The church is on a hill.
+field (/fiːld/) | We walked across a field.
+forest (/ˈfɔːrɪst/) | They lost the map in the forest.
+wild (/waɪld/) | There are wild cats here.
+
+## What happened?
+feed (/fiːd/, *fed*) | Who *fed* the cat?
+bite (/baɪt/, *bit*) | Your dog *bit* my hand!
+climb (/klaɪm/) | Max climbed in the window.
+catch (/kætʃ/, *caught*) | Bob *caught* a big fish.
+steal (/stiːl/, *stole*) | Who *stole* the pie?
+thief (/θiːf/) | The thief had a black tail.
+
+? fill
+1. Our cat ___ a mouse last night. = caught
+2. Who ___ my wallet? Call the police! = stole
+3. I ___ the cat at six, and now he wants more fish. = fed
+4. The dog ___ the bus driver in the foot. = bit
+5. The door was locked, so the thief ___ in the window. = climbed
+6. The farmer went to town on his old ___. = horse
