@@ -30,12 +30,15 @@ PREFIX = re.compile(r"(?:= )?(?:\d+\. |- |### )?")
 # Words of the base language that the other languages of the books do not have. They show that a cell waits for its string.
 SPEAKS = {"en": re.compile(r"\b(?:the|you|your|are|what|which|who|how|does|with|from|and|of|to|this|that|they|she|not|have|has|write|read|answer|opened|Wikipedia in (?-i:[A-Z])\w+)\b", re.IGNORECASE),
           "vi": re.compile(r"[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]", re.IGNORECASE)}
+# A word of the base language alone between two texts in stars, as in `*ser* or *estar*`. Another language can have the same word, so `SPEAKS` and the words of the cores do not always show it.
+JOINS = {"en": re.compile(r"(?<=\S\*),? (?:or|and|but|not|then) \*(?=\S)"), "vi": re.compile(r"(?<=\S\*),? (?:hay|hoặc|và|không|rồi) \*(?=\S)")}
 GLOSS = re.compile(r"\([^()]*= [^()]*[^\W\d_][^()]*\)")      # a word with its meaning in brackets: (a escada = stairs)
 OTHER_SCRIPTS = ("zh", "ja", "ko", "hi", "km")
 SOUND = re.compile(r"/[^/\s]+/")      # how an English word sounds: /tə/
 WORD = re.compile(r"[^\W\d_]+(?:'[^\W\d_]+)?")
 SHORT = re.compile(r"(?:n't|'(?:s|m|re|ve|ll|d))$")      # the end of a short form, as in "let's" and "haven't"
 MEANS = re.compile(r" = .*[^\W\d_]")      # an example with its meaning: 洗います = wash
+LINK = re.compile(r"\[[^\]]*\]\([^)]*\)|\{[^}]*\}")      # a link, and a word with its reading
 TAUGHT = re.compile(r"\*[^*]+\*")      # a text only in the language that the book teaches
 
 
@@ -177,7 +180,7 @@ def glosses(text):
 
 
 ROWS = {"words": "rmfp", "examples": "tf", "ladder": "fff", "puzzle": "tm", "recall": "ff", "can": "fo", "pitch": "rm==", "tones": "rmo=", "signs": "ttffx"}
-TITLES = {"story": "of", "song": "tm", "real": "=o"}
+TITLES = {"story": "of", "song": "tm", "real": "=o", "talk": "ff"}
 
 
 def cells(chunk, i, target=""):
@@ -190,7 +193,7 @@ def cells(chunk, i, target=""):
         name, _, title = line[4:].partition(" ")
         if not title:
             return [Cell(line)]
-        sorts = TITLES.get(kind) or ("t=" if kind == "talk" and parts(title)[1:] == ["target"] else "f=")
+        sorts = "t=" if kind == "talk" and parts(title)[1:] == ["target"] else TITLES.get(kind, "f=")
         return [Cell(f"::: {name} "), *row(title, sorts, "f")]
     if line == ":::" or not line:
         return [Cell(line)]
@@ -230,9 +233,10 @@ ASIDE = re.compile(r"(?<=\w) \(([^\W\d_][^()\[\]/]*)\)")     # a meaning in brac
 
 
 class Speech(typing.NamedTuple):
-    """The words that only the base language has, and the words that only the language has that the book teaches."""
+    """The words that only the base language has, and the words that only the language has that the book teaches. The words of `free` come from the titles, tasks and tips in the base language. They are less sure, because such a text can quote a word without stars."""
     base: frozenset = frozenset()
     taught: frozenset = frozenset()
+    free: frozenset = frozenset()
 
 
 class Needs:
@@ -268,6 +272,8 @@ class Needs:
             return True
         if any(self.gloss(x) for x in ASIDE.findall(re.sub(r"\[[^\]]*\]\(\S*", "", cell.text))):
             return True
+        if JOINS[self.base].search(cell.text.replace("**", "")):
+            return True
         text = self.words(cell.text)
         if self.first and self.lines and cell.sort == "f":
             return bool(re.search(r"[^\W\d_]", text))
@@ -277,18 +283,33 @@ class Needs:
             return True         # a text with no sign of the language that the book teaches
         if self.base == "en" and re.search(r"(?<!\w)['’]s\b", text):
             return True         # "Ana's map", without the name
-        return bool(SPEAKS[self.base].search(text) or GLOSS.search(text)) or any(self.spoken(x) for x in (text, *re.findall(r"\(([^()]*)\)", text))) or any(self.spoken(x, 2) for x in re.split(r"[,:;/]", text) if len(x.split()) > 1)
+        return bool(SPEAKS[self.base].search(text) or GLOSS.search(text)) or any(self.spoken(x) for x in (text, *re.findall(r"\(([^()]*)\)", text))) or any(self.spoken(x, 2) for x in re.split(r"[,:;/]", text) if len(x.split()) > 1) or self.titled(text, 1 if cell.sort == "f" else 2)
 
     def gloss(self, text):
         """If the words between two brackets give a meaning, as in `tekruĉo (teapot)`, also in a text that is all in stars. No word of them is one that the book teaches."""
         found = WORD.findall(text.replace("’", "'"))
         return bool(found) and text == text.lower() and not any(x in self.speech.taught for x in found) and (self.target not in OTHER_SCRIPTS or any(x in self.speech.base for x in found))
 
+    def copied(self, entry):
+        """What a string still has of the core: a meaning in brackets, as in `(구 = _bridge_)`, or the complete text. A text that stays on purpose is a line with the key alone."""
+        for x in sorted({x for text in entry.texts for x in GLOSS.findall(text) if x in (entry.value or "")}):
+            if re.search(r"[^\W\d_]", self.names.sub("", x.split("= ", 1)[1])):
+                return x
+        found = [x for x in WORD.findall(self.words(LINK.sub("", entry.value or ""))) if len(x) > 1 and x == x.lower()] if entry.value in entry.texts else []
+        known = sum(x in self.speech.base or x in self.speech.free or bool(SPEAKS[self.base].fullmatch(x)) for x in found)
+        return entry.value if known > 1 and 2 * known >= len(found) else None      # one word can be a name, or a word that the learner also uses: "podcast"
+
     def spoken(self, text, part=3):
         """If a third of the words, or more, are words that only the base language has. One such word in a long text says nothing. In a short part between two commas, it is a half. A text with fewer of them also counts, if it has not more words of the language that the book teaches."""
         found = [x.lower() for x in WORD.findall(SOUND.sub("", text).replace("’", "'")) if len(x) > 1]
         base = sum(x in self.speech.base or self.base == "en" and SHORT.sub("", x) in self.speech.base for x in found)
         return base > 0 and (part * base >= len(found) or base >= sum(x in self.speech.taught for x in found))
+
+    def titled(self, text, least):
+        """If half of the words, or more, are words of `free`, as in "Hoa reads aloud". There must be more of them than words of the language that the book teaches."""
+        found = [x.lower() for x in WORD.findall(SOUND.sub("", text).replace("’", "'")) if len(x) > 1]
+        free = sum(x in self.speech.free for x in found)
+        return free >= least and 2 * free >= len(found) and free > sum(x in self.speech.taught for x in found)
 
 
 def speech_of(core, target):
@@ -299,15 +320,17 @@ def speech_of(core, target):
 
 @functools.cache
 def _speech(paths, target, base_language):
-    base, taught = collections.Counter(), collections.Counter()
+    base, taught, free = collections.Counter(), collections.Counter(), collections.Counter()
+    units, meant = collections.defaultdict(set), set()
 
     def add(to, text):
         to.update(x.lower() for x in WORD.findall(SOUND.sub("", ASIDE.sub("", text) if to is taught else text).replace("’", "'")))
     own = functools.cache(lambda folder: base_of(target, head_of(folder)) == base_language)
+    first = functools.cache(lambda folder: head_of(folder)["level"] in (*FIRST_LEVELS, "A2", "F2"))       # a later book has free texts in the language that it teaches
     for path in paths:
         head, body = _core(*path)
         add(taught, str(head["title"]))
-        for c in (c for x in body for i in range(len(x.lines)) for c in cells(x, i, target)):
+        for kind, c in ((x.kind, c) for x in body for i in range(len(x.lines)) for c in cells(x, i, target)):
             if c.sort in "md":
                 if own(path[0].parent):
                     add(base, TAUGHT.sub("", c.text))
@@ -315,7 +338,14 @@ def _speech(paths, target, base_language):
                 add(taught, c.text)
             for x in TAUGHT.findall(c.text):
                 add(taught, x)
-    return Speech(*(frozenset(w for w, n in a.items() if n > 5 * b[w]) for a, b in ((base, taught), (taught, base))))      # a book can quote a word of the base language in stars
+            if own(path[0].parent) and (c.sort in "md" or c.sort == "f" and kind != "sources" and first(path[0].parent)):
+                found = [x for x in WORD.findall(SOUND.sub("", TAUGHT.sub("", LINK.sub("", c.text))).replace("’", "'")) if x == x.lower()]
+                free.update(found)
+                meant.update(found if c.sort in "md" else ())
+                for x in found:
+                    units[x].add(path[0])
+    base, taught, free = (frozenset(w for w, n in a.items() if n > 5 * b[w]) for a, b in ((base, taught), (taught, base), (free, taught)))      # a book can quote a word of the base language in stars
+    return Speech(base, taught, frozenset(w for w in free if w in meant or len(units[w]) > 1))
 
 
 def key_of(cell):
@@ -549,6 +579,7 @@ def merge(core, text, head, target, words=None, path="", core_path="", speech=Sp
                 places.append((path, first) if first else (core_path, c.line + i))
         more(("after", c.kind, n))
     stale = [(x.line, f"no cell of the core has the text {x.key}" + (", or the line is for another cell: `word = meaning` goes only to a line of a talk, a story or a song" if x.key.startswith("*") and x.value is not None else "")) for x in strings.stale()]
+    stale += [(x.line, f"the string still has `{old}` of the core. Write it for the learner, or write only the key if the text stays") for x in entries if (old := needs.copied(x))]
     stale += [(line, f"the core has no {kind} {n}") for (_, kind, n), (_, line) in at.items()]
     for kind, line in {kind: line for _, kind, _, _, line in reversed(own) if kind not in ("head", "start")}.items():
         if kind not in size:
@@ -600,10 +631,10 @@ def text_of(path):
 
 
 def short(key, every):
-    """The start of a long key, if no other cell of the unit has the same start."""
+    """The start of a long key, if no other cell of the unit has the same start. A meaning in brackets, as `(구 = _bridge_)`, always shows, because the writer must see it."""
     for m in re.finditer(r"\s", key):
         cut = key[:m.start()]
-        if len(cut) >= 18 and len(key) - len(cut) > 8 and not any(k != key and k.startswith(cut) for k in every):
+        if len(cut) >= 18 and len(key) - len(cut) > 8 and not any(g.end() > len(cut) for g in GLOSS.finditer(key)) and not any(k != key and k.startswith(cut) for k in every):
             return cut + MORE
     return key
 

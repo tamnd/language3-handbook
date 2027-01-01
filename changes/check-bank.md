@@ -1,0 +1,3 @@
+- Fixed: The check of an edition finds more texts that stay in the language of the core: a short title with a name or a number, the translation of the title of a dialogue, and a word such as "or" between two examples.
+- Added: The check reports a string that still has a meaning in brackets, or the complete text, of the core. The list of missing strings shows such a meaning in full.
+- Fixed: French B1, book 1, unit 2: an exercise in French had the English word "or".
