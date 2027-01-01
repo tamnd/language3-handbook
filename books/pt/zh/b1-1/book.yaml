@@ -1,0 +1,30 @@
+name: pt-from-zh-b1-1
+target: pt
+learner: zh
+level: B1
+own_name: Português
+title: 写给中文读者的葡萄牙语
+subtitle: 隐藏的主语
+state: draft
+cover: cover
+# The voices speak the Portuguese of Brazil, as in Belém. Domingas (from unit 4) speaks the Portuguese of Luanda and Duarte that of Lisbon, and voices for these are not there.
+narrator: nazare
+about: "本书教巴西的葡萄牙语，照巴西北部的说法。这是第三本。从这一本起，书里用葡萄牙语向你提问，你还不可能认识的词，旁边就有意思。贝伦、Breves 和 Peixe-Boi 是真的。船、公司、电台、纸条和人物是虚构的。"
+people:
+  hai: {name: Hải, age: 28, voice: m2, about: "机修工，越南芹苴人。他写信告诉妈妈，自己有工作，也有房子。他有的是一张沙发。"}
+  bia: {name: Bia, age: 10, voice: f1, about: "换了新本子，三号案件。每样证据她都用胶水粘进去，这样什么也丢不了。"}
+  raimundo: {name: Raimundo, age: 70, voice: m1, about: "当年在河上开船。他学会了提问。现在他一口气问三个问题，再自己回答。"}
+  socorro: {name: Socorro, age: 63, voice: f3, about: "她做饭，也数数，数得分毫不差。她总是对的，所以没人去核对。"}
+  nazare: {name: Nazaré, age: 31, voice: f2, about: "Bia 的妈妈，歌手。她想要一首人人都会唱的歌。"}
+  hanh: {name: Hạnh, age: 30, voice: f2, about: "Hải 的姐姐。有事的时候，她就说没事。"}
+  danilo: {name: Danilo, age: 33, voice: m2, about: "Hạnh 的丈夫，教葡语。他讲语法，讲得都对，可是谁也没帮上。"}
+  celia: {name: Professora Célia, age: 49, voice: f2, about: "Bia 的老师。她有一块手表，而且真的会看。碰到没有主语的句子，她就高兴。"}
+  caio: {name: Caio, age: 10, voice: f1, about: "坐在第一排。Bia 要写十一页的事，他一句话就够了。"}
+  alcides: {name: Seu Alcides, age: 74, voice: m3, about: "现在他跟 Raimundo 大爷玩多米诺。他很客气，所以好几个星期没说完过一句话。"}
+  edson: {name: Edson, age: 38, voice: m1, about: "开大巴的。他从来没丢过好脾气。今天他丢了一个轮胎。"}
+  zuleide: {name: Dona Zuleide, age: 79, voice: f3, about: "在 Peixe-Boi 的老车站里开小吃店。你问什么，她答什么，多一个字也没有。"}
+  renata: {name: Renata, age: 39, voice: f1, about: "工程师，造接送学生的电动船。同一个问题她问过九个人，八个都知道答案。"}
+  domingas: {name: Domingas, age: 35, voice: f4, about: "罗安达人，跟 Renata 一起工作。她说，有口音的是别人。"}
+  vizinho: {name: Vizinho, age: 60, voice: m1, about: "住在 Bia 家楼上，只想睡觉。他只在楼梯上哭。"}
+  lucio: {name: Lúcio, age: 44, voice: m2, about: "Rádio Toró 的播音员。他爱他的嘉宾，从来没让谁把话说完过。"}
+readings: own

@@ -1,1 +1,0 @@
-- Fixed: Vietnamese B2 book one for English speakers, units 1 to 6, after a second reading: the table of Duy adds up, the company and not cô Tư can lose the deposit, Duy does not sit down to eat before unit 6, and the rent rule of thirty days is for homes.
