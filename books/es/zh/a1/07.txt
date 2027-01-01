@@ -1,0 +1,249 @@
+Ask for prices, and… => 上市场，问价钱，买东西
+ask for a price, and… => 问价钱，听懂一百以内的价钱
+point at a thing and… => 指着东西说“这个”
+say what there is,… => 说这儿有什么，没有什么
+The little girl speaks… => 小女孩说得太快了。
+You have two red lamps.… => 架子上有两盏红灯，都是你的。
+You want coffee, and… => 你想要咖啡，配面包。
+Somebody needs the… => 客人问卫生间在哪儿。就在这儿。
+Only one lime => 只要一个青柠
+The recorder wants a lime => 录音机要吃青柠
+Good morning! What… => 早上好！给您来点什么？
+what do I give you? => 给您来点什么？
+A lime, please. It's… => 一个青柠，谢谢。给录音机用的。
+The recorder wants lime? => 录音机要吃青柠？
+Almost. How much is… => 差不多。这个多少钱？
+how much does it cost? => 多少钱？
+this one => 这个
+One? I don't know.… => 一个？不知道。一公斤三十比索。
+thirty => 三十
+That's a lot of lime… => 一台录音机，用不了这么多青柠。
+Four kilos cost eighty.… => 四公斤八十。更便宜！
+eighty => 八十
+cheap => 便宜
+Yes, but... => 是，可是……
+Four kilos! Very good.… => 四公斤！好嘞。录音机还要盐吗？
+salt => 盐
+At señora Reyes' stall => Reyes 的摊子上
+Talk about the price => 问价钱
+(KWEHS-tah) => (KUAN-to KUES-ta)
+how much is it? => 多少钱？
+(EHS-teh, -tah) => (ES-te, -ta)
+this => 这个
+(as in _eye_) => (ai)
+there is, there are => 有（某个地方有）
+(KAH-roh, -rah) => (KA-ro, -ra)
+expensive => 贵
+(bah-RAH-toh, -tah) => (ba-RA-to, -ta)
+(MEH-dyoh, -dyah) => (ME-dio, -dia)
+(PEH-soh) => (PE-so)
+peso => 比索
+What do you need? => 买什么？
+(mehr-KAH-doh) => (mer-KA-do)
+market => 市场
+(KEE-loh) => (KI-lo)
+kilo => 公斤
+(lee-MOHN) => (li-MON)
+lime => 青柠
+(hee-toh-MAH-teh) => (ji-to-MA-te)
+tomato => 西红柿
+(mahn-SAH-nah) => (man-SA-na)
+apple => 苹果
+(WEH-boh) => (UE-bo)
+egg => 鸡蛋
+(BOHL-sah) => (BOL-sa)
+bag => 袋子，包
+Cheap or expensive? => 贵还是便宜？
+Say *este* or *esta*. => 指着东西说整句，用 *este* 或 *esta*。
+apple, expensive => 苹果，贵
+tomato, cheap => 西红柿，便宜
+bag, big => 袋子，大
+lime, small => 青柠，小
+How much is this? => 这个多少钱？
+how much costs => 多少钱
+this tomato => 这个西红柿
+hay
+one => 一个
+more => 几个
+no hay
+none => 没有
+How much is half a kilo? => 半公斤有多少？
+Hà practises "no" => 练习说“不”
+And apples? These are… => 苹果呢？这些可好吃了！
+Half a kilo, please. => 半公斤，谢谢。
+A kilo and a half.… => 一公斤半。好嘞！
+No, no! Half a kilo,… => 不，不！半公斤，就这些。
+nothing more => 就这些
+All right, half. And… => 好吧，半公斤。西红柿呢？
+No, thank you. => 不用了，谢谢。
+No? You don't want… => 不要？真的不要？今天很便宜哦。
+All right... one. => 那……一个。
+One kilo! Very good. => 一公斤！好嘞。
+*R* taps once, as in… => _r_ 弹一下，_rr_ 连弹几下。*Carro* 是汽车，*perro* 是狗。
+Under the bed => 床底下
+Who lives in a dark place? => 谁住在暗处？
+cleans => 擦干净
+night => 夜里
+I live => 我住
+a dark place => 一个很暗的地方
+other => 另一个
+under the bed => 床底下
+Shop for Hà => 替 Hà 跑一趟
+A message from the market => 从市场发消息
+What is there, and… => 家里人托你买东西。写市场有什么，多少钱，再问他要多少。
+*Limón*: Wiktionary,… => Wikipedia：[Tianguis](https://es.wikipedia.org/wiki/Tianguis)；[Taco](https://es.wikipedia.org/wiki/Taco)（*limón*）；[斤](https://zh.wikipedia.org/wiki/%E6%96%A4)。*Jitomate*：Wikcionario, [jitomate](https://es.wiktionary.org/wiki/jitomate)。
+ask for a price => 问价钱
+say what there is => 说这儿有什么
+buy as much as I need => 要多少，买多少
+say no, politely => 客气地说不要
+The label of the tape… => 磁带的标签上写着 *viernes, 8:00*。是早上八点，还是晚上八点？
+
+@ core p 5, exercise 6, h3 3, ladder 1, mistake 1, table 1, note 1, role 1, try 1, culture 1, task 1
+
+@ p 1
+Fermín 让 Hà 买一个青柠，就一个。到了市场，她碰上了 Reyes。
+
+@ exercise 1
+::: exercise Hà 带了什么回去？
+1. Hà 想买几个青柠？
+2. 她买了多少？合几斤？
+3. 哪个词害她多买了？
+= 1. 一个：*Un limón, por favor.*
+= 2. *Cuatro kilos*，八斤。
+= 3. *Sí*。
+:::
+
+@ p 2
+一个用 *cuesta*，几个用 *cuestan*。
+
+@ h3 1
+### 两种“有”
+
+@ after ladder 1
+*Tengo un huevo*：我有。*Hay un huevo*：这儿有。
+
+“猫在桌上”用 *está*：*El gato está en la mesa.*
+
+@ mistake 1
+::: mistake
+no: En la mesa tiene un gato.
+yes: En la mesa hay un gato.
+why: *tiene* 是“他有”。某地有：*hay*。
+:::
+
+@ exercise 3
+::: exercise 哪一种“有”？
+1. 桌上有一个青柠。
+2. Ofelia 有一只猫。
+3. 问摊主：有苹果吗？
+4. 你的袋子里没有西红柿。
+5. 你没有袋子。
+= 1. *Hay un limón en la mesa.*
+= 2. *Doña Ofelia tiene un gato.*
+= 3. *¿Hay manzanas?*，也可以说 *¿Tiene manzanas?*
+= 4. *No hay jitomates en mi bolsa.*
+= 5. *No tengo bolsa.*
+:::
+
+@ h3 2
+### 二十到一百
+
+@ after table 1
+::: examples
+treinta y cinco pesos | 三十五比索
+sesenta limones, setenta huevos | 六十个青柠，七十个鸡蛋
+:::
+
+“三十五”要说“三十和五”。60 和 70 只差中间一个音：*seSenta*，*seTenta*。
+
+21 到 29 连成一个词：*veinticinco*。
+
+@ p 3
+Hà 下了决心：这回一定要说 *no*。
+
+@ p 4
+演 Reyes，说得飞快，别让 Hà 有空想。
+
+@ exercise 4
+::: exercise 多少比索？
+listen: Cuesta cuarenta y cinco pesos. / Son sesenta pesos. / Son setenta y dos. / Estas manzanas cuestan cien pesos.
+1. ___
+2. ___
+3. ___
+4. ___
+= 1. 45
+= 2. 60
+= 3. 72
+= 4. 100
+:::
+
+@ h3 3
+### 弹一下，弹几下
+
+@ drop p 5
+
+@ note 1
+::: note 在西班牙
+西红柿叫 *el tomate*。
+:::
+
+@ role 1
+::: role
+你是客人
+- 你有 100 比索。问三样东西的价钱。
+- 买一斤。说两次 *No, gracias*。
+你是 Reyes
+- 报价。客人说什么，你都再卖他一样。
+- *¿No quiere? Hoy están muy baratos.*
+:::
+
+@ exercise 5
+::: exercise 你只有一张一百的
+1. 一公斤好苹果，十个鸡蛋，一共多少？
+2. 鸡蛋装在哪儿？
+3. 你要三公斤青柠。怎么买最便宜？
+= 1. 正好一百：*cien pesos*。
+= 2. 你自己的袋子里。摊上 *no hay bolsa*。
+= 3. 买四公斤，八十。单买三公斤要九十。
+:::
+
+@ try 1
+::: try
+1. Fermín 到底用了多少青柠？
+2. Hà 在三个暗处找谁？
+= 1. 半个：*medio limón*。
+= 2. 磁带里说话的人。她只找到青柠。
+:::
+
+@ after try 1
+合上书，一分钟内说完 Hà 找过的三个地方，每句都用 *hay*。
+
+@ exercise 6
+::: exercise 在市场怎么说？
+1. 摊主报价太快。
+2. 你要一斤，就这些。
+3. 你要一个黑色的大袋子。
+4. 这些红苹果多少钱？
+5. 买完了。一共多少？
+= 1. *Perdón, no entiendo. Más despacio, por favor.*
+= 2. *Medio kilo, nada más.*
+= 3. *Quiero una bolsa negra y grande.* 或 *Una bolsa grande y negra.*
+= 4. *¿Cuánto cuestan estas manzanas rojas?*
+= 5. *¿Cuánto es?*
+:::
+
+@ culture 1
+::: culture 墨西哥也赶集
+**Tianguis** 是街上的露天集市，多半每周一次，日子固定，像赶集。
+
+**一斤怎么说？** 那边只论公斤。一斤就是 *medio kilo*。
+
+**Limón** 在墨西哥是青柠，绿的，不是黄柠檬。
+:::
+
+@ task 1
+::: task 家门口的市场
+1. 买菜时，心里说五样东西：*Hay ...*
+2. 用西语念三个价钱。
+3. 再听一遍 *caro, carro* 和 *pero, perro*。
+:::
