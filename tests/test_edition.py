@@ -181,6 +181,12 @@ class Files(unittest.TestCase):
         row = edition.cells(edition.Chunk("pattern", ["::: pattern", "A ponte | da | Ana", "opened | | Ana"]), 2)
         self.assertEqual([needs.string(c) for c in row], [True, False, False, False, False])
 
+    def test_a_gloss_in_brackets_always_needs_its_string(self):
+        needs = edition.Needs({"level": "B1"}, "pt")
+        self.assertEqual([needs.string(edition.Cell(x, "f")) for x in ("*Alguém chora na escada.* (a escada = stairs)", "*Quando você ___, toque o sino.* (chegar)")], [True, False])
+        needs = edition.Needs({"level": "B1", "base": "vi"}, "ko")
+        self.assertEqual([needs.string(edition.Cell(x, "f")) for x in ("*국이 탔어요* (cháy)*.*", "*국이 탔어요.* 국")], [True, False])
+
     def test_one_form_for_a_unit(self):
         self.merged()
         self.write("books/es/vi/a1/01.md", CORE)

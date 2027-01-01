@@ -27,6 +27,8 @@ PREFIX = re.compile(r"(?:= )?(?:\d+\. |- |### )?")
 # Words of the base language that the other languages of the books do not have. They show that a cell waits for its string.
 SPEAKS = {"en": re.compile(r"\b(?:the|you|your|are|what|which|who|how|does|with|from|and|of|to|this|that|they|she|not|have|has|write|read|answer)\b", re.IGNORECASE),
           "vi": re.compile(r"[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]", re.IGNORECASE)}
+GLOSS = re.compile(r"\([^()]*= [^()]*[^\W\d_][^()]*\)")      # a word with its meaning in brackets: (a escada = stairs)
+OTHER_SCRIPTS = ("zh", "ja", "ko", "hi", "km")
 
 
 def base_of(target, head=()):
@@ -222,7 +224,7 @@ class Needs:
         def rest(xs):
             return " ".join(v if k == "text" else v[0] if k == "link" else rest(v) if k == "strong" else "" for k, v in xs)
         text = self.names.sub("", rest(inline(text)))
-        if self.target in ("zh", "ja", "ko", "hi", "km"):
+        if self.target in OTHER_SCRIPTS:
             text = re.sub(r"[^\u0000-\u024f\u1e00-\u1eff]", "", text)
         return text
 
@@ -236,7 +238,11 @@ class Needs:
         if cell.sort == "d":
             return self.lines
         text = self.words(cell.text)
-        return bool(SPEAKS[self.base].search(text)) if cell.sort == "o" or not (self.first and self.lines) else bool(re.search(r"[^\W\d_]", text))
+        if self.first and self.lines and cell.sort == "f":
+            return bool(re.search(r"[^\W\d_]", text))
+        if self.target in OTHER_SCRIPTS and cell.sort == "f":
+            return bool(re.search(r"[^\W\d_]{2}", text))
+        return bool(SPEAKS[self.base].search(text) or GLOSS.search(text))
 
 
 def key_of(cell):
