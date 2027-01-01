@@ -1,1 +1,1 @@
-- Added: Hindi F1 for Vietnamese speakers and for Chinese speakers, two new books with their first units.
+- Added: Hindi F1 for Vietnamese speakers and for Chinese speakers, two new books of twenty units each.
