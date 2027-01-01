@@ -24,3 +24,5 @@ people:
   son: {name: 손 편집자, age: 41, voice: f4, about: "서울의 출판사에서 일해요. 아주 공손해서, 무슨 말인지 세 번 읽어야 알아요."}
   gwan: {name: 관광객, age: 24, voice: f4}
   radio: {name: 라디오, voice: f4}
+  lawyer: {name: 변호사, age: 38, voice: f2, about: "구청에서 무료로 상담해요. 제일 많이 쓰는 말은 “보통은”이에요."}
+  mun: {name: 문 사장님, age: 63, voice: m1, about: "언덕 아래에서 문구점을 해요. 아버지가 쓰시던 만년필은 팔지 않아요."}
