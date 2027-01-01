@@ -1,0 +1,1 @@
+- Added: units 13 to 18 of the first Chinese B2 book for English speakers, the end of its story: a film with a burning boat, a dream at three in the morning, a dumpling that sounds like a bed, a book that falls into the river, an author page with one line missing, and a tape. Unit 18 has the test of the book.
