@@ -1,0 +1,33 @@
+id: en/face-gus
+file: face-gus.svg
+title: 'Notionists: Gus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a dog
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Gus: a man of about 50 with a cap, a thick moustache and a hooded sweater, with his dog Biscuit, whom nobody may look at.'
+  vi: 'Hình vẽ nét Gus: người đàn ông khoảng 50 tuổi, đội mũ, ria mép rậm, mặc áo nỉ có mũ, bên cạnh là chú chó Biscuit mà không ai được nhìn.'
+  zh: Gus（线条画）：五十岁左右的男人，戴着帽子，浓密的小胡子，穿连帽衫，身边是小狗 Biscuit，谁都不许看它。
+people: 'no'
+language: en
+role: face
+mood: normal
+options:
+  hair: hat
+  body: '23'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  beard: '10'
+sha256: 1ff6ce909b5839b9cedfa8970092e7f97f6063b8205abcc8444c3b71a01b05cb
+retrieved: '2027-01-01'

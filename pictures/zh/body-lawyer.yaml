@@ -1,0 +1,33 @@
+id: zh/body-lawyer
+file: body-lawyer.svg
+title: 'Notionists: Luó the lawyer'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a folder; brows moved up
+width: 1418
+height: 1456
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Luó the lawyer: a man of 50 with short black hair, square glasses, a jacket and a folder, who needs three sentences.'
+  vi: 'Hình vẽ nét luật sư La: người đàn ông 50 tuổi, tóc đen ngắn, đeo kính vuông, mặc áo vest, cầm cặp hồ sơ, chỉ cần ba câu là giải thích xong.'
+  zh: 罗律师（线条画）：五十岁的男人，黑色短发，戴方框眼镜，穿西装，拿着文件夹，三句话就讲清楚。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '56'
+  body: '17'
+  nose: '19'
+  brows: 08
+  eyes: '05'
+  lips: '22'
+  glasses: 08
+sha256: 9e797b8d9763085edfcc5851c72dcf5d8c2b2b2f8377753b2e8cb4d15a69e3a9
+retrieved: '2027-01-01'

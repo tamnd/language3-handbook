@@ -1,0 +1,32 @@
+id: it/face-teresa-surprised
+file: face-teresa-surprised.svg
+title: 'Notionists: Teresa Vela'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a folder
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Teresa Vela: a woman of 55 with a straight grey bob, a dark waistcoat and a thick folder, with one eyebrow up. The face is surprised.'
+  vi: 'Hình vẽ nét Teresa Vela: người phụ nữ 55 tuổi, tóc bạc thẳng ngang cằm, áo gi lê sẫm màu, ôm cặp hồ sơ dày, nhướn một bên mày. Vẻ mặt ngạc nhiên.'
+  zh: Teresa Vela（线条画）：五十五岁的女人，灰白直发齐下巴，穿深色马甲，抱着厚厚的文件夹，挑着一边眉毛。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: '43'
+  body: '17'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 562118faedffdab2660538f40dc94e2bfefa1249af4e81dde5c516ce762c7cef
+retrieved: '2027-01-01'

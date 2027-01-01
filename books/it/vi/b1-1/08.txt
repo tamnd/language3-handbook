@@ -1,0 +1,69 @@
+Find out what one may do => Hỏi xem được làm gì
+say what one may do,… => nói cái gì được làm, cái gì không
+get a paper from an… => xin một tờ giấy ở nơi đòi một tờ giấy khác trước
+ask for an exception => xin một ngoại lệ
+The suitcase? Teresa… => Cái va li à? Teresa làm mất rồi.
+Guess her age. About… => Đoán tuổi cô ấy. Chắc khoảng năm mươi lăm.
+The scene needs two… => Cảnh này cần hai cái đèn to.
+You want the cat to… => Bạn muốn con mèo im lặng.
+*Fermi tutti! Qui non si gira.* => fermi tutti! = tất cả đứng yên!; non si gira = không được quay phim
+*Per girare in piazza… => si fa una domanda = phải nộp đơn; il Comune = uỷ ban thị trấn
+*Un modulo, con una… => il modulo = tờ mẫu đơn; la marca da bollo = con tem thuế
+*Dal tabaccaio. Ma… => il tabaccaio = người bán thuốc lá
+*Si dà a chi ha la marca.* => si dà a chi ... = chỉ đưa cho ai ...
+the town hall; the town => uỷ ban; thị trấn, thành phố
+(VEE-jee-leh) => (VI-ji-lê)
+the town policeman => cảnh sát thị trấn
+here: the application => ở đây: đơn xin
+the duty stamp => tem thuế
+(VAH-lee-doh) => (VA-li-đô)
+valid => có giá trị, còn dùng được
+to run out, to expire => hết hạn
+the law => luật
+the rules, the book… => nội quy, quyển quy định
+to respect, to obey => tôn trọng, tuân theo
+the ban => lệnh cấm
+the fine => tiền phạt
+(eht-cheh-TSYOH-neh) => (êch-chê-TXIÔ-nê)
+the exception => ngoại lệ
+(seet-chee-TAH) => (xich-chi-TA)
+the drought => hạn hán
+to waste => lãng phí
+here => ở đây
+one => người ta
+sells => bán
+a stamp => một con tem
+Nobody says who does… => Câu không nói ai làm, như biển “Cấm vào” của ta. *Evitare* là tránh.
+*I gatti si scrivono… => si scrivono = thì ghi
+*Con questa siccità?… => la siccità = hạn hán; i campi = đồng ruộng
+*Ha ragione. L'acqua… => si beve = để uống; sprecare = lãng phí
+*E un'eccezione?* => un'eccezione = một ngoại lệ
+*Allora come si fa?* => come si fa? = làm thế nào bây giờ?
+*Si aspetta.* => si aspetta = thì đợi
+A polite no stops before… => Từ chối lịch sự thì dừng một nhịp trước *ma*, rồi xuống giọng.
+Page eighty-one => Trang tám mươi mốt
+*Era vietato lavare… => lavare = rửa; bagnare i fiori = tưới hoa
+to turn pages => giở từng trang
+*"Per l'acqua già usata",… => già usata = đã dùng rồi
+*La mattina dopo c'era… => il permesso = giấy phép
+corner => góc
+Old films are shown… => Ở đây chiếu phim cũ. (*vedere*)
+The permission expires… => Giấy phép hết hạn vào tháng Tư.
+You can't waste so… => Không được lãng phí nhiều nước thế. (*tanto*)
+He's probably at the… => Chắc anh ấy đang ở uỷ ban.
+I think he's right. => Tôi nghĩ anh ấy đúng.
+We had already paid… => Lúc đó chúng tôi đã nộp phạt rồi.
+A stamp for the state => Con tem nộp cho nhà nước
+Some letters to an… => Có loại đơn gửi cơ quan Ý phải dán *marca da bollo*, con tem dùng để nộp thuế. Nó có từ năm 1863, và mua ở tiệm thuốc lá.
+say what one may not do => nói cái gì không được làm
+ask how it is done => hỏi phải làm thế nào
+Italian Wikipedia, [Marca da bollo](https://it.wikipedia.org/wiki/Marca_da_bollo). => Wikipedia tiếng Ý, [Marca da bollo](https://it.wikipedia.org/wiki/Marca_da_bollo).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Qui vende biglietti.
+yes: Qui si vendono biglietti.
+why: Ta nói “ở đây bán vé”, không cần chủ ngữ. Tiếng Ý phải có *si*. Nhiều vé nên *vendono*.
+:::

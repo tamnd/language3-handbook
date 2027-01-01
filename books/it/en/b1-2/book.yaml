@@ -1,0 +1,31 @@
+name: it-from-en-b1-2
+target: it
+learner: en
+level: B1
+own_name: Italiano
+title: Italian for English speakers
+subtitle: Come si chiama?
+state: draft
+cover: cover
+# The voices speak clear standard Italian. Nobody speaks dialect. The count speaks as one learns it on the stage.
+narrator: carmela
+about: "This book begins in the same second in which *Due, come sempre* ended. The page asks you in Italian, and a word that you cannot know has its meaning beside it. Turin, its museum and the songs, dishes and customs in the notes are real. The town Acquasecca, the festival, the coffee and all people are invented. Unit 4 visits an office, and it is a story and not advice."
+people:
+  wen: {name: Wen, age: 26, voice: f2, about: "She comes from Wenzhou in China and manages the Cinema Futuro. She has counted tickets, money and days. Now a form asks her for one reason, and she has too many."}
+  carmela: {name: Carmela, age: 58, voice: f3, about: "The cinema and the bar are hers, and she was the ticket seller in the film. She has thrown *Un attimo* away. Now she says *Subito*, to everybody at once."}
+  vito: {name: Vito, age: 68, voice: m1, about: "The barber of the town. He has said one true word in his life, and it was the wrong one at that moment."}
+  rocco: {name: Rocco, age: 69, voice: m2, about: "He shows the films, and he hears much through an old tube in the wall. He likes to be right, and he likes a witness even more."}
+  nico: {name: Nico, age: 11, voice: f1, about: "Carmela's nephew has made a film of thirty-two minutes. He is famous in one street, and he has noticed it."}
+  conte: {name: Il conte, age: 85, voice: m3, about: "Aldo Neri, actor. He can die in thirty-two ways, and he is surprised each evening that he is still there."}
+  signora: {name: La signora, age: 63, voice: f3, about: "A guest of the Futuro with a red umbrella. She talks gladly and much. Nobody has noticed what she leaves out."}
+  farmacista: {name: La farmacista, age: 41, voice: f4, about: "She works at the chemist's on the square. She sees each mistake, and she knows more than she may say."}
+  pina: {name: Pina, age: 39, voice: f4, about: "The plumber of the town. She hears one drop through a wall, and she opens whatever is closed."}
+  sconti: {name: Sconti, age: 45, voice: m2, about: "An engineer. He sells everything with thirty per cent off, and now he sells names too."}
+  vigile: {name: Il vigile, age: 40, voice: m2, about: "The town policeman knows a rule against everything. He also has a register, and he may not read from it aloud."}
+  impiegata: {name: L'impiegata, age: 50, voice: f4, about: "She used to sit behind a glass in the bank. Now she sits behind another one, in an office with numbers, and she must stay neutral."}
+  pubblicitario: {name: Il pubblicitario, age: 36, voice: m2, about: "He comes from Milan and makes advertisements. He has a coffee to sell, and he is looking for a face that one believes."}
+  ada: {name: Ada Colacicco, age: 70, voice: f2, about: "She lost a red umbrella in the cinema two years ago, and she wants it back. Her name has been in Acquasecca longer than she has."}
+  teresa: {name: Teresa, age: 55, voice: f4, about: "The daughter of the writer Vela, in Rome. She reads each line of a contract before she says no. Her suitcase travels without her."}
+  passeggera: {name: La passeggera, age: 62, voice: f4, about: "She gets on at Foggia with a bag of taralli. Nobody makes them like her, and least of all 200 kilometres further south."}
+  passeggero: {name: Il passeggero, age: 48, voice: m2, about: "He gets on in the middle of the night with hot olives from Ascoli."}
+  direttrice: {name: La direttrice, age: 51, voice: f4, about: "She runs the festival in Turin. She knows six hundred films, and she has never had so many guests without a name."}

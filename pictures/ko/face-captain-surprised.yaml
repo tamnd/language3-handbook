@@ -1,0 +1,33 @@
+id: ko/face-captain-surprised
+file: face-captain-surprised.svg
+title: 'Notionists: the captain'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a paint brush; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the captain: a man of 70 with a cap, white hair, a short white beard, a dark jacket and a paint brush. The face is surprised.'
+  vi: 'Hình vẽ nét ông thuyền trưởng: người đàn ông 70 tuổi, đội mũ, tóc bạc, râu bạc ngắn, áo khoác sẫm màu, cầm cọ vẽ. Vẻ mặt ngạc nhiên.'
+  zh: 老船长（线条画）：七十岁的男人，戴着帽子，白头发，短短的白胡子，穿深色外套，拿着画笔。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+options:
+  hair: '54'
+  body: '10'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: ab8fcff770d57af47ba1b3f6ff66770e9028531048a9ba39f9279c78fcb67772
+retrieved: '2027-01-01'

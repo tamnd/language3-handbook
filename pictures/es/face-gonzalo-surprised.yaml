@@ -1,0 +1,33 @@
+id: es/face-gonzalo-surprised
+file: face-gonzalo-surprised.svg
+title: 'Notionists: Gonzalo Robles'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a letter
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Gonzalo Robles: a man of 78 with short white hair, a white moustache, a scarf and an old letter that is still closed. The face is surprised.'
+  vi: 'Hình vẽ nét Gonzalo Robles: ông cụ 78 tuổi, tóc bạc ngắn, ria mép bạc, quàng khăn, cầm một lá thư cũ còn dán kín. Vẻ mặt ngạc nhiên.'
+  zh: Gonzalo Robles（线条画）：七十八岁的老人，白色短发，白胡子，围着围巾，拿着一封没拆开的旧信。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '53'
+  body: '12'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: 7a1b1bcbcc8c0bc2a6a31dcc66af8f142a4dd3c1289549331072d70f740b5cac
+retrieved: '2027-01-01'

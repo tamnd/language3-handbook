@@ -1,0 +1,32 @@
+id: pt/body-nair
+file: body-nair.svg
+title: 'Notionists: Dona Nair'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an open book; own drawing of a cap turned back
+width: 1349
+height: 1529
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dona Nair: a woman of 58 with grey curls, a cap turned back, a work shirt and an old account book.'
+  vi: 'Hình vẽ nét Dona Nair: người phụ nữ 58 tuổi, tóc hoa râm xoăn, đội mũ quay ngược, áo lao động, cầm cuốn sổ cũ.'
+  zh: Dona Nair（线条画）：五十八岁的女人，灰白卷发，反戴着帽子，穿工作衬衫，拿着一本旧账本。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '22'
+  body: '25'
+  nose: '06'
+  brows: '07'
+  eyes: '05'
+  lips: '22'
+sha256: 4e5498887e8dc5e4a8c6fc2e352b242ab8bef303a458d90b3269fb4214308355
+retrieved: '2027-01-01'

@@ -1,0 +1,69 @@
+Find out what one may do => 打听什么事可以做
+say what one may do,… => 说什么可以做，什么不可以
+get a paper from an… => 去一个办公室要一张纸，可他们先要你交另一张
+ask for an exception => 请人破个例
+The suitcase? Teresa… => 箱子？Teresa 弄丢了。
+Guess her age. About… => 猜她的年纪。五十五岁左右。
+The scene needs two… => 这场戏需要两盏大灯。
+You want the cat to… => 你要那只猫安静。
+*Fermi tutti! Qui non si gira.* => fermi tutti! = 都别动！; non si gira = 不准拍片
+*Per girare in piazza… => si fa una domanda = 要提出申请; il Comune = 镇政府
+*Un modulo, con una… => il modulo = 表格; la marca da bollo = 印花税票
+*Dal tabaccaio. Ma… => il tabaccaio = 烟草店老板
+*Si dà a chi ha la marca.* => si dà a chi ... = 只发给……的人
+the town hall; the town => 市政府，镇政府；市，镇
+(VEE-jee-leh) => (VI-ji-le)
+the town policeman => 市镇警察
+here: the application => 这里指：申请
+the duty stamp => 印花税票
+(VAH-lee-doh) => (VA-li-do)
+valid => 有效的
+to run out, to expire => 过期，到期
+the law => 法律
+the rules, the book… => 规章，规章手册
+to respect, to obey => 遵守，尊重
+the ban => 禁令
+the fine => 罚款
+(eht-cheh-TSYOH-neh) => (et-che-TSYO-ne)
+the exception => 例外
+(seet-chee-TAH) => (sit-chi-TA)
+the drought => 旱灾
+to waste => 浪费
+here => 这儿
+one => 人们
+sells => 卖
+a stamp => 一张税票
+Nobody says who does… => 句子里不说是谁做的，就像中文的“禁止入内”。
+*I gatti si scrivono… => si scrivono = 要写
+*Con questa siccità?… => la siccità = 旱灾; i campi = 田地
+*Ha ragione. L'acqua… => si beve = 是喝的; sprecare = 浪费
+*E un'eccezione?* => un'eccezione = 一次例外
+*Allora come si fa?* => come si fa? = 那怎么办？
+*Si aspetta.* => si aspetta = 等着
+A polite no stops before… => 客气地拒绝，在 *ma* 前面停一下，然后声音往下降。
+Page eighty-one => 第八十一页
+*Era vietato lavare… => lavare = 洗; bagnare i fiori = 浇花
+to turn pages => 一页页地翻
+*"Per l'acqua già usata",… => già usata = 已经用过的
+*La mattina dopo c'era… => il permesso = 许可
+corner => 角
+Old films are shown… => 这儿放老电影。（*vedere*）
+The permission expires… => 许可四月到期。
+You can't waste so… => 不能这样浪费水。（*tanto*）
+He's probably at the… => 他大概在镇政府。
+I think he's right. => 我觉得他是对的。
+We had already paid… => 罚款我们当时已经交了。
+A stamp for the state => 给国家贴的票
+Some letters to an… => 在意大利，有些递给政府部门的申请要贴 *marca da bollo*。这是一种缴税用的票，1863 年就有了，在烟草店能买到。
+say what one may not do => 说什么事不可以做
+ask how it is done => 问该怎么办
+Italian Wikipedia, [Marca da bollo](https://it.wikipedia.org/wiki/Marca_da_bollo). => 意大利语维基百科：[Marca da bollo](https://it.wikipedia.org/wiki/Marca_da_bollo).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Qui non può fumare.
+yes: Qui non si può fumare.
+why: “这儿不能抽烟”，中文不说是谁。意大利语要加 *si*，不然别人会以为你在说某一个人。
+:::

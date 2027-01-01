@@ -2,7 +2,7 @@
 
 This is the plan of the first book of level B1: 18 units for a reader who has finished *Zu wenig Salz*. All 18 units are written. The place, the kind of German, the three signs and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
 
-Level B1 has 36 units in two books, `b1-1`, *Gut aufgehoben*, and `b1-2`, which has no title yet. This file plans only `b1-1`. The last section says what is left for `b1-2`.
+Level B1 has 36 units in two books, `b1-1`, *Gut aufgehoben*, and `b1-2`, *Bis Mai*. This file plans only `b1-1`. The plan of the second book is [story-b1-2.md](story-b1-2.md).
 
 *Aufheben* has three lives. *Ich hebe den Ball auf*: I pick it up. *Ich hebe den Brief auf*: I keep it. *Der Vertrag wird aufgehoben*: the contract is cancelled. So one and the same word says that a thing is safe and that a thing is no more. And *gut aufgehoben* is what one says of a person who is in good hands.
 
@@ -14,7 +14,7 @@ Number 42 is of salt dough. For years it lay in the window of the old bakery, an
 
 **The truth about the sale.** Mai sold it. She knows it from the first page and does not say it. The night before she took the salt alone for the first time, and it was right. Now she is afraid to lose that.
 
-**The truth about the loaf.** It is hollow, and a letter is in it. In the spring of the year in which Lotte went, Helga took the examination for master bakers. The answer never came, she says: *Es wurde nie ein Brief geschickt.* It did come, and Lotte opened it. Helga had passed. Lotte hid it in the loaf, for a surprise at the supper table, as she told herself. But a master would stay in Leipzig for ever, and Lotte wanted to go. At supper they had their quarrel. So Helga believes for 35 years that she has failed, and she has never asked at the office. And because the bakery needed a master, one came from Poznań. He has been there for 34 years.
+**The truth about the loaf.** It is hollow, and a letter is in it. In the spring of the year in which Lotte went, Helga took the examination for master bakers. The answer never came, she says: *Es wurde nie ein Brief geschickt.* It did come, and Lotte opened it. Helga had passed. Lotte hid it in the loaf, for a surprise at the supper table, as she told herself. But a master would stay in Leipzig for ever, and Lotte wanted to go. At supper they had their quarrel. So Helga believes for 36 years that she has failed, and she has never asked at the office. And because the bakery needed a master, one came from Poznań. He has been there for 34 years.
 
 In the first book people did not ask. In the second one they were sure. In this one everybody tells what happened, and **nobody says who did it**. German has a fine tool for this, and the book teaches it: the passive.
 
@@ -109,7 +109,7 @@ Sunday 21 June, the longest day. Number 42 lies on the table, and nobody wants t
 
 Herr Kowalski comes through the shop door, which now opens to the right side. He is on the wrong side of the counter for the first time in 34 years. He sits down. *Wie immer, bitte*, he says. The reader knows this line from the first page of the first book.
 
-Lotte has a ticket for the evening. Her suitcase stands at the door, and it is light now. In the second book Helga shouted two words, *Geh doch!*, and they were enough for 35 years. Now she wipes the table and does not look up. ***Bleib doch.***
+Lotte has a ticket for the evening. Her suitcase stands at the door, and it is light now. In the second book Helga shouted two words, *Geh doch!*, and they were enough for 36 years. Now she wipes the table and does not look up. ***Bleib doch.***
 
 On Monday there is a new sign over the counter, without *Bitte* and without an exclamation mark: ***Hier wird um zwei gebacken. Von Helga Schulz, Lotte Lindner und Mai Nguyen.***
 
@@ -221,7 +221,7 @@ New faces: Tarek, Hanna, Hannes, the man at the ticket desk (m1, only in unit 7)
 - **The book stands or falls with two sentences.** In *Den Vertrag für mein Freitagsbrot habe ich aufgehoben* both readings are usual German: one cancels a contract, and one keeps a paper. It took the place of *Ihr Brot habe ich gut aufgehoben* in January 2027, because *gut* stands only with "kept", and nobody cancels a loaf. *Die alten Akten wurden alle aufgehoben* means "kept" for each person who grew up with German: DWDS has *Akten aufheben* among its examples. That Mai takes it for "cancelled" is her mistake, as she knows one meaning only. An office would perhaps rather say *aufbewahrt*. Frau Wendt speaks on the phone, so the word of daily life is possible.
 - If the chamber of today has the files of examinations from the spring of 1990. We found no source. Ask, or let Frau Wendt say that they were lucky.
 - How an examination for master bakers worked in the GDR, who sent the result, and if it came by post. We have not read about it. Say only *ein Brief* until somebody has.
-- If a loaf of salt dough lasts for 35 years and one journey, and if a letter can lie in it. Lotte put it in after the baking and shut the hole with dough. A baker who makes show loaves must say so.
+- If a loaf of salt dough lasts for 36 years and one journey, and if a letter can lie in it. Lotte put it in after the baking and shut the hole with dough. A baker who makes show loaves must say so.
 - If a woman of 80 can be the head of the workshop for the office. We know of no age limit, but we have not looked for one. She signs for one year, and the next step belongs to `b1-2`.
 - The operation of the back and the weeks after it. Keep to what one says to a doctor and give no advice. Open a medical page for each line.
 - What is paid for a broken tooth, and by whom. Leave it out if there is no source.
@@ -231,4 +231,4 @@ New faces: Tarek, Hanna, Hannes, the man at the ticket desk (m1, only in unit 7)
 
 ## What is left for the second book
 
-`b1-2` has units 19 to 36 and no plan yet. Open threads: Helga has signed for one year, and after that somebody else must be the head. Mai's first examination comes nearer, and for it she needs a paper from Hải Phòng, so moving to another country, its offices and its letters belong there, and so does her mother's visit. Lotte has two homes now and a plant in each. Ueli is tired of watering and comes to see for himself. Amara begins to work by day and cannot sleep at night. Herr Kowalski has time, and nobody has told him what one does with it. Herr Brandt has a first name now, and the first person who uses it is the question of a whole unit. And on the last page of `b1-1` Emil counts the loaves once more. There are forty-three, and this time everybody knows by whom.
+`b1-2` has units 19 to 36, and its plan is [story-b1-2.md](story-b1-2.md). These threads were open at the end of `b1-1`: Helga has signed for one year, and after that somebody else must be the head. Mai's first examination comes nearer, and for it she needs a paper from Hải Phòng, so moving to another country, its offices and its letters belong there, and so does her mother's visit. Lotte has two homes now and a plant in each. Ueli is tired of watering and comes to see for himself. Amara begins to work by day and cannot sleep at night. Herr Kowalski has time, and nobody has told him what one does with it. Herr Brandt has a first name now, and the first person who uses it is the question of a whole unit. And on the last page of `b1-1` Emil counts the loaves once more. There are forty-three, and this time everybody knows by whom.
