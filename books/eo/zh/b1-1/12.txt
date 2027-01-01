@@ -61,3 +61,4 @@ vote and give a reason => 投票，说理由
 judge a text => 评一篇文章
 tell my own version => 讲我自己的版本
 Wikipedia in Esperanto,… => 世界语维基百科 [Belartaj Konkursoj de UEA](https://eo.wikipedia.org/wiki/Belartaj_Konkursoj_de_UEA)。
+*Por dek ok homoj:… => Por dek ok homoj: tri brasikoj（卷心菜）, ses terpomoj, unu cepo.

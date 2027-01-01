@@ -61,3 +61,4 @@ A house that was really sold => 一座真的卖掉了的房子
 The Esperanto association… => 英国世界语协会卖掉了伦敦的房子，2001 年搬进了一所学院。从 2024 年起，它没有办公室了。它的图书馆是 1922 年开始壮大的：Montagu Butler 送了 380 本书。
 Wikipedia, [Esperanto… => 维基百科：[Esperanto Association of Britain](https://en.wikipedia.org/wiki/Esperanto_Association_of_Britain)（英语），[Biblioteko Butler](https://eo.wikipedia.org/wiki/Biblioteko_Butler)（世界语）。
 lead a talk => 主持讨论
+*Bonvolu (please)… => Bonvolu（请）enmeti bretojn（架子）en vian buĝeton.

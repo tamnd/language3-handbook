@@ -65,3 +65,4 @@ begin a talk => 开始演讲
 ask for questions => 请大家提问
 show a contrast => 做对比
 Akademio de Esperanto,… => 世界语学院 [Fundamento 里的英语版语法](https://www.akademio-de-esperanto.org/fundamento/gramatiko_angla.html)。世界语维基百科 [X-sistemo](https://eo.wikipedia.org/wiki/X-sistemo)。
+*Tri ovoj, iom da… => Tri ovoj, iom da lakto, ĉerizoj（樱桃）.
