@@ -1,0 +1,32 @@
+id: hi/face-director-surprised
+file: face-director-surprised.svg
+title: 'Notionists: the director'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of sunglasses on the hair; own drawing of a clapperboard
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the director: a woman of 45 with a full black bob, sunglasses on her head, a white jacket and a clapperboard. The face is surprised.'
+  vi: 'Hình vẽ nét nữ đạo diễn: người phụ nữ 45 tuổi, tóc đen dày ngang vai, kính râm gài trên đầu, mặc áo khoác trắng, cầm bảng đập phim. Vẻ mặt ngạc nhiên.'
+  zh: 导演（线条画）：四十五岁的女人，黑色齐肩发，墨镜推在头上，穿白色外套，拿着场记板。表情惊讶。
+people: 'no'
+language: hi
+role: face
+mood: surprised
+options:
+  hair: '11'
+  body: 09
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: c6e60305b58318555acbea7a53cdbd89d63c4bedc16afc1e7e3e325f34a23315
+retrieved: '2027-01-01'

@@ -1,0 +1,23 @@
+id: it/body-porta
+file: body-porta.svg
+title: 'Drawing: the door of the bank'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 738
+height: 818
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the door of the bank: a glass door with a strict face, a long handle and a small loudspeaker above it.'
+  vi: 'Hình vẽ nét cửa ngân hàng: cánh cửa kính có khuôn mặt nghiêm và tay nắm dài, phía trên là cái loa nhỏ.'
+  zh: 银行的门（线条画）：一扇玻璃门，表情严肃，有长长的把手，上面有一个小喇叭。
+people: 'no'
+language: it
+role: body
+mood: normal
+sha256: 815bae57e7505adb7637161320436229f52f4a04c9152b14859564bfd9ac2edc
+retrieved: '2027-01-01'

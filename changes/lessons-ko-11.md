@@ -1,1 +1,0 @@
-- Added: The Korean B1 book for Vietnamese speakers, units 13 to 18, and with them the whole first book of the level. A word that means "I am fine" in the north, a small shoe behind the wallpaper, a telephone that writes the wrong thing, a talk in front of the neighbours, letter 17, and the end of the sentence from the bridge.
