@@ -134,7 +134,7 @@ def unit(text, path=""):
     m = re.match(r"---\n(.*?)\n---\n", text, re.DOTALL)
     if not m:
         raise LessonError(f"{path}: the head between two lines --- is missing")
-    return parse(m[1]), chunks(text[m.end():].split("\n"), text[:m.end()].count("\n"), path)
+    return lesson.head(m[1], path), chunks(text[m.end():].split("\n"), text[:m.end()].count("\n"), path)
 
 
 def parts(line):
@@ -478,7 +478,7 @@ def merge(core, text, head, target, words=None, path="", core_path="", speech=fr
     at, stale = {}, []
     for order, kind, n, lines, line in own:
         if kind == "head" and order == "instead":
-            top |= parse("\n".join(lines)) or {}
+            top |= lesson.head("\n".join(lines), path)
             continue
         if (order, kind, n) in at:
             raise LessonError(f"{path}:{line}: this section is there two times")
