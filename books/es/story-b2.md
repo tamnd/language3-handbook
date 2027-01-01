@@ -21,8 +21,8 @@ The news walks down the street, grows, crosses the sea and comes back in the new
 
 | Unit | Clue |
 | --- | --- |
-| 1 | Memo heard it at work. He says *Es un secreto*, and he is surprised that Beto knows it. |
-| 2 | The boss has asked Memo for discretion, in two words. |
+| 1 | Memo heard it at work, and he only nods. Beto asks for no names and gives none. |
+| 3 | Each of the two hears that the other one said yes. Nobody can say who asked. |
 | 4 | Each newspaper gives other names, another age, another cake. None of them says who told them. |
 | 6 | Tere buys forty envelopes, cream-coloured, good paper. "For the studio." The studio writes no letters. |
 | 7 | *Señor Luna* uses a sentence with three words. |
@@ -31,7 +31,7 @@ The news walks down the street, grows, crosses the sea and comes back in the new
 | 14 | *Señor Luna* asks for a free day. He is the boss, and he does not know whom to ask. |
 | 16 | Fermín and Ofelia ask each other: "Then who started it?" |
 
-**The false end, unit 6.** The street follows the chain back, link by link, on the radio, and comes to Memo. Ofelia had said on Monday's programme: *Las voces también se cansan.* The studio hears this programme. So Memo has heard *se cansan* and has said *se casan*: one letter. Everybody laughs and is relieved. Memo opens his mouth, and nobody lets him speak. The reader who has the rule of the hidden subject in the culture box of unit 1 can know more.
+**The false end, unit 6.** The street follows the chain back, link by link, on the radio, and comes to Memo. Ofelia had said on the programme of the Friday before: *Las voces también se cansan.* The studio hears this programme. So Memo has heard *se cansan* and has said *se casan*: one letter. Everybody laughs and is relieved. Memo opens his mouth, and nobody lets him speak. The reader who has the rule of the hidden subject in the culture box of unit 1 can know more.
 
 ## The end of book one
 
@@ -95,6 +95,17 @@ New people need a drawing of the face.
 - **Beto's eleven minutes**, **Marisol's soap**, **Hà's mañana**, **Fabiola's -ito**, **the sugar in the coffee**, **Ofelia's clock**.
 - **En España** has its one line in each unit. Chayo, Lautaro and Rocío bring the words of other countries, for the ear and never as a joke on them.
 - *Mañana* as a joke on a whole country is an old insult. No unit makes it.
+
+## What the units 1 to 6 fixed
+
+- **1**: A Monday in September, two in the afternoon. Memo says *Se casan* before the first talk starts. Beto asks *¿Te enteraste en el trabajo?*, and he nods. Luz María asks why Memo does not answer. Beto says: *Yo no he dicho nombres.* Eleven minutes later Marisol is the first who says "Fermín y Ofelia".
+- **2**: Tuesday. Nacho has heard the news in fourteen voices. Chain: Marisol, Señora Reyes, her sister, the pharmacy (80 guests). Beto gives a cake with four floors. Marisol gives fifty pieces of soap and says *Me sobraron*: a clue for book two. Don Eusebio adds "in February".
+- **3**: Wednesday. Fermín thinks that he dies and has a will. The doctor tells him that Ofelia said yes: *¿Y quién le preguntó?* *Usted, supongo.* Abril tells Ofelia that he has bought a suit. Each fears to hurt the other. The doctor forbade him sugar in May, and he takes three spoons.
+- **4**: Thursday in Mexico, Friday in Huế. The paper of Buenos Aires: Ofelia is 68, 14 February, 200 guests, a cake with five floors, Fermín is a doctor and has declared: *Mañana.* In Madrid it has seven floors. Ofelia cuts out the paper of Santiago, because it says 59: *Exacto.* Fermín sees it and thinks that she wants the wedding.
+- **5**: Monday. Fabiola comes, with an *anticipito* as large as a small car. The letter to Santiago mends eleven errors and forgets the wedding. The answer, on page two: *la Voz confirma*. Ofelia left out her age: *La correcta.*
+- **6**: Tuesday of the third week. Forty names and a red thread on the wall. Memo starts three sentences and ends none. Nacho hears it. *¿Qué era, Memo?* *Nada. Mejor así.* The correction in the *Diario del Sur* stands on page 31, with the happy couple still on page 1. Marisol asks for her soap back, and three pieces are missing. Tere pays for forty envelopes and forgets her change. Then the bus: fifty people, flowers, a cake.
+
+**Words for units 7 to 9.** These words of units 5 and 6 should come back there: *dirigirse a, solicitar, adjuntar, la réplica, cordialmente, el evento, disponible, el lujo, imprescindible, dominar, la vanidad, el anticipo, el testimonio, coherente, comprobar, distorsionar, retroceder*.
 
 ## The units
 
