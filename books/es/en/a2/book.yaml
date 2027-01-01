@@ -1,0 +1,40 @@
+name: es-from-en-a2
+target: es
+learner: en
+level: A2
+own_name: Español
+title: Spanish for English speakers
+subtitle: "The letter that came thirty years late"
+state: draft
+cover: cover
+# The voices speak the Spanish of Mexico City, also Hà. In Spain some sounds and words are different: the notes "In Spain" say which.
+narrator: ofelia
+about: "This book teaches the Spanish of Mexico City. Each unit has one line about what is different in Spain. It is the second book: the story starts on the morning after book A1. The quarter Santa María la Ribera and the iron pavilion in its park are real. Mango Street, the repair shop, the radio station, the dubbing school and the people are invented."
+people:
+  ha: {name: Hà, age: 27, voice: f2, about: "She is a sound technician from Huế. She records every call, and answers none. Her grandma asks when she is coming home. \"Soon\", says Hà."}
+  fermin: {name: Fermín, age: 68, voice: m1, about: "The repair shop is his. He has just learned to say \"I don't know\". Now he says it even when he knows."}
+  abril: {name: Abril, age: 22, voice: f1, about: "She brings the repaired things to the customers by bicycle. She no longer improves their messages. Now she corrects everybody else. She wants to try the dubbing school again."}
+  ofelia: {name: Ofelia, age: 71, voice: f3, about: "She sells paper and pencils next door, and she is the Voice of Radio Tres Calles. She has found her voice again. It is a little large for a shop."}
+  beto: {name: Beto, age: 41, voice: m2, about: "He has the taco stall on the corner. As a boy he wrote a letter to Radio Tres Calles. He is still waiting for the answer."}
+  nina: {name: Luz María, age: 8, voice: f1, about: "She is seven, and turns eight in unit 18. She talks faster than she cycles. She would like some post, too."}
+  reyes: {name: Señora Reyes, age: 44, voice: f1, about: "She sells fruit at the market. Everybody who walks past her stall goes home with a bag."}
+  memo: {name: Memo, age: 42, voice: m2, about: "He drives a truck and buys old things. The loudspeaker on the roof talks all day, so he says little. Except once, at the post office."}
+  cartero: {name: El cartero, age: 48, voice: m2, about: "The postman. He is on time. The letter is not."}
+  empleado: {name: El empleado, age: 35, voice: m1, about: "He works at the post office. He likes stamps, signatures and a good story."}
+  vendedor: {name: El vendedor, age: 30, voice: m1, about: "He sells coats. In his eyes, every coat fits."}
+  bueno: {name: Raúl Bueno, age: 39, voice: m2, about: "As a boy he listened to Radio Tres Calles. Answering the telephone is the hardest part of his day."}
+  lucia: {name: Lucía Campos, age: 38, voice: f3, about: "She wrote to the Voice, too. She says her telephone number very clearly."}
+  chayo: {name: Chayo, age: 74, voice: f3, about: "She was a teacher in Veracruz. She remembers all her pupils. She only forgets the letter s."}
+  empleada: {name: La empleada, age: 29, voice: f1, about: "She sells tickets at the coach station. She has never met a suitcase that makes toast."}
+  conductor: {name: El conductor, age: 45, voice: m2, about: "The driver. He has listened to engines for twenty years. The toaster is his first."}
+  recepcion: {name: El recepcionista, age: 33, voice: m1, about: "He stands at the hotel desk. He has one room, four beds, and no key."}
+  dueno: {name: El dueño, age: 66, voice: m1, about: "The blue house in Veracruz is his. He brings mangoes every morning. The parrot takes him for a guest."}
+  perico: {name: Capitán, age: 40, voice: f2, about: "The parrot in the yard. He has eleven voices, and every one of them is right."}
+  lautaro: {name: Lautaro, age: 40, voice: m2, about: "A baker in Buenos Aires, and an old friend of Ene. He remembers everything, except the bread in the oven."}
+  marisol: {name: Marisol, age: 45, voice: f3, about: "Abril's mum. She cooks for the whole street, and measures with anything that looks like a cup."}
+  doctora: {name: La doctora, age: 36, voice: f1, about: "Don Fermín's doctor. She can cure her patients. Doña Ofelia's volume, not yet."}
+  rocio: {name: Rocío, age: 41, voice: f1, about: "An actress in Madrid. She has dinner at midnight, and finds that early."}
+  maestra: {name: La maestra Ríos, age: 39, voice: f3, about: "She teaches at the dubbing school. She corrects first, and listens afterwards."}
+  plomero: {name: El plomero, age: 50, voice: m1, about: "The plumber. He finds every broken pipe. Whose wall it is in, he cannot say."}
+  paz: {name: Señora Paz, age: 63, voice: f3, about: "The house with the two shops is hers. Her name means peace, and she has been looking for it for years."}
+  jefe: {name: Señor Luna, age: 58, voice: m1, about: "The head of a recording studio. He records silence for films, so he says as little as he can."}

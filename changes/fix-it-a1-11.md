@@ -1,1 +1,0 @@
-- Changed: units 11 to 20 of the first Italian book for English speakers, after a second reading: the rules for *molto*, *mia madre*, *posso* and *fa freddo* say when they are true, "a little Italian" is *un po' di italiano*, an invitation says *se piove*, and more exercises name a second right answer.
