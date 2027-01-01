@@ -1,0 +1,33 @@
+id: pt/face-lucio-surprised
+file: face-lucio-surprised.svg
+title: 'Notionists: Lúcio'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones; own drawing of a microphone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lúcio: a man of 44 with black hair, a thin moustache, headphones and a microphone, who never stops talking. The face is surprised.'
+  vi: 'Hình vẽ nét Lúcio: người đàn ông 44 tuổi, tóc đen, ria mép mỏng, đeo tai nghe, cầm micro, nói không bao giờ ngừng. Vẻ mặt ngạc nhiên.'
+  zh: Lúcio（线条画）：四十四岁的男人，黑头发，留着薄薄的小胡子，戴着耳机，拿着麦克风，说个不停。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '56'
+  body: '10'
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: 09
+sha256: da6c86bd13624fe61ca0b1e2783fa43ef1662d2ae8d32e6c3607c7d09064f5f1
+retrieved: '2027-01-01'

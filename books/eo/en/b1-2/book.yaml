@@ -21,3 +21,4 @@ people:
   kofi: {name: Kofi, age: 36, voice: m1, about: "He comes from Lomé and lives in Leeds. He has a podcast, and he waits until people say more than they wanted to say."}
   ama: {name: Ama, age: 62, voice: f2, about: "The mother of Kofi. She sells spices in the market of Lomé. She greets for a long time and asks direct questions."}
   mei: {name: Mei, age: 28, voice: f3, about: "She plans journeys to the minute. She used to be late, and now she comes three hours too early."}
+  iara: {name: Iara, age: 52, voice: f3, about: "She teaches in Brazil and reviews books. She says what she thinks, also to people whom she likes."}

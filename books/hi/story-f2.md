@@ -1,6 +1,6 @@
 # The second book of Hindi: line 21
 
-This is the plan of level F2: 24 units for a reader who has finished the first book. Units 1 to 12 are written. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same for all learners. If a unit changes something, change this file too.
+This is the plan of level F2: 24 units for a reader who has finished the first book. Units 1 to 18 are written. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same for all learners. If a unit changes something, change this file too.
 
 ## The question of the book
 
@@ -17,6 +17,8 @@ Tara stays, for one week. The week becomes a year. Bablu tells everybody that th
 - The bill of the printer says "five words" (6). The board has four.
 - In unit 8 everybody says what he did that night. Naina is the only one who is not asked. She says it herself: *मुझसे किसी ने नहीं पूछा*, "nobody asked me".
 - Nana sees the gap in unit 10 and says *बाद में*. He knows that a painter leaves no gap.
+- In unit 15 Tara leaves out a *नहीं* when she reads a recipe, and Naina believes the reader more than herself.
+- In unit 17 the stranger steps into the cheap red of Pinku. In the morning the rain has taken the red marks, and Naina looks at the board.
 
 ## The people
 
