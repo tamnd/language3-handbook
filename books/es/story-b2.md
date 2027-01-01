@@ -72,7 +72,7 @@ The ages are those of September, at the start of `b2-1`.
 - **Nacho**, 53, blind, keeps 1,200 tapes. He hears in unit 6 that Memo has something more to say, and asks him in private. Then he says nothing, because nobody asks him. Voice m3.
 - **Luz María**, 9, *nina* in the files. She has the red pencil and asks what adults do not ask. Voice f1.
 - **Marisol**, 48, Abril's mother. Her kitchen feeds everybody. Fault: she gives soap. Voice f3.
-- **Señor Luna**, 59, collects silences and speaks two words at a time. **Tere**, 57, has worked for him for thirty years. She wanted to leave fifteen years ago, and stayed for the coffee. The coffee is bad. Voices m1 and f3.
+- **Señor Luna**, 59, collects silences and speaks two words at a time. **Tere**, 57, has worked for him for twenty years. She wanted to leave fifteen years ago, and stayed for the coffee. The coffee is bad. Voices m1 and f3.
 - **Señora Reyes**, 46, sells fruit and lives in the street since she was born. In `b2-1` her rent goes up, and she is the one who moves. Voice f1.
 - **Señora Paz**, 64, owns the house of the radio and lives from its rent. In book one somebody wants to buy it. In book two somebody offers her the voice of her husband. Voice f3.
 - **Lautaro**, 41, baker in Buenos Aires; **Chayo**, 75, in Veracruz; **Rocío**, 42, actress in Madrid. They bring the words of their countries. Voices m2, f3, f1.
@@ -199,7 +199,7 @@ Each book covers each of the 33 points at least once, and the second time brings
 
 ## Voices
 
-Voices are few, so some people never meet in one talk: Ofelia, Marisol, Tere, Señora Paz, Nora, Chayo and the grandmother (f3); Abril, Luz María, Señora Reyes, Rocío and Fabiola (f1); Memo, Beto, Lautaro and Eusebio (m2); Fermín and *señor Luna* (m1); Nacho and Julián (m3). Memo and Beto do talk in unit 1, because the whole book hangs on it. There Memo speaks very little. Ask for a second voice before the sound is made, or give Memo another one in this book.
+Voices are few, so some people never meet in one talk: Ofelia, Marisol, Tere, Señora Paz, Nora, Chayo and the grandmother (f3); Abril, Luz María, Señora Reyes, Rocío and Fabiola (f1); Memo, Beto, Lautaro and Eusebio (m2); Fermín and *señor Luna* (m1); Nacho and Julián (m3). Memo and Beto have one voice too. So in unit 1 the two words of Memo stand in the line before the talk, and after that he only nods. This is also the joke: Beto talks for both.
 
 ## What the sources say
 
