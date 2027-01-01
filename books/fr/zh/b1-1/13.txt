@@ -1,0 +1,57 @@
+Put a file together,… => 准备一份材料，给办事机构写邮件
+say that there's only… => 说只有一个、一个也没有，或者两个都不
+understand a list of… => 看懂一份文件清单
+write a formal email => 写一封正式的邮件
+What do you call it… => 你们那儿怎么说？
+He's going to have… => 他要去动手术。
+That's the word I was… => 我刚才说的就是这个词。
+I'm afraid that it's… => 我怕太晚了。
+a file of papers => 一份申请材料
+a proof => 证明
+nowhere => 哪儿都没有
+complete => 齐全的，完整的
+a paper that proves… => 证明文件
+a contract => 合同
+a photocopy => 复印件
+valid => 有效的
+an employer => 雇主，老板
+wages => 工资
+training => 培训
+a skill => 技能
+to get => 得到，办到
+a request => 申请，请求
+to fill, to fill in => 填写；装满
+the time that you have… => 期限
+to wish => 希望
+an attachment => 附件
+kind regards => 此致敬礼
+I => 我
+have => 有
+only one => 只有一张
+photo => 照片
+*Ne ... que* means… => *Ne ... que* 就是“只”。*que* 放在它所限制的东西前面。
+You're all I have. => 我只有你。
+That's all we needed! => 真是的，就差这个了！
+Spoken fast, *ne* goes.… => 说快了，*ne* 就没了。*Que* 还是“只”的意思。
+An empty box => 一个空格
+a passport => 护照
+lift => 抬起
+a computer => 电脑
+Only one signature… => 只差一个签名。
+I have no idea. => 我一点儿也不知道。（*idée*）
+She's neither ill nor late. => 她没生病，也没迟到。
+The heart at the end => 信尾的一颗心
+_Cordialement_ has… => _Cordialement_ 里面藏着拉丁语的“心”。今天，人们用它给办事机构写信。
+Wiktionnaire, [cordialement](https://fr.wiktionary.org/wiki/cordialement),… => Wiktionnaire：[cordialement](https://fr.wiktionary.org/wiki/cordialement)、[cordial](https://fr.wiktionary.org/wiki/cordial)。网站是虚构的，本单元不是法律建议。
+say that only one is missing => 说只差一样
+say no to two things => 说两样都没有
+end a formal email => 给正式的邮件结尾
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Je n'ai pas photo, et pas contrat.
+yes: Je n'ai ni photo ni contrat.
+why: 中文说“没有照片，也没有合同”，说两次“没有”。法语只用一个 *ne*，再说两次 *ni*。
+:::

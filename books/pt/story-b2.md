@@ -271,6 +271,30 @@ The level wants 2,000 words, and 1,252 stand in the books before. 36 times 20 ar
 
 **Texts that learners wrote, not to repeat**: a find behind a wall (1), the man with the door in the bus (2), the empty chair (3), the bicycle (4), the teeth in the hotel (5), the photo of 1990 (6). Longer voices: Jorge and the bathroom, the reader in the bus, the cat with two names, the trumpet, the letters that never came, the seagull on the ship.
 
+## What the units 7 to 12 fixed
+
+**What the reader knows after unit 12.**
+
+- **The witnesses** (unit 7). Dona Zuleide says that on the eve the newspaper boy told her: the author has written the last page and brings it tomorrow. On 1 April no paper came to the street. Seu Alcides was the boy, 11 years old, and his mother kept him in because of the radio. He had not seen the author: *alguém da redação gritou da escada que ele já tinha escrito tudo. Uma voz.* The newsroom was across the street, on the second floor. A typist sat behind the glass, her machine stood still that afternoon, and she sobbed. Bia wrote it down and turned the page. Nobody drew a conclusion, and no unit before 19 may let anybody draw one. Whether Alcides is also the boy whom Joana sent to the quay is open: unit 33 can use it.
+- **The kitchen stays open** (unit 8). The debate ended 14 to 14, the vizinho abstained. Hải put a lid on the pot. So: lid on, pot far from the wall, window open. Gisele saw that one hand set all lines of the serial: a smaller letter, and the last line always goes down to the right. She told Bia, and Dona Socorro at the stove heard only the word *torta*: a pie of what?
+- **The protection** (unit 9). The councillors passed a law that protects **only the front**, *a fachada*. The mayor has not signed it and has not refused it. The wall can come into it if they prove what it is: *Falta uma página. Tragam o jornal de 1º de abril de 1964.* The buyer of Henrique can build five floors behind the old door. Henrique still has no jacket. *Esse não!* stands here for the second time, and the third is for unit 17.
+- **The page** (unit 10). The bound volume has mould, and they read the microfilm with Ivete, the librarian. In the place of chapter 42 stands *Bolo de macaxeira*: no name, the same small letter, the last line crooked, no full stop. The paper never printed another recipe. On page 2 a ship left at six in the morning. The first letters of the lines are *MAOLUA*, so the recipe stands in unit 11 line by line and may not be changed. Seu Raimundo says *a noite do golpe militar*.
+- **The cake** (unit 11) was flat. Dona Socorro twice began to say what is missing, and twice somebody finished the sentence for her. Hạnh asked her at night. *Ia. Mas olhe como eles estão contentes.* So she knows it since 19 September, and only Hạnh knows that she knows something. The word *fermento* stands in the word list, and no one in the story connects it with the recipe.
+- **The legend** (unit 12). The author did not give up the end, he was forbidden, he put a cake in its place, and he left on the ship of six o'clock. *MAO LUA* is read as a hand in the night. A river pilot took him to the ship. Domingas says *Isso nós achamos. Não sabemos.* Danilo wrote the portrait, and Lúcio read it. Unit 23 can take it back sentence by sentence. A baking powder factory called too.
+- **Seu Orlando** got up at the word *bravura*. He said only *Está muito bem escrito.* His half plate stood under a cloth on Friday night, and he had not come back. A later unit must bring him back to his corner, without an explanation before unit 26.
+- **Bia's number of ends** is 60 on 24 September, and the hero comes back in forty of them.
+- **Tainá** wants to play the woman, and in her film the woman and the author are in love. **Gilvan** is glad that there is no photo.
+
+**New rules of Dona Socorro**, all with *quem* or *se*: if memory fails, serve more soup (7); who is hungry eats first and votes later (8); if the house falls, save the beans first (9); who has cassava brings it on Sunday (10); who complains about the cake washes the tin (11); who leaves half a plate comes back, and she warms it (12).
+
+**Words that changed against the table.** Unit 11 has no *goma*. It has *achatado, prestar atenção, tomar uma decisão, levar a sério, dar certo, cair a ficha, fazer sentido*. Unit 12 also has *o retrato, o protagonista, o elenco, inspirar, estar na cara, pelo que se sabe*. Unit 7 also has *a vidraça, falhar, trêmulo, soluçar, o calote*. Unit 9 also has *a rachadura, o colunista, o progresso, a proteção, o palácio, o entulho*. Unit 10 also has *ampliar, a manivela, a tropa, militar, o presidente, o título*.
+
+**Culture, not to repeat**: Museu da Pessoa (7), why a newspaper goes yellow (8), Torre do Tombo (9), Biblioteca Arthur Vianna (10), poems and cakes for forbidden texts (11), *Roque Santeiro* (12).
+
+**Notes on other places**: Portugal *ardina* (7), the south *bah, tu* (8), Portugal *classificada* (9), Portugal *ficheiro* (10), *macaxeira, aipim, mandioca* (11), the northeast *oxente* (12).
+
+**Texts that learners wrote, not to repeat**: the tiger of the aunt (7), the tree and the car (8), the clock of the station (9), the front page of a birthday (10), the soup without salt (11), the woman with the key of the toilet (12). Longer voices: the grandmother who typed letters, the vote about the dog, the blue or green window, the fine of June 1961, the colleague who moves house, the statue of the horse.
+
 ## Sources, and what to read before writing
 
 Searched for this plan, and read only as extracts. Open the page itself before a unit states it:

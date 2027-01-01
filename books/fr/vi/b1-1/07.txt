@@ -1,0 +1,57 @@
+Say how you do a thing,… => Nói làm một việc bằng cách nào, và cùng lúc còn làm gì
+talk about nature and a walk => nói về thiên nhiên và một chuyến đi bộ
+say when and how with… => nói lúc nào và bằng cách nào với *en marchant*
+tell about a day out => kể một ngày đi chơi xa
+You read something… => Bạn đọc thấy một chỗ sai trên báo.
+You (*vous*) must check. => Ông bà (*vous*) phải kiểm tra.
+You doubt that it's open. => Bạn không nghĩ là chỗ đó mở cửa.
+They say that it's… => Nghe nói chỗ đó đóng cửa. (*serait*)
+the drought => hạn hán
+smoke => hút thuốc
+a sign => tấm biển
+run, running => chạy, vừa chạy
+beside => ở ven, ở bên
+a narrow bay between… => vịnh hẹp giữa vách đá cao
+a path => lối mòn
+a rock => tảng đá
+a plant => cái cây, cây trồng
+a cicada => con ve sầu
+nature => thiên nhiên
+a big fire => đám cháy lớn
+a risk => nguy cơ, rủi ro
+drought => hạn hán
+to protect => bảo vệ
+a piece of rubbish => rác
+a long walk => chuyến đi bộ đường dài
+a drinking bottle => bình nước mang theo
+to sweat => đổ mồ hôi
+to go into the water, to swim => xuống nước, tắm biển
+to whistle => huýt sáo
+to water => tưới
+we => ta
+can eat => có thể ăn
+while walking => vừa đi vừa...
+*Nous march-ons* gives… => Từ *nous march-ons* có *en march-ant*: lúc nào, hay bằng cách nào. Một người làm cả hai việc.
+the weekend (Québec) => cuối tuần (Québec)
+it looks like => trông cứ như
+The *n* of *en* joins… => Chữ *n* của *en* đọc liền sang âm sau.
+The bottle => Cái bình nước
+sing out of tune => hát sai nhạc
+She whistled while… => Cô ấy vừa tưới cây vừa huýt sáo.
+You learn by making… => Người ta học nhờ mắc lỗi.
+We must take our rubbish… => Chúng ta phải mang rác của mình về. (*emporter* = mang đi)
+Please don't look => Xin đừng nhìn
+Only male cicadas sing,… => Chỉ ve đực mới kêu, và chỉ kêu khi trời nóng. Bạn lại gần là nó im. Bạn đi tiếp là nó kêu lại.
+Wikipédia, [Cigale](https://fr.wikipedia.org/wiki/Cigale).… => Wikipédia, [Cigale](https://fr.wikipedia.org/wiki/Cigale). Parc national des Calanques, [nguy cơ cháy và lối vào](https://calanques-parcnational.fr/fr/actualites/risque-incendie-et-acces-aux-calanques-renseignez-vous-et-adoptez-les-bons-gestes).
+say what I do meanwhile => nói cùng lúc mình còn làm gì
+say how to do a thing => nói làm bằng cách nào
+say why a place is shut => nói vì sao một nơi đóng cửa
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: En marchant, il pleuvait.
+yes: Quand je marchais, il pleuvait.
+why: “Đang đi thì trời mưa”: người đi là tôi, không phải trời. *En marchant* chỉ dùng khi một người làm cả hai việc.
+:::

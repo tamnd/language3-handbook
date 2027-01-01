@@ -1,0 +1,83 @@
+Say what was done,… => 说东西怎么样了，说不说是谁做的都行
+say what was done to a thing => 说一样东西被怎么了
+ask who did it => 问是谁做的
+tell the story of a… => 讲一样东西不见了的故事
+Snow! You see it only now. => 下雪了！你这才看见。
+Apparently nobody is there. => 看来没人在。
+You hope that she's… => 你希望她快点来。
+You're new here. Say… => 你是新来的。客气地请求介绍自己。
+The loaf was a keepsake.… => 那个面包是纪念品，是盐面团做的！
+the keepsake => 纪念品
+the salt dough => 盐面团
+I knocked on it. It… => 我敲过，里面是空的！
+to knock => 敲
+hollow => 空心的
+Who'd like more coffee? => 谁还要咖啡？
+And where is it now? => 那它现在在哪儿？
+It was sold. => 卖掉了。
+was sold => 被卖掉了
+By whom? => 谁卖的？
+At six. => 六点。
+And to whom? => 那卖给谁了？
+Fast. => 卖得很快。
+(OON-guh-nees-bar) => (ˈʊnɡəniːsbaːɐ)
+not fit to eat => 不能吃的，难以下咽的
+the keepsake, the souvenir => 纪念品，念想
+the owner => 主人，物主
+to disappear, disappeared => 消失，不见了
+to steal, stolen => 偷，偷了
+the thief => 小偷
+(▲ po-lee-TSIGH) => (▲ poliˈtsaɪ)
+the police => 警察
+the trace, the trail => 痕迹，踪迹
+to miss => 想念，发现少了
+to blame, at fault => 有错，怪（谁）
+to admit, admitted => 承认，承认了
+responsible => 负责的
+to report => 报告，报案
+*einen Unfall melden*… => *einen Unfall melden* (der Unfall = 事故)
+secretly => 偷偷地
+the bread => 面包
+was => 被
+at six => 六点
+sold => 卖掉
+*Von* names the person.… => *Von* 说出是谁做的，也可以不说。中文常常省掉“被”，德语不能省掉 *wurde*。用 *ist* 的时候，句尾是 *worden*。
+*Die Tür wurde geöffnet.*… => *Die Tür wurde geöffnet.*（或者 *ist geöffnet worden*）
+I'm calling the police!… => 我要报警！有人偷了面包！
+Not stolen. It was… => 不是偷，付过钱的！
+to pay for => 付钱
+I've got a trail! Here, flour! => 我找到痕迹了！这儿，面粉！
+the trail => 痕迹
+Emil, this is a bakery. => Emil，这里是面包店。
+And who's to blame? => 那是谁的错？
+to blame => 有错的
+Three rolls were burnt. By me. => 有三个小面包烤焦了。是我烤焦的。
+burnt => 烤焦了
+Thanks. But I'm responsible… => 谢谢。可是这里由我负责，却什么也没人告诉我！
+You didn't ask that. => 这个您没问。
+Not now, Herr Kowalski! => 现在别说这个，Kowalski 先生！
+The strong word is… => 重读的词是新消息。左边：不是蛋糕。右边：不是被偷。
+The bread, too => 面包也想
+even => 甚至
+the coat => 大衣
+*Welche Frage beantwortet… => *Welche Frage beantwortet Lotte nicht?* (*beantworten* = 回答)
+He didn't admit anything. => 他什么也没承认。
+The cake was eaten… => 蛋糕被人偷偷吃掉了。
+I miss the woman who… => 我想念那个总是帮我的女人。
+If you see a trace,… => 你要是看见痕迹，就报告警察！
+*Wenn du eine Spur… => *Wenn du eine Spur siehst, melde sie der Polizei!*（或者 *es*）
+Half and half => 一半盐，一半面
+Salt dough has as much… => 盐面团里，盐和面粉一样多。所以它能放很久，可是谁也不能吃。孩子们用它捏动物和星星。它怕水。
+say what was done => 说东西被怎么了
+say who did it => 说是谁做的
+say that I miss something => 说我想念什么，少了什么
+*Dienstag. Mai schreibt… => *Dienstag. Mai schreibt einen Bericht. Nur eine Person kommt darin nicht vor.* (der Bericht = 报告)
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Das Brot hat verkauft.
+yes: Das Brot wurde verkauft.
+why: 中文说“面包卖了”。在德语里，这就成了面包在卖东西。
+:::
