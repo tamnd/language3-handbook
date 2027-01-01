@@ -1,0 +1,23 @@
+id: km/word-khlang
+file: word-khlang.svg
+title: 'Phosphor: speaker-high'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a loudspeaker.'
+  vi: 'Biểu tượng: một chiếc loa.'
+  zh: 图标：扬声器。
+people: 'no'
+language: km
+role: icon
+sha256: d105f2805b6cf7abc01419e2402ff9f5515bc7c0596ce06f682e58d6a727b5f6
+retrieved: '2027-01-01'

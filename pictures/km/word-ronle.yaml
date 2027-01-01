@@ -1,0 +1,23 @@
+id: km/word-ronle
+file: word-ronle.svg
+title: 'Phosphor: waves'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: waves on the water.'
+  vi: 'Biểu tượng: sóng nước.'
+  zh: 图标：水波。
+people: 'no'
+language: km
+role: icon
+sha256: a1a276d0f58f15b09407fc101c3a34f7a98cfe150b59d377626e927a0f80bec4
+retrieved: '2027-01-01'
