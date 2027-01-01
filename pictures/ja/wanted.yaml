@@ -79,3 +79,18 @@ word-natsu: {show: "an icon: the sun", search: [icon]}
 word-fuku: {show: "an icon: a T-shirt", search: [icon]}
 word-tsuku: {show: "an icon: a lamp", search: [icon]}
 word-umareru: {show: "an icon: the face of a baby", search: [icon]}
+word-nyuusu: {show: "an icon: a television", search: [icon]}
+word-yuubinkyoku: {show: "an icon: a letter box", search: [icon]}
+word-ha: {show: "an icon: a leaf", search: [icon]}
+word-yasai: {show: "an icon: a carrot", search: [icon]}
+word-tamago: {show: "an icon: an egg", search: [icon]}
+word-nabe: {show: "an icon: a hot pot", search: [icon]}
+word-happyou: {show: "an icon: a teacher in front of a board", search: [icon]}
+word-hakushu: {show: "an icon: a hand", search: [icon]}
+word-jisho: {show: "an icon: an open book", search: [icon]}
+word-soba: {show: "an icon: a hot bowl of soup", search: [icon]}
+word-kane: {show: "an icon: a bell", search: [icon]}
+word-marui: {show: "an icon: a football", search: [icon]}
+word-karui: {show: "an icon: a leaf", search: [icon]}
+word-shinbun: {show: "an icon: a newspaper", search: [icon]}
+word-sakura: {show: "an icon: a flower", search: [icon]}

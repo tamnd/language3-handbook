@@ -1,0 +1,1 @@
+- Changed: units 7 to 18 of *The last chapter*, the first B1 book of Esperanto for English speakers, after a second reading: *tio* and not *ĝi* stands for a whole sentence, two exercises on the passive have only one good answer now, *bonvolu* and *fingro* have a gloss, and some hints are clearer.
