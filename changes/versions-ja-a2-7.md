@@ -1,0 +1,1 @@
+- Added: Japanese A2 for Vietnamese speakers, units 7 to 12.

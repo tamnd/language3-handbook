@@ -1,12 +1,7 @@
 name: ja-from-vi-a2
-target: ja
 learner: vi
-level: A2
-own_name: 日本語
 title: Tiếng Nhật cho người Việt
 subtitle: Bức tường bên kia
-state: draft
-cover: cover
 about: "Từ cuốn này, chữ Hán nào bạn đã học đọc thì trong truyện, thư, tin nhắn và bài bạn tự viết không còn phiên âm ở trên nữa. Hội thoại, bảng từ và bài tập vẫn còn. Trong bảng từ, động từ đứng ở thể ngắn, thể lịch sự nằm trong ngoặc. Âm Hán Việt in nghiêng trong ngoặc. Nhà tắm, con phố và các nhân vật đều do chúng tôi nghĩ ra."
 people:
   emma: {name: Emma, age: 29, voice: f1, about: "*エマ*. Chị vẽ tranh cho sách thiếu nhi, nhà ở ngay cạnh một nhà tắm công cộng tại Tokyo. Chị vẫn hay *はい*. Chỉ khác là bây giờ chị hiểu mình vừa nhận lời chuyện gì."}
@@ -18,3 +13,6 @@ people:
   kumada: {name: Kumada, age: 40, voice: m2, about: "*{熊田|くまだ}さん*. Anh rất to, còn con chó *チビ* của anh thì bé tí. Người ta hay sợ nhầm."}
   kameda: {name: Kameda, age: 78, voice: m3, about: "*{亀田|かめだ}さん*. Ban ngày ông là bác sĩ. Buổi tối ông là một người đội chiếc khăn nhỏ trên đầu."}
   ekiin: {name: Nhân viên nhà ga, age: 45, voice: m3, about: "Anh làm ở nhà ga. Chuyến tàu nào anh cũng biết, nhưng hỏi gì anh chỉ đáp đúng điều ấy."}
+  yui: {name: Yui, age: 6, voice: f1, about: "*ゆいちゃん*. Cô bé học ở trường mẫu giáo của anh Kumada. Cô bé hỏi vì sao, nghe trả lời xong lại hỏi vì sao nữa."}
+  risa: {name: Lisa, age: 24, voice: f3, about: "*リサ*. Cô sống trong ngôi nhà ở York và học tiếng Nhật. Chuyện gì cô cũng nghe thấy, mà nghe thấy là nói ra."}
+  ogawa: {name: Ogawa, age: 35, voice: m1, about: "*{小川|おがわ}さん*. Anh viết cho một tờ báo nhỏ. Trên điện thoại anh lịch sự đến mức chẳng ai biết ai phải làm gì."}
