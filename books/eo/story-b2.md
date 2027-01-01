@@ -2,7 +2,7 @@
 
 This is the plan for level B2: 36 units in two books, for a reader who has finished *The first page*. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md), [story-b1.md](story-b1.md) and [story-b1-2.md](story-b1-2.md) have fixed. If a unit changes something, change this file too.
 
-The books are `b2-1`, *Kiu diris ĝin unue?* (Who said it first?), units 1 to 18, and `b2-2`, *Membro numero unu* (Member number one), units 19 to 36. The first book and units 1 to 6 of the second one are planned here in detail, the rest as a sketch. The table of the first book shows the real words of units 1 to 12.
+The books are `b2-1`, *Kiu diris ĝin unue?* (Who said it first?), units 1 to 18, and `b2-2`, *Membro numero unu* (Member number one), units 19 to 36. The first book and units 1 to 12 of the second one are planned here in detail, the rest as a sketch. The table of the first book shows the real words of units 1 to 12.
 
 ## The question of the level
 
@@ -129,6 +129,12 @@ The way of the card: 1952 Leeds, 1953 Prague, 1955 Leipzig, 1958 to 1961 Budapes
 | 4 (22) | *Ĉu oni rajtas serĉi?* | Kofi could find the writer in nine seconds. He does not press the button and makes an open call. |
 | 5 (23) | *Kiu skribis la liniojn?* | The line of 1958 is from Ilona. She died in 2003. So who paid in 2004? |
 | 6 (24) | *Kiu estas numero unu?* | Three people say "I", and all three are right. Nobody knows who has the card now. |
+| 7 (25) | *Kiu en Leeds ne dormas?* | Nobody finds the sender. Edith says good morning to a whole street, because it can be anyone. |
+| 8 (26) | *Ĉu jes, ĉu ne?* | Neither. Kate learns a third answer: the game ends equal, and a new one begins. |
+| 9 (27) | *Kion la maŝino ne komprenas?* | One word of a boy of six. His father takes the thing out of his ear and asks him. |
+| 10 (28) | *Kie oni decidas?* | In the corridor. And the father of Edith had no card on the day on which he was most proud. |
+| 11 (29) | *Kiu pagas, kaj kiu dormas kie?* | Each pays what he can. Edith keeps a bed for number one, and a tired man falls asleep on it. |
+| 12 (30) | *Kiun li salutis ĉiumatene?* | The wall. The line of 1956 was not a joke and not madness: it was good manners. |
 
 ### The units 1 to 6
 
@@ -145,9 +151,26 @@ What the units 5 and 6 added for the next writer: Hana had the card from Ilona a
 
 **The real number after units 1 to 6:** 20 words in the lists of each unit, and with the glosses about 23 new ones in a unit.
 
-### Units 7 to 18, a sketch
+### The units 7 to 12
 
-The chain link by link, each one a text of its own (Prague, Leipzig, Ilona, and others only with a source). January 2031: the eightieth payment has a postmark of Leeds. The end of the card game of Rozo and Kate. A debate with a machine that translates. UNESCO in Montevideo, 10 December 1954. Who pays for the congress, and who sleeps where (negotiate). What the father of Edith did. What becomes of Kate's "Ne". The congress on 26 July 2031, and the last holder.
+| Unit | Happens | Pattern | Covers |
+| --- | --- | --- | --- |
+| **7. Stampo el Leeds** | Monday 13 January 2031. The eightieth envelope comes from their own town. The line has a mistake, and Edith does not correct it. | *kiu ajn li estas, li ...* | talk-free, tell-clear, read-prose |
+| **8. Egalvenko** | February. The third game of Rozo and Kate, by post. Rozo could win and repeats her move. Kate used to say "Jes" too early and then "Ne" too early. | *ĉu ..., ĉu ...* | write-letter, idioms, talk-free |
+| **9. Nekonata vorto** | End of February. Mr Grant has a machine in his ear that translates. Does the congress still need a language? | a whole sentence as a subject: *Tio, ke ..., ne signifas, ke ...* | write-essay, debate, read-views |
+| **10. Tridek kontraŭ kvin** | March. Dev gives a talk in the library on Montevideo 1954. Edith remembers that evening. She was ten. | light on one part: *Ĝuste en la koridoro ...; ne ..., sed ...* | tell-talk, hear-argument, sum-up |
+| **11. Kvardek gastoj, dek unu litoj** | April. Money, beds and a man who snores. | *tiom ..., kiom ...* and *po* | negotiate, bridge, explain |
+| **12. Bonan matenon, muro!** (review, test) | May. A letter from the granddaughter of a man in Leipzig. | units 7 to 11, and *anstataŭ* and *sen* with *-i* | read-prose, near-words, sum-up |
+
+**Clues in units 7 to 12.** The night nurse comes on Mondays to learn, and the narrator names him only among others. The line of 2031 is "Nokte ĉiuj spiras same. Mi aŭskultas ili." An *-n* is missing. When all guess, he says: "Eble taksiisto." (7). In April he carries the mattress for number one up the stairs after a night of work and falls asleep on it (11). He is not in units 8, 9, 10 and 12. In December 1954 the child Edith wanted to take the member card of her father to school, and he said: "Mi pruntis ĝin al amiko." (10). She tells it, and she hears it herself only later: the end of unit 12 asks who had the card in 1952.
+
+**The chain, new in these units.** The man in Leipzig, 1955 to 1957, sold porcelain. He got the card at the fair from a buyer from Prague, in a teapot, and in the autumn of 1957 he gave it to a visitor from Budapest in the same way. His granddaughter **Uta** writes the letter. She has no recording.
+
+**The third game.** Rozo has the white pieces again (*e4* at the end of the second book). The last cards are 41. De8+ Rh7 42. Dh5+ Rg8 43. De8+ Rh7 44. Dh5+ Rg8 45. De8+. After the third time the player whose turn it is may ask for an equal end. We show only these cards and no whole board.
+
+### Units 13 to 18, a sketch
+
+What the father of Edith did, and why his name is not in the list. The others of the chain from 1973 to 1993 and after 1999, and the daughter of 1984. The card in the hospital. The bed for number one. The congress on 26 July 2031, and the last holder.
 
 ### Facts of units 1 to 6, with sources
 
@@ -155,6 +178,15 @@ The chain link by link, each one a text of its own (Prague, Leipzig, Ilona, and 
 - *Ri* as a pronoun for one person without a sex has a first printed proof from 1979. It is in ReVo since 2016, and PMEG does not advise against it since 2019 ([Vikipedio](https://eo.wikipedia.org/wiki/Riismo)). It is still a matter of debate, and the book says so.
 - In January 1949 the Soviet zone of Germany forbade associations and membership in foreign ones ([Vikipedio](https://eo.wikipedia.org/wiki/Historio_de_Esperanto)). Hungary forbade the teaching in 1950 ([La danĝera lingvo](https://eo.wikipedia.org/wiki/La_dan%C4%9Dera_lingvo)). In Czechoslovakia the organisations ended in 1952, and a new one began in Brno in March 1969 ([Vikipedio](https://eo.wikipedia.org/wiki/%C4%88e%C4%A5a_Esperanto-Asocio)). Portugal forbade the associations in 1936, and the association could work again in 1972 ([Vikipedio](https://eo.wikipedia.org/wiki/Portugala_Esperanto-Asocio)).
 - The persons who had the card, their lines and the club are invented.
+
+### Facts of units 7 to 12, with sources
+
+- A game is an equal end if the same position comes three times, and the player whose turn it is must ask for it ([Wikipedia](https://en.wikipedia.org/wiki/Threefold_repetition)). The word is *egalvenko* in ReVo. *Remizo* is a garage there, so we do not use it.
+- William Auld and Marjorie Boulton sent each other 84 postcards in verse in 1953 and 1954 (a reader's letter by Tim Owen under the [article in Libera Folio](https://www.liberafolio.org/2024/12/10/la-triumfo-de-esperanto-en-montevideo/)). The book *Rimleteroj* came out in 1976 ([Vikipedio](https://eo.wikipedia.org/wiki/Marjorie_Boulton)).
+- 7 January 1954: a machine translated more than sixty Russian sentences into English. Its makers said that the problem could be solved in three to five years ([Wikipedia](https://en.wikipedia.org/wiki/Georgetown%E2%80%93IBM_experiment)). The project DLT in Utrecht ended in 1990 without a product. It used a changed Esperanto as the bridge inside the machine. With technical texts it reached about 95 per cent, with general texts 50 to 60 ([Vikipedio](https://eo.wikipedia.org/wiki/Distribuita_Lingvo-Tradukado)). The two Wikipedias do not agree on its first year, so we do not name it.
+- UNESCO in Montevideo, 1954: on 4 December a commission voted 3 for, 23 against, 19 without a vote. On Friday 10 December the whole conference voted 30 for, 5 against, 17 without a vote, and 52 of 72 states were there. Mexico had proposed it, and Ivo Lapenna spoke with the delegates in corridors and on stairs ([Vikipedio](https://eo.wikipedia.org/wiki/UNESKO-Rezolucio_IV.1.4.422_de_Montevideo_pri_Esperanto_1954), and the report of Lapenna in [Libera Folio](https://www.liberafolio.org/2024/12/10/la-triumfo-de-esperanto-en-montevideo/)). The text takes note of the results and lets the director follow them. It gives no money and makes nobody learn.
+- Pasporta Servo: 40 hosts in 1974 ([Vikipedio](https://eo.wikipedia.org/wiki/Pasporta_Servo)), 2,243 in 122 countries at the end of 2026 (unit 2 of the first book).
+- The Leipzig fair was held again from 1946, in spring and autumn, with sellers from East and West ([Wikipedia](https://de.wikipedia.org/wiki/Leipziger_Messe)). In East Germany Esperanto was more or less forbidden in the first years, and it became official after 1961 ([Vikipedio](https://eo.wikipedia.org/wiki/Esperanto_en_Germanio)).
 
 ## Words
 
@@ -195,5 +227,5 @@ Kate f1, Helen f2, Ana and Ama f2, Mei, Lena, Iara and Priya f3, Edith and Rozo 
 - The vote of 1894: two ballots of the readers of *La Esperantisto*. In August 144 were for no change and 12, 2 and 95 for three kinds of reform, and no side had two thirds. In November 157 were for no change and 11, 3 and 93 for reform, and 257 did not vote ([Wikipedia](https://en.wikipedia.org/wiki/1894_Esperanto_reform_project)).
 - The quarrel on *-ata* and *-ita*, and the decision of the Academy in 1967 ([Vikipedio](https://eo.wikipedia.org/wiki/Ata-ita-diskuto)). The crime novel *Pro kio?* of 1920 ([Vikipedio](https://eo.wikipedia.org/wiki/Pro_kio%3F)). *Krokodili* ([Vikipedio](https://eo.wikipedia.org/wiki/Krokodili)). The school project *Springboard to Languages* ([Vikipedio](https://eo.wikipedia.org/wiki/Lingvolan%C4%89ilo)).
 - The proverbs of unit 11 are in the text of the [Proverbaro](https://esperanto.davidgsimpson.com/librejo/proverbaro.html). Its preface says that the father of Zamenhof died when half of his work was in print.
-- Still to check: UNESCO in Montevideo 1954, and each fact on persecution (Ulrich Lins, *La danĝera lingvo*). Nothing of this goes into a unit before it has a source.
+- Still to check: each fact on persecution (Ulrich Lins, *La danĝera lingvo*). Nothing of this goes into a unit before it has a source.
 - The dictionary of Tibor, its rules and its boxes are invented. The real big one is PIV, and volume K of ours has nothing to do with it.
