@@ -49,9 +49,9 @@ Each block has a `kind`. It can have a `title` and a `track`. The kinds are the 
 | `step` | `skill`, `picture` |
 | `p`, `ul`, `ol`, `big` | `rows`: a list of texts |
 | `table` | `rows`: lists of texts |
-| `talk` | `rows` with `who`, `text`, `meaning` and `glosses`. A gloss has `text` and `meaning` |
+| `talk` | `rows` with `who`, `text`, `meaning` and `glosses`. A gloss has `text` and `meaning`. From B2 the `meaning` of each row can be empty, and then there is no translation to show |
 | `song` | `meaning` of the title, `verses`, each with its lines (`text`, `meaning`), and `by` |
-| `story` | `meaning` of the title, `picture`, `rows` with `text` and `glosses` |
+| `story` | `meaning` of the title (from B2 it can be empty), `picture`, `rows` with `text` and `glosses` |
 | `words` | `rows` with `text`, `reading`, `meaning`, `example` and `picture` |
 | `pattern` | `parts`, `meanings`, `more` with one list for each line below, and `change`: for each part, if another word can stand there |
 | `mistake` | `no`, `yes`, `why` |

@@ -328,9 +328,9 @@ class Epub:
         return (f"<p>{self.x(intro)}</p>" if intro else "") + self.sound(b) + '<ul class="pairs">' + "".join("<li>" + " / ".join(self.t(x) for x in line.split(" | ")) + "</li>" for line in b.lines if " | " in line) + "</ul>"
 
     def b_story(self, b, u):
-        translation = b.args[0] if b.args else ""
+        translation = f'<p class="m">{self.x(b.args[0])}</p>' if b.args else ""
         paras = "".join(f'<div class="line"><p class="say3">{self.t(a)}</p>{self.notes(n)}</div>' for a, n in (fields(x, 2)[:2] for x in b.lines if x.strip()))
-        return f'<h2 {self.lang}>{self.x(b.title)}</h2><p class="m">{self.x(translation)}</p>{self.sound(b)}<div class="story">{paras}</div>'
+        return f'<h2 {self.lang}>{self.x(b.title)}</h2>{translation}{self.sound(b)}<div class="story">{paras}</div>'
 
     def b_song(self, b, u):
         verses, by = song_parts(b.lines)
