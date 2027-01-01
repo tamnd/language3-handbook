@@ -1,0 +1,3 @@
+- Added: Italian for Vietnamese speakers, level B1, book 2, *Bà tên là gì?*, units 1 to 18.
+- Added: Italian for Chinese speakers, level B1, book 2, *您叫什么名字？*, units 1 to 18.
+- Fixed: a wrong gender in the task of unit 13 of the second B1 book of Italian.
