@@ -1,0 +1,23 @@
+id: ko/body-moksori
+file: body-moksori.svg
+title: 'Drawing: the voice on the telephone'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 815
+height: 780
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the voice on the telephone: an old telephone with a friendly face on its body and the receiver on top.'
+  vi: 'Hình vẽ nét giọng nói trong điện thoại: cái điện thoại bàn kiểu cũ có khuôn mặt thân thiện, ống nghe nằm phía trên.'
+  zh: 电话里的声音（线条画）：一部老式电话，机身上有友善的笑脸，听筒放在上面。
+people: 'no'
+language: ko
+role: body
+mood: normal
+sha256: 86b6f148620984d1b63796e1a4ed5244a02d85a7a774afafdc8c5405b8a4c229
+retrieved: '2027-01-01'
