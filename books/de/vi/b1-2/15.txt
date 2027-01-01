@@ -1,0 +1,74 @@
+Say it as an office… => Nói theo kiểu công sở, và hỏi cho hết mọi câu hỏi
+turn verbs into nouns,… => biến động từ thành danh từ như trong các tờ đơn
+talk to an office,… => nói chuyện với cơ quan, và hỏi mọi điều cần biết
+write a formal email => viết một email trang trọng
+First she left. *Nachdem… => Cô ấy đi trước. *Nachdem sie gegangen ..., schwieg er.*
+You look like him.… => Bạn trông giống ông ấy. *Du ... deinem Vater.*
+It's raining, but we're… => Trời mưa, chúng tôi vẫn đi. *... des Regens gehen wir.*
+I have only this. *Das… => Tôi chỉ có thế này. *Das ist alles, ... ich habe.*
+We'd like to shorten… => Bọn cháu muốn rút ngắn thời gian học nghề.
+to shorten => rút ngắn
+At the request of both sides? => Theo đơn chung của cả hai bên à?
+joint, together => chung, cùng nhau
+Yes. My boss is signing too. => Vâng. Chị chủ của cháu cũng ký.
+Is the copy of the… => Bản sao bằng tốt nghiệp đã chứng thực chưa?
+to certify => chứng thực (bản sao)
+I was just going to… => Cháu vừa định hỏi câu ấy!
+In your case, that's… => Trường hợp của cô thì thế là đủ. Cô có biết bao giờ thi giữa khoá không?
+the intermediate exam => kỳ thi giữa khoá
+In May. Can you fail it? => Tháng năm ạ. Có thể bị trượt không ạ?
+No. It only shows how… => Không. Nó chỉ cho thấy cô học được đến đâu rồi.
+That was question twelve. => Đó là câu hỏi số mười hai ạ.
+the trainer => người dạy nghề
+the apprentice => người học nghề
+practical => thực hành
+theoretical => lý thuyết
+the final exam (in… => kỳ thi tốt nghiệp nghề
+to hand in => nộp
+to recognise, to accept => công nhận
+the recognition => sự công nhận
+the shortening => việc rút ngắn
+the beginning => sự bắt đầu, lúc bắt đầu
+the length (of time) => thời gian kéo dài
+the flight back => chuyến bay về
+I => tôi
+wait for => đợi
+the opening => việc mở cửa
+of the office => của văn phòng
+Nouns in *-ung* take… => Danh từ đuôi *-ung* đi với *die*. Trong thư từ và đơn, có thể bỏ mạo từ: *nach Abgabe*.
+after it has opened => sau khi đã mở cửa
+after you've handed it in => sau khi đã nộp
+before it begins => trước khi bắt đầu
+*vor* (or *vor dem*)… => *vor* (hoặc *vor dem*) *Beginn der Gesellenprüfung*
+*nach* (or *nach der*)… => *nach* (hoặc *nach der*) *Abgabe der Kopie*
+And who's your trainer? => Thế ai là người dạy nghề của cô?
+Helga Schulz.
+Until when? => Đến bao giờ?
+*Bis Mai.*
+"Trainer: *bis Mai*."… => “Người dạy nghề: *bis Mai*.” À, ra thế!
+Why are you smiling? => Sao bà lại cười ạ?
+Is that on your list? => Câu đó có trong danh sách của cô không?
+No. => Không ạ.
+What a pity. One really… => Tiếc nhỉ. Phải có ai ăn lại bánh mì cho ra bánh mì một bữa chứ nhỉ.
+Yes, one ought to. => Vâng, phải có ai chứ ạ.
+Long words have one… => Từ dài có một chỗ đọc to. Tìm ra chỗ ấy, rồi cứ thế chạy.
+Five kilos of bread => Năm cân bánh mì
+the back of the hand => mu bàn tay
+by heart => thuộc lòng
+We're waiting for the… => Chúng tôi đợi lúc kỳ thi bắt đầu. (*der Beginn*)
+I'd like to ask about… => Tôi muốn hỏi về thời gian học nghề dài bao lâu. (*die Dauer*)
+After the guests had… => Sau khi khách đã ăn xong, họ ra về.
+Two words for one person => Hai từ cho một người
+The law for the trades… => Luật về các nghề thủ công viết *Lehrling*. Luật chung về đào tạo nghề viết *Auszubildender*, còn mọi người nói *Azubi*. Kỳ thi giữa khoá thì bắt buộc phải dự, nhưng không bắt buộc phải đỗ.
+Wikipedia, [Auszubildender](https://de.wikipedia.org/wiki/Auszubildender).… => Wikipedia, [Auszubildender](https://de.wikipedia.org/wiki/Auszubildender). Handwerkskammer der Pfalz, [Infos für Auszubildende](https://www.hwk-pfalz.de/artikel/infos-fuer-auszubildende-51,0,2315.html). Văn bản luật, [§ 27c HwO](https://www.gesetze-im-internet.de/hwo/__27c.html).
+ask about a thing => hỏi về một việc
+say it as an office => nói theo kiểu công sở
+hand something in => nộp một thứ gì đó
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Ich warte die Anerkennung.
+yes: Ich warte auf die Anerkennung.
+why: “Tôi đợi sự công nhận”: tiếng Việt không cần gì ở giữa. *Warten* đòi *auf*. Hãy học động từ cùng với giới từ.
+:::

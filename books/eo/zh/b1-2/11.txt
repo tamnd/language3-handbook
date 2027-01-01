@@ -1,0 +1,85 @@
+Understand an article… => 看懂一篇文章，用五句话讲给别人听
+say how two things… => 说两件事怎样一起变化
+name the cause of a problem => 说出一个问题的原因
+explain a hard text… => 把难懂的文章讲得简单
+Thank a family that… => 有一家人让你住在他们家里。谢谢他们。
+Your friend looks at… => 客人在说话，你的朋友却看表。
+The big plane is standing.… => 大飞机还在。小飞机已经走了。
+Somebody wants to see… => 有人要看你的护照。
+Where were you born, Ama? => 阿玛，您是在哪儿出生的？
+Ask my uncle. He is… => 问我叔叔吧。他是渔夫。
+uncle => 叔叔，舅舅
+fisherman => 渔夫
+He is pointing down! => 他在往下指！
+down => 向下
+Yes. He is standing… => 对。他就站在我们家的厨房里。
+Did the sea destroy… => 是大海把房子毁了吗？
+destroy => 毁掉
+The whole street. First… => 整条街都毁了。先是棕榈树，后来是地基。
+foundation => 地基
+One could build a sea… => 可以用混凝土修一道海堤啊！
+sea wall, dike => 堤，海堤
+concrete => 混凝土
+A sea wall protects… => 一道堤保护一个村子。那旁边的村子呢？
+protect => 保护
+Nobody has the solution.… => 谁都没有办法。我只有一个叔叔。他每天早上都站在那儿。
+What does he do? => 他在做什么？
+He says good morning… => 他在跟他的妈妈说早上好。
+a fisherman => 渔夫
+a storm => 暴风雨
+a sea wall, a dike => 堤，海堤
+a level => 水平，高度
+get lower => 变低，下降
+erosion => 侵蚀
+a ruin => 废墟
+a catastrophe => 灾难
+the population => 居民（总称），人口
+a scientist => 科学家
+explore, study => 研究，考察
+cause => 造成，引起
+the higher => 越高
+the sea is, => 海水
+the smaller the beach => 沙滩就越小
+*Pro* gives any reason.… => *Pro* 可以说任何原因。*Dank' al* 说好的原因。*Kaŭze de* 听上去像报告。
+One: the sea is taking land. => 一：大海在夺走土地。
+land, earth => 土地，大地
+Two: scientists have… => 二：科学家用卫星照片量过了。
+scientist => 科学家
+measure => 测量
+satellite => 卫星
+Three: where land disappears,… => 三：在土地消失的地方，大海平均每年夺走两米多。
+on average => 平均
+metre => 米
+Two metres! That is my bed. => 两米！那就是我的床啊。
+Four: both people and… => 四：人和气候都是原因。
+Five: nobody has a… => 五：谁都没有简单的办法。
+simple => 简单的
+That was a good article.… => 这篇文章不错。那它为什么要写二十页？
+*Ŭ* is short. It makes… => *Ŭ* 很短。它和 *a* 或 *e* 合成一个音节：*aŭ* 像拼音 ao。
+The coast of Togo => 多哥的海岸
+compare => 比较
+result => 结果
+grow => 增长，变大
+partly => 一部分
+change => 变化
+push => 推
+*Legu la artikolon… => *Legu la artikolon denove*，两分钟。
+The sea destroyed the… => 大海毁了渔夫的房子。
+Thanks to the cloud… => 多亏那朵云，我们没出汗。
+The more they chat,… => 他们聊得越多，饭就吃得越晚。
+The storm was a catastrophe.… => 这场暴风雨是一场灾难。市场成了废墟。
+One number => 一个数字
+Reports give very different… => 不同的报告，数字差得很远。我们的数字只算正在失去土地的地方，大约是海岸的一半。别的地方，大海什么也没夺走。看到一个数字，就问一问：是哪里的？是什么时候的？
+World Bank, [The Cost…
+compare two changes => 比较两种变化
+name a cause => 说出原因
+say that nobody knows => 说谁都不知道
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Pli malfrue, pli bone.
+why: 中文用两个“越”，世界语也要用一对词：前面是 *ju pli*，后面是 *des pli*。
+yes: Ju pli malfrue, des pli bone.
+:::

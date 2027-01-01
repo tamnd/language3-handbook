@@ -1,0 +1,1 @@
+- Fixed: Esperanto B2, book 1, units 1 to 12 after a new reading: *humoro* is "mood" and not "humour", cues with two right answers now have one, and 70 words of the lists come back in later units.

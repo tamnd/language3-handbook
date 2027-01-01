@@ -1,0 +1,54 @@
+A photo, a loaf of bread, nine words, and a chair that stays empty
+hold your view in a debate in which everybody is a little right
+say that there isn't any, and choose between a, the and no article
+speak about a person who can't be asked
+verb
+how many? zero
+noun
+ảnh chân dung => 肖像
+vô giá => 无价的
+người thừa kế => 继承人
+con cháu => 后代
+không có ai => 一个也没有
+ở địa vị bà ấy => 换了是她
+lợi dụng => 占便宜
+/ˈeθɪkl/ hợp đạo đức => /ˈeθɪkl/ 合乎道德的
+/ˈmɔːrəli/ về mặt đạo đức => /ˈmɔːrəli/ 道德上
+/dɪˈlemə/ thế tiến thoái lưỡng nan => /dɪˈlemə/ 两难的处境
+/ˌɑːblɪˈɡeɪʃn/ nghĩa vụ => /ˌɑːblɪˈɡeɪʃn/ 义务
+/ˈseɪkrɪd/ thiêng liêng => /ˈseɪkrɪd/ 神圣的
+/ɪkˈsplɔɪt/ bóc lột, lợi dụng => /ɪkˈsplɔɪt/ 剥削，利用
+/ˌteɪk ədˈvæntɪdʒ əv/ lợi dụng, tận dụng => /ˌteɪk ədˈvæntɪdʒ əv/ 利用，占……的便宜
+/ˈoʊnərʃɪp/ quyền sở hữu => /ˈoʊnərʃɪp/ 所有权
+/er/ người thừa kế (chữ *h* câm) => /er/ 继承人（*h* 不发音）
+/dɪˈsendənt/ con cháu, hậu duệ => /dɪˈsendənt/ 后代
+/ˈpɔːrtrət/ chân dung => /ˈpɔːrtrət/ 肖像
+/ˈpraɪsləs/ vô giá => /ˈpraɪsləs/ 无价的
+/ˈraɪtfl/ hợp pháp, chính đáng => /ˈraɪtfl/ 合法的，正当的
+/ɪnˈtaɪtld tə/ có quyền được => /ɪnˈtaɪtld tə/ 有权得到
+/ɪn hər ˈpleɪs/ ở địa vị của bà ấy => /ɪn hər ˈpleɪs/ 换了是她
+/ˈspiːk fər/ nói thay cho => /ˈspiːk fər/ 替……说话
+/əˈpruːvl/ sự đồng ý, phê duyệt => /əˈpruːvl/ 同意，批准
+/ˌɡɪv ˈkredɪt/ ghi công, ghi nguồn => /ˌɡɪv ˈkredɪt/ 注明出处，归功于
+/ˈvælɪd/ có lý, có giá trị => /ˈvælɪd/ 有道理的，有效的
+/nʌn/ không cái nào, không ai => /nʌn/ 一个也没有
+có lý => 有道理的
+thiêng liêng => 神圣的
+bóc lột => 剥削
+hợp đạo đức => 合乎道德的
+chân dung => 肖像
+tiến thoái lưỡng nan => 两难的处境
+quyền sở hữu => 所有权
+thế tiến thoái lưỡng nan => 两难的处境
+nói thay cho => 替……说话
+ghi công => 注明出处
+sự sửa lỗi => 改动
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: She has none children.
+why: 名词前面用 *no*。*None* 自己就是“一个也没有”，后面不再跟名词。
+yes: She has no children.
+:::

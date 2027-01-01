@@ -1,0 +1,1 @@
+- Added: units 7 to 12 of the second book of English C1. A website without people copies the Courier, Nora reads the ribbon of a typewriter, and Linh prints a correction that it takes her nine versions to write.

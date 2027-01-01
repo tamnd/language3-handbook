@@ -1,0 +1,49 @@
+An actress without an answer, five words behind a closed door, and a coffee
+talk freely about languages, families and where you belong
+add extra information to a sentence without losing the listener
+explain a habit to somebody who doesn't know it
+the name
+extra: *whose* = her
+the main sentence
+tiếng mẹ đẻ => 母语
+học lỏm được => 不用专门学就学会
+ngượng ngùng, sợ người ta nhìn => 不自在，怕人看
+bắt chước => 模仿
+/ˌmʌðər ˈtʌŋ/ tiếng mẹ đẻ => /ˌmʌðər ˈtʌŋ/ 母语
+/ˈneɪtɪv/ bản xứ, bản ngữ => /ˈneɪtɪv/ 本地的，母语的
+/ˈdaɪəlekt/ phương ngữ => /ˈdaɪəlekt/ 方言
+/ˌmɪsprəˈnaʊns/ phát âm sai => /ˌmɪsprəˈnaʊns/ 读错音
+/ˈɪmɪteɪt/ bắt chước => /ˈɪmɪteɪt/ 模仿
+/ˈæktər/ diễn viên (nam, hoặc chung) => /ˈæktər/ 演员（男，也可统称）
+/ˈæktrəs/ nữ diễn viên => /ˈæktrəs/ 女演员
+/aɪˈdentəti/ bản sắc, danh tính => /aɪˈdentəti/ 身份，身份认同
+/ruːts/ gốc gác, cội nguồn => /ruːts/ 根，老家
+/ˈkʌltʃər/ văn hóa => /ˈkʌltʃər/ 文化
+/ˈʌpbrɪŋɪŋ/ sự nuôi dạy => /ˈʌpbrɪŋɪŋ/ 教养，成长环境
+/ˌsekənd ˌdʒenəˈreɪʃn/ thế hệ thứ hai => /ˌsekənd ˌdʒenəˈreɪʃn/ 第二代（移民）
+/ˈhaɪfn/ dấu gạch nối => /ˈhaɪfn/ 连字符
+/ˌfɪt ˈɪn/ hòa hợp, hợp với nhóm => /ˌfɪt ˈɪn/ 合群，融入
+/ˌblend ˈɪn/ hòa lẫn vào, không nổi bật => /ˌblend ˈɪn/ 混在人群里，不显眼
+/əˈdʒʌst/ thích nghi, điều chỉnh => /əˈdʒʌst/ 适应，调整
+/əˈsɪməleɪt/ hòa nhập, đồng hóa => /əˈsɪməleɪt/ 同化，融入
+/ˌpɪk ˈʌp/ học lỏm được => /ˌpɪk ˈʌp/ 不用专门学就学会
+/ˌɡroʊ əˈpɑːrt/ dần xa cách nhau => /ˌɡroʊ əˈpɑːrt/ 渐渐疏远
+/ˌself ˈkɑːnʃəs/ ngượng, sợ người ta nhìn => /ˌself ˈkɑːnʃəs/ 不自在的，怕人看的
+diễn viên => 演员
+gốc gác => 根
+bản xứ => 本地的
+thích nghi => 适应
+dấu gạch nối => 连字符
+văn hóa => 文化
+phát âm sai => 读错音
+phương ngữ => 方言
+**Some people understand… => **Some people understand the language of their family but don't speak it.** It's called a heritage language (祖辈传下来的语言). Even people who grew up in the same place can be very different: one speaks it well, and another one only answers when somebody asks. Some don't want to try at all.
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: My aunt, that has a café, never sits down.
+why: 两个逗号中间的补充说明不用 *that*。说人用 *who*，说东西用 *which*。
+yes: My aunt, who has a café, never sits down.
+:::
