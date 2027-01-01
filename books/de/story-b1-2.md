@@ -164,6 +164,16 @@ The word *again* marks a word of an older book that comes back and is not counte
 - The letter of unit 6 has exactly the four sentences of the table, and around them cacti, the weather and a thank you for the cake. It does not say who moves. Herr Brandt signs *Ihr Hubert Brandt*.
 - Mai's notebook has *Welcher Umzug?* on the page of 13 October, and only the reader knows it.
 
+## What units 1 to 6 fixed
+
+- **Unit 1, Monday 24 August.** The label has five lines: 43 boxes, bill to Vienna, delivery to Leipzig, *Besteller: Frei*, paid on 17 August. Lotte has rung Vienna: Ueli waits for his *Schachteln*, and she thinks of chocolate. Helga's contract says June, and all look at the calendar.
+- **Unit 2, Tuesday 8 September.** *Danke, Hubert!* says Emil, and Herr Brandt goes home without his hat. He does not bow. At two at night Amara and Herr Kowalski sit on sacks in the bakehouse, and he stays until five, so that nobody wakes her. The words *schlaflos* and *sich verbeugen* of the table are not in the book.
+- **Unit 3, Saturday 19 September.** Amara viewed one flat: tiny, damp, and with a neighbour who plays the drum. She works two nights a week again from October. All 43 boxes stand in the shop again.
+- **Unit 4, Tuesday 29 September.** Lotte's note to Herr Brandt says *Wegen des Umzugs brauche ich Ihre Unterschrift.* He signs without reading on, says *Vor allem für die Kinder!* and asks for warm shoes. Lotte is registered since Thursday 1 October. Mai told her mother only with a hint that she could send the school certificate. The mother brings it herself, as soon as she has the visa.
+- **Unit 5, Saturday 10 October.** Ueli says *Dann zügle ich* in the shop, with a look at Lotte. Mai writes *zügeln = sich zurückhalten*. He goes home on Sunday, and on Monday Lotte sends him three boxes of chocolates. The rubber plant stays in Leipzig. Helga and Ueli say *du*.
+- **Unit 6, Tuesday 13 October.** Nobody reads the sentence with *Umzug* aloud in a talk. Jana takes *zweihundert* for the new rent. Herr Kowalski was in four shops and says that white poppy seed is hard to find. Jana offers coffee. Helga has no time for Emil's question, because she counts rolls.
+- **Sources** besides those below: Wikipedia, [Haltverbot](https://de.wikipedia.org/wiki/Haltverbot) (1), [Pronominale Anrede](https://de.wikipedia.org/wiki/Pronominale_Anrede) (2), [Helvetismus](https://de.wikipedia.org/wiki/Helvetismus) (5); DWDS, [Kaltmiete](https://www.dwds.de/wb/Kaltmiete), and Bürgerliches Gesetzbuch, [§ 551](https://www.gesetze-im-internet.de/bgb/__551.html) (3); Wikisource, [Faust](https://de.wikisource.org/wiki/Faust_-_Der_Tragödie_erster_Teil) (6).
+
 ## Voices
 
 The cast keeps its voices: Mai f1, Jana f2, Amara, Frau Berger and Nele f3, Helga f4, Lotte f5, Herr Kowalski and Ueli m1, Ionuț and Herr Brandt m2, Emil m3, Tarek m4. Frau Nguyen has f3, so she is never in one talk with Amara. Frau Wendt has f2, so in unit 15 she speaks with Mai, and Jana only in the story. Ueli and Herr Kowalski are never in one talk, and Ionuț and Herr Brandt neither: in unit 12 Ionuț speaks in the story, from the horse. No two people of one talk have the same voice. New faces: Frau Nguyen, and the woman at the *Bürgeramt* (f2, only in unit 4).
