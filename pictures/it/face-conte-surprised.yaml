@@ -1,0 +1,33 @@
+id: it/face-conte-surprised
+file: face-conte-surprised.svg
+title: 'Notionists: the count'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of long hair in the neck; own drawing of a hand on the heart; own drawing of a cape
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the count: an old actor of about 84 with long white hair combed back, a thin moustache and a black cape, who lays a hand on his heart. The face is surprised.'
+  vi: 'Hình vẽ nét ông bá tước: ông diễn viên già khoảng 84 tuổi, tóc bạc dài chải ngược, ria mép mỏng, khoác áo choàng đen, đặt tay lên ngực. Vẻ mặt ngạc nhiên.'
+  zh: 伯爵（线条画）：八十四岁左右的老演员，白色长发向后梳，留着细细的小胡子，披着黑色斗篷，一只手放在胸口。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: '35'
+  body: '21'
+  nose: '10'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '05'
+sha256: b54176f25b8cf3b25a19de52806af1a92870e912f18908e7d89e0c9dcd61f783
+retrieved: '2026-12-31'

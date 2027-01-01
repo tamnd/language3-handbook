@@ -1,0 +1,33 @@
+id: fr/face-roumestan-happy
+file: face-roumestan-happy.svg
+title: 'Notionists: Monsieur Roumestan'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a waistcoat; own drawing of a magnifying glass
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Monsieur Roumestan: a man of about 58 with silver hair combed back, a small white beard, a dark waistcoat and a magnifying glass, who smiles and asks nothing. The face is happy.'
+  vi: 'Hình vẽ nét ông Roumestan: người đàn ông khoảng 58 tuổi, tóc bạc chải ngược, râu cằm bạc nhỏ, mặc áo gi lê đen, cầm kính lúp, mỉm cười và không hỏi gì. Vẻ mặt vui.'
+  zh: 鲁梅斯唐先生（线条画）：五十八岁左右的男人，银发向后梳，留着一小撮白胡子，穿黑马甲，拿着放大镜，微笑着，什么也不问。表情高兴。
+people: 'no'
+language: fr
+role: face
+mood: happy
+options:
+  hair: '35'
+  body: '19'
+  nose: '10'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '12'
+sha256: 4ed0832a87a2e65463fe1794626c5d782b128b4f282eba63f41a558793f31770
+retrieved: '2027-01-01'

@@ -1,0 +1,33 @@
+id: de/body-ueli
+file: body-ueli.svg
+title: 'Notionists: Ueli'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a hand of playing cards
+width: 1360
+height: 1462
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ueli: a man of 70 with short white hair, a white moustache, a scarf and a hand of cards.'
+  vi: 'Hình vẽ nét Ueli: người đàn ông 70 tuổi, tóc bạc ngắn, ria mép bạc, quàng khăn, tay cầm mấy lá bài.'
+  zh: Ueli（线条画）：七十岁的男人，白色短发，白胡子，围着围巾，手里拿着几张纸牌。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '52'
+  body: '12'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '23'
+  beard: '07'
+sha256: d0f39bf752d387df9013127ad98bcf3d5a8004714111c1e2488004f79ca8a4c8
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: ja/face-yui-surprised
+file: face-yui-surprised.svg
+title: 'Notionists: Yui'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of a name tag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Yui: a girl of about 5 with two puffs of black hair and a school blouse with a name tag, who raises a finger and asks. The face is surprised.'
+  vi: 'Hình vẽ nét Yui: bé gái khoảng 5 tuổi, tóc đen buộc hai chỏm, mặc áo mẫu giáo có bảng tên, giơ một ngón tay để hỏi. Vẻ mặt ngạc nhiên.'
+  zh: Yui（线条画）：五岁左右的女孩，黑发扎成两个小揪，穿幼儿园衣服，别着名牌，举着一根手指提问。表情惊讶。
+people: 'no'
+language: ja
+role: face
+mood: surprised
+options:
+  hair: '59'
+  body: '21'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 4865a7b4ae2e1610a5a0769ca9fb8967481360a9d7e5037af40a3e1523e1f2df
+retrieved: '2026-12-31'
