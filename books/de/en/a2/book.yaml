@@ -32,3 +32,4 @@ people:
   verkaeuferin: {name: Verkäuferin, voice: f2, about: "She sells bread in Vienna. She knows two words for a bag and hears only one."}
   lotte: {name: Lotte, age: 80, voice: f5, about: "Lotte Lindner, in Vienna for 35 years. She finds too much salt in everything, and she never writes first."}
   brandt: {name: Herr Brandt, age: 72, voice: m2, about: "He owns the house of the bakery. He writes letters of three pages and is afraid of the telephone."}
+  lehrerin: {name: Lehrerin, voice: f2, about: "The teacher at the school for bakers. She wants a number."}
