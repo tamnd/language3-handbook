@@ -1,0 +1,1 @@
+- Changed: The page "About this book" at the end of each PDF and EPUB is gone. The edition, the licence, the makers of the drawings and the way to the sources are now a few lines of small print below the contents.

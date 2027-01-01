@@ -1,1 +1,6 @@
 # The people of the book and the icons that the lessons of this language ask for. `show` says what one sees.
+face-gisele: {show: "a drawn woman of 41, Brazilian, light skin, short red-brown hair, a white lab coat over a striped jumper, thin gloves, a soft brush behind her ear, a strict look that is about to laugh", search: [drawing]}
+face-ivete: {show: "a drawn woman of 52, Brazilian, dark brown skin, short grey hair, green glasses on a chain, a yellow blouse, a roll of film held to the light, one finger near her lips", search: [drawing]}
+face-orlando: {show: "a drawn man of 87, Brazilian, light brown skin, thin white hair, a pressed old shirt buttoned to the neck, a straw hat on his knee, a spoon laid down beside a half full bowl, a serious and quiet look", search: [drawing]}
+face-gilvan: {show: "a drawn man of 50, Brazilian, brown skin, a short beard with grey in it, a crumpled linen shirt, a phone between ear and shoulder, a notebook in his hand, wide open eyes", search: [drawing]}
+face-taina: {show: "a drawn woman of 28, Brazilian, brown skin, long black wavy hair, big sunglasses pushed up, a blue dress of the sixties, a closed umbrella held like a sword, a dramatic look", search: [drawing]}

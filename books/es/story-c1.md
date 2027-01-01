@@ -1,0 +1,236 @@
+# The story of Spanish C1: Para todos, and Para ti, que ya sabes
+
+This is the plan for level C1: 32 units in two books, for a reader who has finished *¿De quién es esta voz?* The files of each book start at 01, so unit 1 of `c1-2` is unit 17 of the level. The place, the people and the jokes of [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md), [story-b1.md](story-b1.md), [story-b1-2.md](story-b1-2.md) and [story-b2.md](story-b2.md) have fixed. If a unit changes something, change this file too.
+
+**A core book.** All is in Spanish: goals, instructions, items, keys, notes and culture. English stands only for the meaning of a word and in a gloss. A line of a talk is `person: line` or `person: line | | word = gloss`. No tip and no joke needs one language of a learner, except the one block `mistake`. So a program can make an edition for each learner.
+
+## The question of the level: ¿para quién?
+
+B1 had lost its question. B2 forgot to ask *¿quién?* At C1 the reader has the words and the grammar. What he still has to learn is that the same thing is said in five ways, and that each way is for somebody: for a judge, a neighbour, a stranger in Cuzco, a friend who already knows.
+
+So the level asks: **¿Para quién?** Register, tone, irony, the careful *cabe señalar*, the *ahorita* that is not now, the *no* that sounds like a yes. In each unit somebody says a thing in a way that fits nobody, or that fits one person only, and that person is not in the room.
+
+- **Book one**, *Para todos*: a text that is for everybody belongs to nobody. And this one was for four people.
+- **Book two**, *Para ti, que ya sabes*: a text that was for everybody, and each one took it for his own. He was right.
+
+**Nobody is a villain.** The office closes because its work is no longer paid. The man who closes it can't say so. The man who sold 300 dedications wanted to sell books.
+
+**No party, no president, no real firm.** The office, its clients, the publisher, the gas company and the radio are invented. Real towns are named, and nothing bad happens in them that didn't happen.
+
+**No country speaks better.** Mexico, Spain, the Andes and the River Plate stand side by side in each book. A word is right where it is used. Nobody is corrected for an accent, and who tries it is corrected by his own mother.
+
+## The secret of book one: who gets the letter?
+
+January. *Para Todos*, three floors up in the *colonia Juárez*, makes neutral Spanish: a text goes in from one country and comes out without one. Hà is hired because her Spanish "is from nowhere". The office has four desks, one plant, a lift that doesn't work and a list of forbidden words.
+
+Each Tuesday an unknown client, *Particular*, sends one sentence to be made neutral, and pays 40 pesos for it. The four bet on what it is. Each guess says more about the one who guesses than about the letter.
+
+It is the letter that closes the office and dismisses the four. Don Evaristo, the boss, wrote it. He can't say no, and he can't say goodbye, so he pays his own people to find the words, out of his own pocket. They take out all that was his. The result is perfect, and nobody can stand it.
+
+| Tuesday | What he wrote | What they made of it | The bet |
+| --- | --- | --- | --- |
+| 1, 11 January | Todo lo bueno se acaba. Ni modo. | Todo ciclo tiene un final. | Inma: a washing machine |
+| 2, 18 January | ¡Qué suerte tuve con ustedes! | Ha sido un privilegio contar con su talento. | Delfina: the last night of a theatre |
+| 3, 25 January | Nadie hizo nada mal, de veras. | No es que algo haya salido mal. | Hà: a very polite divorce |
+| 4, 1 February | Yo no quería que fuera tan pronto. | Por causas ajenas a nuestra voluntad, la salida se ha adelantado. | Wilber: an airport |
+| 5, 8 February | Que nadie se me sienta culpable. | No se atribuye responsabilidad alguna a los destinatarios. | Inma: an insurance |
+| 6, 15 February | Nos queda hasta el último día de abril. | La medida se hará efectiva el último día de abril. | Delfina: an offer of mattresses |
+| 7, 22 February | Les voy a pagar todo, aunque venda el coche. | Recibirán lo que por ley corresponde. | Wilber: a gambler and his brothers |
+| 8, 29 February | Ustedes son buenísimos. El que no supo fui yo. | Cabe señalar que la medida no obedece a la calidad de su trabajo. | Hà: a football trainer |
+| 9, 7 March | Hice cuentas toda la noche, y nada. | Por más que se revisaron las cuentas, el resultado no varió. | Inma: a school of arithmetic |
+| 10, 14 March | Los voy a extrañar como no se imaginan. | Se les echará de menos. | nobody bets: they quarrel |
+| 11, 21 March | Llévense la planta, que aquí se me muere. | Las llaves y la planta deberán entregarse en recepción. | Delfina: a hotel. They got it wrong, and nobody sees it |
+| 12, 28 March | Esta es su casa. | Las puertas quedan abiertas. | Hà writes it, and she is proud of it |
+| 13, 4 April | Llámenme a la hora que sea. No duermo. | Quedo a su disposición para cualquier consulta, diurna o nocturna. | Wilber: a doctor |
+| 14, 11 April | Los quiere, | Atentamente, | no bet. Who signs? |
+
+**Clues.** Never point at them before unit 15.
+
+- The form of the client has a line *Destinatarios*, and it says 4 (from unit 2). The line *¿Para quién?* is empty. Inma notices the empty line (1) and laughs at it.
+- Don Evaristo brings the slip himself on Tuesdays and then has a cold (from 1). On other days he has none.
+- He pays in coins, from an envelope (3). He no longer goes out for lunch (6). His car is "at the workshop" (8), and Inma sees him in the metro (13).
+- He waters the plant each day and asks who would take it if one had to travel (10).
+- The notice at the lift is changed in each unit and gets more polite and longer. Nobody repairs the lift: the landlord knows what the four don't know (12).
+- The clients of each unit get smaller: a city, a company, a cinema, a bakery.
+
+In **unit 15** the letter comes back to its four readers, by messenger, with all stamps. They read it aloud, and each knows each line. Inma looks for a mistake, for an hour. *No hay una palabra que corregir.* In **unit 16** Wilber, who throws nothing away, lays the fourteen slips on the table, in the handwriting of don Evaristo. Read one after the other, they are the letter that he had wanted to send. Nothing was wrong with it.
+
+So the lesson of book one is not "neutral is bad". The manual, the medicine and the sign at the station need it (1, 13). A goodbye doesn't.
+
+## The secret of book two: who is "ti"?
+
+May. The four take the eighth place in the house of the radio, which was kept for *Señora Reyes*; she has sent word that her grandson has a shop now, and that it's theirs until she calls. The sign says *Para Alguien: un texto, un lector.* They write what people can't write, and they refuse each text that is for everybody.
+
+A young woman brings an old book, Carreño's *Manual de urbanidad*, from the trunk of her dead grandfather. On the first page stands, by hand: **"Para ti que ya sabes".** No name, no date. Her grandmother says that it was not for her. So for whom?
+
+Then a second copy turns up, with the same words and the same hand. Then, by radio, eleven more, and then others in Valladolid, in Puno and in Montevideo. Each owner was sure that it was for him. A man became a priest. A woman did not marry. A couple married, because each of the two thought that the other had written it, and they have never asked.
+
+**The truth.** In 1973 a small publisher (invented) sold the book with a promise: *Cada ejemplar, dedicado*. Ofelia, nineteen, was paid to write the same line in 300 copies. "Something that fits anybody", said the boss. So it was for nobody (29), and that hurts. But each reader had read it for himself, and what he did then is not invented (30).
+
+**The last copy.** Number 300 was not sold. Ofelia kept it. Thirty years ago Fermín's table was lame, and she put the book under the leg and said that he should read it some day. He has never said a word about it. In unit 31 somebody takes it out to move the table. The line is there, in her hand, and in another ink there is **one comma**: *Para ti, que ya sabes.* Without it, the line picks one reader out of many. With it, there is only one, and what follows is known to both. Fermín, who has put commas where none belong for thirty years, put one right. He had read it, after all, and he had answered. She had lifted that leg each spring to dust, and she knew.
+
+Nobody explains it. Luz María reads the line aloud, twice, with the two pauses. Ofelia takes the red pencil out, looks at the comma, and puts the pencil away.
+
+**Clues.** Inma says at once that the line has no comma, "so there are several" (18). The hand makes its *q* like the teacher in the red pencil notes, and Luz María looks at it for a long time (18, 23). The couple travel, and each postcard has one comma too many (17, 20, 23, 25). Fermín's table hasn't been lame for thirty years (17). Ofelia writes on a card: *¿Ya encontraron el de abajo?* and nobody understands it (28).
+
+## The people
+
+- **Hà**, 30, comes back from Huế in January. Voice f2. At B1 she heard, at B2 she heard from far away. Now she writes. Her fault: she takes out everything that could be wrong, and then nothing is left that is hers. Her first sentence with a place in it is in unit 16.
+- **Inma Lasheras**, 57, from Valladolid, corrector. Voice f3. She says what she thinks, and it is a form of love. She corrects everybody and says *la dije* herself. Divorced, and she tells it as if it were a change of trains. New.
+- **Delfina Brusco**, 44, from Montevideo, writes subtitles. Voice f1. Everybody takes her for an Argentine, and she keeps a list of them too. She speaks by irony, and when she says something straight, all get a fright. New.
+- **Wilber Huanca**, 39, from Juliaca in the south of Peru, lawyer of contracts who became translator. Voice m1. So courteous that his jokes arrive a minute later. He learned Spanish at school, at seven; at home they spoke Quechua. He keeps each paper. New.
+- **Don Evaristo Puga Lozano**, 67, from Mexico City, founder and boss. Voice m3. He has never said *no* in his life, and people thank him for a refusal. His wife is **Carlota**, 65, f3. New.
+- **Abril**, 25, f1, has the programme of eight o'clock. **Nacho** keeps the tapes. **Beto** now asks so much that people finish their tacos cold. **Memo**, **Marisol**, **Luz María** (10 in March), *señor Luna* and *Tere* as before. Hà lives in the room over the paper shop.
+- **Fermín** and **Ofelia** are away. The sign says *Regresamos, pronto.* since 29 November. They go south by bus, he repairs radios for bed and breakfast, and she corrects menus. They are always a day ahead of somebody in this book. They come back in unit 31.
+- **Lautaro**, from Buenos Aires, m2, has one talk with Delfina (7). **Rocío** calls once from Madrid (10).
+- Book two: **Jacinta Olmedo**, 27, f1, and her grandmother **Chelo**, 81, f3; **Goyo**, 60, m2, brother of Inma, and their mother, whom we hear only through him; **Yeny Huanca**, 33, f1, teacher in a school with eleven children, and sister of Wilber; **Walter**, 72, m2, and **Mirta**, 70, f3, of Montevideo; **don Abundio**, 91, m1, who was the publisher.
+
+**Voices that can't meet in one talk.** Inma: Ofelia, Marisol, Chayo, Carlota, Chelo, Mirta. Delfina: Abril, Luz María, Rocío, Jacinta, Yeny. Wilber: Fermín, *señor Luna*, don Abundio. Evaristo: Nacho. Hà: Renata. Beto, Memo, Lautaro, Goyo and Walter: each other.
+
+## The end
+
+**Book one** ends on Friday 28 April. The office answers its boss with a bill: fourteen lines at 40 pesos, 560 pesos, *concepto: dejar sin corregir*. Then they give him back his own slips, read him his own letter, and take the plant, all four of them, because nobody wants to have it alone. The last notice at the lift has one word: *Camine.* Downstairs Hà asks what they should do now, and for whom. *Para alguien*, says Wilber, a minute later.
+
+**Book two** ends on the last Monday of November, a year after the wedding. All sit at Beto's stand. Beto asks for whom the book was, and for once he gets an answer from everybody at the same time, and eleven different ones. On the last page there is a white line, and under it, for the reader: *Para ti, que ya sabes.*
+
+## The units
+
+Units 6, 11, 16, 22, 27 and 32 review. Unit 16 has the test of the first book, and unit 32 the test of the level. A unit has 25 new words in three or four groups of at most seven, which is what `press/method.py` allows at C1. A program compared the 800 words with the lists of A1 to B2, in all our Spanish books, and with each other: none is taught before, and none comes twice. A unit can change a word, and then it changes this file too. The names in "Covers" are those of `levels/es.yaml` without `c1-`.
+
+### Book one: Para todos
+
+| Unit | What happens, and the surprise | Pattern | Real text | New words | Covers |
+| --- | --- | --- | --- | --- | --- |
+| 1. Nadie coge nada | Hà's first day. One line of a voice menu, "Coja el autobús", has to work in twenty countries. Each word of it means something else somewhere. After four hours the line has nine words, offends nobody and says nothing. Then the first slip comes, and Inma is sure: a washing machine. | *Lo que aquí es un camión, allí es...*; *lo de menos, lo raro de* | Andrés Bello to his brothers, 1847 | neutro, vocablo, trayecto, abordar, transporte público, malsonante, equívoco, doble sentido, ruborizarse, desechar, vetar, insípido, a secas, de buenas a primeras, averiado, fuera de servicio, manual de instrucciones, lavadora, ciclo, pretensión, ponerse de acuerdo, dar con, tajante, lo de menos, a cuentagotas | register, lo-neutral, hear-voices |
+| 2. Estimado usuario | The gas gets dearer, and the letter has 61 words before the price. Hà finds the verbs in it, one after the other, like people under a collapsed roof. The client is delighted and asks for the old version: if it's clear, people will call. | *la actualización de la tarifa*: who does what? | Machado, *Lo que pasa en la calle*, 1936 | engorroso, usuario, tarifa, en curso, suministro, incumplimiento, normativa, comunicado, acudir a, efectuar, rebuscado, enrevesado, trabalenguas, ir al grano, burocracia, morosidad, sustantivo, desglosar, traba, jerga, entrar en vigor, a efectos de, en virtud de, privilegio, disponer de | noun-style, read-special, write-style |
+| 3. No es que no me guste | Hà shows don Evaristo a new beginning for the web page. He praises it for twenty minutes. She tells everybody that he has said yes. Wilber translates, with a table. Inma tells him in four words that a door is broken, and he needs two days to recover. | *No es que + subjunctive*; *quería pedirle* | Larra, *El castellano viejo*, 1832 | negativa, declinar, cortés, tosco, campechano, delicadeza, reparo, insinuar, dar largas, quedar bien, quedar mal, tomarse a mal, un no rotundo, ademán, asentir, palmada, halago, desengañarse, sobreentender, a regañadientes, en balde, hospitalidad, recelo, de entrada, no faltaba más | mood-fine, times-fine, hear-long |
+| 4. Ahorita | A film for nineteen countries. The hero says *ahorita voy*, and no one in the office agrees on whether he comes. To test it they agree to meet "ahorita" at Beto's. Wilber is there at once, Hà in ten minutes, Inma goes home. The hero never comes at all: that was the plot. | *Mañana salía mi tren; ya voy; iba a...* | the word *ahorita* in the dictionary of americanisms | subtítulo, banda sonora, fotograma, inminente, de inmediato, impuntual, desfase, en un santiamén, de un momento a otro, a más tardar, tarde o temprano, dejar plantado, impaciencia, de un tirón, ajuste, postergar, apremiar, ajeno a, voluntad, sincronizar, en un abrir y cerrar de ojos, con antelación, de aquí a, cuanto antes, anglicismo | times-fine, hear-voices, idiom |
+| 5. Se cayó solo | The system of a bank was down for nine hours, and the excuse says *se produjo*. Delfina asks who produced it. In the office somebody broke the coffee pot: *se me cayó*, *se cayó*, *la tiraron*. The one who did it is the only one who says nothing, and it is the boss. | *se me cayó; se cayó; se dice; se lo comió* | Alfonsina Storni, *La caricia perdida* | servidor, colapsar, avería, atascarse, escabullirse, escurrirse, metedura de pata, culpabilidad, eximir, negligencia, lavarse las manos, percance, restablecer, reembolso, volcar, caricia, deslizarse, desliz, hacerse el distraído, adrede, involuntario, evasiva, reprimir, desentenderse, echarse a perder | se-all, talk-easy, verb-prep-fine |
+| 6. La lista | Review. The list of forbidden words has 412 entries. The four write to the landlord about the lift, and may use none of them. It takes a day. He answers that he likes the poem. | units 1 to 5; irony in writing | Ricardo Palma on the words that the Academy refused, 1896 | sátira, ridículo, disparate, eufemismo, absurdo, paradoja, regla de oro, prescindir de, acatar, infringir, chiste, parodia, escueto, farragoso, cargar las tintas, caricatura, rechazo, lícito, ironizar, censura, tabú, a rajatabla, hacer la vista gorda, llevar al extremo, tomarse en serio | write-style, hear-long, register |
+| 7. ¿Vos de dónde sos? | Lautaro comes with a recipe for the whole continent, and greets his countrywoman. Delfina has number 214 on her list. Then she interviews him, and it turns out that his bakery calls a roll by a name that is an insult in three countries. He prints it anyway: *Es mi pan.* | *vos tenés, tú tienes, usted tiene*: who to whom? | Roberto Arlt, *El idioma de los argentinos* | rioplatense, porteño, voseo, deje, hacerse pasar por, sándwich, emparedado, gramático, prepotencia, orilla, quedarse corto, ironía, mosquearse, reproche, tutear, atenuar, agravio, entonación, arrastrar las palabras, ni fu ni fa, caer gordo, vecino país, rivalidad, pulir, a flor de piel | register, hear-voices, talk-easy |
+| 8. Cabe señalar | A study says that subtitles *podrían* help some people with reading. The newspaper prints: *Demostrado*. The office must write forty words for a public that wants a yes. Each word that is cut is a doubt. It is 29 February, and don Evaristo says that this day doesn't count. | *cabe señalar, conviene, parecería, según* | the abstract of a study on Spanish in dubbing, 2019 | artículo académico, síntesis, supuesto, cabe señalar, obedecer a, aparentemente, presuntamente, con cautela, precipitarse, salvedad, concluyente, sesgado, sesgo, extrapolar, sondeo, rigor, matizar, cuestionar, tergiversar, extracto, hacer hincapié en, divulgar, indicio, a falta de, en la medida en que | hedge, read-special, pass-long |
+| 9. Por más que | A town wants all its signs in neutral Spanish, for the tourists. An old woman won't give up the word on her corner. Two editorials, for and against, and both are by Hà: she needed the practice. The town chooses the third way and leaves the signs empty. | *por más que, si bien, aun cuando, y eso que* | Nebrija to the queen, 1492 | editorial, ordenanza, señalización, imposición, acarrear, controversia, arraigado, atropello, municipio, preservar, menospreciar, por más que, aun cuando, arma de doble filo, salir caro, esgrimir, bancarrota, endeudarse, déficit, recortar gastos, mayoría absoluta, imperio, someter, indignación, dar su brazo a torcer | concession, argue, write-long |
+| 10. A mí lo que me duele | *Extrañar* or *echar de menos*? Inma and Delfina quarrel, and it isn't about the verb. Each has somebody whom she left. Hà mediates and makes it worse, and then she says nothing, and that works. | *A ti es a quien...; lo que me duele es...* | where *echar de menos* comes from | echar de menos, bronca, riña, mediar, mediador, zanjar, dar la razón, herir, amor propio, empeñarse en, en son de paz, morriña, reencuentro, susceptible, a la defensiva, salirse con la suya, tirar la toalla, término medio, conciliación, callarse la boca, guardar las formas, tender la mano, desahogo, desahogarse, hacer de tripas corazón | order-weight, lead-talk, idiom |
+| 11. Las catorce vidas de un cliente | Review. Lunch on the floor, and a long talk afterwards. Each tells why he had bet as he had. Inma's airport was her divorce. Then they agree on a picture of the client: young, in love, no money. Don Evaristo listens from the door, and laughs, and has a cold. | units 6 to 10; to tell a story with a good end | Gutiérrez Nájera guesses lives in a tram, 1882 | sobremesa, tranvía, desconcierto, ensimismado, conjeturar, conjetura, dar en el clavo, disparatado, desencanto, ruptura, divorcio, sobresalto, entrañable, bullicio, desolado, penumbra, cómplice, complicidad, sincerarse, a la salud de, velada, romper el hielo, rompecabezas, hacerse ilusiones, entre líneas | tell-complex, lo-neutral, hear-long |
+| 12. Lengua materna | A leaflet for a health post in the Andes must be clear "for everybody". Wilber reads it to his mother by phone, and she asks when somebody will say it in a language. He has worked in this office for six years, and nobody knew that Spanish is his second. *Había sido usted bilingüe*, says Hà, and uses the tense as he does. | *había sido* for what you find out now | the Inca Garcilaso on the language of Peru, 1609; the Mexican law of 2003 | lengua materna, originario, hispanohablante, hacer de puente, traducirse en, altiplano, prejuicio, avergonzarse, marginar, analfabeto, oral, pervivir, comadre, caer en desuso, ancestral, riqueza, rellenar, casilla, minoritario, reconocer un derecho, arrinconar, de generación en generación, injusticia, a duras penas, al pie de la letra | times-fine, read-long, pass-long |
+| 13. Ni diurno ni nocturno | The leaflet of a sleeping pill: *noche* has *nocturno*, *leche* has *lácteo*, *hijo* has *filial*, and the patient has a question. They write it for a man who can't sleep, and they describe him so well that don Evaristo asks for a copy. | *noche, nocturno; agua, acuático* | Quevedo's recipe to speak as the learned, 1631 | nocturno, lácteo, acuático, filial, fraternal, prospecto, dosis, ingerir, malestar, jaqueca, adverso, culto, popular, etimología, emparentado, oculista, insomne, insomnio, pluvial, docente, capilar, canino, pedantería, pedante, dárselas de | derivation, noun-style, read-special |
+| 14. Atentamente | The week before Easter. The city is empty and one can hear the plant. How does one close a letter? Twenty ways, from *Queda de usted* to *bss*. Hà writes a small essay on the last line of letters. Hers to her grandmother never had one. | *ahora bien, dicho esto, en suma*; *o sea, pues, este* | the end of Sor Juana's answer, 1691 | saludo, encabezar, encabezado, fórmula, posdata, apodo, afectuoso, suscribir, cursi, distante, trato, reverencia, convento, ahora bien, en suma, es decir, dicho esto, despedirse a la francesa, sin más, remate, rúbrica, lacre, membrete, a mano, en persona | discourse, write-long, hedge |
+| 15. Destinatarios: cuatro | The messenger wants four signatures. They read. By line three nobody sits. Inma looks for a fault, for an hour. Don Evaristo wants to say a few words and says them: *Buenas tardes.* And none of them can complain of the style. | a long text, line by line: what it says and what it means | what the law of labour says about written notice | prescindible, finiquito, rescindir, antigüedad, nómina, empleador, notificación, por causas ajenas a, cesar, cese, entereza, desplomarse, dejar en la calle, encajar el golpe, cobardía, decreto, atreverse a, dar la cara, trampa, a sus espaldas, delatarse, sonarse la nariz, recuento, irreprochable, no tener desperdicio | read-long, argue, concession |
+| 16. Camine | Review and test. Wilber lays fourteen slips on the table. They read them in order. Then they write a bill, and carry the plant down three floors. | the whole book | Horacio Quiroga, rule ten: don't think of your friends when you write | factura, adeudar, saldar, importe, saldo, honorarios, a cuenta de, mensajería, esqueje, regar, riego, bajar las escaleras, rellano, tambalearse, agradecido, gratitud, a pulso, arrimar el hombro, de tú a tú, de puño y letra, poner los puntos sobre las íes, partir de cero, desafío, emprender, puesta en marcha | write-style, discourse, tell-complex |
+
+### Book two: Para ti, que ya sabes
+
+| Unit | What happens, and the surprise | Pattern | Real text | New words | Covers |
+| --- | --- | --- | --- | --- | --- |
+| 17. Un texto, un lector | The first client is don Evaristo. He leaves home each morning with his briefcase and sits in a park: he hasn't told Carlota. They write him one sentence, and he must say it himself. She has known since February. She had thought that *he* needed her not to know. | *quería que supieras; no es que no...* | Larra goes out to look for the public, 1832 | a la medida, servicio, maletín, encubridor, simular, farsa, madrugar, escaparate, estrenar, rótulo, lectorado, muchedumbre, cliente, sigiloso, trasnochar, de mentiras, sinceridad a medias, de una vez por todas, andarse con cuidado, sospechosamente, cumplir con, tarea, sobrellevar, quitarse un peso de encima, cara a cara | mood-fine, talk-easy, times-fine |
+| 18. Para ti que ya sabes | Jacinta and the book in the trunk. The office refuses to guess, and then does nothing else for two days. Chelo says that she never had manners, so it can't be for her. | *lo sucedido, lo de la tía, lo mucho que*; the order of a description | Carreño, the first page, 1853 | ejemplar, dedicatoria, lomo, contraportada, urbanidad, decoro, modales, caligrafía, manuscrito, desteñido, encuadernar, heredero, baúl, desván, polilla, enigmático, enigma, pronombre, darle vueltas a, poner de relieve, lo sucedido, a juzgar por, trazo, ilegible, de segunda mano | lo-neutral, read-long, hear-long |
+| 19. Por partida doble | In a street of old books Delfina finds the same line in another copy. One man and two women? By evening the grandfather has six lovers, and Chelo is very proud of him. | *al parecer, habría tenido, según dicen* | Bécquer, *Poesía eres tú*, 1871 | librero, regatear, ganga, amante, infiel, infidelidad, romance, pasión, presunto, coartada, cuadrar, al parecer, desengaño, poesía, poeta, rima, clavar, pupila, mujeriego, de pacotilla, sacar conclusiones, irse de la lengua, por partida doble, arrebato, a ojo | hedge, hear-voices, idiom |
+| 20. Once llamadas | Abril asks on the radio who else has the book. Eleven people call, and each was sure. The line told a man to become a priest, and another one to leave. The eleventh says nothing and hangs up. | a life in an interview: *entonces yo iba a...* | Amado Nervo, *En paz*, 1915 | centralita, vocación, predestinado, renunciar a, arrepentimiento, arrepentirse, sacerdote, encrucijada, decisivo, revelación, a raíz de, encaminar, porvenir, enderezar el rumbo, presagio, forjar, sembrar, hazaña, azar, a mucha honra, juramento, vivir en paz, de la noche a la mañana, giro, estar en deuda | tell-complex, hear-long, times-fine |
+| 21. Al pan, pan | Inma goes home to Valladolid. Her mother has the book as well, and a brother has an opinion. Nobody there says anything kind, and there's a second bed made before she has asked. | *tratar de, tratarse de; contar, contar con* | Unamuno on his language, 1911 | parquedad, refranero, sin tapujos, llamar al pan pan, terquedad, hacer buenas migas, laísmo, presumir de, altivez, cuna, nuera, suegra, yerno, posguerra, racionamiento, entrometerse, meter la pata, soltar una fresca, desdecirse, dar cuenta de, darse cuenta de, dar por sentado, echar en cara, tratar de, cuidar de | verb-prep-fine, register, argue |
+| 22. Urbanidad para grupos | Review. The street has a group on the phone, with 214 messages before breakfast. The office writes its manual of manners, in the style of 1853. It is a joke, and it gets a second edition. | units 17 to 21; dense style as a game | Carreño on conversation | consideración, chat, emoticón, protocolo, remilgo, buen gusto, impertinencia, inoportuno, estornudo, chismorrear, bostezo, mayúscula, vociferar, a deshoras, interlocutor, recato, pulcritud, compostura, moderación, intachable, precepto, dejar en visto, reenviar, aspaviento, silenciar | noun-style, write-style, lead-talk |
+| 23. Había sido para mi padre | Wilber goes up to the village. His father learned to read with this book, and *ya sabes* meant: you can read now. The teacher had stayed thirty years because of the same line. Yeny's radio works again since yesterday; an old man mended it and left a bill with a comma too many. | *si bien, y eso que*; the small *pues* of the Andes | Clorinda Matto de Turner on her own land | caserío, neblina, rebaño, pastar, siembra, escuela rural, soroche, aguayo, hilar, hilandera, pastor, trueque, regir, reciprocidad, a cambio, alfabetizar, deletrear, descolgar, cordillera, áspero, cabizbajo, orador, arrebatar, despojo, había sido | concession, hear-voices, pass-long |
+| 24. Cláusula primera | A large firm wants to buy the line, for a toothpaste. The price is good, and the contract says that *ti* is anybody over fourteen. Who owns six words of an unknown hand? | a proposal and its answer; *se cede, se entiende por* | José Martí on our own wine, 1891 | estipular, contratante, cesión, lucrar, lucrativo, monopolio, franquicia, patente, patentar, accionista, sede, multinacional, cuantioso, sobornar, soborno, sin ánimo de lucro, donar, desinteresado, intransferible, donativo, salir ganando, agrio, acaparar, lote, dentífrico | read-special, argue, se-all |
+| 25. El hecho de que nadie preguntara | Montevideo. Walter thought that Mirta had written it, and Mirta that Walter had. So they married, 46 years ago. Delfina is the only one in the room who knows it, and the mate goes round. | *el hecho de que, el que nadie + subjunctive* | José Enrique Rodó, the child and the glass, 1909 | hecho de que, noviazgo, pretender, pretendiente, flechazo, rambla, mate, cebar, termo, de por vida, atribuirse, confusión, por pura casualidad, al alimón, bodas de oro, sortija, disimulado, copa, cristal, hacerse añicos, tintineo, travesura, desbaratar, rehacer, enmendar | mood-fine, idiom, talk-easy |
+| 26. ¿Se lo decimos? | The four debate by phone. To tell them or not? Each changes his opinion once, and then they find out that Mirta has known for forty years. She hasn't told him: he would have asked her again. | to give in and to win: *aun así, con todo* | Unamuno, *San Manuel Bueno, mártir*, 1931 | disyuntiva, verdad a medias, encubrir, piadoso, mentira piadosa, salir perdiendo, alegato, a favor de, en contra de, a conciencia, remorder, párroco, fe, dubitativo, sensatez, hiriente, compasión, velar por, bienestar, no venir a cuento, entrometido, desvelar, hacerse de la vista gorda, a toda costa, por encima de todo | argue, lead-talk, concession |
+| 27. ¿Para quién hablo? | Review. Hà gives a talk in the house of the radio. She has written it for everybody, and on the stairs she throws it away. She speaks to the woman in row three who has just taken off her shoes. | units 22 to 26; the thread of a talk | García Lorca opens a library, 1931 | ponencia, ponente, atril, concurrencia, oratoria, enlazar, recapitular, en definitiva, a grandes rasgos, preámbulo, divagación, divagar, ignorancia, limosna, miseria, obrero, justicia, reclamar, estante, conmoverse, elocuencia, elocuente, cautivar, a viva voz, consigna | write-long, discourse, tell-complex |
+| 28. Informe pericial | 37 copies, one hand. An expert writes eleven pages, and nothing in them is certain but the bill. Luz María needs four seconds: it is the *q* of Ofelia. | *se aprecia, cabría atribuir; la inclinación del trazo* | Machado on your truth and the truth | peritaje, perito, grafía, cotejar, cotejo, autenticidad, falsificar, falsificación, inclinación, rasgo, tachadura, temblor, fotocopia, cuerpo del texto, atribuible, verosímil, constituir, determinar, procedencia, a primera vista, certeza, cabría, a ciencia cierta, dictamen, inequívoco | noun-style, hedge, read-special |
+| 29. Trescientos ejemplares | Don Abundio, 91, remembers it well. Three hundred copies, one girl, two afternoons. "It had to fit anybody." So it was for nobody. He isn't sorry. He bought one back himself once, because it had moved him. | *lo que vendíamos era...; a quien se lo decía era...* | Cervantes, *Desocupado lector*, 1605 | editor, tirada, imprenta, estrategia, astucia, astuto, prólogo, desocupado, anzuelo, vender como pan caliente, gancho, treta, cinismo, cínico, estafado, autoengaño, desmoronarse, rabia, burla, mofarse de, ingenio, ingenioso, agridulce, no dar crédito, morder el anzuelo | order-weight, derivation, read-long |
+| 30. Treinta y siete cartas | Somebody must tell the owners. One letter for all, and it is ready in ten minutes. Hà tears it up. 37 letters, and each of them is for one. The priest answers first: he had guessed it in the second year, and he had stayed. | the same news in three registers; *-ción, -dad, -ura* | Gracián, *Lo bueno, si breve*, 1647 | brevedad, breve, conciso, prolijo, concisión, tuteo, diminutivo, solemnidad, calidez, personalizar, sello, estampilla, franquear, a vuelta de correo, acuse de recibo, sentido pésame, pésame, felicitación, enhorabuena, atinar, dar en el blanco, acierto, hacer a medida, ponerse en la piel de, tocar la fibra | write-style, derivation, register |
+| 31. Debajo de la pata | They are back, brown and thin. The table has to be moved and there is a book under its leg. As above. | what stands at the end weighs most | Machado, *Hoy es siempre todavía*, 1924 | cojear, cuña, pata, telaraña, empolvado, balda, bronceado, itinerario, de paso, andanzas, aniversario, a la intemperie, tardío, cojera, a deshora, entornado, rendija, nivelar, tambalear, impecable, doblez, titubeo, vacilar, sin inmutarse, inmutarse | order-weight, lo-neutral, hear-voices |
+| 32. Para ti, que ya sabes | Review and test of the level, and the last page as above. | the whole level; one comma | our own: the last line of the book | inciso, explicativo, especificativo, umbral, posteridad, perdurar, perdurable, efímero, colofón, errata, fe de erratas, rebosar, pleno, plenitud, culminar, culminación, en vísperas de, echar raíces, epílogo, predilecto, atesorar, relevo generacional, lo dicho, a buen entendedor, colorín colorado | se-all, verb-prep-fine, discourse |
+
+### Which unit covers which point
+
+Each book covers each of the 24 points at least once. A program made this table from the two above.
+
+| Point | Book one | Book two |
+| --- | --- | --- |
+| hear-long | 3, 6, 11 | 18, 20 |
+| hear-voices | 1, 4, 7 | 19, 23, 31 |
+| read-long | 12, 15 | 18, 29 |
+| read-special | 2, 8, 13 | 24, 28 |
+| talk-easy | 5, 7 | 17, 25 |
+| argue | 9, 15 | 21, 24, 26 |
+| tell-complex | 11, 16 | 20, 27 |
+| write-long | 9, 14 | 27 |
+| write-style | 2, 6, 16 | 22, 30 |
+| pass-long | 8, 12 | 23 |
+| lead-talk | 10 | 22, 26 |
+| mood-fine | 3 | 17, 25 |
+| times-fine | 3, 4, 12 | 17, 20 |
+| lo-neutral | 1, 11 | 18, 31 |
+| se-all | 5 | 24, 32 |
+| noun-style | 2, 13 | 22, 28 |
+| hedge | 8, 14 | 19, 28 |
+| concession | 9, 15 | 23, 26 |
+| order-weight | 10 | 29, 31 |
+| discourse | 14, 16 | 27, 32 |
+| derivation | 13 | 29, 30 |
+| register | 1, 6, 7 | 21, 30 |
+| idiom | 4, 10 | 19, 25 |
+| verb-prep-fine | 5 | 21, 32 |
+
+## What a unit has at C1
+
+- Two talks, one longer voice of 130 to 180 words (an exercise with `listen:`), one real text and a story of 250 to 320 words. The whole unit has at most 1,900 words by our count, with the key and the sources.
+- **For whom?** One exercise in each unit gives a line, and the reader says for whom it can be and for whom not. This is the exercise of the level.
+- **One thing, twice.** In each second unit the reader says one thing for two people, or in forty words and then in ten.
+- **The slip of the day.** From 1 to 14 the reader makes the neutral line himself before he sees theirs.
+- **The note** of each unit sets Mexico beside Spain, and in units 7, 12, 23 and 25 beside the River Plate or the Andes.
+- **Long voices without a clear plan**: 3, 6, 11, 18, 20.
+- **Kinds of texts.** Instructions 1; notice 2, 9; interview 7, 20; academic text and report 8, 28; editorial 9, 26; chronicle 11; essay 14; lecture and speech 15, 27; satire 6, 22; proposal and contract 24; letter 14, 15, 30; literary prose 3, 25, 26, 29.
+- **Topics.** Own field 2, 8, 13; public debate 9, 24, 26; literature 3, 11, 19, 25, 29; language and identity 1, 7, 10, 21; the languages beside Spanish 12, 23; economy and power 9, 15, 24, 29.
+- **Words.** The level asks for 2,800 words to use. Our lists up to B2 have about 1,780 and these units bring 800, so we end near 2,580. We say it as it is.
+
+## The real texts
+
+A unit quotes 20 to 80 words and never changes one without saying so. Old words get a gloss. Old spelling is set in today's, and the unit says so. Each author died before 1947.
+
+**Opened, and the passage found in the text:**
+
+- Andrés Bello, [prologue of the Gramática](https://es.wikisource.org/wiki/Gram%C3%A1tica_de_la_lengua_castellana_destinada_al_uso_de_los_americanos/Pr%C3%B3logo): *Mis lecciones se dirigen a mis hermanos, los habitantes de Hispano-América.* (1)
+- Antonio Machado, *Juan de Mairena*, in [a sheet of the embassy of Spain in Ljubljana](https://www.exteriores.gob.es/Embajadas/liubliana/es/Comunicacion/Noticias/Documents/fragmentos%20Juan%20de%20Mairena_Antonio%20Machado.pdf): *Los eventos consuetudinarios que acontecen en la rúa* (2)
+- Mariano José de Larra, [El castellano viejo](https://es.wikisource.org/wiki/El_castellano_viejo): *el pan pan y el vino vino* (3), and [¿Quién es el público y dónde se le encuentra?](https://www.gutenberg.org/ebooks/67676) (17)
+- *Ahorita* in the [Diccionario de americanismos](https://www.asale.org/damer/ahorita): "dentro de un momento, más tarde" in sixteen countries, and "hace un rato" in Cuba, Puerto Rico, the Dominican Republic and Colombia (4)
+- Roberto Arlt, [El idioma de los argentinos](https://es.wikisource.org/wiki/El_idioma_de_los_argentinos): the man who can't write that he ate a sandwich (7)
+- Chiara Mazzitelli and Fuensanta Garrido, [Las variedades del español a través del doblaje cinematográfico](https://doi.org/10.19130/iifl.adel.7.2.2.2019.1549), 2019: the abstract. Look at the licence before you quote more than a line (8)
+- Antonio de Nebrija, [prologue of the Gramática](https://es.wikisource.org/wiki/Primera_Gram%C3%A1tica_de_la_lengua_Castellana/0.01): *siempre la lengua fue compañera del imperio* (9)
+- Sor Juana Inés de la Cruz, [Respuesta a sor Filotea](https://es.wikisource.org/wiki/Respuesta_a_sor_Filotea_de_la_Cruz): on how to address the reader, and the close (14)
+- Horacio Quiroga, [Decálogo del perfecto cuentista](https://es.wikisource.org/wiki/Dec%C3%A1logo_del_perfecto_cuentista), rule ten (16)
+- Manuel Antonio Carreño, [Manual de urbanidad](https://archive.org/details/manualdeurbanida00carr_2), a printing of New York in the nineteenth century, by machine reading with faults: the chapter on conversation (18, 22)
+- José Martí, [Nuestra América](https://es.wikisource.org/wiki/Nuestra_Am%C3%A9rica): *El vino, de plátano; y si sale agrio, ¡es nuestro vino!* (24)
+
+**Found, but the passage isn't chosen or not read. Open them before the unit is written:**
+
+- Storni, *La caricia perdida* (5); Palma, [Neologismos y americanismos](https://es.wikisource.org/wiki/Neologismos_y_americanismos/Antecedentes) (6); Gutiérrez Nájera, [La novela del tranvía](https://www.textos.info/manuel-gutierrez-najera/la-novela-del-tranvia/pdf) (11); the Inca Garcilaso on the language, in the *Comentarios reales* (12); Quevedo, *Aguja de navegar cultos* (13)
+- Bécquer (19), Nervo (20), Unamuno's sonnet (21) and [San Manuel Bueno, mártir](https://es.wikisource.org/wiki/San_Manuel_Bueno,_m%C3%A1rtir) (26), Clorinda Matto (23), Rodó in [Parábolas](https://www.gutenberg.org/ebooks/79262) (25), Lorca's speech in Fuente Vaqueros (27), Cervantes (29), Gracián, [aphorism 105](https://es.wikisource.org/wiki/Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_(101-125)) (30)
+- Machado's short lines on truth and on today (28, 31): check that they stand in a printed edition, and which year
+- Where *echar de menos* comes from (10): a dictionary of the academies, and no other story
+- The Mexican laws: the one of 2003 on the rights of the languages (12) and the one of labour (15). Only the name was checked, and the page of the parliament didn't answer. Quote the text of the day and give no advice
+
+If one can't be opened, the unit takes another text. No quote from memory.
+
+## Set in units 1 to 4
+
+- **Dates.** Tuesdays: 11 January (1), 18 January (2), 25 January (3) and 1 February 2028 (4). The office is on the third floor; a messenger from Veracruz comes by.
+- **The notices at the lift**: *FUERA DE SERVICIO* (1), *TEMPORALMENTE FUERA DE SERVICIO* (2), *ESTAMOS TRABAJANDO PARA USTED* (3), *SU ELEVADOR VOLVERÁ EN BREVE. GRACIAS POR SU PACIENCIA.* (4).
+- **Bets so far.** Inma: a washing machine (1). Delfina: the last night of a theatre, four actors (2). Hà: a very polite divorce (3). Wilber: an airport (4).
+- **Clues so far.** The line *¿Para quién?* is empty, don Evaristo has a cold and waters a plant that has enough (1). *Destinatarios: 4* (2). He pays in coins, from an envelope, and *Particular* is the only client who doesn't answer "Díganos para quién" (3). At eleven at night there is still light on the third floor (4).
+- **Wilber** wrote letters for companies for nine years. He put 200 clear sheets on the lamp posts, and said *Se procedió a la colocación de las hojas* (2). He has a table of the ways in which the boss says no. The boss has said *ándele*, his yes, to him in 2024 and to Hà on 28 January 2028 (3).
+- **Licenciada Pardo** of the gas company (f3) can come back: *el precio va después del cansancio* (2).
+- **Inma** says *ahora voy* and goes home (4). She is always with *tú*. Her divorce isn't told yet: the joke of unit 3 about it goes past her.
+- **The film** of unit 4 is invented: a woman on a platform, and a hero who never comes. Its subtitle is *Ya voy*.
+- **For whom?** is the title of an exercise in 1, 2 and 3; in 4 it is *¿Cuándo es ahora?*
+
+## Not to do
+
+- No joke about a country, and none about *mañana*. The joke is the man who wants one word for twenty countries.
+- No list of "wrong" words. *Coger* is a good word in Spain and in much of America, and unit 1 says so. The rude sense is named in one line, and no more.
+- Nobody tells Wilber how well he speaks Spanish. Hà doesn't hear it either.
+- Quechua is not a riddle and not a decoration. What is said in it is told in Spanish. A word of it needs a source.
+- Neutral Spanish isn't the enemy. Two units show where it helps.
+- A dismissal is no joke. We laugh at the style, at the lift and at the plant.
+- Don Evaristo is not a liar. He asks for help each Tuesday, and nobody asks whether he needs it.
+- Nobody says to the reader that the line was "only" publicity. Unit 30 is the answer.
+- What Fermín said that morning in August stays untold. So does what he thought when he put the comma.
+- No invented quote from a real person, no invented study, no invented rule of a dictionary.
