@@ -1,0 +1,2 @@
+- Fixed: In Portuguese B2 book 1, units 1 to 6, exercises with two right answers now have one, and the lines on the Cine Olympia, letter endings and *maka* follow opened sources.
+- Added: The stories and talks of units 1 to 6 have more words to understand, each with a gloss.
