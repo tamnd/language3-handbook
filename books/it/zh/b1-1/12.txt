@@ -1,0 +1,67 @@
+Judge a story, and… => 给一个故事打分，再写你自己的结局
+sum up a story in two… => 用两句话概括一个故事
+say what is good and… => 说它好在哪里，弱在哪里
+write the last page… => 自己动手写最后一页
+use again what units… => 把第七到第十一单元学的再用一遍
+Your neighbour: you… => 你的邻居：你信得过她。
+Your friend is right… => 你的朋友说什么都对。
+The suitcase is gone.… => 箱子不见了。你猜是他们弄丢的。
+One bucket from everybody.… => 每人一只桶。跟大家说。
+*Sconti. "Il secondo… => la metà = 一半
+*Non è una conclusione,… => la conclusione = 结尾
+*Lin Mei. "Prima bisogna… => bisogna che ... mangi = 得先吃点
+*Questa almeno è originale.* => almeno = 至少
+*Prevedibile! Quattro!* => prevedibile = 猜得到的; quattro = 4 分（满分 10 分）
+the competition => 比赛
+(PREH-myoh) => (PRE-mio)
+the prize => 奖品，奖
+the author => 作者
+the version => 版本
+the ending, the conclusion => 结尾，结论
+the happy ending => 大团圆结局
+(kohm-moh-VEHN-teh) => (kom-mo-VEN-te)
+moving => 感人的
+original => 有新意的
+trite, banal => 老套的
+(preh-veh-DEE-bee-leh) => (pre-ve-DI-bi-le)
+predictable => 猜得到的
+(ryahs-SOO-meh-reh) => (rias-SU-me-re)
+to sum up => 概括
+to criticize => 批评
+the criticism; the review => 批评；评论
+She must have left… => 她一定已经走了。
+No filming here. => 这儿不准拍片。
+It has to rain. => 非下雨不可。
+The star is said to… => 据说明星星期六到。
+She's the person I… => 她就是我想着的那个人。
+*di* (o *con*) => *di*（o *con*）
+*L'avrà dimenticata.* => l'avrà dimenticata = 她大概忘了
+*Al Suo posto scriverei… => al Suo posto = 换了我是您; criticare = 批评
+*Quello che dice l'uomo,… => quello che = ……的话，……的事
+*Allora, che voto le diamo?* => il voto = 分数
+Three dots are a pause.… => 省略号就是停一停。声音先悬着，再落下来。
+The missing word => 少了的那个词
+*Il conte ha ripreso… => riprendere = 拿回来
+*"Povera Carmela", dicevano… => neanche una parola = 一个字也没有
+*"Un attimo": milleduecento… => mai vero = 从来没真过
+I think the ending… => 我觉得结尾很老套。
+I'd write a happy ending. => 要是我，就写个大团圆结局。
+It's important that… => 重要的是有人批评我们。
+No prizes are given here. => 这儿不发奖。
+It's a story I often… => 这是一个我常常想起的故事。
+She has probably lost… => 她大概把那一页弄丢了。
+Pinocchio was dead => 匹诺曹本来死了
+In Collodi's first… => 在科洛迪的第一版里，故事讲到匹诺曹被吊在橡树上就完了。小读者们不答应，报社去跟作者商量，他才接着往下写。
+judge a story => 评价一个故事
+sum up a story => 概括一个故事
+say what I would do => 说要是我会怎么做
+Italian Wikipedia, [Le avventure di Pinocchio](https://it.wikipedia.org/wiki/Le_avventure_di_Pinocchio._Storia_di_un_burattino). => 意大利语维基百科：[Le avventure di Pinocchio](https://it.wikipedia.org/wiki/Le_avventure_di_Pinocchio._Storia_di_un_burattino).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Bisogna che scrivere.
+yes: Bisogna scrivere. / Bisogna che tu scriva.
+why: 中文的动词从来不变，这里最容易忘。有 *che*，动词就跟着人变；没有 *che*，就用原形。
+:::

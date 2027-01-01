@@ -1,0 +1,70 @@
+Tell one long evening… => Kể một buổi tối dài bằng mọi thì quá khứ bạn biết
+say what you do if… => nói bạn sẽ làm gì nếu một việc xảy ra thật
+put three kinds of… => ghép ba loại quá khứ vào một câu chuyện
+hold your breath in Italian => nín thở bằng tiếng Ý
+At last you found the keys. => Mãi bạn mới tìm ra chìa khoá.
+Who ate the cake? Admit it. => Ai ăn cái bánh? Nhận đi.
+It has to rain. => Trời phải mưa thôi.
+Tell me now. Later… => Nói tôi nghe ngay, kẻo muộn.
+*Se non piove, ho tre tubi… => il tubo = cái ống; niente acqua = không có nước
+*La batteria è al dodici… => la batteria = pin
+*Basta per un ciak.* => basta per = đủ cho; il ciak = một lần quay
+*Se sbagli, sbaglia bene.* => sbaglia! = cứ sai đi!
+*Zitti! Tuona!* => zitti! = im nào!; tuonare = có sấm
+the battery => pin, bình điện
+to thunder => có sấm
+the lightning, the flash => tia chớp
+(skohp-PYAH-reh) => (xkôp-PIA-rê)
+to burst, to break out => nổ ra, ập xuống
+to get wet => bị ướt
+(skah-ree-KAHR-see) => (xka-ri-KAR-xi)
+to run down, to go flat => hết pin
+the sign => tấm biển
+to concentrate => tập trung
+to improvise => ứng biến
+the breath => hơi thở
+to hold your breath => nín thở
+(eh-zee-TAH-reh) => (ê-zi-TA-rê)
+to hesitate => ngập ngừng
+at the last moment => vào phút chót
+(ZVOHL-tah) => (ZVOL-ta)
+the turning point => bước ngoặt
+if => nếu
+it rains => trời mưa
+we film => thì ta quay
+Never *-rebbe* after *se*. => Sau *se* không bao giờ có *-rebbe*.
+It had been thundering… => Sấm đã được một tiếng rồi.
+Pina had already given up. => Pina đã chịu thua từ trước.
+Then the storm broke. => Rồi cơn giông ập xuống.
+How it was, what was… => Lúc đó đang thế nào, việc gì xong từ trước, rồi chuyện gì xảy ra.
+*La luce è pronta, dietro… => dietro le gocce = sau những giọt nước
+*Zia, concentrati!* => concentrati! = tập trung vào!
+*Se esito, non aiutatemi.… => esitare = ngập ngừng
+*Silenzio! Motore! Azione!* => motore! = bấm máy!; azione! = diễn!
+Before the comma the… => Trước dấu phẩy thì giọng đi lên, sau dấu phẩy thì đi xuống. Chữ *se* đọc nhẹ thôi.
+One word => Một chữ
+*Carmela esitava. Era il… => il suo solito respiro = hơi thở quen thuộc của cô; trattenere il fiato = nín thở
+*Pioveva. Dietro le gocce… => tremare = run
+*Un regista di undici anni… => per la prima volta = lần đầu tiên
+*"Buona la prima!"* => buona la prima! = quay một lần là được!
+If it thunders, we'll… => Nếu có sấm, chúng ta vào nhà.
+I got wet at the last moment. => Đến phút chót tôi bị ướt.
+The battery had already… => Lúc đó pin đã hết rồi.
+Everybody was holding… => Mọi người đều nín thở.
+Don't hesitate! (*tu*) => Đừng ngập ngừng! (*tu*)
+The sign was torn by… => Tấm biển bị con mèo xé.
+Count the storm => Đếm cơn giông
+Light is fast, and… => Ánh sáng nhanh, âm thanh chậm. Hãy đếm số giây từ *lampo* đến *tuono*, tức là tiếng sấm. Ba giây là khoảng một cây số. Nếu là không giây thì khỏi đếm.
+say what happens if => nói nếu … thì chuyện gì xảy ra
+tell how it was, and… => kể lúc đó thế nào, rồi chuyện gì đến
+say what was over before => nói việc gì đã xong từ trước
+Italian Wikipedia, [Fulmine](https://it.wikipedia.org/wiki/Fulmine), [Tuono](https://it.wikipedia.org/wiki/Tuono). => Wikipedia tiếng Ý, [Fulmine](https://it.wikipedia.org/wiki/Fulmine), [Tuono](https://it.wikipedia.org/wiki/Tuono).
+
+@ core examples 1
+
+@ after examples 1
+::: mistake
+no: Quando sono uscito, piove forte.
+yes: Quando sono uscito, pioveva forte.
+why: “Lúc tôi ra, trời mưa to”: chữ “mưa” không đổi. Tiếng Ý kể chuyện đã qua thì *piovere* cũng về quá khứ.
+:::

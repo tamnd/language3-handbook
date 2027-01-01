@@ -1,0 +1,63 @@
+The first night, and… => 首映之夜，也是全书的测验
+speak for one minute… => 在满满一场观众面前讲一分钟
+invite a stranger in… => 用正式的邮件邀请一个陌生人
+test yourself on units 1 to 17 => 考考自己第 1 到第 17 单元
+No rain, no film. Say… => 下雨才拍。用 *se* 说。
+It thunders. Nobody… => 打雷了。谁也不敢喘气。
+Who ate the cake? The cat. => 蛋糕谁吃的？猫。
+It's too much. You… => 太过分了，你受不了了。
+*Signora Teresa, Lei non… => invitare = 邀请
+*Due? Chi L'accompagna?* => accompagnare = 陪
+*Signorina, oggi compio… => compiere = 满（几岁）
+*Malissimo. Alla fine del… => malissimo = 糟透了; vivo = 活着的
+to invite => 邀请
+to go with => 陪，陪着去
+the debut => 首次亮相，处女作
+(plah-TEH-ah) => (pla-TE-a)
+the stalls, the audience => 正厅座位；观众
+(DEH-dee-kah) => (DE-di-ka)
+the dedication => 献词
+the closing credits => 片尾字幕
+the success => 成功
+(VWOH-toh) => (VUO-to)
+empty => 空的
+the birthday => 生日
+(KOHM-pyeh-reh) => (KOM-pie-re)
+to turn (an age) => 满（几岁）
+the surprise => 惊喜
+to accept => 接受，答应
+the thanks => 感谢
+I want you to come. => 我要你来。
+I've already told him. => 我已经跟他说了。
+If he doesn't come,… => 他要是不来，就交给我。
+*Prima che* looks at… => *Prima che* 说的是还没发生的事。
+*Buonasera! Dirò tre cose.… => dirò = 我要说; il ringraziamento = 感谢
+*Secondo: questo è il mio… => il debutto = 第一部作品
+*Terzo, oggi ho una conclusione.… => fra trentadue minuti = 三十二分钟以后
+*Su dieci?* => su dieci = 满分十分
+A long sentence has… => 长句子一口气说不完。在该换气的地方换气，别把一组词拆开。
+Excuse me, is eight free? => 请问，八号有人坐吗？
+*Il film è durato trentadue… => durare = 持续; l'applauso = 掌声
+*Alle undici Wen vendeva… => vendeva già = 已经在卖
+I invite you to my… => 我请你来参加我的生日会。（*tu*）
+I think it's a success. => 我觉得很成功。
+I accept, even though… => 我虽然害羞，还是答应。
+Head and tail => 头和尾
+An Italian film has… => 意大利电影有 *titoli di testa*，就是片头的名字，还有 *titoli di coda*，就是片尾的名字。*Testa* 是头，*coda* 是尾巴。在 Acquasecca，最后一个名字出来以前，谁也不站起来。最后一个名字是那只猫。
+say what I think and… => 说我怎么想、想要什么（1、3）
+pass on news (5, 10) => 转告消息（5、10）
+guess (7) => 猜（7）
+plan with a group (8, 9) => 跟大家商量（8、9）
+say what was done (16) => 说什么事被做了（16）
+tell a story with its… => 用过去时讲故事（2、17）
+speak for a minute (18) => 讲一分钟（18）
+Italian Wikipedia, [Titoli di coda](https://it.wikipedia.org/wiki/Titoli_di_coda). => 意大利语维基百科：[Titoli di coda](https://it.wikipedia.org/wiki/Titoli_di_coda).
+
+@ core mistake 1
+
+@ after mistake 1
+::: mistake
+no: Ti invito una pizza.
+yes: Ti offro una pizza.
+why: 中文的“请”有两个意思。请人来，用 *invitare*；请客付钱，用 *offrire*。
+:::
