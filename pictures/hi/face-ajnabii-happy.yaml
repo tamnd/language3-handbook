@@ -1,0 +1,33 @@
+id: hi/face-ajnabii-happy
+file: face-ajnabii-happy.svg
+title: 'Notionists: the stranger'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the stranger: a man of 55 with silver hair combed back, dark glasses, a dark tie and a smile that asks for the price. The face is happy.'
+  vi: 'Hình vẽ nét người lạ mặt: người đàn ông 55 tuổi, tóc bạc chải ngược, đeo kính đen, thắt cà vạt đen, nụ cười như đang hỏi giá. Vẻ mặt vui.'
+  zh: 陌生人（线条画）：五十五岁的男人，银发向后梳，戴墨镜，系黑领带，笑起来像在问价钱。表情高兴。
+people: 'no'
+language: hi
+role: face
+mood: happy
+options:
+  hair: '35'
+  body: '20'
+  nose: '10'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '02'
+sha256: 440c7c93b6427ea26de223f9255ecd698f5e6afbd9bfc751970f032941b80b67
+retrieved: '2027-01-01'

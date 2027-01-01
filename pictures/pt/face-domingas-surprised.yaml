@@ -1,0 +1,32 @@
+id: pt/face-domingas-surprised
+file: face-domingas-surprised.svg
+title: 'Notionists: Domingas'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of an earring; own drawing of a wrench
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Domingas: a woman of 35 with long black braids, earrings, a shirt with pens in the pocket and a wrench, who reads everything slowly. The face is surprised.'
+  vi: 'Hình vẽ nét Domingas: người phụ nữ 35 tuổi, tóc đen tết nhiều bím dài, đeo khuyên tai, áo sơ mi cài bút ở túi, cầm cờ lê, giấy tờ gì cũng đọc thật kỹ. Vẻ mặt ngạc nhiên.'
+  zh: Domingas（线条画）：三十五岁的女人，黑色长发编成许多小辫子，戴耳环，衬衫口袋里插着笔，拿着扳手，什么文件都慢慢读完。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: braids
+  body: '25'
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 773985b9c42d6610c8d9f69a0523e3ac8d08057ff2e8c3ca09cb6bb2e7cb561f
+retrieved: '2027-01-01'
