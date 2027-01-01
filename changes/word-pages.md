@@ -1,2 +1,0 @@
-- Added: a unit can have a word page, with more words on its topic and one short exercise. It is written one time for each language, and each learner needs only a small file with the meanings. See `docs/word-pages.md`.
-- Added: word pages for English A1, units 1 to 20, and English A2, units 1 to 24, with meanings in Vietnamese and Chinese.
