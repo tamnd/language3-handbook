@@ -26,3 +26,5 @@ people:
   amara: {name: Amara, age: 33, voice: f3, about: "A nurse from Enugu in Nigeria. She helps before anybody asks."}
   yilmaz: {name: Doktor Yılmaz, age: 45, voice: f4, about: "A doctor. She knows a great deal about backs, and since April also about questions."}
   wendt: {name: Frau Wendt, age: 55, voice: f2, about: "She works at the chamber. She answers each question perfectly, and then she waits for the next one."}
+  nele: {name: Nele, age: 30, voice: f3, about: "She makes a radio programme for the city. Since May a boy of eight asks the questions."}
+  brandt: {name: Herr Brandt, age: 72, voice: m2, about: "The house of the bakery is his, and forty cactuses too. He writes long letters and sits beside a telephone that never rings."}
