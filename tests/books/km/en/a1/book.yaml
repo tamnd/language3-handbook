@@ -7,7 +7,6 @@ own_name: ភាសា​ខ្មែរ
 title: Khmer for the tests
 subtitle: Each block one time
 state: draft
-cover_size: 60
 narrator: sokha
 people:
   sokha: {name: សុខា, age: 24, voice: f1, about: "Sokha reads *ខ្ញុំ* with one consonant below the other."}
