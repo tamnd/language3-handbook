@@ -27,6 +27,7 @@ darkness => 黑暗
 whistle => 吹哨，吹口哨
 hurry => 赶快
 leave, drive off => 开走，离开
+water => 浇水
 yawn => 打哈欠
 dream => 做梦
 a plant => 植物

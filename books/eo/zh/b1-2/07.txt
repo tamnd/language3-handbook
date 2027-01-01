@@ -62,6 +62,7 @@ Five to nine => 第五到第九
 tropical => 热带的
 mosquito => 蚊子
 pilot => 飞行员
+water => 浇水
 cactus => 仙人掌
 polite => 有礼貌的
 weigh => 称（重量）
