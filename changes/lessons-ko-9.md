@@ -1,1 +1,0 @@
-- Added: The first Korean B1 book for Vietnamese speakers, units 1 to 6. The pages speak easy Korean from now on. Mai hears half a sentence on the bridge, and by the evening the house is sold. She becomes a reporter, a panda comes to Number 3, Nana corrects her boss, and in December the house draws who heard what from whom.

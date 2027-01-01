@@ -1,2 +1,0 @@
-- Added: Japanese for Vietnamese speakers, units 4 to 10, and Esperanto for Vietnamese speakers, units 4 to 10. The dialogues are the same as in the English versions, and the explanations, exercises and culture notes are written for a Vietnamese learner.
-- Fixed: units 1 to 3 of Japanese and Esperanto for Vietnamese speakers, after a second reading: how to stop the air at っ, the sounds of し, じ and ĝ, the word お before a noun, the rule of -n, and some words that did not sound natural.
