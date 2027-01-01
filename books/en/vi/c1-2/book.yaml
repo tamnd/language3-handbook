@@ -25,5 +25,6 @@ people:
   wei: {name: Wei, age: 40, voice: m2, about: "He drives the number 9, and in the mornings the newspaper has its own seat. He knows everything first, and most of it isn't true."}
   hien: {name: Mrs. Hiền, age: 64, voice: f1, about: "She is Linh's mother, and she's at home in Da Nang. She has something to say about American soup, and nobody is going to correct it."}
   petrakis: {name: Gus Petrakis, age: 66, voice: m1, about: "He has a hardware store on Mill Street, and he used to pay for the last page. He has more to say than he lets on."}
+  ward: {name: Celia Ward, age: 45, voice: f3, about: "She buys newspapers, and she reads each of them first. She pays a fair price, and she's honest about what it's for."}
   kofi: {name: Kofi, voice: m3}
   bell: {name: Mrs. Bell, voice: f1}
