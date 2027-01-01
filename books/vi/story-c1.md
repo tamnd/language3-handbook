@@ -35,7 +35,7 @@ Then the last turn. The line ends with a comma and not with a full stop. There w
 The signs, one or two in a unit, and never pointed at:
 
 - Bà Lựa reads the letter without turning the page (3), and once she "reads" on while the wind has taken the paper (8).
-- Bà Thơm smiles before the joke comes (3, 8). She walks around the wet paint although only a sign warns of it (6). She says that the word *niêm yết* on the price list looks wrong (4).
+- Bà Thơm smiles before the joke comes (3, 8). She walks around the wet paint although only a sign warns of it (6).
 - The paper of the letters is the paper of the shop (5). The stamps have no postmark (8).
 - In the letters Mận is always nineteen and always nearly well again (3, 8). She writes of the high water, and Vĩnh, who knows the north, says that Lạng Sơn is in the mountains (9).
 - Bà Lựa charges bà Thơm each month, and the money goes into a tin of its own (3, 9, 16).
@@ -57,7 +57,7 @@ The law is on his side, and it is not. A contract can be made by spoken words (C
 
 - **Bà Lựa**, 76, southern, writes and reads letters for others and has done it for fifty years. Her name is half of the saying *lựa lời*, and nobody ever remarks on it. She says what she does not want to say with a proverb. Her fault: she gives people the sentence that they would like to hear.
 - **Vĩnh**, 34, from Hà Nội, wrote reports and speeches for an office for ten years. He can fill twelve pages and say nothing, and he knows it. His arc: one true sentence.
-- **Chị Diệu**, 41, from Huế, writes wedding speeches, words for funerals, and verses. She says *mô, tê, răng, rứa* when she is moved. She never says no, and people find out on the next day. In unit 4 Vĩnh asks her something, and the reader doesn't learn what. Her answer is *Để em coi thử.* It takes twenty-eight units until everybody knows what it meant. He asked if she would take him to her mother in Huế.
+- **Chị Diệu**, 41, from Huế, writes wedding speeches, words for funerals, and verses. She says *mô, tê, răng, rứa* when she is moved. She never says no, and people find out on the next day. In unit 4 Vĩnh asks her something, and the reader doesn't learn what. Her answer is *Để em coi thử.* It takes twenty-eight units until everybody knows what it meant. He asked if she would take him to her mother in Huế. The answer stands on the page already in unit 4: Diệu calls herself *chị* with Vĩnh in every other line, and only here *em*. No unit and no key points at it before unit 32, where Én finds it in her own notebook.
 - **Ellen, called Én**, 27, a foreign scholar of polite speech. *Én* is the swallow that alone does not make a spring. She has learned her Vietnamese from laws and from *Truyện Kiều*, so she orders coffee like a decree. She loves commas and footnotes. The joke is always her register and never her accent. Her arc: from *Kính thưa quý bà* to *Dạ, con đói*.
 - **Bảo**, 16, the grandnephew of bà Lựa, writes satire on the net and messages of four words. He collects stamps. He asks the question that hurts.
 - **Bà Thơm**, 76, sells lottery tickets at the ferry. She pays for a letter each month, in small notes, counted twice.
@@ -204,6 +204,18 @@ A text is quoted only if its author died more than fifty years ago, or if it is 
 - the high water in the delta and the season of *gió chướng* (9, 32); the mergers of wards (22)
 - right speech in Buddhism (10); the price of gold by the *chỉ* (31); debts before Tết, and words on red paper (31, 32)
 - the meanings of Sino-Vietnamese syllables in an open dictionary
+
+## Set in units 1 to 4
+
+What a writer of unit 5 needs to know:
+
+- Bà Lựa says *con* to Én, and Én says *con* or *cháu* and *bà*. Vĩnh says *cháu* to bà Lựa and *em* to Diệu. Diệu calls bà Lựa *dì*. Bảo says *em* to Vĩnh, Diệu and Én. Bà Lựa and bà Thơm say *bà* and *tui*.
+- The price list (1): đơn từ 20.000, thơ tình 50.000, a rhyme 10.000 more, lời xin lỗi tuỳ lỗi, im lặng miễn phí. To have a letter read costs 15.000, and a second sign says: who guesses a word must say that it is a guess, and who has read must forget (3).
+- The application of Én lies in the first drawer, with a line of bà Lựa on it: *Nhận. Chữ đẹp, người ốm nhách.* Én gets no wage. Her lesson: to say that she is hungry, in plain words. She could not (1).
+- Én keeps a notebook. It says that *cũng hay* and *để em coi thử* mean no, and it has no line for *tủm tỉm* (4).
+- The footbridge is broken in the middle (2). Vĩnh has hung a sheet there: *Cầu gãy ở giữa. Xin đừng đi.* The report still has twelve pages, and the superiors like it.
+- The letter of unit 3: a cough that is nearly over, a cat with the name Út, a kilo of plums and a stomach ache, home "after the new year". Bà Thơm said that the sun shines up there, and that she has it from the television. She "answers" each month, and bà Lựa "sends" it.
+- Anh Kiệt has wet shoes in each unit.
 
 ## Not to do
 

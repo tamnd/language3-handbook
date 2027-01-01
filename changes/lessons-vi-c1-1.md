@@ -1,1 +1,2 @@
 - Added: The plan of Vietnamese C1, two books of 16 units: a shop on the porch of an old post office sells words, and the books ask what a word costs and who pays.
+- Added: Unit 1 of the first Vietnamese C1 book for English speakers: *căn cứ ..., tôi đề nghị ...* and *... là một chuyện, còn ... lại là chuyện khác*, an application for one iced coffee, and a price list on which silence is free.
