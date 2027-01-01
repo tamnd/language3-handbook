@@ -1,1 +1,93 @@
 # The pictures that the lessons of this language ask for. `show` says what one sees.
+word-aqua: {show: "an icon: a drop of water or a jug of water", search: [icon]}
+word-malum: {show: "an icon: one apple", search: [icon]}
+word-corvus: {show: "an icon: a black raven from the side", search: [icon]}
+word-gallus: {show: "an icon: a cock from the side", search: [icon]}
+word-panis: {show: "an icon: a round loaf cut into eight parts", search: [icon]}
+word-caseus: {show: "an icon: a small round cheese", search: [icon]}
+word-oliva: {show: "an icon: an olive", search: [icon]}
+word-mel: {show: "an icon: a jar of honey", search: [icon]}
+word-vinum: {show: "an icon: a simple cup of red wine", search: [icon]}
+word-as: {show: "an icon: one bronze coin", search: [icon]}
+face-felix: {show: "a drawn man of 23 with dark curls, a tunic and wet hair, a little worried", search: [drawing]}
+face-tacita: {show: "a drawn woman of 20 with brown hair tied back and a simple tunic, her mouth open to speak", search: [drawing]}
+face-hilara: {show: "a drawn woman of 45 with grey in her dark hair and a serious face", search: [drawing]}
+face-albus: {show: a drawn black raven with his head to one side, search: [drawing]}
+face-crassus: {show: "a drawn thin man of 55 with an apron and a wooden spoon, proud of his soup", search: [drawing]}
+face-rusticus: {show: "a drawn man of 45 with a straw hat and a stick, leaning forward to ask something", search: [drawing]}
+face-prisca: {show: "a drawn woman of 60 with a shawl and one hand beside her mouth, as if she tells a secret", search: [drawing]}
+face-modestus: {show: "a drawn man of 40 with a wax tablet and his chin held high", search: [drawing]}
+face-quietus: {show: "a drawn man of 50 with dark rings under his eyes and an oil lamp", search: [drawing]}
+face-paula: {show: "a drawn very large, strong woman of 40 with a rope over her shoulder", search: [drawing]}
+face-nauta: {show: "a drawn man of 40 with a beard and a short cloak, in the middle of a story", search: [drawing]}
+face-mater: {show: "a drawn woman of 40 with brown hair tied back, who looks much like Tacita but keeps her mouth shut", search: [drawing]}
+face-serenus: {show: "a drawn man of 50 at a steering oar who looks up at the sky with worry", search: [drawing]}
+face-gratus: {show: "a drawn man of 60 with a sour face who holds five book rolls close to his chest", search: [drawing]}
+face-secundus: {show: "a drawn boy of 12 with short hair and a letter bag, already half out of the picture", search: [drawing]}
+face-severa: {show: "a drawn very old woman of 80 with white hair and few teeth, who laughs", search: [drawing]}
+face-fortis: {show: "a drawn man of 50 with a grey beard, narrow shoulders and ink on his fingers, tired and glad", search: [drawing]}
+face-largus: {show: "a drawn stout man of 55 with rings on his fingers, open arms and empty hands", search: [drawing]}
+face-felicula: {show: "a drawn bride of 18 with a veil, one bare foot and a shoe in her hand", search: [drawing]}
+face-iustus: {show: "a drawn thin man of 35 with raised shoulders, a frightened look and both hands up", search: [drawing]}
+face-demosthenes: {show: "a drawn man of 45 with a leather cap and a lantern, one hand beside his mouth, who whispers", search: [drawing]}
+face-celsus: {show: "a drawn very short man of 40 with a calm face, who holds a round wooden box for book rolls with both arms", search: [drawing]}
+face-marcellus: {show: "a drawn young man of 28 with flour on his arms and an open, tired face", search: [drawing]}
+face-benignus: {show: "a drawn man of 50 with a good beard and a healed cut over one eye, who carries a folded cloak over his arm", search: [drawing]}
+face-spes: {show: "a drawn woman of 50 in a plain dress, tired, with a small smile and her hair tied back", search: [drawing]}
+face-pius: {show: "a drawn man of 45 from the city, very clean and polite, with smooth grey hair and a book roll held in both hands, hurt and friendly", search: [drawing]}
+face-facundus: {show: "a drawn broad man of 55 with a closed mouth and one finger up, who looks at you and says nothing", search: [drawing]}
+face-blanda: {show: "a drawn woman of 22 with dark curly hair, a dusty apron and a calm, straight look, who holds a small lamp", search: [drawing]}
+face-iucundus: {show: "a drawn thin man of 52 with a sour mouth, dust on his shoulders and a large key in his hand", search: [drawing]}
+face-felixsenex: {show: "a drawn man of 61 with thin white curls, a tunic and ink on his fingers, who smiles a little", search: [drawing]}
+face-hilarula: {show: "a drawn girl of 11 with brown hair tied back, who laughs with her mouth open", search: [drawing]}
+face-vigilius: {show: "a drawn boy of 10 with untidy black hair and eyes half closed, his chin on his hand", search: [drawing]}
+face-clemensmagister: {show: "a drawn man of 50 with a short grey beard and a cane under his arm, who tries hard to look strict", search: [drawing]}
+face-simplicia: {show: "a drawn girl of 10 with a dark braid and a straight look, one finger up to ask something", search: [drawing]}
+face-quieta: {show: "a drawn woman of 45 with a travel cloak, a sunburnt nose and quick eyes, already half turned to go", search: [drawing]}
+face-obodas: {show: "a drawn man of 40 with a headscarf against the sun and a patient face", search: [drawing]}
+face-silvanus: {show: "a drawn man of 70 with a long white beard and a friendly smile, in a plain robe", search: [drawing]}
+face-celerfrater: {show: "a drawn young monk of 25 with a round face, ink on his nose and a pen held very carefully", search: [drawing]}
+face-abbaspatiens: {show: "a drawn abbot of 55 with a short beard and raised eyebrows, counting on his fingers", search: [drawing]}
+face-memor: {show: "a drawn monk of 80 with a thin white beard, his eyes closed and his head turned to listen", search: [drawing]}
+face-hilaris: {show: "a drawn monk of 50 with a long serious face and heavy eyebrows", search: [drawing]}
+face-lupusfrater: {show: "a drawn big monk of 30 with wild hair, a very gentle face and crumbs in his open hand", search: [drawing]}
+face-silentia: {show: "a drawn abbess of 60 in a plain veil, mouth open in the middle of a sentence, one hand up", search: [drawing]}
+face-clarapuella: {show: "a drawn girl of 12 with a kitchen cloth over her hair, a cabbage under her arm and a small smile", search: [drawing]}
+face-karolus: {show: "a drawn big king of 58 with a grey moustache, a round head and a guilty look", search: [drawing]}
+face-coquaregis: {show: "a drawn cook of 55 with strong arms, rolled sleeves and a wooden spoon", search: [drawing]}
+face-magisteraulae: {show: "a drawn thin teacher of 65 in a dark robe, one finger raised, pleased with his own riddle", search: [drawing]}
+face-tardus: {show: "a drawn messenger of 30 with a sleepy face, a travel hat and a bag held tight to his chest", search: [drawing]}
+face-dhuoda: {show: "a drawn noble lady of 38 in a veil of the ninth century, a pen in her hand, tired and kind eyes", search: [drawing]}
+face-willelmus: {show: "a drawn boy of 16 in the short cloak of a Frankish noble, chin up, a little lost", search: [drawing]}
+face-credula: {show: "a drawn nun of 24 with a leaf on her veil, a scratched cheek and very sharp eyes", search: [drawing]}
+face-serena: {show: "a drawn abbess of 55 with both hands on her cheeks, worried and friendly", search: [drawing]}
+face-fidelis: {show: "a drawn merchant of 35 in a good cloak with one hand on his heart and the other on his empty purse", search: [drawing]}
+face-surdus: {show: "a drawn innkeeper of 55 with very large ears, an apron and a raised eyebrow", search: [drawing]}
+face-sobrius: {show: "a drawn student of 22 with a tonsure, a patched cloak and a lyre on his back", search: [drawing]}
+face-pura: {show: "a drawn landlady of 50 with rolled sleeves, a jug in each hand and an innocent look", search: [drawing]}
+face-mundus: {show: "a drawn student of 19 with a red nose, ink on his cheek and cheese in his sleeve", search: [drawing]}
+face-lenis: {show: "a drawn old keeper of books with keys at his belt and two narrow eyes", search: [drawing]}
+face-franciscus: {show: "a drawn man of 41 in a hood, writing, with a pile of letters that came back", search: [drawing]}
+face-serus: {show: "a drawn clerk of 28 with ink on his fingers, out of breath, holding one folded letter", search: [drawing]}
+face-candidus: {show: "a drawn man of 38 in a very white toga, with combed hair, a thin smile and one hand over his bag", search: [drawing]}
+face-placidus: {show: "a drawn heavy man of 60 with white eyebrows, red in the face, who holds a stylus like a dart", search: [drawing]}
+face-garrulus: {show: "a drawn bookseller of 50 in the dress of Rome in 1493, a printed sheet in each hand, mouth open", search: [drawing]}
+face-attenta: {show: "a drawn woman of 28 in the dress of Rome in 1493, her finger on a line of a small book, a serious look", search: [drawing]}
+face-promptus: {show: "a drawn young map maker of 25 with ink on his cheek and a pen behind his ear", search: [drawing]}
+face-cautus: {show: "a drawn printer of 52 in an apron of 1524, a metal letter held close to his eye, a worried look", search: [drawing]}
+face-sedula: {show: "a drawn woman of 47 with a linen cap of 1524, a pile of paper on her arm and a very small smile", search: [drawing]}
+face-lucida: {show: "a drawn girl of 16 in the dress of Padua in 1610, a round lens in front of one eye, which looks very large", search: [drawing]}
+face-obscurus: {show: "a drawn lens maker of 58 with a short grey beard and a cap, an olive between two fingers", search: [drawing]}
+face-simplex: {show: "a drawn man of 60 in a wig and coat of 1726, fingers of both hands spread to count, a happy look", search: [drawing]}
+face-festina: {show: "a drawn woman of 45 with a cap and apron of 1726, leaning on a table, calm eyes, one eyebrow up", search: [drawing]}
+face-brevis: {show: "a drawn professor of 62 in a wig of 1741, almost hidden behind a very thick book", search: [drawing]}
+face-levis: {show: "a drawn bookbinder of 24 with rolled sleeves, a huge book on one flat hand, laughing", search: [drawing]}
+face-prima: {show: "a drawn woman of 29 in a grey work coat, a small brush behind her ear, out of breath", search: [drawing]}
+face-ultimus: {show: "a drawn guard of 66 with a big bunch of keys and a thermos flask, a kind tired face", search: [drawing]}
+face-tiroscriba: {show: "a drawn clerk of 24 today with a pencil behind each ear, a pile of files up to his chin, an eager look", search: [drawing]}
+face-memoria: {show: "a drawn woman of 70 today with white hair and a grey cardigan, one hand on her head as if she looks for her glasses", search: [drawing]}
+face-oblivio: {show: "a drawn elegant woman of 68 today, silver hair, a light scarf, a cup of tea in her hand, a friendly look that goes past us", search: [drawing]}
+face-fama: {show: "a drawn messenger of 19 today in a cycling jacket, mouth open in the middle of a word, hair in the wind", search: [drawing]}
+face-parsimonius: {show: "a drawn man of 51 today in a worn brown suit, a folding ruler half open, a tired and fair face", search: [drawing]}
+face-hortensia: {show: "a drawn old Roman lady in a plain stola on a wooden bench, very straight back, quiet sharp eyes", search: [drawing]}
+face-lien: {show: "a drawn woman of 60 today who sells flowers in the street, an apron, a bunch of flowers held out, a teasing smile", search: [drawing]}
