@@ -56,6 +56,7 @@ Wikipedia in Esperanto,… => Wikipedia tiếng Esperanto, [Pola Radio](https://
 report what somebody said => thuật lại lời ai đó
 report a question => thuật lại một câu hỏi
 ask for a detail => xin một chi tiết
+a question => câu hỏi
 
 @ core mistake 1
 
