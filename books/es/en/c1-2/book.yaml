@@ -23,3 +23,8 @@ people:
   chelo: {name: Doña Chelo, age: 81, voice: f3, about: "Abuela de Jacinta. Dice que nunca tuvo modales. Se enoja con su difunto marido, pero con cariño."}
   librero: {name: El librero, age: 55, voice: m2, about: "Vende libros de viejo en la calle de Donceles. Cuando algo le gusta a alguien, sube de precio."}
   beto: {name: Beto, age: 42, voice: m2, about: "Tiene un puesto de tacos en la calle Mango. Aprendió a preguntar, y a veces estropea una buena historia."}
+  abril: {name: Abril, age: 25, voice: f1, about: "Hace el programa de las ocho. Sabe callar cuatro segundos, y en la radio eso es mucho."}
+  nacho: {name: Don Nacho, age: 54, voice: m3, about: "Cuida mil doscientas cintas. Hace un nudo en un hilo por cada voz que no conoce."}
+  ruben: {name: Rubén, age: 72, voice: m2, about: "Iba a heredar una farmacia. Tomó el camión de las diez."}
+  nieves: {name: Nieves, age: 76, voice: f3, about: "Iba a casarse un sábado. Se comió el pastel."}
+  anselmo: {name: El padre Anselmo, age: 74, voice: m3, about: "Iba a llevar las cuentas de una ferretería. Lleva las de una parroquia."}
