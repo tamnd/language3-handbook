@@ -1,0 +1,23 @@
+id: de/face-zug-surprised
+file: face-zug-surprised.svg
+title: 'Drawing: the voice in the train'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the voice in the train: the front of a train with a friendly face in its window and two lamps, which speaks to all passengers. The face is surprised.'
+  vi: 'Hình vẽ nét giọng nói trên tàu: đầu tàu hỏa có khuôn mặt thân thiện trên kính và hai cái đèn, đang nói với mọi hành khách. Vẻ mặt ngạc nhiên.'
+  zh: 火车广播（线条画）：火车头，车窗上有友善的笑脸，下面有两盏灯，正在对所有乘客说话。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+sha256: 38da91cda29be93ad720b3aa8ae596ad24cef944edb97f58293262f0aa6e384c
+retrieved: '2027-01-01'

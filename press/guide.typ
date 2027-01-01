@@ -203,7 +203,7 @@
 
 #let picture(x, size) = image("pictures/ja/" + x + ".svg", width: size)
 #let draw-cards(rows, lang) = context grid(columns: (1fr,) * 5, column-gutter: 3mm, ..rows.map(r => block(width: 100%, stroke: (top: 2pt + color.get().at(1)), inset: (top: 3mm), align(center, { picture(r.at(0).s, 19mm); v(3.4mm); big-type(18pt, foreign(lang, r.at(1).b)); v(2.6mm); small(r.at(2).b) }))))
-#let draw-recall(rows, lang) = grid(columns: (1fr,) * 5, column-gutter: 5mm, ..rows.map(r => align(center, { if r.at(0).s.starts-with("word-") { picture(r.at(0).s, 21mm) } else { box(height: 11mm, big-type(18pt, foreign(lang, r.at(0).b))) }; for i in range(if r.at(0).s.starts-with("word-") { 2 } else { 1 }) { v(13mm); line(length: 100%, stroke: 0.7pt + quiet) } })))
+#let draw-recall(rows, lang) = grid(columns: (1fr,) * 5, column-gutter: 5mm, ..rows.map(r => align(center, { if r.at(0).s.starts-with("word-") { picture(r.at(0).s, 21mm) } else { box(height: 11mm, context big-type(if text.lang == "zh" { 16pt } else { 18pt }, foreign(lang, r.at(0).b))) }; for i in range(if r.at(0).s.starts-with("word-") { 2 } else { 1 }) { v(13mm); line(length: 100%, stroke: 0.7pt + quiet) } })))
 
 #let draw-tunes(rows, lang) = context grid(columns: (1fr,) * rows.len(), column-gutter: 6mm, ..rows.map(r => { tune(r.at(2).s, 100%, 31mm, color.get().at(0)); v(4mm); big-type(27pt, fill: color.get().at(1), r.at(0).b); v(2.6mm); small(r.at(1).b) }))
 
@@ -346,7 +346,7 @@
   grid(columns: (1fr, 1fr), column-gutter: 7mm, ..range(half).map(i => (cell(rows.at(i)), if i + half < rows.len() { cell(rows.at(i + half)) })).flatten())
 }
 // Lines of a plan: | day | what to do
-#let draw-days(rows, lang) = context grid(columns: (if text.lang == "vi" { 19.5mm } else { 17mm }, 1fr), row-gutter: 2.4mm, ..rows.map(r => (text(weight: 700, fill: color.get().at(1), r.at(0).b), r.at(1).b)).flatten())
+#let draw-days(rows, lang) = context grid(columns: (if text.lang == "vi" { 19.5mm } else if text.lang == "zh" { 21.5mm } else { 17mm }, 1fr), row-gutter: 2.4mm, ..rows.map(r => (text(weight: 700, fill: color.get().at(1), r.at(0).b), r.at(1).b)).flatten())
 
 // Big signs or words with small lines below each: | sign | line | line. A question mark in the place of a line is an empty line.
 #let draw-letters(rows, lang) = context {
