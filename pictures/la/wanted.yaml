@@ -36,3 +36,5 @@ face-benignus: {show: "a drawn man of 50 with a good beard and a healed cut over
 face-spes: {show: "a drawn woman of 50 in a plain dress, tired, with a small smile and her hair tied back", search: [drawing]}
 face-pius: {show: "a drawn man of 45 from the city, very clean and polite, with smooth grey hair and a book roll held in both hands, hurt and friendly", search: [drawing]}
 face-facundus: {show: "a drawn broad man of 55 with a closed mouth and one finger up, who looks at you and says nothing", search: [drawing]}
+face-blanda: {show: "a drawn woman of 22 with dark curly hair, a dusty apron and a calm, straight look, who holds a small lamp", search: [drawing]}
+face-iucundus: {show: "a drawn thin man of 52 with a sour mouth, dust on his shoulders and a large key in his hand", search: [drawing]}
