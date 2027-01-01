@@ -151,7 +151,20 @@ The voices of `b1-1` stay. *Dona Thủy* takes f4 and is in no talk with Dominga
 
 ## What the units 1 to 6 fixed
 
-Nothing yet. Write it here when they are done.
+Keep this.
+
+- **Price of a flight.** In unit 4 Hạnh says it by heart: *cinco mil e trezentos reais* in February. At 25 reais a bowl this is the 212 bowls of unit 7.
+- **Tickets.** The slip was paid in Cần Thơ, and its stamp says *PAID*. Hải did not let Jussara correct the second name: *Não. Caso ela... Não.* The name on it is still HAI.
+- **What Dona Thủy knows.** The knot on her envelope was another one, so she knows since unit 1 that they have looked. In unit 3 she puts her finger on 1 April. *Que ninguém perguntou*, translates Hải.
+- **Her words.** *Mais?* she took for "thank you" in unit 2, and in unit 5 she says it with the cake in her hand. *Fico!* was for dinner in unit 4, and in unit 5 it means "I'll take it". *Caro* is "expensive" and "dear" (the children on the photo of the market man).
+- **Hai!** Units 2 and 4 have the line *Dona Tuí chamou: "Raí!" Veio a Hạnh.* The third and the fourth stand in 8 and 12.
+- **Hạnh.** *Não é nada. É calor* (1), *Nada* (1 and 4), *Não é nada. Qual é o próximo assunto?* (6). The clock in her kitchen shows the time of Cần Thơ.
+- **The parcels.** Seu Raimundo took the suitcase with the fish sauce to the school, and the school wrote that its bell smells of fish. Both said *frágil*. That he changed them back is not told.
+- **The raincoat** is blue and very small. Bia: *Talvez a capa cresça.*
+- **The line on the radio** broke after *A gente podia abrir...* Forty people came with pots. The vizinho came down in pyjamas and two minutes later with a pot, so he is in the queue from the first evening.
+- **Seu Alcides** knows since unit 4 that she stays until April. All others know it since unit 3.
+- New in `book.yaml`: *O feirante*, 42, m1, at the market. He is in no talk with Seu Raimundo.
+- The little words for a unit of review are *O teste, parte um: o ouvido* and *O teste, parte dois: a boca*, four and six questions, and the line with *Oito certas*.
 
 ## Sources, and what to read before writing
 
