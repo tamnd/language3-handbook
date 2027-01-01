@@ -1,0 +1,33 @@
+id: vi/face-toan
+file: face-toan.svg
+title: 'Notionists: Anh Toàn'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Anh Toàn: a man of 40 with short black hair, glasses and a shirt with pens in the pocket, who holds up a finger and asks the hard question.'
+  vi: 'Hình vẽ nét Anh Toàn: người đàn ông 40 tuổi, tóc đen ngắn, đeo kính, áo sơ mi cài bút ở túi, giơ tay hỏi câu khó.'
+  zh: Anh Toàn（线条画）：四十岁的男人，黑色短发，戴眼镜，衬衫口袋里插着笔，举起手指问难回答的问题。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '27'
+  body: '25'
+  nose: '19'
+  brows: 08
+  eyes: '05'
+  lips: '23'
+  glasses: 08
+sha256: a6cde53b444e89a889bf822d3b7d643ace52f768c68c3cf6f409c04bce740574
+retrieved: '2027-01-01'

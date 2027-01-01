@@ -1,0 +1,32 @@
+id: pt/face-marta-surprised
+file: face-marta-surprised.svg
+title: 'Notionists: Enfermeira Marta'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stethoscope; own drawing of a sheet of paper; own drawing of a hair band
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Enfermeira Marta: a nurse of 45 with short black hair, a white band, a blouse, a stethoscope and a sheet with eleven questions. The face is surprised.'
+  vi: 'Hình vẽ nét Enfermeira Marta: chị y tá 45 tuổi, tóc đen ngắn, cài băng đô trắng, có ống nghe, cầm tờ giấy mười một câu hỏi. Vẻ mặt ngạc nhiên.'
+  zh: Enfermeira Marta（线条画）：四十五岁的护士，黑色短发，系着白色发带，挂着听诊器，拿着一张有十一个问题的纸。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '04'
+  body: '14'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 5e359b0980f217a3c162a4b386e13e0a18b7a15c07b9943e57185cf4c2cafd6d
+retrieved: '2027-01-01'

@@ -43,12 +43,16 @@
 // Devanagari and Khmer: Noto Sans for the text, Baloo 2 and Noto Sans Khmer for titles, Playpen Sans Deva and Fasthand for the hand.
 #let deva(font) = (name: font, covers: regex("[\u{0900}-\u{097f}]"))
 #let khmer(font) = (name: font, covers: regex("[\u{1780}-\u{17ff}]"))
-// A font for Latin letters must not touch a Khmer sign, or a sign before its letter (U+17C1, U+17C2) is an empty circle.
+// A font for Latin letters must not touch a sign of these scripts, or a vowel sign before its letter (U+17C1, U+17C2, U+093F) is an empty circle. Baloo 2 has Devanagari of its own.
+#let latin(font) = (name: font, covers: regex("[^\u{0900}-\u{097f}\u{1780}-\u{17ff}]"))
 #let not-khmer(font) = (name: font, covers: regex("[^\u{1780}-\u{17ff}]"))
-#let sans = (not-khmer("Source Sans 3"), hangul("Noto Sans KR"), deva("Noto Sans Devanagari"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
+#let sans = (latin("Source Sans 3"), hangul("Noto Sans KR"), deva("Noto Sans Devanagari"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
 #let display = (not-khmer("Baloo 2"), hangul("Noto Sans KR"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
-#let hand = (not-khmer("Playpen Sans"), hangul("Poor Story"), deva("Playpen Sans Deva"), khmer("Fasthand"), cjk, "Klee One", "LXGW WenKai GB")
+#let hand = (latin("Playpen Sans"), hangul("Poor Story"), deva("Playpen Sans Deva"), khmer("Fasthand"), cjk, "Klee One", "LXGW WenKai GB")
 #let kana(body) = text(font: ("Klee One", "LXGW WenKai GB"), body)   // Japanese in a book for people who read Chinese
+
+// ！ and ？ before a closing bracket: Typst cuts the right half of the mark. Klee One has the mark in the middle, so it keeps its room as in Japanese, and LXGW WenKai GB gets a little room back.
+#let before-bracket(x) = context if "klee one" in lower(repr(text.font)).split("lxgw").first() { text(lang: "ja", x) } else { text(tracking: 0.12em, x) }
 
 #let line-grey = rgb("#d5dade")
 #let pale(c, p) = color.mix((c, p), (white, 100% - p), space: rgb)
@@ -74,6 +78,7 @@
   set text(font: sans, size: 9.7pt, lang: lang, fill: ink, number-type: "lining")
   set par(leading: 0.58em, spacing: 0.95em, justify: false)
   set list(marker: context text(fill: accent.get(), weight: 700, [•]), indent: 0pt, body-indent: 0.5em, spacing: 0.6em)
+  show regex("[！？]+[」』）》〉】]"): before-bracket
   show regex("[\u{AC00}-\u{D7A3}]+[.,?!]*"): box       // a line does not end inside a Korean word
   show: it => if target == none { it } else {
     tall-book.update(true)
@@ -266,8 +271,18 @@
     let write = signs.filter(k => atoms.at(k).chain == "strokes")
     if write.len() > 0 { signs = write }
     let growth-of(a, b) = signs.filter(k => a <= k and k < b).map(k => atoms.at(k).large.h - atoms.at(k).h).sum(default: 0)
-    let growth = runs.map(g => calc.max(growth-of(g.a, g.k), growth-of(g.k, g.b))).sum(default: 0)
+    let long(a, b) = range(a, b).map(k => atoms.at(k).h + if k > a { atoms.at(k).gap * s } else { 0 }).sum(default: 0)
+    // A sign grows and a word does not, so the second column of a run with large signs can start at another place. `was` is the height of the run before.
+    let after(g, k) = calc.max(long(g.a, k) + growth-of(g.a, k), long(k, g.b) + growth-of(k, g.b))
+    let grow(g) = {
+      if g.kind != "run" or growth-of(g.a, g.b) == 0 { return g }
+      let score(k) = after(g, k) + if k < g.b { column-cut.at(k) } else { 0 }
+      (..g, was: calc.max(long(g.a, g.k), long(g.k, g.b)), k: range(g.a + 1, g.b + 1).fold(g.k, (best, k) => if score(k) < score(best) { k } else { best }))
+    }
+    let larger = segs.map(grow)
+    let growth = larger.filter(g => "was" in g).map(g => after(g, g.k) - g.was).sum(default: 0)
     let large = signs.len() > 0 and signs.len() == atoms.at(signs.first()).of and y + growth < area - 10
+    if large { segs = larger }
     if large { y += growth }
     let gaps(a, b) = range(a + 1, b).filter(k => atoms.at(k).gap > 0).len()
     let units = segs.map(g => if g.kind == "run" { calc.max(gaps(g.a, g.k), gaps(g.k, g.b)) } else { 0 }).sum(default: 0) + 2.5 * (segs.len() - 1)
@@ -288,7 +303,7 @@
             out.push((x: x, y: at * 1mm, w: if g.b == g.a + 1 and one.alone { FULL } else { COL }, body: one.body))
             at += one.h
           }
-          grown = calc.max(grown, gaps(a, b) * more + if large { growth-of(a, b) } else { 0 })
+          grown = calc.max(grown, gaps(a, b) * more + if "was" in g { long(a, b) + growth-of(a, b) - g.was } else { 0 })
         }
         down += grown
       }

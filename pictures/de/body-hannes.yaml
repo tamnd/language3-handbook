@@ -1,0 +1,34 @@
+id: de/body-hannes
+file: body-hannes.svg
+title: 'Notionists: Hannes'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 1584
+height: 1511
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hannes: a man of 51 with short black hair, a thick moustache and an open shirt, who holds up a finger because he is right.'
+  vi: 'Hình vẽ nét Hannes: người đàn ông 51 tuổi, tóc đen ngắn, ria mép rậm, áo sơ mi mở cổ, giơ một ngón tay vì mình đúng.'
+  zh: Hannes（线条画）：五十一岁的男人，黑色短发，浓密的小胡子，敞着衬衫领子，举着一根手指，因为他觉得自己有理。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '53'
+  body: '05'
+  nose: '20'
+  brows: '07'
+  eyes: '05'
+  lips: '24'
+  beard: '10'
+  gesture: pointLongArm
+sha256: 9b873d6f715a25cb7a1a324da3d6a72a0932d343da673913b67066ca2e8edbf2
+retrieved: '2027-01-01'

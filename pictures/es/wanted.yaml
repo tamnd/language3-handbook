@@ -43,3 +43,6 @@ face-nadia: {show: "a drawn computer screen with a sound wave instead of a face,
 face-hilario: {show: "a drawn man of 58 from the Andes of Peru, knitted waistcoat, chalk in his hand, an old telephone at his ear", search: [drawing]}
 face-gonzalo: {show: "a drawn man of 78 from Santiago de Chile, white moustache, scarf, a closed old letter in his hand", search: [drawing]}
 face-celso: {show: "a drawn man of 94 from a village in the centre of Spain, beret, stick, a small bell behind him", search: [drawing]}
+face-iker: {show: "a drawn man of 22, Mexican, short curly hair, a plain hooded sweater, one hand raised to ask something", search: [drawing]}
+face-ximena: {show: "a drawn woman of 21, Mexican, long straight hair, big round glasses, a folder held against her chest, a sorry smile", search: [drawing]}
+face-amparo: {show: "a drawn woman of 26, Spanish, in the year 1941, dark hair pinned up, a plain dress with a white collar, a piece of chalk in her hand", search: [drawing]}

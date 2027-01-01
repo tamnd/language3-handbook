@@ -1,0 +1,32 @@
+id: ja/face-nishimura-surprised
+file: face-nishimura-surprised.svg
+title: 'Notionists: Nishimura'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; drawn in another size; own lines of age; own drawing of a hot mug
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nishimura: a woman of 84 with white hair in a small knot, a patterned summer dress and a cup of tea. The face is surprised.'
+  vi: 'Hình vẽ nét Nishimura: cụ bà 84 tuổi, tóc bạc búi nhỏ, mặc váy hè có hoa văn, cầm tách trà. Vẻ mặt ngạc nhiên.'
+  zh: Nishimura（线条画）：八十四岁的老太太，白发挽成小髻，穿有花纹的夏天裙子，端着一杯茶。表情惊讶。
+people: 'no'
+language: ja
+role: face
+mood: surprised
+options:
+  hair: '29'
+  body: '15'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: e0818d092af2903b7fd65b19ce3859fc294b7b2e18496fdff20a19c3c2b07c49
+retrieved: '2027-01-01'
