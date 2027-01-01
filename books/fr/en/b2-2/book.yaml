@@ -27,3 +27,7 @@ people:
   delmas: {name: Maître Delmas, age: 58, voice: m3, about: "Avocat. Il peut tout prouver, et aussi le contraire. Il a déjà perdu contre une lettre."}
   ines: {name: Inès Carle, age: 32, voice: f4, about: "Elle fait une émission de radio. Elle pose la question, puis elle regarde sa montre."}
   nora: {name: Nora Belkacem, age: 44, voice: f2, about: "Elle est climatologue. Elle dit « pas encore », et ce n'est jamais pour rassurer."}
+  perrin: {name: Madame Perrin, age: 45, voice: f2, about: "Conservatrice au musée de l'Imprimerie, à Lyon. Elle regarde longtemps, puis elle dit ce qu'elle sait. Le reste, elle le garde."}
+  simone: {name: Simone, age: 65, voice: f4, about: "Elle habite au-dessus de la boutique. Elle a passé quarante et un ans à Montréal, et elle en a rapporté une chorale."}
+  fabre: {name: Madame Fabre, age: 51, voice: f2, about: "Elle travaille à la mairie. Elle dit « nous », mais depuis juin, il lui arrive de dire « je »."}
+  pere: {name: Thành, age: 62, voice: m1, about: "Le père de Vy, facteur à Huế. Il répond à la question qu'on lui pose. Ce n'est pas toujours celle qu'on croit."}
