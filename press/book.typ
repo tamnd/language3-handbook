@@ -62,7 +62,8 @@
   show regex("[ạặậẹệịọộợụựỵẠẶẬẸỆỊỌỘỢỤỰỴ]"): set text(bottom-edge: "bounds")
   body
 }
-#let big-type(size, fill: ink, body) = text(font: display, size: size, weight: 800, fill: fill, hyphenate: false, with-marks(body))
+#let tight-type(size, fill: ink, body) = text(font: display, size: size, weight: 800, fill: fill, hyphenate: false, body)      // for the guide, where each page has its own room for the marks
+#let big-type(size, fill: ink, body) = tight-type(size, fill: fill, with-marks(body))
 #let small(body) = text(size: 7.9pt, body)
 
 // These two scripts have signs above and below the line, so a line needs more room below it: `deep` for each script. A text with exact edges keeps them.
