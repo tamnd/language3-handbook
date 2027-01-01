@@ -42,7 +42,7 @@ In unit 17 each one says the same sentence again with *ich*. In unit 18 Jana wri
 
 | Lock | What they think | What is true | Shut in | Open in |
 | --- | --- | --- | --- | --- |
-| *Ihr Brot habe ich gut aufgehoben*, in a letter of Herr Brandt | He has cancelled his Friday loaf. | He has number 42. It stands between his cacti. | 6 | 16 |
+| *Den Vertrag für mein Freitagsbrot habe ich aufgehoben*, in a letter of Herr Brandt | He has cancelled his Friday loaf. | He has kept the small contract in a drawer, and number 42 stands between his cacti. Both are in the next line of the letter. | 6 | 16 |
 | *Die alten Akten wurden alle aufgehoben*, says the chamber on the phone | All files are gone. | All files are there. | 12 | 16 |
 | *H. B.* in the list of the food shelf | Hanna, Heike, Hannes | *Hubert Brandt*. For years all have called him *Herr Brandt*, and nobody has asked for his first name. | 5 | 15 |
 
@@ -95,7 +95,7 @@ Never say that something is a clue.
 
 ## The end
 
-Wednesday 10 June. Jana has found a second and a third letter, and now she reads them to the end. They go to Herr Brandt. There stands number 42. *Ich habe es aufgehoben*, he says. *Abgesagt?* asks Mai. He is a patient man. He drops his glove and picks it up. He opens a drawer with forty years of letters. He takes the order for the Friday loaf, which Jana has crossed out. Three times he says the same word. Mai stands still. Then she says: *Die Akten!* and looks for her telephone.
+Wednesday 10 June. Jana has found a second and a third letter, and now she reads them to the end. They go to Herr Brandt. There stands number 42. *Ich habe es aufgehoben*, he says. *Abgesagt?* asks Mai. He is a patient man. He drops his glove and picks it up. He opens a drawer with forty years of letters. He takes the contract for the Friday loaf, one line long, with the name of Jana under it. Three times he says the same word. Mai stands still. Then she says: *Die Akten!* and looks for her telephone.
 
 Friday 19 June. Mai says it first: *Ich war es. Ich habe es verkauft.* *Das weiß ich*, says Tarek. *Ich auch*, says Herr Kowalski. Then one after the other says a sentence with *ich*. Lotte is the last. *Ich habe einen Brief geöffnet, der nicht für mich war. Ich habe ihn aufgehoben, damit du mitkommst. Ohne ein Wort zu sagen.* Helga says nothing and bakes.
 
@@ -174,9 +174,9 @@ New faces: Tarek, Hanna, Hannes, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
 - The shop door now opens to the outside, and one must pull. Ionuț did it: *Die Ladentür wurde repariert.*
 - The contract of Tarek ended on Tuesday 31 March. He came on Thursday for his tools, and he looks for something better. The notebook of Mai has the word *aufheben*, without a meaning beside it.
 - The shelf in the yard is Hanna Kern's. Hannes Krüger quarrels with her about bananas. In their street are eleven names with H, and Herr Brandt does not live there. Hannes spoke of *ein Herr, dem immer alles zu weich ist*, and nobody asked for his name. Mai was already at Heike's door.
-- The letter of Herr Brandt stands whole in unit 6. He signs *Ihr Brandt*, without a first name. The loaf stands between cactus 20 and 21, and number 17 has grown. He asks for an answer. Jana has crossed out his Friday loaf, and she never saw the letter itself, only the envelope.
+- The letter of Herr Brandt stands whole in unit 6. He signs *Ihr Brandt*, without a first name. The loaf stands between cactus 20 and 21, and number 17 has grown. He has kept the contract for his Friday loaf. He asks for an answer. Jana has crossed out his Friday loaf, and she never saw the letter itself, only the envelope.
 - Jana must not say *wurde* without *von* about the theft, because she did not do it. She says *jemand*.
-- Voices: Frau Berger and Hanna have f3, as Amara has, and Hannes has m1, as Herr Kowalski has. None of them is in one talk with the other person of that voice.
+- Voices: Frau Berger has f3, as Amara has. Hanna has f2, as Jana has, and Hannes has m2, as Ionuț has. None of them is in one talk with the other person of that voice. So Frau Berger and Hanna can talk together, and Herr Kowalski and Hannes too.
 
 ## Sources, opened in December 2026 and January 2027
 
@@ -192,7 +192,7 @@ New faces: Tarek, Hanna, Hannes, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
 
 ## To check before writing
 
-- **The book stands or falls with two sentences.** *Ihr Brot habe ich gut aufgehoben* and *Die alten Akten wurden alle aufgehoben* must be natural for "kept", and a learner must be able to take them for "cancelled". An office would perhaps rather say *aufbewahrt*. Frau Wendt speaks on the phone, so the word of daily life is possible. Somebody who grew up with German must hear both.
+- **The book stands or falls with two sentences.** In *Den Vertrag für mein Freitagsbrot habe ich aufgehoben* both readings are usual German: one cancels a contract, and one keeps a paper. It took the place of *Ihr Brot habe ich gut aufgehoben* in January 2027, because *gut* stands only with "kept", and nobody cancels a loaf. *Die alten Akten wurden alle aufgehoben* means "kept" for each person who grew up with German: DWDS has *Akten aufheben* among its examples. That Mai takes it for "cancelled" is her mistake, as she knows one meaning only. An office would perhaps rather say *aufbewahrt*. Frau Wendt speaks on the phone, so the word of daily life is possible.
 - If the chamber of today has the files of examinations from the spring of 1990. We found no source. Ask, or let Frau Wendt say that they were lucky.
 - How an examination for master bakers worked in the GDR, who sent the result, and if it came by post. We have not read about it. Say only *ein Brief* until somebody has.
 - If a loaf of salt dough lasts for 35 years and one journey, and if a letter can lie in it. Lotte put it in after the baking and shut the hole with dough. A baker who makes show loaves must say so.
