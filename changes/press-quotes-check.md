@@ -1,3 +1,2 @@
 - Fixed: in the books for Chinese speakers, the mark that closes a German quote no longer starts a line.
-- Changed: `press.check` also finds short English lines that an edition forgot, as "discuss a plan". It compares them with the meanings in the books of all languages.
 - Fixed: one English word in Latin B1, book 2, for Vietnamese speakers, and one English line in Spanish A1 for Chinese speakers.
