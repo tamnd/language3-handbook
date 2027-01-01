@@ -11,7 +11,7 @@ narrator: naina
 people:
   tara: {name: तारा, age: 22, voice: f1, about: "Cô từ Leicester sang hai mươi ngày và vẽ hai mươi tấm biển. Giờ cô đọc giỏi, mà lại đọc nhanh quá: cô đọc ra cái mình đang chờ. Cô xin ở lại thêm một tuần."}
   nana: {name: नाना, age: 73, voice: m2, about: "Ông ngoại của Tara, thợ vẽ biển của cả phố. Hôm qua ông cưới vợ. Với ai ông cũng nói *बाद में*, “để sau”, trừ bà Naina."}
-  naina: {name: नैना, age: 66, voice: f3, about: "Tháng này bà học đọc tiếng Hindi, từng chữ một. Khi bà nói *ठीक है*, “được rồi”, là bà biết chuyện gì đấy."}
+  naina: {name: नैना, age: 66, voice: f3, about: "Tháng này bà học đọc tiếng Hindi, từng chữ cái một. Khi bà nói *ठीक है*, “được rồi”, là bà biết chuyện gì đấy."}
   bablu: {name: बबलू, age: 24, voice: m1, about: "Anh pha trà, và anh pha cả tin tức. Có khi tin của anh thành thật, vì anh kể hay quá."}
   munna: {name: मुन्ना, age: 45, voice: m3, about: "Chú bán xoài. Ai hỏi gì, chú cũng tưởng người ta hỏi về xoài."}
   darzii: {name: दर्ज़ी, age: 60, voice: m3, about: "Ông thợ may. Cái gì mai cũng xong."}
