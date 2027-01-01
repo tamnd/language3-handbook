@@ -1,0 +1,32 @@
+name: pt-from-en-b1-2
+target: pt
+learner: en
+level: B1
+own_name: Português
+title: Portuguese for English speakers
+subtitle: Duas passagens de volta
+state: draft
+cover: cover
+# The voices speak the Portuguese of Brazil, as in Belém. Dona Thủy says one Portuguese word at a time, and no voice plays an accent.
+narrator: nazare
+about: "The page asks you in Portuguese, and English stands beside a word that you cannot know. This is the Portuguese of Brazil, as people speak it in the north. Belém, its market and its airport are real. The agency, the radio and all people are invented."
+people:
+  hai: {name: Hải, age: 28, voice: m2, about: "He is a mechanic from Cần Thơ in Vietnam. The Brazilians call him Raí. He has a job, a flat and a question that he has not answered."}
+  thuy: {name: Dona Thủy, age: 55, voice: f4, about: "She is the mother of Hải and Hạnh, and the Brazilians call her Dona Tuí. She learns one Portuguese word in each unit and needs no more."}
+  hanh: {name: Hạnh, age: 30, voice: f2, about: "She is the sister of Hải. When something is wrong, she says that it is nothing."}
+  bia: {name: Bia, age: 10, voice: f1, about: "She has a new notebook, Case 4. She writes down what people want and what they say."}
+  raimundo: {name: Raimundo, age: 70, voice: m1, about: "He was a river pilot. He asks three questions in one breath and thinks that the answer is he."}
+  socorro: {name: Socorro, age: 63, voice: f3, about: "She cooks. She persuades people with soup, and it works."}
+  danilo: {name: Danilo, age: 33, voice: m2, about: "He is the husband of Hạnh and teaches Portuguese. He explains."}
+  nazare: {name: Nazaré, age: 31, voice: f2, about: "She is the mother of Bia and a singer. Her new song is on the radio, and she needs a word of permission for it."}
+  alcides: {name: Seu Alcides, age: 74, voice: m3, about: "He has a guest in his front rooms, a whistle on his shelf and a letter in his pocket."}
+  jussara: {name: Jussara, age: 34, voice: f1, about: "She works at the airline desk in Belém. She says the truth on the one day on which nobody believes it."}
+  feirante: {name: O feirante, age: 42, voice: m1, about: "He sells fish at the market Ver-o-Peso. He knows how to lose a price, and he carries a photo."}
+  lucio: {name: Lúcio, age: 44, voice: m2, about: "He talks on Rádio Toró from eight to ten and often until noon. In this book he discovers the pause."}
+  vizinho: {name: Vizinho, age: 60, voice: m1, about: "He lives above Bia and wants to sleep. He complains about the queue and is the first in it."}
+  gilberto: {name: Seu Gilberto, age: 50, voice: m3, about: "He is an inspector of the city. He tastes the soup only to check it, three times."}
+  renata: {name: Renata, age: 39, voice: f1, about: "She is an engineer and the boss of Hải. She asks for the weak point first."}
+  domingas: {name: Domingas, age: 35, voice: f4, about: "She comes from Luanda and works with Renata. She reads a contract word by word."}
+  candidato: {name: O candidato, age: 27, voice: m1, about: "He wants to be the apprentice. He knows everything, and he is modest."}
+  aline: {name: Aline, age: 19, voice: f2, about: "She is the new apprentice. She asks when she does not know, and she opens the thing."}
+  funcionario: {name: O funcionário, age: 48, voice: m1, about: "He works at the office for papers and signatures. He puts a stamp on the stamp."}
