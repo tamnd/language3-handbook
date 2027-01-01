@@ -1,0 +1,64 @@
+Say who matters to… => 说谁对你很重要，是怎么个重要
+say who somebody is to you => 说一个人跟你是什么关系
+ask a personal question,… => 问一个私人问题，也听出没说的话
+join two short sentences… => 把两个短句连成一句
+A newspaper: a star,… => 报上说：明星，星期六，据说。
+Your friend has a cough.… => 你的朋友在咳嗽。给他一个建议。
+Old hats are sold here. => 这儿卖旧帽子。
+You want him to speak. => 你要他说话。
+*Chi è la persona a cui pensi di più?* => a cui pensi di più = 你最常想到的
+*Beh, mia madre. È la… => con cui ho litigato = 我跟她吵过架的
+*Nessuno. Un attimo ... L'uomo… => di cui non so niente = 我对他一无所知的
+*Un regista, a cui dovevo… => a cui dovevo dire = 我本来要告诉他的
+the neighbour => 邻居
+(koh-eh-TAH-neh-oh) => (ko-e-TA-ne-o)
+someone of the same age => 同龄人
+(TEE-mee-doh) => (TI-mi-do)
+shy => 害羞的
+close, attached => 亲近的，有感情的
+(kohm-pah-NYEE-ah) => (kom-pa-NI-a)
+the company => 陪伴
+the affection => 感情，爱意
+(soh-lee-TOO-dee-neh) => (so-li-TU-di-ne)
+the loneliness => 孤独
+the trust => 信任
+to grow fond of => 喜欢上，处出感情
+to share => 分享，合用
+the relationship => 关系
+to see often; to attend => 常来往；上（学）
+the marriage, the wedding => 婚姻；婚礼
+to separate => 分手，分居
+the woman => 女人
+with whom => 跟她
+I talk => 我说话
+What you say is true. => 你说的是真的。
+*No, uno con cui parlo… => uno con cui = 一个我跟他……的人; in fila = 排队的时候
+*Lui dice "Buonasera". Il… => il resto = 剩下的; così lontano = 那么远
+*Fila G, posto sette.* => la fila = 排; il posto = 座位
+*Allora è uno a cui… => a cui piace = 喜欢……的
+*Cui* is *KOO-ee*,… => *Cui* 念 *KU-i*，很快，两个音连成一个。前面不要停。
+What they don't say => 他们没说出口的
+*La farmacista pensava a… => una coetanea = 一个同龄的女友; smettere, smesso = 停止，不再
+*Sconti parlava del suo… => senza rumore = 悄无声息; il metro = 卷尺
+*Il vigile si era affezionato… => affezionarsi a = 喜欢上; una multa = 一张罚单
+She's a neighbour I trust. => 她是一位我信得过的邻居。
+What you say is true. (*tu*) => 你说的是真的。（*tu*）
+They separated last year. => 他们去年分手了。
+We need a bit of company. => 需要有人陪一陪。（*ci vuole*）
+You should tell him… => 你应该把这件事告诉他。（*tu*）
+He'll be about sixty,… => 他大概六十岁，很害羞。
+Love, by microphone => 拿着话筒问爱情
+In 1963 the director… => 1963 年，导演帕索里尼拿着话筒走遍意大利，问人们怎么看爱情和性。这部纪录片叫 *Comizi d'amore*。
+say who somebody is to me => 说一个人跟我是什么关系
+ask who matters => 问谁最重要
+agree with somebody => 同意别人的话
+Italian Wikipedia, [Comizi d'amore](https://it.wikipedia.org/wiki/Comizi_d%27amore). => 意大利语维基百科：[Comizi d'amore](https://it.wikipedia.org/wiki/Comizi_d%27amore).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: La donna che parlo con lei.
+yes: La donna con cui parlo.
+why: “我跟她聊天的那个女人”，中文留着“她”。意大利语不留，“跟谁”变成 *con cui*，放在前面。
+:::
