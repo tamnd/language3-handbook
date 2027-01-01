@@ -22,3 +22,12 @@ people:
   dingyi: {name: 丁一 Dīng Yī, age: 35, voice: m1, about: "The editor. The book is ready for the printer, and then there is a new last chapter."}
   landlord: {name: 方东 Fāng Dōng, age: 49, voice: m2, about: "He owns the house and three lifts. He never throws a thing away, and now everybody is glad about it."}
   visitor: {name: 客人 kèrén, voice: m2}
+  wei: {name: 韦护士长 Wéi hùshizhǎng, age: 84, voice: f3, about: "She was head nurse of a hospital in Nanning. She hears with one ear, and she knows a whole register by heart."}
+  clerk: {name: 职员 zhíyuán, voice: f2}
+  show: {name: 沈编导 Shěn biāndǎo, age: 43, voice: f2, about: "She makes a programme for lost families. Her voice is warm, and her plan has minutes and seconds."}
+  karen: {name: 凯伦 Kǎilún, age: 61, voice: f1, about: "The mother of 林美. She speaks no Chinese, and this has never stopped her."}
+  david: {name: 大卫 Dàwèi, age: 64, voice: m2, about: "The father of 林美. He learned one Chinese sentence in 2002, and he still uses it."}
+  grandma: {name: 奶奶 nǎinai, age: 86, voice: f3, about: "The grandmother of 林美. Her suitcase holds eleven kilos of chocolate and one dress."}
+  guard: {name: 保安 bǎo'ān, voice: m1}
+  waiter: {name: 服务员 fúwùyuán, voice: m1}
+  police: {name: 民警 mínjǐng, voice: m2}

@@ -1,0 +1,56 @@
+Look back, and write… => Nhìn lại, và chỉ viết điều có thật
+read an article and… => đọc một bài báo và tìm ra nguồn tin
+part a fact from an opinion => tách sự thật ra khỏi ý kiến
+write a short report => viết một bản tin ngắn
+test units 1 to 5 => kiểm tra từ bài 1 đến bài 5
+You don't think that… => Bạn không nghĩ điều đó là thật.
+It may rain. => Có thể trời sẽ mưa. Nói với *possible*.
+He said that she was right. => Anh ấy nói là cô ấy đúng.
+Two years ago you lived… => Hai năm trước bạn sống ở Lyon.
+the front page => trang nhất
+a woman who lives there => một phụ nữ sống ở đó
+close to the matter => nắm rõ vụ việc
+a newspaper => tờ báo
+an article => bài báo
+a title, a headline => nhan đề, tít báo
+(ÜN) => (ÜN)
+to publish => đăng, xuất bản
+a reader => bạn đọc
+a line under a picture;… => dòng chú thích dưới ảnh; cũng là truyền thuyết
+a fact => sự thật, việc có thật
+an opinion => ý kiến
+to check => kiểm tra
+a mistake => lỗi, chỗ sai
+to say that news is false => cải chính, nói là tin sai
+what a witness tells => lời kể của nhân chứng
+a paragraph => đoạn văn
+to sum up => tóm tắt
+to quote => trích dẫn, dẫn lời
+exact => chính xác
+She had kept the letter. => Cô ấy đã giữ con chữ từ trước.
+He said that it was… => Anh ấy nói nó là của ở đây.
+According to Hélène,… => Theo Hélène thì nó là của Hy Lạp.
+We must check. => Chúng ta phải kiểm tra.
+I don't think it's true. => Tôi không nghĩ đó là thật.
+be worth => đáng giá
+check => kiểm tra
+From sure to not sure,… => Càng không chắc, nói càng nhỏ.
+It's short => Ngắn thế
+on the floor => dưới đất
+The day before, he… => Hôm trước đó, anh ấy đã kiểm tra mọi thứ.
+She said that the headline… => Cô ấy nói là cái tít sai.
+I don't think that… => Tôi không nghĩ đó là một lỗi.
+The dog that was run over => Con chó bị xe cán
+Small news, such as… => Tin nhỏ, như chuyện mất xe đạp, gọi là _les chiens écrasés_, “chó bị xe cán”. Nhà báo trẻ hay bắt đầu từ đó. Báo tiếng Việt cũng có tin “xe cán chó”.
+say what had happened before => nói chuyện đã xảy ra từ trước đó
+pass on what somebody said => thuật lại lời người khác
+say that I doubt it => nói là tôi nghi ngờ
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Tu faut vérifier l'adresse.
+yes: Il faut que tu vérifies l'adresse.
+why: Tiếng Việt nói “bạn phải”, nên dễ bắt đầu bằng *tu*. Nhưng *faut* chỉ đi với *il*. “Bạn” đứng sau *que*.
+:::
