@@ -35,3 +35,5 @@ people:
   surdus: {name: Surdus, age: 55, voice: m2, about: "He keeps an inn at Huesca. His name means deaf. He hears every word, and above all numbers."}
   sobrius: {name: Sōbrius, age: 22, voice: m2, about: "A student on the road. His name means sober. In this tavern it is true."}
   pura: {name: Pūra, age: 50, voice: f3, about: "She keeps a tavern on the Rhine. Her name means pure. Her wine is mostly rain."}
+  mundus: {name: Mundus, age: 19, voice: m1, about: "A student at Durham. His name means clean. His thumb says something else."}
+  lenis: {name: Lēnis, age: 60, voice: m2, about: "He guards the bishop's books. His name means gentle. He has never been gentle with a wet thumb."}
