@@ -1,0 +1,64 @@
+Say who matters to… => Nói ai quan trọng với bạn, và vì sao
+say who somebody is to you => nói một người là gì với bạn
+ask a personal question,… => hỏi một câu riêng tư, và nghe ra điều người ta không nói
+join two short sentences… => ghép hai câu ngắn thành một
+A newspaper: a star,… => Báo viết: một ngôi sao, thứ Bảy, nghe nói thế.
+Your friend has a cough.… => Bạn của bạn bị ho. Khuyên anh ấy một câu.
+Old hats are sold here. => Ở đây bán mũ cũ.
+You want him to speak. => Bạn muốn anh ấy nói.
+*Chi è la persona a cui pensi di più?* => a cui pensi di più = mà bạn nghĩ đến nhiều nhất
+*Beh, mia madre. È la… => con cui ho litigato = mà tôi đã cãi nhau
+*Nessuno. Un attimo ... L'uomo… => di cui non so niente = mà tôi chẳng biết gì về ông ấy
+*Un regista, a cui dovevo… => a cui dovevo dire = mà tôi phải nói với ông ấy
+the neighbour => hàng xóm
+(koh-eh-TAH-neh-oh) => (kô-ê-TA-nê-ô)
+someone of the same age => người cùng tuổi
+(TEE-mee-doh) => (TI-mi-đô)
+shy => nhút nhát
+close, attached => gắn bó
+(kohm-pah-NYEE-ah) => (kôm-pa-NHI-a)
+the company => sự có mặt của người khác; *fare compagnia*: ngồi với ai cho vui
+the affection => tình cảm, sự quý mến
+(soh-lee-TOO-dee-neh) => (xô-li-TU-đi-nê)
+the loneliness => sự cô đơn
+the trust => lòng tin
+to grow fond of => dần dần quý mến
+to share => chia sẻ, dùng chung
+the relationship => mối quan hệ
+to see often; to attend => hay gặp, chơi với; theo học
+the marriage, the wedding => cuộc hôn nhân; đám cưới
+to separate => chia tay, ly thân
+the woman => người phụ nữ
+with whom => mà … với
+I talk => tôi nói chuyện
+What you say is true. => Điều bạn nói là đúng.
+*No, uno con cui parlo… => uno con cui = một người mà tôi … với; in fila = lúc xếp hàng
+*Lui dice "Buonasera". Il… => il resto = phần còn lại; così lontano = xa thế
+*Fila G, posto sette.* => la fila = hàng ghế; il posto = chỗ ngồi
+*Allora è uno a cui… => a cui piace = thích
+*Cui* is *KOO-ee*,… => *Cui* đọc là *KU-i*, nhanh, gần như vần “ui” của ta. Trước nó không dừng.
+What they don't say => Điều họ không nói
+*La farmacista pensava a… => una coetanea = người bạn cùng tuổi; smettere, smesso = thôi, ngừng
+*Sconti parlava del suo… => senza rumore = không ồn ào; il metro = cái thước dây
+*Il vigile si era affezionato… => affezionarsi a = quý mến; una multa = một lần phạt tiền
+She's a neighbour I trust. => Cô ấy là một người hàng xóm mà tôi tin.
+What you say is true. (*tu*) => Điều bạn nói là đúng. (*tu*)
+They separated last year. => Họ chia tay năm ngoái.
+We need a bit of company. => Cần có người ở bên một chút. (*ci vuole*)
+You should tell him… => Bạn nên nói với anh ấy điều đó. (*tu*)
+He'll be about sixty,… => Ông ấy chắc khoảng sáu mươi, và nhút nhát.
+Love, by microphone => Hỏi chuyện yêu qua micro
+In 1963 the director… => Năm 1963, đạo diễn Pier Paolo Pasolini cầm micro đi khắp nước Ý. Ông hỏi người ta nghĩ gì về tình yêu và tình dục. Bộ phim tài liệu đó tên là *Comizi d'amore*.
+say who somebody is to me => nói một người là gì với tôi
+ask who matters => hỏi ai là người quan trọng
+agree with somebody => đồng ý với một người
+Italian Wikipedia, [Comizi d'amore](https://it.wikipedia.org/wiki/Comizi_d%27amore). => Wikipedia tiếng Ý, [Comizi d'amore](https://it.wikipedia.org/wiki/Comizi_d%27amore).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: La donna che io parlo.
+yes: La donna con cui parlo.
+why: “Người mà tôi nói chuyện” bỏ được chữ “với”. Tiếng Ý không bỏ *con*. Nó đứng trước *cui*.
+:::

@@ -1,1 +1,0 @@
-- Added: units 1 to 6 of the third Portuguese book for Vietnamese speakers.
