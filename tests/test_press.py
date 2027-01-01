@@ -387,6 +387,11 @@ class Pages(unittest.TestCase):
         self.assertLess(abs(x3 - x1), 3)
         self.assertGreater(y4, y3 + 5)
 
+    def test_a_latin_font_has_no_khmer_sign(self):
+        """A Latin font with an empty circle for a vowel sign would put the sign before the wrong letter."""
+        code = '#for x in (sans, display, hand) [#metadata(("\u{17c1}", "\u{1780}", "a").map(y => y.contains(x.at(0).covers))) <x>]'
+        self.assertEqual(self.typst(code), [[False, False, True]] * 3)
+
     def test_a_tone_mark_has_room_below_the_label(self):
         """The mark on a capital vowel stands above the line, so its title starts lower."""
         plain, tall = self.typst('#context for x in ([Y kien], [Ý kiến]) [#metadata(under-label(2.6mm, 19pt, x).pt()) <x>]')

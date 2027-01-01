@@ -4,5 +4,7 @@
 - Fixed: in a note, a menu, a ticket, a chat and a sign, a long second part does not go over the first part, and the meaning of a word stands below the text and does not make the text narrow.
 - Fixed: in the EPUB, an instruction in the language that the book teaches has the mark of that language, so a voice reads it well.
 - Fixed: a colon in a goal or a title does not stop the build.
+- Fixed: a Khmer vowel sign that stands before its letter, as in *តែ*, has no empty circle.
+- Fixed: a mark after a word with a reading stays on the line of the word.
 - Changed: the last parts of a book start on the page before if that page is nearly empty, and a page with much free room has more room between its parts.
 - Added: the check of the lessons names the line of a ladder with more than three parts, a goal or a title with a colon and no quotes, an item with its number two times, and a line for the Korean voice with Latin letters.

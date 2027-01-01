@@ -43,9 +43,11 @@
 // Devanagari and Khmer: Noto Sans for the text, Baloo 2 and Noto Sans Khmer for titles, Playpen Sans Deva and Fasthand for the hand.
 #let deva(font) = (name: font, covers: regex("[\u{0900}-\u{097f}]"))
 #let khmer(font) = (name: font, covers: regex("[\u{1780}-\u{17ff}]"))
-#let sans = ("Source Sans 3", hangul("Noto Sans KR"), deva("Noto Sans Devanagari"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
-#let display = ("Baloo 2", hangul("Noto Sans KR"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
-#let hand = ("Playpen Sans", hangul("Poor Story"), deva("Playpen Sans Deva"), khmer("Fasthand"), cjk, "Klee One", "LXGW WenKai GB")
+// A font for Latin letters must not touch a Khmer sign, or a sign before its letter (U+17C1, U+17C2) is an empty circle.
+#let not-khmer(font) = (name: font, covers: regex("[^\u{1780}-\u{17ff}]"))
+#let sans = (not-khmer("Source Sans 3"), hangul("Noto Sans KR"), deva("Noto Sans Devanagari"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
+#let display = (not-khmer("Baloo 2"), hangul("Noto Sans KR"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
+#let hand = (not-khmer("Playpen Sans"), hangul("Poor Story"), deva("Playpen Sans Deva"), khmer("Fasthand"), cjk, "Klee One", "LXGW WenKai GB")
 #let kana(body) = text(font: ("Klee One", "LXGW WenKai GB"), body)   // Japanese in a book for people who read Chinese
 
 #let line-grey = rgb("#d5dade")
@@ -94,7 +96,7 @@
   let w = calc.max(measure(r).width + 0.28em.to-absolute(), own)     // two readings do not touch
   let up = if base.contains(tall-script) { 0.34em } else { 0em }       // signs above the headline or above a Khmer consonant
   if after == none { return box(width: w, inset: (top: 0.62em + up), { place(top + center, dy: -0.7em - up, r); align(center, base) }) }
-  let end = (w + own) / 2 + measure(after).width      // the marks after the word stay at the word, also under a wide reading
+  let end = (w - own) / 2 + measure({ base; after }).width + 0.1pt      // the marks after the word stay at the word, also under a wide reading
   box(width: calc.max(w, end), inset: (top: 0.62em + up), { place(top + left, dy: -0.7em - up, box(width: w, align(center, r))); h((w - own) / 2); base; after })
 }
 #let label(body, fill: none) = context text(size: 8.2pt, weight: 700, fill: if fill == none { accent.get() } else { fill }, body)
