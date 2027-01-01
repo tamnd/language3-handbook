@@ -1,0 +1,23 @@
+id: km/word-tuuk
+file: word-tuuk.svg
+title: 'Phosphor: sailboat'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a sailing boat.'
+  vi: 'Biểu tượng: một chiếc thuyền buồm.'
+  zh: 图标：一艘帆船。
+people: 'no'
+language: km
+role: icon
+sha256: da024b6543b2cb8aa1a5ddeedc7c5daf2c62296b685edca3f407a659207456cf
+retrieved: '2026-12-30'

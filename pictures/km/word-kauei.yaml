@@ -1,0 +1,23 @@
+id: km/word-kauei
+file: word-kauei.svg
+title: 'Phosphor: chair'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a chair.'
+  vi: 'Biểu tượng: một cái ghế.'
+  zh: 图标：一把椅子。
+people: 'no'
+language: km
+role: icon
+sha256: 1585c5e5091cba4bba2342924259d675b1ed8e010929e4864ae7b1e3faf50cee
+retrieved: '2026-12-30'
