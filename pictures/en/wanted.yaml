@@ -14,3 +14,4 @@ face-vivian: {show: "a drawn Vietnamese American actress of 29 with long hair an
 face-diane: {show: "a drawn American woman of 71 with white curly hair, glasses and a cardigan", search: [drawing]}
 face-whitlock: {show: "a drawn American newspaper editor of 79 with white hair, a bow tie, an old suit and a hat in his hand", search: [drawing]}
 face-gus: {show: "a drawn Greek American shopkeeper of 66 with a gray mustache, a work apron and a pencil behind his ear", search: [drawing]}
+face-quinn: {show: "a drawn American professor of 58, a Black woman with short gray hair, big earrings and a long scarf, who listens with her head to one side", search: [drawing]}

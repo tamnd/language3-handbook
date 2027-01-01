@@ -26,3 +26,4 @@ people:
   kofi: {name: Kofi, voice: m3}
   bell: {name: Mrs. Bell, voice: f1}
   hart: {name: Mr. Hart, voice: m2}
+  quinn: {name: Dr. Quinn, age: 58, voice: f1, about: "She teaches language at the college on the hill. She hears where people come from, and she doesn't say it. She hears who wrote a letter, too."}
