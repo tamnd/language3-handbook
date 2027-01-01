@@ -1,0 +1,32 @@
+# A letter for a job
+
+## Jobs
+lawyer (/ˈlɔɪər/) | His mother would like him to be a lawyer.
+writer (/ˈraɪtər/) | I'd like to be a writer.
+secretary (/ˈsekrəteri/) | The secretary opened my letter.
+musician (/mjuˈzɪʃən/) | The musicians practice every day.
+photographer (/fəˈtɑːɡrəfər/) | They're looking for a photographer.
+
+## The letter
+information (/ˌɪnfərˈmeɪʃən/) | I'd like some information, please.
+envelope (/ˈenvəloʊp/) | I wrote the address on the envelope.
+signature (/ˈsɪɡnətʃər/) | Your signature goes here.
+dictionary (/ˈdɪkʃəneri/) | Is that word in your dictionary?
+
+## The company
+employee (/ɪmˈplɔɪiː/) | The company has ninety employees.
+department (/dɪˈpɑːrtmənt/) | She works in the sales department.
+university (/ˌjuːnɪˈvɜːrsəti/) | He teaches at a university.
+
+## You
+improve (/ɪmˈpruːv/) | I'd like to improve my English.
+successful (/səkˈsesfəl/) | She's a successful engineer.
+helpful (/ˈhelpfəl/) | Thank you! You were very helpful.
+
+? fill
+1. The letter is ready. Put it in an ___ and send it. = envelope
+2. You forgot your ___ at the end of the letter. = signature
+3. I don't know this word. Do you have a ___? = dictionary
+4. My English is bad. I'd like to ___ it. = improve
+5. I love my camera, so I'd like to be a ___. = photographer
+6. She has two book ideas a day. She's a ___. = writer
