@@ -13,10 +13,10 @@ people:
   hilara: {name: Hilara, age: 45, voice: f2, about: "Quán là của bà. Tên bà nghĩa là vui vẻ. Bà mới cười có một lần, và bà đang giấu một chuyện."}
   albus: {name: Albus, age: 9, voice: m1, about: "Nó là con quạ, nghe gì nói nấy, toàn vào lúc không nên nói. Tên nó nghĩa là trắng. Nó đen thui."}
   verus: {name: Vērus, age: 30, voice: m2, about: "Anh trai của Fēlīx, bán dầu ô liu. Tên anh nghĩa là thật. Nợ thì anh trả xong rồi, giờ anh thích nói chuyện thời tiết."}
-  lentulus: {name: Lentulus, age: 11, voice: m1, about: "Cậu bé đường phố ở Rōma, ngõ nào cũng thuộc. Tên cậu nghĩa là hơi chậm. Chẳng ai nói nhanh hơn cậu."}
-  festus: {name: Fēstus, age: 52, voice: m2, about: "Ông có một nhà trọ ở Rōma. Tên ông nghĩa là vui như hội. Phòng nào cũng đầy chuột, còn ông thì mất ngủ."}
+  lentulus: {name: Lentulus, age: 11, voice: m1, about: "Cậu bé đường phố ở Rome, ngõ nào cũng thuộc. Tên cậu nghĩa là hơi chậm. Chẳng ai nói nhanh hơn cậu."}
+  festus: {name: Fēstus, age: 52, voice: m2, about: "Ông có một nhà trọ ở Rome. Tên ông nghĩa là vui như hội. Phòng nào cũng đầy chuột, còn ông thì mất ngủ."}
   argus: {name: Argus, age: 35, voice: m1, about: "Anh trông quần áo ở nhà tắm. Anh trùng tên với người khổng lồ có một trăm con mắt. Anh có hai con, và nhắm cả hai."}
-  clemens: {name: Clēmēns, age: 48, voice: m2, about: "Thầy giáo ở Rōma. Tên thầy nghĩa là hiền lành. Cách một con phố vẫn nghe thầy quát."}
+  clemens: {name: Clēmēns, age: 48, voice: m2, about: "Thầy giáo ở Rome. Tên thầy nghĩa là hiền lành. Cách một con phố vẫn nghe thầy quát."}
   prudens: {name: Prūdēns, age: 8, voice: m1, about: "Cậu bé đi học. Tên cậu nghĩa là khôn ngoan. Cậu trả lời trước, nghĩ sau."}
   valens: {name: Valēns, age: 55, voice: m2, about: "Ông đi lính hai mươi lăm năm. Tên ông nghĩa là khoẻ mạnh. Ông sổ mũi đã hai mươi năm nay."}
   pulcher: {name: Pulcher, age: 41, voice: m1, about: "Anh bán quần áo ở chợ Neāpolis. Tên anh nghĩa là đẹp. Gặp ai anh cũng khen đẹp, và anh khen mình trước."}
