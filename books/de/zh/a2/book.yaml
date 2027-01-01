@@ -24,10 +24,12 @@ people:
   vermieter: {name: Vermieter, voice: m2, about: "有房间出租的先生。他说房间很安静。"}
   berger: {name: Frau Berger, voice: f3, about: "她在这里买了五十年面包，知道 Lotte 为什么走。"}
   otto: {name: Herr Otto, voice: m1, about: "排队时站在 Berger 太太后面。他知道得更清楚。"}
-  stimme: {name: Stimme, voice: f4, about: "电话里一个和气的声音。"}
+  stimme: {name: Stimme, voice: f5, about: "电话里一个和气的声音。"}
   schalter: {name: Am Schalter, voice: m2, about: "售票窗口的先生。一个号，一个问题，一个回答。"}
   zug: {name: Stimme im Zug, voice: f2, about: "火车上的广播。永远和气，也永远晚点。"}
   fahrer: {name: Busfahrer, voice: m1, about: "末班公交车的司机。他喜欢喝热咖啡。"}
   ueli: {name: Ueli, age: 70, voice: m1, about: "苏黎世人，在维也纳住了很久。他跟 Lotte 打牌，他的 Velo 从来不上锁。"}
   verkaeuferin: {name: Verkäuferin, voice: f2, about: "在维也纳卖面包。袋子有两个说法，她都懂，可她只听得见一个。"}
-  lotte: {name: Lotte, age: 80, voice: f4, about: "Lotte Lindner，在维也纳住了 35 年。她吃什么都嫌咸，而且从来不先写信。"}
+  lotte: {name: Lotte, age: 80, voice: f5, about: "Lotte Lindner，在维也纳住了 35 年。她吃什么都嫌咸，而且从来不先写信。"}
+  brandt: {name: Herr Brandt, age: 72, voice: m2, about: "面包店的房东。他写信一写就是三页，而且怕电话。"}
+  lehrerin: {name: Lehrerin, voice: f2, about: "面包师学校的老师。她要的是一个数字。"}
