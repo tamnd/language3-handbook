@@ -1,1 +1,0 @@
-- Fixed: in the second Spanish B2 book, exercises that had two right answers, a few unnatural lines and a number that came too often. The book now explains about 165 more words to understand, and more of its new words come back in later units.
