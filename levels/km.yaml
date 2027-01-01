@@ -1,0 +1,229 @@
+# Khmer. We found no official examination of Khmer with CEFR levels, so f1 to f3 are our own levels. f1 is near A1, f2 is near A2 and f3 is near B1
+# The languages with f-levels: levels/README.md. f2 and f3 are a plan. From f3 only people write the books, and they add points before the first unit
+# The school plan of Vietnam for Khmer (Circular 34/2020) has the grades 1 to 12 for children who already speak Khmer. Nobody compared it with this file yet, so `beside` is empty
+# How to read this file: levels/README.md. The lines are ours. They copy no list of an examination.
+# The order of the points is our own plan. Sources: Basic Khmer (Vathanak Sok, Michigan State University Libraries), and Wikipedia, Khmer grammar
+target: km
+highest: f3
+levels:
+  f1:
+    name: "first level"
+    size: {books: 1, units: 20, words: {use: 240, know: 500}}
+    beside: []
+    can:
+      listen:
+        f1-hear-slow: "Follow a slow, clear voice that speaks about names, things and places near you."
+        f1-hear-numbers: "Catch a price, an hour or a number."
+        f1-hear-request: "Do what a short polite request or a direction asks."
+      read:
+        f1-read-sign: "Read a short sign aloud, and find the word that you need."
+        f1-read-menu: "Choose from a short menu or a price list."
+        f1-read-message: "Understand a short message: who, when and where."
+        f1-read-story: "Follow a very short story with a gloss for each new word."
+      talk:
+        f1-greet: "Say hello, and say yes and thank you politely."
+        f1-name: "Say your name and ask for a name."
+        f1-ask-thing: "Ask what a thing is, and say what it is not."
+        f1-order: "Order food and drink, and refuse politely."
+        f1-buy: "Ask for a price, understand it, and say that it is too much."
+        f1-ask-where: "Ask where a thing, a person or a place is."
+        f1-way: "Ask the way and follow a short answer."
+        f1-clock: "Ask and say the hour, and say today, tomorrow and yesterday."
+        f1-likes: "Say what you like, and ask the other person."
+        f1-invite: "Invite a person, accept, and say sorry."
+        f1-ill: "Say what hurts, and ask for a doctor or medicine."
+        f1-repair: "Say that you do not understand, and ask for it again."
+      tell:
+        f1-tell-self: "Say in a few sentences who you are, what you do and what you learn."
+        f1-tell-family: "Say who is in your family."
+        f1-tell-day: "Say what you do every day."
+        f1-tell-thing: "Say what a thing is like: its size, its colour, and if it is good."
+        f1-tell-place: "Say what is where in a room, on a boat or in a street."
+      write:
+        f1-write-sign: "Write a label or a short sign by hand in Khmer letters."
+        f1-write-note: "Write a note of three or four short sentences."
+        f1-write-name: "Write your own name in Khmer letters."
+    points:
+      f1-no-endings: "No word changes its form: ខ្ញុំ​ឈ្មោះ​ឡាន។"
+      f1-chea: "ជា between two things: នេះ​ជា​ទូក។"
+      f1-avey: "អ្វី for what, at the place of the answer: នេះ​ជា​អ្វី?"
+      f1-number: "The number after the thing: ចេក​ពីរ។"
+      f1-min-te: "No in two parts: ខ្ញុំ​មិន​ឃ្លាន​ទេ។"
+      f1-te-question: "ទេ at the end makes a yes or no question: ឆ្ងាញ់​ទេ?"
+      f1-mean: "មាន for have and for there is: ខ្ញុំ​មាន​ទូរស័ព្ទ។"
+      f1-ponman: "ប៉ុន្មាន for how many and how much: ថ្លៃ​ប៉ុន្មាន?"
+      f1-polite-order: "A polite request with សូម: សូម​ស្ដាប់។"
+      f1-who: "អ្នកណា for who."
+      f1-nov-na: "នៅ​ឯណា for where, and the small words of place: លើ, ក្នុង, ក្រោម, ក្បែរ។"
+      f1-adjective: "The quality after the thing, and without ជា: ទូ​នេះ​ធំ។"
+      f1-time: "The time at the start or at the end, and the verb stays: ស្អែក ខ្ញុំ​ទៅ។"
+      f1-verbs-row: "Two verbs in a row: ខ្ញុំ​ទៅ​រៀន។"
+      f1-of: "The owner after the thing, with របស់ or without it: តុ​របស់​ខ្ញុំ។"
+      f1-kin-words: "Words of the family for I and you: តា, យាយ, បង, ប្អូន។"
+      f1-like-do: "ចូលចិត្ត before a thing or a verb: ខ្ញុំ​ចូលចិត្ត​ច្រៀង។"
+      f1-want-do: "ចង់ before a verb: ខ្ញុំ​ចង់​ទៅ។"
+      f1-dont: "កុំ for do not: កុំ​ទៅ!"
+      f1-now: "What happens now, with កំពុង: តា​កំពុង​គេង។"
+      f1-will: "What will be, with នឹង: ខ្ញុំ​នឹង​ទៅ។"
+      f1-done: "ហើយ at the end for done, and between two sentences for and then."
+      f1-why: "ហេតុអ្វី and ព្រោះ for why and because."
+      f1-join: "និង, ប៉ុន្តែ, ហើយ and ដែរ to join."
+    topics:
+      - "greeting and names"
+      - "market and fruit"
+      - "food and drink"
+      - "a boat and its things"
+      - "prices and money"
+      - "telephone"
+      - "looks and clothes"
+      - "hours and days"
+      - "daily work"
+      - "family and words of respect"
+      - "songs"
+      - "races and rivers"
+      - "the way"
+      - "body and health"
+      - "weather"
+      - "plans"
+      - "colours"
+      - "the water festival"
+    sound:
+      - "t, k, p and ch without a puff and with one"
+      - "two rows of consonants, and the vowels that they change"
+      - "b and p, d and t"
+      - "a long and a short vowel: មាន, មាន់"
+      - "s at the end, which people say as h, and r at the end, which people do not say"
+      - "ny and ng, also at the start of a word"
+      - "two consonants at the start of a word"
+    script:
+      - "the consonants of daily words by unit 11, a few in each unit, each one with its row"
+      - "the vowel signs, and the most frequent consonants below the line"
+      - "the small marks above, and the ten digits"
+      - "the round letters of titles, only to recognise them"
+  f2:
+    name: "second level"
+    size: {books: 1, units: 24, words: {use: 560, know: 1100}}
+    beside: []
+    can:
+      listen:
+        f2-hear-talk: "Follow a talk about daily things between two people who speak clearly."
+        f2-hear-announce: "Catch the main point of an announcement."
+      read:
+        f2-read-notice: "Read a notice, a ticket and a form."
+        f2-read-story: "Read a story of one page with a little help."
+      talk:
+        f2-talk-plan: "Make a plan with others, change it and say sorry."
+        f2-talk-need: "Say what you must do and what you need."
+        f2-talk-respect: "Choose the right word for I, you and eat for a person of another age."
+        f2-talk-problem: "Say that something is broken or lost, and ask for help."
+      tell:
+        f2-tell-past: "Tell what happened yesterday or on a journey."
+        f2-tell-compare: "Compare two things or two places."
+      write:
+        f2-write-message: "Write a message to a friend and a polite note to a stranger."
+        f2-write-story: "Write a few connected sentences about something that happened."
+    points:
+      f2-past: "What happened, with បាន before the verb, and with words of time alone."
+      f2-done-or-not: "Done or not yet: ហើយ​ឬ​នៅ? and មិន​ទាន់... ទេ។"
+      f2-used-to: "ធ្លាប់ for something that a person once did or knows."
+      f2-can: "Can: អាច before the verb, and បាន after it."
+      f2-must: "ត្រូវ for must, and គួរ for should."
+      f2-compare: "Compare with ជាង and ជាង​គេ: ឆ្មា​ធំ​ជាង​កណ្ដុរ។"
+      f2-counters: "The counting word after the number: for people, animals, machines and books."
+      f2-pronouns: "I and you by age and respect, and when a name takes their place."
+      f2-respect-verbs: "One action, many verbs: words for eat and sleep for other people."
+      f2-when: "ពេល and ពេល​ដែល for when."
+      f2-if: "បើ and ប្រសិនបើ for if."
+      f2-give: "ឲ្យ for give, for let, and for the purpose."
+      f2-time-of-way: "ទៅ, មក, ឡើង and ចុះ after another verb for the direction."
+    topics:
+      - "journeys on water and on the road"
+      - "home and repairs"
+      - "work and hospital"
+      - "food and recipes"
+      - "feasts"
+      - "friends and telephone"
+      - "sport"
+      - "school"
+    sound:
+      - "speed, and the first syllable that becomes short in speech"
+      - "the speech of Phnom Penh, only for the ear"
+    script:
+      - "all consonants below the line, and the rare vowels at the start of a word"
+      - "the spelling of words from Pali and Sanskrit that is longer than their sound"
+      - "a line without marks between the words"
+  f3:
+    name: "third level"
+    size: {books: 2, units: 36, words: {use: 1200, know: 2500}}
+    beside: []
+    can:
+      listen:
+        f3-hear-talk: "Follow the main points of a clear talk about work, a family or a plan."
+        f3-hear-media: "Follow a song, a film scene or a short report about things that you know."
+      read:
+        f3-read-office: "Read a form, a notice or a letter of an office, and find out what to do."
+        f3-read-tale: "Read a folk tale of some pages, and follow the people and their reasons."
+      talk:
+        f3-office: "Explain at a counter what you need, and ask again until it is clear."
+        f3-discuss: "Join a talk about daily life without preparing it, and say if you agree."
+        f3-solve: "Complain politely and find an answer together."
+      tell:
+        f3-tell-story: "Tell what happened, in order, and what you felt."
+        f3-tell-reasons: "Give reasons for a view or a plan."
+      write:
+        f3-write-letter: "Write a simple letter to an office."
+        f3-write-text: "Write a clear text of one page about something that you know."
+      mediate:
+        f3-pass-on: "Tell another person in simple words what a notice or a letter says."
+        f3-between: "Help two people who have no common language in a daily situation."
+    points:
+      f3-dael: "ដែល joins a sentence to a thing or a person."
+      f3-passive: "ត្រូវ​បាន for something that is done to a person or a thing."
+      f3-infixes: "Words inside words: ដើរ and ដំណើរ, ច្រៀង and ចម្រៀង។"
+      f3-prefixes: "Parts before a word that make a new word, as ការ and ភាព។"
+      f3-pairs: "Words that stand together in pairs, and words that people say twice."
+      f3-reported: "What another person said, after ថា។"
+      f3-although: "Links for although, therefore and so that."
+      f3-final-words: "Small words at the end that show a feeling."
+      f3-news-words: "Words of news and offices from Pali and Sanskrit, and the parts that come back in them."
+    topics:
+      - "news and notices"
+      - "work and offices"
+      - "folk tales"
+      - "the river and its people"
+      - "songs and theatre"
+      - "health"
+      - "family"
+      - "two countries and one language"
+    sound:
+      - "speed close to normal talk"
+      - "the written form and the spoken form of one word"
+    texts:
+      - "notice"
+      - "letter"
+      - "folk tale"
+      - "song"
+      - "short news"
+# The words of the first book, unit by unit. The book for each learner has the same words.
+words:
+  f1:
+    1: [ជម្រាបសួរ, បាទ, ចាស, ទេ, ខ្ញុំ, អ្នក, ឈ្មោះ, អ្វី, នេះ, ជា, តា, ឡាន, ទូក]
+    2: [មួយ, ពីរ, បី, បួន, ប្រាំ, ទា, ពង, ត្រី, ចេក, ស្វាយ, ដូង, ផ្សារ, អរគុណ]
+    3: [ញ៉ាំ, ផឹក, បាយ, ទឹក, តែ, កាហ្វេ, មិន, និង, ឃ្លាន, ឆ្ងាញ់, ណាស់, ហើយ]
+    4: [មាន, មាន់, ប្រាំមួយ, ប្រាំពីរ, ប្រាំបី, ប្រាំបួន, ដប់, ទូ, ធំ, តូច, ប៉ុន្មាន, ទូរស័ព្ទ]
+    5: [ថ្លៃ, ថោក, ទិញ, លក់, លុយ, រៀល, ដុល្លារ, រយ, ពាន់, ម្ភៃ, នោះ, យក]
+    6: [អ្នកណា, គាត់, មក, ហៅ, ស្ដាប់, ឮ, និយាយ, យល់, ម្ដងទៀត, សូម, យឺតៗ, យាយ, ចៅ]
+    7: [នៅ, ឯណា, ទីនេះ, លើ, ក្នុង, ក្រោម, ក្បែរ, តុ, កៅអី, មួក, វ៉ែនតា, កាបូប]
+    8: [ចាស់, ថ្មី, ស្អាត, ល្អ, អាក្រក់, វែង, ខ្លី, សក់, អាវ, ពាក់, ប៉ុន្តែ, ដែរ]
+    9: [ម៉ោង, ថ្ងៃនេះ, ស្អែក, ម្សិលមិញ, ព្រឹក, ល្ងាច, យប់, ឥឡូវនេះ, ពេលណា, ជួបគ្នា, លឿន, ក្អែក]
+    10: [ទៅ, ផ្ទះ, ធ្វើការ, គេង, ភ្ញាក់, ងូតទឹក, រៀន, អាន, សរសេរ, ភាសាខ្មែរ, រាល់ថ្ងៃ, មើល]
+    11: [គ្រួសារ, ឪពុក, ម្ដាយ, កូន, បង, ប្អូន, ប្រុស, ស្រី, ក្មួយ, ប្រពន្ធ, ប្ដី, របស់, ឆ្នាំ]
+    12: [ចូលចិត្ត, ចម្រៀង, ច្រៀង, រាំ, លេង, សំឡេង, ខ្លាំង, មិត្តភក្តិ, អ្នកចម្រៀង, មិនសូវ, ទៀត]
+    13: [ចង់, ចង, បាន, ខ្សែ, ប្រណាំង, ក្រុម, ឈ្នះ, ចាញ់, លាក់, បើក, យើង]
+    14: [ផ្លូវ, ឆ្ងាយ, ជិត, ឆ្វេង, ស្ដាំ, ត្រង់, បត់, ឈប់, ដើរ, ដល់, ពី, មន្ទីរពេទ្យ, ម៉ូតូ]
+    15: [ឈឺ, ក្បាល, ពោះ, ដៃ, ជើង, ភ្នែក, ថ្នាំ, គ្រូពេទ្យ, កុំ, ឲ្យ, ម្ហូប, ធ្វើម្ហូប, សម្រាក]
+    16: [កំពុង, ភ្លៀង, ក្ដៅ, ត្រជាក់, មេឃ, ខ្យល់, ទន្លេ, ហូរ, ឡើង, ចុះ, រត់]
+    17: [នឹង, អញ្ជើញ, ភ្លេច, ចាំ, សុំទោស, ជាមួយ, អាទិត្យ, ទំនេរ, រវល់, ពេល, វិញ]
+    18: [ពណ៌, ក្រហម, ស, ខ្មៅ, លឿង, បៃតង, ខៀវ, ផ្កា, ស្លាប, ស្លាប់, កូនទា]
+    19: [ហេតុអ្វី, ព្រោះ, ពិត, ខុស, ត្រូវ, ច្រឡំ, គិត, ថា, អក្សរ, ខ្វះ, ដឹង]
+    20: [អុំទូក, មនុស្ស, សប្បាយ, អបអរសាទរ, ខែ, ស្រែក, លាហើយ, ចែក, ជួយ, ដំណើរ, ទាំងអស់គ្នា]

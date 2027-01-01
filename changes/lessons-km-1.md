@@ -1,0 +1,1 @@
+- Added: the plan of the Khmer levels `f1` to `f3`, and the story of the first Khmer book, "The cupboard on the boat".
