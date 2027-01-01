@@ -18,6 +18,7 @@ from .script import TALL, faults as typing
 from .tracks import lines_of, spoken
 
 REAL = ("sign", "menu", "chat", "ticket", "note")
+LINES = set("about base charts colour cover english learner level lines name narrator own_name people readings state subtitle target title".split())      # the lines of book.yaml
 EVERY = ("talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
 
 
@@ -189,6 +190,9 @@ def main(folders):
                 print(e if isinstance(e, LessonError) else f"{folder}: {type(e).__name__} {e}")
                 count += 1
             continue
+        for name in sorted(set(book.head) - LINES) if folder not in others else ():
+            print(f"{folder}/book.yaml: no program reads the line `{name}`")
+            count += 1
         for lesson in book.lessons:
             for line, message in faults(book, lesson) if folder not in others else ():
                 print(f"{lesson.at(line)}: {message}")

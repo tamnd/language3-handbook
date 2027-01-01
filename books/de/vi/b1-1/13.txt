@@ -1,0 +1,72 @@
+Say what happens anyway,… => Nói điều vẫn cứ xảy ra, và theo dõi tin tức
+say that something… => nói một việc vẫn xảy ra dù nhiều thứ cản trở
+follow a short radio… => nghe hiểu một chương trình phát thanh ngắn
+find the view in a… => tìm ra ý kiến trong bài, và lý do của ý kiến đó
+He spoke too fast.… => Ông ấy nói nhanh quá. Lịch sự xin nhắc lại.
+You understood "40",… => Bạn nghe ra “40”, mà là “14”. Hãy nói thế.
+Your friend stands… => Bạn của bạn đang đứng đợi. Hỏi xem đợi gì.
+Why can't he work?… => Sao ông ấy không đi làm được? Vì cái lưng!
+Dear listeners, here's… => Quý vị thính giả thân mến, đây là Emil. Hôm nay em đưa tin về chuyện gì?
+the listener => thính giả
+to report => đưa tin, tường thuật
+A loaf. It disappeared,… => Về một ổ bánh mì. Nó biến mất, mặc dù không ăn được.
+although => mặc dù, tuy
+And what are you looking for? => Thế em đang tìm gì?
+The hardest loaf in… => Ổ bánh mì cứng nhất thành phố! Mười một giờ, ở tiệm bánh!
+It's raining, Emil. => Trời đang mưa mà, Emil.
+All the same! And there's… => Mưa cũng mặc! Với lại có giải thưởng nữa.
+I don't know anything… => Chị có biết gì về giải thưởng đâu.
+You do now. => Giờ thì chị biết rồi.
+And now: the news! => Và bây giờ là phần tin tức!
+the news => tin tức
+the station => đài phát
+the programme => chương trình (phát sóng)
+the item, the report => bài, phóng sự
+(plural) => (số nhiều)
+the advertising => quảng cáo
+the competition => cuộc thi
+the prize, the price => giải thưởng; giá tiền
+to take part (*an*) => tham gia (*an*)
+the audience => khán giả
+the brick => viên gạch
+to report (*über*) => đưa tin, kể (*über*)
+to call on => kêu gọi
+current (not "actually") => hiện thời (không phải *actually* của tiếng Anh)
+curious, in suspense => hồi hộp chờ xem
+Although => mặc dù
+it's raining, => trời mưa
+comes => đến
+he => anh ấy
+After *obwohl*, the… => Sau *obwohl*, động từ về cuối. Sau *trotzdem*, động từ đến ngay.
+because: the rain decides => vì: mưa quyết định
+although: I decide => mặc dù: tôi quyết định
+It's raining! What… => Trời đang mưa! Mấy người này muốn gì?
+Take part in the competition!… => Tham gia cuộc thi! Ba mươi mốt người!
+A prize was promised… => Trên đài có lời hứa là có giải thưởng.
+By whom? => Ai hứa?
+Mum, would you like… => Mẹ ơi, mẹ uống cà phê không?
+This one's a brick. => Cái này là viên gạch mà.
+So what? It's the hardest! => Thì sao? Nó cứng nhất!
+And what's the prize, Emil? => Thế giải thưởng là gì, Emil?
+Rolls for a whole year.… => Bánh mì nhỏ suốt một năm. Do mẹ tặng.
+Up at the comma, down… => Lên giọng ở dấu phẩy, xuống giọng ở cuối.
+Beside the telephone => Bên cạnh điện thoại
+Although it was late,… => Mặc dù đã muộn, ông ấy vẫn nghe tin tức.
+The competition was… => Cuộc thi do một viên gạch thắng.
+If I were you, I'd… => Nếu tôi là bạn thì tôi sẽ nghe chương trình đó.
+She takes part although… => Cô ấy tham gia mặc dù nghi ngờ bản thân.
+*Obwohl es spät war,… => *Obwohl es spät war, hörte er die Nachrichten.* (hoặc *hat er die Nachrichten gehört*)
+The other *Beitrag* => *Beitrag* kia
+*Der Beitrag* is also… => *Der Beitrag* còn là khoản tiền phải đóng. Ở Đức, mỗi hộ hằng tháng đóng phí cho đài phát thanh và truyền hình công, kể cả khi không có radio.
+say what happens anyway => nói điều vẫn cứ xảy ra
+say what a report is about => nói bài ấy viết về gì
+call on people => kêu gọi mọi người
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Obwohl es regnet, aber er kommt.
+yes: Obwohl es regnet, kommt er.
+why: “Tuy ... nhưng” là một cặp. *Obwohl* đứng một mình, không cần *aber*.
+:::

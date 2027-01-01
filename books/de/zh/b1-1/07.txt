@@ -1,0 +1,75 @@
+Say what you would… => 要是情况不一样，你会怎么做
+talk about a wish,… => 说愿望，说不是真的事情
+get through a day at… => 在火车站应付一天
+give a reason for a… => 给一个决定说出理由
+He writes that he's… => 他信里说，他明天来。
+Ask if he says it word… => 问一问，这是不是他的原话。
+It's the man I work with. => 就是跟我一起工作的那个男人。
+It's raining. You're… => 下雨了。你还是要去。
+Your train's already… => 您的火车已经停在那儿了。正点！
+Well, that's never… => 这可是从来没有过的事。我的回程票还有效吗？
+the journey back => 回程
+valid => 有效的
+Yes. But only today. => 有效。不过只限今天。
+Could you extend it? => 您能给它延期吗？
+to extend => 延长
+What for? You're leaving now! => 为什么要延？您现在就要走了呀！
+And is there a discount? => 那有没有优惠？
+the discount => 优惠，减价
+For old age? => 老年优惠？
+age, old age => 年龄，老年
+For youth. => 青年优惠。
+youth => 青年，青春
+Lotte! Two minutes! => Lotte！还有两分钟！
+And if I miss the connection? => 那我要是赶不上转车呢？
+the connection => 转车的那班车
+the platform => 站台
+the track, the platform => 轨道，站台
+(▲ air-MAY-si-goong) => (▲ ɛɐˈmɛːsɪɡʊŋ)
+to dream (with *von*) => 梦想，做梦（加 *von*）
+to regret => 后悔
+content => 满意，知足
+to say goodbye => 告别
+homesickness => 想家
+the chance => 机会
+the decision => 决定
+if I => 要是我
+time => 时间
+had => 有（其实没有）
+would => 就会
+I come => 我来
+*Hätte* and *wäre*… => *Hätte* 和 *wäre* 说的是：其实不是这样。中文有“要是”就够了，德语连动词也要换。
+maybe => 也许有
+I haven't => 可惜没有
+I wish I had => 真希望我有
+Lotte! You didn't hurry! => Lotte！你一点儿也不赶紧！
+I did! But slowly. => 我赶了！就是赶得慢。
+There's another train today! => 今天还有一班车！
+No, no. A decision… => 不，不。这样的决定需要时间。
+You're sitting on your… => 你还坐在箱子上！
+If I were younger,… => 我要是年轻点儿，就跑了。
+And you look quite… => 而且你看上去还挺满意！
+That's old age. => 老了嘛。
+Aren't you homesick, then? => 你就不想家吗？
+Yes, I am. But in Vienna, too. => 想啊。可是在维也纳也想。
+Left, you hit the tree.… => 左边，你撞倒了树。右边，你绕过了树。
+The suitcase => 箱子
+hot => 烫的，热的
+If the weather were… => 要是天气好一点，我们就在阳台上吃饭了。
+The ticket was extended.… => 票延期了。是谁延的？
+That's the city I dream of. => 那就是我梦想的城市。
+Apparently she doesn't… => 看来她什么也不后悔。
+The Swiss illness => 瑞士病
+In 1688 Johannes Hofer,… => 1688 年，巴塞尔的医生 Johannes Hofer 把 *Heimweh* 当成一种病来描写，希腊文叫 *nostalgia*。它也叫“瑞士病”。
+say what I'd do => 说要是能行，我会怎么做
+say where I'd like to be => 说我真想在哪儿
+ask at the station => 在车站问事情
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Wenn ich Geld habe, würde ich bleiben.
+yes: Wenn ich Geld hätte, würde ich bleiben.
+why: 中文的“有”不用变。德语两边的动词都要变。
+:::

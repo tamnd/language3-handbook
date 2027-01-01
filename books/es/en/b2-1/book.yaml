@@ -15,7 +15,7 @@ people:
   beto: {name: Beto, age: 42, voice: m2, about: "Tiene un puesto de tacos en la esquina. Sabe guardar un secreto. Su marca es de once minutos."}
   memo: {name: Memo, age: 43, voice: m2, about: "Antes compraba cosas viejas. Ahora es técnico en Estudio Luna. Contesta todo lo que le preguntan, y nada más."}
   fermin: {name: Fermín, age: 70, voice: m1, about: "Repara cualquier cosa en una tarde. Para hablar de lo que siente necesita más tiempo. Unos treinta años."}
-  ofelia: {name: Ofelia, age: 73, voice: f3, about: "Vende papel y lápices, y es la Voz de la radio. Encuentra todos los errores de un texto, menos el más grande."}
+  ofelia: {name: Ofelia, age: 73, voice: f3, about: "Vende papel y lápices, y es la Voz de la radio. Encuentra todos los errores de un texto, y los cuenta en voz alta."}
   ha: {name: Hà, age: 29, voice: f2, about: "Técnica de sonido. Volvió a Huế, donde siempre es unas horas más tarde. Por eso se entera de todo desde mañana."}
   abril: {name: Abril, age: 24, voice: f1, about: "Hace el programa de las ocho. Le gustan las historias buenas, y le cuesta corregirlas."}
   nacho: {name: Don Nacho, age: 53, voice: m3, about: "Cuida la radio de noche. No ve, pero oye hasta lo que la gente no termina de decir."}
