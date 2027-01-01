@@ -1,0 +1,32 @@
+id: de/face-nele-surprised
+file: face-nele-surprised.svg
+title: 'Notionists: Nele'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones; own drawing of a microphone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nele: a woman of 30 with long smooth black hair, a hooded sweater, headphones and a microphone. The face is surprised.'
+  vi: 'Hình vẽ nét Nele: người phụ nữ 30 tuổi, tóc đen dài mượt, mặc áo nỉ có mũ, đeo tai nghe, cầm micro. Vẻ mặt ngạc nhiên.'
+  zh: Nele（线条画）：三十岁的女人，黑色直发很长，穿连帽衫，戴着耳机，拿着麦克风。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+options:
+  hair: '41'
+  body: '23'
+  nose: '03'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 12fbd509be777f8cd8c4dbfc463bcea2d0f39aba702a137a302fd0a28a772d01
+retrieved: '2027-01-01'

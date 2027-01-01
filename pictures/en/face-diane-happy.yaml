@@ -1,0 +1,33 @@
+id: en/face-diane-happy
+file: face-diane-happy.svg
+title: 'Notionists: Diane'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a photo; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Diane: a woman of 71 with wavy white hair, round glasses, an open cardigan and an old photo that she does not let go of. The face is happy.'
+  vi: 'Hình vẽ nét Diane: người phụ nữ 71 tuổi, tóc bạc gợn sóng, đeo kính tròn, áo len mở cúc, cầm tấm ảnh cũ không chịu buông. Vẻ mặt vui.'
+  zh: Diane（线条画）：七十一岁的女人，白色波浪发，戴圆眼镜，穿开襟毛衣，紧紧拿着一张老照片。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '37'
+  body: '06'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '11'
+sha256: 7525fc1a5afcaa1316fd962c69b5f2ae0fd487a26c53a62b9bf3407c75a8bbb3
+retrieved: '2027-01-01'

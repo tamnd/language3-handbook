@@ -1,0 +1,23 @@
+id: es/body-nadia
+file: body-nadia.svg
+title: 'Drawing: Nadia, the program'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 820
+height: 699
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nadia, the program: a computer screen with a sound wave in the place of a face, and a small lamp.'
+  vi: 'Hình vẽ nét Nadia, chương trình đọc: màn hình máy tính, chỗ khuôn mặt là một làn sóng âm thanh, có cái đèn nhỏ.'
+  zh: 朗读程序 Nadia（线条画）：电脑屏幕，本该是脸的地方是一道声波，旁边有一盏小灯。
+people: 'no'
+language: es
+role: body
+mood: normal
+sha256: b509c5e8adb62470e0ef870f9cd2891f264bc44355a4c60b7f9469d27aa5dc15
+retrieved: '2027-01-01'

@@ -1,0 +1,23 @@
+id: es/face-nadia-happy
+file: face-nadia-happy.svg
+title: 'Drawing: Nadia, the program'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 920
+height: 920
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nadia, the program: a computer screen with a sound wave in the place of a face, and a small lamp. The face is happy.'
+  vi: 'Hình vẽ nét Nadia, chương trình đọc: màn hình máy tính, chỗ khuôn mặt là một làn sóng âm thanh, có cái đèn nhỏ. Vẻ mặt vui.'
+  zh: 朗读程序 Nadia（线条画）：电脑屏幕，本该是脸的地方是一道声波，旁边有一盏小灯。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+sha256: 366a1b711546bbaac360f064036f9fa673a713ea0f49554b32d116452568f050
+retrieved: '2027-01-01'

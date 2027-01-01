@@ -1,0 +1,32 @@
+id: en/face-pete-happy
+file: face-pete-happy.svg
+title: 'Notionists: Pete'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a hot mug
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Pete: a man of about 65 with short white hair, an open shirt and a mug of coffee, who hears no noise. The face is happy.'
+  vi: 'Hình vẽ nét Pete: người đàn ông khoảng 65 tuổi, tóc bạc ngắn, áo sơ mi mở cổ, cầm cốc cà phê, chẳng nghe thấy tiếng ồn nào. Vẻ mặt vui.'
+  zh: Pete（线条画）：六十五岁左右的男人，白色短发，敞着衬衫领子，端着一杯咖啡，什么噪音都听不见。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '52'
+  body: '05'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 9d0ce37e1a1e160abcff9d21f5e5f7406fc4a9f93c5fc471a630e8f48a9bf109
+retrieved: '2027-01-01'

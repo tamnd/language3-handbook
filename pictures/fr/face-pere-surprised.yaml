@@ -1,0 +1,32 @@
+id: fr/face-pere-surprised
+file: face-pere-surprised.svg
+title: 'Notionists: Thành'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a bag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Thành: a man of 61 with very short grey hair, a shirt with short sleeves and the bag of a postman. The face is surprised.'
+  vi: 'Hình vẽ nét Thành: người đàn ông 61 tuổi, tóc hoa râm cắt rất ngắn, áo sơ mi ngắn tay, đeo túi đưa thư. Vẻ mặt ngạc nhiên.'
+  zh: Thành（线条画）：六十一岁的男人，灰白头发很短，穿短袖衬衫，背着邮递员的包。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '60'
+  body: '13'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: a8df40039536b24fc7cf60b21c0c31621229c328bc1ce96b50da2c19098a4484
+retrieved: '2027-01-01'

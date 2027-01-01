@@ -1,0 +1,22 @@
+id: km/word-tuu
+file: word-tuu.svg
+title: 'Drawing: cupboard'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a tall cupboard with two doors.'
+  vi: 'Biểu tượng: một cái tủ cao hai cánh.'
+  zh: 图标：一个有两扇门的高柜子。
+people: 'no'
+language: km
+role: icon
+sha256: df9280ae24ec94f64db210f47028ffd805daac4e319f02b337c8ab66e99899af
+retrieved: '2027-01-01'

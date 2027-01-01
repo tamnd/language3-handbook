@@ -1,0 +1,32 @@
+id: en/face-vivian-surprised
+file: face-vivian-surprised.svg
+title: 'Notionists: Vivian'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Vivian: a woman of 29 with very long black hair, earrings and an open white collar, who can read one line in forty ways. The face is surprised.'
+  vi: 'Hình vẽ nét Vivian: người phụ nữ 29 tuổi, tóc đen rất dài, đeo khuyên tai, cổ áo trắng mở, một câu thoại đọc được bốn mươi kiểu. Vẻ mặt ngạc nhiên.'
+  zh: Vivian（线条画）：二十九岁的女人，黑发很长，戴耳环，敞着白衣领，一句台词能念出四十种味道。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '28'
+  body: '05'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: e5afb5b1670c7b5cb9e7b0f50f822e0edfe86454d876a693d65b831c6613ba1e
+retrieved: '2027-01-01'

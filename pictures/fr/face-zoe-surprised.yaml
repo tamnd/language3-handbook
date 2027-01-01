@@ -1,0 +1,32 @@
+id: fr/face-zoe-surprised
+file: face-zoe-surprised.svg
+title: 'Notionists: Zoé'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of freckles
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Zoé: a woman of 19 with black hair in a high tail, a band in it, a patterned sweater and freckles, who talks all day. The face is surprised.'
+  vi: 'Hình vẽ nét Zoé: cô gái 19 tuổi, tóc đen buộc cao, cài băng đô, áo nỉ có hoa văn, mặt có tàn nhang, nói suốt ngày. Vẻ mặt ngạc nhiên.'
+  zh: Zoé（线条画）：十九岁的年轻女人，黑发高高扎起，系着发带，穿有花纹的连帽衫，脸上有雀斑，一天说到晚。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '46'
+  body: '24'
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 1bc460077cb89d2b7c5bef9929edae28248f6ee1edee362b103f469e5b8030a9
+retrieved: '2027-01-01'

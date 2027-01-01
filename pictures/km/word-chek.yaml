@@ -1,0 +1,23 @@
+id: km/word-chek
+file: word-chek.svg
+title: 'Tabler: banana'
+author: Paweł Kuna
+source: https://github.com/tabler/tabler-icons
+licence: MIT
+licence_url: https://github.com/tabler/tabler-icons/blob/main/LICENSE
+made_with: '@tabler/icons 3.64.0, outline'
+changes: Size and line as the other icons
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a banana.'
+  vi: 'Biểu tượng: một quả chuối.'
+  zh: 图标：一根香蕉。
+people: 'no'
+language: km
+role: icon
+sha256: cab38ca5062090e915cd4bade7801447f06cff29eb8bd8a98de5b8ce3858e6ee
+retrieved: '2027-01-01'

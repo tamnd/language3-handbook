@@ -1,0 +1,32 @@
+id: de/face-hanna-surprised
+file: face-hanna-surprised.svg
+title: 'Notionists: Hanna'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a banana
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hanna: a woman of 48 with black hair to her shoulders, a loose shirt and a banana that she has saved. The face is surprised.'
+  vi: 'Hình vẽ nét Hanna: người phụ nữ 48 tuổi, tóc đen ngang vai, áo sơ mi rộng, cầm quả chuối mà chị vừa cứu. Vẻ mặt ngạc nhiên.'
+  zh: Hanna（线条画）：四十八岁的女人，黑发及肩，穿宽松的衬衫，拿着一根她救下来的香蕉。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+options:
+  hair: '10'
+  body: '06'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: d87cf5678b134a01c72bba87ab839904d55576219598e17e2efb57093b1bf050
+retrieved: '2027-01-01'

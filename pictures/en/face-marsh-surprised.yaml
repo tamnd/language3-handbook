@@ -1,0 +1,32 @@
+id: en/face-marsh-surprised
+file: face-marsh-surprised.svg
+title: 'Notionists: Mr. Marsh'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr. Marsh: a man of about 45 with thick black hair combed up and a polo shirt, who smiles and has a bus to offer. The face is surprised.'
+  vi: 'Hình vẽ nét Mr. Marsh: người đàn ông khoảng 45 tuổi, tóc đen dày chải ngược, mặc áo thun có cổ, luôn cười và có sẵn một chiếc xe buýt để mời. Vẻ mặt ngạc nhiên.'
+  zh: Mr. Marsh（线条画）：四十五岁左右的男人，浓密的黑发向上梳，穿短袖翻领衫，面带笑容，愿意送一辆大巴。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '03'
+  body: '13'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 9c2f4cc517e9c92c34164d1c6bd51a32feb90d220fce48b94c7cce5931635e83
+retrieved: '2027-01-01'

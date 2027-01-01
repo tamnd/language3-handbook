@@ -1,0 +1,1 @@
+- Added: Icons of a banana, a hen and a cupboard for Khmer F1. Drawings of the new people of German B1, English B2 and C1, Esperanto B2, Spanish B2 and French B1, with the talking soap and the reading program of Spanish B2.

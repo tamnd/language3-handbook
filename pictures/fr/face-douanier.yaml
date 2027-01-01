@@ -1,0 +1,33 @@
+id: fr/face-douanier
+file: face-douanier.svg
+title: 'Notionists: the customs officer'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a name tag; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the customs officer: a man of 50 with a cap, a moustache, a dark tie and a name tag, who has never had this answer.'
+  vi: 'Hình vẽ nét nhân viên hải quan: người đàn ông 50 tuổi, đội mũ kê pi, có ria mép, thắt cà vạt đen, đeo bảng tên, chưa từng nghe câu trả lời này.'
+  zh: 海关人员（线条画）：五十岁的男人，戴制服帽，留着小胡子，系黑领带，别着名牌，从没听过这样的回答。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: '27'
+  body: '20'
+  nose: '19'
+  brows: '07'
+  eyes: '05'
+  lips: '24'
+  beard: '05'
+sha256: e010ef04fb381c756431c7ee86aba7077ae04377f68aaa920ef18495019d8daa
+retrieved: '2027-01-01'

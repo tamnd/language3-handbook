@@ -1,0 +1,23 @@
+id: es/face-jabon-happy
+file: face-jabon-happy.svg
+title: 'Drawing: the soap'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 880
+height: 880
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the soap: a bar of soap with bubbles above it and the round grille of a small radio in its middle. The face is happy.'
+  vi: 'Hình vẽ nét cục xà phòng: cục xà phòng có bong bóng bay phía trên, ở giữa có lưới loa tròn như radio. Vẻ mặt vui.'
+  zh: 肥皂（线条画）：一块肥皂，上面飘着泡泡，中间有收音机那样的圆形喇叭网。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+sha256: a88e174776a7468ea611031b3565af768be94ad85b4f94edcfa50338645d175d
+retrieved: '2027-01-01'

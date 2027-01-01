@@ -1,0 +1,32 @@
+id: es/face-visitante-surprised
+file: face-visitante-surprised.svg
+title: 'Notionists: the visitor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a newspaper
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the visitor: a woman of 51 with short black curls, an open shirt and a newspaper, who came by bus. The face is surprised.'
+  vi: 'Hình vẽ nét chị khách: người phụ nữ 51 tuổi, tóc đen ngắn xoăn, áo sơ mi mở cổ, cầm tờ báo, đi xe buýt tới. Vẻ mặt ngạc nhiên.'
+  zh: 女访客（线条画）：五十一岁的女人，黑色短卷发，敞着衬衫领子，拿着报纸，是坐大巴来的。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '22'
+  body: '05'
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: e42ae43ee8b39c0a32a5620eb26740bde51ce461f1538553a63afa288ad8aae5
+retrieved: '2027-01-01'

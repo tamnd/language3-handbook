@@ -1,0 +1,33 @@
+id: de/body-tarek
+file: body-tarek.svg
+title: 'Notionists: Tarek'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a strap; own drawing of a bicycle helmet
+width: 1340
+height: 1535
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Tarek: a man of 26 with black curls under a bicycle helmet, a short beard, a light jacket and a bag on a strap.'
+  vi: 'Hình vẽ nét Tarek: chàng trai 26 tuổi, tóc đen xoăn dưới mũ bảo hiểm xe đạp, râu ngắn, áo khoác sáng màu, đeo túi chéo.'
+  zh: Tarek（线条画）：二十六岁的年轻男人，自行车头盔下是黑色卷发，短胡子，穿浅色外套，斜背着包。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '33'
+  body: '07'
+  nose: '12'
+  brows: 08
+  eyes: '05'
+  lips: '21'
+  beard: '02'
+sha256: 501163ba26a2f99bd272cbb57c380eb46c14270deb3e726a2a631b54be9ccc00
+retrieved: '2027-01-01'

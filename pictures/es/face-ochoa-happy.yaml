@@ -1,0 +1,33 @@
+id: es/face-ochoa-happy
+file: face-ochoa-happy.svg
+title: 'Notionists: Licenciado Ochoa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a bar of soap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Licenciado Ochoa: a man of 50 with black hair in a perfect parting, a thin moustache, a dark suit and a bar of soap as a gift. The face is happy.'
+  vi: 'Hình vẽ nét Licenciado Ochoa: người đàn ông 50 tuổi, tóc đen rẽ ngôi thẳng tắp, ria mép mỏng, mặc com lê sẫm màu, cầm cục xà phòng làm quà. Vẻ mặt vui.'
+  zh: Licenciado Ochoa（线条画）：五十岁的男人，黑发分得一丝不乱，薄薄的小胡子，穿深色西装，拿着一块肥皂当礼物。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '13'
+  body: '17'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: 09
+sha256: 493f1d543a61613fd00a8bff819930f67496e3f8e46c5ec33e43b85e341bd0b9
+retrieved: '2027-01-01'

@@ -1,0 +1,33 @@
+id: fr/face-denis
+file: face-denis.svg
+title: 'Notionists: Denis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a plant
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Denis: a man of 70 with short white hair, a white moustache, an open shirt and one of eleven plants.'
+  vi: 'Hình vẽ nét Denis: người đàn ông 70 tuổi, tóc bạc ngắn, ria mép bạc, áo sơ mi mở cổ, ôm một trong mười một chậu cây.'
+  zh: Denis（线条画）：七十岁的男人，白色短发，白胡子，敞着衬衫领子，抱着十一盆植物里的一盆。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: '52'
+  body: '05'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  beard: '10'
+sha256: 25dd48ede092757e86980ecdcc51541c71cb0cc524f026aa123d31db10c0f7eb
+retrieved: '2027-01-01'

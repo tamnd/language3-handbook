@@ -1,0 +1,32 @@
+id: en/body-vivian
+file: body-vivian.svg
+title: 'Notionists: Vivian'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring
+width: 1360
+height: 1427
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Vivian: a woman of 29 with very long black hair, earrings and an open white collar, who can read one line in forty ways.'
+  vi: 'Hình vẽ nét Vivian: người phụ nữ 29 tuổi, tóc đen rất dài, đeo khuyên tai, cổ áo trắng mở, một câu thoại đọc được bốn mươi kiểu.'
+  zh: Vivian（线条画）：二十九岁的女人，黑发很长，戴耳环，敞着白衣领，一句台词能念出四十种味道。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '28'
+  body: '05'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: f4f067bf3939782b63b18ac5eb45ce5e01a2c2675249a573f5679488aec88f40
+retrieved: '2027-01-01'

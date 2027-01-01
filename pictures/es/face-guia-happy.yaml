@@ -1,0 +1,32 @@
+id: es/face-guia-happy
+file: face-guia-happy.svg
+title: 'Notionists: the guide'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a printed shirt
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the guide: a woman of 30 with black hair in a high tail, a band in it, and a T-shirt for sale with a crossed out ear. The face is happy.'
+  vi: 'Hình vẽ nét chị hướng dẫn viên: người phụ nữ 30 tuổi, tóc đen buộc cao, cài băng đô, cầm chiếc áo phông để bán, trên áo in cái tai bị gạch chéo. Vẻ mặt vui.'
+  zh: 女导游（线条画）：三十岁的女人，黑发高高扎起，系着发带，拿着一件要卖的T恤，上面印着一只划掉的耳朵。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '46'
+  body: '21'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 35f656f261ac54a03014f621ff1083888dfb5852011083d5e5d3528877c1fff6
+retrieved: '2027-01-01'

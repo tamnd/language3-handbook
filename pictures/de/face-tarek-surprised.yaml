@@ -1,0 +1,33 @@
+id: de/face-tarek-surprised
+file: face-tarek-surprised.svg
+title: 'Notionists: Tarek'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a strap; own drawing of a bicycle helmet
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Tarek: a man of 26 with black curls under a bicycle helmet, a short beard, a light jacket and a bag on a strap. The face is surprised.'
+  vi: 'Hình vẽ nét Tarek: chàng trai 26 tuổi, tóc đen xoăn dưới mũ bảo hiểm xe đạp, râu ngắn, áo khoác sáng màu, đeo túi chéo. Vẻ mặt ngạc nhiên.'
+  zh: Tarek（线条画）：二十六岁的年轻男人，自行车头盔下是黑色卷发，短胡子，穿浅色外套，斜背着包。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+options:
+  hair: '33'
+  body: '07'
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: ddfde095e5c06a35e9d888a9bfc4579465e87dae3d49111a2ad02454d6b686fd
+retrieved: '2027-01-01'

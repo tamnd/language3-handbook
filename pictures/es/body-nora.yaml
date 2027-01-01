@@ -1,0 +1,32 @@
+id: es/body-nora
+file: body-nora.svg
+title: 'Notionists: Nora'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an open book; own drawing of a necklace
+width: 1340
+height: 1430
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nora: a woman of 40 with a black ponytail, a light jacket, a necklace and an open book.'
+  vi: 'Hình vẽ nét Nora: người phụ nữ 40 tuổi, tóc đen buộc đuôi ngựa, áo khoác sáng màu, đeo dây chuyền, cầm cuốn sách mở.'
+  zh: Nora（线条画）：四十岁的女人，黑色马尾，穿浅色外套，戴项链，拿着打开的书。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '39'
+  body: '07'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 927827baffd0b200f3179366263da8eda46976d3afad87b287cc4390a3f1c626
+retrieved: '2027-01-01'

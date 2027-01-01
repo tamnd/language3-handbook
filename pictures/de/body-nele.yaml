@@ -1,0 +1,32 @@
+id: de/body-nele
+file: body-nele.svg
+title: 'Notionists: Nele'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones; own drawing of a microphone
+width: 1349
+height: 1477
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nele: a woman of 30 with long smooth black hair, a hooded sweater, headphones and a microphone.'
+  vi: 'Hình vẽ nét Nele: người phụ nữ 30 tuổi, tóc đen dài mượt, mặc áo nỉ có mũ, đeo tai nghe, cầm micro.'
+  zh: Nele（线条画）：三十岁的女人，黑色直发很长，穿连帽衫，戴着耳机，拿着麦克风。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '41'
+  body: '23'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 233f4592754c3db43bac9e558f712a590f7c19be3e0a3cc934f7fe936b5195a0
+retrieved: '2027-01-01'

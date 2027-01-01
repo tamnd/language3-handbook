@@ -1,0 +1,33 @@
+id: eo/face-grant-surprised
+file: face-grant-surprised.svg
+title: 'Notionists: Mr Grant'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a drawing in a pocket
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr Grant: a man of 41 with black hair, a short beard and a dark work jacket, with a child''s drawing in the pocket. The face is surprised.'
+  vi: 'Hình vẽ nét Mr Grant: người đàn ông 41 tuổi, tóc đen, râu ngắn, mặc áo khoác lao động sẫm màu, túi áo có bức tranh trẻ con vẽ. Vẻ mặt ngạc nhiên.'
+  zh: Mr Grant（线条画）：四十一岁的男人，黑头发，短胡子，穿深色工作外套，口袋里插着一张孩子画的画。表情惊讶。
+people: 'no'
+language: eo
+role: face
+mood: surprised
+options:
+  hair: '18'
+  body: '10'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: e95a421c8831e4ef02c94cca4ba307df53b4a3e6acae40d693ffc75fd4ebf220
+retrieved: '2027-01-01'

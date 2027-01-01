@@ -1,0 +1,32 @@
+id: es/face-candidata-happy
+file: face-candidata-happy.svg
+title: 'Notionists: the candidate'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a folder
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the candidate: a woman of 29 with long smooth black hair, a jacket and a folder, who has a lot of patience. The face is happy.'
+  vi: 'Hình vẽ nét cô ứng viên: người phụ nữ 29 tuổi, tóc đen dài mượt, mặc áo vest, ôm cặp hồ sơ, rất kiên nhẫn. Vẻ mặt vui.'
+  zh: 女应聘者（线条画）：二十九岁的女人，黑色直发很长，穿西装外套，抱着文件夹，很有耐心。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '41'
+  body: '16'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 1e6c89672a35b7396c038a00632fa7575c71f2a3aa5cea72d624ed6b49ac79d5
+retrieved: '2027-01-01'

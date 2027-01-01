@@ -1,0 +1,33 @@
+id: es/body-ochoa
+file: body-ochoa.svg
+title: 'Notionists: Licenciado Ochoa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a bar of soap
+width: 1418
+height: 1474
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Licenciado Ochoa: a man of 50 with black hair in a perfect parting, a thin moustache, a dark suit and a bar of soap as a gift.'
+  vi: 'Hình vẽ nét Licenciado Ochoa: người đàn ông 50 tuổi, tóc đen rẽ ngôi thẳng tắp, ria mép mỏng, mặc com lê sẫm màu, cầm cục xà phòng làm quà.'
+  zh: Licenciado Ochoa（线条画）：五十岁的男人，黑发分得一丝不乱，薄薄的小胡子，穿深色西装，拿着一块肥皂当礼物。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '13'
+  body: '17'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: 09
+sha256: b1a774704d2d683e73f4faa0356c9f06f4e9c3f546647c09496d11b57c608d5d
+retrieved: '2027-01-01'

@@ -1,0 +1,33 @@
+id: fr/body-zoe
+file: body-zoe.svg
+title: 'Notionists: Zoé'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of freckles
+width: 1581
+height: 1465
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Zoé: a woman of 19 with black hair in a high tail, a band in it, a patterned sweater and freckles, who talks all day.'
+  vi: 'Hình vẽ nét Zoé: cô gái 19 tuổi, tóc đen buộc cao, cài băng đô, áo nỉ có hoa văn, mặt có tàn nhang, nói suốt ngày.'
+  zh: Zoé（线条画）：十九岁的年轻女人，黑发高高扎起，系着发带，穿有花纹的连帽衫，脸上有雀斑，一天说到晚。
+people: 'no'
+language: fr
+role: body
+mood: normal
+options:
+  hair: '46'
+  body: '24'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  gesture: waveLongArm
+sha256: da1ea3800bdaff75d8eb80cceac0d4b4968cc88f3862d5db858338f74145e784
+retrieved: '2027-01-01'
