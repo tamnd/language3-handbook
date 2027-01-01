@@ -17,7 +17,7 @@ from press import check, lesson, order, puzzle, script, strokes, tracks
 from press.__main__ import FACES, cause_first, small_fonts, some
 from press.book import AUTHOR, Book, translated
 from press.epub import OWN, Epub
-from press.typ import Writer
+from press.typ import Writer, german
 
 ROOT = pathlib.Path(__file__).parent.parent
 
@@ -386,7 +386,7 @@ class Pages(unittest.TestCase):
         items = "".join(f'([#context [#metadata((here().page(), here().position().x.pt(), here().position().y.pt())) <x>]w{i}], [], (([{"a long meaning " * (i % 7)}m], "1"),)),' for i in range(300))
         answers = '(3mm, [#part[Key] #v(20mm)]),' * 2
         end = '#context [#metadata(here().page()) <end>] #context [#metadata(counter(page).final().first()) <end>]'
-        code = f"#back-pages(key: [#part[Key]], answers: ({answers}), words: [#part[Words]], items: ({items}))[#part[Last] {end}]"
+        code = f"#back-pages(key: [#part[Key]], answers: ({answers}), words: [#part[Words]], items: ({items}))\n{end}"
         places = self.typst(code)
         self.assertEqual(len(places), 300)
         self.assertEqual(places, sorted(places))
@@ -634,6 +634,17 @@ class Quotes(unittest.TestCase):
             text = str(writer.b_pattern(block, 9))
             self.assertIn("’m going to", text)
             self.assertNotIn("‘", text)
+
+    def test_a_german_quote_in_a_chinese_book(self):
+        """The typesetter takes “ as the start of a Chinese quote, and a line began with the mark that closes a German one."""
+        joined, end = "\u2060“", "\u200b"
+        for text, good in (("*„Gut“* 是“好”。", f"*„Gut{joined}{end}* 是“好”。"), ("*„Ja“*，他说“对”。", f"*„Ja{joined}*，他说“对”。"), ("„Ja“, sagt sie.", f"„Ja{joined}, sagt sie."),
+                           ("说„Nein“然后", f"说„Nein{joined}{end}然后"), ("„Er sagt ‚gut‘ dazu.“", f"„Er sagt ‚gut\u2060‘{end} dazu.{joined}"), ("“好”和‘对’，*«Sí»*，*“Oui”*", "“好”和‘对’，*«Sí»*，*“Oui”*")):
+            self.assertEqual(german(text), good)
+        chinese, english = (Writer(Book(ROOT / f"books/de/{x}/a1")) for x in ("zh", "en"))
+        self.assertIn(joined, chinese.x("*„Gut“*") + chinese.b_p(lesson.blocks(["„Gut“"])[0], 1))
+        self.assertNotIn(joined, english.x("*„Gut“*"))
+        self.assertNotIn("\u2060", chinese.x("这是“好”。"))
 
 
 class Say(unittest.TestCase):
