@@ -21,3 +21,6 @@ people:
   churre: {name: Chú rể, voice: m1}
   mecodau: {name: Mẹ cô dâu, voice: f3}
   bachure: {name: Ba chú rể, voice: m2}
+  karaoke: {name: Anh Vang, age: 48, voice: m1, about: "Chủ quán karaoke Vang Vang. Anh nói gì cũng nghe như đang cầm micro. Anh chưa hề nghĩ giọng mình lớn."}
+  ha: {name: Cô Hạ, age: 30, voice: f1, about: "Cô làm báo, chạy tin từ sáng tới khuya. Cô viết thì đúng, nhưng tít bài thì có trước khi cô gặp người ta."}
+  suco: {name: Sư cô Liễu Minh, age: 38, voice: f2, about: "Trước khi đi tu, cô là kế toán. Bây giờ cô vẫn cộng sổ mỗi tối, chỉ khác là cộng lời nói."}

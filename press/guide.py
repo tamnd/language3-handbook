@@ -29,7 +29,7 @@ import zipfile
 import yaml
 
 from .book import AUTHOR, COLOURS
-from .epub import HEAD, MEDIA, OWN, OWN_CSS, mix
+from .epub import HEAD, MEDIA, OWN, mix, own_css
 from .lesson import fields, inline, plain
 from .tracks import SITE
 
@@ -136,6 +136,10 @@ class Guide:
                 raise Fault(f"{folder}: no page has the id {m['page']}")
         if self.sources and (wrong := set(self.numbers) ^ set(self.sources)):
             raise Fault(f"{folder}: a source without a sentence, or a sentence without a source: {', '.join(sorted(wrong))}")
+
+    def own(self):
+        """The languages of its pages with a font of their own in the EPUB."""
+        return [x for x in OWN if any(p.lang == x for p in self.pages)]
 
     def drawings(self):
         """Each drawing that the EPUB needs as a picture."""
@@ -404,8 +408,8 @@ class Web:
         text = "".join(re.sub(r"<[^>]+>", "", p[2]) for p in pages) + "".join(p[1] for p in pages) + g.labels["contents"]
         css = (HERE / "book.css").read_text(encoding="utf-8")
         css = "\n".join(x for x in css.split("\n") if "SKILL" not in x or x.startswith("/*")) + (HERE / "guide.css").read_text(encoding="utf-8")
-        if re.search("[\u0900-\u097f]", text):
-            css = css.replace("Sans3, sans-serif", "Sans3, Own3, sans-serif") + OWN_CSS
+        if own := self.g.own():
+            css = own_css(css, *own)
         files["book.css"] = css.replace("ACCENT", "#0f7c78").replace("TINT", mix("#0f7c78", .1)).encode()
         files["images/cover-page.jpg"] = cover
         files |= {f"fonts/{n}": x for n, x in fonts(text).items()} | {f"images/{n}": x for n, x in drawings.items()} | self.files
@@ -479,7 +483,7 @@ def make(folder, a):
         buf = io.BytesIO()
         Image.open(io.BytesIO(png[0] if isinstance(png, list) else png)).convert("RGB").save(buf, "JPEG", quality=85)
         drawings = {f"{p.id}-{b[1]}.svg": build("drawing.typ", typ.alone(p, b), format="svg") for p, b in g.drawings()}
-        Web(g, a.pictures).write(a.out / f"{g.name}.epub", buf.getvalue(), drawings, small_fonts(a.fonts, "hi" if any(p.lang == "hi" for p in g.pages) else g.lang))
+        Web(g, a.pictures).write(a.out / f"{g.name}.epub", buf.getvalue(), drawings, small_fonts(a.fonts, *g.own()))
     return g.name
 
 
