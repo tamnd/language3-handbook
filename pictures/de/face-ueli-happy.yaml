@@ -1,0 +1,33 @@
+id: de/face-ueli-happy
+file: face-ueli-happy.svg
+title: 'Notionists: Ueli'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a hand of playing cards
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ueli: a man of 70 with short white hair, a white moustache, a scarf and a hand of cards. The face is happy.'
+  vi: 'Hình vẽ nét Ueli: người đàn ông 70 tuổi, tóc bạc ngắn, ria mép bạc, quàng khăn, tay cầm mấy lá bài. Vẻ mặt vui.'
+  zh: Ueli（线条画）：七十岁的男人，白色短发，白胡子，围着围巾，手里拿着几张纸牌。表情高兴。
+people: 'no'
+language: de
+role: face
+mood: happy
+options:
+  hair: '52'
+  body: '12'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '07'
+sha256: f64c89cc888da581400bbda915ad3dc35d92897d16a722bc475ecdb3a3c89597
+retrieved: '2027-01-01'

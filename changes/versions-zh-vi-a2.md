@@ -1,0 +1,1 @@
+- Added: units 1 to 6 of the second Chinese book for Vietnamese speakers, written for them and not translated. They cover a new shop, a room to rent, shoes on sale, a note on the door, the way through the town and an email from England.
