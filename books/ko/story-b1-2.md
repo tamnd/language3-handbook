@@ -1,6 +1,6 @@
 # The fourth book of Korean: let us meet at the bridge
 
-This is the plan of `b1-2`, *다리에서 만나자*, the second book of level B1: units 19 to 36, for a reader who has finished *Who says so?* The files start again at 01, so unit 19 of this plan is `vi/b1-2/01.md` and unit 36 is `18.md`. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) and [story-b1.md](story-b1.md) have fixed. The story and the words are the same in the books for Vietnamese, English and Chinese speakers. If a unit changes something, change this file too.
+This is the plan of `b1-2`, *다리에서 만나자*, the second book of level B1: units 19 to 36, for a reader who has finished *Who says so?* The files start again at 01, so unit 19 of this plan is `vi/b1-2/01.md` and unit 36 is `18.md`. Units 19 to 24 are written for Vietnamese speakers. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) and [story-b1.md](story-b1.md) have fixed. The story and the words are the same in the books for Vietnamese, English and Chinese speakers. If a unit changes something, change this file too.
 
 ## The question of the book
 
