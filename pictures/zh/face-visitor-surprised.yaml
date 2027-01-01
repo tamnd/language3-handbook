@@ -1,0 +1,32 @@
+id: zh/face-visitor-surprised
+file: face-visitor-surprised.svg
+title: 'Notionists: the guest'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a spoon
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the guest: a man of about 45 with short black hair, full cheeks, an open shirt and a spoon. The face is surprised.'
+  vi: 'Hình vẽ nét vị khách: người đàn ông khoảng 45 tuổi, tóc đen ngắn, má đầy, áo sơ mi mở cổ, cầm thìa. Vẻ mặt ngạc nhiên.'
+  zh: 客人（线条画）：四十五岁左右的男人，黑色短发，脸圆圆的，敞着衬衫领子，拿着勺子。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '52'
+  body: '05'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 0b7874cf989dd1bf16169c506788a0b1184aa5a4e51d426ac1f371c079ad6e45
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: pt/face-dentista-surprised
+file: face-dentista-surprised.svg
+title: 'Notionists: the dentist'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of glasses on the hair; own drawing of a dentist's mirror
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the dentist: a man of 62 with short grey hair, a white coat and a small round mirror, who looks at your teeth. The face is surprised.'
+  vi: 'Hình vẽ nét bác sĩ nha khoa: người đàn ông 62 tuổi, tóc bạc ngắn, mặc áo blouse trắng, cầm cái gương tròn nhỏ, nhìn răng của bạn. Vẻ mặt ngạc nhiên.'
+  zh: 牙医（线条画）：六十二岁的男人，灰白短发，穿白大褂，拿着一面小圆镜，看着你的牙齿。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '55'
+  body: 09
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: a3033af4059057c02f5a40bbe4ce427ce6b43b3e18bb881a89a621f3e838ed4c
+retrieved: '2027-01-01'

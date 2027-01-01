@@ -1,0 +1,33 @@
+id: zh/face-curator-surprised
+file: face-curator-surprised.svg
+title: 'Notionists: the head of the museum'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a cord; own drawing of a brooch; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the head of the museum: a woman of about 55 with a long grey bob, glasses on a cord, a waistcoat and a brooch, who looks at all and touches nothing. The face is surprised.'
+  vi: 'Hình vẽ nét bà giám đốc bảo tàng: người phụ nữ khoảng 55 tuổi, tóc hoa râm ngang vai, đeo kính có dây, áo gi lê, cài trâm áo, cái gì cũng nhìn mà không chạm vào. Vẻ mặt ngạc nhiên.'
+  zh: 馆长（线条画）：五十五岁左右的女人，灰白头发及肩，戴着有挂绳的眼镜，穿马甲，别着胸针，什么都看，什么都不摸。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '02'
+  body: '17'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '03'
+sha256: 1b592877f799718fbb4457be2760281ca9e2143614a4fa197121b9cba624a57e
+retrieved: '2027-01-01'

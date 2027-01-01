@@ -1,0 +1,33 @@
+id: zh/face-director
+file: face-director.svg
+title: 'Notionists: the film director'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of sunglasses on the hair; own drawing of a clapperboard
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the film director: a man of about 45 with black hair combed up, a short beard, sunglasses on his head, a light jacket and a clapperboard.'
+  vi: 'Hình vẽ nét đạo diễn: người đàn ông khoảng 45 tuổi, tóc đen chải ngược, râu ngắn, kính râm gài trên đầu, áo khoác sáng màu, cầm bảng đập phim.'
+  zh: 导演（线条画）：四十五岁左右的男人，黑发往上梳，留着短胡子，墨镜推在头上，穿浅色外套，拿着场记板。
+people: 'no'
+language: zh
+role: face
+mood: normal
+options:
+  hair: '26'
+  body: '07'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '02'
+sha256: 36e7de39d64484e7ba4da6647215ed7bdd9c42352da89b6e4e4182d2a055cc2b
+retrieved: '2027-01-01'

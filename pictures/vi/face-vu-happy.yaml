@@ -1,0 +1,32 @@
+id: vi/face-vu-happy
+file: face-vu-happy.svg
+title: 'Notionists: Vũ'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Vũ: a man of 24 with black hair, a hooded sweater and headphones, who records every voice. The face is happy.'
+  vi: 'Hình vẽ nét Vũ: chàng trai 24 tuổi, tóc đen, mặc áo nỉ có mũ, đeo tai nghe, giọng nào cũng thu. Vẻ mặt vui.'
+  zh: Vũ（线条画）：二十四岁的年轻男人，黑头发，穿连帽衫，戴着耳机，每一个声音都录下来。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '56'
+  body: '23'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: baacc9d6a0756897198d687008ba7b717742afd874b2191c484c43ff1a1ac784
+retrieved: '2027-01-01'

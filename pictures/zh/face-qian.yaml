@@ -1,0 +1,32 @@
+id: zh/face-qian
+file: face-qian.svg
+title: 'Notionists: Qián zǒng'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring; own drawing of a bowl
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Qián zǒng: a woman of 41 with very long black hair, earrings, a dark waistcoat and a bowl of soup like her mother''s.'
+  vi: 'Hình vẽ nét Qián zǒng: người phụ nữ 41 tuổi, tóc đen rất dài, đeo khuyên tai, áo gi lê sẫm màu, bưng bát canh giống của mẹ mình.'
+  zh: Qián zǒng（线条画）：四十一岁的女人，黑发很长，戴耳环，穿深色马甲，端着一碗像妈妈做的汤。
+people: 'no'
+language: zh
+role: face
+mood: normal
+options:
+  hair: '28'
+  body: '17'
+  nose: '16'
+  brows: 08
+  eyes: '05'
+  lips: '23'
+sha256: 84c93c7a26ec91efb924c85aeef14440423a0a632bc52977d34f71d993813cb4
+retrieved: '2027-01-01'

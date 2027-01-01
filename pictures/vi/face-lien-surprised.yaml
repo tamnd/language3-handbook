@@ -1,0 +1,32 @@
+id: vi/face-lien-surprised
+file: face-lien-surprised.svg
+title: 'Notionists: Liên'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an open book; own drawing of a necklace
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Liên: a woman of 57 with a long grey bob, a waistcoat, a necklace and her novel. The face is surprised.'
+  vi: 'Hình vẽ nét Liên: người phụ nữ 57 tuổi, tóc hoa râm ngang vai, áo gi lê, đeo dây chuyền, cầm cuốn tiểu thuyết của mình. Vẻ mặt ngạc nhiên.'
+  zh: Liên（线条画）：五十七岁的女人，灰白头发及肩，穿马甲，戴项链，拿着自己的小说。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '02'
+  body: '17'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 8458a9d4618c116212673a200aeff7f5a548fc442468ca3fd5dd6afc9dfc4cdf
+retrieved: '2027-01-01'

@@ -1,0 +1,33 @@
+id: vi/body-nga
+file: body-nga.svg
+title: 'Notionists: Cô Nga'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an earring; own drawing of a pile of notebooks; brows moved up
+width: 1413
+height: 1520
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cô Nga: a teacher of 50 with black curls, glasses, a jacket and a pile of notebooks, who has taught manners for twenty years.'
+  vi: 'Hình vẽ nét Cô Nga: cô giáo 50 tuổi, tóc đen xoăn, đeo kính, mặc áo vest, ôm chồng vở, dạy lễ phép đã hai mươi năm.'
+  zh: Cô Nga（线条画）：五十岁的老师，黑色卷发，戴眼镜，穿西装外套，抱着一摞本子，教了二十年礼貌。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '20'
+  body: '16'
+  nose: '06'
+  brows: '07'
+  eyes: '05'
+  lips: '24'
+  glasses: 08
+sha256: 522b2fadde52cd5da24e45e201ae18a2c9a932a29326dcc6083255077e3fb2b5
+retrieved: '2027-01-01'

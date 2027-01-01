@@ -1,0 +1,32 @@
+id: pt/face-aline-happy
+file: face-aline-happy.svg
+title: 'Notionists: Aline'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of work trousers with a bib; own drawing of a screwdriver; own drawing of a hair band
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Aline: a woman of 19 with a cloud of black curls, a band, work trousers with a bib and a screwdriver. The face is happy.'
+  vi: 'Hình vẽ nét Aline: cô gái 19 tuổi, tóc đen xoăn bồng, buộc băng đô, mặc quần yếm lao động, cầm tua vít. Vẻ mặt vui.'
+  zh: Aline（线条画）：十九岁的年轻女人，黑色卷发蓬松，系着发带，穿背带工作裤，拿着螺丝刀。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '20'
+  body: '14'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 514395b76ec083c764f9a8f8f74a2897cc2740d9822528626c379031e862b958
+retrieved: '2027-01-01'

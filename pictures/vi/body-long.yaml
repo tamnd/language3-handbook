@@ -1,0 +1,32 @@
+id: vi/body-long
+file: body-long.svg
+title: 'Notionists: Long'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a pencil
+width: 1349
+height: 1494
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Long: a boy of 18 with wavy black hair, shaved at the side, a patterned sweater and a pencil behind his ear.'
+  vi: 'Hình vẽ nét Long: cậu trai 18 tuổi, tóc đen gợn sóng cạo hai bên, áo nỉ có hoa văn, cài bút chì bên tai.'
+  zh: Long（线条画）：十八岁的男孩，黑色波浪发，两侧剃短，穿有花纹的连帽衫，耳边别着铅笔。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '26'
+  body: '24'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '23'
+sha256: 57d8aa7a54eab03c4b14ac0529f5db6565b2187b46d9d584ee857923f2c6b465
+retrieved: '2027-01-01'

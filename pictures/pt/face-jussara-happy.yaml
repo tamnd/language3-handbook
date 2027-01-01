@@ -1,0 +1,32 @@
+id: pt/face-jussara-happy
+file: face-jussara-happy.svg
+title: 'Notionists: Jussara'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a small scarf; own drawing of a name tag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Jussara: a woman of 34 with black hair in a tight high knot, a uniform jacket, a dark scarf and a name tag. The face is happy.'
+  vi: 'Hình vẽ nét Jussara: người phụ nữ 34 tuổi, tóc đen búi chặt trên cao, áo vest đồng phục, khăn cổ sẫm màu, đeo bảng tên. Vẻ mặt vui.'
+  zh: Jussara（线条画）：三十四岁的女人，黑发紧紧盘在头顶，穿制服外套，系深色丝巾，别着名牌。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '48'
+  body: '16'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 2b21b235fa81dee9f99a841bb8c3f8a5ab69035e697d7496ed139bc882ae1ffc
+retrieved: '2027-01-01'

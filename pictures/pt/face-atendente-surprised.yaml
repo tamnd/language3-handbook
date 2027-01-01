@@ -1,0 +1,32 @@
+id: pt/face-atendente-surprised
+file: face-atendente-surprised.svg
+title: 'Notionists: the woman at the desk'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sheet of paper; own drawing of a name tag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the woman at the desk: a woman of 34 with black hair in a high bun with two sticks, a uniform with a dark tie and a form. The face is surprised.'
+  vi: 'Hình vẽ nét chị nhân viên ở quầy: người phụ nữ 34 tuổi, tóc đen búi cao cài hai que, mặc đồng phục thắt cà vạt sẫm màu, cầm tờ đơn. Vẻ mặt ngạc nhiên.'
+  zh: 柜台女职员（线条画）：三十四岁的女人，黑发高高盘起，插着两根簪子，穿制服，系深色领带，拿着一张表格。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '57'
+  body: '20'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: c408604d8f99d4ff5e4adeb5dbccc1d658949150154465b1cabad95ccde67373
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: pt/face-nair-surprised
+file: face-nair-surprised.svg
+title: 'Notionists: Dona Nair'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an open book; own drawing of a cap turned back
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dona Nair: a woman of 58 with grey curls, a cap turned back, a work shirt and an old account book. The face is surprised.'
+  vi: 'Hình vẽ nét Dona Nair: người phụ nữ 58 tuổi, tóc hoa râm xoăn, đội mũ quay ngược, áo lao động, cầm cuốn sổ cũ. Vẻ mặt ngạc nhiên.'
+  zh: Dona Nair（线条画）：五十八岁的女人，灰白卷发，反戴着帽子，穿工作衬衫，拿着一本旧账本。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '22'
+  body: '25'
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: f149c71fdac1be6425562dc77a543e513ada76e37cf8fbad46629795c9cba6b0
+retrieved: '2027-01-01'

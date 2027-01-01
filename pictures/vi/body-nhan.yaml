@@ -1,0 +1,32 @@
+id: vi/body-nhan
+file: body-nhan.svg
+title: 'Notionists: Cô Nhàn'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an earring; own drawing of a fan
+width: 1352
+height: 1532
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cô Nhàn: a woman of 70 with white hair in a high bun with two sticks, earrings, a patterned blouse and a fan.'
+  vi: 'Hình vẽ nét Cô Nhàn: người phụ nữ 70 tuổi, tóc bạc búi cao cài trâm, đeo khuyên tai, áo có hoa văn, cầm quạt.'
+  zh: Cô Nhàn（线条画）：七十岁的女人，白发高高盘起，插着两根簪子，戴耳环，穿有花纹的衣服，拿着扇子。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '57'
+  body: '15'
+  nose: '16'
+  brows: '13'
+  eyes: '04'
+  lips: '24'
+sha256: 3285b81830f90844f9afe50a9b4b7586636cbbd3ba6243c7150d4d81dccf567c
+retrieved: '2027-01-01'

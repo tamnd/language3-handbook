@@ -1,0 +1,32 @@
+id: vi/face-mekhoa-surprised
+file: face-mekhoa-surprised.svg
+title: 'Notionists: Mẹ Khoa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a covered tray
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mẹ Khoa: a woman of 62 with grey hair in a small knot, a light blouse and a covered wedding tray. The face is surprised.'
+  vi: 'Hình vẽ nét Mẹ Khoa: người phụ nữ 62 tuổi, tóc hoa râm búi nhỏ, áo cánh sáng màu, bưng mâm quả cưới phủ khăn. Vẻ mặt ngạc nhiên.'
+  zh: Mẹ Khoa（线条画）：六十二岁的女人，灰白头发挽成小髻，穿浅色衬衫，捧着盖好的婚礼礼盘。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '29'
+  body: '21'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 13194c4f78031cc1f75c455d9939b47c6979238db4e2b0bd19d08996263906b9
+retrieved: '2027-01-01'

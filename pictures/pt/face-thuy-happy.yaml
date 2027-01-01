@@ -1,0 +1,32 @@
+id: pt/face-thuy-happy
+file: face-thuy-happy.svg
+title: 'Notionists: Dona Thủy'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a handbag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dona Thủy: a woman of 55 with black hair in a low knot, a light blouse and a handbag, patient and with one eyebrow up. The face is happy.'
+  vi: 'Hình vẽ nét Dona Thủy: người phụ nữ 55 tuổi, tóc đen búi thấp, áo bà ba sáng màu, xách túi, kiên nhẫn mà vẫn nhướn một bên mày. Vẻ mặt vui.'
+  zh: Dona Thủy（线条画）：五十五岁的女人，黑发低低地盘着，穿浅色衬衫，提着手提包，很有耐心，挑着一边眉毛。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '30'
+  body: '21'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 7aa0d9b2d812d5bae004f40275df14836170880e64d763127573effce582aa85
+retrieved: '2027-01-01'

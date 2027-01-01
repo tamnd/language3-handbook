@@ -1,0 +1,32 @@
+id: vi/face-long-happy
+file: face-long-happy.svg
+title: 'Notionists: Long'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Long: a boy of 18 with wavy black hair, shaved at the side, a patterned sweater and a pencil behind his ear. The face is happy.'
+  vi: 'Hình vẽ nét Long: cậu trai 18 tuổi, tóc đen gợn sóng cạo hai bên, áo nỉ có hoa văn, cài bút chì bên tai. Vẻ mặt vui.'
+  zh: Long（线条画）：十八岁的男孩，黑色波浪发，两侧剃短，穿有花纹的连帽衫，耳边别着铅笔。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '26'
+  body: '24'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: c28c64da6f4718176831d2d7abcb0e03bfbbd73dfbf0c6e676bea0f345b6eb8a
+retrieved: '2027-01-01'

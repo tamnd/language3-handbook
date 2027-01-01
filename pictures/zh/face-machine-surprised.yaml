@@ -1,0 +1,23 @@
+id: zh/face-machine-surprised
+file: face-machine-surprised.svg
+title: 'Drawing: the machine'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 780
+height: 780
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the machine: a soup machine with a face on its screen, a loudspeaker and a hot bowl. The face is surprised.'
+  vi: 'Hình vẽ nét cái máy: máy bán mì có khuôn mặt trên màn hình, có loa và một bát mì nóng. Vẻ mặt ngạc nhiên.'
+  zh: 机器（线条画）：一台卖面的机器，屏幕上有一张脸，有喇叭，还有一碗热面。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+sha256: 0670b4d09d945a576c058535b6c35b3d1eb6f5c170cb1b22cfe5b5418fa6680e
+retrieved: '2027-01-01'

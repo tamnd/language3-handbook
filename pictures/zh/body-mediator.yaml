@@ -1,0 +1,32 @@
+id: zh/body-mediator
+file: body-mediator.svg
+title: 'Notionists: the mediator'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an earring; own drawing of a hot mug
+width: 1352
+height: 1494
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the mediator: a woman of about 50 with short black curls, a patterned blouse and a mug of tea, who listens to both sides.'
+  vi: 'Hình vẽ nét bà hòa giải viên: người phụ nữ khoảng 50 tuổi, tóc đen ngắn xoăn, áo có hoa văn, cầm cốc trà, nghe cả hai bên.'
+  zh: 调解员（线条画）：五十岁左右的女人，黑色短卷发，穿有花纹的衬衫，端着一杯茶，两边的话都听。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '22'
+  body: '15'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 8c2b19b02600519d135ce3ebfc1dc6b59a20a43efed4c3c77fa9e2c312b6c08c
+retrieved: '2027-01-01'

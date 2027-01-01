@@ -1,0 +1,32 @@
+id: pt/body-arlindo
+file: body-arlindo.svg
+title: 'Notionists: Arlindo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a newspaper
+width: 1349
+height: 1436
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Arlindo: a man of 27 with short black hair, a patterned sweater and a newspaper, who has missed his bus.'
+  vi: 'Hình vẽ nét Arlindo: chàng trai 27 tuổi, tóc đen ngắn, áo nỉ có hoa văn, cầm tờ báo, vừa lỡ chuyến xe buýt.'
+  zh: Arlindo（线条画）：二十七岁的年轻男人，黑色短发，穿有花纹的连帽衫，拿着报纸，刚错过了公共汽车。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '18'
+  body: '24'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 4632f54d3f00bebc1a8b0f55018844882b33f1ca61853ecc802b7c595fb80d7d
+retrieved: '2027-01-01'

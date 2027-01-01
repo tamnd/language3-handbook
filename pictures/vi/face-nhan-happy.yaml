@@ -1,0 +1,32 @@
+id: vi/face-nhan-happy
+file: face-nhan-happy.svg
+title: 'Notionists: Cô Nhàn'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an earring; own drawing of a fan
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cô Nhàn: a woman of 70 with white hair in a high bun with two sticks, earrings, a patterned blouse and a fan. The face is happy.'
+  vi: 'Hình vẽ nét Cô Nhàn: người phụ nữ 70 tuổi, tóc bạc búi cao cài trâm, đeo khuyên tai, áo có hoa văn, cầm quạt. Vẻ mặt vui.'
+  zh: Cô Nhàn（线条画）：七十岁的女人，白发高高盘起，插着两根簪子，戴耳环，穿有花纹的衣服，拿着扇子。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '57'
+  body: '15'
+  nose: '16'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: 6142e407861ea848251540ee79ab787c0d9b233400f635231df0f3f8e1a6fc73
+retrieved: '2027-01-01'

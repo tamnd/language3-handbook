@@ -1,0 +1,32 @@
+id: vi/face-yen-surprised
+file: face-yen-surprised.svg
+title: 'Notionists: Chị Yến'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a bag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Chị Yến: a woman of 35 with black hair in a high tail, a band in it, a light jacket and a travel bag. The face is surprised.'
+  vi: 'Hình vẽ nét Chị Yến: người phụ nữ 35 tuổi, tóc đen buộc cao, cài băng đô, áo khoác sáng màu, mang túi đi đường. Vẻ mặt ngạc nhiên.'
+  zh: Chị Yến（线条画）：三十五岁的女人，黑发高高扎起，系着发带，穿浅色外套，带着旅行包。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '46'
+  body: '07'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: dbc30832f759ff50f8c1525c2056b1be9c8fd99f1858df7567d93ee73d567346
+retrieved: '2027-01-01'

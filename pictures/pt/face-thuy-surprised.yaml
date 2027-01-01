@@ -1,0 +1,32 @@
+id: pt/face-thuy-surprised
+file: face-thuy-surprised.svg
+title: 'Notionists: Dona Thủy'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a handbag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dona Thủy: a woman of 55 with black hair in a low knot, a light blouse and a handbag, patient and with one eyebrow up. The face is surprised.'
+  vi: 'Hình vẽ nét Dona Thủy: người phụ nữ 55 tuổi, tóc đen búi thấp, áo bà ba sáng màu, xách túi, kiên nhẫn mà vẫn nhướn một bên mày. Vẻ mặt ngạc nhiên.'
+  zh: Dona Thủy（线条画）：五十五岁的女人，黑发低低地盘着，穿浅色衬衫，提着手提包，很有耐心，挑着一边眉毛。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '30'
+  body: '21'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 4a848f364211bf5c51ee0068129812e8a1b7b81cf11bbe7a06d57be7b782c282
+retrieved: '2027-01-01'

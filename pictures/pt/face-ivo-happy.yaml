@@ -1,0 +1,33 @@
+id: pt/face-ivo-happy
+file: face-ivo-happy.svg
+title: 'Notionists: Doutor Ivo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a magnifying glass; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Doutor Ivo: a man of 50 with very short black hair, round glasses, a white coat and a lens for the eyes. The face is happy.'
+  vi: 'Hình vẽ nét Doutor Ivo: người đàn ông 50 tuổi, tóc đen rất ngắn, đeo kính tròn, mặc áo blouse trắng, cầm thấu kính đo mắt. Vẻ mặt vui.'
+  zh: Doutor Ivo（线条画）：五十岁的男人，黑发很短，戴圆眼镜，穿白大褂，拿着检查眼睛用的镜片。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '52'
+  body: 09
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '11'
+sha256: 7226cbdf2a372f914e6cd533042bd8179df888e61521989028c5c2bc7b6ead87
+retrieved: '2027-01-01'
