@@ -27,3 +27,4 @@ people:
   marilda: {name: Marilda, age: 50, voice: f1, about: "在 Vigia 港口接电话。每条船她都认识，船上睡着谁她也知道。"}
   vera: {name: Vera, age: 41, voice: f1, about: "带着贝伦的六个消防员。烧糊的锅她见得多了，每回都要问一句：锅里是什么？"}
   jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "现在是护士了，在一条医疗船上。手机里还是那两百首伤心歌，她一边干活一边哼。"}
+  jonas: {name: Jonas, age: 36, voice: m2, about: "在贝伦港卖旧船。每条都几乎全新，每条都有一点小毛病。他的保修到出口为止。"}
