@@ -1,0 +1,1 @@
+- Added: units 7 to 12 of Chinese A2 for Vietnamese speakers.
