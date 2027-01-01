@@ -1,0 +1,215 @@
+# The fifth and sixth book of Korean: whose story is this?
+
+This is the plan of level B2: `b2-1`, *이 이야기는 누구 거예요?* (units 1 to 18), and `b2-2`, *이 집은 누구 거예요?* (units 19 to 36, files 01 to 18). It is for a reader who has finished *다리에서 만나자*. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md), [story-b1.md](story-b1.md) and [story-b1-2.md](story-b1-2.md) have fixed. If a unit changes something, change this file too.
+
+## The question of the level
+
+In the first book Nana stuck labels on everything in the fridge: *이거 누구 거예요?* Two years later the house is full of things that take no label. Somebody writes a novel about a house on a hill. He has changed the names by one letter each. He is kind, he is funny, and he has not asked. **Whose story is it: of the one who lived it, or of the one who wrote it?** The second book asks the same about the house itself.
+
+Both sides are right in every unit, and the reader has to say the best reason of the side that he likes less.
+
+## Nobody is a villain
+
+The writer is a lonely man who listened well. Nana, who told him everything, was only polite. Mai printed it because half a page was empty. The publisher wants a good book, and the film people want a good film. What goes wrong goes wrong because nobody asked, and it gets better when somebody does.
+
+## The secret of book one
+
+**부장님 writes the novel.** The head of Nana's department, who talks about nothing but the weather, asks her each Monday at lunch what she did on Sunday. She told him, because a silence over soup is long. He lives alone in a flat below the hill. His wife and his daughter have been in Canada for six years, for the school of the girl, and he sends the money. From his window he sees the kitchen of the house, and at seven the light goes on.
+
+The reader can find him. All clues are on the page, and nobody in the house sees them:
+
+| Clue | Unit |
+| --- | --- |
+| Each part begins with the weather, in numbers. | 1, 2, 5 and all parts |
+| Each part ends with the word *끝.*, as a letter of an office does. The house thinks each time that the novel is over. | 1, 5, and 4, where 부장님 puts the same word under the mail of Nana |
+| The writer sees the window from outside and from below. | 1 |
+| He knows what is told in the house and not what is seen in it. He counts 83 steps. | 2, 14, 15 |
+| 금희 has a guest who comes alone each Thursday and drinks the soup to the end. The box stands beside his table. | 3, 7 |
+| On the page there is a room too many, with one person in it. | 7, 13, 16 |
+| The numbers of the weather are those of a Monday morning. | 14 |
+
+Before unit 15 no title, goal, key or note gives the name. Nana knows it from unit 15 on and says it to nobody, and the page shows only that she knows. False tracks: 은주, who writes for a living (11), 문영, who knows each person on the hill (3), 박 실장, who earns most from it (5), and 태오, whose voice messages are as long as chapters (2).
+
+Each person knows all the others in the novel at once and never himself. That joke lasts until unit 6. Then Imo says: "그 고모, 나지? 나지?" She has known it since the first line.
+
+## The names in the novel
+
+*언덕 위의 하숙집*, in seven parts, one each month in the January to July numbers of 마이신문.
+
+| House | Novel | What the novel says |
+| --- | --- | --- |
+| 이모 | 고모 | says everything twice and is always right the first time |
+| 마이 | 메이 | runs off before the sentence is finished |
+| 노아 | 조나 | begins with "어..." and is ready at supper |
+| 나나 | 리나 | finds the wrong letter first and the story later |
+| 태오 | 태호 | loses an umbrella a day |
+| 은주 | 은정 | speaks like page one of a schoolbook (from part two) |
+| nobody | 6호 사람 | has no name and no face (from part three) |
+
+## The end of book one
+
+A Thursday in July 2028, seven in the evening. In the paper stood one line of Imo, in her own hand: *6호 사람에게. 목요일 일곱 시. 배고프면 오세요.* They hear steps, and somebody counts under his breath. In the door stands a man with an umbrella and a pot plant. Nana stands up.
+
+> 여든두 개네요.
+> 부장님... 오늘은 좀 덥지요?
+> 네. 아니요. 배가 고픕니다.
+
+It is the first sentence that she has heard from him without weather. He says sorry to each of them, one after the other, and none of it is short. Then he asks for room 6.
+
+> 6호는 없어요, 없어요. 밥은 있어요, 있어요!
+
+It answers *4호 없어요* of the first book and *4호 있어요* of the fourth.
+
+## The secret of book two
+
+The film people want a paper about the house, and Imo brings the most important one that she has: a sheet of December 1983, with two seals and many Chinese characters. In that autumn the long programme about lost families had ended, and nobody had called. So her mother-in-law went to the man who wrote letters for the hill and let him write down what she wanted. She put her seal on it, and Imo put hers beside it. Neither of them could read it. It says that room 4 belongs to 영순, that it may be lent and not sold, and that the rent is one bowl of noodles a month. In law it is nothing. In the house it is everything, because Imo has kept to each word of it for 45 years without knowing one.
+
+## The end of the level
+
+Winter, a year after the bridge. 영순 has read the sheet. She keeps nothing and crosses out nothing. She only wants a line more, and this time nobody puts a seal under a text that he cannot read: each of them reads it aloud first. Imo writes it herself. Then Nana comes with her old roll of labels. One is left. They argue for an evening what to write on it, and in the end Imo sticks it on the door:
+
+> 이 집은 누구 거예요?
+> 밥 먹는 사람 거.
+
+## The people
+
+All of them are a year older since January 2028.
+
+- **이모**, 76, can read now and reads everything, with a red pencil. Fault: she says that a text is bad when she means that it hurts.
+- **마이**, 25, is in her second year at the university and studies journalism. She is the editor of a paper of one sheet. Fault: she wants the story and the friend, and prints first.
+- **노아**, 28, gives talks now and translates for guests of the district. He still needs a second before he begins. Fault: he takes a picture in words for the thing itself.
+- **나나**, 27, has a real contract. Fault: she is exact about other people and has never counted what she says herself.
+- **태오**, 31, knows each person between the bridge and the lighthouse. Fault: he tells a secret only to people whom he trusts, and he trusts everybody.
+- **은주**, 57, lives in room 3 and has written schoolbooks for thirty years. Fault: her kind words sound like exercise 4. Voice f4, never in one talk with 금희, 최 대리 or 영순.
+- **금희**, 44, has the noodle shop without a view. The box of the paper stands there. She has seen everything and says so. What she has seen she does not say.
+- **부장님**, 52. Until unit 15 the book says only what he says: weather. Voice m2, never in one talk with 태오 or 문영.
+- **최 대리**, 35, understands him and opens the window.
+- **박 실장**, 47, sells coffee, views and, in book two, a cupboard. Voice m1, never in one talk with Noah.
+- **문영**, 82, is the witness of everything and remembers it in the wrong year.
+- **영순**, 87, calls on Wednesdays. The novel never has her, and that is a promise (unit 12).
+- **손 편집자**, about 40, from a publisher in Seoul, so polite that she cannot be understood. Voice f4.
+- **변호사** (f2), the speaker of the radio (f4), professors, callers and visitors have one unit or two, and never the voice of a second person in the same talk.
+
+## The language of the book
+
+- From here on the text is the same for all learners. Korean are the subtitle, the goals, the instructions, the items, the key, the notes, the culture and the task. In the language of the learner are only the meanings of words, the glosses, the second line of a pattern, the right side of `examples`, the block `mistake`, and at most one line where a rule is hard. Talks and stories have no translation.
+- So a unit has no joke that needs English, and a tip for speakers of one language stands only in `mistake`.
+- The instructions use a small set of verbs: *말하세요, 쓰세요, 바꾸세요, 고르세요, 찾으세요, 대답하세요, 설명하세요, 비교하세요, 요약하세요*. All of them are old words by unit 6.
+- The frame and the instructions are in *해요*. The story and the novel are in the written style, *-다*, in the past. Letters and reports are in *-습니다*.
+- Each part of the novel has its own voice: long sentences, numbers, no exclamation mark. The reader should know it after two lines.
+- A voice line has no Latin letter: *퍼센트*, not the sign, and *케이*, not the letter.
+- C1 keeps the proverbs, the learned four-sign words and the speech of Busan.
+
+## The units
+
+Units 6, 12, 18, 24, 30 and 36 review. Unit 18 has the test of the first book, and unit 36 the test of the level. A unit has 20 new words in three groups. The lists of A1 to B1 have 1,170 words. With 720 words here the course has 1,890 by the end of B2, and the texts gloss some hundreds more. That is a little below the 2,000 words of `levels/ko.yaml`, so book two takes its glosses from the words that readers need most.
+
+The words below were compared with the lists of A1 to B1, and none of them is in two lists. The words of book two are chosen when the units are written. The names in "Covers" are those of `levels/ko.yaml` without `b2-`.
+
+### Book one: 이 이야기는 누구 거예요?
+
+| Unit | What happens | Pattern | New words | Covers |
+| --- | --- | --- | --- | --- |
+| **1. 저 사람, 너무하지 않아요?** | January 2028. An envelope lies in the box of the paper: part one of a novel, without a name. Mai has an empty half page and prints it. At supper everybody laughs about everybody, and nobody finds himself. Imo finds the aunt in the novel too loud: "한 말을 또 하네, 또 해." | *기는 하지만* | 소설, 연재, 원고, 익명, 등장인물, 주인공, 줄거리, 배경, 하숙집, 언덕, 성격, 말버릇, 고집, 게을러요, 꼼꼼해요, 수다스러워요, 순진해요, 엉뚱해요, 너무해요, 찔려요 | concede, read-prose |
+| **2. 본 듯이 썼어요** | Nana goes through the house with the page and a tape measure. Seventeen things stand in the text. Twelve are right and five are wrong. The writer knows the tap that whistles at night, and says that there are 83 steps. There are 82. He has heard the house, and he has never seen it from inside. | *는 듯이*; *다시피* | 현관, 천장, 마루, 커튼, 구석, 수도꼭지, 낙서, 관찰해요, 들여다봐요, 감시해요, 항목, 개수, 옷차림, 빠짐없이, 생생해요, 평범해요, 독특해요, 소름, 엉터리, 실제로 | as-if, tell-clear |
+| **3. 발이 넓은 사람** | 태오 knows everybody and looks for the handwriting. Noah hears that 태오 has wide feet and buys him shoes. 박 실장 says that his mouth is heavy, and ten minutes later the hill knows all of it. Only 금희 has seen who feeds the box. "손님 이야기는 안 해요." | expressions with a part of the body | 발이 넓어요, 입이 무거워요, 귀가 얇아요, 손이 커요, 눈이 높아요, 얼굴이 두꺼워요, 눈치를 봐요, 용의자, 알리바이, 필체, 동창, 마당발, 인맥, 비유, 그대로, 뜻, 퍼져요, 단정해요, 통해요, 수군거려요 | idioms, bridge |
+| **4. 긍정적으로 검토하겠습니다** | A publisher in Seoul writes to the paper and wants the name of the author. Nana teaches Mai how a mail says no without the word no. 부장님 reads the draft, moves one space and adds one word. In the end both sides are so polite that nobody knows who has refused. | language at work: *(으)ㄹ 것 같습니다, 부탁드리겠습니다* | 출판사, 귀사, 부서, 상대방, 첨부해요, 회신, 용건, 양식, 맺음말, 띄어쓰기, 격식, 양해, 번거로워요, 추후, 검토해요, 전달해요, 사양해요, 긍정적, 조건, 부재중 | work-style, write-letter |
+| **5. 누구 덕분이에요, 누구 탓이에요?** | February, part two. People come up the hill to see the house. The radio says 300 visitors a day. There were 30, and the radio has asked 박 실장. He sells coffee to all of them. Everybody in the house says whose fault it is, and the cat has most of the votes. | *는 덕분에, 는 탓에*; *(으)로 인해* | 인기, 화제, 방문객, 골목, 소음, 주차, 민원, 언론, 보도해요, 오보, 정정해요, 관계자, 현장, 특종, 늘어나요, 줄어들어요, 인구, 매출, 영향, 상인 | cause, hear-media |
+| **6. 계속할까요, 그만둘까요?** | Review. A debate in the kitchen: does the paper go on with the novel? Lots decide who speaks for which side, so 태오, who loves it, must speak against it, and wins. The vote is three to three. The cat does not vote. Imo puts the soup on the table: "다음 회까지만, 다음 회까지만." | units 1 to 5; phrases of a debate: *일리가 있지만* | 사회자, 찬반, 입장, 논점, 반박해요, 인정해요, 일리가 있어요, 사생활, 침해해요, 자유, 예술, 권리, 헌법, 상처, 중단해요, 이어 가요, 다수결, 기권, 중립, 만장일치 | debate, sum-up |
+| **7. 6호에 불이 켜졌다** | March, part three. At night a light is on in room 6. The house has five rooms. They find no sixth door, and not even a place for one. Nana measures the walls, 태오 looks under the roof, Imo cooks for one person more, to be sure. | *기는커녕*; *(으)ㄹ 뿐만 아니라* | 불빛, 그림자, 구조, 면적, 지하, 다락, 설계도, 재요, 훑어봐요, 핵심, 출입구, 상상력, 존재해요, 비현실적, 착각, 밝혀져요, 창고, 빈칸, 가설, 반전 | far-from, read-fast |
+| **8. 저작권의 권** | Mai has a lecture on copyright and understands the cat on the first page best. Noah cuts long words into parts and sticks them on the fridge: 저작-권, 사생활-권. With twelve parts he can read forty words. He makes three that do not exist, and one of them is later on the radio. | one part, many words: *권, 자, 비, 무* | 저작권, 표절, 인용해요, 독창적, 무명, 유명인, 한자, 강의, 교수님, 과제, 학점, 개념, 정의, 구성해요, 음절, 어원, 짐꾼, 유추해요, 복습해요, 예습해요 | sino-guess, explain |
+| **9. 먹고자 한다** | Mai writes an essay: must a newspaper name its source? For a week she speaks as she writes: "배가 고프므로 먹고자 한다." The professor likes the first half and asks who has written the second. It was the soup talking. | *(으)며, (으)므로, 고자*; *는 반면에* | 서론, 본론, 논리적, 객관적, 주관적, 반면, 따라서, 즉, 제시해요, 강조해요, 지적해요, 제출해요, 마감, 참고 문헌, 분량, 어조, 문체, 수정해요, 견해, 과장해요 | written-links, write-essay |
+| **10. 이름이 안 나오는 한** | April, part four. Imo asks a lawyer if the aunt in the novel can go to court against her. There is a free hour of law in the office of the district. The lawyer explains what must be true for a case, and then she asks, quite privately, who lives in room 6. | *는 한, 지 않는 이상*; *아야만* | 변호사, 법률, 소송, 고소해요, 명예, 피해자, 가해자, 합의해요, 배상, 무죄, 위반해요, 조항, 효력, 절차, 상담료, 처벌, 당사자, 동의서, 공익, 허위 | only-then, read-views |
+| **11. 의심하지 말걸** | Who writes here for a living? 은주. The house gives her a test and lets her write one page. It begins: "이것은 집입니다. 집은 언덕에 있습니다." She has written schoolbooks for thirty years. She is free of all suspicion, and nobody has ever hurt her so much. | *(으)ㄹ걸*; *(으)ㄹ 뻔하다* | 의심스러워요, 누명, 결백해요, 자존심, 문학적, 감정, 대사, 낭독해요, 어휘, 딱딱해요, 자연스러워요, 변명, 오해받아요, 실례, 하마터면, 성급해요, 반성해요, 재능, 모범, 낙심해요 | regret, talk-free |
+| **12. 작가님께** | Review. An open letter in the paper: seven conditions of the house. An answer lies in the box. The writer accepts six and asks for a change in number four. One thing is never to be told, the day on the bridge: on this he agrees in one line, and it is the only line without weather. | units 7 to 11; *(으)면 어떨까요*, *는 조건으로* | 협상, 조정해요, 공개해요, 비공개, 요청해요, 수락해요, 한계, 배려해요, 원칙, 예외, 보장해요, 신뢰, 게시판, 답변, 제한해요, 존칭, 협의해요, 마무리, 합의문, 진행해요 | negotiate, sum-up |
+| **13. 얼굴이 없는 그림** | May, part five. Three readers draw the people of the novel, and the pictures hang in the welfare centre. Noah gives the opening talk and loses his cards. Each of the three has drawn the man of room 6 from behind, at a window. The text never says that he has a face. | *(으)ㄹ 만큼*, *는 듯하다* | 삽화, 화가, 초상화, 붓, 물감, 색감, 구도, 윤곽, 감상해요, 작품, 전시해요, 인상, 추상적, 사실적, 밑그림, 영감, 해석해요, 비평, 여백, 전달력 | as-if, tell-talk |
+| **14. 습도 83퍼센트** | June, part six. Nana checks the one thing that nobody has checked: the weather. Each part begins with it, to one place after the comma, and each number is right. So the writer looks up the weather, each time on a Monday. She is proud of it and tells it in the office. "내일은 비가 오겠네요," says 부장님. | *는 데 반해*; numbers in a report | 습도, 기압, 풍속, 기상청, 관측소, 통계, 평균, 수치, 소수점, 오차, 실험, 자료, 분석해요, 일치율, 과학자, 측정해요, 확률, 그래프, 원리, 증명해요 | explain, read-fast, tell-clear |
+| **15. 말하지 말았어야 했는데** | Nana counts the steps once more and gets 82. In her old notebook she finds 83. Only one person in the world has counted wrongly, and she told it at lunch, on a Monday, because somebody had asked what she had done on Sunday. She is the source. | *았어야 했다*; *눈치를 채다, 입 밖에 내다* | 구내식당, 도시락, 수첩, 상사, 승진, 업무, 사적, 무심코, 입 밖, 흘려요, 자책해요, 곰곰이, 비롯돼요, 되짚어요, 민망해요, 말수, 사교성, 무뚝뚝해요, 경청해요, 허물없어요 | regret, idioms, talk-free |
+| **16. 월요일의 점심** | The rain season. She reads all parts again, and now she sees who is missing in them: the one who listens. A man eats instant noodles at a window below the hill. A report on people who live alone lies beside it, and it has the same man in it as a number. She tells nobody. | *(으)ㄹ지라도*; *(으)로 인해* in a report | 1인 가구, 기러기 아빠, 유학, 송금해요, 고독, 끼니, 즉석식품, 컵라면, 복지, 공동체, 통계청, 증가율, 형편, 부양해요, 이민, 적응해요, 정, 돌봄, 고립, 안부 전화 | concede, cause, read-prose, read-views |
+| **17. 취재원은 말할 수 없습니다** | July. The publisher offers Mai money for the name. On the radio she has to defend why a newspaper keeps a secret that it does not know. Nana sits beside her and knows it. Both keep their word. The listeners vote, and the moderator is on the side of room 6. | *지 않는 이상* in a debate; *(으)므로* | 취재원, 보호해요, 양심, 윤리, 공정해요, 신념, 압력, 제보, 기밀, 폭로해요, 갈등, 선택, 대가, 유혹, 거액, 토론자, 청취자, 진행자, 설문, 여론 | hear-argument, debate, only-then, work-style |
+| **18. 밥은 있어요** | Review and test. The last part comes, and it has no end. The writer does not know how it goes on. So they answer in the paper, with one line and a time. See "The end of book one". | the whole book | 결말, 후속, 감동적, 식구, 정체, 드러나요, 사연, 응답해요, 초대장, 머뭇거려요, 계단참, 한 칸, 맞이해요, 인연, 보답해요, 작별, 재회, 여운, 완성해요, 마침표 | read-prose, write-letter, bridge, far-from |
+
+### Book two: 이 집은 누구 거예요?
+
+| Unit | What happens | Pattern | Covers |
+| --- | --- | --- | --- |
+| **19. 책이 나왔습니다** | September 2028. The novel is a book. 은주 was the editor and has not changed a word, only 412 spaces. A big paper calls Imo a symbol of the nation. "심벌? 그게 뭐야, 뭐야?" | *(으)로 인해, 는 탓에* in a review | read-views, cause |
+| **20. 여든두 계단의 줄** | Readers stand on the steps and want to see room 6. 박 실장 rents it out. It is a cupboard with a lamp. | *는 반면에, (으)며* | tell-clear, written-links |
+| **21. 노아 역에 떨어진 노아** | A film company looks for people. Noah tries for the part of Noah and does not get it: his Korean is too good. | *(으)ㄹ걸*; *기는커녕* | hear-media, far-from |
+| **22. 계약서 스물두 쪽** | The contract for the film has 22 pages. Page 19 asks for one paper: to whom does the house belong? | *는 한, 아야만* in a contract | read-fast, only-then |
+| **23. 도장만 찍었어** | In the box with the seal lies a sheet of December 1983. Imo and her mother-in-law put their seals on it. It is full of Chinese characters, and neither of them could read it. "중요한 종이야. 무슨 말인지는 몰라." | a page from its Sino-Korean parts | sino-guess, explain |
+| **24. 국수 한 그릇** | Review. They have read it. Room 4 is the room of 영순. It may not be sold. It may be lent, and the rent is a bowl of noodles a month. | units 19 to 23 | sum-up, bridge |
+| **25. 집세가 밀렸습니다** | Nana calculates: 45 years are 540 bowls. Mai lives in room 4. Who owes them to whom? | *(으)ㄹ지라도*; *다시피* | negotiate, concede |
+| **26. 효력이 없습니다** | The lawyer: such a paper has no force. She says it three times, and the third time she asks if she may take a photo of it. | *기는 하지만, (으)ㄹ지라도* | hear-argument, debate |
+| **27. 대신 쓰는 사람** | Who wrote the sheet? In those years a man on the hill wrote letters for all who could not write. 태오 finds his son and eleven boxes of copies. | *는 덕분에*; *았어야 했다* | read-prose, talk-free |
+| **28. 열한 상자** | The school of the hill reads the letters with the families that they belong to. One may say no, and four do. | essay: *(으)므로, 고자* | write-essay, written-links |
+| **29. 소설의 거리** | A hearing in the office of the district: paint the steps, or leave them? Both sides love the same hill. | *지 않는 이상*; *(으)ㄹ 뿐만 아니라* | debate, hear-argument |
+| **30. 여든세 번째 계단** | Review. The sides agree on one step: a new one, at the top, so that the number in the book is right. | units 25 to 29 | negotiate, sum-up, read-views |
+| **31. 쓸 말이 없습니다** | Since everybody knows who he is, people tell the writer everything, and he cannot write any more. Part one of the new novel has only weather. | *(으)ㄹ 만큼, 는 듯이* | read-prose, as-if, idioms |
+| **32. 감독님께** | A mail to the director: nobody from the house plays 영순, and no horn is added later. | the right tone for no | write-letter, work-style |
+| **33. 열아홉 번째 촬영** | The film on the steps. A real horn swallows the best line nineteen times. They keep take nineteen. | *(으)ㄹ 뻔하다* | tell-clear, regret, hear-media |
+| **34. 영순 씨의 방** | They show 영순 the sheet and ask what she wants. She wants to see the sums first. | review of polite questions | bridge, talk-free, read-fast |
+| **35. 540그릇** | The rent is paid in one day, by the whole hill, in her shop, where she has to cook it herself. 부장님 gives a talk and leaves the weather. | a talk with a plan | tell-talk, explain |
+| **36. 이 집은 누구 거예요?** | Review and test of the level. See "The end of the level". | the whole level | read-prose, write-essay, sum-up |
+
+### Which unit covers which point
+
+Each book has each of the 25 points at least once. The second time brings a harder text or the second form.
+
+| Point | Book one | Book two |
+| --- | --- | --- |
+| hear-argument | 17 | 26, 29 |
+| hear-media | 5 | 21, 33 |
+| read-views | 10, 16 | 19, 30 |
+| read-fast | 7, 14 | 22, 34 |
+| read-prose | 1, 16, 18 | 27, 31, 36 |
+| talk-free | 11, 15 | 27, 34 |
+| debate | 6, 17 | 26, 29 |
+| negotiate | 12 | 25, 30 |
+| tell-clear | 2, 14 | 20, 33 |
+| tell-talk | 13 | 35 |
+| write-essay | 9 | 28, 36 |
+| write-letter | 4, 18 | 32 |
+| sum-up | 6, 12 | 24, 30, 36 |
+| explain | 8, 14 | 23, 35 |
+| bridge | 3, 18 | 24, 34 |
+| written-links | 9 | 20, 28 |
+| cause | 5, 16 | 19 |
+| only-then | 10, 17 | 22 |
+| as-if | 2, 13 | 31 |
+| regret | 11, 15 | 33 |
+| far-from | 7, 18 | 21 |
+| concede | 1, 16 | 25 |
+| work-style | 4, 17 | 32 |
+| sino-guess | 8 | 23 |
+| idioms | 3, 15 | 31 |
+
+## What a unit has at B2
+
+- Two talks, one longer voice, one real text, and a story of 220 to 300 words by the count of Korean spaces or a little less. The longer voice is a part of the novel, a report of the radio, a speech or a voice message.
+- **Both sides**: each unit has one question with two good answers, and the key gives both.
+- **Texts**: a novel in parts 1, 2, 5, 7, 10, 13, 16, 18; business mail 4, 17, 32; news 5, 17, 19; report 5, 14, 16; essay 9, 28; debate 6, 17, 26, 29; contract 12, 22, 24.
+- **Topics**: literature 1, 11, 18, 31; business 4, 22, 25; region and city 5, 20, 29, 30; education 8, 9, 28; law in daily life 6, 10, 22, 26; art 13, 33; science 14; society 16, 27.
+- A review unit brings its twenty words too, and its build is a small test.
+
+## Checked, and to check
+
+Read on 1 January 2027, unless a date stands beside it.
+
+- **A novel in a newspaper**: *무정* by Yi Kwang-su came out in 126 parts in the *매일신보*, 1 January to 14 June 1917 ([Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/Article/E0019237)).
+- **끝**: a letter of a public office ends with this word, one letter after the last one of the text ([rule on office work, article 4, paragraph 5](https://www.law.go.kr/LSW//lsLawLinkInfo.do?lsJoLnkSeq=900765735&chrClsCd=010202)). The rule is for public offices. That a shipping company keeps it is a habit of 부장님.
+- **Steps**: the 168 steps of Choryang join an upper and a lower quarter, 40 m long and steep, and have a sloping lift since March 2025 ([Dong-gu](https://www.bsdonggu.go.kr/board/view.donggu?boardId=BBS_0000089&menuCd=DOM_000000301002000000&startPage=1&dataSid=5000181)). The 82 steps of our hill are invented.
+- **Yeongdo gets smaller**: minus 2.4 per cent in the census of 1 November 2025, place six of 229 in the country ([Busan Ilbo, 28 July 2026](https://www.busan.com/view/busan/view.php?code=2026072818371002379)).
+- **Private life and art**: articles 17 and 22 of the constitution ([law.go.kr](https://www.law.go.kr/법령/대한민국헌법)).
+- **The expressions with the body**: each was looked up in the [Korean-English Learners' Dictionary](https://krdict.korean.go.kr/eng/).
+- **The weather in the novel** is invented, because 2028 has none yet. No unit may say that it was so.
+- **Not checked yet**: the free hours of law in a district and what a novel may take from a life (10), numbers of people who live alone and of fathers who send money abroad (16), what a journalist may keep silent about (17), what a paper of 1983 from a letter writer looked like and what it is worth (23, 26), fees for a film in a house (22). Each unit reads its sources before it is written.
+- **The bridge of Yeongdo** was not lifted at the end of 2026. No scene needs it.
+- The house, the paper, the novel, the publisher, the radio, the film and all people are invented.
+
+## Not to do
+
+- No clue against the rules: what the reader needs stands on the page before it is used.
+- No laughing at a man who eats alone, and none at 영순, 금희 or anybody's accent.
+- No scene that explains the law as if the book were a lawyer. The lawyer says "보통" and sends people to an office.
+- No unit in which the reader is told who is right.
