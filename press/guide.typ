@@ -1,5 +1,5 @@
 // The design of the book "How to learn a language". The same family as the course books, but a book to read: one idea on a page, a narrow rail at the left for the signs, and a text column that the eye can hold.
-#import "book.typ": W, H, ink, quiet, sun, orange, pen, soft, line-grey, icon, pale, big-type, display, hand, sans, tall, crowd, crowd-in, cover, deva, hangul, rb, blank
+#import "book.typ": W, H, ink, quiet, sun, orange, pen, soft, line-grey, icon, pale, tight-type as big-type, display, hand, sans, tall, crowd, crowd-in, cover, deva, hangul, rb, blank
 
 #let SIDE = 20mm
 #let RAIL = 34mm

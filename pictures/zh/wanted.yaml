@@ -1,1 +1,5 @@
 # The pictures that the lessons of this language ask for. `show` says what one sees, and `search` has words to search with.
+chili: {show: fresh red chili, search: [red chili peppers, 辣椒]}
+water: {show: one glass of water on a table, search: [glass of water]}
+tea: {show: one glass or cup of hot Chinese tea, search: [Chinese tea cup, 茶]}
+bowl: {show: one empty Chinese bowl, search: [Chinese porcelain bowl, empty rice bowl, 碗]}
