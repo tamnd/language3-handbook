@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the text rules on the Markdown and YAML files: no em dash, no en dash, and one paragraph on one line.
+"""Check the text rules on the Markdown and YAML files, and on the strings of the editions: no em dash, no en dash, and one paragraph on one line.
 
 usage: python scripts/style.py [PATH ...]
 """
@@ -38,7 +38,7 @@ def faults(path):
 def files(args):
     if args:
         return [pathlib.Path(a) for a in args]
-    out = subprocess.run(["git", "ls-files", "-co", "--exclude-standard", "*.md", "*.yaml", "*.yml"], check=True, capture_output=True, text=True).stdout
+    out = subprocess.run(["git", "ls-files", "-co", "--exclude-standard", "*.md", "*.yaml", "*.yml", "books/*.txt", "learners/*.txt"], check=True, capture_output=True, text=True).stdout
     return [p for p in map(pathlib.Path, out.splitlines()) if p.exists()]
 
 

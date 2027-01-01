@@ -1,0 +1,222 @@
+Describe a person,… => Tả một người và nói họ đang thế nào
+describe what a person… => tả một người trông thế nào
+say that you are tired,… => nói mình đang mệt, vui hay buồn
+hear from the ending… => nghe đuôi từ để biết nam hay nữ
+Ask Abril: does she… => Hỏi Abril có thích nhảy không.
+You like old songs. => Bạn thích những bài hát cũ.
+Abril's mum is forty-five. => Kể: mẹ Abril bốn mươi lăm tuổi.
+Point at a bag. The price? => Ở chợ, bạn chỉ một cái túi. Hỏi giá.
+The giant => Người khổng lồ
+A customer! => Có khách!
+Hà! A giant! Very tall,… => Chị Hà! Một người khổng lồ! Rất cao, rất nghiêm, và đang nổi giận!
+a giant => người khổng lồ
+tall => cao
+serious => nghiêm
+furious => giận dữ
+Where? => Đâu?
+At the door! => Ngoài cửa!
+Good afternoon, ladies. => Chào hai cô.
+Good afternoon. Come… => Chào ông. Mời ông vào ạ.
+Thank you, how kind.… => Cảm ơn, cô tử tế quá. Tôi họ Grande. Pablo Grande.
+kind => tử tế, dễ mến
+Abril... He's very short. => Abril ... Ông ấy thấp lắm mà.
+short, not tall => thấp
+On the phone he's very tall. => Qua điện thoại thì ông ấy rất cao.
+What are they like? => Người ấy thế nào?
+Tall or short? => Trông thế nào?
+(AHL-toh, -tah) =>
+(BAH-hoh, -hah) =>
+(HOH-behn) =>
+young => trẻ
+(LAHR-goh, -gah) =>
+long => dài
+(KOHR-toh, -tah) =>
+short, not long => ngắn
+(SEH-ryoh, -ryah) =>
+(ah-MAH-bleh) =>
+More about people => Hôm nay thế nào?
+(PEH-loh) =>
+hair => tóc; lông
+hair => tóc
+(KAH-rah) =>
+face => mặt
+(kahn-SAH-doh, -dah) =>
+tired => mệt
+(kohn-TEHN-toh, -tah) =>
+happy => vui
+(TREES-teh) =>
+sad => buồn
+(AH-seh kah-LOHR) =>
+(AH-seh FREE-oh) =>
+it is cold => trời lạnh
+Six words about a person => Sáu từ để tả người
+short => thấp
+Two words for "is" => Vốn thế, hay đang thế?
+she => cô ấy
+is => vốn
+tall and kind => cao và dễ mến
+Tomorrow it is over:… => Ngủ một giấc là hết, vậy dùng *estar*.
+Tell somebody who was… => Tả cho người chưa gặp
+doña Ofelia: tall, serious => bà Ofelia: cao, nghiêm
+Abril: long black hair => Abril: tóc dài, đen
+Beto: tired today => Beto: hôm nay mệt
+Ask Hà: happy? => hỏi Hà: có vui không?
+It is cold. You want… => trời lạnh, bạn muốn cà phê
+Hot, isn't it? => Trời nóng nhỉ?
+The woman at the microphone => Người bên cái micrô
+Don Fermín, who is she? => Bác Fermín, cô này là ai ạ?
+Who? => Ai cơ?
+The woman in the photo.… => Cô trong ảnh ấy. Trẻ và cao. Tóc đen, rất dài.
+A... friend. => Một ... người bạn.
+She has a microphone.… => Cô ấy có micrô. Cô ấy hát ạ?
+a microphone => cái micrô
+No. She speaks. => Không. Cô ấy nói.
+And this clock is the… => Mà cái đồng hồ này là cái trên tường kia! Trong ảnh là tám giờ.
+No, don Fermín. It's cold. => Không, bác Fermín. Trời lạnh.
+Ah. A coffee? => À. Cà phê nhé?
+Your friend is very happy. => Bạn bác đang vui lắm.
+In the photo, yes. => Trong ảnh thì có.
+Again, in one minute.… => Đọc lại không nhìn sách. Vai bác Fermín nói nhanh, để lảng chuyện.
+Say the end clearly. => Đừng nuốt âm cuối. Nó cho biết nam hay nữ.
+Fair hair is *rubio*,… => Người tóc vàng là *rubio*, *rubia*. Ở Mexico: *güero*, *güera*.
+Señor Grande's cat => Con mèo của ông Grande
+What is in the box? => Có cái gì trong hộp?
+it moves => động đậy
+a little => một chút
+Wanted => Tìm người
+Wikcionario: [güero](https://es.wiktionary.org/wiki/g%C3%BCero),… => Wikcionario: [güero](https://es.wiktionary.org/wiki/g%C3%BCero), nghĩa “tóc vàng” và nghĩa gọi khách; [rubio](https://es.wiktionary.org/wiki/rubio).
+describe a person => tả một người
+say how I am => nói mình đang thế nào
+ask how somebody is => hỏi thăm
+talk about the weather => nói về thời tiết
+*Cansado* or *cansada*?… => Đôi khi tôi mệt: nam hay nữ? Hà ở lại tiệm một đêm, đeo tai nghe, và chờ.
+
+@ core p 5, exercise 6, h3 2, examples 1, role 1, try 1, write 1, culture 1, task 1
+
+@ p 1
+Abril vừa nghe điện thoại xong. Em chạy vào tiệm.
+
+@ exercise 1
+::: exercise Ông khách này là ai?
+1. Abril tả ông thế nào?
+2. Thật ra ông trông thế nào?
+3. Vì sao em nhầm? Có hai lý do.
+= 1. Khổng lồ, cao, nghiêm, đang giận.
+= 2. Thấp và rất hiền.
+= 3. Em chỉ nghe giọng, và ông họ *Grande*.
+:::
+
+@ p 2
+Trời thì *hace frío*. Người thì *tengo frío*.
+
+@ exercise 2
+::: exercise Điền một từ
+1. *No es alto. Es ___.*
+2. *Quiero un jugo con hielo. ___.* (*hielo*: đá)
+3. *Trabajo de día y de noche. Estoy ___.*
+4. *Su gato no está en casa. El señor Grande está ___.*
+5. *Es una película de cinco horas. Es muy ___.*
+= 1. *bajo*
+= 2. *Hace calor*
+= 3. *cansado*, *cansada*
+= 4. *triste*
+= 5. *larga*
+:::
+
+@ p 3
+*Es*: người đó vốn thế. *Está*: lúc này đang thế.
+
+@ h3 1
+### Tóc dài, mặt hiền
+
+@ examples 1
+::: examples
+Tiene el pelo corto y negro. | Người ấy tóc ngắn và đen.
+Tiene la cara seria. | Người ấy mặt nghiêm.
+Tiene una voz muy grande. | Người ấy có giọng rất to.
+:::
+
+@ p 4
+Hà tìm cái kìm trong ngăn kéo. Chị thấy một bức ảnh cũ.
+
+@ exercise 4
+::: exercise Nam hay nữ?
+Ai đang nói? Viết: nam, nữ, hoặc không biết.
+listen: Estoy muy cansada. / Hoy estoy contento. / Estoy triste. / No soy alta, pero tengo el pelo largo.
+1. ___
+2. ___
+3. ___
+4. ___
+= 1. nữ
+= 2. nam
+= 3. không biết: *triste* không đổi
+= 4. nữ
+:::
+
+@ h3 2
+### Âm cuối quyết định
+
+@ role 1
+::: role
+Bạn tìm một người
+- Tả tóc, mặt, cao hay thấp. Không nói tên.
+- Nói hôm nay người đó vui hay buồn.
+Bạn là người gác cửa
+- Hỏi thêm ba câu: *¿Tiene ...? ¿Es ...? ¿Está ...?*
+- Đoán xem đó là ai trong truyện.
+:::
+
+@ exercise 5
+::: exercise Tờ giấy trên cột điện
+*Doy*: tôi cho. *¿Me llama?*: ông, bà gọi cho tôi nhé?
+1. Tên con mèo có hợp với nó không?
+2. Bạn thấy nó. Bạn làm gì?
+3. Bạn chọn thưởng gì? Trả lời thành câu.
+= 1. Không. *Tigre* là hổ, mà nó rất nhỏ.
+= 2. Gọi cho ông Grande, hoặc đến số 14.
+= 3. *Quiero un café con pan, por favor.*
+:::
+
+@ try 1
+::: try
+1. Ai bật máy ghi âm?
+2. Hà hỏi về ai? Ông Grande trả lời về ai?
+= 1. Con mèo Tigre, vì nó nằm trên máy.
+= 2. Hà hỏi về giọng nói. Ông trả lời về con mèo.
+:::
+
+@ after try 1
+Kể lại truyện trong một phút. Đừng quên câu cuối.
+
+@ exercise 6
+::: exercise Điện thoại của tiệm
+1. Bác Fermín có đó không? Có, nhưng bác mệt.
+2. Khách hỏi Abril trông thế nào. Trẻ, và nói rất nhiều.
+3. Bà của bạn thích gì? Những bộ phim dài và buồn.
+4. Trong bếp nóng. Nhờ Beto mở cửa.
+5. Bạn không nghe thấy khách. Xin nói lại lần nữa.
+= 1. *Sí, pero está cansado.*
+= 2. *Es joven y habla mucho.*
+= 3. *Le gustan las películas largas y tristes.*
+= 4. *Hace calor. ¿Me abres la puerta?*
+= 5. *No oigo. ¿Otra vez, por favor?*
+:::
+
+@ write 1
+::: write Se busca
+Tả một người bạn quen, đừng ghi tên: trông thế nào, thích gì, hôm nay ra sao.
+start: Es
+lines: 5
+= *Es bajo y muy amable. Tiene el pelo blanco. Tiene setenta años, pero es joven. Le gusta cantar en la cocina. Hoy está contento porque hay fiesta.*
+:::
+
+@ culture 1
+::: culture Ai cũng tóc vàng
+*Güero* là người tóc vàng, da sáng. Nhưng ở chợ Mexico, người bán còn dùng chữ này để gọi khách. Tóc bạn đen, và bạn nghe: *¿Qué quiere, güera?* Người ta đang gọi bạn đấy.
+:::
+
+@ task 1
+::: task Soi gương
+1. Sáng mai, nói với người trong gương: *Hoy estoy ...*
+2. Trên xe buýt, tả thầm ba người: *Es ... Tiene el pelo ...*
+:::

@@ -1,0 +1,28 @@
+name: ja-from-en-b1-1
+target: ja
+learner: en
+level: B1
+own_name: 日本語
+title: Japanese for English speakers
+subtitle: Key number 42
+state: draft
+cover: cover
+about: "From this book on, the page asks you in Japanese. A word that you cannot know has its meaning beside it. A sign that you learned to read has no reading above it in stories, letters and your own texts. The bathhouse, the street and the people are our invention."
+people:
+  emma: {name: Emma, age: 30, voice: f1, about: "*エマ*. She draws for children's books and painted the sea on the wall. Her Japanese is good now. So she tells other people what they should do."}
+  haru: {name: Haru, age: 23, voice: m1, about: "*はる*. He is at home until September, and then he goes back to York. He films first and asks later."}
+  tanaka: {name: Tanaka, age: 72, voice: f2, about: "*{田中|たなか}さん*. The bathhouse is hers. She tells everybody the rules, and nobody the reasons."}
+  mori: {name: Mori, age: 75, voice: m2, about: "*{森|もり}さん*. He has come every afternoon for 45 years. He says one word. It is the right one, and nobody listens."}
+  kameda: {name: Kameda, age: 79, voice: m3, about: "*{亀田|かめだ}さん*. He is a doctor with a small towel on his head. He tells one story better than all others."}
+  tsuruta: {name: Tsuruta, age: 56, voice: f3, about: "*{鶴田|つるた}さん*. She sells fish across the street. She solves the case every Saturday, each time in a new way."}
+  kumada: {name: Kumada, age: 41, voice: m2, about: "*{熊田|くまだ}さん*. He can lift a fridge. His dog *チビ* weighs as much as four bottles of milk."}
+  yui: {name: Yui, age: 7, voice: f1, about: "*ゆいちゃん*. She goes to school now and can count to a thousand. She counts everything."}
+  risa: {name: Lisa, age: 25, voice: f3, about: "*リサ*. She has come from York to study in Tokyo for a year. In the evening she works in the shop across the street."}
+  ishii: {name: Ishii, age: 45, voice: f2, about: "*{石井|いしい}さん*. She is the manager of the convenience store. She speaks politely to everybody, also to the rice balls."}
+  akari: {name: Kikuchi, age: 20, voice: f1, about: "*{菊池|きくち}さん*. She works beside Lisa and studies. She comes from the north and likes to wrap things well."}
+  nishimura: {name: Nishimura, age: 84, voice: f2, about: "*{西村|にしむら}さん*. She comes for a box that is not hers. She stays for the tea."}
+  mark: {name: Mark, age: 28, voice: m3, about: "*マーク*. He is a guest from Canada. He understands slow Japanese, and he asks the questions that nobody else asks."}
+  okami: {name: Kikuchi, age: 58, voice: f3, about: "*{菊池|きくち}さん*. She has the small inn in Tōno. If a question is too good, she talks about the weather."}
+  junsa: {name: Kikuchi, age: 38, voice: m1, about: "*{菊池|きくち}さん*. He is the policeman of the village. He takes a licence to catch a river child seriously."}
+  toshi: {name: Toshi, age: 66, voice: f2, about: "*{菊池|きくち}トシさん*. She tells old tales beside the fire in Tōno, and she stops for tea at the best place."}
+  makoto: {name: Kikuchi, age: 67, voice: m2, about: "*{菊池誠|きくちまこと}さん*. He grows hops in Tōno. He is so polite that one hardly sees him."}

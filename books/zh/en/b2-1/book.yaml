@@ -1,0 +1,42 @@
+name: zh-from-en-b2-1
+target: zh
+learner: en
+level: B2
+own_name: 中文
+title: Chinese for English speakers
+subtitle: Who remembers it wrong?
+state: draft
+cover: cover
+narrator: linmei
+about: "The page asks you in Chinese, and now it also asks what you think. A word that you cannot know has its meaning beside it. Pinyin stands above a word only in the first two units that use it, and all books count together. Signs, letters, chats and what the voice says have no pinyin. The word list at the end has each new word with its sound. The publisher, the chain and the people are our invention. A fact from science or from the law has its source in the unit."
+people:
+  linmei: {name: 林美 Lín Měi, age: 27, voice: f1, about: "She writes a book about the boat, and she has a good question for each person. When somebody asks her, she says: later."}
+  xiaomei: {name: 小梅 Xiǎoméi, age: 29, voice: f2, about: "Her shop runs well. So well that somebody else wants the words on her wall. She learns to be angry in good sentences."}
+  xiaolan: {name: 小兰 Xiǎolán, age: 36, voice: f1, about: "Since the wedding she says once a week that something is wrong. She remembers a dream, and she does not know what it is."}
+  tom: {name: 汤姆 Tāngmǔ, age: 32, voice: m1, about: "He dreams in Chinese now. Uncle Wang corrects him there too."}
+  wu: {name: 吴奶奶 Wú nǎinai, age: 82, voice: f3, about: "She cooked on a boat for forty years. Now a machine can talk like her. It is always friendly, and that is how one can tell them apart."}
+  wang: {name: 王叔叔 Wáng shūshu, age: 70, voice: m2, about: "He has been right for seventy years, and he has notes to prove it."}
+  aming: {name: 阿明 Āmíng, age: 30, voice: m1, about: "He films the people who tell a story on the boat. He lives near the shop now, and the bicycle still stands before it."}
+  chen: {name: 陈阿姨 Chén āyí, age: 62, voice: f3, about: "The mother of 阿明. She remembers everything, also the things that she has only heard."}
+  father: {name: 爸爸 bàba, age: 70, voice: m1, about: "The father of the two sisters. He has learned to say what he feels. He has not yet said all that he knows."}
+  dingyi: {name: 丁一 Dīng Yī, age: 34, voice: m1, about: "The editor. His name has three strokes, and he cuts each text until it looks like his name."}
+  landlord: {name: 方东 Fāng Dōng, age: 48, voice: m2, about: "He owns the house and three lifts. He never throws a thing away."}
+  doctor: {name: 陈医生 Chén yīshēng, voice: f1, about: "She leads a meeting in four minutes, and nobody knows how."}
+  lawyer: {name: 罗律师 Luó lǜshī, age: 50, voice: m2, about: "He eats at 小梅's. He explains a paper in three sentences, and he does not say how a case will end."}
+  director: {name: 导演 dǎoyǎn, voice: m2, about: "He makes films from true stories. He wants to keep the feeling, and he changes only the facts."}
+  oldman: {name: 关爷爷 Guān yéye, age: 81, voice: m2, about: "He comes from the north once a year, for three days on the train and one bowl. His ear is better than his knees."}
+  host: {name: 主持人 zhǔchírén, voice: f2, about: "She has a small microphone and an evening programme about how people speak."}
+  rival: {name: 对面老板 duìmiàn lǎobǎn, voice: m2}
+  seller: {name: 鞋店老板 xiédiàn lǎobǎn, voice: f3}
+  professor: {name: 教授 jiàoshòu, voice: f2}
+  machine: {name: 机器 jīqì, voice: f3}
+  visitor: {name: 客人 kèrén, voice: m1}
+  manager: {name: 店长 diànzhǎng, voice: f1}
+  clerk: {name: 店员 diànyuán, voice: f2}
+  curator: {name: 馆长 guǎnzhǎng, voice: f2}
+  teacher: {name: 老师 lǎoshī, voice: m2}
+  official: {name: 主任 zhǔrèn, voice: m1}
+  mother: {name: 小雨妈妈 Xiǎoyǔ māma, voice: f1}
+  painter: {name: 画家 huàjiā, voice: f2}
+  qian: {name: 钱总 Qián zǒng, age: 41, voice: f1, about: "She founded sixty shops and a rule: who does not pay cannot buy. Her mother had one shop and no rule."}
+  mediator: {name: 调解员 tiáojiěyuán, voice: f2}

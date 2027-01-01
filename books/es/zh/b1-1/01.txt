@@ -1,0 +1,82 @@
+Đoán già đoán non về… => 瞎猜一盏灯
+đoán: *chắc là, không… => 猜：*大概是……，会是谁呢*
+hứa và nói chuyện ngày mai => 答应明天做一件事
+đưa lý do cho điều… => 说说你为什么这么猜
+Ngôi nhà bỏ trống ba… => 那座房子空了三十年。今晚，窗户里有灯光。旁边的人小声问：*¿Quién será?*
+Nhà này để bán. => 这座房子出售。
+Tôi chẳng thấy gì hết. => 我什么也看不见。
+Bạn đến muộn! => 你来晚了！
+Đêm qua tôi ngủ không ngon. => 昨晚我没睡好。
+Mọi người nhìn kìa!… => 你们看！电台那座房子亮着灯。
+Không thể nào. Nhà… => 不可能。那儿荒废三十年了。
+bỏ hoang => 荒废的
+Mà cái rèm vừa động… => 窗帘还动了一下。八成是鬼！
+rèm => 窗帘
+ma => 鬼
+Có lẽ là sinh viên.… => 大概是个学生，在写作业吧。
+có lẽ => 大概
+bài tập => 作业
+Chắc là dây điện cũ.… => 多半是老电线。得找个好师傅。
+Là ai thì là, chắc… => 管他是谁，肯定饿了。
+là ai thì là => 不管是谁
+Thế sao mình không gõ cửa? => 那我们怎么不去敲门？
+gõ cửa => 敲门
+Mai. => 明天吧。
+Ừ. Mai mình sẽ gõ. => 对，明天就敲。
+Mai, nhất định. => 明天，一定。
+nhất định => 一定
+cái bóng => 影子
+ổ khóa móc => 挂锁
+người thuê nhà => 房客
+con ma => 鬼
+kẻ trộm => 小偷
+kẻ tình nghi => 嫌疑人
+nghi => 怀疑
+canh chừng => 盯着，守着
+canh chừng => 盯着
+điều bí ẩn => 谜
+tin đồn => 传闻
+cho là, đoán là => 猜想，估计
+chắc có => 大概有
+ai đó => 什么人
+trong nhà => 在房子里
+Động từ nguyên dạng… => 动词原形加 *-é, -ás, -á, -emos, -án*。说以后的事：*Mañana tocaré.* 也可以只是猜：*Estará en casa.*
+Gốc riêng: *tendr-,… => 词根变了的，要单背：*tendr-, habr-, podr-, vendr-, har-, dir-*。
+Người ta bảo nhà của… => 听说电台那座房子里闹鬼。
+Ma á? Thế nó mua taco… => 鬼？那他来你这儿买塔可了没有？
+Chưa. Anh Nacho, anh… => 还没有。Nacho 先生，您常走那条街。您看见什么人了吗？
+Không. Tôi không thấy ai. => 没有。我谁也没看见。
+Một cái bóng cũng không? => 连个影子都没有？
+Không một cái. Này,… => 一个也没有。哎，今天这酱味道怪。大概放了糖。
+đường => 糖
+Bí mật của em mà! Thế… => 那可是秘密！您说，会是谁呢？
+Tôi cho là một người… => 我猜是个活儿很多的人。多少钱？
+Bốn mươi. Anh đi rồi à? => 四十。这就走啊？
+Tám giờ kém năm rồi.… => 七点五十五了。晚安。
+tám giờ kém năm => 七点五十五
+Anh Nacho, nhà anh… => Nacho 先生，您家在那边！
+Tôi biết nhà tôi ở đâu. => 我家在哪儿，我知道。
+La fuerza va al final.… => La fuerza va al final. La *r* de *será* es corta: la lengua toca una sola vez.
+"Chắc có trộm." => “里面大概有小偷。”
+"Tôi không thấy ai hết." => “我谁也没看见。”
+"Mai tôi sẽ gõ cửa." => “明天我会去敲门。”
+Tôi cần chút không khí => 我出来透透气
+trùng hợp ghê => 真巧
+sát cạnh => 紧挨着
+ho => 咳了一声
+tiếng ho => 咳嗽
+Nhà này bỏ hoang ba… => 这座房子荒废三十年了。
+Hôm qua tôi thấy một… => 昨天我看见窗帘后面有个影子。
+Có lẽ là tin đồn. => 大概是个传闻。
+Mai tôi sẽ có thời gian. => 明天我会有时间。
+**Con ma nổi tiếng… => **墨西哥最有名的鬼，是一位母亲。** 夜里，La Llorona 沿着河边走，哭着找她失去的孩子。电影《寻梦环游记》里，有一首歌就叫 *La Llorona*。
+Wikipedia, [La Llorona](https://es.wikipedia.org/wiki/Llorona).… => La Llorona：Wikipedia，[La Llorona](https://es.wikipedia.org/wiki/Llorona)。电影里的歌：Wikipedia，[La Llorona (song)](https://en.wikipedia.org/wiki/La_Llorona_%28song%29)。*Foco, bombilla*：Wiktionary，[foco](https://en.wiktionary.org/wiki/foco)。
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Mañana voy tocaré la puerta.
+why: “会”已经在词尾里了。
+yes: Mañana tocaré la puerta.
+:::

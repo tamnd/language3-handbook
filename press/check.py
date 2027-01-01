@@ -1,6 +1,8 @@
 """Check the lessons of the course books: the form of each block, the answers, and that all versions of a unit have the same dialogues and story.
 
 usage: python3 -m press.check [FOLDER ...]
+
+With folders, it checks only these books, and it compares their dialogues and stories with the other versions of the same book.
 """
 
 import collections
@@ -10,12 +12,24 @@ import sys
 
 from . import strokes
 from .book import Book
-from .lesson import FIRST_LEVELS, SKILLS, LessonError, fields, plain, song_parts, task_parts, write_parts
+from .lesson import FIRST_LEVELS, OPEN, SKILLS, LessonError, fields, inline, plain, song_parts, task_parts, write_parts
 from .puzzle import square
 from .script import TALL, faults as typing
+from .tracks import lines_of, spoken
 
 REAL = ("sign", "menu", "chat", "ticket", "note")
 EVERY = ("talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
+
+
+def loose_star(text):
+    """Is there a `*` with no partner, so that the page prints it? A star with a space after it is a mark of its own: `* word` is a word that learners made."""
+    def texts(parts):
+        for kind, v in parts:
+            if kind == "text":
+                yield v
+            elif kind in ("strong", "target", "em"):
+                yield from texts(v)
+    return any("*" in x for x in texts(inline(re.sub(r"(?<![^ (])\* ", "", text))))
 
 
 def faults(book, lesson):
@@ -25,6 +39,10 @@ def faults(book, lesson):
             yield 1, f"the head has no {name}"
     if lesson.head.get("picture") or any(len(b.args) > 1 for b in lesson.steps()):
         yield 1, "the books have no photos; take the name of the picture away"
+    if lesson.path.suffix == ".md" and lesson.path.exists():
+        top = lesson.path.read_text(encoding="utf-8").split("\n---", 1)[0]
+        for m in OPEN.finditer(top):
+            yield top[:m.start(2)].count("\n") + 1, 'a title or a goal with a colon stands between two "'
     if lesson.path.stem != f"{lesson.head['unit']:02}":
         yield 1, "the name of the file is not the number of the unit"
     kinds = collections.Counter(b.kind for b in lesson.blocks)
@@ -44,11 +62,29 @@ def faults(book, lesson):
         yield 1, f"{new} new words; a unit has 12 to {most}"
     if not 4 <= kinds["exercise"] <= 8:
         yield 1, f"{kinds['exercise']} exercises; a unit has five to seven"
+    notes = {id(b) for b in lesson.blocks if b.kind == "real" and any(x.startswith("(* ") for x in b.lines)}      # a real text with a footnote of its own
+    lines = [(b.line + i, y, b) for b in lesson.blocks for i, x in enumerate([" ".join([b.title, *b.args]), *b.lines]) for y in (x if isinstance(x, list) else [x])]
+    for n, x in [(1, str(x)) for x in (lesson.head.get("title", ""), lesson.head.get("subtitle", ""), *(lesson.head.get("goals") or []))] + [(n, x) for n, x, b in lines if id(b) not in notes]:
+        if loose_star(x):
+            yield n, "a * has no partner, and the page prints it"
     if book.target in TALL:
-        lines = [(1, str(lesson.head.get("title", "")))] + [(b.line + i, y) for b in lesson.blocks for i, x in enumerate([" ".join([b.title, *b.args]), *b.lines]) for y in (x if isinstance(x, list) else [x])]
+        lines = [(1, str(lesson.head.get("title", "")))] + [(n, x) for n, x, _ in lines]
         yield from ((n, message) for n, x in lines for message in typing(x, book.target))
     for b in lesson.blocks:
         rows = [(b.line + i, x) for i, x in enumerate(b.lines, 1) if isinstance(x, str) and x.strip()]
+        if b.kind in ("exercise", "try"):
+            for n, x in rows:
+                if re.match(r"(?:= )?(\d+)\. \1\. \S", x):
+                    yield n, "the number stands two times; the book prints the number itself"
+        if b.kind == "ol":
+            for i, x in enumerate(b.lines, 1):
+                if x.startswith(f"{i}. "):
+                    yield b.line + i - 1, "the number stands two times; the book prints the number itself"
+        if book.target == "ko":
+            for n, x in rows:
+                part = type(b)(**{**vars(b), "lines": [x]})
+                if any(re.search("[a-zA-Z]", spoken(text, "ko")["text"]) for _, text, _ in lines_of(part, book)):
+                    yield n, "the voice says this line, and it has Latin letters; write the word in Hangul"
         if b.kind == "talk":
             for n, x in rows:
                 who, _, rest = x.partition(": ")
@@ -102,8 +138,19 @@ def faults(book, lesson):
                 yield b.line, "an exercise has answers"
             if b.kind == "exercise" and not b.title:
                 yield b.line, "an exercise has a title"
-        elif b.kind == "real" and b.title not in REAL:
-            yield b.line, "the kind is one of " + ", ".join(REAL)
+        elif b.kind == "ladder":
+            for n, x in rows:
+                if len(x.split(" | ")) > 3:
+                    yield n, "a line of a ladder has at most three parts, `word | meaning | note`; the book does not print more"
+        elif b.kind == "real":
+            if b.title not in REAL:
+                yield b.line, "the kind is one of " + ", ".join(REAL)
+            for n, x in rows:
+                second = [y for y in fields(x, 1)[1:] if y and " = " not in y]
+                if len(second) > 1:
+                    yield n, "after the text comes one second part, and the meaning of a word as `word = meaning`"
+                if b.title == "chat" and second not in ([], ["me"]):
+                    yield n, "in a chat the second part is `me`, for a line of the reader"
         elif b.kind == "song":
             verses, by = song_parts(b.lines)
             count = sum(map(len, verses))
@@ -132,24 +179,34 @@ def faults(book, lesson):
 
 def main(folders):
     count, sound, missing = 0, {}, set()
-    for folder in folders or sorted(x.parent for x in pathlib.Path("books").glob("*/*/*/book.yaml")):
+    every = folders or sorted(x.parent for x in pathlib.Path("books").glob("*/*/*/book.yaml"))
+    others = {x.parent for f in folders for x in f.parent.parent.glob(f"*/{f.name}/book.yaml")} - set(folders)
+    for folder in sorted({*every, *others}):
         try:
             book = Book(folder)
         except (LessonError, KeyError, ValueError) as e:
-            print(e if isinstance(e, LessonError) else f"{folder}: {type(e).__name__} {e}")
-            count += 1
+            if folder not in others:
+                print(e if isinstance(e, LessonError) else f"{folder}: {type(e).__name__} {e}")
+                count += 1
             continue
         for lesson in book.lessons:
-            for line, message in faults(book, lesson):
-                print(f"{lesson.path}:{line}: {message}")
+            for line, message in faults(book, lesson) if folder not in others else ():
+                print(f"{lesson.at(line)}: {message}")
                 count += 1
+            if lesson.strings and folder not in others:
+                lost = [f"{lesson.path}:1: no string for `{key}`, see {place}" for place, key in lesson.strings.missing]
+                old = [f"{lesson.path}:{line}: {text}" for line, text in lesson.strings.stale]
+                print(*lost, *old, sep="\n", end="\n" if lost or old else "")
+                count += len(lost) + len(old)
             unit = lesson.head["unit"]
             said = [(t["kind"], x["speaker"], x["text"]) for t in book.tracks.values() if t["id"].startswith(f"{unit:02}-") and t["kind"] in ("talk", "story", "song") for x in t["lines"]]
             other, first = sound.setdefault((book.target, folder.name, unit), (lesson.path, said))
-            if first != said:
+            if first != said and not {folder, other.parent} <= others:
                 a, b = next(((a, b) for a, b in zip(first, said) if a != b), (f"{len(first)} lines", f"{len(said)} lines"))
                 print(f"{lesson.path}: the voice says {b}, and in {other} it says {a}")
                 count += 1
+            if folder in others:
+                continue
             names = [book.word(x)[4] for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip()]
             names += [f"face-{x.partition(': ')[0]}" for b in lesson.blocks if b.kind == "talk" for x in b.lines if x.strip()]
             missing |= {f"{book.target}/{n}" for n in names if n and not book.record(n)}

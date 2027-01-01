@@ -1,0 +1,78 @@
+Say exactly who you mean => 说清楚，你指的到底是谁
+say which person, place… => 说清楚你指的是哪个人，哪个地方，哪样东西
+find the facts in a… => 在短文里找出事实
+sum up a text in one… => 用一句话概括一篇文章，再转告别人
+Your mother comes one… => 你妈妈哪天会来。到时候你做饭。
+You'll call in your… => 你一有空就打电话。
+You don't know this… => 这个词你不认识。问一问。
+You ask ten people… => 你问了十个人怎么走。
+*Terça, na escola.… => *Terça, na escola. A professora Célia escreve o bilhete no quadro.* (o quadro = 黑板)
+*"Quando chegar, toque… => o sujeito = 主语；家伙
+"When ... arrives,… => “到了就敲钟。”主语是谁？
+That's what I want… => 这正是我想知道的！
+The subject of the… => 我说的是句子的主语，Bia。动词的主语。
+sentence => 句子
+verb => 动词
+It's missing! => 没有主语！
+be missing => 缺少
+It isn't missing. It's hidden. => 不是没有。是隐藏起来了。
+hidden => 隐藏的
+"Arrived." Who arrived? => “到了。”谁到了？
+You. => 您。
+And I didn't say "I".… => 可我没说“我”。明摆着的。
+obvious => 明显的
+So the author knew… => 那作者知道是谁！
+author => 作者
+grammar => 语法
+subject; also a guy => 主语；也指家伙
+to refer (+ *a*) => 指的是（+ *a*）
+*No texto* => *No texto* (o texto = 文章)
+a part of a text or a road => （文章的）一段；（路的）一段
+example => 例子
+to sum up => 概括
+to be missing => 缺少
+to suspect => 怀疑
+a suspect => 嫌疑人
+a guess that one can test => 假设
+conclusion => 结论
+*Qual deles?* => *Qual deles?* (deles = 他们当中)
+it's => 是
+the guy => 那个家伙
+who => （连词）
+wrote the note => 写了纸条
+*a menina que eu falei com* => a menina que eu falei com ela
+*Com* can't stand at… => 中文说“我跟她说过话的那个女孩”。葡语把 *com* 提到前面，*ela* 不要了。
+"Wanted: a hidden subject.… => “寻人：一个隐藏的主语。作者就是写给他的。”
+wanted => 寻找，寻人
+What a beautiful example! => 多美的例句！
+Danilo, he's a suspect! => Danilo，这是嫌疑人！
+And the author? The… => 那作者呢？纸是练习本上的。
+He wrote *toque*. Why… => 他写的是 *toque*。为什么不是 *toca*？
+At home we say *toca*.… => 在家里，大家说 *toca*。在 Célia 老师的学校里，人人都写 *toque*。
+Then I suspect the… => 那我怀疑老师！
+suspect => 怀疑
+Suspect grammar, Bia. => 你该怀疑的是语法，Bia。
+*Um grupo, uma voz* => *Um grupo, uma voz* (o grupo = 组)
+Say each side in one breath. => 每一边都一口气说完。
+*Qual é o único fato… => *Qual é o único fato sobre o suspeito?* (único = 唯一的; o fato = 事实; sobre = 关于)
+Eleven pages => 十一页
+ran away => 逃跑
+*A frase é curta, e… => *A frase é curta, e tem tudo.* (curto = 短)
+That's the boy who… => 那就是猜出日期的男孩。
+Who is the person for… => 你的歌是唱给谁听的？那个人是谁？
+As soon as I have a… => 我一有结论就通知你。
+The note is short,… => 纸条很短，可是什么也不缺。
+Wikipedia, [Sujeito](https://pt.wikipedia.org/wiki/Sujeito). => Wikipedia, [Sujeito](https://pt.wikipedia.org/wiki/Sujeito)。
+say which person I mean => 说清楚我指的是哪个人
+say which place I mean => 说清楚我指的是哪个地方
+sum up what I know => 概括我知道的事
+
+@ core p 5, culture 1
+
+@ p 2
+说人，说东西，都用 *que*。在 *para, com* 和 *de* 后面，说人要用 *quem*。
+
+@ culture 1
+::: culture 它藏在词尾里
+巴西的语法书给它取了好几个名字：*oculto*，*implícito*，*desinencial*。最后一个说出了它藏在哪里：动词的词尾。中文也常常不说主语，可是动词不会告诉你是谁。
+:::

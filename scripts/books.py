@@ -59,7 +59,12 @@ def books(data, courses):
     for folder in sorted(p.parent for p in pathlib.Path("books").glob("*/*/*/book.yaml")):
         name = line(folder, "name")
         target = folder.parts[1]
-        shared = ["press", "scripts/fonts.py", "uv.lock", "pictures/all", f"pictures/{target}", f"audio/{name}"]
+        learner, core = folder.parts[2], folder.parent.parent / (line(folder, "base") or ("vi" if target == "en" else "en")) / folder.name
+        if learner != core.parts[2] and any(folder.glob("*.txt")):       # an edition has only its strings, see docs/editions.md
+            shared = [core, pathlib.Path("learners") / learner]
+        else:
+            shared = []
+        shared += ["press", "scripts/fonts.py", "uv.lock", "pictures/all", f"pictures/{target}", f"audio/{name}"]
         out[name] = (key([folder, *shared]), [sys.executable, "-m", "press", str(folder)])
     return out
 

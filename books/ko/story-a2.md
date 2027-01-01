@@ -1,6 +1,6 @@
 # The second book of Korean: the first letter
 
-This is the plan of level A2: 24 units for a reader who has finished the first book. All 24 units are written for Vietnamese speakers and for Chinese speakers, and units 1 to 16 for English speakers. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same in the books for Vietnamese, English and Chinese speakers. If a unit changes something, change this file too.
+This is the plan of level A2: 24 units for a reader who has finished the first book. All 24 units are written for Vietnamese, Chinese and English speakers. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same in the books for Vietnamese, English and Chinese speakers. If a unit changes something, change this file too.
 
 ## The question of the book
 

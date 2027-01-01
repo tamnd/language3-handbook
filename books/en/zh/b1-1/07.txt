@@ -1,0 +1,80 @@
+Thư từ thành phố, và… => 市政府来信了，还有怎么说清楚是哪个、是谁的
+nói rõ người nào, vật… => 说清楚是哪个人、哪样东西、哪个地方
+hiểu một lá thư trang trọng => 看懂一封正式的信
+viết email khiếu nại… => 写一封有礼貌的投诉邮件
+Mẹ tôi bảo là bà mệt. => 你妈妈说她累了。转告大家。
+Câu này vô nghĩa. => 这句话你读了三遍，还是讲不通。
+Ai là nguồn tin của bạn? => 问 Nora，她的消息来源是谁。
+Người trả tiền cà phê… => 哪位是 Karen？付咖啡钱的那位。
+"Chúng tôi viết thư… => “特此来信，通知您我们的决定。”
+thông báo => 通知
+quyết định => 决定
+Gay rồi. Tin vui thì… => 糟了。好消息从来不用“通知”。
+"Theo định nghĩa của… => “根据我们的定义，乘客是人。”
+theo => 根据
+định nghĩa => 定义
+Thế còn Max? => 那 Max 呢？
+"Mèo mà nổi tiếng thì… => “猫出了名，也还是猫。所以只有 199 位。”
+Đưa tôi bản nội quy!… => 规定给我！里面从来没提过“人”。
+nhắc tới => 提到
+"Tuyến số 9, vốn đang… => “九路车一直亏损，将于 8 月 31 日停运。”
+Đọc lại đi. Chắc ứng… => 再念一遍。说不定是哪个应用写的。
+Tháng Tám. Cái gì cũng… => 八月。什么都在八月结束。
+/ˈfɔːrml/ trang trọng => /ˈfɔːrml/ 正式的
+/ɪnˈfɔːrm/ thông báo => /ɪnˈfɔːrm/ 通知
+/əˈkɔːrdɪŋ/ theo (lời ai) => /əˈkɔːrdɪŋ/ 根据，按照（某人的说法）
+/əˈtætʃ/ đính kèm => /əˈtætʃ/ 附上
+/rɪˈsiːv/ nhận được => /rɪˈsiːv/ 收到
+/rɪˈplaɪ/ trả lời;… => /rɪˈplaɪ/ 回复
+/dɪˈpɑːrtmənt/ ban, sở => /dɪˈpɑːrtmənt/ 部门
+/dɪˈsɪʒn/ quyết định => /dɪˈsɪʒn/ 决定
+/ˌdefɪˈnɪʃn/ định nghĩa => /ˌdefɪˈnɪʃn/ 定义
+/kəmˈpleɪnt/ lời khiếu nại => /kəmˈpleɪnt/ 投诉
+/raɪt/ quyền được => /raɪt/ （做某事的）权利
+/ˈhɪrɪŋ/ buổi điều trần => /ˈhɪrɪŋ/ 听证会
+/huːz/ mà ... của người đó => /huːz/ 那个人的，它的
+/ˈmenʃn/ nhắc tới => /ˈmenʃn/ 提到
+/ɪnˈkluːd/ bao gồm => /ɪnˈkluːd/ 包括
+/ˌbaɪ ðə ˈweɪ/ à này,… => /ˌbaɪ ðə ˈweɪ/ 对了，顺便说一句
+trang trọng => 正式的
+đính kèm => 附上
+nhận được => 收到
+trả lời => 回复
+bao gồm => 包括
+người đàn ông => 那个人
+mà => 就是
+viết cho ta => 给我们写信的
+đã ở đây => 来过这儿
+"Kính gửi Ông hoặc Bà..." => “尊敬的先生或女士……”
+ông hoặc bà => 先生或女士
+"Dear" á? Vậy là mình… => “Dear”？“亲爱的”？那就是说，我们爱他们。那最后就写“爱你们的 Wei”吧。
+Không. "Trân trọng".… => 不行。写“此致敬礼”。这是投诉信。
+"Tôi viết về một hành… => “我写信，是为了一位黑尾巴的乘客。”
+Tốt. Đó là sự thật. => 好。这是事实。
+"Tôi đính kèm nội quy,… => “随信附上乘车规定，其中没有提到人。”
+Rất trang trọng. Tôi thích. => 很正式。我喜欢。
+Giờ thêm chút yêu thương nữa. => 现在就差一点爱了。
+Không yêu thương gì… => 不许有爱，Wei！
+Một chữ => 一个词
+đã bấm => 按下了
+Theo bài báo, con mèo… => 根据那篇报道，猫睡了一整天。
+Tôi có một người bạn… => 我有个朋友，他妈妈是翻译。
+Cô ấy bảo tôi là đã… => 她跟我说，信她收到了。
+*I am writing to make a complaint about a… => *I am writing to make a complaint about a teapot which I ordered on May 2. According to your website, it is big enough for six people. I have received one which is as small as an egg. I have attached a photo of the teapot next to an egg. I would love to receive a big one. Sincerely, Li Min*
+**Trong luật liên bang… => **中文的“法人”有个“人”字，却不是人，是组织。** 美国联邦法律也差不多：第一条就说，*person* 也包括公司。猫呢？一个字也没提。
+Định nghĩa *person*:… => *Person*：Cornell Law School, [1 U.S. Code § 1](https://www.law.cornell.edu/uscode/text/1/1)。法人：[《民法典》第五十七条](https://zh.wikisource.org/wiki/中华人民共和国民法典/第一编_总则)。
+
+@ core p 4, mistake 1
+
+@ p 2
+中文先说“黑尾巴的”，再说猫；英语先说猫。人用 *who*，东西用 *which*，地方用 *where*，“谁的”用 *whose*。
+
+@ after p 2
+平时说话，*which* 常常换成 *that*。
+
+@ mistake 1
+::: mistake
+no: I have a neighbor, her cat eats photos.
+why: *Her* 连不起两句话，*whose* 才行。
+yes: I have a neighbor whose cat eats photos.
+:::

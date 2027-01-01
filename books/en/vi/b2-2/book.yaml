@@ -1,0 +1,40 @@
+name: en-from-vi-b2-2
+target: en
+learner: vi
+level: B2
+own_name: English
+title: Tiếng Anh cho người Việt
+subtitle: "What really happened?"
+state: draft
+cover: cover
+# The text of the units is the same for all learners: only meanings, glosses and the block `mistake` are in Vietnamese.
+# The voices speak American English (General American), also for Linh and Wei. The spelling is American too.
+english: en-US
+narrator: ruth
+about: "This book teaches American English: American spelling, American sounds, and American voices for everybody. From here on, the instructions are in English, too, and the dialogues have no translation. You can read them now. We made up the town of Cedar Bend, its people, the magazine and the film. This is the sixth book and the second one of level B2. Each unit has a question with two good answers, and you can practice both."
+people:
+  linh: {name: Linh, age: 34, voice: f2, about: "She's an accountant, and she owns half of a diner. She has written twenty pages about a cup of coffee, and now everybody has read them, also the people who are in them."}
+  ruth: {name: Ruth, age: 61, voice: f1, about: "She founded the diner. She says what she thinks, and she does things first and owns up later. She still writes each name by ear."}
+  sam: {name: Sam, age: 26, voice: m1, about: "He's the cook, and he owns the other half of the diner. He remembers each important day very well, also the days on which he wasn't there."}
+  miles: {name: Miles, age: 45, voice: m3, about: "He makes films. He loves everything, and he has a list of fourteen small changes."}
+  diane: {name: Diane, age: 71, voice: f1, about: "She owns the only photo of the cook Ilona. She brings it with her, but she doesn't let go of it."}
+  hien: {name: Mrs. Hiền, age: 63, voice: f1, about: "She's Linh's mother, and she has a café in Da Nang. She reads carefully, and she says which pages are good. She doesn't say anything about page twelve."}
+  karen: {name: Karen, age: 47, voice: f3, about: "She works in New York, and she reads what nobody reads: the small print. Her kindness is in the last line."}
+  kofi: {name: Kofi, age: 36, voice: m3, about: "He's a nurse and a citizen. He knows how the mind works, and he says it with a toy bus."}
+  hazel: {name: Hazel, age: 52, voice: f1, about: "She's the mayor, she has a farm and a goat, and there's an old penny in her pocket. People keep asking her what she wants. Then she has to go to a meeting."}
+  vivian: {name: Vivian, age: 29, voice: f3, about: "She's from California, and she plays Linh in the film. She reads one line in forty ways. People speak Vietnamese to her, and she answers with a smile."}
+  nora: {name: Nora, voice: f1}
+  wei: {name: Wei, voice: m2}
+  hart: {name: Mr. Hart, voice: m2}
+  dana: {name: Dana, voice: f3}
+  dale: {name: Dale, voice: m2}
+  bell: {name: Mrs. Bell, voice: f1}
+  father: {name: "Karen's father", voice: m2}
+  frank: {name: Frank, voice: m3}
+  tess: {name: Tess, voice: f3}
+  gus: {name: Gus, voice: m2}
+  marsh: {name: Mr. Marsh, voice: m1}
+  ames: {name: Ms. Ames, voice: f1}
+  szabo: {name: Mr. Szabó, voice: m3}
+  theo: {name: Theo, voice: m3}
+  jonas: {name: Jonas, voice: m1}

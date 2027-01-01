@@ -1,0 +1,18 @@
+name: sjn-from-vi-f2
+target: sjn
+learner: vi
+readings: own
+level: F2
+own_name: Sindarin
+title: Tiếng Sindarin cho người Việt
+subtitle: Bức tường sau lớp giấy
+state: draft
+cover: cover
+about: "Sindarin là thứ tiếng J. R. R. Tolkien đặt ra cho các truyện của ông. Sách này do người học viết cho người học, không liên quan đến Tolkien Estate và không phải sách chính thức. Không ai có Sindarin là tiếng mẹ đẻ, nên không ai dám nói câu nào nghe tự nhiên. Sách dùng những từ và dạng từ Tolkien để lại trong các bản viết đã in. Từ nào người đời sau đặt thêm, hoặc lấy từ giai đoạn cũ hơn trong các ngôn ngữ của ông, thì có dấu sao trước nghĩa. Của Tolkien, sách chỉ trích từ lẻ, tên riêng và những cụm rất ngắn, kèm nơi tìm thấy. Nhân vật, thị trấn, câu chuyện và mười hai dòng trên tường đều là mới."
+people:
+  nora: {name: Nora, age: 29, voice: f1, about: "Sáu tháng trước cô chỉ biết một từ. Giờ cái bàn nằm trong căn phòng duy nhất của cô, và trên cửa có một tấm thẻ. Cuối cùng cô cũng mở sách của Tolkien, và lần đầu tiên cô biết một điều mà Idris không biết. Phải có người nói với Mair về bức tường, và Nora đã nhận lời quá nhanh."}
+  idris: {name: Idris, age: 36, voice: m1, about: "Anh lái xe buýt đêm. Mùa đông vừa rồi anh có cuộc nói chuyện thật đầu tiên bằng Sindarin, về một cái bánh. Anh mong thấy một trang của thứ tiếng này mà chưa ai in. Anh hay hát, dù không ai nhờ."}
+  randir: {name: Huw, age: 48, voice: m1, about: "Ông là thợ xây, trong túi lúc nào cũng có thước dây. Ông đo quán trà cũ suốt một mùa đông. Giờ ông bóc giấy dán tường ở đó, và thấy những chữ ông không đọc được. Ông chép lại bằng bút chì, và chép sai."}
+  mair: {name: Mair, age: 63, voice: f2, about: "Bà có nhà mới ở bến cảng. Câu hỏi nào đến gần quá, bà vẫn trả lời bằng bánh. Ai nhắc đến bức tường thì bà nói chuyện thời tiết. Chồng bà, Alun, là người viết những chữ màu xanh. Ông mất đã lâu."}
+  owen: {name: Owen, age: 11, voice: m2, about: "Cháu ngoại của Mair, trong quyển này cậu sẽ tròn mười hai. Cậu không muốn làm đứa trẻ con của cả bàn nữa. Cậu vẫn đặt từ mới, nhưng giờ thì cậu nói thật."}
+  carys: {name: Carys, age: 37, voice: f3, about: "Con gái của Mair và Alun, mẹ của Owen. Năm cô bảy tuổi, bức tường được dán giấy. Cô bảo mình chưa từng học thứ tiếng này, và cô nói câu ấy rất nhanh."}

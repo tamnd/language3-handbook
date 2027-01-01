@@ -13,7 +13,7 @@ import unicodedata
 
 from . import lesson, script
 from .book import Book
-from .lesson import FIRST_LEVELS, LessonError, fields, song_parts, task_parts, write_parts
+from .lesson import FIRST_LEVELS, LATER_LEVELS, LessonError, fields, song_parts, task_parts, write_parts
 from .levels import earlier
 
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
@@ -27,7 +27,9 @@ HI_ODD = {"करना": "कि(?:या|ए|ये)|कीजि(?:ए|ये
 TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
 FASTER = {"en": r"fast|quick|minute|seconds|without (the|a) (page|book|text)|without looking|by heart|close the book", "vi": r"nhanh|một phút|không nhìn|không xem|gấp sách|giây|thuộc lòng",
-          "zh": r"快|分钟|秒|不看|合上书|背出来"}
+          "zh": r"快|分钟|秒|不看|合上书|背出来",
+          "es": r"rápido|deprisa|\ben [\w ]{2,20}(minuto|segundo)s?\b|sin (mirar|parar)|de memoria|cierra el libro",
+          "ko": r"빨리|빠르게|\b(\d+|[일이삼사오십]+)분 (안|만)에|\d+초|(책|글)을? (보지 않고|안 보고|덮고)"}
 PHOTO = {"en": r"look at the (photo|picture)|(in|on|from) the (photo|picture)|the (photo|picture) (shows|above|below)", "vi": r"(nhìn|xem|trong) (vào )?(bức |tấm )?(ảnh|tranh|hình)\b", "zh": r"照片|看图|图片"}
 NEVER = {"en": r"learning styles?|like a child learns|the way (a child|children) learns?|\b([abc][12]|fluent)\b[^.]*\bin \w+ weeks", "vi": r"phong cách học|như trẻ (em|con) học|\b[abc][12]\b[^.]*trong \w+ tuần",
          "zh": r"学习风格|像(孩子|小孩|儿童)(一样|那样)学|[a-c][12][^。]*[\d一二三四五六七八九十]+(个星期|周)"}
@@ -174,8 +176,13 @@ def makes(b, book):
         return True
     intro, items, answers, bank, _ = task_parts(b.lines)
     text = " ".join([b.title, *intro]).lower()
-    offers = bank or any(re.search(r"\S / \S", x) for x in items) or re.search(CHOOSE[book.learner], text)
+    offers = bank or any(re.search(r"\S / \S", x) for x in items) or re.search(says(CHOOSE, book), text)
     return not offers and sum(has_target(x, book.learner, book.target) for x in answers) * 2 >= max(1, len(answers))
+
+
+def says(rule, book):
+    """The words of a rule in the language of the learner, and from B2 also in the language of the book, because the instructions can be in it."""
+    return "|".join(rule[x] for x in dict.fromkeys([book.learner] + [book.target] * (book.level in LATER_LEVELS)) if x in rule)
 
 
 def step(unit, name):
@@ -306,7 +313,7 @@ def check(book, unit, before):
 
     # 9. get faster
     pages = [x for name in ("speak", "read") for b in step(unit, name) for x in [b.title, *b.lines] if isinstance(x, str) and b.kind not in ("talk", "story", "real")]
-    if not any(re.search(FASTER[learner], TARGET.sub("", x), re.I) for x in pages):
+    if not any(re.search(says(FASTER, book), TARGET.sub("", x), re.I) for x in pages):
         say(look, 1, "I find no line in speak or read for getting faster, such as: Read the story again in one minute")
 
     # 10 and 11. the task and the checks
@@ -325,9 +332,9 @@ def check(book, unit, before):
         for i, x in enumerate([b.title, *b.lines]):
             text = TARGET.sub("", x) if isinstance(x, str) else ""
             at = b.line + (i if b.kind != "p" else 0)
-            if m := re.search(PHOTO[learner], text, re.I):
+            if m := re.search(says(PHOTO, book), text, re.I):
                 say(look, at, f"a text speaks of a picture: {m[0]}")
-            if m := re.search(NEVER[learner], text, re.I):
+            if m := re.search(says(NEVER, book), text, re.I):
                 say(faults, at, f"we never write this: {m[0]}")
     return faults, look
 
@@ -350,8 +357,8 @@ def report(book):
     before = [(0, plain(w[0]), finder(w[0], book.target)) for b in map(Book, earlier(book.folder)) for u in b.lessons for w in words(b, u)]
     for unit in book.lessons:
         bad, see = check(book, unit, before)
-        faults += [f"{unit.path}:{line}: {text}" for line, text in sorted(bad)]
-        look += [f"{unit.path}:{line}: look: {text}" for line, text in sorted(see)]
+        faults += [f"{unit.at(line)}: {text}" for line, text in sorted(bad)]
+        look += [f"{unit.at(line)}: look: {text}" for line, text in sorted(see)]
         n = unit.head["unit"]
         finders[n] = [(plain(w[0]), finder(w[0], book.target)) for w in words(book, unit)]
         before += [(n, w, f) for w, f in finders[n]]

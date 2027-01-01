@@ -1,0 +1,261 @@
+Say hello, say your… => 打招呼，说名字，问名字
+greet a person, and… => 跟人打招呼，说再见
+say your name, and… => 说自己的名字，问别人的名字
+say who you are not => 被叫错时，说“我不是……”
+keep the vowels at… => 听出一个词哪里念得重
+A machine full of water => 一台进水的机器
+What is your name? => 你叫什么？
+Good morning. => 早上好。
+good morning => 早上好
+good morning => 早上好；比 *hola* 客气
+Good morning. Please... => 早上好。麻烦您……
+please => 请，麻烦
+Oh no! Water! What's… => 哎呀！全是水！你叫什么名字？
+My name is Hà. => 我叫 Hà。
+my name is => 我叫
+Ha? Ha, ha? => 哈？哈哈？
+ha, ha => 哈哈
+No. I'm Hà. => 不是。我是 Hà。
+I am => 我是
+Oh, sorry! Nice to… => 啊，对不起！很高兴认识你，Hà。我是 Fermín。
+Nice to meet you. Thank you. => 我也很高兴认识您。谢谢。
+Thirteen words for… => 进门要用的十三个词
+Hello and goodbye => 见面，分手
+(OH-lah) => (O-la)
+hi, hello => 你好；整天都能说，多用于熟人
+(BWEH-nohs DEE-ahs) => (BUE-nos DI-as)
+(MOO-choh GOOS-toh) => (MU-cho GUS-to)
+nice to meet you => 很高兴认识你
+(ah-DYOHS) => (a-DIOS)
+goodbye => 再见
+(yoh) => (yo)
+I, me => 我
+*¿Yo?* Me? => *¿Yo?* 我吗？
+(soy, as in _soy_ sauce) => (soy)
+(meh YAH-moh) => (me YA-mo)
+my name is; really… => 我叫
+(KOH-moh teh YAH-mahs) => (KO-mo te YA-mas)
+what is your name? => 你叫什么名字？
+Good manners => 客气话
+(pohr fah-BOHR) => (por fa-BOR)
+(GRAH-syahs) => (GRA-sias)
+(pehr-DOHN) => (per-DON)
+sorry, excuse me => 对不起
+(see) => (si)
+yes => 是，对；念“西”，不念“四”
+(noh) => (no)
+no, not => 不，不是
+I am, and I am not => 我是，我不是
+I'm Fermín. => 我是 Fermín。
+*No soy Bob.* => No soy Ofelia.
+I'm not Bob. => 我不是 Ofelia。
+What's your name? => 你叫什么名字？
+And you? => 你呢？
+*Me llamo es Hà.* => Yo llamo Hà.
+The first one says… => *Me* 不能丢，少了它，是在叫别人。
+The girl with the bicycle => 骑自行车的姑娘
+I'm not laughing at you => 我没笑你
+Hi! "Ah"? => 你好！“啊”？
+No, I'm not "Ah". => 不，我不是“啊”。
+Sorry! What's your name? => 对不起！你叫什么名字？
+My name is Hà. With… => 我叫 Hà。用 j 写：Ja。
+with => 用，带
+the letter j => 字母 j
+Ha, ha, ha! => 哈哈哈！
+Yes. And you? What's… => 对。你呢？你叫什么？
+and => 和，那么
+and => 然后
+*Soy Abril. ¡Mucho… =>
+I'm Abril. Nice to… => 我是 Abril。很高兴认识你，“哈”！
+Nice to meet you. => 我也很高兴认识你。
+Bye, ha, ha! => 再见，哈哈！
+No air on the left.… => 左边没有气，右边像拼音 h。
+There, *gracias* has… => *Gracias* 多半念 GRA-thias，_th_ 像英语的 _think_。本书照墨西哥的念法：GRA-sias。
+Not Abril => 不是 Abril
+On the shop door => 铺子门上
+The box under the counter => 柜台下的盒子
+looks => 看
+a box => 一个盒子
+on the box => 盒子上
+reads => 念
+a very old tape recorder => 一台很旧的录音机
+says => 说
+a voice => 一个声音
+it's me => 是我
+closes => 关上
+Your note => 你的纸条
+A note on the counter => 留在柜台上
+The shop is empty.… => 铺子里没人。写几句：问好，名字，一句 *no soy*，道谢。
+*Buenos días. Me llamo… => *Buenos días. Me llamo Mei. No soy Hà. ¡Agua! Por favor... Gracias.*
+Greetings: N. Evason,… => 问好：N. Evason, [Greetings](https://culturalatlas.sbs.com.au/mexican-culture/mexican-culture-greetings), The Cultural Atlas。_j_ 和 _s_：Wikipedia, [Español mexicano](https://es.wikipedia.org/wiki/Espa%C3%B1ol_mexicano)。西班牙的 _z_ 和 _c_：Instituto Cervantes, [Plan curricular: Pronunciación](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/03_pronunciacion_inventario_a1-a2.htm)。
+say hello and goodbye => 打招呼，说再见
+say my name => 说自己的名字
+ask for a name => 问别人的名字
+say who I am not => 说自己不是谁
+Fermín needs coffee… => 明天，Hà 去给全队买六杯咖啡。可铺子里只有两个人。
+
+@ core first 1, p 7, exercise 6, note 2, talk 2, h3 3, say 2, role 1, try 1, culture 1, task 1
+
+@ first 1
+::: first
+墨西哥城，早上九点。你推开修理铺的门，老板抬头看你。
+
+一个词就够：*¡Hola!* _h_ 不出声，念 O-la。
+:::
+
+@ p 1
+昨天下了大雨。Hà 抱着湿透的录音机，走进 Fermín 的铺子。
+
+@ p 2
+他在单子上写下 *JA*。西语的 _j_ 像拼音 h，_h_ 却不出声。写成 *HÀ*，别人会念“啊”。
+
+@ exercise 1
+::: exercise 他们在做什么？
+问好、道谢、道歉，还是说名字？
+listen: Gracias. / Me llamo Hà. / ¡Ah, perdón! / Buenos días.
+1. ___
+2. ___
+3. ___
+4. ___
+= 1. 道谢
+= 2. 说名字
+= 3. 道歉
+= 4. 问好
+:::
+
+@ p 3
+括号里大写的地方念得重一些、长一些。_e_ 像“也”的后半截，不像“鹅”。
+
+@ exercise 2
+::: exercise 你怎么说？
+盖住词表，大声说。
+1. 你踩了别人一脚。
+2. Fermín 把单子递给你。
+3. Abril 刚说了名字，你们头一次见面。
+4. 有人问你：*¿Abril?* 你不是。
+5. 你拿着单子出门。
+= 1. *¡Perdón!*
+= 2. *Gracias.*
+= 3. *Mucho gusto.*
+= 4. *No.* 客气一点：*No, perdón.*
+= 5. *Adiós.*
+:::
+
+@ note 1
+::: note ´ 不是第二声
+它只说哪里重：*adiós* 是 a-DIOS，不用往上扬。*¿* 和 *¡* 在句首先报信：要问了，要喊了。
+:::
+
+@ p 4
+*Soy* 里已经有“我”，所以常常不说 *yo*。*No* 放在 *soy* 前面。
+
+@ exercise 3
+::: exercise 叫错人了
+前三题说两句：我不是……，我是……
+1. 你是 Fermín。*¿Ramón?*
+2. 你是 Hà。*¿Abril?*
+3. 你是你自己。*¿Ofelia?*
+4. 这回叫对了。
+= 1. *No soy Ramón. Soy Fermín.*
+= 2. *No soy Abril. Soy Hà.*
+= 3. *No soy Ofelia. Soy ...*
+= 4. *Sí, soy yo.* 对，是我。
+:::
+
+@ p 5
+Fermín 抱着机器进了里屋。一个姑娘推着自行车进来，念柜台上的纸条：*HÀ*。
+
+@ after talk 2
+把对话演一遍。第二遍快一点。
+
+### “啊”和“哈”
+
+@ drop h3 1
+
+@ h3 2
+### 一个词，一处重
+
+@ drop p 6
+
+@ say 2
+::: say
+念到大写的地方，拍一下手。
+HO-la | a-DIÓS
+GRA-cias | per-DÓN
+GUS-to | fa-VOR
+:::
+
+@ exercise 4
+::: exercise 前面重，还是后面重？
+listen: gusto / perdón / adiós / hola
+1. ___
+2. ___
+3. ___
+4. ___
+= 1. 前面
+= 2. 后面
+= 3. 后面
+= 4. 前面
+:::
+
+@ role 1
+::: role
+你是 Fermín
+- 跟客人问好，问名字。
+- 听错名字。客人一改，就道歉。
+- 说你的名字。
+你是客人，用真名
+- 问好，说名字。
+- 说 *No*，改过来。
+- 道谢，说再见。
+:::
+
+@ exercise 5
+::: exercise 看招牌
+*Se arregla todo*：什么都修。*Casi*：差不多。*Mago*：魔法师。
+1. 真的什么都能修吗？
+2. Fermín 说自己不是什么？
+3. *Casi* 是有人用红铅笔加上去的。是谁？
+= 1. *Casi*：差不多什么都能。
+= 2. 魔法师：*No soy mago.*
+= 3. 还不知道。第 3 课见。
+:::
+
+@ try 1
+::: try
+1. Hà 为什么觉得自己可以打开？
+2. *Abrir* 是什么意思？故事里有个词很像它。
+= 1. 她把 *ABRIR* 念成了 *Abril*。她不是 Abril，那就能开！
+= 2. *Abre* 是“打开”，*NO ABRIR* 就是“请勿打开”。Hà 还不知道，先别告诉她。
+:::
+
+@ p 7
+一分钟内，大声再读一遍。录音机里的声音要念得很慢。
+
+@ exercise 6
+::: exercise 听写
+想听几遍都行。
+listen: Buenos días, Fermín. / No soy Abril. / ¿Cómo te llamas? / Gracias, mucho gusto.
+1. ___
+2. ___
+3. ___
+4. ___
+= 1. *Buenos días, Fermín.* 别忘了 *í*。
+= 2. *No soy Abril.*
+= 3. *¿Cómo te llamas?* 前后两个问号。
+= 4. *Gracias, mucho gusto.*
+:::
+
+@ culture 1
+::: culture 聊到一半，也要问好
+**先停一下。** 在墨西哥，两个人正聊着，有人进来，他们常会停下来问好。你不算打断。
+
+**看时间。** 下午说 *buenas tardes*，晚上说 *buenas noches*。
+:::
+
+@ task 1
+::: task 今晚三十秒
+1. 录音：*¡Hola! Me llamo ... ¡Mucho gusto!*
+2. 听一遍：*hola* 前面有没有气？有就重来。
+3. 回家敲门时，说 *Soy yo*。
+:::

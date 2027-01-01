@@ -10,10 +10,9 @@ import pathlib
 import re
 import sys
 
-import yaml
-
 from . import lesson
 from .book import Book
+from .data import load
 from .lesson import LessonError
 
 FILES = pathlib.Path(__file__).parent.parent / "levels"
@@ -22,7 +21,7 @@ HAN = re.compile(r"[\u3400-\u9fff]")
 
 
 def plan(target):
-    return yaml.safe_load((FILES / f"{target}.yaml").read_text(encoding="utf-8"))["levels"]
+    return load(FILES / f"{target}.yaml")["levels"]
 
 
 def points(level):
@@ -91,13 +90,13 @@ def compare(books, levels=None):
     for u in units:
         covers = u.head.get("covers") or []
         if not isinstance(covers, list):
-            faults.append(f"{u.path}:1: covers is a list, as [a1-greet, a1-name]")
+            faults.append(f"{u.at(1)}: covers is a list, as [a1-greet, a1-name]")
             continue
         if not covers:
             silent.append(u.head["unit"])
         for k in covers:
             if k not in known:
-                faults.append(f"{u.path}:1: {k} is in no level of levels/{books[0].target}.yaml")
+                faults.append(f"{u.at(1)}: {k} is in no level of levels/{books[0].target}.yaml")
             found.setdefault(k, []).append(u.head["unit"])
     full = levels[name]["size"]["units"]
     missing = [k for k in want if k not in found]

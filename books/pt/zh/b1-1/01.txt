@@ -1,0 +1,87 @@
+One note, and nobody… => 一张纸条，写给谁，没人知道
+say what you will do… => 说出某件事发生时你会做什么
+make a guess, and give… => 猜一猜，并说出理由
+follow a talk in which… => 听懂五个人给出五个答案的谈话
+This bell has gone… => 从来没有人听它响过别的声音：这口钟只会 *tum*。钟应该会唱歌才对。你会先检查哪里？
+You find the thing… => 丢了的东西找到了。喊出来！
+You stayed at home.… => 你待在家里。原因：下雨。
+Which boot? The one… => 哪只靴子？你丢的那只。
+Thank Bia for waiting. => 谢谢 Bia 等了你。
+*Sábado, 24 de outubro,… => *Sábado, 24 de outubro, no barco da escola, perto de Breves.* (outubro = 十月)
+There's a paper on… => 钟舌上有张纸！
+clapper => 钟舌，钟里面的锤子
+Unroll it! => 打开看看！
+unroll => 把（卷着的东西）打开
+Ding! Now it sings! => 当！现在它会唱了！
+sound of a bell => 钟声
+It's a note: "31 December.… => 是张纸条：“12 月 31 日。Peixe-Boi。到了就敲钟。”
+note => 纸条
+ring => 敲（钟）
+When who arrives? => 谁到了？
+It doesn't say. Nobody signed. => 没说。没人签名。
+sign => 签名
+And the date? 31-12-... Six? => 日期呢？31-12-……六？
+date => 日期
+Let me see. Farther… => 让我看看。再拿远点！八十四。没有疑问。
+*Responda em português* => *Responda em português* (responder = 回答)
+*Ninguém sabe. Não… => *Ninguém sabe. Não tem assinatura.* (a assinatura = 签名)
+clapper of a bell => 钟舌，钟里面的锤子
+rust => 铁锈
+muffled; stuffy => 声音发闷的；闷热的
+to unroll => 把（卷着的东西）打开
+a note, a short letter => 纸条，短信
+to sign => 签名
+to send => 发，寄
+departure; also a game => 出发；也指（比赛的）一局
+debt => 欠的债
+mystery => 谜
+a tip, a hint => 提示，小窍门
+to guess => 猜
+to mean => 意思是
+probable => 很可能的
+as soon as => 一……就……
+*Eu devo cem reais… => *Eu devo cem reais a você.* (devo = 我欠)
+*O contrário de "chegada".*… => *O contrário de "chegada".* (contrário = 反面)
+when => 当……时
+I => 我
+arrive => 到
+I ring the bell => 我敲钟
+She isn't here yet. => 她还没来，所以动词要换形式。
+*Complete* => *Complete* (completar = 填空)
+*A segunda frase não… => *A segunda frase não diz.* (a frase = 句子)
+Guess! => 你们猜猜！
+guess => 猜
+Who has arrived? Me!… => 谁到了？我！钟是谁的？我的！纸条写给谁的？写给我的！
+When the bill arrives.… => 账单到了的时候。是一笔债。这个最有可能。
+No! When the suspect… => 不对！是嫌疑人到了的时候！
+suspect => 嫌疑人
+*When you arrive...*… => *当你到来的时候……* 这是一首歌啊。
+And you, Raí? => 那你呢，Raí？
+When my mother arrives. => 我妈妈到了的时候。
+Is she coming? => 她要来吗？
+Only when I have a… => 等我有了房子和工作再说。
+First you tell it.… => 左边：告诉别人。右边：简直不敢相信。
+Well glued => 粘得牢牢的
+put glue => 涂了胶水
+scribble => 乱涂的几笔
+gets lost => 弄丢
+so => 这么
+*Sim. Ele não tem casa… => *Sim. Ele não tem casa nem emprego, e tem vergonha.* (nem = 也没有)
+When you can, send… => 你什么时候方便，就把出发的日期发给我。
+As soon as I have a… => 我一有工作，就还债。
+Nobody signed the note.… => 没有人在纸条上签名。这是什么意思？
+When she comes, somebody… => 等她来了，得有人把一切讲清楚。
+Wikipedia, [Toque dos… => Wikipedia, [Toque dos sinos em Minas Gerais](https://pt.wikipedia.org/wiki/Toque_dos_sinos_em_Minas_Gerais)。Iphan, [Toque dos sinos](https://bcr.iphan.gov.br/bens-culturais/toque-dos-sinos-em-minas-gerais/)。
+say what I do when… => 说有人来时我做什么
+promise it for the… => 答应一有空就去做
+make a guess => 猜一猜
+
+@ core p 4, culture 1
+
+@ p 2
+在 *quando*，*assim que* 和 *se* 后面，还没发生的事有专门的动词形式：
+
+@ culture 1
+::: culture 听懂钟声
+在 Minas Gerais 州的九座老城里，人们听得懂钟声：敲得快是过节，敲得慢是有人去世。2009 年，这种钟声成了受保护的遗产。
+:::
