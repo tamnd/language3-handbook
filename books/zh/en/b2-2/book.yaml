@@ -30,3 +30,4 @@ people:
   grandma: {name: 奶奶 nǎinai, age: 86, voice: f3, about: "The grandmother of 林美. Her suitcase holds eleven kilos of chocolate and one dress."}
   guard: {name: 保安 bǎo'ān, voice: m1}
   waiter: {name: 服务员 fúwùyuán, voice: m1}
+  police: {name: 民警 mínjǐng, voice: m2}
