@@ -1,1 +1,0 @@
-- Fixed: Vietnamese B1 book two for English speakers, units 1 to 6, after a second reading: who knew what and when, a key that was no sentence, the tone *hỏi* of Huế, the seal of desk five, and small words. The same facts in unit 8 agree now. The book for Chinese speakers has the same corrections.
