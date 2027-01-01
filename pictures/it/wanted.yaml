@@ -26,3 +26,7 @@ face-vigile: {show: "a drawn man of 40, Italian, short brown beard, a white poli
 face-giornalista: {show: "a drawn man of 34, Italian, short fair hair, round glasses, a light raincoat, a pencil behind his ear, a small notebook in his hand, already turned to go", search: [drawing]}
 face-professoressa: {show: "a drawn woman of 47, Italian, long brown hair with a pencil in it, a green jacket, a red pen in her hand, a strict look with a small smile", search: [drawing]}
 face-pubblicitario: {show: "a drawn man of 36, Italian, dark hair tied back, a white shirt and a thin yellow scarf, a small cup of coffee held up to the light, a smile that sells it", search: [drawing]}
+face-ada: {show: "a drawn woman of 70, Italian, short white hair wet from the rain, a beige raincoat, a handbag held in front of her, one finger pointing", search: [drawing]}
+face-direttrice: {show: "a drawn woman of 51, Italian, red hair pinned up, a black dress and a long green scarf, a small stack of cards in one hand, a warm smile", search: [drawing]}
+face-passeggera: {show: "a drawn woman of 62, Italian, grey hair in a bun, a flowered blouse, a large paper bag open in both hands, a strict look that says eat", search: [drawing]}
+face-passeggero: {show: "a drawn man of 48, Italian, round face, a brown moustache, a cap and a light jacket, a steaming paper cone in his hand", search: [drawing]}

@@ -1,0 +1,33 @@
+id: eo/face-duarte-happy
+file: face-duarte-happy.svg
+title: 'Notionists: Duarte'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of headphones
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Duarte: a man of 83 with white curls, a white moustache and large headphones, who laughs at his own stories. The face is happy.'
+  vi: 'Hình vẽ nét Duarte: ông cụ 83 tuổi, tóc bạc xoăn, ria mép bạc, đeo tai nghe to, tự cười chuyện mình kể. Vẻ mặt vui.'
+  zh: Duarte（线条画）：八十三岁的老人，白色卷发，白胡子，戴着大耳机，讲自己的故事自己笑。表情高兴。
+people: 'no'
+language: eo
+role: face
+mood: happy
+options:
+  hair: '31'
+  body: '05'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '07'
+sha256: f677f78ce6e8ea1ca2e11cbb365d4eca88d3c3f7a5f22c2b26662abda6717ee3
+retrieved: '2027-01-01'

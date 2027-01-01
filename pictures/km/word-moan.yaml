@@ -1,0 +1,22 @@
+id: km/word-moan
+file: word-moan.svg
+title: 'Drawing: hen'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a hen from the side.'
+  vi: 'Biểu tượng: một con gà mái nhìn từ bên cạnh.'
+  zh: 图标：一只母鸡的侧面。
+people: 'no'
+language: km
+role: icon
+sha256: f3f6392aa22e862a8a9d264cd0f04076646f48431552ea7ce8ebcfd364020f29
+retrieved: '2027-01-01'
