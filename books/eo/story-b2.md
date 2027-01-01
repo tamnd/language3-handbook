@@ -110,8 +110,8 @@ To be decided in the plan of that book: the persons who had the card (each one a
 ## Words
 
 - **To know.** After B1 the count of `press.levels` is 1,428 words in all (A1 to `b1-2`), and the levels together asked for 1,800. So 372 are missing: 232 of B1 itself (it has 668 of 900) and 140 from A1 and A2. B2 asks for 3,000. To reach it, each of the 36 units would need 44 new words. A unit has 1,100 words of text at most, so we do not promise this.
-- The aim is 32 to 36 new words in a unit: 14 to 16 in the lists and about 18 with a gloss in the talks and reading texts. That gives about 2,600 to 2,700 at the end of B2. We say the real number here after each part.
-- **The real number after units 1 to 12:** 169 words in the lists (14 in a unit) and 123 with a gloss, 292 together. Units 1 to 6 gave 153 and units 7 to 12 gave 139. So the count is 1,720 in all. That is 24 in a unit and less than the aim. If it goes on like this, B2 ends near 2,300. The lists are at their aim. The glosses are not: units 7 to 12 have 9 new ones each and not 18, because the limit of 1,100 words leaves no more room beside talks with a translation.
+- The aim is about 25 new words in a unit: 14 in the lists, and the rest with a gloss in the talks and reading texts. An older aim of 32 to 36 did not fit into 1,100 words of text. We say the real number here after each part.
+- **The real number after units 1 to 12:** 169 words in the lists (14 in a unit) and 122 with a gloss, 291 together. So the count is about 1,720 in all. That is 24 in a unit. If it goes on like this, B2 ends near 2,300.
 - Words that came back too little and must be used again in units 13 to 18: from units 1 to 6 *principo, volumo, aktuala, influas, studo, probabla, epoko, interpretas, riproĉas, grupo*; from units 7 to 12 *viando, diversa, skismo, akra, konsideras, atingas, profunda, aktiva, konflikto, edukado, organizas, misaŭdas, maniero, speciala, karaktero, komercas, riĉa, politiko, potenco, natura, evoluas, revolucio, anoncas, titolo*.
 - **To use.** B1 has 513 of 480. The two books of B2 need about 480 more, 14 in a unit.
 - **What B1 left out.** 1,505 roots of the basic list of the Academy (*Baza Radikaro Oficiala*) had not come in any word list or gloss after B1, and many of them are everyday words: *loko, mondo, popolo, persono, pensi, senti, korpo, naturo, paco, leĝo, agrabla, serioza, utila*. Units 1 to 6 take the most common ones first. Later units go on with groups 3 to 7 of that list.
@@ -125,6 +125,7 @@ To be decided in the plan of that book: the persons who had the card (each one a
 - **Topics**: language politics 12 and 13, literature 15, history of the movement 2, 6, 12 and 14, science 5, society 4 and 9.
 - **Texts**: magazine 5 and 13, novel 7 and 17, debate 3 and 12, lecture 13, essay 3 and 17.
 - **What comes back**: "Mi scias, ke ..." once in each unit, ten past four, the reports of Edith, the lamp, the mattress and the pot, the cold soup, "Jes!" and now "Ne!", and the spoons, which are the book.
+- **The word in English.** *Kuleri* stays *kuleri* in the English lines, in the form of the Esperanto line. We never write "to spoon": in English that is a real verb with another sense.
 - **Explanations in Esperanto.** At B2 the unit explains in Esperanto where the words allow it: a rule is one short line, and a question to a text is in Esperanto.
 
 ## Voices
