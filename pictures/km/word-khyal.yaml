@@ -1,0 +1,23 @@
+id: km/word-khyal
+file: word-khyal.svg
+title: 'Phosphor: wind'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: wind.'
+  vi: 'Biểu tượng: gió.'
+  zh: 图标：风。
+people: 'no'
+language: km
+role: icon
+sha256: 82a84fdf7c291c7ecf48b5d2463a076a0b1b10cf0e9ea7829020bf8c4d669095
+retrieved: '2027-01-01'

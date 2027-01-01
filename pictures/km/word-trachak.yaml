@@ -1,0 +1,23 @@
+id: km/word-trachak
+file: word-trachak.svg
+title: 'Phosphor: snowflake'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a snowflake.'
+  vi: 'Biểu tượng: bông tuyết.'
+  zh: 图标：雪花。
+people: 'no'
+language: km
+role: icon
+sha256: a6f222c7ed0bc1a049714a331997b9a6cdd3848c8a418f3c142a5efb74344786
+retrieved: '2027-01-01'
