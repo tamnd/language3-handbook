@@ -189,7 +189,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{家族|かぞく}, {写真|しゃしん}, {何年|なんねん}, {寂|さび}しい, もう, まだ, {一人|ひとり}*.
 - Surprise: *{来年|らいねん}の{夏|なつ}、{男湯|おとこゆ}に{海|うみ}を{描|か}くと{言|い}った。* The sea was his promise. In the photo stands a third person with paint on his hand. Fixed here: the husband came from a town by the sea (so Mrs Tanaka keeps the days of the dead in August, not in July as old Tokyo does), he was 29 in the photo and she 26, the bath belonged to her parents, and he came twice a day and hated coffee milk.
 
-### 13. {台風|たいふう}が{来|き}そうです
+### 13. {台風|たいふう}が{来|き}そうです (written)
 
 - Scene: September. The street makes the bath ready for the storm. All guess: the sky, the wind, the chimney.
 - Pattern: *...そうです* for what you see and for what you hear. Only to understand: *ようです, みたいです, らしいです*. Small: *...ておきます*.
@@ -200,29 +200,29 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{飛行機|ひこうき}, {壊|こわ}れます, {怖|こわ}い, {大丈夫|だいじょうぶ}, {手伝|てつだ}います, {紙|かみ}*.
 - Surprise: The storm passes, and nothing happens. The next morning, in the sun, one brick falls from the chimney.
 
-### 14. {直|なお}さなければなりません
+### 14. {直|なお}さなければなりません (written)
 
 - Scene: A letter from an office with stamps. Emma reads it to Mrs Tanaka, slowly, and wishes that she read worse.
 - Pattern: *...なければなりません, ...なくてもいいです.*
-- Words: *{市役所|しやくしょ}, {区役所|くやくしょ}, {書類|しょるい}, {番号|ばんごう}, {必要|ひつよう}, {払|はら}います, {期限|きげん}, {検査|けんさ}, {工事|こうじ}, {費用|ひよう}, {億|おく}, {郵便局|ゆうびんきょく}, {出|だ}します, {正|ただ}しい, {予算|よさん}*
+- Words: *{市役所|しやくしょ}, {区役所|くやくしょ}, {書類|しょるい}, {番号|ばんごう}, {必要|ひつよう}, {払|はら}います, {期限|きげん}, {検査|けんさ}, {工事|こうじ}, {費用|ひよう}, {億|おく}, {郵便局|ゆうびんきょく}, {出|だ}します, {正|ただ}しい*
 - Kanji: 市自正 | 役所住号必要
 - Points: a2-must. Goals: a2-service, a2-read-find.
 - Text and sound: letter of an office, with the date and the sum to find. *なければ* in fast talk: *なきゃ*.
 - Back from A1: *{住所|じゅうしょ}, {名前|なまえ}, {書|か}いてください, {高|たか}い, {百|ひゃく}, {千|せん}*, dates of unit 12.
 - Surprise: The sum is large, but Mrs Tanaka laughs. *{字|じ}が{小|ちい}さいですね。* She held the letter upside down. She has not read a letter for two years.
 
-### 15. {閉|し}めることにしました
+### 15. {閉|し}めることにしました (written)
 
 - Scene: October. It gets cold and dark earlier. Mrs Tanaka tells the guests, between two jokes, that the bath closes on 31 December.
 - Pattern: *...くなります, ...になります, ...ことにします.*
-- Words: *なります, {秋|あき}, {涼|すず}しい, {暖|あたた}かい, {変|か}わります, だんだん, {急|きゅう}な, {残念|ざんねん}, {最後|さいご}, {続|つづ}けます, やめます, {気持|きも}ち, {決心|けっしん}, {葉|は}, {落|お}ち{葉|ば}*
+- Words: *なります, {涼|すず}しい, {暖|あたた}かい, {変|か}わります, だんだん, {忙|いそが}しい, {冗談|じょうだん}, {最後|さいご}, {続|つづ}けます, やめます, {気持|きも}ち, {決心|けっしん}, {葉|は}, {落|お}ち{葉|ば}*
 - Kanji: 心元冬 | 秋寒暖決始終変
 - Points: a2-naru-suru. Goals: a2-feelings.
 - Text and sound: a notice on the door. The pause before bad news.
 - Back from A1: *{寒|さむ}い, {冬|ふゆ}, {春|はる}, {閉|し}めます, {古|ふる}い, {大丈夫|だいじょうぶ}です, {何|なに}も{言|い}いません*.
-- Surprise: Nobody says a word, and then everybody pays twice. She gives each coin back.
+- Surprise: Nobody says a word, and then everybody pays twice. She gives each coin back, and everybody buys two bottles of milk.
 
-### 16. {辛|から}すぎます
+### 16. {辛|から}すぎます (written)
 
 - Scene: Mr Mori teaches Emma in his kitchen. Paint and soup need the same hand: thick, thin, too much. Mr Kameda, who has closed his practice, cooks for the first time in his life.
 - Pattern: *...やすい, ...にくい, ...すぎます.* Small: *...てみます*.
@@ -233,7 +233,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{料理|りょうり}, {描|か}きます, {色|いろ}, おいしい, {少|すこ}し, もう{少|すこ}し, {手|て}*.
 - Surprise: The recipe that Mr Mori reads aloud is written in the hand of the guest book. Mr Kameda sees it, and he can keep a secret: he was a doctor.
 
-### 17. {約束|やくそく}したのに
+### 17. {約束|やくそく}したのに (written)
 
 - Scene: November. Emma tells Haru that the bath will close. Nobody had told him. Haru is angry with her, with his grandmother, and most with himself.
 - Pattern: *...ので, ...のに.*
@@ -244,7 +244,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *から, どうして, {秘密|ひみつ}, {約束|やくそく}, {忘|わす}れます, {知|し}っています, でも*.
 - Surprise: Haru writes a letter of three pages, does not send it, and sends one line: *{僕|ぼく}も、{大丈夫|だいじょうぶ}じゃない。*
 
-### 18. {町|まち}の{集|あつ}まり (review)
+### 18. {町|まち}の{集|あつ}まり (review) (written)
 
 - Scene: The street meets in the lobby. Emma has two minutes to say what she thinks, and she has prepared them for a week.
 - Pattern: units 13 to 17 together. No new rule.
