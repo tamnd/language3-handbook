@@ -176,6 +176,11 @@ class Files(unittest.TestCase):
         self.assertIn("la mesa (MEH-sah) | table\n", m.text)
         self.assertEqual(Book("books/es/en/b1-1").learner, "en")
 
+    def test_a_gloss_of_a_pattern_is_always_a_meaning(self):
+        needs = edition.Needs({"level": "B1", "people": {"ana": {"name": "Ana"}}}, "pt")
+        row = edition.cells(edition.Chunk("pattern", ["::: pattern", "A ponte | da | Ana", "opened | | Ana"]), 2)
+        self.assertEqual([needs.string(c) for c in row], [True, False, False, False, False])
+
     def test_one_form_for_a_unit(self):
         self.merged()
         self.write("books/es/vi/a1/01.md", CORE)

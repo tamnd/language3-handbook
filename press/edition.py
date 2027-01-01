@@ -188,7 +188,7 @@ def cells(chunk, i, target=""):
     if kind == "song":
         return [Cell("by: "), Cell(line[4:], "o")] if line.startswith("by: ") else row(line, "vm", "")
     if kind == "pattern":
-        return [Cell("+ "), *row(line[2:], "o")] if line.startswith("+ ") else row(line, "f" if i == 2 else "t", "f")
+        return [Cell("+ "), *row(line[2:], "o")] if line.startswith("+ ") else row(line, "m" if i == 2 else "t")
     if kind == "strokes":
         if m := re.match(r"(word|hand): (.+)", line):
             n = len(parts(m[2]))
@@ -232,7 +232,7 @@ class Needs:
         if cell.sort in "=vtwp" or not cell.text:
             return False
         if cell.sort in "mh":
-            return bool(re.search(r"[^\W\d_]", cell.text))
+            return bool(re.search(r"[^\W\d_]", self.names.sub("", cell.text)))
         if cell.sort == "d":
             return self.lines
         text = self.words(cell.text)
