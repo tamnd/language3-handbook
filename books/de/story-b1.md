@@ -169,7 +169,7 @@ New faces: Tarek, Hanna, Hannes, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
 
 - Number 42 stood in the *Schaufenster* from Monday. It was sold at 6:12 for 4.80 euros, the price of a normal loaf, and the receipt says only *Kasse 1*. Jana hung a sign outside for half an hour.
 - Helga and Lotte baked the loaf together 50 years ago. A dog stole it once and brought it back after three minutes. It went to Vienna with Lotte. Helga says that she has missed it, and then: *Das Brot auch.* Emil has knocked on it and knows that it is hollow. When he says so, Lotte offers coffee.
-- Lotte wears Helga's dressing gown, with forty yellow ducks. Somebody offers coffee each time a question comes too near: Lotte in unit 2, Mai three times in unit 4. Emil has written it down: *Drei Kaffee. Warum?*
+- Lotte wears Helga's dressing gown, with forty yellow ducks. Somebody offers coffee each time a question comes too near: Lotte in unit 2, Mai three times in unit 4. Emil has written it down: *Drei Kaffee. Zufall?*
 - Frau Berger saw the whole sale and began to say so in unit 3. Mai gave her cake. Nobody has asked her again.
 - The shop door now opens to the outside, and one must pull. Ionuț did it: *Die Ladentür wurde repariert.*
 - The contract of Tarek ended on Tuesday 31 March. He came on Thursday for his tools, and he looks for something better. The notebook of Mai has the word *aufheben*, without a meaning beside it.
