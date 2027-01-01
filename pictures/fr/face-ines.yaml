@@ -1,0 +1,32 @@
+id: fr/face-ines
+file: face-ines.svg
+title: 'Notionists: Inès'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones; own drawing of a microphone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Inès: a woman of about 31 with curly black hair, headphones round her neck and a microphone, who hears a good story.'
+  vi: 'Hình vẽ nét Inès: người phụ nữ khoảng 31 tuổi, tóc đen xoăn, đeo tai nghe ở cổ, cầm micro, vừa nghe được một câu chuyện hay.'
+  zh: Inès（线条画）：三十一岁左右的女人，黑色卷发，脖子上挂着耳机，拿着麦克风，刚听到一个好故事。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: '37'
+  body: 09
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: b0ed57e0598f2501a745ca63887a706b61ec5f0ce4b08fff85ff4ded1885d5df
+retrieved: '2027-01-01'

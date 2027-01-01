@@ -1,0 +1,32 @@
+id: hi/face-director
+file: face-director.svg
+title: 'Notionists: the director'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of sunglasses on the hair; own drawing of a clapperboard
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the director: a woman of 45 with a full black bob, sunglasses on her head, a white jacket and a clapperboard.'
+  vi: 'Hình vẽ nét nữ đạo diễn: người phụ nữ 45 tuổi, tóc đen dày ngang vai, kính râm gài trên đầu, mặc áo khoác trắng, cầm bảng đập phim.'
+  zh: 导演（线条画）：四十五岁的女人，黑色齐肩发，墨镜推在头上，穿白色外套，拿着场记板。
+people: 'no'
+language: hi
+role: face
+mood: normal
+options:
+  hair: '11'
+  body: 09
+  nose: '16'
+  brows: 08
+  eyes: '05'
+  lips: '25'
+sha256: ff4fe1433d8046459b9f8656db4e307924c3c0389885ebff40cabb5d4b4304f8
+retrieved: '2027-01-01'

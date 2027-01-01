@@ -1,0 +1,23 @@
+id: it/face-porta-surprised
+file: face-porta-surprised.svg
+title: 'Drawing: the door of the bank'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 660
+height: 660
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the door of the bank: a glass door with a strict face, a long handle and a small loudspeaker above it. The face is surprised.'
+  vi: 'Hình vẽ nét cửa ngân hàng: cánh cửa kính có khuôn mặt nghiêm và tay nắm dài, phía trên là cái loa nhỏ. Vẻ mặt ngạc nhiên.'
+  zh: 银行的门（线条画）：一扇玻璃门，表情严肃，有长长的把手，上面有一个小喇叭。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+sha256: 7052285700b106aaa87461720696e652f50ef580c9936e60560a0e4284487adb
+retrieved: '2027-01-01'
