@@ -1,1 +1,0 @@
-- Added: English for Vietnamese speakers, the second B1 book, units 13 to 18: two words for one home, ten cards in the wrong order, eleven corrections in red, a text without a person, a photo of a cook, and the first line of a story.
