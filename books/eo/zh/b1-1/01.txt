@@ -1,0 +1,83 @@
+Go to a meeting, and… => 去开一次会，给动词配上对的小词
+follow the main points… => 听懂一次会议的要点
+find what you need… => 在正式的信里找到要找的内容
+say what interests you,… => 说你对什么感兴趣，一样东西由什么组成
+An old club writes… => 一个老俱乐部给全体会员写信：请来开会！椅子有四十把。会来几个人？用世界语说出你猜的数。
+You lift your glass. => 你举起酒杯。
+You did not fall. => 你没摔倒，就差一点儿。
+Why open the door?… => 为什么开门？因为猫！
+Start a talk about coffee. => 开始讲咖啡。
+Where are the other… => 别的会员呢？
+member => 会员
+The club consists of… => 俱乐部由两个会员组成：我和凯特。
+club => 俱乐部
+consists of => 由……组成
+Of me? When did I join? => 我？我什么时候入会的？
+Last year, on paper:… => 去年，纸上写着：“您对世界语感兴趣吗？”您写了：“感兴趣！”
+is interested in => 对……感兴趣
+You owe the club twenty pounds. => 您欠俱乐部二十英镑。
+owe => 欠
+pound => 英镑
+Kate, you even say… => 凯特，你对一张纸都说“好”！
+So everybody is present.… => 那么人都到齐了。我们开会吧。
+meeting => 会议
+a club => 俱乐部
+a meeting => 会议
+a member => 会员
+a chair, a president => 主席
+a secretary => 秘书
+a report => 报告
+a library => 图书馆
+a box, a case => 箱子
+a roof => 屋顶
+free of charge => 免费的
+be interested in => 对……感兴趣
+consist of => 由……组成
+offer, propose => 主动提出给，提议
+I am interested => 我感兴趣
+in => 对
+music => 音乐
+Learn the two together.… => 动词和小词，要一块儿记。*Je* 用来说时间和尺寸。*Plena je* 和 *plena de* 都对。
+The meeting begins… => 会议七点开始。
+The wall is three metres high. => 墙高三米。
+The roof is broken,… => 屋顶坏了，房子要卖。
+roof => 屋顶
+And the library? => 那图书馆呢？
+library => 图书馆
+Three thousand books,… => 三千本书，全都免费。
+free => 免费的
+Who writes the reports? => 报告谁写？
+report => 报告
+I do. Our secretary… => 我写。我们的秘书 1994 年出去买牛奶了。凯特，我请您来当。
+secretary => 秘书
+offer => 主动提出给
+Yes! => 好！
+You did not ask what… => 你还没问秘书要干什么呢！
+I know that she did… => 我知道她没问。秘书要负责卖房子。
+The last vowel but… => 重音在倒数第二个元音上。
+*Estimata* opens a… => *Estimata* 是正式信的开头，像“尊敬的”。
+The first box => 第一个箱子
+unanimous => 一致通过的
+a record => 纪录
+in English => 用英语念（英语的 *fine* 是“好，不错”）
+At last, in the end. => 终于。
+*Legu denove*, in one minute. => *Legu denove*，一分钟。
+The man I am looking… => 我要找的那个男人是我们的秘书。
+If the house had a… => 这房子要是有屋顶，我就买了。
+We opened the library… => 我们开了图书馆，好让人人都能读书。
+The first club => 第一个俱乐部
+Keighley is a town… => Keighley 是利兹附近的一座小城。1902 年，记者 Joseph Rhodes 在那里办了一个世界语协会，是英国的第一个。书里的俱乐部是我们编的。
+Wikipedia: [Keighley](https://eo.wikipedia.org/wiki/Keighley)… => 维基百科：[Keighley](https://eo.wikipedia.org/wiki/Keighley)（世界语），[Esperanto Association of Britain](https://en.wikipedia.org/wiki/Esperanto_Association_of_Britain)（英语）。
+say what interests me => 说我对什么感兴趣
+say what a thing consists of => 说一样东西由什么组成
+make an offer => 主动提出给人什么
+open a formal letter => 给正式的信开头
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Mi interesiĝas al birdoj.
+why: 中文说“对鸟感兴趣”。世界语说“关于鸟”：*pri*。
+yes: Mi interesiĝas pri birdoj.
+:::

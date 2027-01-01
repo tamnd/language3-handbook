@@ -18,3 +18,8 @@ people:
   tanaka: {name: Tanaka, age: 72, voice: f2, about: "*{田中|たなか}さん*. The bathhouse in Tokyo is hers. She sees well now, also through the telephone."}
   kameda: {name: Kameda, age: 79, voice: m3, about: "*{亀田|かめだ}さん*. He is a doctor, and he has his old shoes back."}
   mori: {name: Mori, age: 75, voice: m2, about: "*{森|もり}さん*. He says one word. This time it has two meanings."}
+  fumi: {name: Fumi, age: 9, voice: f3, about: "*ふみちゃん*. She is one of three pupils of the school on the hill. She marks everything, also painters."}
+  junsa: {name: Kikuchi, age: 38, voice: m1, about: "*{菊池|きくち}さん*. He is the policeman of the village. In a place where nobody does wrong, he counts the snow."}
+  ishii: {name: Ishii, age: 45, voice: f2, about: "*{石井|いしい}さん*. She is the manager of a small shop in Tokyo. She speaks politely to everybody, also to the rice balls."}
+  ruth: {name: Ruth, age: 61, voice: f3, about: "*ルース*. The mother of Emma, in York. She knows one word of Japanese, and it is the word that her daughter says too often."}
+  sobaya: {name: Noodle shop, age: 50, voice: m1, about: "*{蕎麦屋|そばや}さん*. His noodles are always on the way."}

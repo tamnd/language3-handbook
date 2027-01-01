@@ -1,23 +1,25 @@
 name: vi-from-zh-b2-1
-target: vi
 learner: zh
-level: B2
-own_name: Tiếng Việt
 title: 写给中文读者的越南语
 subtitle: 一字不差
-state: draft
-cover: cover
 people:
-  anna: {name: Anna, age: 30, voice: f1, about: "从英国来，就留下了。自己怎么想，她学会说了。如今的工作，是说别人怎么想，多一句都不行。"}
-  tu: {name: Cô Tư, age: 57, voice: f3, about: "在新墙边卖面包，见谁都问去哪儿。有人反过来问她，她就说 *À không!*，“哦，没有！”"}
-  duy: {name: Duy, age: 33, voice: m2, about: "替公司说话的人。衬衫总是雪白，吃东西从来不坐下。总有一天，有人会问他为什么。"}
-  minh: {name: Minh, age: 41, voice: m1, about: "巷子里只有他一家咖啡馆。现在有人想再开十一家，他算账算得比从前快了。"}
-  bay: {name: Chú Bảy, age: 59, voice: m1, about: "爱辩论胜过爱足球。正方反方他都能说，就是忘了停。"}
-  thu: {name: Chị Thu, age: 45, voice: f3}
-  hanh: {name: Chị Hạnh, age: 39, voice: f1, about: "Minh 的太太，小女儿叫 Mét。凌晨三点，她看书看得最明白，反正也没人让她睡。"}
-  maiuc: {name: Mai, age: 31, voice: f2, about: "名片上写着 May。谈生意用英语，说得飞快；越南语是在澳大利亚的一间厨房里学的，所以见谁都自称 *con*，“孩子我”。"}
-  hoa: {name: Hoa, age: 36, voice: f3, about: "喜欢规矩、表格和彩笔。规矩写得漂亮，她就要大声念出来。"}
-  ben: {name: Ben, age: 23, voice: m1, about: "别人心里想的，他问出口。帮上忙的时候多，惹祸的时候少。"}
-  hai: {name: Bác Hai, age: 61, voice: m1, about: "Tư 的大哥。一口北方话，几个字就够用。"}
-  tram: {name: Trâm, age: 27, voice: f2, about: "租着 Bảy 叔家的一间屋，上班跟数字打交道。别人漏掉的，她画出来。"}
-  thay: {name: Thầy Phong, age: 45, voice: m2, about: "学校的老师。他把一张圆桌滚进巷子，自己怎么想，却不说。"}
+  anna: {about: "从英国来，就留下了。自己怎么想，她学会说了。如今的工作，是说别人怎么想，多一句都不行。"}
+  tu: {about: "在新墙边卖面包，见谁都问去哪儿。有人反过来问她，她就说 *À không!*，“哦，没有！”"}
+  duy: {about: "替公司说话的人。衬衫总是雪白，吃东西从来不坐下。总有一天，有人会问他为什么。"}
+  minh: {about: "巷子里只有他一家咖啡馆。现在有人想再开十一家，他算账算得比从前快了。"}
+  bay: {about: "爱辩论胜过爱足球。正方反方他都能说，就是忘了停。"}
+  hanh: {about: "Minh 的太太，小女儿叫 Mét。凌晨三点，她看书看得最明白，反正也没人让她睡。"}
+  maiuc: {about: "名片上写着 May。谈生意用英语，说得飞快；越南语是在澳大利亚的一间厨房里学的，所以见谁都自称 *con*，“孩子我”。"}
+  hoa: {about: "喜欢规矩、表格和彩笔。规矩写得漂亮，她就要大声念出来。"}
+  ben: {about: "别人心里想的，他问出口。帮上忙的时候多，惹祸的时候少。"}
+  hai: {about: "Tư 的大哥。一口北方话，几个字就够用。"}
+  tram: {about: "租着 Bảy 叔家的一间屋，上班跟数字打交道。别人漏掉的，她画出来。"}
+  thay: {about: "学校的老师。他把一张圆桌滚进巷子，自己怎么想，却不说。"}
+  lan: {about: "在美术学校读书。颜料底下还有哪几层，她都要找出来；写作文，总能找到人帮忙。"}
+  banam: {about: "Minh 的妈妈，住在咖啡馆楼上，什么都看得见。在这本书里，她还往下浇水。"}
+  ti: {about: "Thu 姐的儿子，卖消息的。大人嘴里的词，他都要问个明白。"}
+  thao: {about: "从顺化来的记者。先问这话是谁说的，再去问说这话的人。"}
+  diep: {about: "教 Lan 画画。画上人人都在笑，她就不信。"}
+  long: {about: "美术学校，最后一排。他只问一个问题，每回都问到点子上。"}
+  leo: {about: "Tư 阿姨的孙子，在澳大利亚。星期六上越南语学校，带回来一堆问题。"}
+  ba: {about: "家里的老二，住在顺化。肚子饿了就来，嘴上说是为了家里的事。"}
