@@ -310,7 +310,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{電話|でんわ}, {何時|なんじ}, {安|やす}い, {有名|ゆうめい}, {元気|げんき}, から, {待|ま}ってください*.
 - Surprise: The newspaper prints the photo. In it stand eight people and a dog, and the caption has one mistake: Emma is called "the granddaughter". Mrs Tanaka does not ask for a correction.
 
-### 24. ただいま (review)
+### 24. ただいま (review) (written)
 
 - Scene: The end of March, one year later. Haru comes home. He goes to the curtain that was right a year ago. *すみません！そちらは{女湯|おんなゆ}です！*
 - Pattern: all of the book. No new rule. Test of the level, with a key.

@@ -93,3 +93,4 @@ word-kane: {show: "an icon: a bell", search: [icon]}
 word-marui: {show: "an icon: a football", search: [icon]}
 word-karui: {show: "an icon: a leaf", search: [icon]}
 word-shinbun: {show: "an icon: a newspaper", search: [icon]}
+word-sakura: {show: "an icon: a flower", search: [icon]}
