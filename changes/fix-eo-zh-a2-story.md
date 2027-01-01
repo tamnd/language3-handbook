@@ -1,0 +1,1 @@
+- Fixed: 22 story lines in units 7 to 23 of Esperanto A2 for Chinese speakers show their word glosses now. They had a translation in that place, and the glosses were missing on the page.
