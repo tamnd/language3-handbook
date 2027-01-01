@@ -215,6 +215,19 @@ In the files these are units 7 to 12 of `books/es/en/b2-2`.
 
 **Words for units 31 to 33.** These words of units 28 to 30 should come back there: *correspondencia, parentesco, descendiente, radicar en, apellidarse, norma, hablante, vínculo, tolerar, discordia, identidad, generación, pertenecer, hogar, a medias*.
 
+#### What the units 31 to 36 fixed
+
+In the files these are units 13 to 18 of `books/es/en/b2-2`.
+
+- **31**: early October 2027. Ofelia rehearses at the repair shop with forty slides for a hundred years, six seconds a year. One year, 1996, is crossed out in red. New in Nora's school of dubbing: **Iker**, 22, voice m2, who asks in minute four if she ever made a mistake on the air, and **Ximena**, 21, voice f1. Ofelia closes her paper. On Sunday 7 April 1996, the first day of summer time, she said seven, and it was eight. The father of Iker missed the eight o'clock bus to Monterrey and met Iker's mother on the platform. The family eats its cake an hour late each April, and the grandmother never believed the story. Ofelia signs *La Voz se equivocó*. Then she says the hour without a look at the clock: *Más o menos las seis.*
+- **32**: October, three weeks. The record is of May 1941, and its paper says *Mateo. Habla A.* Mateo had no record player and said *Mañana lo arreglo*, and Gonzalo thought that A. was a singer. Renata takes 12,000 photographs of the groove, and a smooth piece is a silence. Amparo was 26, voice f2, and a radio gave her five minutes. A small pupil told her that she ate the last word, so she waited until the children said it with her. The pause is a loan from the pupils. The crack takes her last word after *Solo te pido una cosa, Mateo. Por favor...*, and each listener hears another one: *Escríbeme, Ven, Pregunta, Come.* Ofelia: *Los estaba esperando.*
+- **33**: from Monday 8 November. The doctor forbids all speech for two weeks, and whispering too. Ofelia has a board. Fermín reads it wrongly until he says *Lo que quiere es un gis rojo*, and then four more sentences without *casi*. People stand in line to tell her things, and she writes *Sigue*. The eleven minutes of Beto: at eleven he was alone at night with the radio, and his mother came home eleven minutes after *hasta mañana*. Ofelia writes *Yo tampoco quería que se acabara.*
+- **34**: Wednesday 17 and Friday 19 November. The confidential file of Ochoa has one sheet: *Voz: una señora muy amable.* While Ofelia writes *Buenos días*, he raises his own offer. Three conditions: money for each use with no upper limit, the name in the advertisement, and a question each time. The campaign *¿De quién es esta voz?* was ready in his folder since October, and Ofelia had read it upside down. He offers her work, and she writes *No.* The machine has only the 16 words of the advertisement. The new advertisement comes in December.
+- **35**: Friday 19 November, eight in the evening. Nine people read one script by Ofelia, and nobody imitates her. In the kitchen she hears her programme for the first time and stops counting mistakes at thirteen. Her text says *Me la prestaron. Yo también la presto.* Fermín reads *Hasta...* and does not say the last word. Then the coconut of the horses falls: *Toc.* *Un coco*, he says. Ofelia laughs, and it is her first sound in twelve days.
+- **36**: Monday 29 November 2027. The sign says *Regresamos, pronto.*, and its comma is red now. The blue dress is gone from the window. The witnesses are Memo, who nods, and Señor Luna, who says two words: *Soy testigo.* The judge names nobody. The couple wrote the same street with two numbers, and she crossed out one. He looked for an adverb: *Hoy.* The whole street knows and waits until Beto asks. Lautaro is in Santiago with Gonzalo, and he asked first. Luz María has a nine. Memo wears a tie and has a grain of rice in his hair. The test has 15 points: six gaps, three questions to hear, three to read and three sentences to change.
+
+**Left open on purpose.** Nobody ever tells what Fermín said on the morning in August, where the two are, and what the last word of Amparo was.
+
 ### Which unit covers which point
 
 Each book covers each of the 33 points at least once, and the second time brings something new.
@@ -297,6 +310,12 @@ Opened in January 2027. All people, newspapers, firms and sums in the story are 
 - **The rule that turned round**: in 1796 the Academy called only *le* right for a masculine object. It began to accept *lo* in 1854, and today it tolerates *le vi* for one man ([Leísmo](https://es.wikipedia.org/wiki/Le%C3%ADsmo)). Unit 29.
 - **People in another country**: about 300 million people, 3.7 percent ([Our World in Data](https://ourworldindata.org/migration)). The page of the United Nations did not open. The comedy of 1988: [Ni de aquí, ni de allá](https://es.wikipedia.org/wiki/Ni_de_aqu%C3%AD,_ni_de_all%C3%A1). Unit 30.
 - **Not opened**: a page of the rules on weddings outside the office in Mexico City (17, 18), and a page on rents in the quarter (9).
+- **One hundred years of radio** and **summer time**: [Radio en México](https://es.wikipedia.org/wiki/Radio_en_M%C3%A9xico). Mexico had summer time from 7 April 1996 to 2022 ([Horario de verano](https://es.wikipedia.org/wiki/Horario_de_verano)). The gerund names what happens at the same time or before, not later ([Gerundio](https://es.wikipedia.org/wiki/Gerundio)). Unit 31.
+- **A record that is read by photographs**: [IRENE](https://en.wikipedia.org/wiki/IRENE_(technology)). Spoken letters on discs by the post of Argentina, from 1939: [Fonopost](https://en.wikipedia.org/wiki/Fonopost). Unit 32.
+- **Rest for the voice**: [Whispering](https://en.wikipedia.org/wiki/Whispering) and [Vocal rest](https://en.wikipedia.org/wiki/Vocal_rest). Unit 33.
+- **The first paid advertisement on the radio**: [Queensboro Corporation](https://en.wikipedia.org/wiki/Queensboro_Corporation). Unit 34.
+- **One man with many voices**: [Mel Blanc](https://en.wikipedia.org/wiki/Mel_Blanc). *En directo* in Spain is *en vivo* in Latin America ([Wiktionary](https://en.wiktionary.org/wiki/en_directo)). Unit 35.
+- **How many people speak Spanish**: Instituto Cervantes, [Anuario 2025](https://cvc.cervantes.es/lengua/anuario/anuario_25/presentacion.htm). Unit 36.
 
 ## Not to do
 
