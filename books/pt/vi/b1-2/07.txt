@@ -1,0 +1,66 @@
+Uma fila, um fiscal,…
+pesar dois lados de…
+escrever um e-mail formal
+reclamar, e achar uma solução
+Everything gets more… => Cái gì cũng lên giá. Bạn thở dài, đồng ý.
+You haven't eaten since… => Từ hôm qua bạn chưa ăn gì.
+It's expensive, but… => Nó đắt, nhưng bạn vẫn mua.
+It's raining. That's… => Trời mưa. Chưa hết: trời còn lạnh.
+It's six in the morning!… => Mới sáu giờ sáng! Hàng người đứng đầy vỉa hè!
+pavement => vỉa hè
+Would you like some soup? => Bác ăn canh không?
+No! People on foot… => Không! Người đi bộ không qua được. Hàng người chặn hết lối rồi!
+person on foot => người đi bộ
+block => chặn
+Sorry for the trouble. => Xin lỗi đã làm phiền bác.
+trouble => sự phiền phức
+I want to make a complaint. => Tôi muốn khiếu nại.
+complaint => lời khiếu nại
+You're first in the queue. => Bác đứng đầu hàng mà.
+On the one hand, I'm… => Một mặt thì tôi than phiền. Mặt khác thì tôi đói.
+complain => than phiền
+With onion? => Có hành không?
+With a lot. => Cho nhiều vào.
+on the other hand => mặt khác
+dear (in a formal letter) => kính gửi (trong thư trang trọng)
+to request => đề nghị, xin
+attached => đính kèm
+yours faithfully => trân trọng (cuối thư)
+formal request; the… => đơn xin; mẫu đơn
+permit, licence => giấy phép
+inspector => thanh tra
+fine => tiền phạt
+hygiene => vệ sinh
+requirement => yêu cầu, điều bắt buộc
+tax => thuế
+to block => chặn
+trouble, bother => sự phiền phức
+solution => giải pháp
+On the one hand => Một mặt
+the queue => hàng người
+blocks the pavement => chặn vỉa hè
+Good afternoon. I'm… => Chào bà. Tôi là thanh tra. Bà có giấy phép không?
+permit => giấy phép
+I have soup. => Tôi có canh.
+Without a permit, it's… => Không có giấy phép thì cấm. Tiền phạt là... Mùi gì thế này?
+What's the requirement? => Yêu cầu là gì ạ?
+Hygiene, and everything… => Vệ sinh, và mọi thứ phải có giấy tờ. Tôi phải nếm canh. Để kiểm tra.
+You've already checked… => Bác kiểm tra ba suất rồi ạ.
+Hygiene is a serious matter. => Vệ sinh là chuyện nghiêm túc.
+And the solution? => Còn giải pháp ạ?
+On the one hand, it's forbidden.… => Một mặt thì cấm. Mặt khác thì... còn nữa không?
+Four emails => Bốn bức e-mail
+bowl => cái bát, cái tô
+On the one hand, it's cheap.… => Một mặt, nó rẻ. Mặt khác, nó xa.
+I request a permit.… => Tôi đề nghị cấp giấy phép. (trang trọng)
+The form is attached. => Mẫu đơn được đính kèm.
+Although there's a… => Tuy có tiền phạt, một chiếc ô tô vẫn chặn vỉa hè.
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Por outra face, a sopa é boa.
+yes: Por outro lado, a sopa é boa.
+why: Tiếng Việt nói “mặt khác”. Tiếng Bồ Đào Nha nói “bên khác”: *lado*.
+:::
