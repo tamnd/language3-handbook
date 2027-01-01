@@ -41,7 +41,7 @@ A unit may add a chapter between these, if it changes nothing. The woman has no 
 1. **There were three other ends** (units 6 and 14). Papers in Lisbon, Luanda and Lourenço Marques, today Maputo, copied the serial with some days of delay. When nothing more came from Belém, each of them had somebody in the house write an end, under the same name. In Lisbon she goes back on board the next day. In Luanda she opens the umbrella, and the rain stops. In Lourenço Marques she gives it to the boy with the tapioca. And in Belém, where no end was printed, each family made its own. So everybody remembers another end, and nobody lies.
 2. **The cake** (units 10 to 12). In the archive the paper of Wednesday 1 April 1964 has no chapter. In its place stands the recipe of a cassava cake. It was the night of the military coup. All conclude that the author was silenced, because they know that papers printed recipes in the place of forbidden texts. That is true, but it was done in the 1970s and in São Paulo. Danilo says it himself in the culture box of unit 11, and nobody looks at the year. The cake does not rise: a line of the recipe is missing. This also fits the legend, and it is also wrong.
 3. **The owner** (units 4 and 17). Henrique Falcão wants to sell the house, and he asks for the end as if he did not care. His father Augusto, 88, was the son of the director of the paper. He has lost almost all names, and he asks each evening: *E o fim?* So Henrique writes into the contract: ***Este contrato termina quando se souber o fim.*** The kitchen has the shop until somebody finds what all are looking for.
-4. **The author lives** (units 18 and 19). On the day on which they put up a plaque in memory of J. Ninguém, the telephone rings on the radio. *Égua! Quem disse que eu morri?* It is an old woman in Luanda. *J.* is Joana. All have said *ele* for 18 units. Domingas, who stands beside the telephone with a tray, says one word in unit 19: *Avó?*
+4. **The author lives** (units 18 and 19). On the day on which they put up a plaque in memory of J. Ninguém, the telephone rings on the radio. *Égua! Quem disse que eu morri?* It is an old woman in Luanda. *J.* is Joana. All have said *ele* for 18 units. Domingas is alone in the kitchen, with a bowl in one hand and the telephone in the other: each Sunday at eleven she calls her grandmother in Luanda. Twice the line is busy. The third time somebody answers with the cough and the laugh that were on the radio a minute ago. She says one word in unit 19: *Avó?*
 5. **Nobody silenced her** (units 24 and 27). First she says that the page fell into the sea. Then that it was stolen. Then, in unit 27, the truth: *Eu não sabia o fim.* She was 22, a typist at the paper. On the evening of 31 March she sat before an empty page. At ten she went home, and in the morning her ship left, as it had been planned for months. Nobody asked about a serial on that day. The typesetter Jacinto had a hole at the foot of the page and filled it with a recipe of his wife. It was one line too long, so he took out a line: the baking powder.
 6. **The name** (unit 21). She had shown the first chapter to the editor. *Ninguém vai ler isso*, he said. So she signed with the name of her only reader.
 7. **Others were silenced** (units 12 and 26). Seu Orlando, 87, eats in the corner each day and reads the wall without a smile. He was a reporter, and in 1964 he was in prison for it. *A minha história não tem guarda-chuva*, he says. For a hero who never was there is a plaque, and for him there is none.
@@ -68,7 +68,9 @@ Do not say that something is a clue.
 | 12 | Seu Orlando gets up in the middle of the programme. |
 | 14 | *Não acredito que ele tenha escrito três fins.* |
 | 16 | In the essay *ele* stands eleven times. Bia asks where it is written. |
-| 17 | On the eve of the Círio the kitchen door falls shut, and the umbrella lies on the floor. It is as new. Hải, who repairs everything, holds it for a moment longer. |
+| 15 | Dona Amélia says that the author was young and in a hurry. *Só quem é muito novo deixa uma mulher quarenta dias à chuva.* |
+| 17 | On the eve of the Círio a gust throws the umbrella on the floor. Hải, who repairs everything, holds it for a moment longer. Dona Socorro says *Esse não* for the third time, and this time she does not shout. |
+| 18 | The voice says *égua* and *estou a ouvir*. It says of the dead author: *Tem tosse, mas come bem.* |
 
 ## The end of book one
 
@@ -294,6 +296,29 @@ The level wants 2,000 words, and 1,252 stand in the books before. 36 times 20 ar
 **Notes on other places**: Portugal *ardina* (7), the south *bah, tu* (8), Portugal *classificada* (9), Portugal *ficheiro* (10), *macaxeira, aipim, mandioca* (11), the northeast *oxente* (12).
 
 **Texts that learners wrote, not to repeat**: the tiger of the aunt (7), the tree and the car (8), the clock of the station (9), the front page of a birthday (10), the soup without salt (11), the woman with the key of the toilet (12). Longer voices: the grandmother who typed letters, the vote about the dog, the blue or green window, the fine of June 1961, the colleague who moves house, the statue of the horse.
+
+## What the units 13 to 18 fixed
+
+**What the reader knows after unit 18.**
+
+- **The price of a legend** (unit 13, Monday 27 September). Cleide has sold tapioca at the corner for 19 years and rents her little door from Henrique. The price of the house has doubled. The buyer wants tickets, souvenirs and a cake a day. Domingas gets three things in writing: no higher rent for Cleide until 11 October, the kitchen open each day and also on the Círio, and the old agreement as it was. Bia took two reais for a place in the queue, and stopped. Dona Neide of number 12 is packing. Seu Orlando is back in his corner with a full plate, and nobody asked. The vizinho is a tenant himself.
+- **The other ends** (unit 14, Thursday 30 September). The end of Lisbon is by Dona Amélia, 89, proofreader, who does not trust the telephone. The end of Maputo is by an apprentice, 80 today: the director ordered it from the man who drew the cartoons, and it was signed J. Ninguém in good faith. **Nobody knows who wrote the end of Luanda.** *O primo ainda pergunta.* The brothers Tavares, 74 and 76, have quarrelled for years about ends 61 and 62, which are the same: their mother could not read.
+- **The letter** (unit 15, Saturday 2 October). On 8 April 1964, at eleven at night, nothing had come from Belém for a week. A woman telephoned for her husband in hospital. Dona Amélia, 26, wrote the end standing, in twenty minutes. She had the woman embark because she herself never embarked. She asks for two things: one comma less in chapter 19, and the recipe. Bia had already taken the comma off the wall.
+- **The essay** (unit 16, Tuesday 5 October). Danilo's fifth draft says *ele* eleven times. Bia's footnotes ask where that is written. The plaque is the only text that does not say *ele*, and only because each letter costs 6 reais: 36 letters, 216 reais. *Papel erra. Bronze só pesa.*
+- **The contract** (unit 17, Saturday 9 October). One page, signed by H. Falcão and Socorro. The kitchen and the rent stay. Seu Augusto comes when he wants and does not pay. *Este contrato termina quando se souber o fim.* Seu Augusto was born in the street, and his father printed the serial. Each evening the father said *Amanhã*. Bia says it to him too, and he smiles for the first time. The jacket of unit 4 has left chair three, on his shoulders. Henrique learned to read with old newspapers.
+- **The call** (unit 18, Sunday 10 October). It is the tenth call, at eleven. *Só não gostei de uma palavra: falecido.* Hạnh is the only one who heard the small word: *Ela disse eu.* Raimundo hears Belém in the voice, and Danilo hears the other side of the sea. Bia writes *63. Não terminou.* Seu Orlando did not clap.
+
+**New rules of Dona Socorro**: who offers money, offer him soup (13); who remembers it another way, pull up another chair (14); if the letter is long, read it sitting (15); who thinks that he knows, ask too (16); who comes barefoot, come in first (17); who knows the end, call, and who is hungry, come in (18).
+
+**The people.** `cleide` f4, `augusto` m1 and `voz` f3 are in `book.yaml`. *Uma voz* has no age there, because the age would give the secret away. In `b2-2` she is `joana`, with a face.
+
+**Culture, not to repeat**: the tapioca of Olinda (13), the blue pencil (14), *Fi-lo porque qui-lo* (15), Maria Firmina dos Reis (16), the rope of the Círio (17), *Memórias Póstumas de Brás Cubas* (18).
+
+**Notes on other countries**: Angola *zungueira* (13), Mozambique *Estamos juntos!* (14), *estou a escrever* (15), Portugal *zé-ninguém* (16), Angola *mais-velho* (17), Portugal *a chamada* (18).
+
+**Texts that learners wrote, not to repeat**: the report on the lift (13), the message that he learned to swim in a lake, or in a pool (14), the solemn letter to a cockerel (15), the essay on the kitchen chair (16), *já* and *já, já* (17), chapter 42 (18). Longer voices: the land that was sold for a motorbike, the experiment of Bartlett in 1932, the proposal with a comma, J. Costa the plumber, the boy between uncle and aunt, uncle Ernesto who reads his own death in the paper.
+
+**Words that changed against the table.** Unit 13 also has *o relatório, o reajuste, vencer, abrir mão de, sair ganhando, chegar a um acordo*. Unit 14 also has *distorcer, de boa-fé, enganar, pregar uma peça, o detalhe*. Unit 15 also has *à moda antiga, delicado, a formalidade, devolver, quanto a*. Unit 16 also has *refletir, essencial, generalizar, o rótulo, a cautela, enxergar*. Unit 17 also has *incomodar, o ombro, o testamento, apanhar, a mensalidade*. Unit 18 has no *solenemente* and no *de cor*. It has *o defunto, o chiado, o trote, tossir, a chamada, emudecer, pálido, arrepiar*.
 
 ## Sources, and what to read before writing
 
