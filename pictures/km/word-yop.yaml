@@ -1,0 +1,23 @@
+id: km/word-yop
+file: word-yop.svg
+title: 'Phosphor: moon'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: the moon.'
+  vi: 'Biểu tượng: mặt trăng.'
+  zh: 图标：月亮。
+people: 'no'
+language: km
+role: icon
+sha256: 282117c07edefb6866ce5eb06b273eaf544a15825bce38af398d67f22cd0c969
+retrieved: '2026-12-30'

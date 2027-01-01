@@ -1,0 +1,23 @@
+id: km/word-sdam
+file: word-sdam.svg
+title: 'Phosphor: arrow-bend-up-right'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an arrow to the right.'
+  vi: 'Biểu tượng: mũi tên rẽ phải.'
+  zh: 图标：向右的箭头。
+people: 'no'
+language: km
+role: icon
+sha256: cff3aaa79009f6944ce82ad1e3589e7d39d2553ea5493fa594dd4561ce208fed
+retrieved: '2027-01-01'
