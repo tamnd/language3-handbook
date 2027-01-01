@@ -1,0 +1,23 @@
+id: km/word-krupet
+file: word-krupet.svg
+title: 'Phosphor: stethoscope'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a stethoscope.'
+  vi: 'Biểu tượng: ống nghe.'
+  zh: 图标：听诊器。
+people: 'no'
+language: km
+role: icon
+sha256: cabe509061e90e87bae743268d88cbec3cd30da02e63fb169ef5b342037334a1
+retrieved: '2027-01-01'

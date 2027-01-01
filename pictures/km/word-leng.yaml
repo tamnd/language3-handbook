@@ -1,0 +1,23 @@
+id: km/word-leng
+file: word-leng.svg
+title: 'Phosphor: game-controller'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a game controller.'
+  vi: 'Biểu tượng: tay cầm chơi trò chơi.'
+  zh: 图标：游戏手柄。
+people: 'no'
+language: km
+role: icon
+sha256: 3a794887fda0a543d7e09c7d17fc5e9bca8d6015889323c9b3cc7477ba399b5e
+retrieved: '2027-01-01'

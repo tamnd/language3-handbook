@@ -1,0 +1,23 @@
+id: km/word-koatea
+file: word-koatea.svg
+title: 'Phosphor: bird'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a small bird.'
+  vi: 'Biểu tượng: một con chim nhỏ.'
+  zh: 图标：一只小鸟。
+people: 'no'
+language: km
+role: icon
+sha256: f5e65b6a2b025a08a44b89175aceba8a75c7a0a3cd70b367ca571dd1a3e60200
+retrieved: '2027-01-01'

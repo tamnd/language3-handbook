@@ -1,0 +1,23 @@
+id: km/word-choh
+file: word-choh.svg
+title: 'Phosphor: arrow-line-down'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an arrow down.'
+  vi: 'Biểu tượng: mũi tên xuống.'
+  zh: 图标：向下的箭头。
+people: 'no'
+language: km
+role: icon
+sha256: 41e6f8db1a43f5763c05a3057f8923e5130f3e309410832aa5e5cf543392ac53
+retrieved: '2027-01-01'
