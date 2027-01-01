@@ -35,4 +35,8 @@ people:
   benedito: {name: Seu Benedito, age: 66, voice: m1, about: "Ông đánh cá ở Vigia. Ông đến vì cái bánh, và đã dậy kịp giờ."}
   # The voice of Duarte is the Portuguese of Lisbon, not of Brazil.
   duarte: {name: Duarte, age: 45, voice: m1, about: "Anh người Lisboa, có nhà hàng trên một bãi biển ở Marajó. Hỏi gì anh cũng trả lời chính xác, và chẳng ai tin anh."}
+  nair: {name: Dona Nair, age: 58, voice: f4, about: "Cô có bãi phế liệu của ông nội để lại. Cái gì vào cửa cô cũng đặt lên cân, kể cả khách."}
+  nonato: {name: Seu Nonato, age: 55, voice: m1, about: "Ông bán kem ở Belém. Họp lần nào ông cũng mang kem nhà đến, nên chẳng ai bỏ phiếu chống ông."}
+  graca: {name: Dona Graça, age: 72, voice: f4, about: "Bà có xưởng đóng thuyền ở Abaetetuba. Bà nhớ từng chiếc thuyền, và nhớ một người."}
+  atendente: {name: Atendente, age: 34, voice: f1, about: "Chị tìm hành lý thất lạc ở sân bay. Chị hỏi ngắn, và người ta trả lời còn ngắn hơn."}
 readings: own

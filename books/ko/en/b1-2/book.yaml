@@ -1,0 +1,23 @@
+name: ko-from-en-b1-2
+learner: en
+base: vi
+title: Korean for English speakers
+subtitle: Meet me on the bridge
+about: "The instructions are still in easy Korean. New words have English beside them, and grammar is explained in English. We made up the house, the newspaper, the noodle shop and the people. The bridges, Geoje island and the ship of December 1950 are real."
+people:
+  mai: {about: 'Last winter Mai heard half a sentence and ran off to tell it. Now she listens to the last word. She doesn''t know yet that a sentence can also lose its head.'}
+  noah: {about: 'Noah can finish a sentence now. He takes very careful notes. Only the first word is always missing, because at that moment he is still saying “Ah ...”.'}
+  nana: {about: 'Nana has an interview coming up for a permanent job. She draws up a timetable for everything, even for waiting by the telephone.'}
+  imo: {about: 'Imo has told them about her old promise. Since then she pulls a chair up to the telephone every night, and says she is only enjoying the cool air.'}
+  taeo: {about: 'Taeo looks after the lost property of a whole city. His voice messages may only last one minute now, so each one breaks off at the best part.'}
+  moksori: {about: 'A voice on the telephone. She gives no name and is only asking for a friend. In mid-sentence a customer orders noodles.'}
+  namja: {about: 'He says he is from the police. He spells his name for Imo three times, and is the first to hang up.'}
+  yeongsuni: {about: 'One of the eleven women called Yeongsun who have rung. She isn''t the one they are looking for, and she knows it.'}
+  park: {about: 'The estate agent who signed his name for Imo. Now he is often “just passing”, always exactly at mealtimes.'}
+  gisa: {about: 'He drives the bus from Busan to Geoje. He remembers everything that passengers hold on their knees.'}
+  geumhui: {about: 'She comes from Hamhung. Her cooking is honest, and so is her tongue. She is about to open a noodle shop with four tables and no view at all.'}
+  bujang: {about: 'The head of Nana''s department at the shipping company. Whatever you ask him, he answers with the weather.'}
+  eunju: {about: 'Imo''s daughter writes books in Seoul. She has promised an answer by the end of May, and she keeps her promises to the minute.'}
+  halmeoni: {about: 'She owns the noodle shop beside the old bridge on Geoje. She knows from your first word what you will eat. On Saturdays, from two until three, she sells nothing.'}
+  yeongsun: {about: 'For seventy-seven years she told her story as the story of a friend. Now she says “I”. She needs nobody to carry her pot for her.'}
+  munyeong: {about: 'Munyeong is on the bridge every fine day. He can stand in for somebody else for an hour, even in a winter coat in the middle of September.'}

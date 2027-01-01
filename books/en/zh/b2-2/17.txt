@@ -1,0 +1,47 @@
+Two hundred guests, sixty blankets, and the wrong ocean
+compare a film with real life
+say what you feel without mixing up *-ed* and *-ing*
+write a review that is fair
+one side
+the other side, with the same weight
+thảm đỏ => 红毯
+buổi chiếu ra mắt => 首映
+máy chiếu => 放映机
+phim thất bại => 砸了的电影
+/prɪˈmɪr/ buổi chiếu ra mắt => /prɪˈmɪr/ 首映
+/ˌred ˈkɑːrpɪt/ thảm đỏ => /ˌred ˈkɑːrpɪt/ 红毯
+/ˈskriːnɪŋ/ buổi chiếu => /ˈskriːnɪŋ/ 放映
+/prəˈdʒektər/ máy chiếu => /prəˈdʒektər/ 放映机
+/ˈkredɪts/ danh sách người làm phim => /ˈkredɪts/ 片尾名单
+/ˈbɑːks ˌɔːfɪs/ phòng vé, doanh thu vé => /ˈbɑːks ˌɔːfɪs/ 票房
+/flɑːp/ phim, vở thất bại => /flɑːp/ 砸了的电影，失败之作
+/ˈfɪkʃənl/ hư cấu => /ˈfɪkʃənl/ 虚构的
+/ˌluːsli ˈbeɪst ɑːn/ dựa phỏng theo => /ˌluːsli ˈbeɪst ɑːn/ 大致取材于
+/ɪnˈspaɪərd baɪ/ lấy cảm hứng từ => /ɪnˈspaɪərd baɪ/ 灵感来自
+/ɪn ˌriːl ˈlaɪf/ ngoài đời thật => /ɪn ˌriːl ˈlaɪf/ 现实中
+/ˌtruː tə ˈlaɪf/ giống đời thật => /ˌtruː tə ˈlaɪf/ 真实的，像生活里一样
+/ˈrekəɡnaɪzəbl/ nhận ra được => /ˈrekəɡnaɪzəbl/ 认得出来的
+/rɪˈzembləns/ sự giống nhau => /rɪˈzembləns/ 相似
+/ˈɡuːsbʌmps/ nổi da gà => /ˈɡuːsbʌmps/ 鸡皮疙瘩
+/ˌoʊvərˈwelmd/ choáng ngợp => /ˌoʊvərˈwelmd/ 激动得说不出话的，受不了的
+/ˌoʊvərˈwelmɪŋ/ gây choáng ngợp => /ˌoʊvərˈwelmɪŋ/ 让人招架不住的
+/ˌʌnfərˈɡetəbl/ không thể quên => /ˌʌnfərˈɡetəbl/ 难忘的
+/ˌdɪsəˈpɔɪntɪŋ/ đáng thất vọng => /ˌdɪsəˈpɔɪntɪŋ/ 令人失望的
+/ˌstændɪŋ oʊˈveɪʃn/ tràng vỗ tay đứng dậy => /ˌstændɪŋ oʊˈveɪʃn/ 全场起立鼓掌
+choáng ngợp => 激动得说不出话
+nổi da gà => 鸡皮疙瘩
+giống đời thật => 真实的
+dựa phỏng theo => 大致取材于
+nhận ra được => 认得出来的
+hư cấu => 虚构的
+đứng dậy vỗ tay => 全场起立鼓掌
+cằm => 下巴
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: I was very disappointing, and the noise was overwhelmed.
+why: *-ing* 说的是让人有感觉的事物，*-ed* 说的是有感觉的人。
+yes: I was very disappointed, and the noise was overwhelming.
+:::

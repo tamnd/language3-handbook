@@ -1,0 +1,1 @@
+- Fixed: units 13 to 18 of *Who said it first?* and units 1 to 12 of *Member number one*, the fifth and sixth book of Esperanto for English speakers: each new word now comes back in one of the next two units, the questions with two right answers have one, and *impulsema* replaces *impulsa*.
