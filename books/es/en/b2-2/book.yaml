@@ -27,3 +27,4 @@ people:
   julian: {name: Julián Paz, age: 33, voice: m3, about: "Sobrino de la señora Paz. Antes vendía casas. Ahora ordena los papeles de su tía y pierde las llaves."}
   paz: {name: Señora Paz, age: 64, voice: f3, about: "Es la dueña de la casa de la radio y la viuda de don Julián. Guarda su abrigo, sus contratos y su silla."}
   hilario: {name: Hilario Quispe, age: 58, voice: m2, about: "Profesor en el Cuzco. Oye el programa por internet. Tiene doce alumnos, una garganta y los cuentos de su abuela."}
+  chayo: {name: Chayo, age: 75, voice: f3, about: "Fue maestra en Veracruz. Contesta el teléfono con miedo y cuelga con pena. Su mamá le dejó una olla y una historia."}
