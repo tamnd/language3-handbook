@@ -1,0 +1,20 @@
+name: km-from-en-f1
+target: km
+learner: en
+level: F1
+own_name: ភាសាខ្មែរ
+title: Khmer for English speakers
+subtitle: The cupboard on the boat
+state: draft
+cover: cover
+narrator: neary
+people:
+  lan: {name: ឡាន, age: 27, voice: f1, about: "Lan is a nurse from Cần Thơ. She does each thing thoroughly, also the wrong thing. In Khmer letters her name says \"car\", and in cars she gets sick. So she takes the boat."}
+  ta: {name: តា, age: 67, voice: m2, about: "He has the boat. All call him Ta, \"grandfather\". He does not hear well, and he never says so. He says *បាទ*, \"yes\", and does what he thinks he heard."}
+  dara: {name: ដារ៉ា, age: 19, voice: m1, about: "The grandson of Ta. He works on the boat and is always hungry. His plan is always bigger than the problem."}
+  neary: {name: នារី, age: 24, voice: f2, about: "A niece of Ta in Phnom Penh. She rows in a team of twenty women. She speaks fast, and on the telephone her last letters get lost."}
+  seller: {name: អ្នកលក់, age: 50, voice: f3, about: "She sells fruit, fish and eggs on the quay. She hears what a customer says, and she never asks why."}
+  tuman: {name: អ្នកលក់​ទូ, age: 45, voice: m3, about: "He sells old furniture on a quay. He has one cupboard that is larger than most boats, and he is happy to lose it."}
+  yeay: {name: យាយ, age: 65, voice: f3, about: "The wife of Ta. She rests at home and rules by telephone. She says the most important thing last, when the line is already dead."}
+  motodup: {name: ម៉ូតូឌុប, age: 40, voice: m3, about: "He drives a motorbike taxi, a *ម៉ូតូឌុប*. He loves noodles, and his engine is so loud that he hears only half of each question."}
+  doctor: {name: គ្រូពេទ្យ, age: 45, voice: m3, about: "He works in the children's hospital with Lan. He asks short questions, and after the answer \"Ta's food\" he asks no more."}
