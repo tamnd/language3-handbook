@@ -22,5 +22,5 @@ people:
   gamdok: {name: 감독님, age: 45, voice: f4, about: "영화감독이에요. 진짜를 좋아해요. 그런데 진짜를 보면 조금 고치고 싶어 해요."}
   bujang: {name: 부장님, age: 52, voice: m2, about: "나나 씨의 부장님이에요. 소설을 썼어요. 목요일에는 이모 집에서 저녁을 먹어요. 쑥스러우면 아직도 날씨 이야기를 해요."}
   son: {name: 손 편집자, age: 41, voice: f4, about: "서울의 출판사에서 일해요. 아주 공손해서, 무슨 말인지 세 번 읽어야 알아요."}
-  gwan: {name: 관광객, age: 24, voice: f4}
+  tourist: {name: 관광객, age: 24, voice: f4}
   radio: {name: 라디오, voice: f4}
