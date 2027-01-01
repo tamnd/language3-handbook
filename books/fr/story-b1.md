@@ -168,7 +168,7 @@ The mark is not in Unicode, so a normal font does not have it. The units need a 
 
 ## Not checked
 
-- The flight of nine o'clock on a Sunday, the taxi at six, and what the law says about the cheque and the sale.
+- If a flight leaves at nine on a Sunday. The direct one from Marseille to Montréal leaves about midday, so Josette and Simone take one with a change.
 - If a clock that is put back at three by hand is a thing that shops still do.
 
 - Nobody who grew up with French has read this plan. A person from Québec, one from Dakar, one from Brussels and one from Lausanne must read unit 12.
@@ -176,6 +176,14 @@ The mark is not in Unicode, so a normal font does not have it. The units need a 
 - With 16 words in a unit the second book needs about 21 to reach the 1,250 of the level. The size of the level counts with 18. If the first units have room, take more.
 - The second book gives 13 July as the evening when Simone left, and its unit 22 does not say that Paul was there. The storm of that evening is new.
 - `story-a2.md` calls the seventh piece "a letter from an alphabet that nobody can name". This stays true for the people. The truth stands here.
+
+## Checked after the book was written
+
+- **The taxi**: 27 km from the old port to the airport, 25 to 35 minutes, with the higher fare of night and Sunday. A taxi at six for a flight at nine is right.
+- **The papers for Canada**: a visitor from France who comes by plane needs a passport and an electronic permit, which costs 7 Canadian dollars. Most people get it in minutes.
+- **The sale**: a mistake about an essential quality can undo a sale, also if it is the mistake of the seller, and for five years (Code civil, articles 1132 and 1133). If both sides knew that there was a doubt, it can not. The book gives no advice.
+- **The cheque** is good for one year and eight days, so Monsieur Roumestan could still have cashed it.
+- **The hour that comes twice**: we found no page that says that planes avoid it. Unit 18 does not say it any more.
 
 ## What is left for the second book
 

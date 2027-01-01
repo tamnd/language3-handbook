@@ -8,7 +8,7 @@ subtitle: La voix passive
 state: draft
 cover: cover
 # The voices speak the French of France. Simone has lived in Montréal for forty-one years, and a voice for that is not there. Josette has the sound of Marseille, Awa that of Dakar.
-# Monsieur Haddad, Monsieur Claes, Monsieur Roumestan and the customs officer share one voice: never put two of them into one talk.
+# Monsieur Haddad, Monsieur Claes, Monsieur Roumestan and the customs officer share one voice: never put two of them into one talk. Denis has it, too. Zoé has the voice of Josette, and Vy's father that of Riri.
 narrator: helene
 about: "The roof of a print shop in Marseille has been paid for, and nobody says by whom. Le Panier, the old quarter of Marseille, is real. The print shop, the café, their street and all people are invented."
 people:
@@ -26,3 +26,6 @@ people:
   claes: {name: Monsieur Claes, age: 52, voice: m3, about: "He is from Brussels and sells cheese at the market. He can wait longer than anybody."}
   douanier: {name: Le douanier, age: 50, voice: m3, about: "He works at the airport of Montréal. He asks each passenger the same question, and he has never had this answer."}
   employee: {name: L'employée, age: 50, voice: f3, about: "She sits at a counter until five. Nobody has ever asked her how long she wants to stay."}
+  denis: {name: Denis, age: 70, voice: m3, about: "He lives next to Simone in Montréal. He waters her eleven plants and tells them about hockey."}
+  zoe: {name: Zoé, age: 19, voice: f3, about: "She wants to learn the trade. She says five thousand words a day, and Riri says twenty."}
+  pere: {name: Thành, age: 61, voice: m1, about: "He is Vy's father and a postman in Huế. Everybody calls him Papa. He has very few words of French and uses them with care."}
