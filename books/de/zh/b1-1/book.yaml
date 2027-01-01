@@ -1,0 +1,32 @@
+name: de-from-zh-b1-1
+target: de
+learner: zh
+level: B1
+own_name: Deutsch
+title: 写给中文读者的德语
+subtitle: Gut aufgehoben
+state: draft
+cover: cover
+# The voices speak the standard German of Germany. Lotte has lived in Vienna for 35 years. A voice made for Germany does not play Vienna.
+narrator: jana
+about: "从这一本起，书里用德语向你提问。你还不可能认识的词，旁边就有意思。莱比锡西边的 Lindenau 是真的。面包店、Mondgasse 这条街和书里的人物是虚构的。"
+people:
+  mai: {name: Mai, age: 24, voice: f1, about: "越南海防人，夜里烤面包。现在人人都说她手艺好，她也真的好。她只怕好景不长。"}
+  lotte: {name: Lotte, age: 80, voice: f5, about: "Lotte Lindner 从维也纳来过一个晚上，到现在还没走。她什么事都只讲一半，然后就去散步。"}
+  schulz: {name: Helga, age: 80, voice: f4, about: "Helga Schulz 当了 50 年面包师。她很能等，一直等到别人先开口。"}
+  jana: {name: Jana, age: 41, voice: f2, about: "面包店的老板。她问的问题都很短。带透明窗口的信封，她从来不拆。"}
+  kowalski: {name: Herr Kowalski, age: 64, voice: m1, about: "面包师傅，波兰波兹南人，每星期上三个夜班。你问什么，他就答什么。你没问的，他也知道。"}
+  emil: {name: Emil, age: 8, voice: m3, about: "Jana 的儿子。他爱数数，爱纠正人，知道得太多的时候，他就去睡觉。"}
+  berger: {name: Frau Berger, age: 77, voice: f3, about: "她在这里买了五十年面包。她什么都看得见，有人问，她就说。"}
+  ionut: {name: Ionuț, age: 52, voice: m2, about: "建筑工人，罗马尼亚锡比乌人。他什么都修，没坏的也修。"}
+  tarek: {name: Tarek, age: 26, voice: m4, about: "Tarek Nasser，哈勒人，骑自行车送货。他爱笑，从星期一起闭着嘴笑。"}
+  hanna: {name: Hanna, age: 48, voice: f2, about: "院子里的食物架是她的。她救下了很多很多香蕉。"}
+  hannes: {name: Hannes, age: 51, voice: m2, about: "每个星期六，Hanna 都跟他为香蕉吵架。"}
+  schalter: {name: Der Mann am Schalter, age: 38, voice: m1, about: "他在火车站上班。一个人能有这么多问题，他还是头一回见。"}
+  amara: {name: Amara, age: 33, voice: f3, about: "护士，尼日利亚埃努古人。别人还没开口，她已经在帮忙了。"}
+  yilmaz: {name: Doktor Yılmaz, age: 45, voice: f4, about: "女医生。她很懂人的背，从四月起，也懂得怎么提问了。"}
+  wendt: {name: Frau Wendt, age: 55, voice: f2, about: "她在手工业协会上班。每个问题她都答得很完整，然后等着下一个问题。"}
+  nele: {name: Nele, age: 30, voice: f3, about: "她给这座城市做广播节目。从五月起，提问的是一个八岁的男孩。"}
+  brandt: {name: Herr Brandt, age: 72, voice: m2, about: "面包店的房东，还有四十盆仙人掌。他写很长的信，守着一部从来不响的电话。"}
+  ueli: {name: Ueli, age: 70, voice: m1, about: "苏黎世人，在维也纳住了很久。他替 Lotte 浇花，很想知道要浇到什么时候。"}
+  falk: {name: Herr Falk, age: 44, voice: m2, about: "一位有手机应用的面包师傅。应用比他更会做面包。"}
