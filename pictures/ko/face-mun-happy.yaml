@@ -1,0 +1,33 @@
+id: ko/face-mun-happy
+file: face-mun-happy.svg
+title: 'Notionists: Mr Mun'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a pile of notebooks; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr Mun: a man of 63 with grey hair combed to the side, glasses and a shirt with pens in the pocket, who sells paper and pens. The face is happy.'
+  vi: 'Hình vẽ nét ông Mun: người đàn ông 63 tuổi, tóc hoa râm chải lệch, đeo kính, áo sơ mi cài bút ở túi, bán giấy và bút. Vẻ mặt vui.'
+  zh: 文老板（线条画）：六十三岁的男人，灰白头发梳向一边，戴眼镜，衬衫口袋里插着笔，卖纸和笔。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '35'
+  body: '25'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: 08
+sha256: 87321e53dbf53a0a407923578ac5a8c009d97f6cc7cecec9a019c57d2039002c
+retrieved: '2027-01-01'

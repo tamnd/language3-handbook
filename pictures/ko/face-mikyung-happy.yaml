@@ -1,0 +1,32 @@
+id: ko/face-mikyung-happy
+file: face-mikyung-happy.svg
+title: 'Notionists: Mi-gyeong'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an apron; own drawing of a letter
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mi-gyeong: a woman of 60 with grey hair in a bun, a patterned blouse, an apron and a letter from her mother, which she wants to read alone. The face is happy.'
+  vi: 'Hình vẽ nét chị Mi-gyeong: người phụ nữ 60 tuổi, tóc hoa râm búi, áo có hoa văn, đeo tạp dề, cầm lá thư của mẹ mà chị muốn đọc một mình. Vẻ mặt vui.'
+  zh: 美京（线条画）：六十岁的女人，灰白头发盘起，穿有花纹的衬衫，围着围裙，拿着妈妈的信，想一个人先看。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '30'
+  body: '15'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 13f3320106203ae6c2676c108e644ff8782f8e8ac8bf57ca2be73afc9feead63
+retrieved: '2027-01-01'

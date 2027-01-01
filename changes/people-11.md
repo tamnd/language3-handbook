@@ -4,3 +4,4 @@
 - Added: Drawings of 22 people of the newest lessons: eight of Latin B2, four of Japanese B1, three each of Esperanto B2, Spanish B2 and French B2, and one each of English B2 and Korean B2.
 - Added: An icon of corn for English.
 - Fixed: The lists of wanted pictures name only what has no drawing. All names of all languages on main have one now.
+- Added: Drawings of two people of German B1, four of Korean B2 and the teacher Clemens of Latin B2.

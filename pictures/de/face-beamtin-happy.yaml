@@ -1,0 +1,33 @@
+id: de/face-beamtin-happy
+file: face-beamtin-happy.svg
+title: 'Notionists: the clerk at window four'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sheet of paper; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the clerk at window four: a woman of 50 with black hair in a knot, round glasses, a white shirt, a black tie and a form, who has a form for every question. The face is happy.'
+  vi: 'Hình vẽ nét cô cán bộ ở cửa số bốn: người phụ nữ 50 tuổi, tóc đen búi, đeo kính tròn, áo sơ mi trắng, cà vạt đen, cầm một tờ đơn, hỏi gì cũng có mẫu đơn. Vẻ mặt vui.'
+  zh: 四号窗口的办事员（线条画）：五十岁的女人，黑发盘起，戴圆眼镜，穿白衬衫，系黑领带，拿着一张表格，什么问题都有一张表。表情高兴。
+people: 'no'
+language: de
+role: face
+mood: happy
+options:
+  hair: '57'
+  body: '20'
+  nose: '06'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  glasses: '11'
+sha256: 268234c67a1f008ff648f2dc6904849b88e644bf9f2362bb1824bc80a9d6fe15
+retrieved: '2027-01-01'

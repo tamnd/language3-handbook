@@ -1,0 +1,32 @@
+id: ko/body-mikyung
+file: body-mikyung.svg
+title: 'Notionists: Mi-gyeong'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an apron; own drawing of a letter
+width: 1352
+height: 1474
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mi-gyeong: a woman of 60 with grey hair in a bun, a patterned blouse, an apron and a letter from her mother, which she wants to read alone.'
+  vi: 'Hình vẽ nét chị Mi-gyeong: người phụ nữ 60 tuổi, tóc hoa râm búi, áo có hoa văn, đeo tạp dề, cầm lá thư của mẹ mà chị muốn đọc một mình.'
+  zh: 美京（线条画）：六十岁的女人，灰白头发盘起，穿有花纹的衬衫，围着围裙，拿着妈妈的信，想一个人先看。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '30'
+  body: '15'
+  nose: '05'
+  brows: '13'
+  eyes: '05'
+  lips: '22'
+sha256: 7e7fe0221640fe2a52ab339dbd2c91ac07fc7471563d56436f0235d88693c906
+retrieved: '2027-01-01'

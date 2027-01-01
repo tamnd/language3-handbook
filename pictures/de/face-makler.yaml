@@ -1,0 +1,32 @@
+id: de/face-makler
+file: face-makler.svg
+title: 'Notionists: the estate agent'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a bunch of keys
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the estate agent: a man of 46 with black hair combed up, a light jacket and a bunch of keys, who has a beautiful word for every flat.'
+  vi: 'Hình vẽ nét anh môi giới nhà đất: người đàn ông 46 tuổi, tóc đen chải ngược, áo vest sáng màu, cầm chùm chìa khóa, căn hộ nào cũng khen hay.'
+  zh: 房产中介（线条画）：四十六岁的男人，黑发往上梳，穿浅色西装，拿着一串钥匙，每套房子都能夸得很美。
+people: 'no'
+language: de
+role: face
+mood: normal
+options:
+  hair: '26'
+  body: '16'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 2bff6f27c2c3743c72a3f5cf4702e90287c1207a4c853413c81a327edc444f43
+retrieved: '2027-01-01'
