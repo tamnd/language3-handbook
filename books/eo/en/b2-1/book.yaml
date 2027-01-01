@@ -1,0 +1,20 @@
+name: eo-from-en-b2-1
+target: eo
+learner: en
+level: B2
+own_name: Esperanto
+title: Esperanto for English speakers
+subtitle: Who said it first?
+state: draft
+cover: cover
+about: "Each unit asks one small question and answers it, so you can read it alone. This book goes on after the story of the fourth one. Read that one first if you do not want to know its end now. The club, the people and the dictionary of Tibor are our invention, and so is the sense that this book gives to the word *kuleri*."
+people:
+  edith: {name: Edith, age: 86, voice: f4, about: "She led the Esperanto club of Leeds for 58 years. She defends the old words against all new ones. She is right most of the time, and she uses it as a wall."}
+  priya: {name: Priya, age: 40, voice: f3, about: "She leads the nursery with the green door and forty children. She has taken lessons at last, and she uses each new word at once, also the wrong one."}
+  kofi: {name: Kofi, age: 37, voice: m1, about: "He comes from Lomé and lives in Leeds. He has a podcast, and he likes a good story a little more than a true one."}
+  walter: {name: Walter, age: 81, voice: m4, about: "He waited for fifty years behind a wall, and then he wrote whose laugh it was. Now he comes for soup each evening at seven. He sees much and says it late."}
+  kate: {name: Kate, age: 32, voice: f1, about: "A dentist from Leeds. She used to say yes before the question ended. Now she has learned to say no, and she says it too often."}
+  dev: {name: Dev, age: 36, voice: m3, about: "The colleague of Kate. He asks simple questions, and now he counts spoons like a scientist."}
+  helen: {name: Helen, age: 60, voice: f2, about: "The mother of Kate. She sells shoes and books, and she can sell anything."}
+  tibor: {name: Tibor, age: 52, voice: m2, about: "He lives in Budapest with 41,000 cards in shoe boxes, and they are a dictionary. He never uses a word that is not on a card."}
+  viro: {name: La viro el Liono, age: 66, voice: m1, about: "He wrote three bad reviews of a good book under three names. He would like to be the first one, one time."}
