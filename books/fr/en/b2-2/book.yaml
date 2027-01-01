@@ -32,3 +32,4 @@ people:
   fabre: {name: Madame Fabre, age: 51, voice: f2, about: "Elle travaille à la mairie. Elle dit « nous », mais depuis juin, il lui arrive de dire « je »."}
   pere: {name: Thành, age: 62, voice: m1, about: "Le père de Vy, facteur à Huế. Il répond à la question qu'on lui pose. Ce n'est pas toujours celle qu'on croit."}
   serge: {name: Serge, age: 41, voice: m2, about: "Auditeur à Abidjan. Il téléphone à la radio pour raconter ce que la salle a dit, et un peu ce que le film a dit."}
+  vidal: {name: Monsieur Vidal, age: 48, voice: m3, about: "Il travaille dans un consulat, à dix mille kilomètres. Il appelle tout par son numéro, même les gens."}
