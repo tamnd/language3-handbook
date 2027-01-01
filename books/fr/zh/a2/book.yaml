@@ -20,3 +20,8 @@ people:
   claes: {name: Monsieur Claes, age: 52, voice: m3, about: "布鲁塞尔人，在市场上卖奶酪。他有一张别人都没有的卡片。"}
   haddad: {name: Monsieur Haddad, age: 45, voice: m3, about: "他的药店在 8 号。他认识很多朋友的朋友。"}
   fanny: {name: Fanny, age: 24, voice: f4, about: "在港口附近卖鞋。她从不说哪双鞋不好。难看的，她就说“有意思”。"}
+  nadia: {name: Nadia, age: 29, voice: f4, about: "在布鲁塞尔一家酒店的前台上夜班。每个号码她只说一遍，而且从不说错。"}
+  samir: {name: Samir, age: 41, voice: m3, about: "夜班火车上的列车员。他有一张失物单，从来没见它空过。"}
+  aissatou: {name: Aïssatou, age: 61, voice: f3, about: "Awa 的妈妈，住在达喀尔，从前是老师。隔着手机屏幕，她什么都看得见，你藏起来的也看得见。"}
+  odile: {name: Odile, age: 67, voice: f3, about: "在市场上卖旧书。她的书比 Félix 的干净，每位顾客都听她这么说过。"}
+  felix: {name: Félix, age: 35, voice: m3, about: "在 Odile 旁边卖旧书，卖得更便宜。写得差的书，他都读了两遍。"}
