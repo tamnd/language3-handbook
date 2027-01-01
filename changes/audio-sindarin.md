@@ -1,0 +1,1 @@
+- Added: Sound for Sindarin F1 in all three versions and for Esperanto A1 for Vietnamese speakers. New sound for Latin A1 for Chinese speakers.
