@@ -19,3 +19,4 @@ people:
   namja: {name: 전화한 남자, voice: m1, about: "Tự xưng là cảnh sát. Đánh vần tên mình ba lần cho dì nghe, rồi cúp máy trước."}
   yeongsuni: {name: 다른 영순 씨, voice: f4, about: "Một trong mười một người tên Yeongsun đã gọi tới. Không phải người cần tìm, và chị biết vậy."}
   park: {name: 박 실장, age: 46, voice: m1, about: "Môi giới nhà đất đã ký tên ủng hộ dì. Giờ ông hay “đi ngang qua ghé vào”, lúc nào cũng đúng giờ cơm."}
+  gisa: {name: 운전기사, voice: m1, about: "Lái xe buýt Busan đi Geoje. Nhớ hết những gì hành khách ôm trên đầu gối."}
