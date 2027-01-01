@@ -138,7 +138,7 @@ The way of the card: 1952 Leeds, 1953 Prague, 1955 Leipzig, 1958 to 1961 Budapes
 | **2. Li, ŝi aŭ ri?** | September. A quarrel about one word on a medal. In Potsdam Petro prepares three beds for one guest. | concede and answer: *eble vi pravas, ke ..., sed ...; eĉ se ..., tamen ...* | argument, debate, bridge |
 | **3. La vojo de la stampoj** | October. Petro was a postman, and he reads postmarks. | a chain in time: *ekde ... ĝis, samtempe, intertempe, de tiam* | sum-up, read-fast, tell-clear |
 | **4. Ĉu oni rajtas serĉi?** | November. A machine that finds everybody. Edith is against it, Walter is for it: nobody looked for him for fifty years, and that was not good either. | *serĉata* and *trovita*: *ŝi volas esti trovita, sed ne serĉata* | ata-ita, debate, hear-argument |
-| **5. La linioj de januaro** | End of November. Walter reads 79 lines aloud, like a novel. | sayings of the body: *teni la langon malantaŭ la dentoj* | read-prose, idioms, explain |
+| **5. La linioj de januaro** | End of November. Walter reads 79 lines aloud, like a novel. | sayings of the body: *teni la langon en la buŝo* | read-prose, idioms, explain |
 | **6. Tri fojojn unu** (review, test) | Sunday 15 December. The open call on the radio of Kofi. | units 1 to 5 | hear-media, bridge, sum-up |
 
 ### Units 7 to 18, a sketch
