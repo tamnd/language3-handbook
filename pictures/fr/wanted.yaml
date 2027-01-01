@@ -24,3 +24,10 @@ face-ines: {show: "a drawn woman of 31, French, brown curly hair in a loose knot
 face-roumestan: {show: "a drawn man of 58, French, grey moustache, light summer hat, bow tie, linen jacket with glasses in the breast pocket, one finger up, a drop of water falls on the hat", search: [drawing]}
 face-perrin: {show: "a drawn woman of 44, French, light brown hair in a plait round her head, grey work coat, a magnifying glass on a ribbon, looks for a long time at something very small in her palm", search: [drawing]}
 face-lormel: {show: "a drawn woman of 49, French, dark skin, very short grey hair, white coat, a pen behind the ear and one in the hand, she is drawing something in the air", search: [drawing]}
+face-denis: {show: "a drawn man of 70, from Montréal, white beard, red checked shirt, a hockey scarf without text, waters a row of eleven plants and talks to one of them", search: [drawing]}
+face-douanier: {show: "a drawn man of 50, a customs officer at an airport in Canada, dark uniform without text, a stamp in the air over an open passport, looks at somebody with great patience", search: [drawing]}
+face-employee: {show: "a drawn woman of 50, behind the glass of a counter in an office, brown hair in a clip, green cardigan, a pile of files with one empty box, a clock behind her just before five", search: [drawing]}
+face-pere: {show: "a drawn man of 61, Vietnamese, thin, grey hair, light shirt of a postman without text, a letter held in both hands, a small smile", search: [drawing]}
+face-zoe: {show: "a drawn woman of 19, French, short blond hair, printer's apron, sits on a stool that leans to one side, both hands in the air, talks", search: [drawing]}
+face-yanis: {show: "a drawn man of 33, French, black curls, rolled plans under his arm, holds a small model of a house and a tiny plastic person", search: [drawing]}
+face-leonie: {show: "a drawn woman of 104, French, white hair in a thin bun, a blue dress, a walking stick over her arm and not on the ground, laughing eyes", search: [drawing]}
