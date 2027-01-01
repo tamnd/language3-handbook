@@ -1,0 +1,1 @@
+- Added: units 1 to 6 of Spanish C1, book two, `c1-2`. A man who goes to the park with his briefcase because the office is gone, a book of manners with five words in it, six lovers who never were, eleven calls in one night, a bed that is made each Friday, and a group of neighbours with rules for everything. The plan of the whole book is in `books/es/story-c1.md`.

@@ -1,0 +1,31 @@
+name: es-from-en-c1-2
+target: es
+learner: en
+level: C1
+own_name: Español
+title: Spanish
+subtitle: "Para ti, que ya sabes"
+state: draft
+cover: cover
+# The voices speak the Spanish of Mexico City, also Hà. Inma and Goyo speak the Spanish of Valladolid (vosotros, and la dije),
+# Delfina the Spanish of Montevideo (vos), Wilber the Spanish of the Andes of Peru: each s is clear.
+# A core book: the text is in Spanish only. English stands only for the meaning of a word and in a gloss.
+narrator: ha
+about: "Este libro enseña a escribir y a hablar para una sola persona. Es el octavo libro, y todo está en español: el inglés solo explica palabras. México, España, los Andes y el Río de la Plata hablan en él uno al lado del otro, y ninguno habla mejor. La historia empieza en mayo, diez días después del final del séptimo. La colonia Santa María la Ribera existe. Las personas, la editorial y el libro del baúl son inventados. El manual de Carreño es de verdad."
+people:
+  ha: {name: Hà, age: 30, voice: f2, about: "Ahora escribe. Antes quitaba todo lo que podía estar mal, y no quedaba nada suyo. Está aprendiendo a dejar algo."}
+  inma: {name: Inma Lasheras, age: 57, voice: f3, about: "Correctora, de Valladolid. Lleva un lápiz rojo en la oreja. Lo interesante es cuándo no lo saca."}
+  delfina: {name: Delfina Brusco, age: 44, voice: f1, about: "Escribía subtítulos. Es de Montevideo. Regatea por deporte y se emociona por accidente."}
+  wilber: {name: Wilber Huanca, age: 39, voice: m1, about: "Traduce contratos. Es de Juliaca, en el sur del Perú. Cuando se calla, conviene apuntar la fecha."}
+  evaristo: {name: Don Evaristo Puga, age: 67, voice: m3, about: "Fue el jefe de los cuatro. Ahora es el primer cliente. Saluda con la hora equivocada."}
+  bolero: {name: El bolero, age: 61, voice: m2, about: "Limpia zapatos en el parque desde hace treinta años. Lo ha visto todo, y dice que no."}
+  jacinta: {name: Jacinta Olmedo, age: 27, voice: f1, about: "Heredó un libro envuelto en una toalla. Solo quería vaciar un desván."}
+  chelo: {name: Doña Chelo, age: 81, voice: f3, about: "Abuela de Jacinta. Dice que nunca tuvo modales. Se enoja con su difunto marido, pero con cariño."}
+  librero: {name: El librero, age: 55, voice: m2, about: "Vende libros de viejo en la calle de Donceles. Cuando algo le gusta a alguien, sube de precio."}
+  beto: {name: Beto, age: 42, voice: m2, about: "Tiene un puesto de tacos en la calle Mango. Aprendió a preguntar, y a veces estropea una buena historia."}
+  abril: {name: Abril, age: 25, voice: f1, about: "Hace el programa de las ocho. Sabe callar cuatro segundos, y en la radio eso es mucho."}
+  nacho: {name: Don Nacho, age: 54, voice: m3, about: "Cuida mil doscientas cintas. Hace un nudo en un hilo por cada voz que no conoce."}
+  ruben: {name: Rubén, age: 72, voice: m2, about: "Iba a heredar una farmacia. Tomó el camión de las diez."}
+  nieves: {name: Nieves, age: 76, voice: f3, about: "Iba a casarse un sábado. Se comió el pastel."}
+  anselmo: {name: El padre Anselmo, age: 74, voice: m3, about: "Iba a llevar las cuentas de una ferretería. Lleva las de una parroquia."}
+  goyo: {name: Goyo, age: 60, voice: m2, about: "Hermano de Inma. Es la voz de su madre en la planta baja. Da cuenta de tres platos sin darse cuenta."}
