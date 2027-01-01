@@ -1,1 +1,0 @@
-- Added: units 1 to 6 of *Member number one*, the sixth book of Esperanto for English speakers: a member whom nobody has seen has paid each January since 1952, and three people call the radio and say that they are this member. All of it is in simple Esperanto.

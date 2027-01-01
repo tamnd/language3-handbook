@@ -1,0 +1,29 @@
+name: de-from-en-b2-1
+target: de
+learner: en
+level: B2
+own_name: Deutsch
+title: German for English speakers
+subtitle: Umfahren
+state: draft
+cover: cover
+# A core book: the text is in German only. English stands only for the meaning of a word, in a gloss, and in one line for a hard rule.
+# The voices speak the standard German of Germany. Lotte has lived in Vienna for 36 years, Ueli comes from Zurich, and Herr Esser from Cologne. A voice made for Germany does not play them.
+# A bold syllable in a talk or in `say` carries the weight: *umfahren* has two of them. Look at the recording of these lines first.
+# Never two people with one voice in one talk. Ionuț and Herr Brandt share m2, Herr Kowalski and Ueli m1, Amara, Frau Berger and Nele f3, Tarek and Herr Esser m4.
+narrator: jana
+about: "Dieses Buch lehrt das Deutsch, das man in Deutschland spricht und schreibt. Es ist das fünfte Buch, und jetzt ist fast alles auf Deutsch: Das Englische erklärt nur noch Wörter. Die Geschichte beginnt elf Wochen nach dem Ende des vierten Buchs. Lindenau in Leipzig gibt es wirklich. Die Bäckerei, die Mondgasse, die Linde und alle Personen sind erfunden."
+people:
+  mai: {name: Mai, age: 25, voice: f1, about: "Sie kommt aus Hải Phòng und wird Bäckerin. Sie gibt jedes Wort weiter, das sie hört. Meistens auch das richtige."}
+  schulz: {name: Helga, age: 81, voice: f4, about: "Helga Schulz leitet die Backstube, ohne Datum im Vertrag. Das Wichtigste sagt sie zuletzt."}
+  lotte: {name: Lotte, age: 81, voice: f5, about: "Lotte Lindner aus Wien bleibt noch ein bisschen, seit siebzehn Monaten. Vor schlechte Nachrichten stellt sie gern einen Blumentopf."}
+  jana: {name: Jana, age: 42, voice: f2, about: "Ihr gehört die Bäckerei. Unter dem Kaktus liegen die Briefe, die sie später liest."}
+  emil: {name: Emil, age: 10, voice: m3, about: "Janas Sohn. Er verbessert die Verben der Erwachsenen. Seine eigenen verbessert niemand."}
+  kowalski: {name: Herr Kowalski, age: 66, voice: m1, about: "Er war der Bäckermeister und kommt aus Poznań. Jeden Abend sitzt er auf der Bank. Er antwortet genau auf das, was man ihn fragt."}
+  ionut: {name: Ionuț, age: 53, voice: m2, about: "Er baut Häuser um und kommt aus Sibiu. Er glaubt, dass alle wissen, was er weiß."}
+  tarek: {name: Tarek, age: 27, voice: m4, about: "Tarek Nasser aus Halle fährt für die Bäckerei. Wenn es ernst wird, macht er einen Witz."}
+  brandt: {name: Herr Brandt, age: 73, voice: m2, about: "Ihm gehören das Haus und vierzig Kakteen. Wenn er etwas sagen will, schreibt er neun Seiten."}
+  amara: {name: Amara, age: 34, voice: f3, about: "Sie ist Krankenpflegerin und kommt aus Enugu in Nigeria. Ihre Gründe nennt sie einmal. Danach muss man sie fragen."}
+  berger: {name: Frau Berger, age: 78, voice: f3, about: "Sie sieht alles von ihrem Fenster aus. Sie erzählt es auch, aber dann bekommt sie Kuchen."}
+  nele: {name: Nele, age: 31, voice: f3, about: "Sie macht die Nachrichten im Radio des Viertels. Seit dem letzten Buch ruft sie vorher an."}
+  esser: {name: Herr Esser, age: 51, voice: m4, about: "Er kommt aus Köln und arbeitet bei der Stadt. Er beantwortet jeden Brief am selben Tag, und fast immer den richtigen."}

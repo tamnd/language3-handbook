@@ -1,0 +1,66 @@
+Uma fila, um fiscal,…
+pesar dois lados de…
+escrever um e-mail formal
+reclamar, e achar uma solução
+Everything gets more… => 什么都涨价。你叹口气，表示同意。
+You haven't eaten since… => 你从昨天起就没吃东西。
+It's expensive, but… => 很贵，可是你还是买。
+It's raining. That's… => 下着雨。还不止这样：天也冷。
+It's six in the morning!… => 才早上六点！队都排到人行道上了！
+pavement => 人行道
+Would you like some soup? => 您要喝汤吗？
+No! People on foot… => 不要！行人过不去。队伍把路全堵住了！
+person on foot => 行人
+block => 堵住
+Sorry for the trouble. => 对不起，打扰您了。
+trouble => 打扰，不便
+I want to make a complaint. => 我要投诉。
+complaint => 投诉
+You're first in the queue. => 您排在第一个。
+On the one hand, I'm… => 一方面，我要抱怨。另一方面，我饿了。
+complain => 抱怨
+With onion? => 加洋葱吗？
+With a lot. => 多加点。
+on the other hand => 另一方面
+dear (in a formal letter) => 尊敬的（正式信件开头）
+to request => 申请，请求
+attached => 附件里的，随信附上
+yours faithfully => 此致敬礼（正式信件结尾）
+formal request; the… => 申请书；申请表
+permit, licence => 许可证
+inspector => 检查员
+fine => 罚款
+hygiene => 卫生
+requirement => 要求
+tax => 税
+to block => 堵住
+trouble, bother => 打扰，不便
+solution => 解决办法
+On the one hand => 一方面
+the queue => 队伍
+blocks the pavement => 堵住人行道
+Good afternoon. I'm… => 下午好。我是检查员。您有许可证吗？
+permit => 许可证
+I have soup. => 我有汤。
+Without a permit, it's… => 没有许可证就不行。罚款是……这是什么味儿？
+What's the requirement? => 有什么要求？
+Hygiene, and everything… => 要卫生，而且样样都要有书面材料。我得尝尝汤。检查一下。
+You've already checked… => 您已经检查了三份了。
+Hygiene is a serious matter. => 卫生可是一件严肃的事。
+And the solution? => 那怎么解决呢？
+On the one hand, it's forbidden.… => 一方面，这是禁止的。另一方面……还有吗？
+Four emails => 四封邮件
+bowl => 碗
+On the one hand, it's cheap.… => 一方面，很便宜。另一方面，很远。
+I request a permit.… => 我申请一张许可证。（正式）
+The form is attached. => 申请表在附件里。
+Although there's a… => 虽然会罚款，还是有一辆车堵住人行道。
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Em outro lado, a sopa é boa.
+yes: Por outro lado, a sopa é boa.
+why: 中文说“在另一方面”；葡语用 *por*，不用 *em*。
+:::

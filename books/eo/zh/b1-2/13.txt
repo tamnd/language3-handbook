@@ -1,0 +1,86 @@
+Report an accident,… => 报告一次事故，说没有发生的事
+say what happened,… => 按顺序说出了什么事
+say what you would… => 说要是当时不一样，你会怎么做
+understand what a hospital… => 看懂医院想知道什么
+You stand in front… => 你站在听众面前发抖。
+The music was loud.… => 音乐刚才很响。现在安静了。
+The more you read,… => 你读得越多，懂得越少。
+A guest wants to know… => 客人想知道应该怎么做。
+Write, Dev! Report… => 写，德夫！事故报告。在场：一个人。还有一条狗。
+accident => 事故
+Don't move! The ambulance… => 别动！救护车已经来了。
+move => 动
+ambulance => 救护车
+Point one. I looked… => 第一点。我看着狗，没看人行道。
+pavement => 人行道
+Point two. I slipped… => 第二点。我在冰上滑倒了。有东西咔嚓一声。不是书。
+slip => 滑，滑倒
+ice => 冰
+crack => 发出咔嚓声
+If you had called me,… => 您要是叫了我，这些书就由我来搬了！
+And now you would be… => 那现在躺在这儿的就是你。第三点：狗是无辜的。
+innocent => 无辜的，没有错的
+Helen is bringing tea. => 海伦端茶来了。
+No tea! There may be… => 别喝茶！说不定要做手术。
+operation => 手术
+Point four: no tea.… => 第四点：不喝茶。在下面画两条线。
+underline => 在下面画线
+slide, slip => 滑，滑倒
+a wound => 伤口
+bleed => 流血
+a bone => 骨头
+an ambulance => 救护车
+a hospital => 医院
+a nurse => 护士
+be on duty => 值班
+an operation => 手术
+a sticking plaster => 创可贴
+plaster => 石膏
+a stick => 拐杖，棍子
+go to bed => 上床睡觉
+if I => 要是我
+had seen => 当时看见了
+the ice => 冰
+*Vidus* alone shows… => 只说 *vidus*，不知道是什么时候。*Estus vidinta* 说机会已经过去了。
+Walter, you are freezing!… => 沃尔特，您冻坏了！您的大衣呢？
+be freezing => 挨冻，觉得很冷
+On seat fourteen. Others… => 在十四号椅子上。别人比我更需要它。
+How is Edith? => 伊迪丝怎么样？
+The operation ended… => 手术四点十分结束了。腿上打了石膏。
+Did she say anything to you? => 她跟您说什么了吗？
+That I need a coat. => 说我需要一件大衣。
+And you, to her? => 那您跟她说什么了？
+No. If I had said it,… => 没说。我要是说了，她早就记下来了。
+note down => 记下来
+We all know. => 我们都知道。
+I know that you know.… => 我知道你们知道。那些勺子响得很。可是，这种话不能对一个走不开的女人说。
+*Gl*, *gr*, *kr*: go… => *Gl*、*gr*、*kr*：第一个字母后面不加元音，直接读第二个。
+Your friend has cut… => 你的朋友切到了手指。给他一样东西。
+Somebody is lying on… => 有人躺在人行道上。叫德夫帮忙。
+The night duty => 夜班
+medicine => 药
+get well again => 恢复健康
+foot => 脚
+blanket => 被子，毯子
+carefully => 小心地
+*Legu la rakonton denove*,… => *Legu la rakonton denove*，一分钟。
+If the storm had stopped,… => 要是暴风雨停了，我们就飞了。
+The nurse on duty was… => 值班的护士在医院门口聊天。
+After the speech she… => 讲完话，她马上就去睡了。
+The fisherman needs… => 渔夫需要的是拐杖，不是夸奖。
+*Se la ŝtormo estus… => *Se la ŝtormo estus ĉesinta, ni estus flugintaj.*（*ni* 是几个人，所以加 *-j*。）
+No tea => 不喝茶
+The health service… => 腿可能断了，怎么办？英国的医疗部门这样说：不要动那条腿，用毯子垫好，再找医生。不要吃东西，也不要喝水，因为说不定要做手术。
+NHS, [Broken leg](https://www.nhs.uk/conditions/broken-leg/).
+report an accident => 报告事故
+speak of a lost chance => 说错过的机会
+call for help => 叫人帮忙
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Se mi vidis ĝin, mi haltis.
+why: 中文说“要是看见了，就停下了”。世界语里，没有发生的事不能用 *-is*。要用 *estus* 加 *-inta*。
+yes: Se mi estus vidinta ĝin, mi estus haltinta.
+:::

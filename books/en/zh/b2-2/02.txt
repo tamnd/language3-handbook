@@ -1,0 +1,52 @@
+A man on the phone, fourteen small changes, and one more on the back
+say what somebody wants to have changed
+skim a long list and find the point that matters
+decide about an offer that's tempting
+have
+thing
+third form
+would / has to / can + be
+nhà sản xuất phim => 制片人
+tiềm năng => 潜力
+chuyển thể => 改编
+phim => 电影
+kịch bản => 剧本
+/prəˈduːsər/ nhà sản xuất phim => /prəˈduːsər/ 制片人
+/ˈkɑːnsept/ ý tưởng, khái niệm => /ˈkɑːnsept/ 构思，概念
+/pəˈtenʃl/ tiềm năng => /pəˈtenʃl/ 潜力
+/əˈdæpt/ chuyển thể => /əˈdæpt/ 改编
+/ˌædæpˈteɪʃn/ bản chuyển thể => /ˌædæpˈteɪʃn/ 改编作品
+/ˈplɑːt twɪst/ cú lật tình tiết => /ˈplɑːt twɪst/ 剧情反转
+/ˈsiːkwəl/ phần tiếp theo => /ˈsiːkwəl/ 续集
+/skrɪpt/ kịch bản => /skrɪpt/ 剧本
+/ˈskriːnpleɪ/ kịch bản phim => /ˈskriːnpleɪ/ 电影剧本
+/rɪˈvaɪz/ sửa lại => /rɪˈvaɪz/ 修改
+/ˈɑːpʃn/ quyền chọn mua => /ˈɑːpʃn/ 优先购买权，选择权
+/ˌsmɔːl ˈprɪnt/ phần chữ nhỏ => /ˌsmɔːl ˈprɪnt/ （合同里的）小字条款
+/kætʃ/ cái bẫy, điều kiện ngầm => /kætʃ/ 圈套，隐藏的条件
+/ɑːn kənˈdɪʃn ðət/ với điều kiện là => /ɑːn kənˈdɪʃn ðət/ 条件是
+/ˈlɔɪər/ luật sư => /ˈlɔɪər/ 律师
+/pərˈsentɪdʒ/ phần trăm => /pərˈsentɪdʒ/ 百分比，提成
+/ˈrɔɪəlti/ tiền bản quyền => /ˈrɔɪəlti/ 版税
+/ˈtemptɪŋ/ hấp dẫn, khó cưỡng => /ˈtemptɪŋ/ 诱人的
+/ˌsaɪn əˈweɪ/ ký nhượng mất => /ˌsaɪn əˈweɪ/ 签字放弃
+/ˌfaɪnl ˈseɪ/ quyền quyết định cuối cùng => /ˌfaɪnl ˈseɪ/ 最终决定权
+quyền chọn mua => 优先购买权
+sửa lại => 修改
+luật sư => 律师
+cái bẫy => 圈套
+phần tiếp theo => 续集
+ý tưởng => 构思
+tiền bản quyền => 版税
+phần trăm => 百分比
+quyền quyết định cuối cùng => 最终决定权
+ký nhượng mất => 签字放弃
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: I cut my hair at the barber's.
+why: 中文说“我去剪头发”，其实动剪刀的是理发师。英语要说 *had my hair cut*。
+yes: I had my hair cut at the barber's.
+:::
