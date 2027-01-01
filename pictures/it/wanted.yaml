@@ -13,3 +13,7 @@ face-commessa: {show: "a drawn woman of 30, Italian, brown skin, black hair in a
 face-conte: {show: "a drawn man of 84, Italian, long white hair combed back, thin moustache, a black cape with a red lining, one hand on his heart", search: [drawing]}
 face-portiere: {show: "a drawn man of 52, Italian, bald, short beard, a waistcoat and a tie, a large key in his hand, a very serious look", search: [drawing]}
 face-controllore: {show: "a drawn man of 45, Italian, short black curls, a railway cap and a dark jacket, a ticket reader in his hand, a tired and friendly look", search: [drawing]}
+face-dottore: {show: "a drawn man of 60, Italian, short grey beard, thick glasses, a white coat, a stethoscope round his neck, a finger that points to a chair", search: [drawing]}
+face-archivista: {show: "a drawn woman of 49, Italian, red short hair, glasses on a chain, a grey cardigan, a telephone at her ear and a tower of film cans behind her", search: [drawing]}
+face-rosa1: {show: "a drawn woman of 36, Italian, dark curls, much make-up, big sunglasses pushed up, one hand on her heart, a smile that is too sure", search: [drawing]}
+face-rosa2: {show: "a drawn woman of 55, Italian, a long blonde wig that sits crooked, short dark hair under it, arms wide open, mouth open to act", search: [drawing]}

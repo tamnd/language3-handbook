@@ -1,0 +1,34 @@
+id: it/body-portiere
+file: body-portiere.svg
+title: 'Notionists: the hotel porter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age; own drawing of a waistcoat; own drawing of a big key
+width: 1590
+height: 1418
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the hotel porter: a bald man of about 52 with a short dark beard, a black waistcoat, a tie and a big key, with a very serious look.'
+  vi: 'Hình vẽ nét người trực khách sạn: người đàn ông hói khoảng 52 tuổi, râu ngắn sẫm màu, mặc áo gi lê đen, thắt cà vạt, cầm chìa khóa to, vẻ mặt rất nghiêm.'
+  zh: 旅馆前台（线条画）：五十二岁左右的秃顶男人，留着深色短胡子，穿黑马甲，系领带，拿着一把大钥匙，表情很严肃。
+people: 'no'
+language: it
+role: body
+mood: normal
+options:
+  hair: bald
+  body: '20'
+  nose: '18'
+  brows: '07'
+  eyes: '05'
+  lips: '21'
+  beard: 08
+  gesture: okLongArm
+sha256: 20eb186db85394bd05cb94eb9dbbfb6aac8a4888a8cbc25346752fb5b6209d9c
+retrieved: '2026-12-31'

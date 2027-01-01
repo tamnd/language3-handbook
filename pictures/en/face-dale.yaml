@@ -1,0 +1,33 @@
+id: en/face-dale
+file: face-dale.svg
+title: 'Notionists: Dale'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of work trousers with a bib
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dale: a man of 80 with a cap, white hair, a white moustache and work trousers with a bib, who looks at his field and says little.'
+  vi: 'Hình vẽ nét Dale: ông lão 80 tuổi, đội mũ, tóc bạc, ria mép bạc, mặc quần yếm, ngồi nhìn cánh đồng và ít nói.'
+  zh: Dale（线条画）：八十岁的老人，戴着帽子，白头发，白胡子，穿背带工作裤，望着自己的地，话很少。
+people: 'no'
+language: en
+role: face
+mood: normal
+options:
+  hair: hat
+  body: '14'
+  nose: '20'
+  brows: '13'
+  eyes: '04'
+  lips: '24'
+  beard: '07'
+sha256: 69dcb24ed5682b93bac7e85c28e300191829c4ae2dc3964170a10c8cef453b97
+retrieved: '2027-01-01'

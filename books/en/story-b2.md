@@ -151,7 +151,7 @@ Opened in December 2026 and January 2027. All people, the company and the number
 - **Jobs**: about 1,500 workers at the peak of the building and about 50 afterwards, for one large building, from a report of the state of Virginia. We read it at [Programs.com](https://programs.com/resources/how-many-people-work-in-data-centers/); the page of the state did not open. Unit 3 uses its own smaller numbers and gives the source in the culture box.
 - **The pool**: in Exmouth in England a small data center heats a public pool since March 2023. We saw this only in the results of a search and not on an opened page. Open one before unit 16. The first reports are promises of the company, and we found no later measurement.
 - **The vote**: who isn't a citizen can't vote in most local elections, also with a green card ([USA.gov](https://www.usa.gov/who-can-vote)). Units 5, 8, 17.
-- **The test of a citizen**: up to 20 of 128 questions, and 12 must be right ([American Civics Test](https://en.wikipedia.org/wiki/American_Civics_Test)); the page of the office did not open, and other pages in the search say the same for applications since 20 October 2025. Look again before unit 8. No unit gives legal advice.
+- **The test of a citizen**: up to 20 of 128 questions, and 12 must be right ([American Civics Test](https://en.wikipedia.org/wiki/American_Civics_Test)); the page of the office did not open, and [n400.com](https://n400.com/eligibility/128-civics-questions/) says the same for applications since 20 October 2025. No unit gives legal advice.
 - **The tie**: in Ohio it is decided by lot, in one county mostly with a coin, and the two candidates may choose which coin ([Cleveland Scene](https://www.clevescene.com/news/in-ward-3-democratic-precinct-committee-member-won-tied-election-by-coin-flip-39057406/)). The text of the law did not open. Unit 18.
 - **The same page**: in 1982 two groups of students with opposite views watched the same news, and each group found it unfair to its own side ([Hostile media effect](https://en.wikipedia.org/wiki/Hostile_media_effect)). Unit 13 does not name the conflict that the news was about.
 - **Memory**: in the experiment of Loftus and Palmer in 1974, 45 students saw the same film of a car accident. Asked about *smashed*, they said 41 miles an hour, and about *hit*, 34 ([Elizabeth Loftus](https://en.wikipedia.org/wiki/Elizabeth_Loftus)). Unit 22.
@@ -159,6 +159,11 @@ Opened in December 2026 and January 2027. All people, the company and the number
 - **Fast reading**: about 200 to 230 words a minute for understanding and 700 or more for skimming, and the reader understands less ([Skimming](https://en.wikipedia.org/wiki/Skimming_(reading))). Unit 3.
 - **Farms**: about 97 percent of the farms in the US were family farms in 2012 ([Family farm](https://en.wikipedia.org/wiki/Family_farm)). Unit 2.
 - **The comma**: "The builder, who erects very fine houses, ..." and the same without commas are the pair of an old grammar ([English relative clauses](https://en.wikipedia.org/wiki/English_relative_clauses)). Unit 5.
+- **The oldest mayor**: a man in a town in New Jersey was elected for the first time in 2017 at the age of 93, and again at 97 ([BNO News](https://bnonews.com/index.php/2025/02/vito-perillo-oldest-us-mayor-dies-at-100/)). Unit 7 does not name him.
+- **Who would pass**: in 2018, 36 percent of 1,000 American adults passed a multiple-choice test like the one for citizens, and 74 percent of those who were 65 or older ([NBC News](https://www.nbcnews.com/news/latino/most-us-would-fail-u-s-citizenship-test-survey-finds-n918961)). The questions of unit 8 were compared with a list on [n400.com](https://n400.com/eligibility/128-civics-questions/); the page of the office itself did not open.
+- **The hum**: in Taos at least two percent heard it, each at another pitch; in Kokomo two machines were found and corrected, and the reports went on ([The Hum](https://en.wikipedia.org/wiki/The_Hum)). Unit 9.
+- **Letters**: *Ms.*, the comma and the colon ([Salutation](https://en.wikipedia.org/wiki/Salutation); the sentence about the colon has no source there). Unit 10.
+- **Hindsight**: the study of 1975 ([Hindsight bias](https://en.wikipedia.org/wiki/Hindsight_bias)). Unit 11 does not name the president whose journey it was about.
 - **To open before the writing**: what the owner of an empty mill pays (15), how a contract for the rights of a story looks (20, 23), money in children's sport (28), a line under a film and its length (32).
 
 ## Set in units 1 to 6
@@ -171,6 +176,17 @@ Opened in December 2026 and January 2027. All people, the company and the number
 - **Linh** has the moderator's bell in her bag. "I'm neutral," she said to Nora, and Nora's answer (a gear) comes back in unit 17.
 - **Frank** has said "not everything opens" (unit 1), and he dropped his spoon at "an empty building" (unit 6). Linh wrote down: nothing empty here.
 - **Mrs. Bell** sits at the window and is counted as an opponent. She has not said what she thinks.
+
+## Set in units 7 to 12
+
+- **The election** is in November. On a Friday at five there are two candidates, Mrs. Bell and Hazel, and each has signed for the other as the fiftieth name. Mrs. Bell's slogan is "I have time." About the building she says, "I haven't decided." Nora runs her campaign. Hazel told Dale before she announced it, and he said "Do what you want" again.
+- **Kofi** passed his test on a Monday, after twelve answers. He has not taken the oath yet: it must come before the vote, because he votes in unit 18. Mrs. Hiền has nineteen of twenty and now talks to him each Sunday. Her question 129 ("Will you still be from Ghana?") can come back in book two.
+- **The town with the building** has no name. Joan, who taught math, hears the noise day and night. Pete, three doors away, doesn't, and drives her to the lake on Fridays. The machine says 44 decibels, and the limit is 55. Wei is afraid that he will be Joan, or Pete.
+- **Dana** wrote at 11:47 in the evening that nobody measures the noise at night. She left out "Please keep this between us." It is still open if Linh has read it to the room.
+- **The poster** at the bus stop now says "Sam supports the project," and under it "Linh:" and nothing. Unit 17 fills the space.
+- **Linh and Sam** have had their fight. He told her that she answers each question with soup.
+- **The numbers**: an average household in Cedar Bend uses 200 gallons a day, so the building takes at most as much as 1,500 households, more than the town has. Most of it is used again, and both leaflets left that out.
+- **The secret**: Frank has an old brown key as long as a finger, "for a door" (unit 9). In the annual table stands *F. H., 41 River Road. Tax: paid. Water: 0.* for twenty years (unit 12). Linh thinks that it is an error and has put a question mark next to it. Frank left a full bowl of soup.
 
 ## Not to do
 

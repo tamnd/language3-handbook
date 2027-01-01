@@ -1,1 +1,0 @@
-- Added: Units 1 to 6 of the second B1 book of Chinese for English speakers, *I invite you*: a list of two hundred guests, a red book of gifts, an empty chair, the summer of 1988, an office that counts the stamps, and the evening of the two stars. Each unit has a small new task with words whose signs the reader knows already.
