@@ -21,3 +21,7 @@ people:
   emil: {name: Emil, age: 8, voice: m3, about: "Jana 的儿子。哪个词用 der、die、das，他全知道。这一回，光知道这个还不够。"}
   kunde: {name: Kunde, voice: m1, about: "一位男顾客。他很有礼貌，也很渴。"}
   kundin: {name: Kundin, voice: f3, about: "一位女顾客。什么她都觉得有意思。"}
+  vermieter: {name: Vermieter, voice: m2, about: "有房间出租的先生。他说房间很安静。"}
+  berger: {name: Frau Berger, voice: f3, about: "她在这里买了五十年面包，知道 Lotte 为什么走。"}
+  otto: {name: Herr Otto, voice: m1, about: "排队时站在 Berger 太太后面。他知道得更清楚。"}
+  stimme: {name: Stimme, voice: f4, about: "电话里一个和气的声音。"}
