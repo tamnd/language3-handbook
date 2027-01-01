@@ -30,5 +30,4 @@ face-solange: {show: "a drawn woman of 67, French, grey hair in a strict knot, g
 face-delmas: {show: "a drawn man of 58, French, silver hair combed back, black robe of a lawyer with a white band, one hand open as if everything were quite simple", search: [drawing]}
 face-yanis: {show: "a drawn man of 33, French, dark curly hair, short beard, rolled up sleeves, a pencil behind the ear, a tiny plastic person between two fingers", search: [drawing]}
 face-leonie: {show: "a drawn woman of 104, French, thin white hair, very many wrinkles, bright eyes, a blue dress, both hands on a walking stick, she looks straight at us and waits until we have finished", search: [drawing]}
-face-thanh: {show: "a drawn man of 62, Vietnamese, short grey hair, light blue shirt with a pen in the pocket, an open notebook in his hand, a shy smile", search: [drawing]}
 face-nora: {show: "a drawn woman of 44, French, black curly hair with one grey lock, dark blue raincoat, a rolled paper with a rising line on it, calm face, one finger up as if to say not yet", search: [drawing]}
