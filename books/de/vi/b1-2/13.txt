@@ -1,0 +1,76 @@
+Leave it, have it done,… => Để nguyên đó, nhờ người làm, và giải thích một chuyện nhầm
+say what stays, and… => nói cái gì để lại, và việc gì người khác làm cho bạn
+get through a drive => xoay xở trên một chuyến xe
+explain a mix-up => giải thích một chuyện nhầm lẫn
+You want to walk along.… => Bạn muốn đi cùng. *Darf ich mich ...?*
+Half for you, half… => Nửa cho bạn, nửa cho tôi. *Wir ... das Hörnchen.*
+You'd like her to stay.… => Mong cô ấy ở lại. *Wenn sie ..., wäre ich froh.*
+Neither sun nor snow.… => Không nắng, không tuyết. *Es gibt ... Sonne noch Schnee.*
+And if there's a border check? => Nhỡ có kiểm tra biên giới thì sao ạ?
+the border check => việc kiểm tra biên giới
+Then everybody stays seated. => Thì mọi người cứ ngồi yên.
+We've got forty-two… => Trên xe mình có bốn mươi hai cái thùng rỗng đấy!
+the van => xe giao hàng
+Suspicious. => Đáng ngờ.
+Let me do the talking!… => Để tôi nói cho! Tôi chuyển nhà.
+to move => chuyển nhà
+Do you know your next tenant? => Bà có biết người thuê sau bà không ạ?
+the next tenant => người thuê tiếp theo
+No. Ueli says he's… => Không. Ueli bảo ông ấy lịch sự và yêu cây cối.
+A service area! I'll… => Trạm dừng nghỉ kìa! Tôi đi mua cà phê.
+the service area => trạm dừng nghỉ trên đường cao tốc
+the (delivery) van => xe giao hàng, xe tải nhỏ
+the motorway => đường cao tốc
+to move (to another place) => chuyển nhà (đến nơi khác)
+to move house => chuyển nhà
+(Switzerland) => (Thuỵ Sĩ)
+the handover => việc bàn giao (nhà)
+the name plate => biển tên
+the crate, the box => cái hòm, cái thùng
+the delivery address => địa chỉ giao hàng
+to mix up => nhầm lẫn
+the mix-up => sự nhầm lẫn
+the monument => tượng đài
+golden => bằng vàng, màu vàng
+magnificent => lộng lẫy
+*verwechseln* (or *die… => *verwechseln* (hoặc *die Verwechslung*)
+I => tôi
+leave => để
+the picture => bức tranh
+hanging => treo
+Two verbs, and no *zu*… => Hai động từ, và không có *zu* ở giữa.
+don't move it => đừng đụng vào nó
+somebody else does it => người khác làm
+I'd like to do it => tôi muốn tự làm
+It says "free". So… => Ở đây ghi “frei”, nghĩa là còn trống. Vậy là không có ai ở.
+Yes. Me. => Có chứ. Tôi.
+And the sign? => Thế còn cái biển?
+Ueli Frei.
+"Ordered by: Frei!"… => “Người đặt hàng: Frei!” Mấy cái thùng là của ông!
+For Lotte. I only had… => Cho Lotte. Tôi chỉ có mỗi một địa chỉ giao hàng.
+Why didn't you say… => Sao ông không nói gì cả?
+I've been saying it… => Tôi nói từ tháng mười rồi mà. *Ich zügle!* Tôi chuyển nhà!
+And I thought you were… => Thế mà cháu tưởng ông giữ ý, ăn ít bánh ngọt đi.
+Nobody can hear a capital letter. => Chữ viết hoa thì không ai nghe ra được.
+The last drawer => Ngăn kéo cuối cùng
+the violin => đàn vĩ cầm
+to send off => gửi đi
+Leave the golden lamp… => Cứ để cái đèn vàng đứng ở đây! (nói với bạn bè)
+I'm having the crates… => Tôi nhờ người chở mấy cái hòm đến Viên. (*bringen*)
+I mixed up the two… => Tôi đã nhầm hai địa chỉ.
+Despite the handover,… => Mặc dù đang bàn giao nhà, chúng tôi vẫn ngồi yên. (*trotz*)
+*Ich habe die zwei*… => *Ich habe die zwei* (hoặc *beiden*) *Adressen verwechselt.*
+*Trotz der Übergabe… => *Trotz der Übergabe sind wir sitzen geblieben* (hoặc *blieben wir sitzen*).
+Not an empty box => Không phải cái thùng rỗng
+In 2022 *Frei* was… => Năm 2022, *Frei* là họ phổ biến thứ mười lăm ở Thuỵ Sĩ. Người kéo vĩ cầm bằng vàng trong công viên là Johann Strauss.
+Wikipedia, [Frei](https://de.wikipedia.org/wiki/Frei_(Familienname))… => Wikipedia, [Frei](https://de.wikipedia.org/wiki/Frei_(Familienname)) và [Stadtpark](https://de.wikipedia.org/wiki/Stadtpark_(Wien)). Duden, [zügeln](https://www.duden.de/rechtschreibung/zuegeln_umziehen).
+say that something stays => nói cái gì cứ để đó
+have something done => nhờ hoặc thuê người làm
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Ich lasse reparieren mein Fahrrad.
+yes: Ich lasse mein Fahrrad reparieren.
+why: “Tôi cho sửa xe”: tiếng Việt để hai động từ cạnh nhau. Tiếng Đức đẩy *reparieren* ra cuối câu.
+:::
