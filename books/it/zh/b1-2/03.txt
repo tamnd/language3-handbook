@@ -1,0 +1,63 @@
+Compare people, and… => 比一比人，说谁最怎么样
+compare two people,… => 比较两个人，或者一个人的两面
+describe somebody without… => 不说名字，把一个人描述出来
+follow five people… => 五个人议论第六个人，你听得懂
+The form? Fill it in! (*tu*) => 那张表？把它填上！（*tu*）
+Tell me, madam. => 请您告诉我，女士。
+The last day for your form. => 交表的最后一天。
+Anyway, it was a mix-up. => 反正那是一场误会。
+*Un nome, un euro.… => indovinare = 猜中; prende tutto = 全归他
+the bet => 打赌
+*È scienza. Lei è più… => la scienza = 科学; elegante = 优雅的
+*È più Anna che Maria.… => sposare = 娶，结婚
+*No, quella l'abbiamo… => quella = 那个（名字）
+*Giulia è in offerta:… => in offerta = 特价; il centesimo = 分（钱）
+to bet => 打赌
+to compare => 比较
+(pah-rah-GOH-neh) => (pa-ra-GO-ne)
+the comparison => 比较，比方
+to beat, to go past => 超过，胜过
+(ahl-TEHT-tsah) => (al-TET-tsa)
+the height => 身高，高度
+the hairstyle => 发型
+the wrinkle => 皱纹
+(kah-RAHT-teh-reh) => (ka-RAT-te-re)
+the character, the nature => 性格
+elegant => 优雅的
+reserved => 内向的，不爱说自己的
+Anna's more reserved… => Anna 比 Maria 内向。
+She's more an Anna than a Maria. => 与其说她像 Maria，不如说她像 Anna。
+She talks more to the… => 她跟猫说的话比跟我说的多。
+She's as elegant as… => 她又优雅又和气，两样一样多。
+She's the most punctual of all. => 所有人里她最准时。
+Two people and one… => 两个人比一点，用 *di*。一个人比两点，用 *che*。
+Two people, one height. => 中文都用“比”。这里是两个人比一个身高，所以用 *di*。
+the queen => 女王
+*Riservata? Ha più parole… => più parole che capelli = 话比头发还多
+Lean on the two things… => 把比较的两样东西说重一点。
+*È più AN-na* => È più AN-na
+One second later => 慢了一秒
+*Rocco aveva già paragonato… => giusto = 对的
+*"No, quella l'abbiamo già trovata!",… => hanno riso = 大家笑了
+*Silenzio. Da quanto tempo… => da quanto tempo = 多久了
+the guests => 客人，受邀的人
+*"Quante gatte! E Vito… => quante gatte! = 这么多母猫！
+I bet one euro. => 我赌一欧元。
+She's taller than me. => 她比我高。
+He's more shy than… => 与其说他内向，不如说他害羞。
+Don't compare us! (*tu*) => 别拿我们俩比！（*tu*）
+She's the most elegant of all. => 所有人里她最优雅。
+Names of the sixties => 六十年代的名字
+One Italian list of… => 有一份意大利六十年代的女孩名单，上面有 Cinzia、Paola、Daniela、Laura 和 Patrizia。这些是新名字。旁边是用圣人名字起的老名字：Maria、Anna、Rosa、Giovanna、Giuseppina。
+compare two people => 比较两个人
+compare two sides of one => 比较一个人的两面
+say who is first => 说谁排第一
+
+@ core mistake 1
+
+@ after mistake 1
+::: mistake
+no: È di me più alta.
+yes: È più alta di me.
+why: 中文的“比我”放在前面。意大利语的 *di me* 放在最后。
+:::

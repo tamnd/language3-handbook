@@ -1,0 +1,63 @@
+Compare people, and… => So sánh người với người, và nói ai nhất
+compare two people,… => so sánh hai người, hoặc hai nét của một người
+describe somebody without… => tả một người mà không nói tên
+follow five people… => theo kịp năm người đang bàn về người thứ sáu
+The form? Fill it in! (*tu*) => Tờ đơn à? Điền đi! (*tu*)
+Tell me, madam. => Bà nói cho tôi đi ạ.
+The last day for your form. => Ngày cuối cùng để nộp đơn.
+Anyway, it was a mix-up. => Dù sao thì đó cũng chỉ là hiểu lầm.
+*Un nome, un euro.… => indovinare = đoán trúng; prende tutto = được hết
+the bet => vụ cá cược
+*È scienza. Lei è più… => la scienza = khoa học; elegante = sang trọng
+*È più Anna che Maria.… => sposare = cưới
+*No, quella l'abbiamo… => quella = cái tên đó
+*Giulia è in offerta:… => in offerta = đang giảm giá; il centesimo = xu
+to bet => đánh cược
+to compare => so sánh
+(pah-rah-GOH-neh) => (pa-ra-GÔ-nê)
+the comparison => sự so sánh
+to beat, to go past => vượt qua, hơn hẳn
+(ahl-TEHT-tsah) => (al-TÊT-txa)
+the height => chiều cao
+the hairstyle => kiểu tóc
+the wrinkle => nếp nhăn
+(kah-RAHT-teh-reh) => (ka-RAT-tê-rê)
+the character, the nature => tính cách, tính nết
+elegant => sang trọng, thanh lịch
+reserved => kín đáo
+Anna's more reserved… => Anna kín đáo hơn Maria.
+She's more an Anna than a Maria. => Trông bà giống một Anna hơn là một Maria.
+She talks more to the… => Bà ấy nói chuyện với con mèo nhiều hơn với tôi.
+She's as elegant as… => Bà ấy sang trọng bao nhiêu thì tử tế bấy nhiêu.
+She's the most punctual of all. => Bà ấy đúng giờ nhất trong tất cả.
+Two people and one… => Hai người, một nét: dùng *di*. Một người, hai nét: dùng *che*.
+Two people, one height. => “Hơn” của ta dùng cho mọi kiểu so sánh. Ở đây có hai người và một chiều cao, nên là *di*.
+the queen => nữ hoàng
+*Riservata? Ha più parole… => più parole che capelli = lời nhiều hơn tóc
+Lean on the two things… => Nhấn mạnh vào hai thứ đem ra so.
+*È più AN-na* => È più AN-na
+One second later => Một giây sau
+*Rocco aveva già paragonato… => giusto = đúng
+*"No, quella l'abbiamo già trovata!",… => hanno riso = họ cười
+*Silenzio. Da quanto tempo… => da quanto tempo = từ bao giờ
+the guests => khách mời
+*"Quante gatte! E Vito… => quante gatte! = nhiều mèo cái thế!
+I bet one euro. => Tôi cược một euro.
+She's taller than me. => Cô ấy cao hơn tôi.
+He's more shy than… => Anh ấy nhút nhát hơn là kín đáo.
+Don't compare us! (*tu*) => Đừng so sánh chúng tôi! (*tu*)
+She's the most elegant of all. => Bà ấy sang trọng nhất trong tất cả.
+Names of the sixties => Tên con gái thời sáu mươi
+One Italian list of… => Một danh sách tên con gái Ý thời những năm sáu mươi có Cinzia, Paola, Daniela, Laura và Patrizia. Cạnh những tên mới ấy là những tên cũ, lấy từ tên thánh: Maria, Anna, Rosa, Giovanna, Giuseppina.
+compare two people => so sánh hai người
+compare two sides of one => so sánh hai nét của một người
+say who is first => nói ai đứng đầu
+
+@ core mistake 1
+
+@ after mistake 1
+::: mistake
+no: È la più elegante in tutti.
+yes: È la più elegante di tutti.
+why: Ta nói “nhất trong tất cả”. Người Ý không nói “trong”, họ nói *di*.
+:::

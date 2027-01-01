@@ -1,0 +1,70 @@
+Link your sentences,… => Nối câu cho khéo, và gỡ một chuyện hiểu lầm
+link two sentences with… => nối hai câu bằng đúng một từ nhỏ
+tell a mix-up, step by step => kể lại một chuyện hiểu lầm, từng bước một
+say what was already over when… => nói chuyện gì đã xong rồi lúc bạn tới
+A lady asks if seat… => Một bà hỏi ghế số tám có ai ngồi chưa. Sau lưng bà có người nói *No*, mà là để trả lời câu khác. Giờ tính sao?
+The names at the end… => Những cái tên chạy ở cuối phim.
+Everybody was holding… => Ai nấy đều nín thở.
+If you hesitate, I'll… => Bạn mà do dự thì tôi đi. (*tu*)
+Today is your birthday.… => Hôm nay sinh nhật bạn. Bạn tròn ba mươi.
+*Ah, l'otto non è libero.… => libero = còn trống; pazienza! = thôi, đành vậy
+*Signora, aspetti!… => l'equivoco = chuyện hiểu lầm
+*Ma no, cara, piace a tutti.… => piace a tutti = ai cũng thích chỗ ấy
+*Però la signora ha sentito… => però = nhưng mà; infatti = đúng thế thật; se ne va = bà ấy đi mất
+(eh-KWEE-voh-koh) => (ê-KUI-vô-kô)
+the mix-up => chuyện hiểu lầm
+(pah-TSYEHN-tsah) => (pa-TXIEN-txa)
+patience; never mind => sự kiên nhẫn; thôi, đành vậy
+to run after => chạy đuổi theo
+to shout => la, hét lên
+to turn round => quay người lại
+(SHOHK-koh) => (SOK-kô)
+silly => ngốc nghếch
+(eem-bah-rahts-TSAHN-teh) => (im-ba-rat-TXAN-tê)
+embarrassing => ngượng chín người
+to realise => nhận ra, hiểu ra
+but, though => nhưng, nhưng mà
+(een-VEH-cheh) => (in-VÊ-chê)
+instead, on the other hand => trái lại, còn … thì
+indeed, and it's true => đúng thế thật, quả vậy
+(koh-MOON-kweh) => (kô-MUN-kuê)
+anyway => dù sao thì
+(DOON-kweh) => (ĐUN-kuê)
+so, well then => thế thì, vậy thì
+She's kind. Indeed,… => Bà ấy tử tế. Đúng thế thật, bà nói “thôi, đành vậy”.
+He wanted a seat. Instead… => Ông muốn có một chỗ ngồi. Ai ngờ lại để mất bà ấy.
+He said "no", but not to her. => Ông có nói “không”, nhưng không phải nói với bà.
+Anyway, she'll be back… => Dù sao thì mai bà ấy lại đến.
+*Infatti* proves it.… => *Infatti* đưa ra bằng chứng. *Invece* lật ngược lại. *Comunque* gói câu chuyện lại.
+*Infatti* only ever agrees. => “Thật ra” của ta hay mở đầu một ý trái ngược. *Infatti* thì chỉ nói xuôi theo câu trước.
+When I called, she… => Lúc tôi gọi thì cô ấy đã ra ngoài rồi.
+*La prossima volta di' soltanto:… => di' = hãy nói; soltanto = chỉ
+*Io, invece, direi:… => direi = tôi thì tôi sẽ nói
+on one's knees => quỳ gối
+*E se cade, chi lo alza?* => chi lo alza? = ai đỡ ông ấy dậy?
+*Che sciocco! Aspetto un inverno,… => l'inverno = mùa đông
+to order => gọi món
+Stop after the small… => Nói xong từ nhỏ thì nghỉ một chút. Bạn có thêm thời gian để nghĩ.
+Six ladies => Sáu bà cùng ngoái lại
+the corner => góc phố
+it was enough => chỉ cần là đủ
+*L'aveva vista ogni sera,… => intero = trọn, cả; la risata = tiếng cười
+the mouth => cái miệng
+I ran after the bus. => Tôi đã chạy đuổi theo xe buýt.
+She's shy. He, on the… => Cô ấy nhút nhát. Còn anh ấy thì nói nhiều.
+I realise that it's late. => Tôi nhận ra là đã muộn.
+When you called, I'd… => Lúc bạn gọi thì tôi đã ra ngoài rồi. (*tu*)
+Anyway, it was a mix-up. => Dù sao thì đó cũng chỉ là hiểu lầm.
+Signora, and then? => *Signora*, rồi gì nữa?
+The Accademia della… => Ta nhìn tuổi mà gọi cô, bác hay bà. Người Ý gọi gần như mọi phụ nữ là *signora*, có chồng hay chưa cũng vậy. Accademia della Crusca, viện chăm lo cho tiếng Ý, khuyên như thế. Gặp một cô rất trẻ thì viện có cách khác: lịch sự hỏi tên cô.
+link two sentences => nối hai câu
+say what was already over => nói chuyện gì đã xong từ trước
+
+@ core mistake 1
+
+@ after mistake 1
+::: mistake
+no: Ieri mi sono reso conto ho sbagliato.
+yes: Ieri mi sono reso conto che ho sbagliato.
+why: Ta nói “tôi nhận ra tôi nhầm” là đủ. Tiếng Ý phải có *che*.
+:::
