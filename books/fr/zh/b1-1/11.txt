@@ -1,0 +1,61 @@
+Go to the doctor, and… => 去看医生，请人办一件事
+say what you have done… => 说哪些事你是请别人做的
+explain a pain to a doctor => 向医生说明哪儿疼、怎么疼
+understand what must… => 听懂接下来要做什么
+You're glad that he's here. => 他在这儿，你很高兴。
+You're afraid that… => 你怕她病了。
+This is the tool that… => 这就是你需要的工具。
+You looked before you spoke. => 你先看了，然后才开口。用 *avant de*。
+drop, let fall => 掉了，没拿住
+on purpose => 故意
+let go of => 松手
+swollen => 肿的
+shake => 发抖
+get treatment => 去治疗
+health => 健康
+pain => 疼痛
+to shake => 发抖
+to let go of => 松手，放开
+(ex-PREH) => (êks-PRÊ)
+a hospital => 医院
+an appointment => 预约
+an X-ray; also a radio => X 光片；也指收音机
+what the doctor writes… => 处方
+to treat => 治疗
+an operation => 手术
+a surgeon => 外科医生
+a dressing => 敷料，包伤口的纱布
+to replace => 代替
+to hand something to… => 托付给信得过的人
+retirement => 退休
+I => 我
+have somebody => 让人
+repair => 修
+the roof => 屋顶
+*Faire* and a verb:… => *Faire* 加动词：活儿是别人干的。*Laisser* 加动词：你不去拦。小词放在前面（*je le fais réparer*），命令句除外：
+Let me speak! => 让我说！
+Forget it! => 算了吧！
+Show her in. => 请她进来。
+*Je ne traduis pas… => *Je ne traduis pas la lettre moi-même.*（moi-même = 我自己）
+No pause between the… => 两个动词中间不停顿。
+The stick => 排字盘
+put away => 放回去，收好
+a printer's metal stick => 排字工人手里的金属排字盘
+I dropped my telephone. => 我把手机掉地上了。
+We're having the roof… => 我们正请人修屋顶。
+She must have an operation.… => 她得动手术。（*Il faut que*）
+One word, three machines => 一个词，三种机器
+_Un composteur_ holds… => _Un composteur_ 在印刷工人手里放铅字。在火车站，它从前给你的票打戳。在花园里，它把旧菜叶变成泥土。
+Wiktionnaire, [composteur](https://fr.wiktionary.org/wiki/composteur).… => Wiktionnaire：[composteur](https://fr.wiktionary.org/wiki/composteur). Docteur Lormel 是虚构人物，本单元不是医疗建议。
+say that I have a thing done => 说我请别人做一件事
+say that I dropped… => 说我把东西掉了
+explain a pain => 说明哪儿疼
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Je fais quelqu'un réparer le toit.
+yes: Je fais réparer le toit.
+why: 中文说“我请人修屋顶”，“人”站在中间。法语两个动词紧挨着，“人”不用说。
+:::
