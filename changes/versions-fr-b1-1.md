@@ -1,2 +1,0 @@
-- Added: French for Vietnamese speakers and for Chinese speakers, level B1, book 1, *Point de doute*, units 1 to 18.
-- Fixed: French B1, unit 6, shows the sound of *la une* with *ü*.

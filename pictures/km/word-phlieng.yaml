@@ -1,0 +1,23 @@
+id: km/word-phlieng
+file: word-phlieng.svg
+title: 'Phosphor: cloud-rain'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a cloud with rain.'
+  vi: 'Biểu tượng: đám mây mưa.'
+  zh: 图标：下雨的云。
+people: 'no'
+language: km
+role: icon
+sha256: b1ca6c313d7b6dfb061895c2c8125671989ebd81fa8c5f9086c3f4c09ef4187c
+retrieved: '2027-01-01'
