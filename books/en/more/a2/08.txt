@@ -1,0 +1,32 @@
+# In Sam's pan
+
+## Meat and mushrooms
+beef (/biːf/) | a beef burger with onions
+pork (/pɔːrk/) | How much pork do you need?
+sausage (/ˈsɔːsɪdʒ/) | There are only two sausages.
+mushroom (/ˈmʌʃruːm/) | Cut a few mushrooms.
+
+## What you need
+ingredient (/ɪnˈɡriːdiənt/) | The recipe has five ingredients.
+garlic (/ˈɡɑːrlɪk/) | That's too much garlic!
+bean (/biːn/) | We don't have enough beans.
+flour (/ˈflaʊər/) | Mix the flour with the butter.
+
+## What the cook does
+fry (/fraɪ/) | *Fry* the onions first.
+peel (/piːl/) | Who peels the potatoes today?
+roast (/roʊst/) | Roast the chicken for an hour.
+
+## How it tastes
+fresh (/freʃ/) | fresh bread every morning
+spicy (/ˈspaɪsi/) | A little pepper, please. Not too spicy!
+bitter (/ˈbɪtər/) | This coffee is bitter.
+raw (/rɔː/) | Careful! The meat is *raw*.
+
+? fill
+1. I need more water! This soup is too ___. = spicy
+2. No sugar? This tea is ___! = bitter
+3. To bake bread, you need water, salt and ___. = flour
+4. First ___ the carrots, and then cut them. = peel
+5. Cook the chicken for ten more minutes. It's ___. = raw
+6. Beef, mushrooms, onions: do we have all the ___? = ingredients
