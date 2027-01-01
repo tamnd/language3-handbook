@@ -1,3 +1,4 @@
 - Added: Unit 13 of the first Vietnamese B2 book for English speakers: *miễn là*, *trừ khi*, *với điều kiện*, two secret numbers, and a renter who offers more than the company wants.
 - Added: Unit 14 of the first Vietnamese B2 book for English speakers: a talk with three points and a question from the last row, *về câu hỏi này thì*, *quay lại ý chính*, and a letter scratched into the back of a wall.
 - Added: Unit 15 of the first Vietnamese B2 book for English speakers: the parts of Hán Việt words, two different *gia*, a game with relatives, and a plate that falls at the word *liên*.
+- Added: Unit 16 of the first Vietnamese B2 book for English speakers: *vậy mà*, *đâu ngờ*, free talk at a table, braised fish with lemonade, and pepper that is put on twice.
