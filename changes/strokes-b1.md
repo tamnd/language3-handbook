@@ -1,0 +1,1 @@
+- Added: The books of Chinese B1 and B2 and the first book of Japanese B1 show two or three signs to write, stroke by stroke, in each unit.

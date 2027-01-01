@@ -1,0 +1,68 @@
+Um envelope, seis palavras…
+despedir-se de alguém…
+entender avisos e discursos…
+testar o livro inteiro
+The story made the… => Câu chuyện làm cả phòng khóc.
+Everybody chips in. => Mọi người cùng góp tiền.
+He's the youngest of five. => Anh ấy là út trong năm anh em.
+They gave my money back. => Họ đã trả lại tiền cho tôi.
+Number forty-two! => Số bốn mươi hai!
+I'm travelling today… => Hôm nay tôi bay cùng mẹ và con gái.
+THUY is right. Who's HAI? => THUY thì đúng rồi ạ. HAI là ai ạ?
+I am. "Hai" is only… => Là tôi. “Hai” thì chỉ mẹ tôi gọi thôi. Trong hộ chiếu là Hạnh.
+April fool! => Cá tháng tư!
+It's true, uncle. I'm going. => Thật mà bác. Cháu đi đấy.
+Shall I correct it now? => Em sửa luôn bây giờ nhé?
+Please do. => Cô sửa đi.
+Done. The system waited… => Xong rồi ạ. Hệ thống đã đợi ba tháng.
+And my pass? => Thế còn thẻ của tôi?
+boarding pass => thẻ lên máy bay
+gate => cửa ra máy bay
+pushchair; trolley => xe đẩy em bé; xe đẩy hàng
+baby's bottle => bình sữa
+nappy => tã, bỉm
+to fall asleep => ngủ thiếp đi
+to wave => vẫy tay
+kiss => nụ hôn
+meeting again => cuộc hội ngộ
+bond; bow => mối gắn bó; cái nơ
+to break, to snap => đứt
+goodbye for long => lời từ biệt (rất lâu mới gặp lại)
+*um adeus sem lágrimas*… => *um adeus sem lágrimas* (a lágrima = nước mắt)
+for the time being => tạm thời, lúc này
+in, from now => … nữa (tính từ bây giờ)
+aloud => thành tiếng
+unbelievable => không thể tin được
+translation => bản dịch
+horizon => chân trời
+If it isn't his, then… => Nếu không phải của anh ấy thì chỉ có thể là của cô ấy.
+When I get there, I'll… => Khi nào đến nơi, tôi sẽ gửi một tấm ảnh.
+I don't think it's… => Tôi không nghĩ đây là lời từ biệt.
+When the plane left,… => Khi máy bay cất cánh, em bé đã ngủ mất rồi.
+I want you to come… => Tôi muốn mọi người trở lại sau một tháng nữa.
+I'm here. More? April.… => Tôi đến rồi. Nữa? Tháng tư. Tôi ở lại? Đắt! Thế đấy.
+What a speech! Nothing's… => Bài phát biểu hay quá! Không thiếu gì cả.
+Hạnh, and when are… => Hạnh, thế bao giờ em về?
+It's on the ticket. => Có ghi trên vé đấy.
+The sixth of May? => Mùng sáu tháng năm à?
+Or the fifth of June. => Hoặc mùng năm tháng sáu ạ.
+Aren't you going to… => Anh không giải thích à?
+No. I'm going to wait. => Không. Anh sẽ đợi.
+Either will do! => Ngày nào cũng được!
+I'm here! => Tôi đến rồi!
+The fish is gone. You're… => Con cá biến mất. Bạn chắc chắn: con mèo!
+Night after night,… => Đêm nào bạn cũng mơ về nhà. Bắt đầu bằng *tenho*.
+Serious? You don't… => Nghiêm trọng à? Bạn không nghĩ thế.
+Your street is far… => Con phố của bạn ở xa, và bạn nhớ nó.
+Your speech begins.… => Bài phát biểu của bạn bắt đầu. Trước hết, hãy cảm ơn.
+They're leaving. You… => Họ sắp đi. Bạn muốn họ trở lại!
+Wikipedia, [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)… => Wikipedia, [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) và [Cách ghi ngày giờ ở Brazil](https://en.wikipedia.org/wiki/Date_and_time_notation_in_Brazil).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: O bebê entrou no sono.
+yes: O bebê adormeceu.
+why: Tiếng Việt nói “đi vào giấc ngủ”. Tiếng Bồ Đào Nha chỉ cần một từ: *adormecer*.
+:::

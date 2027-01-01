@@ -1,0 +1,1 @@
+- Added: Portuguese B1, book 2, for Vietnamese and Chinese speakers, 18 units, as editions of the English text.
