@@ -2,7 +2,7 @@
 
 This is the plan for level B2: 36 units in two books, for a reader who has finished *The first page*. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md), [story-b1.md](story-b1.md) and [story-b1-2.md](story-b1-2.md) have fixed. If a unit changes something, change this file too.
 
-The books are `b2-1`, *Kiu diris ĝin unue?* (Who said it first?), units 1 to 18, and `b2-2`, *Membro numero unu* (Member number one), units 19 to 36. The first book is planned here in detail, the second one as a sketch. The table of the first book shows the real words of units 1 to 12.
+The books are `b2-1`, *Kiu diris ĝin unue?* (Who said it first?), units 1 to 18, and `b2-2`, *Membro numero unu* (Member number one), units 19 to 36. The first book and units 1 to 6 of the second one are planned here in detail, the rest as a sketch. The table of the first book shows the real words of units 1 to 12.
 
 ## The question of the level
 
@@ -99,13 +99,62 @@ Units 6, 12 and 18 review, and unit 18 has the test of the book. The names in "C
 | **17. Ĉeestis: unu** | Walter has found the sheet under the soup pot. He knows whose writing it is, and the reader reads over his shoulder. | an essay for and against, built in five steps | eseo, konkludo, pruvo, memori, honesta, eterna, serĉado, manskribo, konfeso, tuŝi | write-essay, read-prose, argument |
 | **18. Nenies** (review, test) | See "The end". | the whole book | naskiĝi, postvivi, solena, trankvila, ĉies, nenies, plado, adiaŭo | read-prose, tell-talk, style-parts |
 
-## The second book, a sketch: member number one
+## The second book: member number one
 
-Summer 2030 to summer 2031. Helen brings order into the list of members, and she finds that member number one has paid each January since 1952, each time from another country. Nobody has ever seen this person. Edith says: "Unu estas fidela." The club prepares a small congress in Leeds and wants to give number one a medal. **Kiu estas numero unu?**
+August 2030 to Saturday 26 July 2031. Helen is the new treasurer. The till holds four pounds and a button, and of 57 members one has paid: number one. This member has paid each January since 1952, 79 times, and nobody has ever seen him, her or them. Each envelope holds one reply coupon (in the first years a postage stamp) and one line, never a name and never an address. So nobody could reply, and nobody ever used a coupon. "Ĝi estas respondkupono," says Edith. "Kaj mankas adreso." The club prepares a small congress in Leeds and wants to give number one a medal. **Kiu estas numero unu?**
 
-The truth: nobody, and many. The card with the number 1 went from hand to hand, among people who lived where the language was forbidden or dangerous. Who had it was a member and not alone. Who did not need it any more sent it on. So the old joke "Ĉeestis: unu" gets a second sense, and the card comes to Leeds in the hand of somebody who has just begun to learn.
+The truth: nobody, and many. The card with the number 1 went from hand to hand, first among people for whom it was forbidden to be a member of anything abroad, later also among people who were only alone. Who had it was a member. Who did not need it any more gave it on. On the back stands the rule: "Pagu en januaro. Skribu unu linion. Ne bezonas plu? Donu plu."
 
-To be decided in the plan of that book: the persons who had the card (each one a unit of `read-prose` or `hear-media`), the congress (negotiate, tell-talk), a debate with a machine that translates (science, society), the end of the card game of Rozo and Kate, and what becomes of Kate's "Ne". It needs facts on the persecution of Esperanto speakers with sources for each country that it names.
+The first hand was the **father of Edith**, who founded the club with his choir. In 1952 he gave his own card away, so the founder himself is not in the list. That is the clue: "Ŝia patro ne staras en la listo." The last hand is the **night nurse** of the hospital in Leeds, who read "Ĉeestis: unu" and "Li estas mia aŭtoro" in the fourth book and has just begun to learn. An old patient gives him the card in the winter. He brings it to the congress. The last report of Edith: "Ĉeestis: unu. Kaj ĉiuj aliaj."
+
+This time Edith does not know it. In the fifth book she knew and told nobody. In the sixth one she asks, and that is new for her.
+
+The way of the card: 1952 Leeds, 1953 Prague, 1955 Leipzig, 1958 to 1961 Budapest (Ilona, the aunt of Tibor), 1962 to 1968 Brno (Hana), 1969 to 1972 Lisbon (Duarte), then other places, 1994 to 1999 an island in Norway (Signe), then others. A holder knows only the one before and the one after.
+
+### New people
+
+- **Hana**, 85, Brno. She worked on the railway. She says little, and each sentence is finished.
+- **Duarte**, 83, Lisbon. He was a radio man at the harbour. He talks long and laughs at his own stories.
+- **Signe**, 66, was alone for six winters in a weather station on a Norwegian island. "Neniu malpermesis ĝin. Estis nur neniu alia."
+- **The engraver** in Leeds, who needs one letter before Friday, and **Noa**, 22, a guest in Potsdam who uses *ri*. They speak only in the reading texts.
+- **The night nurse** comes to Edith each Monday and learns. Until the end he is one person among others. The narrator never points at him.
+
+### The small question of each unit
+
+| Unit | Small question | Its own end |
+| --- | --- | --- |
+| 1 (19) | *Kiu ĉiam pagas ĝustatempe?* | Number one, and the new treasurer never. She puts a banknote into the till. Now two have paid. |
+| 2 (20) | *Kiel oni nomas iun, kiun neniu vidis?* | Neither *li* nor *ŝi* nor *ri*. On the medal stands "Al vi". |
+| 3 (21) | *Kien vojaĝas numero unu?* | To where it was forbidden. Lena sees it, because she comes from there. Then why Norway? |
+| 4 (22) | *Ĉu oni rajtas serĉi?* | Kofi could find the writer in nine seconds. He does not press the button and makes an open call. |
+| 5 (23) | *Kiu skribis la liniojn?* | The line of 1958 is from Ilona. She died in 2003. So who paid in 2004? |
+| 6 (24) | *Kiu estas numero unu?* | Three people say "I", and all three are right. Nobody knows who has the card now. |
+
+### The units 1 to 6
+
+| Unit | Happens | Pattern | Covers |
+| --- | --- | --- | --- |
+| **1. Sepdek naŭ januaroj** | August. Marek has excuses, Edith has a box. | the group before the noun: *la ĉiujare paganta membro* | style-parts, read-fast, write-letter |
+| **2. Li, ŝi aŭ ri?** | September. A quarrel about one word on a medal. In Potsdam Petro prepares three beds for one guest. | concede and answer: *eble vi pravas, ke ..., sed ...; eĉ se ..., tamen ...* | argument, debate, bridge |
+| **3. La vojo de la stampoj** | October. Petro was a postman, and he reads postmarks. | a chain in time: *ekde ... ĝis, samtempe, intertempe, de tiam* | sum-up, read-fast, tell-clear |
+| **4. Ĉu oni rajtas serĉi?** | November. A machine that finds everybody. Edith is against it, Walter is for it: nobody looked for him for fifty years, and that was not good either. | *serĉata* and *trovita*: *ŝi volas esti trovita, sed ne serĉata* | ata-ita, debate, hear-argument |
+| **5. La linioj de januaro** | End of November. Walter reads 79 lines aloud, like a novel. | sayings of the body: *teni la langon en la buŝo* | read-prose, idioms, explain |
+| **6. Tri fojojn unu** (review, test) | Sunday 15 December. The open call on the radio of Kofi. | units 1 to 5 | hear-media, bridge, sum-up |
+
+What the units 5 and 6 added for the next writer: Hana had the card from Ilona and put it into a book on mushrooms (tea stain on page 50). Duarte found the book on a table at the harbour in January 1969 and gave the card on in 1973 to somebody with a large suitcase. Signe had it from a fisherman and gave it to the captain in 1999, after she had married the cook. Edith knew the line of 1980 ("Ĉu iu legas tion? Ne respondu.") for fifty years and now wrote *Jes* below it. In 1984 somebody had a daughter. Her name is open.
+
+**The real number after units 1 to 6:** 20 words in the lists of each unit, and with the glosses about 23 new ones in a unit.
+
+### Units 7 to 18, a sketch
+
+The chain link by link, each one a text of its own (Prague, Leipzig, Ilona, and others only with a source). January 2031: the eightieth payment has a postmark of Leeds. The end of the card game of Rozo and Kate. A debate with a machine that translates. UNESCO in Montevideo, 10 December 1954. Who pays for the congress, and who sleeps where (negotiate). What the father of Edith did. What becomes of Kate's "Ne". The congress on 26 July 2031, and the last holder.
+
+### Facts of units 1 to 6, with sources
+
+- The international reply coupon was made at the postal congress of Rome in 1906. It could be changed for a stamp in each land of the postal union. Royal Mail stopped its sale at the end of 2011, and the coupons ended with 31 December 2026 ([Wikipedia](https://en.wikipedia.org/wiki/International_reply_coupon)). We do not know if each land of our chain sold them in the fifties, so the first envelopes have a postage stamp.
+- *Ri* as a pronoun for one person without a sex has a first printed proof from 1979. It is in ReVo since 2016, and PMEG does not advise against it since 2019 ([Vikipedio](https://eo.wikipedia.org/wiki/Riismo)). It is still a matter of debate, and the book says so.
+- In January 1949 the Soviet zone of Germany forbade associations and membership in foreign ones ([Vikipedio](https://eo.wikipedia.org/wiki/Historio_de_Esperanto)). Hungary forbade the teaching in 1950 ([La danĝera lingvo](https://eo.wikipedia.org/wiki/La_dan%C4%9Dera_lingvo)). In Czechoslovakia the organisations ended in 1952, and a new one began in Brno in March 1969 ([Vikipedio](https://eo.wikipedia.org/wiki/%C4%88e%C4%A5a_Esperanto-Asocio)). Portugal forbade the associations in 1936, and the association could work again in 1972 ([Vikipedio](https://eo.wikipedia.org/wiki/Portugala_Esperanto-Asocio)).
+- The persons who had the card, their lines and the club are invented.
 
 ## Words
 
@@ -134,7 +183,7 @@ Kate f1, Helen f2, Ana and Ama f2, Mei, Lena, Iara and Priya f3, Edith and Rozo 
 
 ## Faces
 
-*Tibor* and *Grant* have no drawing yet. They stand in `pictures/eo/wanted.yaml`.
+*Tibor* and *Grant* have no drawing yet. They stand in `pictures/eo/wanted.yaml`, with *Hana*, *Duarte* and *Signe*.
 
 ## To check before writing
 
