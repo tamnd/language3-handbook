@@ -1,0 +1,33 @@
+id: de/face-lotte-surprised
+file: face-lotte-surprised.svg
+title: 'Notionists: Lotte'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a necklace; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lotte: a woman of 80 with white hair in a high knot, glasses, a blouse with a pattern and a necklace, who tastes too much salt. The face is surprised.'
+  vi: 'Hình vẽ nét Lotte: bà cụ 80 tuổi, tóc bạc búi cao, đeo kính, mặc áo có hoa văn, đeo dây chuyền, món gì cũng chê mặn. Vẻ mặt ngạc nhiên.'
+  zh: Lotte（线条画）：八十岁的老太太，白发高高盘起，戴眼镜和项链，穿有花纹的衬衫，吃什么都嫌咸。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+options:
+  hair: '48'
+  body: '22'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '03'
+sha256: 0326cf61c60f75329379a533bfec4f0b1bacdcd94bda6c2ada6208907a85275b
+retrieved: '2027-01-01'

@@ -1,0 +1,2 @@
+- Added: The plan of the first Portuguese B1 book, *Sujeito oculto*, 18 units, in `books/pt/story-b1.md`.
+- Added: Units 1 to 6 of the first Portuguese B1 book for English speakers, with a review and a test in unit 6.
