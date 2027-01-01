@@ -96,6 +96,7 @@ say where I was born => 说自己在哪儿出生
 say who began with nothing => 说谁是空着手来的
 say what a place is now => 说一个地方现在成了什么
 Who wrote clause thirty-one?… => 第三十一条是谁写的？Mai 有一幅画，巷子里谁也画不出来。画的是一条鱼。
+*"Tại hành." Mai đã nghe câu đó ở đâu?* (Unit 5) => *"Tại hành." Mai đã nghe câu đó ở đâu?*（第 5 课）
 
 @ core pattern 1
 

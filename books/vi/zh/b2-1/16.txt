@@ -99,3 +99,4 @@ say "and yet" => 说“可是，偏偏”
 talk about taste => 聊口味
 say what a smell does => 说一种气味让你想起什么
 Two days before the… => 离签字还有两天，口译员没了嗓子，机器没了电。
+North, centre, south => 北、中、南
