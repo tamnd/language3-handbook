@@ -1,0 +1,1 @@
+- Added: Latin A2 for Vietnamese speakers, units 13 to 24.

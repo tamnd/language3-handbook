@@ -1,0 +1,64 @@
+Say what must happen,… => Nói việc gì phải làm, rồi sắp cho có thứ tự
+say what is necessary,… => nói việc gì mình và người khác phải làm
+stand between two people… => đứng giữa hai người không hiểu tiếng nhau
+organise a group, and… => sắp xếp cho cả nhóm, và phàn nàn cho lịch sự
+The news isn't confirmed:… => Tin chưa chắc: con chữ này rất cổ.
+Ask politely for the… => Nhờ người ta nói lại, cho lịch sự.
+Pass on: *« J'ai faim… => Vy nói: *« J'ai faim. »* Bạn thuật lại.
+Tell a friend: come,… => Bảo bạn mình: phải đến đấy!
+each one => mỗi người
+give out => phát
+it's better => tốt hơn là
+a line => một hàng người
+(KUH) => (KƠ)
+to queue => xếp hàng
+to wait calmly => kiên nhẫn chờ
+everybody in turn => lần lượt từng người
+the pavement => vỉa hè
+a group => một nhóm
+a tourist => khách du lịch
+to organise => tổ chức, sắp xếp
+to give out => phát cho từng người
+to translate => dịch
+a piece of information => một thông tin
+a misunderstanding => sự hiểu lầm
+the bakery => tiệm bánh mì
+necessary => cần thiết
+urgent => gấp
+it's better to => tốt hơn là nên
+to complain => phàn nàn
+to demand => đòi, đòi cho được
+it's necessary that => phải, cần
+I => tôi
+wait => chờ
+*Ils attendent*: drop… => Từ *ils attendent*, bỏ *-ent* rồi thêm *-e, -es, -e, -ions, -iez, -ent*.
+I must be there and… => Tôi phải có mặt, phải có số.
+I want him to do that,… => Tôi muốn anh ấy làm việc đó, và cả bọn mình cùng đi.
+Hugo should organise… => Hugo phải sắp xếp cho cả nhóm. (*Josette veut que*)
+Everybody must have… => Ai cũng phải có số. (*Il faut que*)
+We'd better go. (*Il… => Bọn mình nên đi thôi. (*Il vaut mieux que*)
+a bakery => tiệm bánh mì
+Say it to the other… => Nói lại cho bên kia, bằng tiếng Pháp.
+"Where's the bakery?"… => “Tiệm bánh mì ở đâu?” *Il demande ...*
+"We were here first!"… => “Chúng tôi đến trước mà!” *Ils disent ...*
+One breath for each line. => Mỗi dòng một hơi.
+Sixty-one => Sáu mươi mốt
+a tooth => cái răng
+on it => ở trên đó
+You must (*vous*) wait… => Ông bà (*vous*) phải chờ trên vỉa hè.
+I want you (*tu*) to… => Mình muốn cậu (*tu*) dịch cái này cho họ.
+He asked if it was urgent. => Anh ấy hỏi có gấp không.
+The tail => Cái đuôi
+_La queue_ is a tail.… => _La queue_ là cái đuôi. Người Việt cũng đứng “nối đuôi nhau”. Người Pháp thì “làm cái đuôi”.
+say what must happen => nói việc gì phải làm
+say what I want from others => nói mình muốn người khác làm gì
+pass a message between… => chuyển lời giữa hai người
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Je veux tu viens.
+yes: Je veux que tu viennes.
+why: “Tôi muốn bạn đến” không có chữ nào ở giữa. Tiếng Pháp phải có *que*, và động từ đổi sang *viennes*.
+:::
