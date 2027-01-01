@@ -1,0 +1,27 @@
+name: eo-from-en-b2-2
+target: eo
+learner: en
+level: B2
+own_name: Esperanto
+title: Esperanto for English speakers
+subtitle: Member number one
+state: draft
+cover: cover
+about: "Each unit asks one small question and answers it, so you can read it alone. This book goes on after the story of the fifth one. Read that one first if you do not want to know its end now. The club, the people and the card with the number one are our invention. The laws against Esperanto that the book names are real, and each one has a source."
+people:
+  edith: {name: Edith, age: 86, voice: f4, about: "She led the Esperanto club of Leeds for 58 years. She is right most of the time. Now there is a question that she cannot answer."}
+  helen: {name: Helen, age: 60, voice: f2, about: "The mother of Kate and the new treasurer. She sells shoes and books, and she wants to see each pound."}
+  kate: {name: Kate, age: 32, voice: f1, about: "A dentist from Leeds. She used to say yes before the question ended. Then she learned to say no. Now she would like to choose."}
+  walter: {name: Walter, age: 81, voice: m4, about: "He waited for fifty years behind a wall. He comes for soup each evening at seven, and he knows how it is when nobody looks for you."}
+  priya: {name: Priya, age: 40, voice: f3, about: "She leads the nursery with the green door. She uses each new word at once, and she likes the ones that make somebody angry."}
+  kofi: {name: Kofi, age: 37, voice: m1, about: "He comes from Lomé and lives in Leeds. He has a podcast, and he likes a good story a little more than a true one."}
+  dev: {name: Dev, age: 36, voice: m3, about: "The colleague of Kate. He asks the simple question that the others have forgotten."}
+  marek: {name: Marek, age: 48, voice: m2, about: "He has a small hotel in Białystok, a large voice and an excuse for each month."}
+  petro: {name: Petro, age: 69, voice: m1, about: "He was a postman in Białystok and lives in Potsdam now. He can read a postmark like others read a face."}
+  rozo: {name: Rozo, age: 75, voice: f4, about: "She lives next door to Petro in Potsdam. She laughs at once, and she hears all through the wall."}
+  lena: {name: Lena, age: 62, voice: f3, about: "She grew up in East Germany and learned Esperanto late, letter by letter. She says little about the time before."}
+  grant: {name: Mr Grant, age: 41, voice: m1, about: "The father of Oliver, who is five. He repairs machines, and now he has built one that finds people."}
+  tibor: {name: Tibor, age: 52, voice: m2, about: "He lives in Budapest with 41,000 cards in shoe boxes, and they are a dictionary. His aunt taught him the language when he was nine."}
+  hana: {name: Hana, age: 85, voice: f4, about: "She lives in Brno and worked on the railway. She says little, and each sentence is finished."}
+  duarte: {name: Duarte, age: 83, voice: m4, about: "He was a radio man at the harbour of Lisbon. He talks long, and he laughs at his own stories."}
+  signe: {name: Signe, age: 66, voice: f3, about: "She was alone for six winters in a weather station on a Norwegian island."}

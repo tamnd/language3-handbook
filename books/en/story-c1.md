@@ -224,6 +224,21 @@ A writer of unit 11 needs this.
 - Mr. Hart is Edward Theodore Hart. Nora found his favorite line: "The snow came home and didn't wake us" (10). The guest had marked it in pencil, and nobody knows that. Part two has fourteen pages.
 - The guest sat at the counter in units 7 and 10. His next one is 13.
 
+## Set in units 11 to 16
+
+A writer of unit 17 needs this.
+
+- The old letter (11) is Hazel's, nine years old, and signed "Do". The answer was printed then, and Mrs. Abbott knows it by heart: "Sit down next to him, not across from him, and look in the same direction. Frost on Friday." In the drawer lay the letter itself. Somebody had crossed out one letter with a thick fence pencil, so that "he doesn't care" became "he doesn't dare".
+- Linh learns that her mother's "Have you eaten?" means "I miss you" (11). Her mother says it again on the phone in 16.
+- Dr. Quinn is 58 and has taught language at the college on the hill for thirty years. She digresses. Dale told her "Nice talk", she wrote to Constance as "Professor", and the answer was "He m ant that it was nice. Clear skies." (12). She hears who wrote it and says only: "I hear a lot of things. I don't say all of them."
+- The hole in River Road (13) was filled at night, with gravel, by a truck from the farms. The county now uses Linh's words on a sign. The guest with the pencil crossed out the ninth word, *instead*.
+- Nobody wants to own the newspaper (14). 207 people were at the meeting, and Hazel presided. Everybody chips in forty dollars a year, a steering committee looks after the roof, and one person owns the paper. Unit 14 names nobody on the committee. The goat was put off until fall. Gus has a hardware store and sells buckets.
+- Dale is Constance (15). Mr. Whitlock, Linh and Hazel know it, and Dr. Quinn guesses it. Nora, Wei and Mrs. Bell don't know it. Dale learns on paper that Hazel knows. His wife was ill in the winter when he began, and the night nurse was called Constance.
+- The typewriter stands in the office, under Mr. Whitlock's old coat, so that Nora doesn't see it (15). Dale writes by hand from now on, with the thick pencil, and Linh types.
+- Linh pays one dollar on the first Wednesday in May (16). The masthead says *Linh Trần, editor.* Karen cut *acting*. Mr. Whitlock goes home, but his hat stays on its hook in the office. There are two buckets now.
+- The man with the green cap called about the "mistake" in her name, and it was quiet for a long time. He cancels until Monday. The cup in the diner still says LYNN. Ruth corrects it in unit 32.
+- The guest put his pencil away without using it (16). Linh's own letter, the twelfth, still lies in the drawer, and nobody has read it.
+
 ## Not to do
 
 - No joke about a person's English, accent, age or job. The jokes are about style, pride and offices.
