@@ -28,7 +28,7 @@ The reader can find him. All clues are on the page, and nobody in the house sees
 | On the page there is a room too many, with one person in it. | 7, 13, 16 |
 | The numbers of the weather are those of a Monday morning. | 14 |
 
-Before unit 15 no title, goal, key or note gives the name. Nana knows it from unit 15 on and says it to nobody, and the page shows only that she knows. False tracks: 은주, who writes for a living (11), 문영, who knows each person on the hill (3), 박 실장, who earns most from it (5), and 태오, whose voice messages are as long as chapters (2).
+Before unit 15 no title, goal, key or note gives the name. Nana knows it from unit 15 on and says it to nobody, and the page shows only that she knows. False tracks: 은주, who writes for a living (11), 금희, who has seen it and will not say (3), 박 실장, who earns most from it (5), and 태오, whose voice messages are as long as chapters (2).
 
 Each person knows all the others in the novel at once and never himself. That joke lasts until unit 6. Then Imo says: "그 고모, 나지? 나지?" She has known it since the first line.
 
