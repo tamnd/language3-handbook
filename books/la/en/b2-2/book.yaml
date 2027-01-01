@@ -16,3 +16,6 @@ people:
   quieta: {name: Quiēta, age: 45, voice: f3, about: "Her name means calm. She has been on the road for three years and has not sat down yet."}
   obodas: {name: Obodās, age: 40, voice: m1, about: "He leads camels to the mountain, and he knows the way. Most books say only that there were camels."}
   silvanus: {name: Silvānus, age: 70, voice: m2, about: "He was a monk and is now a bishop. His name means man of the woods. There are no woods here."}
+  celerfrater: {name: Celer, age: 25, voice: m1, about: "His name means fast. He copies seven words a day, and they are beautiful."}
+  abbaspatiens: {name: Patiēns, age: 55, voice: m2, about: "The abbot. His name means patient. He counts the words every evening."}
+  memor: {name: Memor, age: 80, voice: m2, about: "He is blind and knows the books of the house by heart. He hears when a pen stops."}

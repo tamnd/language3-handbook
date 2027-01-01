@@ -46,3 +46,6 @@ face-simplicia: {show: "a drawn girl of 10 with a dark braid and a straight look
 face-quieta: {show: "a drawn woman of 45 with a travel cloak, a sunburnt nose and quick eyes, already half turned to go", search: [drawing]}
 face-obodas: {show: "a drawn man of 40 with a headscarf against the sun and a patient face", search: [drawing]}
 face-silvanus: {show: "a drawn man of 70 with a long white beard and a friendly smile, in a plain robe", search: [drawing]}
+face-celerfrater: {show: "a drawn young monk of 25 with a round face, ink on his nose and a pen held very carefully", search: [drawing]}
+face-abbaspatiens: {show: "a drawn abbot of 55 with a short beard and raised eyebrows, counting on his fingers", search: [drawing]}
+face-memor: {show: "a drawn monk of 80 with a thin white beard, his eyes closed and his head turned to listen", search: [drawing]}
