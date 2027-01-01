@@ -1,2 +1,3 @@
 - Added: Unit 7 of the first Chinese B2 book for English speakers: a museum wants the boat behind glass, *即使*, *哪怕* and *尽管*, and a page that is fair to both sides.
 - Added: Unit 8 of the first Chinese B2 book for English speakers: a grave on a hill, *使*, *令*, *由于* and *因此*, and a song that one person hears.
+- Added: Unit 9 of the first Chinese B2 book for English speakers: thirty percent of what, *增长到* and *增长了*, and a count with ten people too many.
