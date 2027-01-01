@@ -1,0 +1,23 @@
+id: km/word-maong
+file: word-maong.svg
+title: 'Phosphor: clock'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a clock.'
+  vi: 'Biểu tượng: đồng hồ treo tường.'
+  zh: 图标：一个钟。
+people: 'no'
+language: km
+role: icon
+sha256: a16182b3ba4eaa8b4ff0a602e7a6e5652e93e641fdcce5adda9a365d3e48cef2
+retrieved: '2026-12-30'

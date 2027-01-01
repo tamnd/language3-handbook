@@ -1,0 +1,23 @@
+id: km/word-prik
+file: word-prik.svg
+title: 'Phosphor: sun'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: the sun.'
+  vi: 'Biểu tượng: mặt trời.'
+  zh: 图标：太阳。
+people: 'no'
+language: km
+role: icon
+sha256: 878fb73501e1aedd4d9cdde7820574d11a0840902f20e7bdf90a4d1e09438a37
+retrieved: '2026-12-30'
