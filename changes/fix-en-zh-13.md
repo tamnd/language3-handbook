@@ -1,1 +1,0 @@
-- Fixed: English A2 for Chinese speakers, units 13 to 24, after a second reading. Unit 22 gives *gone* as the third form of *go* (in the version for Vietnamese speakers too) and says when to use *gone to* and *been to*, the lobster note links to the right page (in both versions), and the examples of units 16 and 24 no longer mix up 的时候 and 过.
