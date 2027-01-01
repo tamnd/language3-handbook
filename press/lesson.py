@@ -35,13 +35,23 @@ class Lesson:
     path: pathlib.Path
     head: dict
     blocks: list
+    places: list = dataclasses.field(default_factory=list)      # for an edition: the file and the line where each line comes from
+    strings: object = None                                      # for an edition: its strings, see edition.py
+
+    def at(self, line):
+        """The place of a line, as `file:line`."""
+        path, line = self.places[line - 1] if 0 < line <= len(self.places) else (self.path, line)
+        return f"{path}:{line}"
 
     def steps(self):
         return [b for b in self.blocks if b.kind == "step"]
 
 
 def read(path):
-    text = path.read_text(encoding="utf-8")
+    return unit(path.read_text(encoding="utf-8"), path)
+
+
+def unit(text, path):
     m = re.match(r"---\n(.*?)\n---\n", text, re.S)
     if not m:
         raise LessonError(f"{path}: the head between two lines --- is missing")

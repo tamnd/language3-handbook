@@ -146,8 +146,13 @@ def main(folders):
             continue
         for lesson in book.lessons:
             for line, message in faults(book, lesson) if folder not in others else ():
-                print(f"{lesson.path}:{line}: {message}")
+                print(f"{lesson.at(line)}: {message}")
                 count += 1
+            if lesson.strings and folder not in others:
+                lost = [f"{lesson.path}:1: no string for `{key}`, see {place}" for place, key in lesson.strings.missing]
+                old = [f"{lesson.path}:{line}: {text}" for line, text in lesson.strings.stale]
+                print(*lost, *old, sep="\n", end="\n" if lost or old else "")
+                count += len(lost) + len(old)
             unit = lesson.head["unit"]
             said = [(t["kind"], x["speaker"], x["text"]) for t in book.tracks.values() if t["id"].startswith(f"{unit:02}-") and t["kind"] in ("talk", "story", "song") for x in t["lines"]]
             other, first = sound.setdefault((book.target, folder.name, unit), (lesson.path, said))
