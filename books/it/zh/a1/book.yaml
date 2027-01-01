@@ -17,3 +17,7 @@ people:
   carmela: {name: Carmela, age: 58, voice: f3, about: "电影院是她的，咖啡吧也是她的。她说“马上回来”，可能是一分钟，也可能是一小时。什么电影她都看哭，还说那是过敏。"}
   rocco: {name: Rocco, age: 69, voice: m2, about: "放映员。谁也见不到他，只听得见墙上管子里的声音。他说自己永远是对的。"}
   ute: {name: Ute, age: 47, voice: f3, about: "游客，只在第 3 课出现一晚。她看票，一个字也不放过。"}
+  sconti: {name: Sconti, age: 45, voice: m2, about: "工程师，第 4 课起出场，随身带着卷尺。他很客气，咖啡不加糖。还没有人问过他在量什么。"}
+  madre: {name: Lin Mei, age: 52, voice: f3, about: "Wen 的妈妈，住在 Prato，打电话时练意大利语，也是见什么都要数一数。她最骄傲的是一位并不存在的女经理。"}
+  signora: {name: La signora, age: 63, voice: f3, about: "Futuro 的老观众。她管卖票的姑娘叫 Bene，回家时带走了一把比自己那把更漂亮的伞。"}
+  farmacista: {name: La farmacista, age: 41, voice: f3, about: "在广场边的药店工作。谁哪儿疼，她都知道，也很会保守秘密。"}

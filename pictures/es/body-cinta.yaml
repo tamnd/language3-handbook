@@ -1,0 +1,23 @@
+id: es/body-cinta
+file: body-cinta.svg
+title: 'Drawing: the tape'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 882
+height: 591
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the tape: an old cassette with a friendly face, whose two reels are its eyes.'
+  vi: 'Hình vẽ nét cuốn băng: cuốn băng cát xét cũ có khuôn mặt thân thiện, hai trục băng là hai con mắt.'
+  zh: 磁带（线条画）：一盘旧磁带，两个转轴像眼睛，带着友善的笑脸。
+people: 'no'
+language: es
+role: body
+mood: normal
+sha256: e3b4e4b9980ae764e49aba062ba178b1f825d07b28848167c782e778af82a5f5
+retrieved: '2027-01-01'

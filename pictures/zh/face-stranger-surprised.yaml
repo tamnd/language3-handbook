@@ -1,0 +1,33 @@
+id: zh/face-stranger-surprised
+file: face-stranger-surprised.svg
+title: 'Notionists: the foreigner with the parcel'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of a parcel with string
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the foreigner with the parcel: a man of about 35 with short light hair, a light moustache, a patterned hooded sweater and a parcel with string. The face is surprised.'
+  vi: 'Hình vẽ nét người nước ngoài có gói hàng: người đàn ông khoảng 35 tuổi, tóc sáng màu cắt ngắn, ria mép sáng màu, mặc áo nỉ có mũ, ôm một gói hàng buộc dây. Vẻ mặt ngạc nhiên.'
+  zh: 外国人（线条画）：三十五岁左右的男人，浅色短发，浅色小胡子，穿连帽衫，抱着一个用绳子捆好的包裹。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '52'
+  body: '24'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '05'
+sha256: 02cef906b6ea56f4065a61043a6c26a7405e7d7d540878744fcdaf56c5237d3f
+retrieved: '2027-01-01'

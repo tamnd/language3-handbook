@@ -39,8 +39,9 @@ def faults(book, lesson):
     if [b.args[0] for b in lesson.steps()] != list(SKILLS):
         yield 1, "a unit has the steps " + ", ".join(SKILLS) + " in this order"
     new = sum(1 for b in lesson.blocks if b.kind == "words" for x in b.lines if x.strip())
-    if not 8 <= new <= 18:
-        yield 1, f"{new} new words; a unit has 12 to 16"
+    most = {"B2": 20, "C1": 25}.get(book.level, 18)      # see the table in levels/README.md
+    if not 8 <= new <= most:
+        yield 1, f"{new} new words; a unit has 12 to {most}"
     if not 4 <= kinds["exercise"] <= 8:
         yield 1, f"{kinds['exercise']} exercises; a unit has five to seven"
     if book.target in TALL:

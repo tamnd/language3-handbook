@@ -1,0 +1,32 @@
+id: vi/face-duy
+file: face-duy.svg
+title: 'Notionists: Duy'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Duy: a man of about 33 with smooth black hair and a very clean white shirt with a tie, who holds a telephone and smiles politely.'
+  vi: 'Hình vẽ nét Duy: người đàn ông khoảng 33 tuổi, tóc đen chải mượt, áo sơ mi trắng tinh, thắt cà vạt, cầm điện thoại, cười lịch sự.'
+  zh: Duy（线条画）：三十三岁左右的男人，黑发梳得光滑，白衬衫非常干净，系着领带，拿着手机，礼貌地微笑。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '21'
+  body: '19'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: e27b9371d064af11bce6f70f3293754b8433a90d70b9182bbfeea52b9666f2cd
+retrieved: '2026-12-31'

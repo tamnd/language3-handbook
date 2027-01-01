@@ -1,0 +1,33 @@
+id: hi/face-plumber-happy
+file: face-plumber-happy.svg
+title: 'Notionists: the plumber'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a wrench; own drawing of a cloth
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the plumber: a man of 58 with very short hair, a thick black moustache, a cloth on his shoulder and a wrench. The face is happy.'
+  vi: 'Hình vẽ nét thợ sửa ống nước: người đàn ông 58 tuổi, tóc rất ngắn, ria mép đen rậm, vắt khăn trên vai, cầm cờ lê. Vẻ mặt vui.'
+  zh: 水管工（线条画）：五十八岁的男人，头发很短，留着浓密的黑胡子，肩上搭着一块布，拿着扳手。表情高兴。
+people: 'no'
+language: hi
+role: face
+mood: happy
+options:
+  hair: '60'
+  body: '14'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '10'
+sha256: 982c5d6294189280a27b6a6844a2cc30994894af94917ca93d9c1776555523d5
+retrieved: '2027-01-01'

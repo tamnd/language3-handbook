@@ -1,0 +1,33 @@
+id: fr/face-perrin
+file: face-perrin.svg
+title: 'Notionists: Madame Perrin'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a name tag; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Madame Perrin: a woman of 44 with black hair in a high knot, round glasses, a dark tie and a name tag, who looks for a long time before she speaks.'
+  vi: 'Hình vẽ nét bà Perrin: người phụ nữ 44 tuổi, tóc đen búi cao, đeo kính tròn, thắt cà vạt đen, đeo bảng tên, nhìn thật lâu rồi mới nói.'
+  zh: 佩兰女士（线条画）：四十四岁的女人，黑发高高盘起，戴圆眼镜，系黑领带，别着名牌，看了很久才开口。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: '29'
+  body: '20'
+  nose: '17'
+  brows: '12'
+  eyes: '04'
+  lips: '21'
+  glasses: '11'
+sha256: 9a454d625c3fa1bfcf50de446c6dbe5a24679f141c83a759459e289de2fafb94
+retrieved: '2027-01-01'
