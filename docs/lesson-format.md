@@ -82,7 +82,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `task Title` | normal text | a thing to do with real people |
 | `can` | `I can ... \| example` | the check at the end. The learner tries each line today, in 2 days and in 4 weeks. The examples go into the key |
 | `next` | normal text | one or two sentences about the next unit |
-| `sources` | normal text | the sources of facts and forms |
+| `sources` | normal text | the sources of facts and forms. The PDF and the EPUB do not print them: the small print below the contents names the folder of the book, where the reader finds them |
 
 An exercise has an instruction, items `1. ...`, and answers `= 1. ...`. The program puts the answers in the key at the end of the book. `bank: a / b / c` gives words to choose from. `listen: a / b / c` gives the text that the voice says, one for each item. If the learner answers aloud, or draws or does something, leave the items out: then the page has no lines to write on, and the key has one answer for each text. If all answers are short, the lines are short too. Each item has one answer that is right, or the key says that others are right too. Say why, if the reason is not clear.
 

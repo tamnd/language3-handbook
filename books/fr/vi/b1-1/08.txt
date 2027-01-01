@@ -1,0 +1,60 @@
+Complain, find another… => Phàn nàn, tìm đường khác, và nhận một câu trả lời thật
+deal with a cancelled train => xoay xở khi tàu bị huỷ
+link two actions with… => nối hai việc bằng *avant de*, *après*, *sans*
+ask an expert exact… => hỏi chuyên gia những câu thật chính xác
+You can eat while you walk. => Có thể vừa đi vừa ăn.
+You ask until when. => Bạn hỏi đến bao giờ.
+It's shut because of… => Đóng cửa vì đám cháy.
+You don't think that… => Bạn không nghĩ là anh ấy đúng.
+cancel => huỷ
+a strike => cuộc đình công
+instead of => thay vì
+a museum => bảo tàng
+to cancel => huỷ
+the way from one place… => quãng đường từ nơi này đến nơi kia
+to visit a place, not… => thăm một nơi, không phải thăm một người
+a shop window, a glass case => tủ kính, cửa kính bày hàng
+very old => rất cổ
+a specialist => chuyên gia trong một ngành
+to examine => xem xét kỹ
+to admit => thừa nhận
+a workshop => xưởng
+(oo-TEE) => (u-TI)
+a tool => dụng cụ
+to make => chế tạo, làm ra
+to cut into metal,… => khắc vào kim loại, gỗ hay đá
+(KRAHN) => (KRAⁿ)
+a notch => vết khía
+to have courage => can đảm, gan dạ
+(ay-KRAHN) => (ê-KRAⁿ)
+a screen => màn hình
+check => kiểm tra
+before => trước khi
+leaving => đi
+After *après*, the… => Sau *après*, việc thứ nhất đã xong: *après avoir mangé, après être arrivé*.
+*Dix-huit heures. Madame… => *Dix-huit heures. Madame Perrin travaille au musée. Elle examine la lettre dehors, sur un banc.* (un banc = ghế dài)
+old => cổ
+make => làm ra
+One small voice changes,… => Chỉ khác một âm nhỏ, mà thành cái điện thoại.
+*Le trajet a duré onze… => *Le trajet a duré onze heures. Vy regarde Hugo. Qu'est-ce qu'elle dit ?* (durer = kéo dài)
+Nothing => Không gì cả
+lift => ngước lên
+I like her => bác thích cô ấy
+Check before leaving! => Ông bà (*vous*) hãy kiểm tra trước khi đi!
+She left without saying… => Cô ấy đi mà không chào.
+After visiting the… => Thăm bảo tàng xong, chúng tôi đi ăn.
+The square of the strike => Quảng trường đình công
+_La Grève_ was a square… => _La Grève_ là một quảng trường bên sông ở Paris. Người không có việc đứng đó chờ việc. Ngày nay _faire grève_ là tạm bỏ việc đang có.
+Wikipédia, [Place de… => Wikipédia, [Place de l'Hôtel-de-Ville](https://fr.wikipedia.org/wiki/Place_de_Gr%C3%A8ve). Musée de l'Imprimerie, Lyon, [đóng cửa để sửa chữa](https://www.imprimerie.lyon.fr/en/edito/useful). Madame Perrin là nhân vật hư cấu.
+say what comes first => nói việc gì trước
+say what I did not do => nói việc gì đã không làm
+complain and ask for… => phàn nàn và xin trả lại tiền
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Avant partir, vérifie !
+yes: Avant de partir, vérifie !
+why: “Trước khi đi” có “khi”, tiếng Pháp có *de*. *Sans* thì không cần thêm gì: *sans payer*.
+:::
