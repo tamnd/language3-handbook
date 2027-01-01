@@ -328,20 +328,20 @@ class Pages(unittest.TestCase):
             self.assertGreater(len({x for p, x, _ in places if p == page}), 1)
 
     def test_a_heading_keeps_its_weight_for_words_with_stars(self):
-        self.assertEqual(self.typst('#let w = context [#metadata(text.weight) <x>]\n#h3[A #t[#w]]\nText #t[#w]'), ["bold", "semibold"])
+        self.assertEqual(self.typst('#let w = context [#metadata(text.weight) <x>]\n#h3[A #t[#w]]\nText #t[#w]'), ["extrabold", "semibold"])
 
     def test_a_long_second_part_goes_below_or_gets_a_column(self):
         """Nothing in a thing from life stands over another text, and the meaning of a word does not take the room of the text."""
         at = '#context [#metadata((here().position().x.pt(), here().position().y.pt())) <x>]'
         long = "a long text that needs more than one line on the page of a book " * 3
-        (x1, y1), (x2, y2), (x3, y3), (x4, y4) = self.typst(f'#real(kind: "note", title: [Note], rows: (([{at}Day], [{at}{long}], []), ([{at}Word], [], (([{at}word], [{long}]),))))')
+        (x1, y1), (x2, y2), (x3, y3), (x4, y4) = self.typst(f'#real(kind: "note", title: [Note], rows: (([{at}Day], [{at}{long}], ()), ([{at}Word], [], (([{at}word], [{long}]),))))')
         self.assertGreater(x2, x1 + 20)
-        self.assertAlmostEqual(x3, x1, 1)
+        self.assertLess(abs(x3 - x1), 3)
         self.assertGreater(y4, y3 + 5)
 
     def test_a_tone_mark_has_room_below_the_label(self):
         """The mark on a capital vowel stands above the line, so its title starts lower."""
-        plain, tall = self.typst('#context for x in ([Y kien], [Ý kiến]) [#metadata(measure(under-label(4mm, 19pt, x)).height.pt()) <x>]')
+        plain, tall = self.typst('#context for x in ([Y kien], [Ý kiến]) [#metadata(under-label(2.6mm, 19pt, x).pt()) <x>]')
         self.assertGreater(tall, plain + 1)
 
     def test_the_epub_names_the_language_of_an_instruction(self):

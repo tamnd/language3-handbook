@@ -687,17 +687,26 @@
 #let part(body) = { show heading: it => context big-type(26pt, fill: accent.get(), it.body); block(below: 6mm, heading(level: 1, body)) }
 // A part at the end of the book starts on the page of the part before it, if that page is nearly empty.
 #let next-part() = context if here().position().y > H * 0.4 { pagebreak(weak: true) } else { v(12mm) }
-#let last-part(body) = layout(room => if measure(block(width: room.width, body)).height > AREA * 0.8 { pagebreak(weak: true); body } else { block(above: 12mm, breakable: false, body) })
+#let last-part(body) = context if measure(block(width: FULL, body)).height > AREA * 0.8 { pagebreak(weak: true); body } else { block(above: 12mm, breakable: false, body) }
 #let answers(title: [], items: ()) = block(breakable: false, above: 3.6mm, below: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
 // The list of all words, in four columns. It fills the columns of a page before it goes on to the next page, and on the last page the columns are equal.
 #let wordlist(items: ()) = {
   set text(size: 8.6pt); set par(leading: 0.42em)
   let entry(x) = block(above: 0mm, below: 1.9mm, breakable: false, { text(weight: 700, size: 9.4pt, x.at(0)); if x.at(1) != [] { h(1mm); text(fill: quiet, x.at(1)) }; for (i, (m, u)) in x.at(2).enumerate() { if i > 0 [;]; h(1.4mm); m; h(1.4mm); context text(size: 7.4pt, weight: 700, fill: accent.get(), u) } })
   let wide = (FULL - 15mm) / 4; let many = items.len(); let air = 1.9mm
-  block(above: 6mm, below: 0mm, spacing: 0mm, context {
+  v(6mm, weak: true)
+  context {
     let high = items.map(x => measure(block(width: wide, entry(x))).height + air)
     // The ends of the four columns that start at word i, if each one has this room.
-    let fill(i, room) = range(4).map(_ => { let used = 0mm; while i < many and (used == 0mm or used + high.at(i) - air <= room) { used += high.at(i); i += 1 }; i })
+    let fill(from, room) = {
+      let ends = (); let k = from
+      while ends.len() < 4 {
+        let used = 0mm
+        while k < many and (used == 0mm or used + high.at(k) - air <= room) { used += high.at(k); k += 1 }
+        ends.push(k)
+      }
+      ends
+    }
     let (i, room) = (0, H - BOT - here().position().y)
     while i < many {
       let ends = fill(i, room)
@@ -711,5 +720,5 @@
       i = ends.last(); room = AREA
       if i < many { pagebreak() }
     }
-  })
+  }
 }
