@@ -1,0 +1,13 @@
+Jobs and places = Nghề và nơi chốn
+Jobs = nghề
+engineer = kỹ sư
+farmer = nông dân
+waiter = bồi bàn nam
+singer = ca sĩ
+manager = quản lý
+Places = nơi chốn
+country = đất nước
+world = thế giới
+company = công ty
+factory = nhà máy
+capital = thủ đô

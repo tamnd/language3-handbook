@@ -1,0 +1,13 @@
+Jobs and places = 职业和地方
+Jobs = 职业
+engineer = 工程师
+farmer = 农民
+waiter = 男服务员
+singer = 歌手
+manager = 经理
+Places = 地方
+country = 国家
+world = 世界
+company = 公司
+factory = 工厂
+capital = 首都

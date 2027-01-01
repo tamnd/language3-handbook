@@ -1,0 +1,14 @@
+Things and colors = 东西和颜色
+In my bag = 我的包里
+laptop = 笔记本电脑
+wallet = 钱包
+purse = 女士手提包
+pencil = 铅笔
+notebook = 笔记本
+In the office = 办公室里
+desk = 办公桌
+clock = 钟
+How it looks = 什么样子
+brown = 棕色
+yellow = 黄色
+dirty = 脏

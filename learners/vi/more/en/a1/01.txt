@@ -1,0 +1,13 @@
+More hellos = Thêm lời chào
+All day long = cả ngày
+hello = xin chào
+good afternoon = chào buổi chiều
+good evening = chào buổi tối (khi gặp)
+good night = chúc ngủ ngon (khi chia tay)
+goodbye = tạm biệt
+With this book = học với sách này
+easy = dễ
+difficult = khó
+sentence = câu
+repeat = nhắc lại
+correct = đúng

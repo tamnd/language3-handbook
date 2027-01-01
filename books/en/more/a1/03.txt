@@ -1,0 +1,23 @@
+# At the counter
+
+## Something sweet
+sweet (/swiːt/) | Iced coffee with milk is sweet.
+ice cream (/ˈaɪs ˌkriːm/) | two ice creams, please
+chocolate (/ˈtʃɑːklət/) | a hot chocolate
+cookie (/ˈkʊki/) | a cookie to go
+juice (/dʒuːs/) | a juice with no sugar
+
+## Menu and money
+menu (/ˈmenjuː/) | The menu, please.
+cash (/kæʃ/) | Cash is OK.
+cent (/sent/) | ninety cents
+credit card (/ˈkredɪt ˌkɑːrd/) | a new credit card
+change (/tʃeɪndʒ/) | Here's your change.
+
+? fill
+1. A hot ___, please. = chocolate
+2. That's two dollars and fifty ___. = cents
+3. It's two dollars. And here's your ___. = change
+4. Two hot ___ with my milk, please. = cookies
+5. Cash or ___? = credit card
+6. Three sugars? Your tea is very ___! = sweet

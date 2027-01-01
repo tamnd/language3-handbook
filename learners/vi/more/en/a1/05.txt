@@ -1,0 +1,13 @@
+The big family = Đại gia đình
+Family = gia đình
+grandfather = ông
+uncle = chú, bác trai, cậu
+aunt = cô, dì, bác gái
+cousin = anh chị em họ
+pet = thú nuôi
+Two people = hai người
+parent = bố hoặc mẹ
+married = đã kết hôn
+single = độc thân
+boyfriend = bạn trai
+girlfriend = bạn gái
