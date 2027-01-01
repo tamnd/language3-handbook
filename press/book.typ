@@ -56,7 +56,14 @@
 
 #let line-grey = rgb("#d5dade")
 #let pale(c, p) = color.mix((c, p), (white, 100% - p), space: rgb)
-#let big-type(size, fill: ink, body) = text(font: display, size: size, weight: 800, fill: fill, hyphenate: false, body)
+// The lines of a title stand close together. A letter with a mark above or below it (Ý, Ổ, ế, ệ) takes its real height, so the mark does not touch the line or the label next to it.
+#let with-marks(body) = {
+  show regex("[\\p{Lu}&&\\p{Latin}&&[^A-Z]]|[ấầẩẫắằẳẵếềểễốồổỗ]"): set text(top-edge: "bounds")
+  show regex("[ạặậẹệịọộợụựỵẠẶẬẸỆỊỌỘỢỤỰỴ]"): set text(bottom-edge: "bounds")
+  body
+}
+#let tight-type(size, fill: ink, body) = text(font: display, size: size, weight: 800, fill: fill, hyphenate: false, body)      // for the guide, where each page has its own room for the marks
+#let big-type(size, fill: ink, body) = tight-type(size, fill: fill, with-marks(body))
 #let small(body) = text(size: 7.9pt, body)
 
 // These two scripts have signs above and below the line, so a line needs more room below it: `deep` for each script. A text with exact edges keeps them.
@@ -109,7 +116,7 @@
 // A title with the code for the sound at its right side.
 #let headline(qr, body) = if qr == none { body } else { grid(columns: (1fr, 11mm), column-gutter: 3mm, align: horizon, body, qr) }
 
-#let h2(body, qr: none) = block(sticky: true, above: 8mm, below: 4mm, context big-type(20pt, fill: accent.get(), body))
+#let h2(body, qr: none) = block(sticky: true, above: 8mm, below: 4mm, { set par(leading: 0.36em); context big-type(20pt, fill: accent.get(), body) })
 #let h3(body) = block(sticky: true, above: 5mm, below: 3.4mm, { set par(leading: 0.3em); context big-type(13.5pt, fill: accent.get(), body) })
 
 // ---- The parts of a page
@@ -123,12 +130,6 @@
 #let label-of(unit, n) = std.label("u" + str(unit) + "-" + str(n))
 #let step(unit: 1, n: 0, skill: "listen", name: [], title: []) = ((kind: "step", unit: unit, n: n, skill: skill, name: name, title: title),)
 
-// The room between a small label and the title below it. A capital with a tone mark (Ý, Số, Ảnh) is higher than other letters, so the title goes down and the mark does not touch the label. Use it in a context.
-#let under-label(room, size, title) = {
-  let line(edge) = measure(text(font: display, size: size, weight: 800, top-edge: edge, bottom-edge: "baseline", title)).height
-  calc.max(room, line("bounds") - line("cap-height") + 2mm)
-}
-
 // The head of a step: one tile of colour with the icon, and the title on white paper.
 #let band-high(s, top) = if top { 31mm } else { 15mm }
 #let band(s, high, top: false) = {
@@ -140,7 +141,7 @@
     place(bottom + left, dy: -2mm, block(width: 12.6mm, height: 12.6mm, fill: k.at(0), align(center + horizon, icon(k.at(3), k.at(2), size: 9mm))))
     place(bottom + left, dx: 17mm, dy: -2mm, block(width: FULL - 17mm, height: 12.6mm, align(horizon, context {
       text(size: 8.6pt, weight: 700, fill: quiet, if s.n > 0 [#s.n #h(0.6mm) #s.name] else { s.name })
-      v(under-label(2.6mm, 19pt, s.title))
+      v(2.6mm)
       big-type(19pt, fill: k.at(1), s.title)
     })))
   })
@@ -369,9 +370,9 @@
     v(if stands { 9mm } else if volume != "" { 15mm } else { 11mm })
     fit(136pt, FULL, 80mm, x => big-type(x, fill: white, text(top-edge: "bounds", bottom-edge: "bounds", name)))
     v(9mm)
-    text(size: 23pt, weight: 700, title)
+    text(size: 23pt, weight: 700, with-marks(title))
     v(4mm)
-    text(size: 16pt, subtitle)
+    text(size: 16pt, with-marks(subtitle))
   }))
 })
 
@@ -397,11 +398,11 @@
     let above = block(width: FULL, {
       set par(leading: 0.28em, spacing: 0pt)
       text(size: 11pt, weight: 700, fill: c, name)
-      v(under-label(if tall-book.get() { 9mm } else { 5mm }, 44pt, title))
+      v(if tall-book.get() { 9mm } else { 5mm })
       show heading: it => big-type(44pt, fill: c, it.body)
       heading(level: 1, title)
       v(5mm)
-      text(size: 14pt, weight: 600, subtitle)
+      text(size: 14pt, weight: 600, with-marks(subtitle))
     })
     // The people stand on a line over the full page. The line goes up if the part below it needs more room.
     let high = calc.min(158mm, H - 12mm - 12mm - measure(block(width: FULL, below)).height)
@@ -739,9 +740,12 @@
   grid(columns: (1fr,) * across, column-gutter: GUT, row-gutter: gap, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (face, 1fr), column-gutter: 4mm, box(width: face, height: face, clip: true, fill: if p.face != none { white } else { pale(c, 20%) }, stroke: 1pt + ink, radius: 50%, image(if p.face != none { p.face } else { "icons/person.svg" }, width: face, height: face, fit: "cover")), { set par(leading: 0.45em); big-type(name, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: about, p.about) })) }))
 }
 // The contents and the people. They share one page if they have room there, and if not, the people have a page of their own. No list leaves a small rest for the next page.
-#let front(contents: [], people: [], units: (), items: ()) = context {
+#let front(contents: [], people: [], units: (), items: (), small: ()) = context {
+  // The small print at the foot of the last front page. The other front pages keep the same room free, so it always fits.
+  let foot = if small == () { [] } else { set text(size: 7pt, fill: quiet); set par(leading: 0.42em, spacing: 0.6em); block(width: FULL, stroke: (top: 0.4pt + line-grey), inset: (top: 2.4mm), small.join(parbreak())) }
+  let low = if small == () { 0mm } else { measure(block(width: FULL, foot)).height + 5mm }
   let part(title, body) = { block(spacing: 0pt, big-type(20pt, fill: accent.get(), title)); v(5mm, weak: false); block(spacing: 0pt, width: 100%, body) }
-  let fits(body) = measure(block(width: FULL, body)).height <= AREA - 1mm
+  let fits(body) = measure(block(width: FULL, body)).height <= AREA - 1mm - low
   let split(xs, k) = xs.chunks(calc.max(1, calc.ceil(xs.len() / k)))
   // The first form that has room, on as few pages as possible.
   let set-on-pages(title, xs, forms) = {
@@ -755,9 +759,10 @@
   }
   for form in ("wide", "pair") {
     let all = { part(contents, toc(units, form)); if items != () { v(10mm, weak: false); part(people, cast(items)) } }
-    if fits(all) { return all }
+    if fits(all) { return all + place(bottom + left, foot) }
   }
   (set-on-pages(contents, units, ("wide", "high", "pair", "tight").map(form => some => toc(some, form))) + set-on-pages(people, items, (if items.len() < 5 { ("one",) } + ("large", "middle", "small")).map(form => some => cast(some, form: form)))).join(pagebreak())
+  place(bottom + left, foot)
 }
 #let part(body) = { show heading: it => context big-type(26pt, fill: accent.get(), it.body); block(below: 6mm, heading(level: 1, body)) }
 #let answers(title: [], items: ()) = block(breakable: false, spacing: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
@@ -790,7 +795,7 @@
 }
 
 // The end of the book: the key in three columns, the list of all words in four, and a last part. A part starts on the page of the part before it if that page is nearly empty, or if the whole part has room there. It measures all parts, and does not ask for a place, because the numbers of the pages need the rounds of Typst.
-#let back-pages(key: [], answers: (), words: [], items: (), last) = context {
+#let back-pages(key: [], answers: (), words: [], items: ()) = context {
   let low(body) = block(width: FULL, spacing: 0mm, { body; v(6mm) })
   let high(body) = measure(block(width: FULL, body)).height
   let small(body) = { set text(size: 8.6pt); body }
@@ -801,6 +806,4 @@
     let (pages, used) = in-columns(k, gutter, y + high(low(head)), xs.map(x => (x.at(0), small(x.at(1)))))
     low(head); pages; y = used
   }
-  if last != [] { if y + 12mm + high(last) < AREA { v(12mm) } else { pagebreak() } }
-  last
 }

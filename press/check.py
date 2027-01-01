@@ -19,6 +19,7 @@ from .script import TALL, faults as typing
 from .tracks import lines_of, spoken
 
 REAL = ("sign", "menu", "chat", "ticket", "note")
+LINES = set("about base charts colour cover english learner level lines name narrator own_name people readings state subtitle target title".split())      # the lines of book.yaml
 EVERY = ("talk", "words", "exercise", "story", "culture", "task", "can", "next", "write")
 
 
@@ -263,6 +264,9 @@ def main(folders):
             print(f"check: {folder} has no word page for the units {', '.join(sorted(pages - own))}: their meanings are not in {more.files(folder, book.learner)[1]} yet")
         for x in sorted(own - pages) if folder not in others else ():
             print(f"{more.files(folder, book.learner)[1] / x}.txt: there is no word page {x}")
+            count += 1
+        for name in sorted(set(book.head) - LINES) if folder not in others else ():
+            print(f"{folder}/book.yaml: no program reads the line `{name}`")
             count += 1
         for lesson in book.lessons:
             for line, message in faults(book, lesson) if folder not in others else ():

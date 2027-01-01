@@ -26,3 +26,9 @@ people:
   henrique: {name: Henrique Falcão, age: 47, voice: m3, about: "Veio de São Paulo com uma camisa cara e uma pasta fina. Diz infelizmente antes das frases que doem."}
   duarte: {name: Duarte, age: 46, voice: m1, about: "Tem um restaurante em Lisboa. Procura jornais velhos entre o almoço e o jantar."}
   arlindo: {name: Arlindo, age: 27, voice: m2, about: "Estuda em Maputo. Trabalha à noite em uma hemeroteca e perdeu o último ônibus por causa de um recorte."}
+  zuleide: {name: Dona Zuleide, age: 80, voice: f3, about: "Aos dezesseis anos, lia o folhetim em voz alta na calçada. Lembra-se de tudo, e o jornaleiro ainda lhe deve dois jornais."}
+  gisele: {name: Gisele, age: 41, voice: f1, about: "Veio de Porto Alegre para salvar a parede. Conhece papel, cola e fungo. Agora conhece também a sopa."}
+  ivete: {name: Ivete, age: 52, voice: f3, about: "Bibliotecária há vinte anos. Fala baixo até na rua. Sabe onde está cada rolo de filme."}
+  orlando: {name: Seu Orlando, age: 87, voice: m3, about: "Come no canto, todos os dias. Lê a parede sem um sorriso. Ninguém sabe por quê."}
+  gilvan: {name: Gilvan, age: 50, voice: m1, about: "Correspondente de um jornal do Recife. Uma história sem foto é, para ele, meia boa notícia."}
+  taina: {name: Tainá, age: 28, voice: f2, about: "Atriz do Rio. Já fez uma árvore, uma médica e uma porta. Agora quer ser a mulher do guarda-chuva."}

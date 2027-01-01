@@ -92,6 +92,6 @@ Each part of a book keeps its own licence. The first page of each book names the
 | The course in a course book: the units, the key and the other parts that come from [language3-courses](https://github.com/tamnd/language3-courses) | CC BY-SA 4.0 ([LICENSE of language3-courses](https://github.com/tamnd/language3-courses/blob/main/LICENSE)) |
 | The programs | MIT ([LICENSE-CODE](LICENSE-CODE)) |
 
-So you can use the data of a course for money, but not the chapters under CC BY-NC-SA 4.0. A course book of the first form has both, one after the other. Each picture keeps the licence that the list at the end of the book gives.
+So you can use the data of a course for money, but not the chapters under CC BY-NC-SA 4.0. A course book of the first form has both, one after the other. Each picture keeps the licence that the small print below the contents gives.
 
 The licence of the Sindarin text does not cover the words and names from the works of J.R.R. Tolkien. The word data is from [Eldamo](https://pfstrack.github.io/eldamo/) by Paul Strack, under CC BY 4.0. The first page of each Sindarin book gives this licence and this credit.
