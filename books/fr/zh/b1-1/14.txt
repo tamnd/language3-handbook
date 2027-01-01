@@ -1,0 +1,52 @@
+Say what would happen,… => 说会发生什么，再掂量两边的道理
+say what would happen if => 说如果这样，就会怎么样
+give arguments for… => 说出赞成和反对的理由
+join your sentences… => 写意见时，把句子连起来
+Only one page is missing. => 只差一页。
+I have no idea. => 我一点儿也不知道。（*idée*）
+I've got neither time… => 我没有时间，也没有钱。
+I don't think that… => 我觉得这不是希腊文。
+wet => 湿的
+on the other hand => 可另一方面
+and yet => 然而，可是
+a meeting => 会，会议
+an argument => 理由，论据
+an advantage => 好处
+a disadvantage => 坏处
+to vote => 投票
+the majority => 多数
+to decide => 决定
+to suggest => 提议
+to belong to => 属于
+what the past has left us => 遗产，前人留下的东西
+besides => 再说
+what's more => 而且，还
+in spite of => 尽管，不顾
+If => 如果
+we sold => 我们卖掉
+the letter => 信
+we'd have => 就会有
+a roof => 一个屋顶
+After *si*, the tense… => *Si* 后面用描写画面的时态：*on vendait*。另外半句用 *-rait*。
+If it rains, we stay.… => 下雨的话，我们就留下。（可能真会下。）
+If it rained, we'd… => 要是下雨，我们就会留下。（天正蓝着呢。）
+belong to => 属于
+Never join after *et*.… => *Et* 后面从来不连读。*Quand* 后面能听到一个 *t*。
+A 3 that is too small => 一个太小的 3
+If I had a garden,… => 我要是有花园，就会养只猫。（*avoir un chat*）
+He's working in spite… => 尽管有罢工，他还在工作。
+This bicycle belongs to me. => 这辆自行车是我的。（*appartenir*）
+One weekend with open doors => 开门的周末
+Each September, _les… => 每年九月的 _les Journées du patrimoine_（遗产日），平时不开放的建筑都打开门。法国从 1984 年开始办。
+say what would happen => 说会发生什么
+turn a sentence round => 把话转过来
+say whose it is => 说东西是谁的
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Si j'ai le temps, je viendrais.
+yes: Si j'avais le temps, je viendrais.
+why: 中文“如果我有时间”，真有没有，“有”字都一样。法语里不是真的，*si* 后面就用 *j'avais*。
+:::

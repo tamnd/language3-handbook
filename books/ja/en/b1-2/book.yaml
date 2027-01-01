@@ -1,0 +1,20 @@
+name: ja-from-en-b1-2
+target: ja
+learner: en
+level: B1
+own_name: 日本語
+title: Japanese for English speakers
+subtitle: The wall in the north
+state: draft
+cover: cover
+about: "Emma is in the north, in a village with 38 houses and one bath. The page asks you in Japanese, as in the book before. From unit 4 on, one line in each unit stands in the steam, and a part of it is gone. You say what stood there. The village, its bath, its school and its people are our invention."
+people:
+  emma: {name: Emma, age: 30, voice: f1, about: "*エマ*. She painted the sea on a wall in Tokyo. Now she has to paint in the north, and she says *はい* to everything else first."}
+  sasaki: {name: Sasaki, age: 71, voice: m3, about: "*{佐々木|ささき}さん*. He keeps the bath and speaks for the village. He finds all things interesting."}
+  toshi: {name: Toshi, age: 66, voice: f2, about: "*{菊池|きくち}トシさん*. She invited Emma. She decides for the village first and tells the village later."}
+  makoto: {name: Kikuchi, age: 67, voice: m2, about: "*{菊池誠|きくちまこと}さん*. He helps everybody, and he says that it was somebody else."}
+  okami: {name: Kikuchi, age: 58, voice: f3, about: "*{菊池|きくち}さん*. She has the inn. Nothing surprises her."}
+  risa: {name: Lisa, age: 25, voice: f3, about: "*リサ*. She studies in Tokyo and looks for work. She learns each sentence by heart."}
+  tanaka: {name: Tanaka, age: 72, voice: f2, about: "*{田中|たなか}さん*. The bathhouse in Tokyo is hers. She sees well now, also through the telephone."}
+  kameda: {name: Kameda, age: 79, voice: m3, about: "*{亀田|かめだ}さん*. He is a doctor, and he has his old shoes back."}
+  mori: {name: Mori, age: 75, voice: m2, about: "*{森|もり}さん*. He says one word. This time it has two meanings."}
