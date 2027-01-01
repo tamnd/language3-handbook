@@ -1,1 +1,0 @@
-- Changed: units 1 to 12 of the second Portuguese book for English speakers, after a second reading: the joke with the name of Hải now has the paper that it needs, each word stands before the exercise that asks for it, three clues have one clear answer, and *perder o ônibus* is "miss the bus".

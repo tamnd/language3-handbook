@@ -1,1 +1,0 @@
-- Fixed: units 7 to 18 of the first Chinese B1 book for English speakers have the corrections of a second reader: the rule of *除了* with *也*, a model text that shows its own pattern, two answers in the key, a story whose sums agree, and help for words that no unit taught.
