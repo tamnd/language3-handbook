@@ -1,0 +1,1 @@
+- Fixed: Latin B2, units 1 to 12, after a second reading. A key in unit 7 was wrong: a second word fits the verse too. Conditions now have the future in both halves, *parietis* and *sponte* have a short vowel, and Facundus says his last two words of the day to the mule. Unit 12 has a new title, *Nēmō rogāvit*, which keeps its secret.
