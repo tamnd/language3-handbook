@@ -1,0 +1,2 @@
+- Added: units 7 to 18 of Korean B1, book 1, for English speakers: a child's shoe behind the wallpaper, 313 signatures, and a letter that was read fourteen years late.
+- Changed: this book is now an edition of Korean B1 for Vietnamese speakers, with only its own strings. Units 1 to 6 have the same text as before.
