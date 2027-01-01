@@ -117,3 +117,4 @@ word-sinmun: {show: "an icon: a newspaper", search: [icon]}
 word-jeogeoyo: {show: "an icon: a pencil", search: [icon]}
 word-hwasalpyo: {show: "an icon: a sign for the way", search: [icon]}
 face-son: {show: "a drawn woman of 41, Korean, shoulder length hair, round glasses, a dark green jacket, a pile of paper in her arms, a very polite smile", search: [drawing]}
+face-radio: {show: "a drawn small old radio with a round dial and a handle, seen from the front", search: [drawing]}
