@@ -143,7 +143,7 @@ near => 近
 far => 远
 The same road as 近. => 里面是“袁”，不是“元”。
 *遠い = far* => 遠い = 远
-*こっち = here, on my side* => こっち = 我这边
+here, on my side => 我这边
 You are somewhere => 你在一个地方
 What can you see, hear… => 在那儿看得见什么，听得见什么，能做什么？
 With and without fog => 有雾，没有雾

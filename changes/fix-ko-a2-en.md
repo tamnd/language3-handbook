@@ -1,0 +1,2 @@
+- Changed: Korean A2 for English speakers. Friends speak with short forms (*don't*, *it's*) where the Korean has no *요*, 63 lines and prompts are clearer, and the keys of the checks name the unit to read again.
+- Fixed: Korean A2, all versions. Unit 5 leads to the telephone call of unit 6, and *어젯밤* in unit 8 is one word.

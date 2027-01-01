@@ -1,0 +1,23 @@
+id: km/word-chhneah
+file: word-chhneah.svg
+title: 'Phosphor: trophy'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a cup for the winner.'
+  vi: 'Biểu tượng: chiếc cúp.'
+  zh: 图标：奖杯。
+people: 'no'
+language: km
+role: icon
+sha256: 017abd6ed8a5fa8be9e11f928dfe8ca1b49ca34e31f1abc90c344a705500a57e
+retrieved: '2027-01-01'
