@@ -10,8 +10,7 @@ Nobody is allowed in here. => Chỗ này cấm vào.
 *Il mio tema non ha un finale.* => il tema = bài văn
 *Come il copione.… => gliel'hai detto? = cháu nói với cô ấy chưa?
 *No. Glielo dici tu?* => glielo dici tu? = bác nói hộ cháu nhé?
-*Io? Diglielo tu!* => diglielo tu! = cháu tự đi mà nói!
-*La professoressa dice… => la professoressa = cô giáo
+*La professoressa dice che il tema è bello, ma non finisce.* => la professoressa = cô giáo
 the mark (1 to 10;… => điểm (thang 10, từ 6 là đạt)
 the essay => bài văn
 the teacher, after… => thầy cô từ cấp hai trở lên

@@ -9,7 +9,6 @@ You have read three… => Bạn đọc được ba trang rồi.
 Give your view on the… => Theo bạn, cái mũ của bá tước thế nào?
 *Ogni sera un uomo… => un uomo = một người đàn ông; da solo = một mình
 *È un mistero, per… => un anno intero = suốt cả năm
-*Penso che sia per la moglie.* => sia = là, khi chỉ là ý mình; la moglie = vợ
 *Per me sono due ladri.… => un ladro = tên trộm; rubare = lấy trộm
 the plot => cốt truyện
 (pehr-soh-NAHD-joh) => (pêr-xô-NAJ-jô)
@@ -21,6 +20,7 @@ the customer => khách hàng
 (skoh-noh-SHOO-toh) => (xkô-nô-SU-tô)
 the stranger => người lạ
 (MOH-lyeh) => (MÔL-liê)
+is => là
 the wife => vợ
 (VEH-doh-voh) => (VÊ-đô-vô)
 widowed => goá vợ, goá chồng
@@ -38,7 +38,7 @@ for his wife => cho vợ
 *È* knows. *Sia* only thinks. => Biết chắc thì nói *è*. Chỉ nghĩ thế thì nói *sia*.
 I think you're right. => Tôi nghĩ bạn đúng.
 I think I'm right. => Tôi nghĩ mình đúng.
-*Il personaggio non ha… => il personaggio = nhân vật; neanche un nome = đến cái tên cũng không
+*Il personaggio non ha neanche un nome.* => il personaggio = nhân vật; neanche un nome = đến cái tên cũng không
 *È vedovo. Ne sono convinta!* => vedovo = goá vợ; ne sono convinta = tôi tin chắc thế
 *Io sospetto di lui.* => sospetto di lui = tôi nghi ông ta
 *Recito io!… => recito io = để em đóng

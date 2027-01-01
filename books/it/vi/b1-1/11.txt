@@ -6,7 +6,7 @@ A newspaper: a star,… => Báo viết: một ngôi sao, thứ Bảy, nghe nói 
 Your friend has a cough.… => Bạn của bạn bị ho. Khuyên anh ấy một câu.
 Old hats are sold here. => Ở đây bán mũ cũ.
 You want him to speak. => Bạn muốn anh ấy nói.
-*Chi è la persona a… => a cui pensi di più = mà bạn nghĩ đến nhiều nhất
+*Chi è la persona a cui pensi di più?* => a cui pensi di più = mà bạn nghĩ đến nhiều nhất
 *Beh, mia madre. È la… => con cui ho litigato = mà tôi đã cãi nhau
 *Nessuno. Un attimo ... L'uomo… => di cui non so niente = mà tôi chẳng biết gì về ông ấy
 *Un regista, a cui dovevo… => a cui dovevo dire = mà tôi phải nói với ông ấy
