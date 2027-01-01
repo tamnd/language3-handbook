@@ -1,0 +1,66 @@
+Look after somebody… => 照顾一个不要人照顾的人
+talk about an illness… => 跟医生谈病情
+say what must happen… => 说什么事要赶紧做，为了什么
+calm somebody who worries => 让着急的人放心
+You knew the end after… => 看了一分钟，你就知道结局了。
+You would write a happy ending. => 要是你，就写个大团圆结局。
+Your neighbour: you… => 你的邻居：你常跟她聊天。
+He has to come. Use… => 他非来不可。用 *bisogna*。
+*Trentanove e due! Da… => trentanove e due = 39.2 度; da quanto tempo ...? = 多久了？
+*Tre giorni! Perché non… => non ce l'ha detto = 没告诉我们
+*Bisogna ricoverarlo, prima… => ricoverare = 送进医院; peggiorare = 加重
+*Ma io filmo perché resti… => perché resti qualcosa = 好留下点什么
+to take into hospital => 让……住院
+to get worse => 加重，变坏
+(VEE-zee-tah) => (VI-zi-ta)
+the visit; the examination => 探望；看病，检查
+(SEEN-toh-moh) => (SIN-to-mo)
+the symptom => 症状
+the (blood) pressure => 血压；压力
+the treatment, the care => 治疗，照料
+to get better => 好转
+(DEH-boh-leh) => (DE-bo-le)
+weak => 虚弱的，弱的
+(reh-ZEES-teh-reh) => (re-ZIS-te-re)
+to hold out, to resist => 撑住，坚持
+the recovery, the weeks after => 病后休养
+to worry => 担心
+to calm, to reassure => 让人放心，安慰
+to bear, to stand => 忍受
+(FRAH-jee-leh) => (FRA-ji-le)
+fragile => 易碎的，脆弱的
+call the doctor => 叫医生
+before => 趁……之前
+he gets worse => 他病情加重
+*Perché dorme* is a… => *Perché dorme* 是“因为他在睡”。*Perché dorma* 是“好让他睡”。
+Tell me, Nico! => 告诉我，Nico！
+Tell me, doctor! => 请告诉我，医生！
+*No, peggiora. Gli ho… => gli ho portato = 我给他端去了
+*È un sintomo grave.* => il sintomo = 症状; grave = 严重的
+*Non preoccupatevi! La… => la pressione = 血压; resiste = 他撑得住
+In a short order the… => 命令句后面多了 *-lo*、*-ne*，重音还在动词原来的地方，不往后挪。
+All the names => 所有人的名字
+*"Grazie, Carmela. Buonanotte,… => spegnere = 关掉; riuscire a = 能做到
+*"Signor conte, e io?",… => chi sono? = 我是谁？
+*Il conte ci ha pensato.… => ci ha pensato = 想了想; la caramella = 糖果
+Call me before it gets… => 趁还没加重，给我打电话。（*tu*）
+He's working, even… => 他虽然虚弱，还是在工作。
+I can't stand this noise. => 这噪音我受不了。
+Don't worry! (*Lei*) => 您别担心！（*Lei*）
+He must have a fever. => 他大概发烧了。
+She's a doctor I trust. => 她是一位我信得过的医生。
+The doctor for the night => 夜里的医生
+At night and on Sundays,… => 夜里和星期天，有些病等不到第二天早上，可以找 *guardia medica*。急救不归他们管。
+do it in time => 说趁早做
+say what I do it for => 说我这样做是为了什么
+calm somebody => 让人放心
+Italian Wikipedia, [Guardia medica](https://it.wikipedia.org/wiki/Guardia_medica). => 意大利语维基百科：[Guardia medica](https://it.wikipedia.org/wiki/Guardia_medica).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Anche se è debole, ma lavora.
+yes: Anche se è debole, lavora.
+why: “虽然……但是……”，中文要一对。意大利语前面有了 *anche se*，后面就不再说 *ma*。
+:::

@@ -1,0 +1,70 @@
+Tell one long evening… => 用你会的各种过去时，讲一个漫长的晚上
+say what you do if… => 说如果真发生了某事，你怎么办
+put three kinds of… => 在一个故事里用上三种过去时
+hold your breath in Italian => 用意大利语屏住呼吸
+At last you found the keys. => 你总算找到了钥匙。
+Who ate the cake? Admit it. => 蛋糕谁吃的？承认吧。
+It has to rain. => 非下雨不可。
+Tell me now. Later… => 现在就告诉我，再晚就来不及了。
+*Se non piove, ho tre tubi… => il tubo = 管子; niente acqua = 没有水
+*La batteria è al dodici… => la batteria = 电池
+*Basta per un ciak.* => basta per = 够……用; il ciak = 拍一条
+*Se sbagli, sbaglia bene.* => sbaglia! = 你就错吧！
+*Zitti! Tuona!* => zitti! = 别出声！; tuonare = 打雷
+the battery => 电池
+to thunder => 打雷
+the lightning, the flash => 闪电
+(skohp-PYAH-reh) => (skop-PIA-re)
+to burst, to break out => 爆开，突然爆发
+to get wet => 淋湿
+(skah-ree-KAHR-see) => (ska-ri-KAR-si)
+to run down, to go flat => 没电
+the sign => 牌子
+to concentrate => 集中精神
+to improvise => 临场发挥
+the breath => 呼吸，一口气
+to hold your breath => 屏住呼吸
+(eh-zee-TAH-reh) => (e-zi-TA-re)
+to hesitate => 犹豫
+at the last moment => 在最后一刻
+(ZVOHL-tah) => (ZVOL-ta)
+the turning point => 转折点
+if => 如果
+it rains => 下雨
+we film => 我们就拍
+Never *-rebbe* after *se*. => *Se* 后面绝不用 *-rebbe*。
+It had been thundering… => 雷已经打了一个小时。
+Pina had already given up. => Pina 早就放弃了。
+Then the storm broke. => 然后暴风雨来了。
+How it was, what was… => 当时什么样，之前什么已经结束了，后来发生了什么。
+*La luce è pronta, dietro… => dietro le gocce = 在雨滴后面
+*Zia, concentrati!* => concentrati! = 集中精神！
+*Se esito, non aiutatemi.… => esitare = 犹豫
+*Silenzio! Motore! Azione!* => motore! = 开机！; azione! = 开始！
+Before the comma the… => 逗号前声音往上走，逗号后往下落。*Se* 念得轻。
+One word => 一个词
+*Carmela esitava. Era il… => il suo solito respiro = 她老习惯的那一口气; trattenere il fiato = 屏住呼吸
+*Pioveva. Dietro le gocce… => tremare = 发抖
+*Un regista di undici anni… => per la prima volta = 第一次
+*"Buona la prima!"* => buona la prima! = 一条就过！
+If it thunders, we'll… => 如果打雷，我们就进屋。
+I got wet at the last moment. => 最后一刻我淋湿了。
+The battery had already… => 那时候电池已经没电了。
+Everybody was holding… => 大家都屏住了呼吸。
+Don't hesitate! (*tu*) => 别犹豫！（*tu*）
+The sign was torn by… => 牌子被猫撕破了。
+Count the storm => 数一数雷雨有多远
+Light is fast, and… => 光快，声音慢。从 *lampo* 数到 *tuono*，也就是从闪电数到雷声。三秒大约是一公里。要是零秒，就别数了。
+say what happens if => 说如果……就怎么样
+tell how it was, and… => 说当时怎么样，后来又怎么了
+say what was over before => 说之前什么已经结束了
+Italian Wikipedia, [Fulmine](https://it.wikipedia.org/wiki/Fulmine), [Tuono](https://it.wikipedia.org/wiki/Tuono). => 意大利语维基百科：[Fulmine](https://it.wikipedia.org/wiki/Fulmine), [Tuono](https://it.wikipedia.org/wiki/Tuono).
+
+@ core examples 1
+
+@ after examples 1
+::: mistake
+no: Quando sono uscito, piove forte.
+yes: Quando sono uscito, pioveva forte.
+why: “我出门的时候，雨下得很大”，中文的“下”不变。意大利语讲过去的事，*piovere* 也要放到过去。
+:::
