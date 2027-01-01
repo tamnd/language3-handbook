@@ -1,1 +1,2 @@
 - Added: the plan of Korean C1, two books of 16 units about an old film without sound, and the question who may speak for somebody who cannot be heard.
+- Added: Korean C1, book 1, units 1 to 4. Eight rusty cans, the smell of vinegar, the first showing, and a teacher who reads lips. Instructions and keys are in Korean, glosses in English.
