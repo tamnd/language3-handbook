@@ -128,3 +128,12 @@ say that I try => nói mình đang cố
 ask somebody to stop => bảo ai đó thôi đi
 say how => nói làm thế nào
 A ball, a plan, and… => Khiêu vũ, kế hoạch, và thứ ba có giông.
+
+@ core say 1
+
+@ say 1
+::: say
+*Homme* như _o_, *môme* như _ô_. *Bon* thì cho hơi ra mũi, và không đọc _n_.
+un homme | un môme
+bonne | bon
+:::

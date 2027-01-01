@@ -128,3 +128,12 @@ say that I try => 说自己在努力
 ask somebody to stop => 叫人别再做
 say how => 说怎么做
 A ball, a plan, and… => 一场舞会，一个计划，星期二有雷雨。
+
+@ core say 1
+
+@ say 1
+::: say
+*Môme* 的嘴唇比 *homme* 更圆、更小。*Bon* 从鼻子出来，舌头不碰上面。
+un homme | un môme
+bonne | bon
+:::
