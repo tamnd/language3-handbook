@@ -1,1 +1,0 @@
-- Added: units 7 to 12 of the sixth English course for Vietnamese speakers (B2, part 2). The film people come, a dog has an agent, a company wants its name on a fast child, and Linh defends a man against a rumor.

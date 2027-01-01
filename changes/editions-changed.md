@@ -1,1 +1,0 @@
-- Added: `python -m press.edition --changed COMMIT` finds the strings of editions whose text in the core changed after the sign `…`, and the CI runs it for each pull request.

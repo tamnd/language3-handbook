@@ -1,2 +1,0 @@
-- Added: units 11 to 20 of the Latin book for Vietnamese speakers, `la-from-vi-a1`: from the way to the harbour to the white raven. The book now has all its units. The dialogues, stories and words are those of the main version. The tips, sound pairs, exercises and culture are new for this reader.
-- Added: a new book, `la-from-vi-a2`, Latin A2 for Vietnamese speakers, units 1 to 6: from the forgotten pot to the school of Clēmēns. The dialogues, stories and words are those of the main version. The tips, exercises and culture are new for this reader.

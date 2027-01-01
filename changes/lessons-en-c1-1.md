@@ -1,1 +1,0 @@
-- Added: the plan for English level C1, and units 1 to 4 of its first book, written in English with Vietnamese only for the meanings of words.

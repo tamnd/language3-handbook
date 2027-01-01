@@ -1,3 +1,0 @@
-- Added: units 7 to 20 of the second Sindarin book for Vietnamese and Chinese speakers, `sjn-from-vi-f2` and `sjn-from-zh-f2`. They are editions: each unit has only its strings, and its own notes on sounds and word order.
-- Added: nine shared strings for exercises in `learners/vi/words.txt` and `learners/zh/words.txt`.
-- Fixed: the word `tolothen` in unit 19 of the second Sindarin book for English speakers shows its star at the right place.

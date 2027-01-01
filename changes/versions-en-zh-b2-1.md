@@ -1,2 +1,0 @@
-- Added: units 1 to 6 of the fifth English course (B2, part 1) for Chinese speakers: a data center on the farm, a daughter whose name nobody knows, 300 bowls, a secret on the bus, two commas, and a debate on the wrong side.
-- Fixed: the gloss of *corn* in unit 2 of the first English B2 book for Vietnamese speakers was read as the name of a picture, so the page did not show it.

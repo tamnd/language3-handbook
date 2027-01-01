@@ -1,1 +1,0 @@
-- Changed: One process checks all EPUB files, and this takes less than half of the time.

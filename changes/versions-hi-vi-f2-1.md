@@ -1,1 +1,0 @@
-- Added: units 1 to 12 of the second Hindi book for Vietnamese speakers.

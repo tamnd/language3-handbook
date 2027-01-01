@@ -1,1 +1,0 @@
-- Added: units 13 to 24 of the second Latin book for Chinese speakers, `la-from-zh-a2`: a dress, a dance without words, a broken wheel, a lost raven, a stone with a name, the blue door, hard letters, the last ship and the Saturnalia. The dialogues, stories and words are those of the main version. The tips, sound pairs, exercises and culture are new for this reader.

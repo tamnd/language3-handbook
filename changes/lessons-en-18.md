@@ -1,1 +1,0 @@
-- Added: English for Vietnamese speakers, the first B2 book, units 13 to 18: one page that two sides find unfair, a talk about forty thousand cats, a mill that one man has concealed for twenty years, an agreement at two in the morning, an opinion without a vote, and a test of the whole book.

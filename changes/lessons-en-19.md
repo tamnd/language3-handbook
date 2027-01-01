@@ -1,2 +1,0 @@
-- Added: the sixth English course for Vietnamese speakers (B2, part 2), units 1 to 6. Linh's story is printed, a producer wants to film it, and she gives up money for one sentence.
-- Changed: from level B2 on, the title of a story can stand without a translation, and the instructions can be in the language of the course. So one lesson text is right for all learners.

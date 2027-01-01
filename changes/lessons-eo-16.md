@@ -1,2 +1,0 @@
-- Added: the plan of Esperanto B2, two books, with the first one in detail.
-- Added: *Who said it first?*, the fifth book of Esperanto for English speakers, with units 1 to 6 of 18.

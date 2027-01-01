@@ -1,1 +1,0 @@
-- Added: units 1 to 6 of the second Sindarin book for Vietnamese and Chinese speakers, `sjn-from-vi-f2` and `sjn-from-zh-f2`. The story, the Sindarin lines and the twelve lines on the wall are the same as in the English book, and the tips, the exercises and the culture notes are those of these learners.

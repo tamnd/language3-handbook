@@ -1,1 +1,0 @@
-- Changed: the level, for example A1, is now the largest word on the cover. The number of the book stands below the name of the author.

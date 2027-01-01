@@ -1,1 +1,0 @@
-- Changed: a second reading of units 1 to 6 of the third Japanese book (level B1, for English speakers) gave 29 points, and all are in. To say no to overtime the learner now uses words that he knows, and not the hard *お断りします*. Two listening questions ask only for what the voice says. Two jokes of the story no longer come a page too early.

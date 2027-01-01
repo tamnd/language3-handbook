@@ -1,1 +1,0 @@
-- Changed: *The first page*, the second B1 book of Esperanto for English speakers, after a second reading: *tio* and not *ĝi* stands for a whole sentence, the rule for *vidus* and *estus vidinta* is right now, the recall of unit 8 asks only for words that the book taught, and eight more words have a gloss.

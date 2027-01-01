@@ -1,1 +1,0 @@
-- Fixed: Hindi F1 in all three versions: tasks without a photo, old words in the last exercise of unit 6, and new sound pairs in units 11, 16 and 17.

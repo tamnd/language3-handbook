@@ -1,1 +1,0 @@
-- Added: Units 1 to 8 of the second Korean book for English speakers, "The first letter". The dialogues, the stories and the word lists are the ones of the Vietnamese version. New here: mistakes that English speakers make ("This is Mai" on the phone, "the cat is sitting", "do not have to"), why size 66 is 66, and the long way of two words for bread and for a job.

@@ -1,1 +1,0 @@
-- Fixed: Units 1 to 6 of the second Vietnamese B2 book for English speakers, after a second reading: the twelve calls of the gecko come from a story in a newspaper and not from the memory of its writer, the last talk of unit 6 has its time, Anna writes her seventh draft in her own room, and exercises with two right answers give both or ask for the new word.

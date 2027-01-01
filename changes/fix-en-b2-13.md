@@ -1,1 +1,0 @@
-- Changed: English for Vietnamese speakers, the first B2 book, units 13 to 18, after a second reading: the exercise for the voice no longer tells the end of the story, the letter of Frank has two sentences in each place, and two culture boxes tell something new.

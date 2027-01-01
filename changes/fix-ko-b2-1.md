@@ -1,1 +1,0 @@
-- Fixed: the corrections of a second reading in units 1 to 6 of the first Korean B2 book for English speakers. Jokes and clues no longer come before their time, no form comes before its unit, and the small test names the forms that it wants.

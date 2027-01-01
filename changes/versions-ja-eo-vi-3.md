@@ -1,2 +1,0 @@
-- Added: Esperanto for Vietnamese speakers, units 11 to 20. A1 is complete. Unit 20 ends with a test.
-- Added: Japanese for Vietnamese speakers, units 11 to 20, with the Sino-Vietnamese readings of the new signs. A1 is complete. Unit 20 ends with a test.

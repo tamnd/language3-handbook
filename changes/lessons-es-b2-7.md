@@ -1,1 +1,0 @@
-- Added: Units 7 to 12 of the first Spanish book of level B2: the visitors, the postcards, the rents, the dark suit, the offer and the meeting of the neighbours.

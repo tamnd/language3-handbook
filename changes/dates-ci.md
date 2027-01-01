@@ -1,2 +1,0 @@
-- Fixed: Japanese A1, unit 12, names the three dates after the tenth that have a form of their own: 14, 20 and 24.
-- Changed: CI also runs the checks for the levels and for the method, so a book cannot lose a point of its level.

@@ -1,1 +1,0 @@
-- Fixed: points of a second reading in units 1 to 6 of *Who said it first?*, the fifth book of Esperanto. The word *kuleri* now stays *kuleri* in the English lines too.

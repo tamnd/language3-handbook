@@ -1,1 +1,0 @@
-- Added: units 11 to 20 of the Sindarin books for Vietnamese and Chinese speakers, `sjn-from-vi-f1` and `sjn-from-zh-f1`. Both books are now complete at level F1, with 20 units each. The story is the same, and the tips, the sound pairs and the mistakes are those of these learners.

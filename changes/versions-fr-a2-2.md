@@ -1,1 +1,0 @@
-- Added: units 7 to 12 of the second French book for Vietnamese speakers and for Chinese speakers.

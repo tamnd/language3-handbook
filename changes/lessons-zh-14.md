@@ -1,7 +1,0 @@
-- Added: The plan of level B2 of Chinese for English speakers: two books, 36 units, and a table that shows which unit covers which point.
-- Added: Unit 1 of the first Chinese B2 book for English speakers: one iron box and eight hands that opened it, *既然* and *无论*, and the word for a case in which each witness tells something else.
-- Added: Unit 2 of the first Chinese B2 book for English speakers: a lecture about memory, a word that nobody said, *不管* and *也就是说*, and the sign *像*, which was an elephant for 22 years.
-- Added: Unit 3 of the first Chinese B2 book for English speakers: what a thing becomes and what people take it for, a debate about a machine with the voice of Granny Wu, and an article in the local news.
-- Added: Unit 4 of the first Chinese B2 book for English speakers: *由*, *凭* and *据说*, a chain with sixty shops, and the one line that matters in forty pages.
-- Added: Unit 5 of the first Chinese B2 book for English speakers: *否则*, *不然* and *要不*, a cold letter and its answer, and words that go in pairs.
-- Added: Unit 6 of the first Chinese B2 book for English speakers, a review: a debate in which one must nod first, *一方面* and *另一方面*, and nine lantern riddles.

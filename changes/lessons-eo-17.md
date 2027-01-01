@@ -1,2 +1,0 @@
-- Added: units 7 to 12 of *Who said it first?*, the fifth book of Esperanto for English speakers: a menu with a secret, a quarrel about one vowel, an agreement with a father, a card that goes wrong, a duel of proverbs over a goat, and a vote with a test of five units.
-- Changed: units 4 and 5 of the same book teach three new words in place of words that the older books knew already.

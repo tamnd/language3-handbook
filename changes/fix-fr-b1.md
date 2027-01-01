@@ -1,1 +1,0 @@
-- Fixed: French for English speakers, level B1, book 1: the points of a second reader in units 2 to 12, and units 4 to 17 are inside the word limit.

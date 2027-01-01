@@ -1,1 +1,0 @@
-- Fixed: 14 points of a second reading of units 13 to 18 of the fourth English course (B1, part 2) in both versions: the first bus leaves at 5:40 as in the first course, the price of the first ballpoint pen, three rules, and two gaps of the last test.

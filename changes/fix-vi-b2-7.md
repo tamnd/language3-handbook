@@ -1,1 +1,0 @@
-- Fixed: Units 6 to 12 of the first Vietnamese B2 book for English speakers, after a second reading: one night without sleep and not two, *dù ... cũng* beside *dù ... vẫn*, *chênh lệch* only for size, southern *mưa lớn*, and two culture boxes that say exactly what their sources say.

@@ -1,1 +1,0 @@
-- Added: units 1 to 6 of the second Latin book for Chinese speakers, `la-from-zh-a2`: an empty pot with a name, the plan for the trip to Rome, asking the way, a cheap inn, a lost shirt at the baths and the rules of a school. The dialogues, stories and words are those of the main version. The tips, sound pairs, exercises and culture are new for this reader.

@@ -1,1 +1,0 @@
-- Added: units 19 to 24 of the second German book for Vietnamese speakers and for Chinese speakers (A2).
