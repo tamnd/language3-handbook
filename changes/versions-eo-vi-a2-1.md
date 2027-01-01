@@ -1,0 +1,1 @@
+- Added: Esperanto A2 for Vietnamese speakers, "Tấm vé thứ hai", with 24 units. It is an edition of the book for English speakers.

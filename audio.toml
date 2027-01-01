@@ -17,8 +17,8 @@ file = "la-from-en-a1-e19a790e666f.tar.gz"
 sha256 = "e19a790e666f153176c7574751f22bd18fc5df8d46f09ac20b84d6b2982d2d5b"
 
 [la-from-vi-a1]
-file = "la-from-vi-a1-fb783009cfdc.tar.gz"
-sha256 = "fb783009cfdcc575541dc722cb7dbd16bcaf0804adbf7eddaf6052c2a8567f23"
+file = "la-from-vi-a1-36307b9fb67a.tar.gz"
+sha256 = "36307b9fb67a8f626c1af7df7adc1dd619041bbce33888994a52f1784ea6abd4"
 
 [la-from-zh-a1]
 file = "la-from-zh-a1-2e7acd2ab694.tar.gz"
@@ -35,3 +35,11 @@ sha256 = "4fabb162c48236fc4b318a6624de47d41eb3c9f283dbb345cb17081f51cad1b3"
 [sjn-from-zh-f1]
 file = "sjn-from-zh-f1-05bcffb90d7c.tar.gz"
 sha256 = "05bcffb90d7c36115741448dcb30312a819558978bc930df5c02318617f1ffd1"
+
+[vi-from-en-a1]
+file = "vi-from-en-a1-dc0a4d4cfed9.tar.gz"
+sha256 = "dc0a4d4cfed93d95d9e0c870137867bd1fff176b449006d62914bd8d277f7b1b"
+
+[vi-from-zh-a1]
+file = "vi-from-zh-a1-ad43b156e233.tar.gz"
+sha256 = "ad43b156e23378fb39c8a2c32d20e70565bf92535ca247c4894ccfe071c773a2"

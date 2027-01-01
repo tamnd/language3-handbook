@@ -1,1 +1,0 @@
-- Fixed: Korean B2, book 1, units 7 to 18: two talks that came a day too early, the rule for 인한 and 인해, false keys, hints that gave the story away, and three word searches, which are now tasks with sentences. Forty-four words of units 7 to 12 come back later in the book.

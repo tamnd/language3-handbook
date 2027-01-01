@@ -1,0 +1,46 @@
+A fast child, a friendly man with a box of caps, and the price of a bus
+write a short essay for and against
+follow a report on the radio that gives both sides
+put two facts together that don't seem to fit
+vòng bơi => 一趟
+thi đấu => 比赛
+giải vô địch => 锦标赛
+huấn luyện viên => 教练
+tài năng => 天赋
+/læp/ vòng bơi, vòng chạy => /læp/ （游泳、跑步的）一圈，一趟
+/ˈstɑːpwɑːtʃ/ đồng hồ bấm giờ => /ˈstɑːpwɑːtʃ/ 秒表
+/koʊtʃ/ huấn luyện viên => /koʊtʃ/ 教练
+/ˈtiːmmeɪt/ đồng đội => /ˈtiːmmeɪt/ 队友
+/ˈtælənt/ tài năng => /ˈtælənt/ 天赋
+/kəmˈpiːt/ thi đấu, cạnh tranh => /kəmˈpiːt/ 比赛，竞争
+/ˈtʃæmpiənʃɪp/ giải vô địch => /ˈtʃæmpiənʃɪp/ 锦标赛
+/ˈæθliːt/ vận động viên => /ˈæθliːt/ 运动员
+/ˈæmətər/ người chơi nghiệp dư => /ˈæmətər/ 业余选手
+/prəˈfeʃənl/ chuyên nghiệp => /prəˈfeʃənl/ 职业的，专业的
+/ˈtroʊfi/ cúp, chiếc cúp => /ˈtroʊfi/ 奖杯
+/ˈpreʃər/ áp lực => /ˈpreʃər/ 压力
+/ˈdoʊneɪt/ quyên góp, tặng => /ˈdoʊneɪt/ 捐，捐赠
+/doʊˈneɪʃn/ khoản quyên góp => /doʊˈneɪʃn/ 捐款，捐赠
+/ˈspɑːnsər/ nhà tài trợ => /ˈspɑːnsər/ 赞助商
+/ˈloʊɡoʊ/ biểu tượng, lô-gô => /ˈloʊɡoʊ/ 标志
+/brænd/ nhãn hiệu => /brænd/ 品牌
+/kəˈmɜːrʃl/ phim quảng cáo => /kəˈmɜːrʃl/ 广告片
+/ˈædvərtaɪz/ quảng cáo => /ˈædvərtaɪz/ 做广告
+/fʌnd/ tài trợ; quỹ => /fʌnd/ 资助；基金
+biểu tượng => 标志
+nhãn hiệu => 品牌
+tài trợ => 基金
+cúp => 奖杯
+quỹ => 基金
+khoản quyên góp => 捐款
+phim quảng cáo => 广告片
+đồng đội => 队友
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Despite she's only twelve, but she's the fastest.
+why: “虽然”后面可以跟一句话，*despite* 不行，要先加 *the fact that*。后半句也不要 *but*。
+yes: Despite the fact that she's only twelve, she's the fastest.
+:::
