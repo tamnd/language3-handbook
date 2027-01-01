@@ -1,0 +1,1 @@
+- Changed: Unit 3 of the second Vietnamese B2 book for English speakers names the month of its news about the 77 pages, December 2026, so that the sentence stays true.
