@@ -684,9 +684,12 @@
   grid(columns: (1fr,) * across, column-gutter: GUT, row-gutter: gap, ..items.map(p => context { let c = accent.get(); block(breakable: false, width: 100%, grid(columns: (face, 1fr), column-gutter: 4mm, box(width: face, height: face, clip: true, fill: if p.face != none { white } else { pale(c, 20%) }, stroke: 1pt + ink, radius: 50%, image(if p.face != none { p.face } else { "icons/person.svg" }, width: face, height: face, fit: "cover")), { set par(leading: 0.45em); big-type(name, fill: c, p.name); if p.age != "" { h(2mm); text(size: 9pt, fill: quiet, p.age) }; linebreak(); v(0.6mm); text(size: about, p.about) })) }))
 }
 // The contents and the people. They share one page if they have room there, and if not, the people have a page of their own. No list leaves a small rest for the next page.
-#let front(contents: [], people: [], units: (), items: ()) = context {
+#let front(contents: [], people: [], units: (), items: (), small: ()) = context {
+  // The small print at the foot of the last front page. The other front pages keep the same room free, so it always fits.
+  let foot = if small == () { [] } else { set text(size: 7pt, fill: quiet); set par(leading: 0.42em, spacing: 0.6em); block(width: FULL, stroke: (top: 0.4pt + line-grey), inset: (top: 2.4mm), small.join(parbreak())) }
+  let low = if small == () { 0mm } else { measure(block(width: FULL, foot)).height + 5mm }
   let part(title, body) = { block(spacing: 0pt, big-type(20pt, fill: accent.get(), title)); v(5mm, weak: false); block(spacing: 0pt, width: 100%, body) }
-  let fits(body) = measure(block(width: FULL, body)).height <= AREA - 1mm
+  let fits(body) = measure(block(width: FULL, body)).height <= AREA - 1mm - low
   let split(xs, k) = xs.chunks(calc.max(1, calc.ceil(xs.len() / k)))
   // The first form that has room, on as few pages as possible.
   let set-on-pages(title, xs, forms) = {
@@ -700,9 +703,10 @@
   }
   for form in ("wide", "pair") {
     let all = { part(contents, toc(units, form)); if items != () { v(10mm, weak: false); part(people, cast(items)) } }
-    if fits(all) { return all }
+    if fits(all) { return all + place(bottom + left, foot) }
   }
   (set-on-pages(contents, units, ("wide", "high", "pair", "tight").map(form => some => toc(some, form))) + set-on-pages(people, items, (if items.len() < 5 { ("one",) } + ("large", "middle", "small")).map(form => some => cast(some, form: form)))).join(pagebreak())
+  place(bottom + left, foot)
 }
 #let part(body) = { show heading: it => context big-type(26pt, fill: accent.get(), it.body); block(below: 6mm, heading(level: 1, body)) }
 #let answers(title: [], items: ()) = block(breakable: false, spacing: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
@@ -735,7 +739,7 @@
 }
 
 // The end of the book: the key in three columns, the list of all words in four, and a last part. A part starts on the page of the part before it if that page is nearly empty, or if the whole part has room there. It measures all parts, and does not ask for a place, because the numbers of the pages need the rounds of Typst.
-#let back-pages(key: [], answers: (), words: [], items: (), last) = context {
+#let back-pages(key: [], answers: (), words: [], items: ()) = context {
   let low(body) = block(width: FULL, spacing: 0mm, { body; v(6mm) })
   let high(body) = measure(block(width: FULL, body)).height
   let small(body) = { set text(size: 8.6pt); body }
@@ -746,6 +750,4 @@
     let (pages, used) = in-columns(k, gutter, y + high(low(head)), xs.map(x => (x.at(0), small(x.at(1)))))
     low(head); pages; y = used
   }
-  if last != [] { if y + 12mm + high(last) < AREA { v(12mm) } else { pagebreak() } }
-  last
 }
