@@ -23,6 +23,7 @@ people:
   brandt: {name: Herr Brandt, age: 72, voice: m2, about: "这栋房子是他的，四十盆仙人掌也是他的。他写很长的信，现在有人读了。"}
   ueli: {name: Ueli, age: 70, voice: m1, about: "苏黎世人，在维也纳住了很久。他替 Lotte 浇花，是这本书里最有礼貌的人。"}
   nguyen: {name: Frau Nguyen, age: 51, voice: f3, about: "Mai 的妈妈，住在海防。她笑着说，有件事她忘了。"}
+  wendt: {name: Frau Wendt, age: 55, voice: f2, about: "她在手工业协会上班。以前她等着下一个问题。现在她自己来问。"}
   berger: {name: Frau Berger, age: 77, voice: f3, about: "她从自己的窗口什么都看得见。她一开口讲，就有人请她吃蛋糕。"}
   makler: {name: Der Makler, age: 46, voice: m2, about: "房产中介。每套房子，他都有一个漂亮的形容词。"}
   beamtin: {name: Die Beamtin, age: 50, voice: f2, about: "她坐在办事处的四号窗口。每个问题，她都有一张表格。"}

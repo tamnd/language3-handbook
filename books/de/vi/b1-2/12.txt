@@ -38,7 +38,7 @@ the baking tray => khay nướng
 the freezer => ngăn đá
 The trays must be found. => Phải tìm cho ra mấy cái khay nướng.
 Everything we have… => Mọi thứ chúng tôi có đều đã đóng gói.
-Despite the cold, everybody's… => Mặc dù trời lạnh, mọi người đều hát.
+Despite the cold, everybody's… => Mặc dù trời lạnh, mọi người vẫn hát.
 She's asking whether we're… => Cô ấy hỏi chúng tôi có đi cùng không.
 In his place, I'd share. => Nếu tôi là ông ấy thì tôi sẽ chia.
 You join *yourself*… => Tiếng Đức nói là nhập *mình* vào, nên phải có *mich*.
@@ -54,7 +54,7 @@ The oven's hot! Where… => Lò nóng rồi! Khay nướng đâu?
 In a box. => Trong một cái thùng ạ.
 And what does it say on it? => Trên thùng ghi gì?
 "Various things". => “Linh tinh”.
-That's on twelve boxes. => Mười hai cái thùng ghi thế.
+That's on twelve boxes. => Mười hai cái thùng đều ghi thế.
 Left, a soft ch. Right,… => Bên trái là *ch* mềm. Bên phải là *ch* ráp.
 *Was hat der Bettler… => *Was hat der Bettler nicht?* (das Tor = cổng)
 Nobody's moving => Không ai chuyển nhà cả
