@@ -1,1 +1,0 @@
-- Added: English for Vietnamese speakers, the first B2 book, units 7 to 12: an election with three people who are not running, twenty questions, a noise that only one neighbor hears, three versions of a letter, a fight, and a missing zero.
