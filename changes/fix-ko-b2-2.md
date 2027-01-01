@@ -1,0 +1,1 @@
+- Fixed: Korean B2, book 2, has the visiting hours of Bukchon and the number of films made in Busan as of autumn 2026, each with an open source, and a source for the Vietnamese word *bác sĩ*.
