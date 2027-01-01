@@ -1,0 +1,1 @@
+- Added: The plan of Vietnamese C1, two books of 16 units: a shop on the porch of an old post office sells words, and the books ask what a word costs and who pays.
