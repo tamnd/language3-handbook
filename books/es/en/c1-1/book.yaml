@@ -21,3 +21,5 @@ people:
   mensajero: {name: El mensajero, age: 24, voice: m2, about: "Es de Veracruz. Sube y baja escaleras todo el día, con noticias que no ha leído."}
   pardo: {name: Licenciada Pardo, age: 49, voice: f3, about: "Escribe las cartas de la compañía de gas. Le gusta que se entiendan, pero no tanto."}
   beto: {name: Beto, age: 42, voice: m2, about: "Tiene un puesto de tacos en la calle Mango. Tardó cinco libros en aprender a preguntar, y ahora no para."}
+  lautaro: {name: Lautaro, age: 42, voice: m2, about: "Panadero de Buenos Aires. Abraza antes de preguntar. Su pan lleva un nombre que en tres países no se puede decir en la mesa."}
+  rocio: {name: Rocío, age: 43, voice: f1, about: "Actriz de Madrid. Cena a medianoche y da consejos a la una. Los buenos son de dos palabras."}
