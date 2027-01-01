@@ -1,1 +1,2 @@
 - Added: Unit 13 of the first Vietnamese B2 book for English speakers: *miễn là*, *trừ khi*, *với điều kiện*, two secret numbers, and a renter who offers more than the company wants.
+- Added: Unit 14 of the first Vietnamese B2 book for English speakers: a talk with three points and a question from the last row, *về câu hỏi này thì*, *quay lại ý chính*, and a letter scratched into the back of a wall.
