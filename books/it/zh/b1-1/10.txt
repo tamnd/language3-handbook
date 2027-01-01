@@ -49,7 +49,7 @@ We had already thrown… => 我们当时已经把票扔了。
 I hope they publish it. => 我希望他们登出来。
 The news steps back => 报纸往后退一步
 When an Italian paper… => 意大利的报纸如果只是听别人说，就用 *condizionale*。《特雷卡尼百科全书》把它叫作表示 *dissociazione* 的 *condizionale*：写的人跟消息保持距离。
-Treccani, La grammatica… => Treccani, La grammatica italiana，[Condizionale](https://www.treccani.it/enciclopedia/condizionale_%28La-grammatica-italiana%29/)。
+Treccani, La grammatica… => Treccani, La grammatica italiana, [Condizionale](https://www.treccani.it/enciclopedia/condizionale_%28La-grammatica-italiana%29/).
 tell news that isn't sure => 讲一条没有证实的消息
 
 @ core mistake 1
