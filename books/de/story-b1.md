@@ -1,6 +1,6 @@
 # The third German book: Gut aufgehoben
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *Zu wenig Salz*. Units 1 to 6 are written. The place, the kind of German, the three signs and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *Zu wenig Salz*. Units 1 to 12 are written. The place, the kind of German, the three signs and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
 
 Level B1 has 36 units in two books, `b1-1`, *Gut aufgehoben*, and `b1-2`, which has no title yet. This file plans only `b1-1`. The last section says what is left for `b1-2`.
 
@@ -28,9 +28,12 @@ In the first book people did not ask. In the second one they were sure. In this 
 | 4 | Ionuț | *Die Ladentür wurde repariert.* | He did it, without a question. Now it opens to the other side. |
 | 4 | Tarek | *Mein Vertrag wurde aufgehoben.* | He signed it himself. He wanted a better one and did not have it yet. |
 | 6 | Mai | *Der Brief wurde gelesen.* | She read one page of three. |
+| 7 | Lotte | *Der Zug wurde verpasst.* | She asked questions until it had gone. |
+| 8 | Doktor Yılmaz | *Mein erster Bericht wurde weggeworfen.* | She threw it away, and looks at her shoes. |
 | 9 | Jana | *Die Rechnung wurde vergessen.* | She put the insurance bill under the cactus. |
 | 10 | Helga | *Es wurde nie gefragt.* | She never asked. |
-| 10 | Lotte | *Vielleicht wurde der Brief geöffnet.* | She opened it. |
+| 10 | Lotte | *Vielleicht wurde er geöffnet, der Brief.* | She opened it. |
+| 11 | Lotte | *Darin wurde etwas versteckt.* | She hid it. |
 | 12 | Frau Wendt | *Die alten Akten wurden alle aufgehoben.* | She has kept them herself, box after box, when others wanted to throw them out. |
 | 13 | Emil | *Im Radio wurde ein Preis versprochen.* | He promised it. |
 
@@ -163,7 +166,7 @@ The story runs from Monday 30 March to Monday 22 June. Units 6, 12 and 18 review
 
 The cast keeps its voices: Mai f1, Jana f2, Amara f3, Helga f4, Lotte f5, Herr Kowalski m1, Ionuț and Herr Brandt m2, Emil m3. Helga and Lotte speak with each other in many units, so these two must be easy to tell apart. Tarek needs a fourth male voice. If there is none, he takes m2 and is never in one talk with Ionuț or Herr Brandt. Frau Wendt takes f2 and speaks only with Mai. Doktor Yılmaz takes f4, and Nele f3. The audio tool has no German voices yet. A voice made for the German of Germany must not play Vienna or Zurich.
 
-New faces: Tarek, Hanna, Hannes, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
+New faces: Tarek, Hanna, Hannes, the man at the ticket desk (m1, only in unit 7), Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
 
 ## What units 1 to 6 fixed for the later units
 
@@ -178,6 +181,17 @@ New faces: Tarek, Hanna, Hannes, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
 - Jana must not say *wurde* without *von* about the theft, because she did not do it. She says *jemand*.
 - Voices: Frau Berger and Hanna have f3, as Amara has, and Hannes has m1, as Herr Kowalski has. None of them is in one talk with the other person of that voice.
 
+## What units 7 to 12 fixed for the later units
+
+- **Unit 7, Friday 24 April.** Lotte's ticket was valid on that day only. Helga had two cups on the table before Lotte came back, and she put the suitcase behind the cupboard. *Wenn du Heimweh hättest, würdest du es mir sagen?* *Nein.* Lotte is homesick in Leipzig and in Vienna too. Ionuț drove round a tree and knocked over a sign.
+- **Unit 8, Tuesday 28 April.** Herr Kowalski has had pain since Christmas, and his left leg has been "asleep" since Easter. Amara has already asked five people to look after him. He came 34 years ago for one year, *weil hier ein Meister gefehlt hat*. Mai has given him back the scraper. The man in the second bed has no name. He speaks only English and fell over his own suitcase.
+- **Unit 9, Friday 8 May.** The letter of the office has the date 29 April and the file number 7-42. Herr Kowalski wrote to the office himself. It wants the name at once and all papers by **30 June**. The condition is an examination as a master. The lease names HUBERT BRANDT and JANA VOSS. The insurance has waited since March and wants a fee of five euros. Mai has answered the office and has left the name of the successor empty. Emil saw the bill under the cactus.
+- **Unit 10, Sunday 10 May.** Herr Kowalski is well enough to telephone. He comes back only to eat: *Ab jetzt wird gegessen. Von mir.* He knew that Helga sat beside Mai. Helga took the examination before Lotte left, and she thought that she had failed. She was ashamed and never spoke of it again. Mai and Lotte heard it, and Jana was not there. In the shop hangs a sign of Jana: she looks for a master, *ab gestern*. An advertisement is still to come (14). Helga went after Lotte with the umbrella. Both came back wet, and the umbrella was dry.
+- **Unit 11, night of Wednesday 13 May.** Lotte has told Mai that something is in the loaf, and not what. Mai thinks of a ring. Lotte is afraid only *davor, dass sie nichts sagt*. Mai began with *Das Brot ...*, and the bell of the oven rang. Helga came at five, saw both faces and asked one question. Mai has promised to say nothing to Helga.
+- **Unit 12, Friday 15 May.** The whole call stands on the page. Frau Wendt asks if there is another question, and says *Schade*. Mai says *Weg* and *Ein Satz hat nicht gepasst*, and nobody asks which. Her notebook has *Akten: weg*. Lotte has asked if it was word for word. Jana has heard only *weg*, and Helga offered her coffee. Helga still had *ein bisschen* hope. Lotte did not say that there is another paper.
+- So Mai knows of the loaf, the examination and the call. Helga does not know that the loaf holds anything. Lotte does not know that Mai sold it. Jana does not yet know that Helga is no master, and she must hear it in unit 14 at the latest.
+- The words that lie: *umfahren* has both lives in the story of unit 7. *Durchfallen* has only "to fail" in unit 10, and its other life is free for a joke.
+
 ## Sources, opened in December 2026 and January 2027
 
 - ***Aufheben***: DWDS, [aufheben](https://www.dwds.de/wb/aufheben?o=aufheben), gives to lift or pick up, to abolish or declare void, and to keep. *Gut aufgehoben*, safe and in good hands, is colloquial: [aufgehoben](https://www.dwds.de/wb/aufgehoben). *Kein großes Aufheben*: [Aufheben](https://www.dwds.de/wb/Aufheben). The proverb: [aufgeschoben ist nicht aufgehoben](https://www.dwds.de/wb/aufgeschoben%20ist%20nicht%20aufgehoben). *Umfahren*: [umfahren](https://www.dwds.de/wb/umfahren).
@@ -189,6 +203,7 @@ New faces: Tarek, Hanna, Hannes, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
 - **The shelf for food**: Wikipedia, [Foodsharing.de](https://de.wikipedia.org/wiki/Foodsharing.de). It calls the open shelves *Fairteiler*. The shelf of the book is invented, and its list too.
 - **Found things**: Wikipedia, [Fundbüro](https://de.wikipedia.org/wiki/Fundbüro), if unit 2 or 5 needs an office for them.
 - **Units 1 to 6**: Wikipedia, [Präteritum](https://de.wikipedia.org/wiki/Präteritum), [Fahrradhelm](https://de.wikipedia.org/wiki/Fahrradhelm), [Foodsharing.de](https://de.wikipedia.org/wiki/Foodsharing.de) and [Grußformel](https://de.wikipedia.org/wiki/Grußformel_%28Korrespondenz%29).
+- **Units 7 to 12**: Wikipedia, [Heimweh](https://de.wikipedia.org/wiki/Heimweh), [Wilhelm Conrad Röntgen](https://de.wikipedia.org/wiki/Wilhelm_Conrad_Röntgen), [Handwerksmeister](https://de.wikipedia.org/wiki/Handwerksmeister), [Dreikönigskuchen](https://de.wikipedia.org/wiki/Dreikönigskuchen) and [Deutsche Buchstabiertafel](https://de.wikipedia.org/wiki/Deutsche_Buchstabiertafel). DWDS, [durchfallen](https://www.dwds.de/wb/durchfallen). For *unverzüglich*: Bürgerliches Gesetzbuch, [§ 121](https://www.gesetze-im-internet.de/bgb/__121.html). For the back: gesundheitsinformation.de, [Bandscheiben-Operationen](https://www.gesundheitsinformation.de/bandscheiben-operationen.html) and its pages on a slipped disc and on treatment without an operation.
 
 ## To check before writing
 
