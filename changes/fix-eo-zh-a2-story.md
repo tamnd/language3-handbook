@@ -1,1 +1,0 @@
-- Fixed: The stories in units 7 to 24 of Esperanto A2 for Chinese speakers. 22 lines show their word glosses now, which were missing on the page, and the lines have no whole translation any more, as in units 1 to 6.
