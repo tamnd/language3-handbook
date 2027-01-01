@@ -8,6 +8,7 @@ subtitle: "¿De quién es esta voz?"
 state: draft
 cover: cover
 # The voices speak the Spanish of Mexico City, also Hà. The listener from Cuzco speaks the Spanish of the Andes: each s is clear.
+# Chayo speaks the Spanish of Veracruz, Lautaro of Buenos Aires (vos), Gonzalo of Santiago, Rocío and the people of the village of Spain.
 # El jabón has the voice f3 on purpose: it sounds like Ofelia. Nadia has the voice f2 on purpose: Renata has lent her own.
 # A core book: the text is in Spanish only. English stands only for the meaning of a word and in a gloss.
 narrator: ofelia
@@ -28,3 +29,6 @@ people:
   paz: {name: Señora Paz, age: 64, voice: f3, about: "Es la dueña de la casa de la radio y la viuda de don Julián. Guarda su abrigo, sus contratos y su silla."}
   hilario: {name: Hilario Quispe, age: 58, voice: m2, about: "Profesor en el Cuzco. Oye el programa por internet. Tiene doce alumnos, una garganta y los cuentos de su abuela."}
   chayo: {name: Chayo, age: 75, voice: f3, about: "Fue maestra en Veracruz. Contesta el teléfono con miedo y cuelga con pena. Su mamá le dejó una olla y una historia."}
+  ha: {name: Hà, age: 29, voice: f2, about: "Técnica de sonido en Huế. Lee listas de pasajeros hasta que amanece. Para ella, hoy ya fue ayer."}
+  lautaro: {name: Lautaro, age: 41, voice: m2, about: "Panadero de Buenos Aires. Su horno tiene más de ochenta años y mejor memoria que él."}
+  gonzalo: {name: Gonzalo Robles, age: 78, voice: m1, about: "Vive en Santiago de Chile. Guarda las cartas de su padre, también las que volvieron. Sobre todo esas."}
