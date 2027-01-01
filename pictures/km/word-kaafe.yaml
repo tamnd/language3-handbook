@@ -1,0 +1,23 @@
+id: km/word-kaafe
+file: word-kaafe.svg
+title: 'Phosphor: coffee'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a hot cup of coffee.'
+  vi: 'Biểu tượng: một tách cà phê nóng.'
+  zh: 图标：一杯热咖啡。
+people: 'no'
+language: km
+role: icon
+sha256: 398a56c88e8652c2f7b41ee33af715fabaf19d6da4fe758fffee84cff49f5db5
+retrieved: '2026-12-30'

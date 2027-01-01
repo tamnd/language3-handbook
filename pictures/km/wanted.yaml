@@ -1,0 +1,7 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees.
+face-lan: {show: "a drawn woman of 27, Vietnamese, black hair in a short ponytail, a small backpack on one shoulder, a very serious look", search: [drawing]}
+face-ta: {show: "a drawn man of 67, Khmer, thin, short grey hair, brown from the sun, a checked scarf round his neck, one hand behind his ear, a happy smile", search: [drawing]}
+face-dara: {show: "a drawn man of 19, Khmer, short messy black hair, a T-shirt, a banana in his hand, his eyes wide because he has a plan", search: [drawing]}
+face-neary: {show: "a drawn woman of 24, Khmer, long black hair tied back, a sports shirt, a telephone at her ear, her mouth open because she speaks fast", search: [drawing]}
+face-seller: {show: "a drawn woman of 50, Khmer, a wide straw hat, a checked scarf, an egg in one hand, one eyebrow up", search: [drawing]}
+word-chek: {show: "an icon: a banana", search: [icon]}
