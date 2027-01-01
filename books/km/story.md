@@ -51,7 +51,7 @@ The board says *លក់​ទូក*, "boat for sale". In unit 5 Ta puts his t
 - **Dara** is fast and hungry. Voice m1. **Neary** leaves out last letters only on the telephone, and the page shows it with `...`. Voice f2. **Yeay** is only a voice on the phone until unit 20. Voice f3.
 - *ញ៉ាំ* is "eat" for oneself and between friends. To an older person one says *ពិសា*. It gets a gloss in unit 3, and Lan uses it to Ta.
 - Nobody says *ហូប*, *ស៊ី* or any word for eating that hurts a person.
-- Ta never says "I did not hear". He says it for the first time in unit 19, and this is the top of the book.
+- Ta never says "I did not hear". He says it for the first time in unit 19, and this is the top of the book. In the stories of units 6 and 10 he says *ខ្ញុំ​មិន​ឮ​ទេ* of the knocks in the cupboard, which he does hear: this is a joke, not a confession.
 
 ## The language
 
@@ -310,3 +310,18 @@ Nobody who grew up with Khmer has read this plan or a unit. The project looks fo
   - *ផ្លូវ​អ្វី?* for "which street?", *បត់​ឆ្វេង​ហើយ​ទៅ​ឯណា?*, and *ម៉ូតូឌុប* as the name of the man in a talk (unit 14).
   - *អ្នកណា​ហៅ* in the stories for "somebody calls" (unit 14). Until unit 19 the reader has no other word for "somebody".
   - *ឲ្យ* in the order *កុំ​ឲ្យ​តា​ធ្វើម្ហូប!* has a source for the form (*កុំ​ឲ្យ* before a noun and a verb), but not for this sentence. *កូន​យក​ថ្នាំ* for a child that takes medicine (unit 15).
+- **Units 16 to 20, one way to write or say it out of two.**
+  - *ថ្ងៃ​ច័ន្ទ* as in Basic Khmer. Kheng.info writes *ថ្ងៃ​ចន្ទ*.
+  - *កូនទា* is made like *កូនមាន់*, "baby chicken", in Kheng.info. No source that we opened has the word itself.
+  - *ពណ៌* has the reading _pôr_. Kheng.info gives the sound /poa/.
+  - *ខៀវ* is "blue" here. Kheng.info says that it also covers greens.
+  - *ហេតុអ្វី* stands directly before the person, as in one sentence of Tatoeba. Most other sentences there have *ហេតុអ្វី​បាន​ជា*.
+  - *ព្រោះ* alone for "because". People also say *ពី​ព្រោះ*.
+- **Units 16 to 20, is it natural?**
+  - *ទឹក​ឡើង*, *ទឹក​ចុះ* for the river, and the words of the weather report (unit 16). The report is invented.
+  - *ចាំ​ខ្ញុំ!* for "remember me!" The joke needs both meanings. Kheng.info has both for *ចាំ*, but no sentence shows them for the same words.
+  - *អញ្ជើញ!* alone as the answer of Ta, and *ថ្ងៃ​អាទិត្យ* at the start without a small word (unit 17).
+  - *ផ្កា​នេះ​ពណ៌​អ្វី?* Tatoeba shows *ពណ៌* after the thing, but not the question. *ស្លាប​ទា* is made like *ស្លាបមាន់*. The flags are invented (unit 18).
+  - *ខ្វះ​អក្សរ​មួយ*, *ពិត​ទេ?*, *ពិត!* alone, and *តា​មិន​ឮ* without *ទេ* (unit 19).
+  - *យើង​អុំទូក​ទាំងអស់គ្នា*, *អបអរសាទរ​ទាំងអស់គ្នា!*, and *ចែក​ចេក* without "with whom" (unit 20).
+  - Is it fine to congratulate the boat that comes last?
