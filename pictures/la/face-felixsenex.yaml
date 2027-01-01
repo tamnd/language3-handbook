@@ -1,0 +1,33 @@
+id: la/face-felixsenex
+file: face-felixsenex.svg
+title: 'Notionists: Fēlīx'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age; own drawing of an open book
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Fēlīx: a man of 61 with thin white curls, a short white beard, a tunic and a book that he copies.'
+  vi: 'Hình vẽ nét Fēlīx: người đàn ông 61 tuổi, tóc bạc xoăn thưa, râu bạc ngắn, mặc áo dài La Mã, cầm cuốn sách đang chép.'
+  zh: Fēlīx（线条画）：六十一岁的男人，稀疏的白色卷发，短短的白胡子，穿古罗马长衣，拿着正在抄的书。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '22'
+  body: tunic-strap
+  nose: '10'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  beard: '02'
+sha256: 0f3dd812a920d2bbb371c0365dbd67d37110db07ef398caf054b892da76954c1
+retrieved: '2027-01-01'

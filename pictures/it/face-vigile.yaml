@@ -1,0 +1,33 @@
+id: it/face-vigile
+file: face-vigile.svg
+title: 'Notionists: the town policeman'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the town policeman: a man of 40 with a white cap, a short beard, a jacket and a whistle, who knows a rule against everything.'
+  vi: 'Hình vẽ nét anh cảnh sát thị trấn: người đàn ông 40 tuổi, đội mũ kê pi trắng, râu ngắn, mặc áo vest, đeo còi, chuyện gì cũng có luật cấm.'
+  zh: 市政警察（线条画）：四十岁的男人，戴白色制服帽，短胡子，穿制服外套，挂着哨子，什么事都能找出一条禁令。
+people: 'no'
+language: it
+role: face
+mood: normal
+options:
+  hair: '18'
+  body: '16'
+  nose: '19'
+  brows: '07'
+  eyes: '05'
+  lips: '23'
+  beard: '02'
+sha256: ea6d2daaadd5dc597e59fb9fece264a0eab0af63e1f561db078a2e975a72efe8
+retrieved: '2027-01-01'

@@ -1,0 +1,23 @@
+id: ko/face-radio
+file: face-radio.svg
+title: 'Drawing: the radio'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the radio: a small old radio with a handle, a round dial and a friendly face.'
+  vi: 'Hình vẽ nét cái radio: cái radio nhỏ kiểu cũ có quai xách, núm xoay tròn và khuôn mặt thân thiện.'
+  zh: 收音机（线条画）：一台小小的老收音机，有提手、圆形旋钮和友善的脸。
+people: 'no'
+language: ko
+role: face
+mood: normal
+sha256: 7fe20d5f89f72cda370aec790cc6dc11d4b61c8e490ea4ad3c429a147c71ed21
+retrieved: '2027-01-01'
