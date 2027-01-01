@@ -1,0 +1,2 @@
+- Fixed: The check of the method finds the line for getting faster in a Spanish book that gives its instructions in Spanish.
+- Added: Units 13 to 18 of the first Spanish book of level B2, the end of the book. Unit 18 has the test of the book.
