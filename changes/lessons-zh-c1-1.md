@@ -1,0 +1,2 @@
+- Added: The plan of Chinese C1, two books of 16 units: a street wants a lift where its old banyan stands, and the books ask what a thing is good for.
+- Added: Unit 1 of the first Chinese C1 book: *凡是 … 都 …, 唯独 …*, a letter about a tree that nobody has ever mentioned, and a text of 1,700 years ago on why it is of no use.
