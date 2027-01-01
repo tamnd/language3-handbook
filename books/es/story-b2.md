@@ -187,6 +187,21 @@ In the files these are units 1 to 6 of `books/es/en/b2-2`. Ages stay as in book 
 
 **Words for units 25 to 27.** These words of units 23 and 24 should come back there: *ojalá, el consuelo, la ausencia, de golpe, irrepetible, reproducir, la ilusión, el fallo, la objeción, contradecir, prevalecer, ponerse en el lugar de, pasar desapercibido, de carne y hueso, si bien*.
 
+#### What the units 25 to 30 fixed
+
+In the files these are units 7 to 12 of `books/es/en/b2-2`.
+
+- **25**: Monday, two o'clock, at Beto's stand, about a month after the first advertisement. Nacho says that the voice smells of cinnamon: on the tape a spoon turns three times and taps twice, and nobody has ever heard Marisol and Ofelia talk together. He knew it from the first day, and nobody asked him. Marisol laughs, then she cries: *¡Me hubieras preguntado!* Her receipt has the date 9 May 2007 and the name *Jabonería La Burbuja*: 15 seconds, paid with 600 lemon soaps, and 212 are left. One line of it is for unit 34: *Si se usa otra vez, se le avisa a la señora.* As a girl of eleven she answered the Voice from the bathtub, with a jar as her microphone. Ofelia: *Te estafaron, hija. Esa mujer valía por lo menos mil.*
+- **26**: Tuesday. Luz María has a six in reading aloud, because she "eats the commas". Ofelia shows her notebook of third grade, 4 May 1962: Amparo gave the same dictation each Friday, thirty times: a white road, a grey morning, a mother who did not cry and said *Escribe claro*. Ofelia learned from her to wait a moment before the last word. This is the clue for unit 32. The breath at the last full stop was for the teacher herself.
+- **27**: Wednesday. Chayo on the phone from Veracruz. Her mother Eulalia, 16, stood on the quay on 13 June 1939 with a pot of coffee and twelve cups. Amparo stopped before the last step, paid with a page of her notebook and mended an accent first. *Éramos tres hermanos... No. Somos.*
+- **28**: Thursday, eight in the evening. The family name is **Robles**. Amparo, 24, teacher, went to Veracruz in June 1939; Mateo, 27, carpenter, to Valparaíso in September; Tomás, 19, baker, to Buenos Aires in November, with a ticket to Chile. He got off because he smelled bread, and stayed 41 years "until Saturday". He sold his house and the oven to Lautaro's grandfather, and the oven may never go out. Two letters of 12 March 1946 say the same words: *No te muevas de ahí. Salgo mañana.* The trains of the two brothers crossed in the mountains, and each found a closed door. Each told all his life that the other had not waited. Amparo wrote one word to both: *Pregúntale.* Fermín says: *Uno espera que pregunte el otro.*
+- **29**: Saturday and Sunday. New: **Celso**, 94, in the bell tower of a village in the centre of Spain, voice m1. The village has no name in the book. He says *le oí*, and the rule of 1796 agrees with him: *Tuve razón cincuenta y ocho años.* The two sides of the street have not spoken since 1939, because of a hen or a bell. Inés, 86, and Petra, 85, tell Rocío the same: their mothers took soup to the mother of the Robles in secret. She ate two soups each night until 1961, and hurt nobody. The first words in 88 years are about salt. Then the bell rings.
+- **30**: Monday in Huế. Hà writes that she is like the cactus from Mexico, which has no roots here. Her grandmother brings it in a soup pot: the roots broke the flowerpot on Friday at three in the morning, and Hà had recorded the *crac* without asking what it was. She rubs out *ni* twice. The grandmother is not from Huế: she came for one day, 63 years ago, to buy thread. *¿Y por qué no me lo había dicho?* *Nadie me preguntó.*
+
+**Open for unit 31.** Ofelia knows who made her pause, and nobody has heard the voice of Amparo. Gonzalo has the letters of his father, and the book does not yet say that he has a record. Lautaro wants to go to Santiago, and all shout that he must ask first. Nobody has told Licenciado Ochoa whose voice it is.
+
+**Words for units 31 to 33.** These words of units 28 to 30 should come back there: *correspondencia, parentesco, descendiente, radicar en, apellidarse, norma, hablante, vínculo, tolerar, discordia, identidad, generación, pertenecer, hogar, a medias*.
+
 ### Which unit covers which point
 
 Each book covers each of the 33 points at least once, and the second time brings something new.
@@ -261,7 +276,14 @@ Opened in January 2027. All people, newspapers, firms and sums in the story are 
 - **The voice on the platform**: in 2013 an old recording of the actor Oswald Laurence came back to Embankment station, because his widow asked for it ([Mind the gap](https://en.wikipedia.org/wiki/Mind_the_gap)). Unit 23.
 - **The singer who said no**: a court in the United States, 1988 ([Midler v. Ford](https://en.wikipedia.org/wiki/Midler_v._Ford_Motor_Co.)). The unit names no brand. Unit 24.
 - **Cuzco**: in the Spanish of the Andes each *s* stays clear ([Español andino](https://es.wikipedia.org/wiki/Espa%C3%B1ol_andino)). Unit 24.
-- **To open before the writing**: the *Sinaia*, which came to Veracruz on 13 June 1939. Most results of a search gave 1,599 people, others gave other numbers, and no page opened (27). If a judge in Mexico City marries people outside the office: the search says yes, and the page of the rules did not open (17, 18). When ships of 1939 went to Buenos Aires (28). Rents in the quarter (9).
+- **The ship to Veracruz**: the *Sinaia* arrived on 13 June 1939. It had a newspaper on board with 18 issues, and a girl was born on the way ([Sinaia](https://es.wikipedia.org/wiki/Sinaia_(buque)); the paper: [Infobae, 10 December 2026](https://www.infobae.com/america/agencias/2026/12/10/el-diario-del-primer-buque-llegado-a-mexico-con-exiliados-espanoles-ya-se-guarda-en-madrid/)). The sources give different numbers of passengers. Unit 27.
+- **The ship to Buenos Aires**: the *Massilia* arrived in November 1939 with 147 refugees. Most had papers for other countries, and 36 stayed ([Gori Muñoz](https://gorimunoz.com/exilio)). Unit 28.
+- **The train over the Andes**: a flood broke the line in 1934, and trains between the two countries came back in 1944 ([Ferrocarril Trasandino](https://es.wikipedia.org/wiki/Ferrocarril_Trasandino_Los_Andes-Mendoza)). So the two letters are of 1946. Unit 28.
+- **One's own voice on a tape** sounds strange, because we also hear it through the bones ([Voice confrontation](https://en.wikipedia.org/wiki/Voice_confrontation)). Unit 25.
+- **A famous dictation**: Mérimée, 1857, for the court of France ([Dictée de Mérimée](https://fr.wikipedia.org/wiki/Dict%C3%A9e_de_M%C3%A9rim%C3%A9e)). Unit 26.
+- **The rule that turned round**: in 1796 the Academy called only *le* right for a masculine object. It began to accept *lo* in 1854, and today it tolerates *le vi* for one man ([Leísmo](https://es.wikipedia.org/wiki/Le%C3%ADsmo)). Unit 29.
+- **People in another country**: about 300 million people, 3.7 percent ([Our World in Data](https://ourworldindata.org/migration)). The page of the United Nations did not open. The comedy of 1988: [Ni de aquí, ni de allá](https://es.wikipedia.org/wiki/Ni_de_aqu%C3%AD,_ni_de_all%C3%A1). Unit 30.
+- **Not opened**: a page of the rules on weddings outside the office in Mexico City (17, 18), and a page on rents in the quarter (9).
 
 ## Not to do
 

@@ -41,3 +41,5 @@ face-ochoa: {show: "a drawn man of 50, Mexican, perfect parting, dark suit, a sm
 face-jabon: {show: "a drawn bar of soap with a small radio grille as a mouth, two bubbles above it, no eyes", search: [drawing]}
 face-nadia: {show: "a drawn computer screen with a sound wave instead of a face, a small red light", search: [drawing]}
 face-hilario: {show: "a drawn man of 58 from the Andes of Peru, knitted waistcoat, chalk in his hand, an old telephone at his ear", search: [drawing]}
+face-gonzalo: {show: "a drawn man of 78 from Santiago de Chile, white moustache, scarf, a closed old letter in his hand", search: [drawing]}
+face-celso: {show: "a drawn man of 94 from a village in the centre of Spain, beret, stick, a small bell behind him", search: [drawing]}
