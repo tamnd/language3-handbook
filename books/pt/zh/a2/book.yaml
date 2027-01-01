@@ -25,3 +25,4 @@ people:
   valdir: {name: Valdir, age: 47, voice: m1, about: "在贝伦卖鞋。他从来不说鞋不合脚，他说这只脚很特别。"}
   benedito: {name: Seu Benedito, age: 66, voice: m1, about: "Vigia 的渔夫。故事讲得极好，每个都讲到一半就睡着。"}
   marilda: {name: Marilda, age: 50, voice: f1, about: "在 Vigia 港口接电话。每条船她都认识，船上睡着谁她也知道。"}
+  vera: {name: Vera, age: 41, voice: f1, about: "带着贝伦的六个消防员。烧糊的锅她见得多了，每回都要问一句：锅里是什么？"}
