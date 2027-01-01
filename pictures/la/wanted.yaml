@@ -52,3 +52,7 @@ face-memor: {show: "a drawn monk of 80 with a thin white beard, his eyes closed 
 face-hilaris: {show: "a drawn monk of 50 with a long serious face and heavy eyebrows", search: [drawing]}
 face-lupusfrater: {show: "a drawn big monk of 30 with wild hair, a very gentle face and crumbs in his open hand", search: [drawing]}
 face-silentia: {show: "a drawn abbess of 60 in a plain veil, mouth open in the middle of a sentence, one hand up", search: [drawing]}
+face-clarapuella: {show: "a drawn girl of 12 with a kitchen cloth over her hair, a cabbage under her arm and a small smile", search: [drawing]}
+face-karolus: {show: "a drawn big king of 58 with a grey moustache, a round head and a guilty look", search: [drawing]}
+face-coquaregis: {show: "a drawn cook of 55 with strong arms, rolled sleeves and a wooden spoon", search: [drawing]}
+face-magisteraulae: {show: "a drawn thin teacher of 65 in a dark robe, one finger raised, pleased with his own riddle", search: [drawing]}
