@@ -1,0 +1,62 @@
+Say which one you mean,… => 说清楚是哪一个，再转述你听到的
+link sentences with… => 用 *dont*、*ce qui*、*ce que* 连接句子
+follow a longer memory => 听懂一段比较长的回忆
+pass on something that… => 转述只听见一半的话
+Check before leaving! (*tu*) => 你（*tu*）出发前先核实一下！
+How did you learn French?… => 你法语是怎么学会的？靠听。
+It isn't old, you think.… => 你不觉得它很古老。（*ancien*）
+You looked at it, and… => 你仔细看过了，还是不知道。
+thunder => 雷声
+run => 跑
+catch up with => 追上
+hand => 递给
+shout => 喊
+hear => 听见
+soaked => 湿透的
+to run => 跑
+to shout => 喊
+to hear => 听见
+a corner => 角落，拐角
+to join, to catch up with => 去找（某人），追上
+to remember => 记得，想起
+a memory => 回忆
+hardly => 几乎没有
+a silence => 沉默，寂静
+a riddle => 谜
+to hand; another *tendre*… => 递给；另有一个 *tendre* 是“温柔的”
+the lines of a song… => 副歌
+to mean => 意思是
+absurd => 荒唐
+it's the sentence => 就是那句话
+about which => （他说起）的
+he was talking => 他说起
+*Dont* takes the *de*… => *Dont* 把动词的 *de* 带走了：*parler de, se souvenir de, avoir besoin de*。前面没有名词，就用 *ce*：
+Tell me what happened. => 告诉我出了什么事。
+Write what you heard. => 把你听见的写下来。
+Take what you need. => 你需要什么就拿什么。
+fresh => 新鲜的
+a strawberry => 草莓
+a kiss => 亲一下
+next => 下一个
+Before a vowel, the… => 在元音前面，*dont* 的 *t* 就醒过来了。
+Forty-one years ago => 四十一年前
+cold => 冰冷的
+towards => 朝着
+It's a day that I remember. => 那是我记得的一天。
+Tell me what you (*tu*) heard. => 告诉我你（*tu*）听见了什么。
+This is the book that… => 这就是我上次说起的那本书。
+The strawberry's last letters => 草莓最后的几个字母
+A strawberry was once… => 草莓从前叫 _fraie_。后来它向覆盆子 _framboise_ 借了词尾，就成了 _fraise_。末尾几个字母，能改变很多。
+*Écoutez une chanson… => *Écoutez une chanson française. Écrivez ce que vous entendez, et devinez le reste.*（devinez = 猜一猜）
+say which one I mean => 说清楚我说的是哪一个
+pass on what I heard => 转述我听到的
+talk about a memory => 谈一段回忆
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: C'est la phrase que je parle.
+yes: C'est la phrase dont je parle.
+why: 中文“我说的那句话”，一个“的”什么都管。法语要看动词：*je parle* 后面有 *de*，所以用 *dont*。
+:::

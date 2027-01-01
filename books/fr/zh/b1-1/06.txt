@@ -1,0 +1,56 @@
+Look back, and write… => 回头看看，只写真的事
+read an article and… => 读一篇报道，找出消息来源
+part a fact from an opinion => 把事实和看法分开
+write a short report => 写一篇短报道
+test units 1 to 5 => 测一测第 1 到第 5 单元
+You don't think that… => 你不觉得这是真的。
+It may rain. => 可能会下雨。用 *possible* 说。
+He said that she was right. => 他说她是对的。
+Two years ago you lived… => 两年前你住在里昂。
+the front page => 头版
+a woman who lives there => 住在那儿的一位女士
+close to the matter => 了解内情的
+a newspaper => 报纸
+an article => 文章，报道
+a title, a headline => 标题
+(ÜN) => (ÜN)
+to publish => 发表，刊登
+a reader => 读者
+a line under a picture;… => 图片下面的说明；也指传说
+a fact => 事实
+an opinion => 看法，意见
+to check => 核实，检查
+a mistake => 错误
+to say that news is false => 辟谣，否认
+what a witness tells => 证词，亲眼看见的人说的话
+a paragraph => 段落
+to sum up => 概括
+to quote => 引用
+exact => 准确
+She had kept the letter. => 她一直留着那个字母。
+He said that it was… => 他说它是这儿的。
+According to Hélène,… => 据 Hélène 说，它是希腊的。
+We must check. => 我们得核实。
+I don't think it's true. => 我不觉得这是真的。
+be worth => 值（多少钱）
+check => 核实
+From sure to not sure,… => 越没把握，声音越小。
+It's short => 真短
+on the floor => 在地上
+The day before, he… => 在那前一天，他把什么都检查过了。
+She said that the headline… => 她说标题错了。
+I don't think that… => 我不觉得这是一个错误。
+The dog that was run over => 被车轧了的狗
+Small news, such as… => 丢了一辆自行车这样的小新闻，法语叫 _les chiens écrasés_，“被车轧了的狗”。年轻记者常常从这里做起。
+say what had happened before => 说更早发生的事
+pass on what somebody said => 转告别人说的话
+say that I doubt it => 说我怀疑
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Tu faut vérifier l'adresse.
+yes: Il faut que tu vérifies l'adresse.
+why: 中文说“你得核实”，从“你”说起。*Faut* 前面只能用 *il*，“你”要放到 *que* 后面。
+:::

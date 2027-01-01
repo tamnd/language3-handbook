@@ -1,0 +1,67 @@
+Follow a long story,… => Theo một truyện dài và hỏi lại chỗ bị hiểu sai
+follow the feelings… => theo dõi cảm xúc của nhân vật trong một truyện dài
+clear up a misunderstanding => gỡ một chuyện hiểu lầm
+tell a story with all… => kể một câu chuyện dùng đủ các thì
+You did not know that… => Bạn không biết người khách này sẽ đến.
+A jar has no name on it. => Cái lọ không ghi tên gì cả.
+Nobody can see the thread. => Không ai nhìn thấy sợi chỉ.
+Somebody took you for… => Có người tưởng bạn là kẻ trộm.
+Karlo found a house… => Karlo tìm thấy một ngôi nhà, cửa sổ nào cũng sáng đèn. Sau cánh cửa, người ta cười bằng thứ tiếng anh yêu.
+light => ánh sáng
+He stood on the threshold,… => Anh đứng trên ngưỡng cửa, rón rén như kẻ trộm. Anh gần như nín thở.
+threshold => ngưỡng cửa
+careful => cẩn thận
+breathe => thở
+"If I knock, they will… => “Nếu mình gõ cửa, họ sẽ nhìn mình,” anh nghĩ. “Nếu mình không gõ, sẽ chẳng bao giờ có ai nhìn mình.”
+Inside somebody read… => Bên trong có người đọc gì đó, rồi tất cả lại cười. Họ chế giễu anh chăng? Anh thấy xấu hổ mà không biết vì sao.
+mock => chế giễu
+be ashamed => xấu hổ
+Behind him the train… => Sau lưng anh, con tàu hú còi. Ba phút đã hết.
+He raised his hand. => Anh giơ tay lên.
+raise => giơ lên, nâng lên
+That is all. Lena,… => Hết rồi. Lena, cô đọc trang cuối đi!
+a threshold => ngưỡng cửa
+raise, lift => nâng lên, giơ lên
+mock, make fun of => chế giễu, trêu chọc
+despair => nỗi tuyệt vọng
+a syllable => âm tiết
+letter by letter => từng chữ cái một
+disappear => biến mất
+say goodbye to => chào tạm biệt
+grief, upset => nỗi buồn phiền
+a misunderstanding => sự hiểu lầm
+having read the word => đọc xong từ ấy
+Lena raised her head => Lena ngẩng đầu lên
+First an action before… => Lần lượt là: một việc xảy ra trước việc khác, một kết quả, một ý nghĩ giữ nguyên thì của nó, và một việc chỉ có trong tưởng tượng.
+I am ashamed. You all… => Tôi xấu hổ quá. Mọi người đọc nhanh, còn tôi đọc từng chữ cái một.
+I know that you read… => Tôi biết là cô đọc chậm. Chính vì thế cô thấy hết.
+But there are no more… => Nhưng hết trang rồi! Chỉ còn cái bìa thôi.
+Then read the cover.… => Thì cô đọc bìa đi. Từng âm tiết một.
+syllable => âm tiết
+Fi-ne. N, a, j... naj.… => Fi-ne. N, a, j... naj. B, a, ba. Naj-ba...
+N full stop Ajbaro. => N chấm Ajbaro.
+No. Naj-ba-ro. Neighbour!… => Không. Naj-ba-ro. Hàng xóm! Từ này tôi biết!
+A friend laughs about… => Một người bạn cười đôi giày mới của bạn.
+You want to speak in… => Họp đông người. Bạn muốn nói.
+A child runs with a… => Đứa bé chạy, tay cầm cốc đầy.
+Nobody breathed => Không ai thở
+The telephone => Cuộc điện thoại
+*Legu la unuan historion… => *Legu la unuan historion denove*, trong một phút.
+He raised his hat and… => Ông ấy nhấc mũ và chào tạm biệt chúng tôi.
+Having signed the form,… => Ký xong tờ khai, nhân viên hải quan ngáp.
+Her grief was a misunderstanding. => Nỗi buồn của cô ấy là do hiểu lầm.
+In his despair he sat… => Trong nỗi tuyệt vọng, anh ấy ngồi xuống ngưỡng cửa.
+Rule nine => Quy tắc số chín
+Lena reads as the official… => Lena đọc đúng như sách ngữ pháp chính thức muốn. Quy tắc số chín trong mười sáu quy tắc nói rằng từ nào cũng đọc đúng như viết. Esperanto không có chữ câm.
+Akademio de Esperanto,… => Akademio de Esperanto, [Fundamento, ngữ pháp bằng tiếng Anh](https://www.akademio-de-esperanto.org/fundamento/gramatiko_angla.html).
+say that I feel ashamed => nói là mình xấu hổ
+tell two actions in order => kể hai việc theo thứ tự
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Vidi min, ŝi malaperis.
+why: Ta nói “thấy tôi, cô ấy biến mất” là đủ. Ở đây việc xảy ra trước phải có *-inte*.
+yes: Vidinte min, ŝi malaperis.
+:::
