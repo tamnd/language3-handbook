@@ -1,0 +1,33 @@
+id: en/body-mayor
+file: body-mayor.svg
+title: 'Notionists: Mayor Dunn'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a waistcoat
+width: 1590
+height: 1479
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mayor Dunn: a man of 70 with white hair combed back, a tie, a waistcoat and full cheeks, who says yes to everybody with his hand.'
+  vi: 'Hình vẽ nét thị trưởng Dunn: người đàn ông 70 tuổi, tóc bạc chải ngược, thắt cà vạt, mặc áo gi lê, má đầy, với ai cũng giơ tay bảo được.'
+  zh: 邓恩市长（线条画）：七十岁的男人，白发向后梳，系领带，穿马甲，脸颊丰满，对谁都比手势说好。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '13'
+  body: '19'
+  nose: '10'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  gesture: okLongArm
+sha256: 92612fbac4ebd0586c6c25cf78228a1cf6656474ab3b245922d522ad2f4e75dd
+retrieved: '2027-01-01'
