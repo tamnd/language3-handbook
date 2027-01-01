@@ -1,0 +1,28 @@
+name: en-from-zh-b2-1
+target: en
+learner: zh
+level: B2
+own_name: English
+title: 写给中文读者的英语
+subtitle: 你站在哪一边？
+state: draft
+cover: cover
+# The voices speak American English (General American), also for Linh and Wei. The spelling is American too.
+english: en-US
+narrator: ruth
+about: "本书教美国英语：拼写、音标和所有人物的录音都是美国的。Cedar Bend 小镇、书里的人物、公司和项目都是虚构的。这是第五册，接着 B1 的第二册往下讲。书里不会告诉你该站哪一边：两边的话，你都练着说。"
+people:
+  linh: {name: Linh, age: 34, voice: f2, about: "会计，也是餐馆的老板。两边的道理她都讲得透，结果两边都以为她是自己人。她自己怎么想，还没跟谁说过。"}
+  sam: {name: Sam, age: 26, voice: m1, about: "厨师，也是餐馆的老板，和 Linh 合伙。他听说要来三百个建筑工人，而三百个建筑工人是会饿的。"}
+  wei: {name: Wei, age: 39, voice: m2, about: "九路公交车司机，成都人。只有在河边那条路上，他才敢放开嗓子唱，他不想丢了这条路。"}
+  ruth: {name: Ruth, age: 61, voice: f1, about: "她心里怎么想，就对两边怎么说，说完再请两边吃馅饼。谁的名字到了她笔下，还是会写错。"}
+  kofi: {name: Kofi, age: 36, voice: m3, about: "大医院的护士，加纳人。今年他要考入籍考试，整个餐馆都跟着他一起学。"}
+  dana: {name: Dana, age: 41, voice: f3, about: "她代表想来盖楼的那家公司。她热情，反应快，说的差不多都是真话。碰到好问题，她先夸一句，再聊别的。"}
+  hazel: {name: Hazel, age: 52, voice: f1, about: "这么多年，大家只叫她“Dale 的女儿”。农场、账本，还有山羊 Gloria，都归她管。她想把地卖掉。"}
+  frank: {name: Frank, voice: m3}
+  nora: {name: Nora, voice: f1}
+  bell: {name: Mrs. Bell, voice: f1}
+  dale: {name: Dale, voice: m2}
+  daughter: {name: "Dale's daughter", voice: f1}
+  mayor: {name: Mayor Dunn, voice: m3}
+  karen: {name: Karen, voice: f3}
