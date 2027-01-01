@@ -1,0 +1,78 @@
+Kể lại lời người khác,… => 转述别人的话，鬼越传越高
+kể lại lời người khác:… => 转述别人的话：*dijo que, preguntó si*
+phỏng vấn một người => 采访一个人
+hiểu tin đồn, tít báo, podcast => 听懂传闻、新闻标题和播客
+Mong là đừng trễ. => 但愿别延误。
+Tôi say xe. => 我晕车。
+Chắc có người trong nhà. => 房子里大概有人。
+Tôi không biết gì hết. => 我什么也不知道。
+Es julio. Hà ya está…
+Anh Memo, anh là nhân… => Memo，您是目击者吗？
+nhân chứng => 目击者
+nhân chứng => 目击者，证人
+Ừ. Cô Reyes bảo cái… => 是。Reyes 女士说，那盏灯在动。
+Tự nó cử động ạ? => 自己动的？
+Cô ấy bảo có một cái… => 她说有一根白棍子。
+cái gậy => 棍子
+Gậy á? Beto bảo mẹ… => 棍子？Beto 跟我说，是一条胳膊。
+Cánh tay trắng á? => 白胳膊？
+Dài ơi là dài. Mà nó… => 特别长。还跟人打招呼呢。
+chào => 打招呼
+Mẹ, mẹ có nói quá không đấy? => 妈，你是不是夸张了？
+nói quá => 夸张
+Mẹ không bao giờ nói… => 我从来不夸张。我讲给七个人听，个个都信了。
+Nhưng ai thấy cánh tay? => 那到底是谁看见了胳膊？
+Beto bảo là Memo. => Beto 说是 Memo。
+Tôi á? À. Thế thì đúng rồi. => 我？哦。那就是真的了。
+phiên bản => 版本
+nguồn tin (và: đài… => 消息来源（也指喷泉）
+nhà báo => 记者
+tít báo => 新闻标题
+tập => 一集
+đăng, công bố => 刊登，发布
+khẳng định => 一口咬定
+phủ nhận => 否认
+nói dối => 说谎
+lời nói dối => 谎话
+tin tưởng => 信任
+phỏng vấn => 采访
+đã nói rằng => 他当时说
+cái đèn => 那盏灯
+cử động => 在动
+*Dice que* giữ nguyên… => *Dice que* 后面，时态不动。*Dijo que* 后面，一般往回退一步：*es → era, voy → iba*。转述“……吗”，用 *si*。
+Chú Nacho, cháu phỏng… => Nacho 先生，能采访您吗？
+Được, nếu ngắn. => 行，别太长。
+Anh Memo khẳng định… => Memo 一口咬定，那个鬼有两米高。
+cao, dài (bao nhiêu) => 高，长（多少）
+Mắt Memo tốt nhỉ. => Memo 眼神真好。
+Anh Beto bảo cháu là… => Beto 告诉我，您谁也没看见。
+Beto nói thật đấy. => Beto 说的是实话。
+Thế cái gì trắng trắng… => 那白的东西呢？棍子，胳膊？
+Không. Chú cũng chẳng… => 没有。白的东西，我也没看见。
+Vậy cháu viết: “Một… => 那我就写：“一名目击者否认一切。”
+Chú có phủ nhận gì… => 我什么也没否认。我说的是，我谁也没看见。就这么写。
+Nhưng thế thì không… => 可这不像个标题啊。
+Không. Nhưng là nguồn… => 是不像。可这是个好来源。
+nguồn tin => 消息来源
+Haz una pausa antes… => En *blanco* y *dijo* la voz empieza muy pronto. No digas *planco* ni *tijo*.
+"Cô ấy bảo cô ấy không… => “她说她谁也没看见。”
+"Anh ấy hỏi tôi có… => “他问我怕不怕。”
+"Họ bảo đó là lời nói dối." => “他们说那是谎话。”
+Sáu cánh cửa => 六扇门
+cân => 称
+Nhân chứng nói cửa sổ mở. => 目击者说，窗户开着。
+Mong là anh ấy không… => 但愿他别说谎。
+Có lẽ nguồn tin là Beto. => 消息来源大概是 Beto。
+Họ hỏi hộ chiếu của… => 他们问我，我的护照在哪儿。
+*Mi vecina dijo que la… => *Mi vecina dijo que el restaurante de fideos iba a cerrar. El dueño lo negó. Dijo que solo buscaba una mesa nueva. Mi hermano afirmó que costaba un millón, pero él siempre exagera. Yo le pregunté a la cocinera si era verdad. Me dijo que no, y me regaló una sopa.*
+**“Điện thoại hỏng”… => **“坏了的电话”不是机器，是传话游戏。** 一句话，从一只耳朵小声传到下一只，最后一个人大声说出来。《战国策》里也有：三个人都说街上有老虎，国王就信了。这叫“三人成虎”。
+Wikipedia, [Teléfono… => Wikipedia，[Teléfono descompuesto](https://es.wikipedia.org/wiki/Tel%C3%A9fono_descompuesto)。老虎：维基百科，[三人成虎](https://zh.wikipedia.org/wiki/三人成虎)。
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Me preguntó tenía miedo.
+why: “怕不怕”，要用 *si*。
+yes: Me preguntó si tenía miedo.
+:::
