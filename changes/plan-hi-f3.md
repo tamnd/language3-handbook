@@ -1,1 +1,0 @@
-- Added: A plan of the third level of Hindi, `books/hi/story-f3.md`, with 18 units for the first book and an outline of the second. No unit of it is written.
