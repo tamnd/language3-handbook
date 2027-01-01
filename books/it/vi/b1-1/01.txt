@@ -1,0 +1,72 @@
+Say what you think, and why => Nói điều bạn nghĩ, và vì sao
+follow a talk in which… => theo kịp câu chuyện khi năm người cùng đoán
+say what you think… => nói điều mình nghĩ, và mình chắc đến đâu
+read a page of a film script => đọc một trang kịch bản phim
+Every evening a man buys… => Tối nào cũng có một người đàn ông mua hai vé xem phim, rồi vào một mình. Vé thứ hai cho ai?
+The letter from Rome:… => Lá thư từ Rome: thiếu trang nào?
+Carmela's answer to… => Hỏi gì Carmela cũng trả lời câu này.
+You have read three… => Bạn đọc được ba trang rồi.
+Give your view on the… => Theo bạn, cái mũ của bá tước thế nào?
+*Ogni sera un uomo… => un uomo = một người đàn ông; da solo = một mình
+*È un mistero, per… => un anno intero = suốt cả năm
+*Per me sono due ladri.… => un ladro = tên trộm; rubare = lấy trộm
+the plot => cốt truyện
+(pehr-soh-NAHD-joh) => (pêr-xô-NAJ-jô)
+the character => nhân vật
+the line => dòng chữ
+to tear, to tear out => xé, xé ra
+halfway, half => ở giữa chừng, một nửa
+the customer => khách hàng
+(skoh-noh-SHOO-toh) => (xkô-nô-SU-tô)
+the stranger => người lạ
+(MOH-lyeh) => (MÔL-liê)
+is => là
+the wife => vợ
+(VEH-doh-voh) => (VÊ-đô-vô)
+widowed => goá vợ, goá chồng
+curious; strange => tò mò; lạ
+the reason => lý do
+the mystery => điều bí ẩn
+the doubt => điều nghi ngờ, chỗ chưa chắc
+sure, convinced => tin chắc
+to seem => có vẻ, dường như
+to suspect => nghi cho ai
+I think => tôi nghĩ
+that => rằng
+it's => là
+for his wife => cho vợ
+*È* knows. *Sia* only thinks. => Biết chắc thì nói *è*. Chỉ nghĩ thế thì nói *sia*.
+I think you're right. => Tôi nghĩ bạn đúng.
+I think I'm right. => Tôi nghĩ mình đúng.
+*Il personaggio non ha neanche un nome.* => il personaggio = nhân vật; neanche un nome = đến cái tên cũng không
+*È vedovo. Ne sono convinta!* => vedovo = goá vợ; ne sono convinta = tôi tin chắc thế
+*Io sospetto di lui.* => sospetto di lui = tôi nghi ông ta
+*Recito io!… => recito io = để em đóng
+*Un cliente così non… => un cliente così = một người khách như thế
+No pause inside a group. => Tiếng Việt đọc rời từng tiếng. Ở đây cả cụm đọc liền một hơi, đuôi *-e*, *-a* vẫn phải nghe rõ.
+One is for the hat => Một vé cho cái mũ
+a dog => con chó
+sold => bán rồi
+just like that => đúng y như thế
+I think the character… => Tôi nghĩ nhân vật này goá vợ.
+Somebody has torn out… => Ai đó đã xé mất trang cuối.
+I've already told him… => Tôi bảo anh ấy là tôi sẽ đến rồi.
+We were waiting when… => Chúng tôi đang đợi thì trời bắt đầu mưa.
+A song about *sia* => Bài hát về chữ *sia*
+In 2018 a former maths… => Năm 2018, một anh từng dạy toán đứng thứ tư trong nhóm ca sĩ mới ở hội thi Sanremo. Bài hát của anh tên là *Il congiuntivo*, đúng cái thể mà bạn vừa học.
+say what I think => nói điều tôi nghĩ
+say how sure I am => nói tôi chắc đến đâu
+talk about a doubt => nói chỗ tôi chưa chắc
+Wikipedia, [Lorenzo Baglioni](https://it.wikipedia.org/wiki/Lorenzo_Baglioni). => Wikipedia tiếng Ý, [Lorenzo Baglioni](https://it.wikipedia.org/wiki/Lorenzo_Baglioni).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Penso lui vedovo.
+yes: Penso che sia vedovo.
+why: Ta nói “tôi nghĩ ông ấy goá vợ” là đủ. Tiếng Ý phải có *che*, và phải có động từ *sia*.
+:::
+
+@ after mistake 1
+Nói với bạn bè, người Ý có khi dùng *penso che è*. Khi viết thì đừng.
