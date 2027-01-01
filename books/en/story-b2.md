@@ -178,9 +178,12 @@ Opened in December 2026 and January 2027. All people, the company and the number
 - **Rumors**: a study of 2018 found that false news spread faster and further than true news; a correction helps less when it is late, and what was corrected can still have an effect ([Misinformation](https://en.wikipedia.org/wiki/Misinformation)). Unit 29.
 - **Flat and round**: E. M. Forster divided the people of novels in 1927; a flat one is simple and hardly changes, a round one is complex and can surprise ([Character](https://en.wikipedia.org/wiki/Character_(arts))). Unit 30.
 - **A line under a film**: a large service allows 42 characters a line, two lines, and 20 characters a second for adults ([Timed Text Style Guide](https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide)). The unit doesn't name the service. Unit 32.
+- **Speaking against the water**: in noise people speak louder without wanting to; Étienne Lombard described it in 1909 ([Lombard effect](https://en.wikipedia.org/wiki/Lombard_effect)). Unit 31.
+- **Read or listen**: some countries dub films and others use subtitles, and people prefer what they grew up with ([Subtitles](https://en.wikipedia.org/wiki/Subtitles)). Unit 32.
 - **Toasts**: at weddings often the father of the bride, the groom, the best man or the maid of honor speaks, and no list is required ([Wedding reception](https://en.wikipedia.org/wiki/Wedding_reception)). Unit 33.
 - **The last word about a cut**: mostly the studio or the company has it, and not the director ([Director's cut](https://en.wikipedia.org/wiki/Director%27s_cut)). Unit 34.
 - **True stories in films**: a docudrama keeps to known facts and takes some freedom with details; "based on true events" allows more ([Docudrama](https://en.wikipedia.org/wiki/Docudrama)). Unit 35.
+- **Names on Ellis Island**: the officials worked with the lists of the ships and often corrected mistakes, there is no good evidence that they changed names, and many families changed them later ([Ellis Island](https://en.wikipedia.org/wiki/Ellis_Island)). Unit 36.
 - **The image of the dead**: Ohio protects name and face for 60 years after the death, and films and books are free ([Right of Publicity](https://rightofpublicity.com/statutes/ohio)); in California it is 70 years ([Personality rights](https://en.wikipedia.org/wiki/Personality_rights)). The page of the code of Ohio did not open. Unit 21.
 - **Broken glass**: in the second experiment, with 150 students, 16 of 50 who had heard *smashed* remembered glass, and 7 of 50 who had heard *hit* ([Simply Psychology](https://www.simplypsychology.org/loftus-palmer.html)). Unit 22.
 - **The first number**: whoever makes the first offer often gets the better result and is often less satisfied with it ([Anchoring effect](https://en.wikipedia.org/wiki/Anchoring_effect)). Unit 23 puts it against the rule of Karen's father.
@@ -235,6 +238,16 @@ Opened in December 2026 and January 2027. All people, the company and the number
 - **The rumor** (29): the post has 31 words and no name, and it stood online on a Friday at 11:52 in the evening. Nobody knows who wrote it. The hand in the trailer is Miles's. Frank answered 212 letters in nineteen days, and three people wrote back.
 - **The evening in the city** (30), at the end of September, with 300 people. Ms. Ames is the daughter of Lena, who was 44 when she got the letter; her apron hangs on the fourth hook from the window. She is still angry, "but now with a person". Frank's sentence was "Everything that she said about me is true. The first half even more." Miles sat behind him with clause 12 in his hand and went to change the film.
 - **No drawing yet**: Miles, Diane, Vivian, Tess, Gus, Mr. Marsh and Ms. Ames.
+
+## Set in units 31 to 36
+
+- **What she said** (31), in October at the sink, in English: "It was good coffee." In the café she had thought that Linh had heard it and didn't want it. On page twelve stand three notes in pencil: *31*, *?* and *I know.*
+- **The line** (32) is *I'm home.*, nine characters with the period. Version one had two pages.
+- **The wedding** (33) was on a Saturday in October. Mr. Hart proposed in August on the bus. Wei is the best man, and Mrs. Bell is the bridesmaid. Karen's mother corrected the letters of her husband with red numbers, too; he always stopped at number ten and thought that it was grammar. Nothing else is told about her. Number sixteen now says *Ask him why.*
+- **The sound** (34): Pete, from sound, had left his microphone next to the faucet, and the file is called *Rain 4*. The sentence has one small word more at the end than in October. Vivian understood it without help. Linh told Miles every word.
+- **The first night** (35) was on a Saturday in November, on a sheet on the side of the number 9. The sentence has no subtitle: that was Linh's only condition. The critic gives two stars, one for each minute. The film has no title in the book. The last line is *Hands and voice: Nguyễn Thị Hiền*, and the name of her family is fixed now.
+- **The last page** (36), on the morning after: Mrs. Hiền flies home with the bus that brings the stranger. He says "A coffee, please", the first sentence of A1. His name isn't told, and he hasn't spelled it yet. Hazel has answered her father: "I want to stay." At the corner table sits a newspaper that wants two eggs; nobody knows his face, and C1 begins with him.
+- **No drawing yet**: the seven people above, and Jonas, the editor, who has one talk.
 
 ## Book two in detail
 
