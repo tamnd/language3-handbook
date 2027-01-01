@@ -136,6 +136,7 @@ The story runs from Wednesday 10 February to Saturday 10 April 2027. Easter is o
 - Unit 10, Wednesday 3 to Sunday 7 March: 300 people wait for a star, and they become extras for nothing. The 300 litres of unit 9 fall on them, **so the water is gone**, and unit 17 has three pipes and no water. On the last page is *Un errore*, says the count in the newspaper. Rocco is the source for the bank.
 - Unit 11, the week after: 27 people say *Nessuno*. The count thinks of a director *a cui dovevo dire una cosa*. Carmela thinks of the man in the script. The signora speaks of row G, seat seven. Teresa: *Un uomo con cui non sono mai andata al cinema.* Vito breaks off and buys two tickets.
 - Unit 12, Sunday 14 March: nobody wins. Teresa says *Direi di aspettare*, her first answer that is not a no. The count takes his page back: *Le ultime pagine le tengo io.* Wen counts the words of Carmela in her notebook and writes the line on *subito*. While she looks at it, she sells Vito his two tickets and sees nothing.
+- The second reader: the lady with the red umbrella has no husband. Unit 17 of `a2` said so once and is corrected.
 - New voice: *il giornalista*, 34, m1, so never in one talk with Vito. He comes from Milan, but the page does not say how one hears it, since we have no source for that.
 
 ## Before you write
