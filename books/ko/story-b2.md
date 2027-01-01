@@ -280,3 +280,38 @@ Read on 1 January 2027.
 - **The script of official documents** (23): 국어기본법, article 14 ([law.go.kr](https://www.law.go.kr/법령/국어기본법)).
 - **Men who wrote for others** were still at work in the 1980s ([Hankook Ilbo, 20 September 2010](https://www.hankookilbo.com/news/article/201009200644708989)).
 - **One character, two meanings** (24): 소심하다, 기차 and 박사 in the learners' dictionary of the [National Institute of Korean Language](https://krdict.korean.go.kr/kor/mainAction), 小心 and 汽車 in [moedict](https://www.moedict.tw/), *bác sĩ* in the [dictionary of Thivien](https://hvdic.thivien.net/hv/bác%20sĩ).
+
+## What units 25 to 30 fixed
+
+The winter goes from November 2028 to 1 March 2029, so the rent grows by one bowl each month after unit 25.
+
+- Unit 25: 540 months are 540 bowls. Imo owes 507 of them and 마이 33. At the price of a room that is 162,000,000 won, and at the price of noodles 3,780,000 won. In 금희's credit book 태오 owes 11 bowls, and 금희 owes 노아 4. On the phone Imo tells 영순 of "a friend" with a debt of 507 bowls. 영순 says "빚이 아니라 잔치예요. 사람을 불러야지요." and asks if the friend says everything twice. So she may know, and nobody has told her.
+- Unit 26: the sheet is not a will and not a gift, because 영순 never said yes. Rent older than three years has lapsed, which leaves 36 bowls. 마이 wants only these, and Imo refuses. The lawyer (`lawyer`) hangs a photo of the sheet on her wall. The cleaner of the office knows the hand from a letter in her mother's wardrobe.
+- Unit 27: 문 사장님 (`mun`), 63, sells pens and paper below the hill. His father, 편지 선생, wrote letters for others from 1961 at a desk before the post office, for the price of a bowl of noodles, and kept carbon copies. The son sat beside the desk in December 1983. A pencil note on the copy says that the mother-in-law wanted no rent at all, and that the writer said "공짜라고 쓰면 미안해서 못 온다". So the bowl of noodles was his idea. The eleventh box holds the letters that were never sent.
+- Unit 28: of 27 families 23 agree and 4 refuse. 미경 (`mikyung`) is one of the four. 복순 할머니 sends her own letter of 1974. The paper prints four white boxes.
+- Unit 29: 18 January 2029, the hearing on the 벽화. The steps are 82 and the book says 83. The first person who counted 83 was Nana, in the snow. The neighbour rests at step 20 and at step 40 and wants a place to sit.
+- Unit 30: 24 February 2029, the new step at the top, and places to sit at steps 20 and 40. No picture, no queue after nine in the evening, and the left end belongs to the cat. In the cement are 83, seven footprints of the cat and one small round hole. On 1 March the neighbour sees cement on the end of 부장님's umbrella and calls him 작가 선생 before the whole hill. Until then only the house knew.
+- 영순 does not know of the sheet yet. 금희 has told Imo of 품앗이, work that is paid back with work.
+
+New words of units 25 to 30:
+
+- 25: 집세, 세입자, 보증금, 시세, 빚, 이자, 외상, 밀려요, 갚아요, 장부, 영수증, 환산해요, 청구해요, 정산해요, 흥정해요, 독촉해요, 면제해요, 염치, 억울해요, 몫.
+- 26: 법적, 유효해요, 무효, 시효, 공증, 유언, 상속, 원본, 사본, 증서, 형식, 구속력, 기한, 분쟁, 도덕적, 의무, 가치, 권위, 맹세해요, 정당해요.
+- 27: 대서소, 대필해요, 받아써요, 만년필, 잉크, 먹지, 수수료, 서랍, 수신인, 빛바래요, 고인, 유품, 생전, 그리움, 솜씨, 생계, 품삯, 세심해요, 다듬어요, 묵묵히.
+- 28: 보존해요, 분류해요, 기증해요, 훼손해요, 발신인, 유족, 후손, 취지, 전제, 타당해요, 사례, 의의, 한편, 요컨대, 거부해요, 철회해요, 존엄, 사후, 대변해요, 세대.
+- 29: 공청회, 사업, 예산, 벽화, 상권, 경관, 재개발, 페인트, 지저분해요, 혼잡해요, 쾌적해요, 개선해요, 유지해요, 활성화, 발언해요, 우려해요, 호소해요, 반발해요, 촉구해요, 균형.
+- 30: 양측, 절충안, 중재해요, 타협해요, 걸림돌, 실마리, 물러서요, 공사, 공사비, 시멘트, 벽돌, 삽, 굳어요, 완공, 꼭대기, 발자국, 기념해요, 개방해요, 이웃사촌, 뿌듯해요.
+
+Forms of units 25 to 30: 25 *(으)ㄹ지라도*, *다시피 하다*; 26 *기는 하지만*, *는 것하고 ... 는 것은 다른 문제예요*; 27 *는/(으)ㄴ 덕분에*, *았어야/었어야 했다*; 28 *(으)므로 ... 고자 한다*, *다는 데에 의의가 있다*; 29 *(으)ㄹ 뿐만 아니라*, *지 않는 이상*; 30 *는 대신*, *한쪽은 ..., 다른 쪽은 ...*.
+
+## Sources of units 25 to 30
+
+Read on 1 January 2027.
+
+- **Noodles at a feast** (25): [Encyclopedia of Korean Folk Culture](https://folkency.nfm.go.kr/topic/detail/12130) and the [webzine of the National Folk Museum](https://webzine.nfm.go.kr/2016/09/30/좋은-날-국수-먹는-날/). The price of the room and of the noodles is invented.
+- **Will, gift and lapse** (26): civil law, articles 1065 and 1066 (forms of a will), 554 (a gift needs a yes) and 163 (three years) ([law.go.kr](https://www.law.go.kr/법령/민법)). Whether a court would treat such bowls as rent was not looked up, so the lawyer says "보통".
+- **Men who wrote for others** (27): [Hankook Ilbo, 20 September 2010](https://hankookilbo.com/News/Read/201009200644708989), and 행정사법, article 2 ([law.go.kr](https://www.law.go.kr/법령/행정사법)). The writer on the hill is invented. No source for such a desk in Busan was found.
+- **Letters of the dead** (28): copyright law, articles 11 and 39 ([law.go.kr](https://www.law.go.kr/법령/저작권법)).
+- **The painted steps of 이화동** (29): [Hankook Ilbo, 13 May 2016](https://www.hankookilbo.com/news/article/201605131770108746), [SBS](https://news.sbs.co.kr/news/endPage.do?news_id=N1003578859), [Edaily](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01420246612648592).
+- **품앗이** (30): [Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/Article/E0060329).
+- How long cement needs to harden, and which checks an office asks for on public steps (30), was not looked up. The two days stand on a note of the neighbours.
