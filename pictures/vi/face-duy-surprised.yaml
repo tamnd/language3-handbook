@@ -1,0 +1,32 @@
+id: vi/face-duy-surprised
+file: face-duy-surprised.svg
+title: 'Notionists: Duy'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Duy: a man of about 33 with smooth black hair and a very clean white shirt with a tie, who holds a telephone and smiles politely. The face is surprised.'
+  vi: 'Hình vẽ nét Duy: người đàn ông khoảng 33 tuổi, tóc đen chải mượt, áo sơ mi trắng tinh, thắt cà vạt, cầm điện thoại, cười lịch sự. Vẻ mặt ngạc nhiên.'
+  zh: Duy（线条画）：三十三岁左右的男人，黑发梳得光滑，白衬衫非常干净，系着领带，拿着手机，礼貌地微笑。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '21'
+  body: '19'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 0098fca450aafab98444f9e57100d3d84bbdf0ed6721f32c2aa811a662692a0d
+retrieved: '2026-12-31'

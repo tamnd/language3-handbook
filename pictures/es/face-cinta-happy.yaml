@@ -1,0 +1,23 @@
+id: es/face-cinta-happy
+file: face-cinta-happy.svg
+title: 'Drawing: the tape'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 880
+height: 880
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the tape: an old cassette with a friendly face, whose two reels are its eyes. The face is happy.'
+  vi: 'Hình vẽ nét cuốn băng: cuốn băng cát xét cũ có khuôn mặt thân thiện, hai trục băng là hai con mắt. Vẻ mặt vui.'
+  zh: 磁带（线条画）：一盘旧磁带，两个转轴像眼睛，带着友善的笑脸。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+sha256: 67c4325757f0402e79ee60ac62f6fc8b9cd01d0666e4a3d1459b92e0dd9c4616
+retrieved: '2027-01-01'
