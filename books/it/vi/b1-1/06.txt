@@ -1,0 +1,64 @@
+Work in a group, and… => Làm việc cả nhóm, và ghi lại chuyện đã xảy ra
+stop others politely,… => ngắt lời người khác một cách lịch sự, hoặc không lịch sự lắm
+tell a day in which… => kể một ngày việc gì cũng hỏng
+write a short report => viết một biên bản ngắn
+use again what units… => dùng lại những gì đã học từ bài 1 đến bài 5
+How do you know? From… => Sao bạn biết? Nhờ đọc báo.
+Vito: *"Ho fame."*… => Vito: *"Ho fame."* Nói lại cho người khác.
+For the rain you need… => Muốn có mưa thì cần ba cái ống.
+It's the last line,… => Bạn nghĩ đó là dòng cuối cùng.
+*Voglio che nessuno parli.… => motore! = bắt đầu thu tiếng!
+*Partito! No, un attimo.… => partito! = máy chạy rồi!; un rumore = một tiếng động
+*Una goccia. La conosco.* => una goccia = một giọt nước
+*Ciak due! Azione!* => ciak due = lần quay thứ hai; azione! = diễn!
+*Ecco, signore ...… => mi viene da ridere = tôi buồn cười quá
+*Zia, non riesci a… => non riesci a ...? = không ... nổi à?; seria = nghiêm túc
+the set, the place… => trường quay
+the clapper; the take => bảng hô; một lần quay
+(ree-PREH-sah) => (ri-PRÊ-za)
+the take, the shot => lần quay, cảnh quay
+(een-kwah-drah-TOO-rah) => (in-kua-đra-TU-ra)
+the frame, the picture => khung hình
+the big lamp => đèn pha lớn
+the background => phía sau, phông nền
+the editing => việc dựng phim
+the noise => tiếng động, tiếng ồn
+to interrupt => ngắt lời
+to ruin => làm hỏng
+to manage to => làm nổi, làm được
+the break => giờ nghỉ giải lao
+to check => kiểm tra
+the written record => biên bản
+I think he's right. => Tôi nghĩ anh ấy đúng.
+She had already gone out. => Lúc đó cô ấy đã ra ngoài rồi.
+I hope you come. => Tôi mong bạn đến.
+We need a break. => Phải nghỉ một lát thôi.
+I've told him. => Tôi nói với anh ấy rồi.
+*Nella ripresa di prima… => la ripresa di prima = lần quay trước
+*Ciak* is one short… => *Ciak* chỉ là một tiếng, gần như “chắc” đọc thật gọn. Nhưng chữ *k* ở cuối phải bật ra thành tiếng.
+Take twenty-seven => Lần quay thứ hai mươi bảy
+*Nessuno aveva spento il telefono.* => spegnere, spento = tắt
+*"È la ripresa migliore",… => la migliore = hay nhất
+exactly => chính vì thế
+A dog has ruined the take. => Một con chó đã làm hỏng cảnh quay.
+I can't manage to sleep. => Tôi không ngủ nổi.
+I hope that nobody… => Tôi mong không ai ngắt lời.
+We need a break and… => Chúng ta cần nghỉ một lát và hai ly cà phê.
+The script? I've already… => Kịch bản à? Tôi đưa cho anh ấy rồi.
+When we arrived, they… => Lúc chúng tôi đến, họ đã bắt đầu rồi.
+Four words before a scene => Bốn tiếng hô trước một cảnh
+On an Italian set the… => Ở trường quay Ý, đạo diễn hô *Motore!*, người thu âm đáp *Partito!* Sau đó là *Ciak!* và *Azione!*
+say that I can't manage => nói tôi làm không nổi
+tell what went wrong => kể chuyện gì đã hỏng
+ask the group for a break => xin cả nhóm nghỉ một lát
+write down a day => ghi lại một ngày
+Italian Wikipedia, [Ciak](https://it.wikipedia.org/wiki/Ciak). => Wikipedia tiếng Ý, [Ciak](https://it.wikipedia.org/wiki/Ciak).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Non riesco dormire.
+yes: Non riesco a dormire.
+why: Sau *riuscire* có *a*. “Không ngủ được” vì cố mà không nổi thì là *non riesco*. Vì bị cấm thì là *non posso*.
+:::

@@ -4,7 +4,7 @@
 // sign(data)          the finished sign with a number at the start of each stroke
 // steps(data)         one small picture for each stroke: the new stroke has the colour
 // trace(data)         practice squares: some with a pale sign, then empty ones
-// stroke-parts(...)   the block as an array: one part for each sign and for each word
+// stroke-parts(...)   the block as an array: (body, large) for each sign and for each word
 // strokes(...)        the whole block in one piece
 
 #let grey = rgb("#d5dade")      // the lines
@@ -165,8 +165,8 @@
   (calc.min(n, most), high)
 }
 
-/// The parts of the block: one for each sign and one for each word. A part does not break over a page.
-/// An item is (data, name, sound, meaning, help). A word is (kind, text, reading, meaning, data): "word" is a word to trace, and "hand" is a text as a hand writes it.
+/// The parts of the block: (body, large) for each sign and for each word. `body` is low, and `large` is the form for a page with much room. A part does not break over a page.
+/// An item is (data, name, sound, meaning, help, more). A word is (kind, text, reading, meaning, data): "word" is a word to trace, and "hand" is a text as a hand writes it.
 /// fonts: `sans` for the text, and `hand` for the words.
 /// color: a colour, or auto for the state "accent" of the book.
 #let stroke-parts(items: (), words: (), color: auto, fonts: (:), pales: 2) = {
@@ -189,35 +189,65 @@
     if tengwar { trace(data, size: 17mm, pales: if n > 1 { 1 } else { pales }) }
     else { trace(data, size: calc.min(width / count, width / n), count: k, pales: if n > 1 { 1 } else { pales }) }
   }
+  let has(x) = x != none and x != []
+  // The sound, the meaning, the help and an example.
+  let about(it, size) = {
+    let name = it.at("name", default: [])       // the name of a tengwar letter
+    text(size: size, weight: 700, if name != [] { name } else { it.sound })
+    if name != [] { h(2mm, weak: true); text(size: size, it.sound) }
+    let more = has(it.at("more", default: none))
+    let example = text(size: 9.6pt, weight: 600, it.at("more", default: []))
+    if it.meaning != [] { h(2mm, weak: true); text(size: 10.5pt, it.meaning) } else if more { h(2.6mm, weak: true); example }      // without a meaning the example takes its place
+    if it.help != [] { block(above: 1.8mm, below: 0mm, text(size: 8.8pt, fill: quiet, it.help)) }
+    if more and it.meaning != [] { block(above: 1.9mm, below: 0mm, example) }
+  }
   for it in items {
-    (part((color, width, wide) => {
-      let d = it.data
-      let tengwar = d.kind == "tengwar"
+    let d = it.data
+    let tengwar = d.kind == "tengwar"
+    // The low form: beside the sign stand the text, the steps, and practice squares in the same row.
+    let low = part((color, width, wide) => {
+      let model = 19mm
+      let gap = 3.4mm
+      let room = width - model - gap
+      let most = if wide { 12 } else { 6 }
+      let cell = calc.min((room - gutter * (most - 1)) / most, 9.6mm)
+      grid(columns: (model, 1fr), column-gutter: gap,
+        align(center, sign(d, size: model, font: sans)),
+        {
+          about(it, 11.5pt)
+          block(above: 2.2mm, below: 0mm, if tengwar {
+            let (columns, one) = plan(d, room * 0.62, 11mm, gutter)
+            grid(columns: (auto, 1fr), column-gutter: 3mm, align: horizon, steps(d, width: one, height: 12mm, color: color, columns: columns, gutter: gutter), trace(d, size: 14mm, pales: 1))
+          } else {
+            let n = d.strokes.len()
+            let free = calc.ceil((n + 2) / most) * most - n
+            grid(columns: most, gutter: gutter, ..range(1, n + 1).map(i => step(d, i, cell, cell, color)), ..range(free).map(i => {
+              let filled = i < calc.min(pales, free - 1)
+              picture(d, cell, cell, 0, alt: if filled { d.name } else { "" }, u => if filled { d.strokes.map(s => shape(s, pale)).join() } else { "" })
+            }))
+          })
+        })
+    })
+    let large = part((color, width, wide) => {
       let model = if wide { 30mm } else { 26mm }
       let gap = if wide { 5mm } else { 4mm }
       let room = width - model - gap
       let high = if wide { 11.4mm } else { 10.75mm }
       let (columns, cell) = plan(d, room, if tengwar { 15mm } else { high }, gutter)
-      let beside = tengwar or d.strokes.len() <= 2 * columns
-      let about = {
-        let name = it.at("name", default: [])       // the name of a tengwar letter
-        text(size: 13pt, weight: 700, if name != [] { name } else { it.sound })
-        if name != [] { h(2mm, weak: true); text(size: 13pt, it.sound) }
-        if it.meaning != [] { h(2mm, weak: true); text(size: 10.5pt, it.meaning) }
-        if it.help != [] { block(above: 1.8mm, below: 0mm, text(size: 8.8pt, fill: quiet, it.help)) }
-      }
+      let beside = tengwar or d.strokes.len() <= if has(it.at("more", default: none)) { columns } else { 2 * columns }
       grid(columns: (model, 1fr), column-gutter: gap,
         align(center, sign(d, size: model, font: sans)),
-        { about; if beside { block(above: 2.6mm, below: 0mm, steps(d, width: cell, height: 16mm, color: color, columns: columns, gutter: gutter)) } })
+        { about(it, 13pt); if beside { block(above: 2.6mm, below: 0mm, steps(d, width: cell, height: 16mm, color: color, columns: columns, gutter: gutter)) } })
       if not beside {
         let (columns, cell) = plan(d, width, if wide { 11.4mm } else { 11.7mm }, gutter)
         block(above: 1.6mm, below: 0mm, steps(d, width: cell, height: cell, color: color, columns: columns, gutter: gutter))
       }
       block(above: 1.8mm, below: 0mm, practice((d,), width, wide))
-    }),)
+    })
+    ((body: low, large: large),)
   }
   for w in words {
-    (part((color, width, wide) => {
+    let row = part((color, width, wide) => {
       let tengwar = w.data.len() > 0 and w.data.first().kind == "tengwar"
       if tengwar { layout(space => { let one = written-body(w.data, ink).at(1); written(w.data, size: calc.min(24mm, space.width / one * 960)) }) }
       else { text(font: hand, size: if w.kind == "hand" { 24pt } else { 30pt }, top-edge: "ascender", bottom-edge: "descender", w.text) }
@@ -228,9 +258,18 @@
       })
       if w.kind == "word" { block(above: 2.2mm, below: 0mm, practice(w.data, width, wide, n: w.data.len())) }
       else { block(above: 9mm, below: 0mm, line(length: 100%, stroke: 0.5pt + rgb("#b9c0c6"))) }      // a line to copy the text
-    }),)
+    })
+    ((body: row, large: row),)
   }
 }
 
 /// The whole block in one piece of text.
-#let strokes(gap: 6.5mm, ..args) = stroke-parts(..args).join(v(gap, weak: false))
+#let strokes(gap: 6.5mm, ..args) = stroke-parts(..args).map(x => x.large).join(v(gap, weak: false))
+
+/// The table of a script on one page: `columns` is a list of groups, and a group is a list of rows of (data, name). An empty cell is `none`.
+#let script-chart(columns: (), size: 16mm, gutter: 1.6mm, font: ("Source Sans 3",)) = grid(columns: columns.map(_ => auto), column-gutter: 1fr, ..columns.map(groups => stack(dir: ttb, spacing: 5mm, ..groups.map(rows => grid(columns: (size,) * calc.max(..rows.map(r => r.len())), column-gutter: gutter, row-gutter: gutter,
+  ..rows.map(r => r + (none,) * (calc.max(..rows.map(r => r.len())) - r.len())).flatten().map(c => if c != none and "data" in c {
+    set par(leading: 0.3em, spacing: 0pt)
+    box(width: size, height: size, { picture(c.data, size, size, 0, u => ""); place(top + left, sign(c.data, size: size, font: font)) })
+    align(center, block(above: 0.9mm, below: 0mm, text(font: font, size: 8pt, weight: 700, c.name)))
+  }))))))

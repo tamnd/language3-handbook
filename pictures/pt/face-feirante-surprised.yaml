@@ -1,0 +1,33 @@
+id: pt/face-feirante-surprised
+file: face-feirante-surprised.svg
+title: 'Notionists: the fish seller'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron; own drawing of a fish
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the fish seller: a man of 42 with short black hair, a thick moustache, an apron and a big fish. The face is surprised.'
+  vi: 'Hình vẽ nét anh bán cá: người đàn ông 42 tuổi, tóc đen ngắn, ria mép rậm, đeo tạp dề, ôm con cá to. Vẻ mặt ngạc nhiên.'
+  zh: 卖鱼的人（线条画）：四十二岁的男人，黑色短发，浓密的小胡子，围着围裙，抱着一条大鱼。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '27'
+  body: '13'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: 5ab16ccb9efb038eac1a51d4c5b20204d55f7828d0bbf01ac79177b77e167338
+retrieved: '2027-01-01'

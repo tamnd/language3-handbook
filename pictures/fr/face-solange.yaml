@@ -1,0 +1,33 @@
+id: fr/face-solange
+file: face-solange.svg
+title: 'Notionists: Solange Merle'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a pencil; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Solange Merle: a woman of 67 with short white hair, round glasses, a dark waistcoat and a pencil behind her ear, who corrects menus.'
+  vi: 'Hình vẽ nét Solange Merle: người phụ nữ 67 tuổi, tóc bạc ngắn, đeo kính tròn, áo gi lê sẫm màu, cài bút chì bên tai, sửa lỗi cả thực đơn.'
+  zh: Solange Merle（线条画）：六十七岁的女人，白色短发，戴圆眼镜，穿深色马甲，耳边别着铅笔，连菜单上的错字都要改。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: '43'
+  body: '17'
+  nose: '06'
+  brows: '07'
+  eyes: '05'
+  lips: '21'
+  glasses: '11'
+sha256: e8a48c03d466ea8c9bfa825e519627458f1e955a236d971cb030ffa19b4f2a09
+retrieved: '2027-01-01'

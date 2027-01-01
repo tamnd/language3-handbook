@@ -1,0 +1,32 @@
+id: es/face-celso-surprised
+file: face-celso-surprised.svg
+title: 'Notionists: Celso'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a walking stick; own drawing of a beret
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Celso: a man of 94 with a dark beret, white hair, a dark jacket and a stick. The face is surprised.'
+  vi: 'Hình vẽ nét Celso: ông cụ 94 tuổi, đội mũ nồi sẫm màu, tóc bạc, áo khoác sẫm màu, chống gậy. Vẻ mặt ngạc nhiên.'
+  zh: Celso（线条画）：九十四岁的老人，戴深色贝雷帽，白头发，穿深色外套，拄着拐杖。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '60'
+  body: '10'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 95e8da1d12d5ff1548da49ab5b165350e8e2dcb9e13b69902c8a55f8e8c826ce
+retrieved: '2027-01-01'

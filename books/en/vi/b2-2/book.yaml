@@ -22,6 +22,7 @@ people:
   karen: {name: Karen, age: 47, voice: f3, about: "She works in New York, and she reads what nobody reads: the small print. Her kindness is in the last line."}
   kofi: {name: Kofi, age: 36, voice: m3, about: "He's a nurse and a citizen. He knows how the mind works, and he says it with a toy bus."}
   hazel: {name: Hazel, age: 52, voice: f1, about: "She's the mayor, she has a farm and a goat, and there's an old penny in her pocket. People keep asking her what she wants. Then she has to go to a meeting."}
+  vivian: {name: Vivian, age: 29, voice: f3, about: "She's from California, and she plays Linh in the film. She reads one line in forty ways. People speak Vietnamese to her, and she answers with a smile."}
   nora: {name: Nora, voice: f1}
   wei: {name: Wei, voice: m2}
   hart: {name: Mr. Hart, voice: m2}
@@ -29,3 +30,11 @@ people:
   dale: {name: Dale, voice: m2}
   bell: {name: Mrs. Bell, voice: f1}
   father: {name: "Karen's father", voice: m2}
+  frank: {name: Frank, voice: m3}
+  tess: {name: Tess, voice: f3}
+  gus: {name: Gus, voice: m2}
+  marsh: {name: Mr. Marsh, voice: m1}
+  ames: {name: Ms. Ames, voice: f1}
+  szabo: {name: Mr. Szabó, voice: m3}
+  theo: {name: Theo, voice: m3}
+  jonas: {name: Jonas, voice: m1}

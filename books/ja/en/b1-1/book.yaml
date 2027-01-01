@@ -20,3 +20,9 @@ people:
   risa: {name: Lisa, age: 25, voice: f3, about: "*リサ*. She has come from York to study in Tokyo for a year. In the evening she works in the shop across the street."}
   ishii: {name: Ishii, age: 45, voice: f2, about: "*{石井|いしい}さん*. She is the manager of the convenience store. She speaks politely to everybody, also to the rice balls."}
   akari: {name: Kikuchi, age: 20, voice: f1, about: "*{菊池|きくち}さん*. She works beside Lisa and studies. She comes from the north and likes to wrap things well."}
+  nishimura: {name: Nishimura, age: 84, voice: f2, about: "*{西村|にしむら}さん*. She comes for a box that is not hers. She stays for the tea."}
+  mark: {name: Mark, age: 28, voice: m3, about: "*マーク*. He is a guest from Canada. He understands slow Japanese, and he asks the questions that nobody else asks."}
+  okami: {name: Kikuchi, age: 58, voice: f3, about: "*{菊池|きくち}さん*. She has the small inn in Tōno. If a question is too good, she talks about the weather."}
+  junsa: {name: Kikuchi, age: 38, voice: m1, about: "*{菊池|きくち}さん*. He is the policeman of the village. He takes a licence to catch a river child seriously."}
+  toshi: {name: Toshi, age: 66, voice: f2, about: "*{菊池|きくち}トシさん*. She tells old tales beside the fire in Tōno, and she stops for tea at the best place."}
+  makoto: {name: Kikuchi, age: 67, voice: m2, about: "*{菊池誠|きくちまこと}さん*. He grows hops in Tōno. He is so polite that one hardly sees him."}

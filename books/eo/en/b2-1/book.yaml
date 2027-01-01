@@ -18,3 +18,12 @@ people:
   helen: {name: Helen, age: 60, voice: f2, about: "The mother of Kate. She sells shoes and books, and she can sell anything."}
   tibor: {name: Tibor, age: 52, voice: m2, about: "He lives in Budapest with 41,000 cards in shoe boxes, and they are a dictionary. He never uses a word that is not on a card."}
   viro: {name: La viro el Liono, age: 66, voice: m1, about: "He wrote three bad reviews of a good book under three names. He would like to be the first one, one time."}
+  mei: {name: Mei, age: 29, voice: f3, about: "She works in Kraków and plans everything to the minute. She comes three hours too early and stays until midnight."}
+  ana: {name: Ana, age: 34, voice: f2, about: "She comes from Brazil and has a café with nine tables in Białystok. She says what she thinks, and if nobody listens, she writes it on the menu."}
+  marek: {name: Marek, age: 48, voice: m2, about: "He has a small hotel in Białystok and a large voice. In each case he suspects the cook."}
+  petro: {name: Petro, age: 69, voice: m1, about: "He was a postman in Białystok and lives in Potsdam now. He corrects the world, also through the wall."}
+  rozo: {name: Rozo, age: 75, voice: f4, about: "She lives next door to Petro in Potsdam and plays chess by post. She laughs at once, and she never gives in by letter."}
+  lena: {name: Lena, age: 62, voice: f3, about: "She learned Esperanto late, letter by letter. She stands between two people who do not understand each other, and she writes down both."}
+  grant: {name: Mr Grant, age: 41, voice: m1, about: "The father of Oliver, who is five. He repairs machines. He asks good questions, and nobody has an easy answer."}
+  ama: {name: Ama, age: 63, voice: f2, about: "The mother of Kofi. She sells spices in the market of Lomé. She greets for a long time and asks direct questions."}
+  iara: {name: Iara, age: 53, voice: f3, about: "She teaches in Brazil and reviews books. She says what she thinks, also to people whom she likes."}

@@ -1,0 +1,68 @@
+Guess, and travel without… => 猜一猜，再来一趟没有箱子的旅行
+guess who, where and how old => 猜是谁、在哪儿、多大年纪
+get through a journey… => 一路上什么都没了，也能走到
+write a mail to an… => 给一个什么都找不到的办公室写邮件
+You want a break. Ask… => 你想歇一会儿。问问大家。
+The door doesn't open… => 这扇门，你怎么也打不开。
+Coffee? You can't live… => 咖啡？没有它你活不了。
+Snow is coming tomorrow. => 明天要下雪了。
+*Il treno è qui, ma… => il binario = 轨道，站台; affollato = 挤满了人
+*E com'è, lei?* => com'è? = 长什么样？
+*Non lo so! Avrà… => avrà = 大概有; sarà arrabbiata = 大概在生气
+*Nico, il treno aveva… => due ore di ritardo = 晚点两小时
+*Ecco! Cappotto blu,… => sarà lei! = 一定是她！
+(bah-GAH-lyoh) => (ba-GA-lio)
+the luggage => 行李
+to lose, on forms and signs => 遗失，表格和告示上用
+the lawyer => 律师
+annoyed => 不高兴的，烦的
+the impression => 印象，感觉
+the stop => 车站，停靠点
+the seat, in a vehicle => 车上的座位
+(SKOH-moh-doh) => (SKO-mo-do)
+uncomfortable => 不舒服的
+crowded => 拥挤的
+the lift, the free ride => 搭便车
+to set off => 动身
+(pah-eh-ZAHD-joh) => (pa-e-ZAJ-jo)
+the landscape => 风景
+the olive tree => 橄榄树
+(ahk-koh-LYEHN-tsah) => (ak-ko-LIEN-tsa)
+the welcome => 接待，迎接
+that must be => 那大概是
+her => 她
+It is the future, but… => 形式是将来时，说的却是现在，就像中文句子里的“大概”“应该”。
+*Lei sarà la signorina… => Lei sarà = 您大概就是; c'è scritto = 上面写着
+*"Teresa Vera." L'ha scritto… => vera = 真的
+*Vela. Con la elle.* => la elle = 字母 L
+*Certo. E il Suo bagaglio?* => il bagaglio = 行李
+*Smarrito. A Bari… => smarrito = 遗失了; scendere, sceso = 下车
+*E con la lettera del… => l'avvocato = 律师
+*Lo saprà la valigia.* => lo saprà = 它大概知道
+*Sarà* and *avrà* are… => *Sarà*、*avrà* 最后一个音要重，像敲一下。*Saranno* 重在 *RAN*。
+Four words => 四个词
+*Fuori passava il paesaggio:… => il paesaggio = 风景; storto = 歪歪扭扭的
+*Poi il silenzio è… => è durato = 持续了
+*All'ultima fermata aspettava… => mezza Acquasecca = 半个镇子的人; un cartello = 一块牌子
+*"Che accoglienza",… => l'accoglienza = 迎接
+She's probably tired. => 她大概累了。
+They must have taken… => 他们一定是坐错车了。（*sbagliare*）
+I had forgotten my… => 我当时把行李忘了。
+I hope there's a lift for us. => 我希望有人让我们搭个便车。
+Who told you? => 谁告诉你的？
+She was annoyed, but… => 她很不高兴，可还是动身了。
+Grey olive trees => 灰色的橄榄树
+Since about 2009 a… => 大约从 2009 年起，一种叫 *Xylella* 的细菌让萨兰托地区的许多橄榄树枯死了。萨兰托就在莱切一带。Teresa 在公共汽车上看到的就是这些树。
+guess about somebody => 猜一个人的情况
+guess what has happened => 猜出了什么事
+say that I've lost… => 说我的行李丢了
+Italian Wikipedia, [Xylella fastidiosa](https://it.wikipedia.org/wiki/Xylella_fastidiosa). => 意大利语维基百科：[Xylella fastidiosa](https://it.wikipedia.org/wiki/Xylella_fastidiosa).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Sarà cinquant'anni.
+yes: Avrà cinquant'anni.
+why: “她大概五十岁”，中文里没有动词。意大利语的年纪是“有”的，所以猜年纪也用 *avrà*。
+:::
