@@ -25,5 +25,4 @@ people:
   schalter: {name: Der Mann am Schalter, age: 38, voice: m1, about: "He works at the station. He has never met so many questions in one person."}
   amara: {name: Amara, age: 33, voice: f3, about: "A nurse from Lagos in Nigeria. She helps before anybody asks."}
   yilmaz: {name: Doktor Yılmaz, age: 45, voice: f4, about: "A doctor. She knows a great deal about backs, and since April also about questions."}
-  traveller: {name: Der Reisende, age: 29, voice: m4, about: "He fell over his own suitcase. He speaks only English."}
   wendt: {name: Frau Wendt, age: 55, voice: f2, about: "She works at the chamber. She answers each question perfectly, and then she waits for the next one."}
