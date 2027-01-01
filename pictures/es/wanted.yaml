@@ -6,3 +6,9 @@ face-delfina: {show: "a drawn woman of 44, Uruguayan, long wavy brown hair, a st
 face-wilber: {show: "a drawn man of 39, Peruvian from the Andes, straight black hair combed to one side, dark tie, a thick folder under his arm, calm eyes", search: [drawing]}
 face-evaristo: {show: "a drawn man of 67, Mexican, thin white hair, round glasses, a cardigan with a handkerchief, a small watering can in his hand, a kind smile", search: [drawing]}
 face-pardo: {show: "a drawn woman of 49, Mexican, smooth dark hair, a grey jacket with a pin, a telephone at her ear, a polite smile", search: [drawing]}
+face-chelo: {show: "a drawn woman of 81, Mexican, white hair freshly set in waves, a dark blue shawl, small earrings, a hand on her cheek, proud eyes", search: [drawing]}
+face-jacinta: {show: "a drawn woman of 27, Mexican, dark hair in a loose plait, dust on her blouse, a green book wrapped in a towel in her arms, a curious look", search: [drawing]}
+face-librero: {show: "a drawn man of 55, Mexican, grey moustache, glasses pushed up on his forehead, a cardigan with chalk on the sleeve, a pile of old books under his arm", search: [drawing]}
+face-ruben: {show: "a drawn man of 72, Mexican from Veracruz, brown face with deep lines, white curly hair, a short-sleeved shirt, a tuning fork in his hand, a quiet smile", search: [drawing]}
+face-nieves: {show: "a drawn woman of 76, Mexican, short silver hair, big sunglasses on her head, a bright scarf, car keys in her hand, a wide laugh", search: [drawing]}
+face-goyo: {show: "a drawn man of 60, Spanish, round face, grey beard, strong eyebrows like his sister Inma, a kitchen cloth over his shoulder, a spoon in his hand", search: [drawing]}
