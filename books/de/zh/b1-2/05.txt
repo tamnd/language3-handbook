@@ -1,0 +1,74 @@
+Tell a journey, with… => 讲一次旅行，每个细节各就各位
+say when, why, how… => 一句话说清时间、原因、方式和地点
+tell the story of a journey => 讲一次旅行的故事
+manage on a train => 在火车上应付自如
+First you read, then… => 你先看，然后签字。
+You'll wait. Then she'll call. => 你等着。然后她会打电话。
+You tried it, but in vain. => 你试过了，可是白费劲。
+An ad: tiny bathroom! => 广告：极小的浴室！
+Ueli! What on earth… => Ueli！这是什么呀？
+Your rubber plant.… => 你的橡皮树。它有自己的座位。
+the rubber plant => 橡皮树
+the seat => 座位
+And a ticket? => 也有车票吗？
+Of course. The guard… => 当然。列车员还想看它的证件呢。
+the guard => 列车员
+And why are you the… => 那你怎么最后一个下车？
+I've just walked very… => 我刚才因为这棵植物非常小心地从过道里走了过来。
+the plant => 植物
+careful => 小心的
+the aisle => 过道
+When, why, how, where!… => 什么时候，为什么，怎么样，在哪儿！这个我们学校正在学！
+The train was faster… => 火车比你的故事还快。
+to water => 浇（水）
+the watering can => 浇水壶
+sensitive, delicate => 敏感的，娇气的
+the aisle, the corridor => 过道，走廊
+the guard (on a train) => （火车上的）列车员
+the passenger => 乘客
+on the way => 在路上
+the detour => 弯路，绕道
+the slipper => 拖鞋
+the (small) box => （小）盒子
+the distance, the gap => 距离，间隔
+sensible => 理智的，合情理的
+I go => 我去
+tomorrow => 明天
+because of Lotte => 因为 Lotte
+by train => 坐火车
+to Vienna => 到维也纳
+When, why, how, where:… => 时间、原因、方式、地点：按这个顺序最稳妥，跟中文也差不多。
+yesterday => 昨天
+because of you => 因为你
+slowly => 慢慢地
+through Vienna => 穿过维也纳
+Sit down, Ueli! Careful,… => 坐吧，Ueli！小心，这把椅子很娇气。
+delicate => 娇气的，易坏的
+One could live well… => 在这样的房子里，人可以过得很好。
+We do. => 我们就过得很好。
+Ueli, what are you… => Ueli，你在窗边量什么？
+Nothing. Only with… => 没什么。只是用眼睛量量。
+The gap to the wardrobe… => 离柜子的距离正好。给橡皮树的。
+the gap => 距离
+But it's only visiting. => 它只是来做客的呀。
+Does he have to register? => 它要不要登记？
+Say each group in one go. => 每一组一口气说完。
+How sensible! => 多么理智！
+to hold back => 克制自己
+I walked home quickly… => 昨天因为噪音，我很快地走回了家。
+As soon as the guard… => 列车员一来，大家都找自己的车票。
+It's sensible to keep… => 保持距离是理智的。
+Somebody ought to water… => 真该有人浇浇花了。（*man*）
+In Switzerland, the… => 在瑞士，列车员叫 *Kondukteur*，站台叫 *Perron*，自行车叫 *Velo*。Ueli 说 *Bahnsteig*，是出于礼貌。
+tell a journey => 讲一次旅行
+warn somebody => 提醒别人小心
+find my seat => 找到自己的座位
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Morgen ich fahre nach Wien.
+yes: Morgen fahre ich nach Wien.
+why: “明天我去”，“我”在动词前面。德语的动词一定要排第二。
+:::

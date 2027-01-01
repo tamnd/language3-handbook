@@ -1,0 +1,77 @@
+Travel by road and… => 走公路，坐船，再学一个 *je* 的用法
+get through a border,… => 过海关，坐船，对付一个瘪了的轮胎
+fill in a simple form => 填一张简单的表格
+choose the right small… => 说路线和时间，选对小词
+Who began this choir?… => 这个合唱团是谁办起来的？我妈妈。
+Ten years in one house! => 在一座房子里住了十年！
+The soup is cold. What… => 汤是凉的。客人会怎么样？
+The council says yes:… => 市政府说可以：我们能在这儿跳舞。
+*Majo. Dev sendas mesaĝon… => *Majo. Dev sendas mesaĝon al Edith. Oni aŭdas ventegon*（大风）*.*
+Hello, Edith! We are… => 您好，伊迪丝！我们在船上。面包车停在下面，凯特躺在上面。浪很高。
+ship => 船
+van => 面包车，小货车
+In the harbour the… => 在港口，海关的人问我们装了什么。凯特说：“三千本书。”“什么语的？”
+harbour => 港口
+customs officer => 海关人员
+load => 装（货）
+She explained for ten… => 她解释了十分钟。四十辆汽车在我们后面等着。
+car => 汽车
+Then we filled in a… => 后来我们填了一张表。“要卖的吗？”不是。凯特说：“是要读的！”表上没有这一栏。
+form => 表格
+Mei declared everything,… => 小梅什么都申报了，连她的香蕉也报了。
+declare => 申报
+She has a timetable… => 她的时间表，每一分钟都排好了。明天我要开车穿过三个国家。星期四六点，我们得到安娜那儿。
+drive, steer => 驾驶
+Now we are ten minutes… => 现在我们早到了十分钟，小梅紧张得很。
+a van => 面包车，小货车
+a ship => 船
+a harbour, a port => 港口
+a customs officer => 海关人员
+declare, state => 申报，声明
+a form => 表格
+a motorway => 高速公路
+a detour => 绕行的路
+a wheel => 轮子
+a tyre => 轮胎
+a garage => 修车厂，车库
+a field => 田地
+we are too early => 我们到得太早
+by => （差多少）
+ten minutes => 十分钟
+*Je* gives a time,… => *Je* 说几点，也说差多少：*pli alta je du metroj*（高两米）。*Preter* 是从旁边经过，不停下。
+Why are we stopping?… => 我们怎么停了？按时间表，两个小时以后才停！
+A tyre is flat. => 有一个轮胎瘪了。
+tyre => 轮胎
+Have we got another wheel? => 我们还有别的轮子吗？
+wheel => 轮子
+Of course. It is lying… => 当然有。压在三千本书下面。
+Then where is the nearest garage? => 那最近的修车厂在哪儿？
+garage => 修车厂
+I can repair it myself! => 我自己能修！
+No! I know that somebody… => 不行！我知道会有别人来的。你看，田里那个人！
+field => 田地
+The road is closed,… => 路封了，不过旁边有一条小路。
+The wheel says: flop,… => 轮子响：扑嗒，扑嗒，扑嗒。
+Dev is tired. You take… => 德夫累了。你坐到驾驶座上去。
+On Thursday, at six => 星期四六点
+farmer => 农民
+*Legu la historion… => *Legu la historion denove*，一分钟。
+The customs officer… => 海关人员仔细看了看轮子。
+The north has a wet… => 北方气候潮湿。
+We loaded the van in… => 我们在港口把面包车装好了。
+She declared two glasses… => 她在表格上申报了两个玻璃杯。
+By bicycle on the railway => 骑着自行车走铁路
+In 1928 Lucien Péraire… => 1928 年，法国人 Lucien Péraire 骑自行车出发去亚洲。他二十二岁，世界语是靠写信学会的。在俄国，很多地方没有路，他就做了一个装置，让自行车能在铁轨上走。1930 年，他到了日本。
+fill in a form => 填表格
+say how much too late => 说晚了多久
+report a problem on… => 路上出了问题，告诉别人
+Wikipedia in Esperanto,… => 世界语维基百科 [Lucien Péraire](https://eo.wikipedia.org/wiki/Lucien_P%C3%A9raire)。
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Ni estas tro fruaj dek minutoj.
+why: 中文说“早了十分钟”，中间没有别的词。世界语说差多少，要加 *je*。
+yes: Ni estas tro fruaj je dek minutoj.
+:::
