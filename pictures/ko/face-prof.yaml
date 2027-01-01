@@ -1,0 +1,33 @@
+id: ko/face-prof
+file: face-prof.svg
+title: 'Notionists: Professor Yun'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an open book; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Professor Yun: a man of 61 with short grey hair, round glasses, a jacket and an open book.'
+  vi: 'Hình vẽ nét Professor Yun: người đàn ông 61 tuổi, tóc bạc ngắn, đeo kính tròn, mặc áo vest, cầm cuốn sách mở.'
+  zh: Professor Yun（线条画）：六十一岁的男人，灰白短发，戴圆眼镜，穿西装，拿着打开的书。
+people: 'no'
+language: ko
+role: face
+mood: normal
+options:
+  hair: '55'
+  body: '16'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  glasses: '11'
+sha256: f35daf381ca3dcf8b9de8a8b8f6a51f5794e82733f4d9276647bfe3442779200
+retrieved: '2027-01-01'

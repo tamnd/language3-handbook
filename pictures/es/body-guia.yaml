@@ -1,0 +1,32 @@
+id: es/body-guia
+file: body-guia.svg
+title: 'Notionists: the guide'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a printed shirt
+width: 1334
+height: 1465
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the guide: a woman of 30 with black hair in a high tail, a band in it, and a T-shirt for sale with a crossed out ear.'
+  vi: 'Hình vẽ nét chị hướng dẫn viên: người phụ nữ 30 tuổi, tóc đen buộc cao, cài băng đô, cầm chiếc áo phông để bán, trên áo in cái tai bị gạch chéo.'
+  zh: 女导游（线条画）：三十岁的女人，黑发高高扎起，系着发带，拿着一件要卖的T恤，上面印着一只划掉的耳朵。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '46'
+  body: '21'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: db417cb48a2d898fb7d76c5f97801bb6b856740717fcbc9f7e412b598ab05fe3
+retrieved: '2027-01-01'
