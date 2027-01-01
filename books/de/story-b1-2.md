@@ -175,7 +175,7 @@ The word *again* marks a word of an older book that comes back and is not counte
 
 ## What units 13 to 18 fixed
 
-- **Unit 13, Friday 27 November.** The border stands at the start of the talk, and nobody stops the van. Only the golden man with the violin in the Stadtpark has a place, and he has no name in the unit. In the drawer are 36 cards, one for each new year since Lotte left. Number 43 is still a boat and belongs to Emil.
+- **Unit 13, Friday 27 November.** The border stands at the start of the talk, and nobody stops the van. The story shows one place, the golden man with the violin in the Stadtpark, and the culture block says who he is. In the drawer are 36 cards, one for each new year since Lotte left. Number 43 is still a boat and belongs to Emil.
 - **Unit 14, Thursday 24 December.** Emil hopes for two presents, from two people who bring them. Lotte put the envelope into a roll and counted the years on her fingers, and the fingers were not enough. Frau Nguyen laid the envelope under the pillow first, and then on it. She does not know from whom Mai has the question.
 - **Unit 15, Monday 18 January.** Frau Wendt wrote *Ausbilderin: bis Mai* and smiled. Mai asked why, and Frau Wendt asked if that was on her list. She also said *Man müsste mal wieder richtiges Brot essen*, and Mai agreed and noticed nothing. At the airport the scales showed five kilos of bread, and Helga gave one more loaf. The unit does not say the date on the hand.
 - **Unit 16, Tuesday 9 March.** Jana pays the chimney sweep each year and did not know why. The old oven is fit for use. Twenty kilos of butter went bad, and the insurance *zahlte einen Teil*. The letter that Jana had opened is the one of May in book 1.
