@@ -3,3 +3,4 @@
 - Added: Unit 8 of the second Vietnamese B2 book for English speakers: one proverb in the voices of the north, the centre and the south, the small words *nhé*, *nghe* and *nha*, and a recording in a wardrobe.
 - Added: Unit 9 of the second Vietnamese B2 book for English speakers: *không những không ... mà còn*, the family of *cải*, and a teacher of *cải lương* who forbids a cable and then asks for one more evening.
 - Added: Unit 10 of the second Vietnamese B2 book for English speakers: *phải thừa nhận là ... tuy vậy*, a critic who praises for two pages, and an answer that gets shorter three times.
+- Added: Unit 11 of the second Vietnamese B2 book for English speakers: *tức là ... chứ không phải là*, a report read from its last page, an empty line, and a shop that irons shirts.
