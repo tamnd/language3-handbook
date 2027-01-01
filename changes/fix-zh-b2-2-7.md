@@ -1,0 +1,1 @@
+- Fixed: Chinese B2 book two, units 7 to 12: gaps that had two answers have one, the rules for 随着 and 把 … 翻译成 are exact, some lines of the story agree again with the earlier units, and 45 words of older units come back.
