@@ -254,6 +254,8 @@ bank: India / Canada
     def test_short_forms_and_short_parts_of_the_base_language(self):
         needs = edition.Needs({"level": "B1", "people": {"ana": {"name": "Ana"}}}, "la", edition.Speech(frozenset({"let", "somebody", "map", "wall", "under"}), frozenset({"est", "omnia", "stat"})))
         self.assertTrue(all(needs.string(edition.Cell(x, "o")) for x in ("Let's!", "Let’s!", "Ana's list", "Somebody's hidden my keys!", "Under a statue in Pompeii", "fēlēs (map)", "In assēs, on a wall")))
+        self.assertTrue(needs.string(edition.Cell("*Aqua in urceo (jug) est.*", "f")))       # a meaning in brackets, in a text that is all in stars
+        self.assertFalse(any(needs.string(edition.Cell(x, "f")) for x in ("*Aqua (omnia) est.*", "[Aqua (film)](https://a.org/Aqua_(film))")))
         self.assertFalse(any(needs.string(edition.Cell(x, "o")) for x in ("Omnia stat in map est.", "Ana est.", "va_ca_ta map_pa")))
 
     def test_a_short_key_with_another_text_behind_it(self):

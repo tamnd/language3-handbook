@@ -224,6 +224,9 @@ def cells(chunk, i, target=""):
     return [Cell(m[0]), Cell(line[m.end():], "f", kind in ("h3", "exercise", "try", "write") and not m[0].startswith("= "))]
 
 
+ASIDE = re.compile(r"(?<=\w) \(([^\W\d_][^()\[\]/]*)\)")     # a meaning in brackets behind a word
+
+
 class Speech(typing.NamedTuple):
     """The words that only the base language has, and the words that only the language has that the book teaches."""
     base: frozenset = frozenset()
@@ -261,6 +264,8 @@ class Needs:
             return self.lines
         if cell.sort == "x" and MEANS.search(cell.text):
             return True
+        if any(self.gloss(x) for x in ASIDE.findall(re.sub(r"\[[^\]]*\]\(\S*", "", cell.text))):
+            return True
         text = self.words(cell.text)
         if self.first and self.lines and cell.sort == "f":
             return bool(re.search(r"[^\W\d_]", text))
@@ -271,6 +276,11 @@ class Needs:
         if self.base == "en" and re.search(r"(?<!\w)['’]s\b", text):
             return True         # "Ana's map", without the name
         return bool(SPEAKS[self.base].search(text) or GLOSS.search(text)) or any(self.spoken(x) for x in (text, *re.findall(r"\(([^()]*)\)", text))) or any(self.spoken(x, 2) for x in re.split(r"[,:;/]", text) if len(x.split()) > 1)
+
+    def gloss(self, text):
+        """If the words between two brackets give a meaning, as in `tekruĉo (teapot)`, also in a text that is all in stars. No word of them is one that the book teaches."""
+        found = WORD.findall(text.replace("’", "'"))
+        return bool(found) and text == text.lower() and not any(x in self.speech.taught for x in found) and (self.target not in OTHER_SCRIPTS or any(x in self.speech.base for x in found))
 
     def spoken(self, text, part=3):
         """If a third of the words, or more, are words that only the base language has. One such word in a long text says nothing. In a short part between two commas, it is a half. A text with fewer of them also counts, if it has not more words of the language that the book teaches."""
@@ -290,7 +300,7 @@ def _speech(paths, target, base_language):
     base, taught = collections.Counter(), collections.Counter()
 
     def add(to, text):
-        to.update(x.lower() for x in WORD.findall(SOUND.sub("", text).replace("’", "'")))
+        to.update(x.lower() for x in WORD.findall(SOUND.sub("", ASIDE.sub("", text) if to is taught else text).replace("’", "'")))
     own = functools.cache(lambda folder: base_of(target, head_of(folder)) == base_language)
     for path in paths:
         head, body = _core(*path)
