@@ -21,3 +21,12 @@ people:
   hai: {name: Bác Hai, age: 61, voice: m1, about: "Tư 的大哥。一口北方话，几个字就够用。"}
   tram: {name: Trâm, age: 27, voice: f2, about: "租着 Bảy 叔家的一间屋，上班跟数字打交道。别人漏掉的，她画出来。"}
   thay: {name: Thầy Phong, age: 45, voice: m2, about: "学校的老师。他把一张圆桌滚进巷子，自己怎么想，却不说。"}
+  lan: {name: Lan, age: 18, voice: f2, about: "在美术学校读书。颜料底下还有哪几层，她都要找出来；写作文，总能找到人帮忙。"}
+  banam: {name: Bà Năm, age: 71, voice: f3, about: "Minh 的妈妈，住在咖啡馆楼上，什么都看得见。在这本书里，她还往下浇水。"}
+  ti: {name: Tí, age: 8, voice: f1, about: "Thu 姐的儿子，卖消息的。大人嘴里的词，他都要问个明白。"}
+  may: {name: Cái máy, voice: m2}
+  thao: {name: Thảo, age: 28, voice: f2, about: "从顺化来的记者。先问这话是谁说的，再去问说这话的人。"}
+  diep: {name: Cô Diệp, age: 52, voice: f3, about: "教 Lan 画画。画上人人都在笑，她就不信。"}
+  long: {name: Long, age: 18, voice: m2, about: "美术学校，最后一排。他只问一个问题，每回都问到点子上。"}
+  leo: {name: Leo, age: 9, voice: f2, about: "Tư 阿姨的孙子，在澳大利亚。星期六上越南语学校，带回来一堆问题。"}
+  ba: {name: Bác Ba, age: 58, voice: m2, about: "家里的老二，住在顺化。肚子饿了就来，嘴上说是为了家里的事。"}
