@@ -19,3 +19,6 @@ people:
   celerfrater: {name: Celer, age: 25, voice: m1, about: "His name means fast. He copies seven words a day, and they are beautiful."}
   abbaspatiens: {name: Patiēns, age: 55, voice: m2, about: "The abbot. His name means patient. He counts the words every evening."}
   memor: {name: Memor, age: 80, voice: m2, about: "He is blind and knows the books of the house by heart. He hears when a pen stops."}
+  hilaris: {name: Hilaris, age: 50, voice: m2, about: "His name means cheerful. He says that he laughs. Nobody has seen it."}
+  lupusfrater: {name: Lupus, age: 30, voice: m1, about: "His name means wolf. He opens the door for sparrows and worries about mice."}
+  silentia: {name: Silentia, age: 60, voice: f2, about: "The abbess of a house of sisters and brothers. Her name means silence, and she talks all day."}
