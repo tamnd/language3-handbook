@@ -1,0 +1,40 @@
+name: pt-from-zh-a2
+target: pt
+learner: zh
+level: A2
+own_name: Português
+title: 写给中文读者的葡萄牙语
+subtitle: 船去哪儿了？
+state: draft
+cover: cover
+# The voices speak the Portuguese of Brazil, as in Belém. Duarte (units 16 to 18) speaks the Portuguese of Lisbon. The notes "在葡萄牙" and "在河上" say what is different.
+narrator: nazare
+about: "本书教巴西的葡萄牙语，照巴西北部的说法。“在葡萄牙”说说那边哪里不同。这是第二本，故事从星期一晚上讲起，A1 里的那条船当天早上刚到贝伦。贝伦、Abaetetuba 和 Vigia 是真的。船、船厂、店铺、车次时间和人物是虚构的。"
+people:
+  hai: {name: Hải, age: 28, voice: m2, about: "机修工，越南芹苴人，现在住在贝伦的姐姐家。他学会了开口求人，从此什么都问，站在大钟底下也要问几点。"}
+  bia: {name: Bia, age: 9, voice: f1, about: "换了新本子，二号案件，这回要真凭实据。她先写结局，再去找事实。"}
+  raimundo: {name: Raimundo, age: 70, voice: m1, about: "当年在河上开船。他说自己的头一条船沉在河底。那一夜他每讲一遍，浪就高一米。"}
+  socorro: {name: Socorro, age: 63, voice: f3, about: "她做饭，也数数，从来没数错过。有一句问话，她等了二十年。是哪一句，她不说。"}
+  nazare: {name: Nazaré, age: 31, voice: f2, about: "Bia 的妈妈，歌手。谁请她唱她都答应，超市开张也去。"}
+  hanh: {name: Hạnh, age: 30, voice: f2, about: "Hải 的姐姐。宝宝刚满月，厨房里坐满了不肯回家的客人。"}
+  danilo: {name: Danilo, age: 33, voice: m2, about: "Hạnh 的丈夫，教葡语。在他嘴里什么都小：一小杯咖啡，一小会儿。他的一小会儿，从来不小。"}
+  iracema: {name: Iracema, age: 50, voice: f2, about: "在贝伦汽车站卖票。Pará 州的城镇她全认识，按票价记的。"}
+  edson: {name: Edson, age: 38, voice: m1, about: "开去 Abaetetuba 的大巴。他从来没发过火，也从来没让 Raimundo 大爷坐在背后过。"}
+  graca: {name: Dona Graça, age: 72, voice: f3, about: "在 Abaetetuba 有一家船厂。每条船她都记得，人，一个也记不住。"}
+  nonato: {name: Seu Nonato, age: 55, voice: m1, about: "在贝伦卖冰淇淋，四十种口味。每来一单他就敲一下钟，从来没人问过为什么。"}
+  valdir: {name: Valdir, age: 47, voice: m1, about: "在贝伦卖鞋。他从来不说鞋不合脚，他说这只脚很特别。"}
+  benedito: {name: Seu Benedito, age: 66, voice: m1, about: "Vigia 的渔夫。故事讲得极好，每个都讲到一半就睡着。"}
+  marilda: {name: Marilda, age: 50, voice: f1, about: "在 Vigia 港口接电话。每条船她都认识，船上睡着谁她也知道。"}
+  vera: {name: Vera, age: 41, voice: f1, about: "带着贝伦的六个消防员。烧糊的锅她见得多了，每回都要问一句：锅里是什么？"}
+  jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "现在是护士了，在一条医疗船上。手机里还是那两百首伤心歌，她一边干活一边哼。"}
+  jonas: {name: Jonas, age: 36, voice: m2, about: "在贝伦港卖旧船。每条都几乎全新，每条都有一点小毛病。他的保修到出口为止。"}
+  dalva: {name: Dalva, age: 58, voice: f1, about: "港口念广播的。她的话，还没有人听全过一句。"}
+  duarte: {name: Duarte, age: 45, voice: m1, about: "里斯本人，在 Marajó 的沙滩上开餐馆。他的第一家餐馆开在一条船上。如今他只求地板别歪。"}
+  tadeu: {name: Tadeu, age: 29, voice: m2, about: "Duarte 餐馆里的服务员。听到什么就端什么，从来不问有没有道理。走到哪儿都带着一条蓝毯子。"}
+  alcides: {name: Seu Alcides, age: 74, voice: m1, about: "一个人住在贝伦的另一头。船卖了十年，广告一直没撤。多亏它，家里有客人，桌上有蛋糕。"}
+  duda: {name: Duda, age: 9, voice: f1, about: "她捧着一条小木船，走过 Pará 最大的人群，没让它掉下来。她的话只说一遍，也不等烟花响完。"}
+  vizinho: {name: Vizinho, age: 60, voice: m1, about: "住在 Bia 家楼上。自从 Bia 有了本子，他没睡过一个好觉。"}
+  celia: {name: Professora Célia, age: 49, voice: f2, about: "Bia 的老师。她有一块手表，而且真的会看。她还没坐过一次船。"}
+  caio: {name: Caio, age: 10, voice: f1, about: "坐在第一排。别人只在心里想的，他开口就问。"}
+  lia: {name: Professora Lia, age: 38, voice: f2, about: "Breves 附近一个小村子的老师。学生坐船来上课。下雨天，她就等。"}
+  davi: {name: Davi, age: 22, voice: m2, about: "开接送学生的船。船上第一个名字被漆盖掉的时候，他才两岁。"}
