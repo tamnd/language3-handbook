@@ -167,7 +167,7 @@ class Epub:
         return self.lab(self.labels["next"]) + self.flow(b.lines, u)
 
     def b_sources(self, b, u):
-        return self.lab(self.labels["sources"]) + f'<div class="credits">{self.flow(b.lines, u)}</div>'
+        return ""       # the small print says where they are
 
     def b_step(self, b, u):
         self.at += 1
@@ -385,8 +385,7 @@ class Epub:
         for i, c in enumerate(b.head.get("charts", []), 1):
             tables = "".join('<table class="script"><tbody>' + "".join("<tr>" + "".join("<td>" + (f"{strokes.svg_model(strokes.sign(x[0], b.target), e(x[0]))}<br/>{e(x[1])}" if x else "") + "</td>" for x in row) + "</tr>" for row in rows) + "</tbody></table>" for groups in strokes.chart(c["kind"]) for rows in groups)
             pages.append((f"chart-{i}", plain(c["title"]), f'<h1>{self.x(c["title"])}</h1><p>{self.x(c["about"])}</p>{tables}', ""))
-        credits = f'<h2>{e(l["pictures"])}</h2><div class="credits">' + "".join(f"<p>{self.raw(c)}</p>" for c in b.credits()) + "</div>" if b.used else ""
-        pages.append(("about", l["about"], f'<h1>{e(l["about"])}</h1>' + "".join(f"<p>{self.raw(x)}</p>" for x in b.about()) + credits, ""))
+        pages[1] = (*pages[1][:2], pages[1][2] + '<div class="credits">' + "".join(f"<p>{self.raw(x)}</p>" for x in b.imprint()) + "</div>", "")
 
         files = {f"{n}.xhtml": HEAD.format(b.learner, e(title), text, cls).encode() for n, title, text, cls in pages}
         nav = "".join(f'<li><a href="{n}.xhtml">{e(title)}</a></li>' for n, title, _, _ in pages[1:])

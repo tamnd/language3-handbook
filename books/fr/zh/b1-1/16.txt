@@ -1,0 +1,52 @@
+Solve it, and name… => 解开谜，叫出句尾各种符号的名字
+say which one you read,… => 说清楚你读过、找到、做出来的是哪一个
+name the marks of a… => 说出一句话里的标点
+explain how you found… => 说明你是怎么找到答案的
+I'm giving it to her.… => 我把它给她。（*la clé*）
+He wrote it to me. => 他写给我了。
+If I were sure, I'd say so. => 我要是有把握，就会说的。
+I don't think that… => 我觉得这不是真的。
+a mark, a full stop => 符号；句号
+punctuation => 标点
+a question mark => 问号
+an exclamation mark => 感叹号
+a mark of doubt => 疑号，表示怀疑的符号
+a capital letter => 大写字母
+crooked => 歪的
+an author => 作者
+to invent => 发明，编出来
+ours => 我们的（那个）
+a library; a bookcase => 图书馆；书柜
+a solution => 解决办法
+to notice, to realise => 发觉
+to file => 锉
+a joke => 玩笑
+to make fun of => 取笑
+a burst of laughter => 一阵大笑
+the page => 那一页
+that => 的
+I've => 我……了
+read => 读
+With *avoir*, the end… => 用 *avoir* 时，东西先说出来，词尾才变。这些词尾大多只看得见，听不见。
+Paul made this letter. => 这个字母是 Paul 做的。
+Push the end, and it's… => 重读后面，是一个符号。重读前面，是毫无疑问。
+An old 3 => 一个旧的 3
+Here's the page that I read. => 这就是我读过的那一页。
+These are the cards… => 这些是他印的卡片。
+Who invented this mark? => 这个符号是谁发明的？
+*Mon signe s'appelle le… => *Mon signe s'appelle le point de nuit. C'est un point qui dort, couché sur la ligne. On le met à la fin des phrases qu'on a écrites après minuit. Il veut dire : « Je relirai ça demain. »*（couché = 躺着）
+Let's pluck the bird => 给小鸟拔毛
+The book is real: _Plumons… => 这本书是真的：Hervé Bazin 的 _Plumons l'oiseau_，1966 年。他的反讽号用的是一个希腊字母。所以专家差一点就说对了。
+Wikipédia, [Hervé Bazin](https://fr.wikipedia.org/wiki/Herv%C3%A9_Bazin),… => Wikipédia：[Hervé Bazin](https://fr.wikipedia.org/wiki/Herv%C3%A9_Bazin)、[Ponctuation](https://fr.wikipedia.org/wiki/Ponctuation)。Ouvroir de ponctuation potentielle：[Ponctuaire](https://oupoli.fr/ponctuaire/)，六个符号的出处。书里的符号是我们自己画的。
+say which one I mean => 说清楚我说的是哪一个
+say what I noticed => 说我发觉了什么
+ask who made it => 问是谁发明的
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: C'est la page j'ai lue.
+yes: C'est la page que j'ai lue.
+why: 中文“我读过的那一页”，靠一个“的”把话连起来。法语先说 *la page*，中间的 *que* 不能少。
+:::
