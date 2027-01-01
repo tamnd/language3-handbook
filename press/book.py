@@ -3,9 +3,8 @@
 import pathlib
 import re
 
-import yaml
-
 from . import lesson, order
+from .data import load
 from .tracks import tracks
 
 HERE = pathlib.Path(__file__).parent
@@ -25,13 +24,13 @@ def translated(level, head):
 class Book:
     def __init__(self, folder, pictures="pictures", audio="audio", edition="", date=""):
         self.folder = pathlib.Path(folder)
-        self.head = yaml.safe_load((self.folder / "book.yaml").read_text(encoding="utf-8"))
+        self.head = load(self.folder / "book.yaml")
         h = self.head
         self.name, self.target, self.learner = h["name"], h["target"], h["learner"]
         self.title, self.subtitle, self.own_name, self.level, self.people = h["title"], h["subtitle"], h["own_name"], h["level"], h["people"]
         self.translated = translated(self.level, h)
         self.colour, self.tag = COLOURS.get(self.target, "#3F5566"), TAGS.get(self.target, self.target)
-        labels = yaml.safe_load((HERE / "labels.yaml").read_text(encoding="utf-8"))
+        labels = load(HERE / "labels.yaml")
         self.labels = labels[self.learner] | {"own": labels["own"][self.learner]}
         number = re.search(r"-[a-c][12]-(\d)$", self.name)      # B1 and higher have two books
         self.volume = self.labels["volume"].format(number[1]) if number else ""
@@ -47,7 +46,7 @@ class Book:
         for folder in (self.target, "all"):
             path = self.pictures / folder / f"{name}.yaml"
             if path.exists():
-                return folder, yaml.safe_load(path.read_text(encoding="utf-8"))
+                return folder, load(path)
         return None
 
     def wide(self, name):

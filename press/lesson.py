@@ -5,8 +5,7 @@ import pathlib
 import re
 import unicodedata
 
-import yaml
-
+from .data import parse
 from .script import BREAK, sounds
 
 BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story", "song",
@@ -47,7 +46,7 @@ def read(path):
     if not m:
         raise LessonError(f"{path}: the head between two lines --- is missing")
     start = text[:m.end()].count("\n")
-    return Lesson(path, yaml.safe_load(m[1]), blocks(text[m.end():].split("\n"), path, start))
+    return Lesson(path, parse(m[1]), blocks(text[m.end():].split("\n"), path, start))
 
 
 def blocks(lines, path="", start=0):
