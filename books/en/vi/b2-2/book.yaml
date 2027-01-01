@@ -32,3 +32,4 @@ people:
   father: {name: "Karen's father", voice: m2}
   frank: {name: Frank, voice: m3}
   tess: {name: Tess, voice: f3}
+  gus: {name: Gus, voice: m2}
