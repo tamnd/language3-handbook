@@ -1,1 +1,0 @@
-- Added: Units 13 to 18 of the second Hindi book for English speakers, with how to compare, what people say, a recipe, what you have to do, *जो ... वह*, and a small test.

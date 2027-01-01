@@ -1,1 +1,0 @@
-- Changed: The Vietnamese book on how to learn a language has a new text, *Đọc một buổi tối, làm thử năm việc*, with small experiments, a page for each of our 13 languages and a plan for thirty days. The old text is gone.
