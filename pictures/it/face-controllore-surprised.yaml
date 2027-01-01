@@ -1,0 +1,33 @@
+id: it/face-controllore-surprised
+file: face-controllore-surprised.svg
+title: 'Notionists: the ticket inspector'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a ticket punch and a ticket; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the ticket inspector: a man of about 45 with a uniform cap, a thick black moustache, a dark tie and a ticket punch, who believes in ten minutes. The face is surprised.'
+  vi: 'Hình vẽ nét người soát vé: người đàn ông khoảng 45 tuổi, đội mũ đồng phục, ria mép đen rậm, thắt cà vạt đen, cầm kìm bấm vé, luôn tin là chỉ mười phút. Vẻ mặt ngạc nhiên.'
+  zh: 检票员（线条画）：四十五岁左右的男人，戴制服帽，留着浓密的黑胡子，系黑领带，拿着检票钳，总相信只要十分钟。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: '49'
+  body: '20'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: b36cc56f0abedcd1c16a3bc684ac26d70559bb81056fc66292c20e8ac3dd29cc
+retrieved: '2027-01-01'

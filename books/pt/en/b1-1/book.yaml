@@ -1,0 +1,29 @@
+name: pt-from-en-b1-1
+target: pt
+learner: en
+level: B1
+own_name: Português
+title: Portuguese for English speakers
+subtitle: Sujeito oculto
+state: draft
+cover: cover
+# The voices speak the Portuguese of Brazil, as in Belém. Domingas (from unit 4) speaks the Portuguese of Luanda and Duarte that of Lisbon, and voices for these are not there.
+narrator: nazare
+about: "From this book on, the page asks you in Portuguese. A word that you cannot know has its meaning beside it. This is the Portuguese of Brazil, as people speak it in the north. Belém, Breves and Peixe-Boi are real. The boats, the firm, the radio, the note and all people are invented."
+people:
+  hai: {name: Hải, age: 28, voice: m2, about: "He is a mechanic from Cần Thơ in Vietnam. He has written to his mother that he has a job and a flat. He has a sofa."}
+  bia: {name: Bia, age: 10, voice: f1, about: "She has a new notebook, Case 3. She glues each proof into it, so that nothing gets lost."}
+  raimundo: {name: Raimundo, age: 70, voice: m1, about: "He was a river pilot. He has learned to ask. Now he asks three questions in one breath and answers them himself."}
+  socorro: {name: Socorro, age: 63, voice: f3, about: "She cooks, and she counts exactly. She is always right, so nobody checks."}
+  nazare: {name: Nazaré, age: 31, voice: f2, about: "She is the mother of Bia and a singer. She wants one song that people know by heart."}
+  hanh: {name: Hạnh, age: 30, voice: f2, about: "She is the sister of Hải. When something is wrong, she says that it is nothing."}
+  danilo: {name: Danilo, age: 33, voice: m2, about: "He is the husband of Hạnh and teaches Portuguese. He explains the grammar. He is right, and it helps nobody."}
+  celia: {name: Professora Célia, age: 49, voice: f2, about: "She is the teacher of Bia. She has a clock, and she uses it. A sentence without a subject makes her happy."}
+  caio: {name: Caio, age: 10, voice: f1, about: "He sits in the first row. He needs one sentence where Bia needs eleven pages."}
+  alcides: {name: Seu Alcides, age: 74, voice: m3, about: "He plays dominoes with Seu Raimundo now. He is polite, so he has not finished a sentence for weeks."}
+  edson: {name: Edson, age: 38, voice: m1, about: "He drives the bus. He has never lost his calm. Today he loses a tyre."}
+  zuleide: {name: Dona Zuleide, age: 79, voice: f3, about: "She has a snack bar in the old station of Peixe-Boi. She answers what you ask, and nothing more."}
+  renata: {name: Renata, age: 39, voice: f1, about: "She is an engineer and builds electric school boats. She has asked nine people one question, and eight knew the answer."}
+  domingas: {name: Domingas, age: 35, voice: f4, about: "She comes from Luanda and works with Renata. She says that the others have the accent."}
+  vizinho: {name: Vizinho, age: 60, voice: m1, about: "He lives above Bia and wants to sleep. He cries only on the stairs."}
+  lucio: {name: Lúcio, age: 44, voice: m2, about: "He speaks at Rádio Toró. He loves his guests and has never let one finish."}

@@ -7,7 +7,7 @@ title: Tiếng Bồ Đào Nha cho người Việt
 subtitle: Con tàu đâu rồi?
 state: draft
 cover: cover
-# The voices speak the Portuguese of Brazil, as in Belém. The notes "Ở Bồ Đào Nha" and "Trên sông" say what is different.
+# The voices speak the Portuguese of Brazil, as in Belém. Duarte (units 16 to 18) speaks the Portuguese of Lisbon. The notes "Ở Bồ Đào Nha" and "Trên sông" say what is different.
 narrator: nazare
 about: "Sách này dạy tiếng Bồ Đào Nha của Brazil, như người miền bắc nước này nói. Có những dòng ghi điều khác ở Bồ Đào Nha. Đây là cuốn thứ hai: chuyện bắt đầu vào tối thứ Hai, ngay hôm con tàu của cuốn A1 đến Belém. Belém, Abaetetuba và Vigia là có thật. Những con tàu, xưởng đóng tàu, cửa hàng, giờ xe và các nhân vật là do chúng tôi nghĩ ra."
 people:
@@ -27,3 +27,14 @@ people:
   marilda: {name: Marilda, age: 50, voice: f1, about: "Cô trực điện thoại ở cảng Vigia. Tàu nào cô cũng biết, và biết cả ai ngủ trên đó."}
   vera: {name: Vera, age: 41, voice: f1, about: "Chị chỉ huy sáu lính cứu hoả ở Belém. Nồi cháy thì chị thấy nhiều rồi, và lần nào chị cũng hỏi trong nồi có món gì."}
   jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "Cô là y tá rồi, trên một con tàu y tế. Điện thoại của cô vẫn có hai trăm bài hát buồn, và cô vừa làm vừa ngân nga."}
+  jonas: {name: Jonas, age: 36, voice: m2, about: "Anh bán tàu cũ ở cảng Belém. Chiếc nào cũng gần như mới, và chiếc nào cũng có một lỗi nhỏ. Bảo hành của anh hết hạn ở cửa ra."}
+  dalva: {name: Dalva, age: 58, voice: f1, about: "Cô đọc loa ở cảng. Chưa ai nghe được trọn một câu nào của cô."}
+  duarte: {name: Duarte, age: 45, voice: m1, about: "Anh người Lisboa, có nhà hàng trên một bãi biển ở Marajó. Nhà hàng đầu tiên của anh nằm trên một con tàu. Giờ anh chỉ cần một cái sàn không nghiêng."}
+  tadeu: {name: Tadeu, age: 29, voice: m2, about: "Anh phục vụ trong nhà hàng của Duarte. Nghe thấy gì anh bưng ra nấy, và không bao giờ hỏi như thế có lý không. Đi đâu anh cũng mang theo một cái chăn xanh."}
+  alcides: {name: Seu Alcides, age: 74, voice: m1, about: "Ông sống một mình ở đầu bên kia của Belém. Ông bán tàu đã mười năm mà không gỡ tin rao. Nhờ thế nhà có khách, và có bánh ngọt."}
+  duda: {name: Duda, age: 9, voice: f1, about: "Em bưng một con tàu gỗ nhỏ đi giữa đám đông lớn nhất bang Pará mà không làm rơi. Câu nào em cũng trả lời một lần, và không đợi hết ồn."}
+  vizinho: {name: Vizinho, age: 60, voice: m1, about: "Bác hàng xóm ở tầng trên nhà Bia. Từ ngày Bia có quyển sổ, bác chưa đêm nào ngủ ngon."}
+  celia: {name: Professora Célia, age: 49, voice: f2, about: "Cô giáo của Bia. Cô có một cái đồng hồ, và dùng đến nó. Cô chưa đi sông bao giờ."}
+  caio: {name: Caio, age: 10, voice: f1, about: "Em ngồi bàn đầu. Người khác chỉ nghĩ trong đầu, còn em thì hỏi."}
+  lia: {name: Professora Lia, age: 38, voice: f2, about: "Cô giáo ở một ngôi làng gần Breves. Học trò đến lớp bằng tàu. Trời mưa thì cô đợi."}
+  davi: {name: Davi, age: 22, voice: m2, about: "Anh lái tàu chở học sinh. Khi người ta sơn đè lên cái tên đầu tiên của nó, anh mới hai tuổi."}

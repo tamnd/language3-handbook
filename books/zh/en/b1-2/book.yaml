@@ -35,3 +35,6 @@ people:
   peter: {name: 彼得 Bǐdé, age: 58, voice: m2, about: "The brother of Susan. He speaks no Chinese, and he does not know that an empty bowl is a question."}
   doctor: {name: 陈医生 Chén yīshēng, voice: f1}
   manager: {name: 经理 jīnglǐ, voice: f2}
+  reporter: {name: 记者 jìzhě, voice: f2}
+  official: {name: 办公室的人 bàngōngshì de rén, voice: m1}
+  oldman: {name: 关爷爷 Guān yéye, voice: m2}

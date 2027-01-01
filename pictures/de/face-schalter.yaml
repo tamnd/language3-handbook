@@ -1,0 +1,33 @@
+id: de/face-schalter
+file: face-schalter.svg
+title: 'Notionists: the man at the ticket desk'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age; own drawing of a name tag; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the man at the ticket desk: a bald man of about 45 with glasses, a dark tie and a name tag, who answers one question and no more.'
+  vi: 'Hình vẽ nét người bán vé ở quầy: người đàn ông hói khoảng 45 tuổi, đeo kính, thắt cà vạt đen, đeo bảng tên, chỉ trả lời đúng một câu hỏi.'
+  zh: 售票员（线条画）：四十五岁左右的秃头男人，戴眼镜，系黑领带，别着名牌，只回答一个问题。
+people: 'no'
+language: de
+role: face
+mood: normal
+options:
+  hair: bald
+  body: '20'
+  nose: '02'
+  brows: '07'
+  eyes: '04'
+  lips: '24'
+  glasses: 08
+sha256: c5718f10829b6a581e7b01e3515d35b8f24b88a8c415ce62a617795bb4a52db0
+retrieved: '2027-01-01'
