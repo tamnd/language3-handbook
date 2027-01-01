@@ -1,1 +1,0 @@
-- Fixed: the second reader's points in units 1 to 24 of the second German book (A2), in the versions for English, Vietnamese and Chinese speakers.

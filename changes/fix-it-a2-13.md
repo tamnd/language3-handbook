@@ -1,1 +1,0 @@
-- Fixed: units 13 to 24 of Italian A2, after a second reading: a few words nobody had taught, the rules for *mangerò*, *probabilmente* and *prenda*, and some lines of English.

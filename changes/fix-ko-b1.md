@@ -1,2 +1,0 @@
-- Fixed: Units 7 to 18 of the first Korean B1 book for Vietnamese and Chinese speakers, after a second reading. More answer keys give the second good answer, the office for lost things has its name *유실물 센터*, a heart beats with *가슴* and not with *마음*, grandmother gets a polite verb, and some lines of the story now agree with what the reader knows from before.
-- Changed: In the Vietnamese lines of the Korean B1 books, a mother is always *mẹ*.
