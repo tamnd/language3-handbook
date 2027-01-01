@@ -31,3 +31,6 @@ people:
   doctora: {name: La doctora, age: 37, voice: f1, about: "Bác sĩ của bác Fermín. Cô đo mạch hai lần: một lần khi bà Ofelia im, một lần khi bà gọi."}
   guia: {name: La guía, age: 30, voice: f1, about: "Chị dẫn khách đi xem nơi không có gì để nghe. Chị cũng bán áo phông ghi đúng như thế."}
   abuela: {name: La abuela, age: 82, voice: f3, about: "Bà của Hà, ở Huế. Bà nói tiếng Việt, nên lời bà trong sách là do Hà dịch. Bà có mười một câu hỏi và một hộ chiếu mới."}
+  candidato: {name: El candidato, age: 31, voice: m3, about: "Anh đến phỏng vấn ở Estudio Luna. Khuyết điểm duy nhất của anh là không có khuyết điểm."}
+  candidata: {name: La candidata, age: 29, voice: f1, about: "Chị có rất nhiều kiên nhẫn, và chị muốn biết còn phải đợi bao lâu."}
+  paz: {name: Señora Paz, age: 63, voice: f3, about: "Bà góa của người lập ra đài. Bà giữ bí mật rất giỏi, trừ khuôn mặt. Lần này chính bà cũng không biết mình đang giữ gì."}
