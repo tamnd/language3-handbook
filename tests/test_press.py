@@ -418,10 +418,18 @@ class Pages(unittest.TestCase):
         code = '#for x in (("Klee One", "LXGW WenKai GB"), ("LXGW WenKai GB", "Klee One")) { set text(font: x, lang: "en"); before-bracket(context [#metadata((text.lang, text.tracking.em)) <x>]) }'
         self.assertEqual(self.typst(code), [["ja", 0], ["en", 0.12]])
 
-    def test_a_tone_mark_has_room_below_the_label(self):
-        """The mark on a capital vowel stands above the line, so its title starts lower."""
-        plain, tall = self.typst('#context for x in ([Y kien], [Ý kiến]) [#metadata(under-label(2.6mm, 19pt, x).pt()) <x>]')
-        self.assertGreater(tall, plain + 1)
+    def test_each_line_of_book_yaml_has_a_reader(self):
+        """An old or misspelled line does nothing, and nobody sees it."""
+        for folder in [*(ROOT / "books").glob("*/*/*"), *(ROOT / "tests/books").glob("*/*/*")]:
+            self.assertEqual(set(yaml.safe_load((folder / "book.yaml").read_text(encoding="utf-8"))) - check.LINES, set(), folder)
+
+    def test_a_mark_of_a_title_has_its_own_room(self):
+        """A mark above or below a letter touches neither the label above the title nor the next line of it. A title without such marks stays as it was."""
+        code = '#set par(leading: 0.3em)\n#context for x in ([O], [gà], [Ổ], [Ý], [ọ], [O\\ O], [Ọ\\ Ổ]) [#metadata(measure(big-type(20pt, x)).height.pt()) <x>]'
+        plain, same, *marks, two, far = self.typst(code)
+        self.assertAlmostEqual(same, plain)
+        self.assertGreater(min(marks), plain + 3)
+        self.assertGreater(far, two + 8)
 
     def test_the_epub_names_the_language_of_an_instruction(self):
         """From level B1 an instruction can be in the language that the book teaches, with no stars around it."""
