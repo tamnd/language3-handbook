@@ -1,0 +1,76 @@
+Read a letter from… => 看懂机关来的信，再回信
+say whose thing it… => 像信里那样，说东西是谁的
+find in an official… => 在公函里找出自己要做什么
+write a polite formal… => 写一封客气的正式投诉
+You had your foot X-rayed. => 你去拍过脚的 X 光。
+It hurts when you lift… => 你搬东西的时候就疼。
+Somebody must look… => 得有人管这件事。
+You're here to ask… => 你来这儿是想问点事。
+"... because of his… => “……因为背的问题，很长时间不能工作。请写信告诉我们……”这个字我念不出来！
+because of => 因为
+"...*unverzüglich*… => “……*un-ver-züg-lich*……接替人的名字。”
+the successor => 接替人
+Does that mean fast? => 是“快”的意思吗？
+Next week, perhaps? => 下个星期，大概？
+In the summer! => 夏天吧！
+The dictionary says:… => 词典上写着：马上。
+the dictionary => 词典
+And the date of the letter? => 那信上的日期呢？
+the letter => 信函
+29 April. => 四月二十九号。
+Nine days! => 九天了！
+*Was will die Behörde… => *Was will die Behörde wissen?* (die Behörde = 政府机关)
+the authority, the office => 政府机关
+the official letter => 公函，信函
+the file number => 档案号
+the time limit => 期限
+(oon-fer-TSÜK-liç) => (ʊnfɛɐˈtsyːklɪç)
+without delay => 立即，不得拖延
+to concern => 涉及，关于
+the reminder to pay => 催款信
+the fee => 手续费
+*Die Gebühr beträgt… => *Die Gebühr beträgt fünf Euro.* (betragen = 总共是)
+to transfer => 汇款，转账
+to complain => 投诉，抱怨
+the head, the manager => 负责人，主管
+to replace => 代替
+the requirement => 必要条件
+the duty => 义务
+to be valid, to apply => 有效，适用
+this is => 这是
+the name => 名字
+of the master => 师傅的
+● and ■ take *des*… => ● 和 ■ 用 *des*，名词加 *-s*，短词多半加 *-es*。▲ 和复数用 *der*。中文的“的”在这里没有单独的词。
+because of the back => 因为背的问题
+the same, in a talk => 一样，说话时用
+*Warum bleibt er im… => *Warum bleibt er im Bett?* (das Fieber)
+The second letter is… => 第二封是催款信。
+The insurance has an… => 保险公司有意见？
+A reminder! It's been… => 是催款！人家从三月起就在等钱。
+Oh. The bill was forgotten. => 哦。账单被忘了。
+By whom? => 谁忘的？
+Would anybody like coffee? => 有人要喝咖啡吗？
+And the fee is five euros. => 手续费是五欧元。
+For a letter? I'm going… => 一封信就要五欧？我要投诉！
+Mum, what's that under… => 妈妈，仙人掌底下那是什么？
+Left: a long *ah*.… => 左边：长长的 a。右边：ei，像“爱”。
+File number 7-42 => 档案号 7-42
+Because of the operation,… => 因为动了手术，他什么也不能搬。
+If I had the file number,… => 我要是有档案号，就给那个机关打电话了。
+I'm having the roof… => 我在请人修房子的屋顶。
+The fee was paid by… => 手续费由保险公司付了。
+How fast is that? => 到底要多快？
+The German Civil Code… => 德国《民法典》用三个词解释 *unverzüglich*：*ohne schuldhaftes Zögern*，就是不因自己的过错而拖延。书里没写几天。
+Bürgerliches Gesetzbuch,… => Bürgerliches Gesetzbuch, [§ 121](https://www.gesetze-im-internet.de/bgb/__121.html)。Handwerksordnung, [§ 4](https://www.gesetze-im-internet.de/hwo/__4.html) 和 [§ 7](https://www.gesetze-im-internet.de/hwo/__7.html)。
+say why, as in a letter => 像信里那样说原因
+say whose it is => 说东西是谁的
+complain politely => 客气地投诉
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: des Hauses die Tür
+yes: die Tür des Hauses
+why: “房子的门”，房子在前。德语倒过来，门在前。
+:::
