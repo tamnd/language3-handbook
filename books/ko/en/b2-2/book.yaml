@@ -30,3 +30,4 @@ people:
   gongmu: {name: 구청 직원, age: 35, voice: f4, about: "구청에서 공청회를 맡았어요. 삼 분이 지나면 종을 쳐요. 이모한테는 못 쳐요."}
   seonjang: {name: 선장님, age: 55, voice: m2, about: "바다 앞에 서 있는 화물선의 선장이에요. 누가 팔을 흔들면 꼭 대답해요."}
   yeongsun: {name: 영순 씨, age: 88, voice: f4, about: "거제에서 작은 가게를 해요. 계산은 나나 씨보다 빠르고, 자기 농담에 제일 먼저 웃어요."}
+  ai: {name: 아이, age: 7, voice: f1, about: "거제에 살아요. 배가 고프면 아무한테나 질문해요."}
