@@ -1,0 +1,1 @@
+- Added: The plan of the two Spanish books of level B2, and units 1 to 6 of the first one, a core book that is in Spanish only.

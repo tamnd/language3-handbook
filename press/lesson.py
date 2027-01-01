@@ -5,14 +5,13 @@ import pathlib
 import re
 import unicodedata
 
-import yaml
-
+from .data import parse
 from .script import BREAK, sounds
 
 BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story", "song",
           "culture", "task", "can", "next", "signs", "strokes", "sources", "role", "real", "write", "puzzle", "smile"}
 FIRST_LEVELS = ("A1", "F1")      # no book of the same language comes before a book of these levels
-LATER_LEVELS = ("B2", "C1", "C2", "F3", "F4")      # the lines of a dialogue need no translation
+LATER_LEVELS = ("B2", "C1", "C2", "F3", "F4")      # the lines of a dialogue need no translation, and the instructions can be in the language of the book
 SKILLS = ("listen", "words", "build", "speak", "read", "write")      # the steps of a unit
 QUOTES = {"en": "“”‘’", "vi": "“”‘’", "zh": "“”‘’"}
 
@@ -36,18 +35,28 @@ class Lesson:
     path: pathlib.Path
     head: dict
     blocks: list
+    places: list = dataclasses.field(default_factory=list)      # for an edition: the file and the line where each line comes from
+    strings: object = None                                      # for an edition: its strings, see edition.py
+
+    def at(self, line):
+        """The place of a line, as `file:line`."""
+        path, line = self.places[line - 1] if 0 < line <= len(self.places) else (self.path, line)
+        return f"{path}:{line}"
 
     def steps(self):
         return [b for b in self.blocks if b.kind == "step"]
 
 
 def read(path):
-    text = path.read_text(encoding="utf-8")
+    return unit(path.read_text(encoding="utf-8"), path)
+
+
+def unit(text, path):
     m = re.match(r"---\n(.*?)\n---\n", text, re.S)
     if not m:
         raise LessonError(f"{path}: the head between two lines --- is missing")
     start = text[:m.end()].count("\n")
-    return Lesson(path, yaml.safe_load(m[1]), blocks(text[m.end():].split("\n"), path, start))
+    return Lesson(path, parse(m[1]), blocks(text[m.end():].split("\n"), path, start))
 
 
 def blocks(lines, path="", start=0):
