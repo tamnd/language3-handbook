@@ -20,4 +20,5 @@ people:
   evaristo: {name: Don Evaristo Puga, age: 67, voice: m3, about: "Fundó la oficina y todavía riega la planta. Nunca ha dicho que no. La gente se entera al día siguiente."}
   pardo: {name: Licenciada Pardo, age: 49, voice: f3, about: "Escribe las cartas de la compañía de gas. Le gusta que se entiendan, pero no tanto."}
   beto: {name: Beto, age: 42, voice: m2, about: "Tiene un puesto de tacos en la calle Mango. Tardó cinco libros en aprender a preguntar, y ahora no para."}
-  lautaro: {name: Lautaro Ferro, age: 48, voice: m2, about: "Panadero de Buenos Aires. Abraza antes de preguntar. Su pan lleva un nombre que en tres países no se puede decir en la mesa."}
+  lautaro: {name: Lautaro, age: 42, voice: m2, about: "Panadero de Buenos Aires. Abraza antes de preguntar. Su pan lleva un nombre que en tres países no se puede decir en la mesa."}
+  rocio: {name: Rocío, age: 43, voice: f1, about: "Actriz de Madrid. Cena a medianoche y da consejos a la una. Los buenos son de dos palabras."}
