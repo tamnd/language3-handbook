@@ -1,0 +1,48 @@
+One small book, one large pair of scissors
+suggest and insist, politely and in writing
+cut a text in half and lose nothing
+admit a mistake in two lines
+somebody wants something
+the plain verb, also for *he* and *she*
+the rest
+cắt tỉa => 删减
+thừa, không cần => 不必要的
+rối, bừa bộn => 杂乱的
+mạnh mẽ => 有力的
+mài giũa => 打磨
+/ˈniːdləs/ thừa, không cần thiết => /ˈniːdləs/ 不必要的
+/ˈvɪɡərəs/ mạnh mẽ, đầy sức => /ˈvɪɡərəs/ 有力的，充满活力的
+/ˈædvɜːrb/ trạng từ => /ˈædvɜːrb/ 副词
+/rɪˈdʌndənt/ thừa vì lặp ý => /rɪˈdʌndənt/ 重复多余的
+/ˈklʌtərd/ bừa bộn, rối => /ˈklʌtərd/ 杂乱的
+/trɪm/ cắt tỉa => /trɪm/ 修剪，删减
+/hoʊn/ mài giũa => /hoʊn/ 打磨，磨炼
+/ɪˈrɑːtəm/ lỗi in, lời đính chính => /ɪˈrɑːtəm/ 勘误，印刷错误
+/ˈoʊvərsaɪt/ sơ suất => /ˈoʊvərsaɪt/ 疏忽
+/ˌslɪp ˈθruː/ lọt qua => /ˌslɪp ˈθruː/ 漏过去，没被发现
+/ˈslɑːpi/ cẩu thả => /ˈslɑːpi/ 马虎的，草率的
+/rɪˈɡretəbl/ đáng tiếc => /rɪˈɡretəbl/ 令人遗憾的
+/ˈpruːfriːd/ đọc soát lỗi => /ˈpruːfriːd/ 校对
+/ˌstænd kəˈrektɪd/ xin nhận là mình sai => /ˌstænd kəˈrektɪd/ 承认自己错了
+/ˈstɪklər/ người cầu toàn, khắt khe về luật lệ => /ˈstɪklər/ 特别较真的人（对规矩）
+/pəˈdæntɪk/ câu nệ tiểu tiết => /pəˈdæntɪk/ 死抠细节的，迂腐的
+/vɜːrˈbeɪtɪm/ đúng nguyên văn => /vɜːrˈbeɪtɪm/ 一字不差地
+/ˈæktɪŋ/ quyền (chức vụ) => /ˈæktɪŋ/ 代理的（职务）
+/ˈɪntərɪm/ tạm thời, lâm thời => /ˈɪntərɪm/ 临时的，过渡的
+/ˌoʊvərˈruːl/ bác bỏ quyết định của ai => /ˌoʊvərˈruːl/ 推翻（别人的决定）
+/ɪmˈperətɪv/ tối cần thiết => /ɪmˈperətɪv/ 极其必要的
+/ˈvaɪtl/ sống còn, cốt yếu => /ˈvaɪtl/ 至关重要的
+/ˈædəmənt/ kiên quyết, không lay chuyển => /ˈædəmənt/ 坚决的，不肯让步的
+/fər ðə ˈseɪk əv/ vì, vì lợi ích của => /fər ðə ˈseɪk əv/ 为了，看在……的分上
+/ˌlet ɪt ˈslaɪd/ bỏ qua cho => /ˌlet ɪt ˈslaɪd/ 放过不提，算了
+đúng nguyên văn => 一字不差地
+sơ suất => 疏忽
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: I suggest you to go home.
+why: 建议你 tempts you. After *suggest*, say *that*.
+yes: I suggest that you go home.
+:::

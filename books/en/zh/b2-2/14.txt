@@ -1,0 +1,46 @@
+Forty-two letters for a word that has no English
+explain a word that has no translation
+say a lot with a short sentence
+follow a talk about somebody's work
+she's doing it herself
+what she does at the same time
+người xem => 观众
+truyền đạt được => 让人明白
+lồng tiếng => 配音
+không dịch được => 没法翻译的
+/ˈsʌbtaɪtl/ phụ đề => /ˈsʌbtaɪtl/ 字幕
+/ˈvjuːər/ người xem => /ˈvjuːər/ 观众
+/dʌb/ lồng tiếng => /dʌb/ 配音
+/ˈtaɪmɪŋ/ thời điểm, canh thời gian => /ˈtaɪmɪŋ/ 时机
+/ˈlaɪn breɪk/ chỗ xuống dòng => /ˈlaɪn breɪk/ 换行处
+/ˈledʒəbl/ dễ đọc, rõ nét chữ => /ˈledʒəbl/ 字迹清楚的
+/ˈriːdəbl/ dễ đọc, đọc cuốn hút => /ˈriːdəbl/ 好读的
+/kənˈdens/ cô đọng lại => /kənˈdens/ 压缩，精简
+/kənˈsaɪs/ ngắn gọn, súc tích => /kənˈsaɪs/ 简洁的
+/ˌskwiːz ˈɪn/ nhét thêm vào => /ˌskwiːz ˈɪn/ 硬塞进去
+/ət ə ˈɡlæns/ liếc qua là thấy => /ət ə ˈɡlæns/ 一眼就
+/ˈesns/ cốt lõi, bản chất => /ˈesns/ 精髓
+/əˈprɑːksɪmət/ gần đúng, xấp xỉ => /əˈprɑːksɪmət/ 大概的
+/ˈlɪtərəl/ theo nghĩa đen, từng chữ => /ˈlɪtərəl/ 字面的，逐字的
+/ɪnˌtɜːrprəˈteɪʃn/ cách hiểu, cách diễn giải => /ɪnˌtɜːrprəˈteɪʃn/ 理解，诠释
+/kənˈveɪ/ truyền tải => /kənˈveɪ/ 传达
+/ˈkæptʃər/ nắm bắt, ghi lại được => /ˈkæptʃər/ 捕捉
+/ˌɡet əˈkrɔːs/ truyền đạt được => /ˌɡet əˈkrɔːs/ 让人明白，传达
+/ˌlɔːst ɪn trænzˈleɪʃn/ mất đi khi dịch => /ˌlɔːst ɪn trænzˈleɪʃn/ 在翻译中丢失
+/ˌʌntrænzˈleɪtəbl/ không dịch được => /ˌʌntrænzˈleɪtəbl/ 没法翻译的
+phụ đề => 字幕
+rõ nét chữ => 字迹清楚的
+súc tích => 简洁的
+theo nghĩa đen => 字面的
+truyền tải => 传达
+nhét thêm vào => 硬塞进去
+liếc qua là thấy => 一眼就
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: The woman stands at the stove is my aunt.
+why: “站在炉子边的女人是我姨妈。”英语一句话只能有一个主要动词，另一个要加 *-ing*。
+yes: The woman standing at the stove is my aunt.
+:::

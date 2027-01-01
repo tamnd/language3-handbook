@@ -1,0 +1,2 @@
+- Added: English B2, book 2, for Chinese speakers, 18 units, as an edition of the English text.
+- Added: units 16 to 18 of English B2, book 1, for Chinese speakers.

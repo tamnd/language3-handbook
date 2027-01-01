@@ -1,0 +1,54 @@
+A new wall, a kitchen in a truck, and two hands that nobody can copy
+say what is being done right now, and what had to be done again
+describe a place so clearly that somebody can draw it
+talk about what is real and what is fake
+the thing comes first
+now: *is being* + third form
+người thiết kế bối cảnh => 布景设计师
+sạch bong => 一尘不染的
+sơn lại => 重新粉刷
+bong ra => 剥落
+thật, đúng bản gốc => 原汁原味的
+trông đúng vai => 看着就像那么回事
+/kruː/ đoàn làm phim, tổ làm việc => /kruː/ 剧组，工作团队
+/ˈset dɪˌzaɪnər/ người thiết kế bối cảnh => /ˈset dɪˌzaɪnər/ 布景设计师
+/prɑːp/ đạo cụ => /prɑːp/ 道具
+/ˈkɑːstuːm/ trang phục (diễn) => /ˈkɑːstuːm/ 戏服
+/ˈekstrə/ diễn viên quần chúng => /ˈekstrə/ 群众演员
+/ˈlaɪtɪŋ/ ánh sáng, cách chiếu sáng => /ˈlaɪtɪŋ/ 灯光
+/loʊˈkeɪʃn/ địa điểm => /loʊˈkeɪʃn/ 地点，外景地
+/ʃuːt/ quay (phim) => /ʃuːt/ 拍摄
+/rɪˈhɜːrsl/ buổi diễn tập => /rɪˈhɜːrsl/ 排练
+/ˌteɪk ˈpleɪs/ diễn ra => /ˌteɪk ˈpleɪs/ 举行，发生
+/ˌriːˈpeɪnt/ sơn lại => /ˌriːˈpeɪnt/ 重新粉刷
+/piːl/ bong, tróc => /piːl/ 剥落，脱皮
+/ˈʃæbi/ tồi tàn, cũ kỹ => /ˈʃæbi/ 破旧的
+/ˈspɑːtləs/ sạch bong => /ˈspɑːtləs/ 一尘不染的
+/ˈreplɪkə/ bản sao y như thật => /ˈreplɪkə/ 复制品
+/ɔːˈθentɪk/ thật, đúng bản gốc => /ɔːˈθentɪk/ 真的，原汁原味的
+/ænˈtiːk/ đồ cổ => /ænˈtiːk/ 古董
+/nɑːˈstældʒɪk/ hoài niệm => /nɑːˈstældʒɪk/ 怀旧的
+/feɪk/ giả => /feɪk/ 假的
+/ˌlʊk ðə ˈpɑːrt/ trông đúng vai => /ˌlʊk ðə ˈpɑːrt/ 看着就像那么回事
+đoàn làm phim => 剧组
+đạo cụ => 道具
+giả => 假的
+bong, tróc => 剥落
+tồi tàn => 破旧的
+bản sao => 复制品
+bản sao y như thật => 复制品
+mép => 边
+đồ cổ => 古董
+hoài niệm => 怀旧的
+úp ngược => 倒过来
+môi => 嘴唇
+**From the 1920s to the… => **From the 1920s to the 1940s many American diners were built in a factory and delivered ready.** Only things like water and electricity had to be connected. Later, other restaurants copied the look of the 1950s, because it makes guests nostalgic. Old furniture can be made, too: it's scratched and scraped, and there are even tools for fake worm holes (虫眼). Real worm holes usually aren't quite straight.
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: The wall is painting now.
+why: 中文说“墙正在刷”，可是墙不会自己刷自己。正在被人做的事，用 *is being* 加第三种形式。
+yes: The wall is being painted now.
+:::
