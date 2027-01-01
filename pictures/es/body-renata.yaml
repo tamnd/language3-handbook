@@ -1,0 +1,33 @@
+id: es/body-renata
+file: body-renata.svg
+title: 'Notionists: Renata'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a pencil; own drawing of a laptop; brows moved up
+width: 1352
+height: 1413
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Renata: a woman of 35 with a short straight bob, a pencil behind her ear, round glasses and a laptop.'
+  vi: 'Hình vẽ nét Renata: người phụ nữ 35 tuổi, tóc đen thẳng ngắn, cài bút chì bên tai, đeo kính tròn, ôm máy tính xách tay.'
+  zh: Renata（线条画）：三十五岁的女人，黑色短直发，耳边别着铅笔，戴圆眼镜，抱着笔记本电脑。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '43'
+  body: '14'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  glasses: '11'
+sha256: 0f771b24f1e69412ba199285e7abf8ee359fa1d3f2d63fb6208a17d4c91fc3d0
+retrieved: '2027-01-01'

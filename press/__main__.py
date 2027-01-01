@@ -28,7 +28,7 @@ def small_fonts(folder, target):
             options = subset.Options(layout_features=["*"], notdef_outline=True, recalc_timestamp=False)
             font = subset.load_font(folder / source, options)
             s = subset.Subsetter(options)
-            s.populate(text=text)
+            s.populate(text=text if name in FACES else text + "\u25cc")      # the circle below a vowel sign that stands alone
             s.subset(font)
             buf = io.BytesIO()
             font.save(buf)

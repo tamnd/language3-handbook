@@ -1,0 +1,32 @@
+id: de/face-hanna-happy
+file: face-hanna-happy.svg
+title: 'Notionists: Hanna'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a banana
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hanna: a woman of 48 with black hair to her shoulders, a loose shirt and a banana that she has saved. The face is happy.'
+  vi: 'Hình vẽ nét Hanna: người phụ nữ 48 tuổi, tóc đen ngang vai, áo sơ mi rộng, cầm quả chuối mà chị vừa cứu. Vẻ mặt vui.'
+  zh: Hanna（线条画）：四十八岁的女人，黑发及肩，穿宽松的衬衫，拿着一根她救下来的香蕉。表情高兴。
+people: 'no'
+language: de
+role: face
+mood: happy
+options:
+  hair: '10'
+  body: '06'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: b4f51d31db4fd2476ac62f9760a59e62d214e439ee7b0f6d73e067d090d5ce0d
+retrieved: '2027-01-01'

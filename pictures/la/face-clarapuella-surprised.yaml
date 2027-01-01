@@ -1,0 +1,32 @@
+id: la/face-clarapuella-surprised
+file: face-clarapuella-surprised.svg
+title: 'Notionists: Clāra'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of the head; own drawing of the clothes; own drawing of a cabbage
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Clāra: a girl of 12 with a kitchen cloth round her hair, a tunic and a cabbage. The face is surprised.'
+  vi: 'Hình vẽ nét Clāra: cô bé 12 tuổi, quấn khăn bếp quanh tóc, mặc áo dài La Mã, ôm cái bắp cải. Vẻ mặt ngạc nhiên.'
+  zh: Clāra（线条画）：十二岁的女孩，用厨房的布包着头发，穿古罗马长衣，抱着一棵圆白菜。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: headwrap
+  body: tunic
+  nose: '03'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 609e04b04b0dddb8aacba452b47109a2f8a9a7dfa8c7d038c24ea55779cff037
+retrieved: '2027-01-01'
