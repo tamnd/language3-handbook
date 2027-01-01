@@ -7,6 +7,7 @@ A lesson is one Markdown file. The program in `press/` makes the PDF, the EPUB a
 - `books/<target>/<learner>/<level>/book.yaml`: the title, the level, the people and the voices of the book.
 - `books/<target>/<learner>/<level>/NN.md`: unit NN, complete.
 - `books/<target>/<learner>/<level>/NN.txt`: unit NN of an edition for other learners. It has only the translations of the texts of the core. Read [editions.md](editions.md) before you write one.
+- `books/<target>/more/<level>/NN.txt`: the word page of unit NN, for all learners. See [word-pages.md](word-pages.md).
 - `learners/<learner>/words.txt`: the translations that all books for these learners share.
 - `pictures/<target>/<name>.yaml` or `pictures/all/<name>.yaml`: the record of a drawing, with the person who made it, the licence and the source.
 - `pictures/<target>/wanted.yaml`: the people of the book, and the icons for things that one can see. The books have no photos. A person without a drawing has a quiet outline of a head.
