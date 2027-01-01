@@ -30,3 +30,4 @@ people:
   dentista: {name: Dentista, age: 62, voice: m3, about: "He came to the kitchen because of a note. He also looks at your teeth while you speak."}
   noivo: {name: Noivo, age: 55, voice: m2, about: "He has waited for his bride for thirty years. She said one little minute."}
   jonas: {name: Jonas, age: 36, voice: m2, about: "He wants the bell. He swears quickly, and his shirt has no creases."}
+  ivo: {name: Doutor Ivo, age: 50, voice: m2, about: "He tests eyes. He speaks slowly, and he leaves a pause where other people would laugh."}
