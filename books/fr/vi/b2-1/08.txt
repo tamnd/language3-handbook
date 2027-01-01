@@ -1,0 +1,44 @@
+# books/fr/vi/b2-1/08.txt
+Un oignon, une lampe…
+relier une cause à…
+expliquer une technique…
+suivre une explication…
+coal, carbon => than
+wave => sóng
+infrared => hồng ngoại
+invisible => vô hình
+to cross, to go through => đi qua, xuyên qua
+to absorb => hút, hấp thụ
+sensor => cảm biến
+pigment => chất màu
+laboratory => phòng thí nghiệm
+sample => mẫu
+to date => xác định niên đại
+to reveal => để lộ ra
+to lay one on top of… => chồng lên nhau
+to decipher, to make out => đọc ra, giải mã
+peel, thin skin => lớp vỏ mỏng
+so, with the result that => cho nên
+so (much) ... that => ... đến nỗi
+so that, with the result that => thành ra
+hence => do đó, vì thế mà có
+the right way round => đúng chiều, mặt phải
+la cause
+le lien
+le résultat
+montrer un résultat
+
+*Une lumière invisible, ça… => servir à = dùng để
+*Regarde. Première pelure… => la publicité = quảng cáo; dessous = ở dưới
+*Voilà l'image. Ne riez… => à l'envers = ngược; retourner = lật lại
+*À la boutique, on se tenait… => se tenir droit = đứng thẳng người; une blouse = áo khoác làm việc
+Il l'a ouverte. C'était pour… => un robinet = vòi nước
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Il y a tellement voitures que je rentre à pied.
+why: On dit *tellement de*, comme *beaucoup de*. Le vietnamien n'a pas ce petit mot : *nhiều xe*.
+yes: Il y a tellement de voitures que je rentre à pied.
+:::

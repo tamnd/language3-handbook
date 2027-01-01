@@ -1,0 +1,44 @@
+# books/fr/vi/b2-1/09.txt
+Une lettre de trop,…
+choisir le bon mot…
+suivre un débat et…
+lire deux avis opposés…
+masculine => giống đực
+feminine => giống cái
+the same for a man… => chung cho cả nam và nữ
+exception => ngoại lệ
+grammarian => nhà ngữ pháp
+to win over, to prevail over => thắng, lấn át
+too many, in excess => thừa
+norm, standard => chuẩn mực
+usage, custom => cách dùng, thói quen
+arbitrary => tuỳ tiện, võ đoán
+to evolve, to change => biến đổi
+beyond dispute => không thể chối cãi
+sprain; breach of a rule => sự bong gân; sự phá lệ
+since, as you know => vì, bởi (ai cũng biết)
+for, because => vì
+thanks to => nhờ
+because of => tại, vì (điều không hay)
+for lack of => vì thiếu
+convincing => có sức thuyết phục
+le mot de la cause
+la cause
+le résultat
+faith => niềm tin
+a slate, a board for… => tấm bảng đen ghi thực đơn
+
+*Il est de trop. D'où… => la joie = niềm vui
+*On roule à droite, Maître… => rouler = chạy xe; conseiller = khuyên
+*Ensuite, il y a eu Monsieur… => un livreur = người giao hàng
+Le soir, j'ai débarrassé… => débarrasser = dọn bàn; un crayon = bút chì; barrer = gạch đi
+*Je l'ai félicitée, et… => féliciter = chúc mừng
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Puisque tu insistes, donc j'accepte.
+why: En vietnamien, *vì* et *nên* vont ensemble. En français, un seul mot suffit.
+yes: Puisque tu insistes, j'accepte.
+:::

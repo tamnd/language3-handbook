@@ -1,0 +1,45 @@
+# books/fr/zh/b2-1/17.txt
+Deux personnes, un…
+parler de ce qui sera…
+deviner ce qui s'est passé
+expliquer une personne…
+deaf => 耳聋的
+to speak distinctly => 一字一句说清楚
+to listen hard, to… => 竖起耳朵听
+to raise one's voice => 提高嗓门
+mix-up, comic misunderstanding => 滑稽的误会
+to take at one's word => 把……的话当真
+to put in other words => 换个说法
+walking stick => 手杖
+sheet (for a bed) => 床单
+to watch for, to lie in wait => 守候，窥伺
+worry about what will come => 担心，忐忑
+to pretend => 假装
+solemn => 庄严的
+dressed up to the nines => 穿上最好的衣服
+in other words => 换句话说
+to clear things up => 把事情说清楚
+ritual, rite => 仪式，礼俗
+the deceased => 逝者
+commemoration => 纪念活动
+literally, to the letter => 照字面，死抠字眼
+d'abord
+futur antérieur
+puis le futur
+ce que je vois
+ce que je devine
+
+*Il n'y en aura pas. Êtes-vous… => allergique à = 对……过敏
+*Ce vendredi-là, toute la rue… => repasser = 熨烫
+*Monsieur Haddad essayait… => une cravate = 领带
+*Elle aura attrapé froid… => attraper froid = 着凉
+*J'ai repassé deux mouchoirs… => un mouchoir = 手帕
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Dès que j'ai fini, je t'appellerai.
+why: Avec 了, le chinois dit que c'est fini. Le français dit aussi que c'est dans le futur.
+yes: Dès que j'aurai fini, je t'appellerai.
+:::

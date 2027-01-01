@@ -1,0 +1,44 @@
+# books/fr/zh/b2-1/08.txt
+Un oignon, une lampe…
+relier une cause à…
+expliquer une technique…
+suivre une explication…
+coal, carbon => 煤，炭
+wave => 波
+infrared => 红外线的
+invisible => 看不见的
+to cross, to go through => 穿过
+to absorb => 吸收
+sensor => 传感器
+pigment => 颜料
+laboratory => 实验室
+sample => 样品
+to date => 确定年代
+to reveal => 显露
+to lay one on top of… => 叠放
+to decipher, to make out => 辨认出，破译
+peel, thin skin => 薄皮
+so, with the result that => 因此，结果
+so (much) ... that => 太……以至于
+so that, with the result that => 所以，因而
+hence => 由此而来
+the right way round => 正面朝外，方向正确
+la cause
+le lien
+le résultat
+montrer un résultat
+
+*Une lumière invisible, ça… => servir à = 用来
+*Regarde. Première pelure… => la publicité = 广告; dessous = 在下面
+*Voilà l'image. Ne riez… => à l'envers = 反着; retourner = 翻过来
+*À la boutique, on se tenait… => se tenir droit = 站得笔直; une blouse = 工作罩衫
+Il l'a ouverte. C'était pour… => un robinet = 水龙头
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Il y a tellement voitures que je rentre à pied.
+why: On dit *tellement de*, comme *beaucoup de*. Le chinois n'a pas ce petit mot : 那么多车.
+yes: Il y a tellement de voitures que je rentre à pied.
+:::
