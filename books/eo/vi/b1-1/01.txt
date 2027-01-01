@@ -1,0 +1,83 @@
+Go to a meeting, and… => Đi họp, và chọn đúng giới từ sau động từ
+follow the main points… => theo được ý chính của một buổi họp
+find what you need… => tìm điều mình cần trong một lá thư trang trọng
+say what interests you,… => nói mình quan tâm đến gì, và một thứ gồm những gì
+An old club writes… => Một câu lạc bộ cũ viết thư cho toàn thể hội viên: mời đến họp! Có bốn mươi cái ghế. Sẽ có mấy người đến? Nói con số của bạn bằng Esperanto.
+You lift your glass. => Bạn nâng ly.
+You did not fall. => Suýt ngã mà không ngã.
+Why open the door?… => Sao lại mở cửa? Vì con mèo!
+Start a talk about coffee. => Bắt đầu bài nói về cà phê.
+Where are the other… => Các hội viên khác đâu ạ?
+member => hội viên
+The club consists of… => Câu lạc bộ gồm hai hội viên: tôi và Kate.
+club => câu lạc bộ
+consists of => gồm có
+Of me? When did I join? => Cháu á? Cháu vào hội lúc nào?
+Last year, on paper:… => Năm ngoái, trên giấy: “Bạn có quan tâm đến Esperanto không?” Cô ghi: “Có!”
+is interested in => quan tâm đến
+You owe the club twenty pounds. => Cô còn nợ câu lạc bộ hai mươi bảng.
+owe => nợ
+pound => bảng Anh
+Kate, you even say… => Kate ơi, đến tờ giấy mà chị cũng nói “vâng”!
+So everybody is present.… => Vậy là đủ mặt. Ta bắt đầu họp.
+meeting => buổi họp
+a club => câu lạc bộ
+a meeting => buổi họp
+a member => hội viên
+a chair, a president => chủ tịch, người chủ toạ
+a secretary => thư ký
+a report => bản báo cáo
+a library => thư viện
+a box, a case => cái hòm, cái thùng
+a roof => mái nhà
+free of charge => miễn phí
+be interested in => quan tâm đến
+consist of => gồm có
+offer, propose => đề nghị, mời nhận
+I am interested => tôi quan tâm
+in => đến
+music => âm nhạc
+Learn the two together.… => Học luôn cả cặp. *Je* dùng cho giờ giấc và số đo. *Plena je* hay *plena de* đều đúng.
+The meeting begins… => Buổi họp bắt đầu lúc bảy giờ.
+The wall is three metres high. => Bức tường cao ba mét.
+The roof is broken,… => Mái thì hỏng, nhà thì rao bán.
+roof => mái nhà
+And the library? => Thế còn thư viện ạ?
+library => thư viện
+Three thousand books,… => Ba nghìn cuốn sách, cuốn nào cũng miễn phí.
+free => miễn phí
+Who writes the reports? => Ai viết báo cáo ạ?
+report => bản báo cáo
+I do. Our secretary… => Tôi. Thư ký của chúng tôi ra ngoài mua sữa từ năm 1994. Kate, tôi mời cô nhận chức ấy.
+secretary => thư ký
+offer => mời nhận
+Yes! => Vâng!
+You did not ask what… => Chị đã hỏi thư ký phải làm gì đâu!
+I know that she did… => Tôi biết là cô ấy chưa hỏi. Thư ký thì lo bán nhà.
+The last vowel but… => Nhấn mạnh vào nguyên âm áp chót.
+*Estimata* opens a… => *Estimata* mở đầu một lá thư trang trọng.
+The first box => Cái hòm đầu tiên
+unanimous => nhất trí, không ai phản đối
+a record => kỷ lục
+in English => bằng tiếng Anh (fine: ổn, đẹp)
+At last, in the end. => Cuối cùng, rốt cuộc.
+*Legu denove*, in one minute. => *Legu denove*, trong một phút.
+The man I am looking… => Người tôi đang tìm là thư ký của chúng tôi.
+If the house had a… => Giá nhà có mái thì tôi đã mua.
+We opened the library… => Chúng tôi mở thư viện để ai cũng đọc được.
+The first club => Câu lạc bộ đầu tiên
+Keighley is a town… => Keighley là một thị trấn gần Leeds. Năm 1902, nhà báo Joseph Rhodes lập ở đó một hội Esperanto, hội đầu tiên của nước Anh. Còn câu lạc bộ trong sách là chúng tôi nghĩ ra.
+Wikipedia: [Keighley](https://eo.wikipedia.org/wiki/Keighley)… => Wikipedia: [Keighley](https://eo.wikipedia.org/wiki/Keighley) bằng Esperanto, và [Esperanto Association of Britain](https://en.wikipedia.org/wiki/Esperanto_Association_of_Britain).
+say what interests me => nói mình quan tâm đến gì
+say what a thing consists of => nói một thứ gồm những gì
+make an offer => đưa ra một lời mời
+open a formal letter => mở đầu một lá thư trang trọng
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Mi interesiĝas al birdoj.
+why: Ta quan tâm “đến”. Esperanto quan tâm “về”: *pri*.
+yes: Mi interesiĝas pri birdoj.
+:::

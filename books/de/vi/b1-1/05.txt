@@ -1,0 +1,75 @@
+Say exactly which person… => Nói cho đúng người nào, vật nào
+say which person you… => nói mình muốn chỉ người nào, trong một câu
+find facts in a text => tìm thông tin trong bài đọc
+ask a group for views,… => hỏi ý kiến cả nhóm, rồi nói lại điều đã quyết định
+Make a rule for all:… => Đặt quy định chung: cấm hút thuốc.
+Something is missing… => Trong báo cáo thiếu một điều.
+This is the man who… => Đây là người đàn ông lúc nào cũng giúp tôi.
+Say that the bag is yours. => Nói rằng cái túi là của bạn.
+Welcome! We save food here. => Chào mừng cô và cháu! Ở đây chúng tôi cứu thực phẩm.
+the food => thực phẩm
+to save => cứu
+We're looking for a… => Bọn cháu tìm một ổ bánh mà không ai ăn được ạ.
+Oh, the loaf that everybody… => À, ổ bánh mà ai cũng cười ấy à!
+This is Hannes, the… => Đây là Hannes, người mà tôi cãi nhau suốt. Anh ấy vứt chuối đi!
+to throw away => vứt đi
+They were black! => Chúng đen sì rồi!
+And where's the loaf? => Thế ổ bánh ở đâu ạ?
+Gone since yesterday.… => Hôm qua có người lấy rồi. Danh sách đây.
+the list => danh sách
+(plural) => (số nhiều)
+the food, the groceries => thực phẩm, đồ ăn
+it keeps => để được lâu
+past its date, expired => quá hạn
+the yard => cái sân
+to save, to rescue => cứu
+to waste => lãng phí
+to hand out, to share out => chia, phát cho
+the rubbish, the trash => rác
+the environment => môi trường
+the group => nhóm
+unpaid work for others => việc thiện nguyện
+of your own free will => tự nguyện
+to look after (with *um*) => chăm lo, lo liệu (đi với *um*)
+the short form; the… => chữ viết tắt; đường tắt
+the woman => người phụ nữ
+with whom => cùng với cô ấy
+I => tôi
+work => làm việc
+The word takes its… => *Der* hay *dem* là do nửa câu sau quyết định: *mit* đòi *dem*, *helfen* cũng thế.
+whom I see, whom I help => người tôi thấy, người tôi giúp
+the same, for her => như trên, với ▲
+the same, for them => như trên, với nhiều người
+The group's here. What… => Nhóm đến đủ rồi. Chuối này làm gì bây giờ? Mọi người thấy sao?
+In the rubbish! => Cho vào thùng rác!
+the rubbish => rác
+We don't waste anything… => Ở đây không lãng phí gì hết. Cho vào bánh ngọt!
+I'm for cake. => Cháu chọn bánh ngọt.
+Hannes, do you agree? => Hannes, anh đồng ý không?
+If I don't have to eat it. => Nếu tôi không phải ăn nó.
+So, once more: we're… => Vậy nói lại nhé: chúng ta nướng bánh, và Hannes sẽ lo việc đó.
+to look after => lo liệu
+We didn't say that! => Chúng ta có nói thế đâu!
+The voice waits a moment… => Đến dấu phẩy, giọng nghỉ một chút.
+Eleven names => Mười một cái tên
+in good condition => còn tốt
+firm => chắc, cứng
+That's the colleague… => Đây là người đồng nghiệp trưa nào tôi cũng ăn cùng.
+The milk is past its… => Sữa quá hạn rồi, nhưng không bị vứt đi.
+Somebody must look… => Phải có người lo việc đó.
+The man she was looking… => Người đàn ông mà cô ấy tìm đứng trong sân. (viết cho báo cáo)
+*Das ist der Kollege,… => *Das ist der Kollege, mit dem ich immer zu Mittag esse.* (hoặc *die Kollegin, mit der*)
+Fair and shared => Công bằng và chia sẻ
+*Der Verteiler* hands… => *Der Verteiler* là thứ dùng để chia, phát. Viết nó với chữ *fair*, nghe vẫn gần như cũ. Trang web foodsharing viết như thế.
+say which person I mean => nói mình muốn chỉ người nào
+ask for views => hỏi ý kiến
+say what was decided => nói lại điều đã quyết định
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: die Frau, die ich arbeite mit
+yes: die Frau, mit der ich arbeite
+why: “Người tôi làm cùng”: *cùng* đứng cuối. Tiếng Đức đưa *mit* lên đầu.
+:::

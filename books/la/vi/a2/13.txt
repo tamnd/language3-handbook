@@ -1,0 +1,178 @@
+Buy clothes => Mua quần áo
+say what is the best,… => nói cái nào tốt nhất, tệ nhất, dài nhất
+say which colour suits… => nói màu nào hợp với bạn mình
+compare two things… => so sánh hai món trong tiệm
+see through a seller => biết khi nào người bán nói quá
+Somebody else got the… => Người khác lấy mất cái bánh cuối cùng.
+It rains. What do you do? => Trời mưa. Bạn làm gì?
+A man sneezes. => Có người hắt hơi.
+A shop, and no price… => Trong tiệm có miếng phô mai, mà không ghi giá.
+Everything is the best => Cái nào cũng đẹp nhất
+The market of Neāpolis.… => Chợ Neāpolis. Anh bán hàng này tên là *Pulcher*, nghĩa là “đẹp trai”. Chính anh bảo thế.
+The green one => Cái xanh lá
+Hello, most beautiful… => Chào người đẹp! Tôi là Pulcher, nghĩa là đẹp trai.
+handsome, beautiful => đẹp
+I'm looking for a dress. => Tôi tìm một cái váy.
+a dress => cái váy
+This one's the best!… => Cái này đẹp nhất! Màu xanh lá hợp với cô lắm.
+best => tốt nhất, đẹp nhất
+green => xanh lá
+suits => hợp với
+And this one? => Còn cái này?
+It's the best, too! => Cái này cũng đẹp nhất!
+Two are the best? => Đẹp nhất mà có tới hai cái à?
+All of them! => Cái nào cũng thế!
+And the worst? Where is it? => Thế cái xấu nhất đâu?
+worst => xấu nhất, tệ nhất
+The worst one's mine. => Cái xấu nhất thì tôi mặc đây.
+The best! The best! => Đẹp nhất! Đẹp nhất!
+Which colour suits Tacita? => Màu nào hợp với Tacita?
+What surprises her? => Cô ngạc nhiên chuyện gì?
+Who wears the worst… => Trong tiệm, ai mặc đồ xấu nhất?
+Two dresses are the best. => Có hai cái váy cùng đẹp nhất.
+the seller => người bán hàng
+Colours and wool => Màu và len
+In the shop => Trong tiệm
+(WES-tis) => (WES-tis)
+a dress, clothes => cái váy, quần áo
+(PAL-li-um) => (PĂL-li-um)
+a cloak => áo choàng
+(LAH-na) => (LA-nă)
+wool => len
+(WI-ri-dis) => (WI-ri-đis)
+(kai-RU-le-us) => (kai-RU-le-us)
+blue => xanh dương
+(FLAH-wus) => (FLA-wus)
+yellow => vàng
+Buy and sell => Mua và bán
+(PUL-ker, -kra) => (PUL-ker, -kră)
+beautiful, handsome => đẹp
+(OP-ti-mus) => (OP-ti-mus)
+(PES-si-mus) => (PES-si-mus)
+(DE-ket) => (ĐE-ket)
+it suits => hợp với
+(WAYN-doh) => (WÊN-đô)
+I sell => tôi bán
+(MOO-toh) => (MU-tô)
+I change, I swap => tôi đổi
+Which word? => Từ nào đây?
+A frog, a leaf and a lime => Con ếch, chiếc lá và quả chanh
+The sea, on a good day => Biển hôm trời đẹp
+A lamb wears it first,… => Cừu non mặc trước, rồi mới đến bạn.
+A dress is too long.… => Váy dài quá. Ở tiệm, bạn làm gì?
+Pulcher does this all day. => Pulcher làm việc này cả ngày.
+Long, longer, longest => Dài, dài hơn, dài nhất
+More than all => Hơn tất cả
+this dress => cái váy này
+the longest => dài nhất
+is => là
+how? => thế nào?
+more => hơn
+most => nhất
+longus
+longior
+longissimus
+pulcher
+pulchrior
+pulcherrimus
+bonus
+melior
+optimus
+malus
+peior
+pessimus
+magnus
+maior
+maximus
+parvus
+minor
+minimus
+As in "good, better, best". => Ta chỉ thêm “nhất”. Latin đổi luôn cả từ: *bonus, melior, optimus*.
+The most of all => Cái gì cũng nhất
+Use the last column. => Dùng cột cuối.
+The mule: slow => Con la: chậm
+Lentulus: fast => Lentulus: nhanh
+The story of Valēns: long => Chuyện của Valēns: dài
+The storm in the last… => Cơn bão trong bài trước: đen
+The rent of Fēstus: bad => Tiền nhà của Fēstus: tệ
+And you? => Còn bạn?
+*Optimus sum!* Or:… => *Optimus sum!* Hoặc: *Optima sum!*
+Words in *-er* double… => Từ có đuôi *-er* thì nhân đôi chữ *r*: *niger, nigerrimus*. Còn *longissimus* có khi chỉ là “rất dài”.
+It suits you => Màu này hợp với bạn
+In front of the mirror => Trước gương
+Your friend tries a… => Bạn của bạn đội thử cái mũ vàng. Đẹp quá!
+You tried blue. Never again! => Bạn mặc thử màu xanh dương. Chừa luôn!
+Two dresses. The green… => Hai cái váy. Cái xanh lá đẹp hơn.
+Ten dresses later => Mười cái váy sau
+One more => Một cái nữa
+This yellow one is… => Cái màu vàng này dệt bằng len tốt nhất.
+Yellow doesn't suit… => Màu vàng không hợp với tôi. Đổi cái khác!
+I change => tôi đổi
+And this blue one? => Thế cái xanh dương này?
+It's more beautiful… => Đẹp hơn cái vàng. Mà cũng dài hơn.
+We've seen ten dresses! => Mình xem mười cái rồi đấy!
+I want them all. How… => Em thích hết. Cái xanh lá bao nhiêu?
+A hundred denarii,… => Một trăm đồng bạc, người đẹp ạ!
+It's a trick! I hear a fox. => Mánh cả thôi! Tôi nghe như tiếng cáo.
+Fifty! => Năm mươi!
+A fox! A fox! => Cáo! Cáo!
+They mean: he sells,… => Nghĩa là: anh ấy bán, anh ấy đến; len, dài.
+You sell => Bạn bán
+Everything you have… => Hàng của bạn món nào cũng *optimus*.
+Name a price, and then… => Nói một giá, rồi bớt xuống.
+You buy => Bạn mua
+Find something wrong… => Món nào cũng chê được một điểm.
+Tell the seller which… => Mách người bán màu nào hợp với họ.
+Good buys => Mua được món hời
+Cheap, or not? => Rẻ thật không?
+*Lacernae* are cloaks.… => *Lacernae* là áo choàng. *Lucrifecit* là “anh ta có lời”.
+What is the price? => Giá bao nhiêu?
+Why is it a good buy?… => Vì sao mua thế là hời? Đọc hai từ cuối.
+ten thousand => mười nghìn
+He won't pay! => Anh ta có trả tiền đâu!
+The most beautiful dress => Cái váy đẹp nhất
+I bought => em đã mua
+gave => cho
+for a cloak => lấy áo choàng
+Why does Tacita want… => Vì sao Tacita thích hết cả tiệm?
+What does Fēlīx mean? => Câu cuối của Fēlīx có ý gì?
+Why does Albus think… => Sao Albus lại nghĩ đến phô mai?
+She never bought one,… => Cô chưa mua váy bao giờ, và cô muốn mẹ thích.
+Her mother will look at her. => Mẹ sẽ nhìn cô, chứ không nhìn váy.
+The sword cut it. => Cái gươm ấy từng cắt phô mai.
+Read the story again… => Đọc lại truyện trong một phút.
+What I wear => Tôi mặc gì
+My favourite => Món tôi thích nhất
+One piece of clothing:… => Một món quần áo: màu gì, bao nhiêu tuổi, ngày vui nhất của nó.
+The wind is cold. What… => Gió lạnh. Bạn mua gì?
+"How beautiful you… => “Cô đẹp quá!” Một người đang có đồ cần bán bảo thế.
+The yellow dress has… => Cái váy vàng không ghi giá. Hỏi đi!
+When did you buy that… => Bạn mua áo choàng ấy lúc nào? Lúc ăn tối xong.
+Your mule arrives last,… => Hôm nào con la của bạn cũng đến sau cùng.
+*Dolus est!* Or: *Vulpem audiō!* => *Dolus est!* Hoặc: *Vulpem audiō!*
+*Postquam cēnāvī, pallium… => *Postquam cēnāvī, pallium ēmī.* Hoặc: *Post cēnam.*
+The cloaks: [Martial… => Áo choàng: [Martial 8.10](https://www.thelatinlibrary.com/martial/mart8.shtml). Màu len: [Ovid, Ars amatoria 3.169 đến 192](https://www.thelatinlibrary.com/ovid/ovid.artis3.shtml). Chiếu vua: [Chuyện cấm váy, tạp chí Sông Hương](http://tapchisonghuong.com.vn/tap-chi/c519/n33574/Chuyen-cam-vay.html). Pulcher và giá của anh là của chúng tôi.
+Your own shop => Tiệm của bạn
+Say the colours of… => Nói màu của ba món bạn đang mặc.
+Which is *optimus*?… => Món nào *optimus*? Món nào *pessimus*?
+name the best => nói cái nhất
+compare => so sánh
+be kind => khen một câu
+be careful => cẩn thận
+A man says nothing,… => Có người không nói câu nào, mà Tacita phải bỏ ra ngoài.
+Old and new => Cũ và mới
+*By Martial, about his friend Bassus* => Martial viết về anh bạn Bassus
+
+@ core words 2, culture 1
+
+@ after words 1
+::: note Hai màu xanh
+Ta nói “xanh” cho cả lá lẫn biển. Latin tách ra: lá là *viridis*, biển là *caeruleus*.
+:::
+
+@ culture 1
+::: culture Mặc gì cũng có người nói
+**La Mã.** Ovid khuyên: len có nhiều màu như hoa mùa xuân. Chọn cho khéo, chẳng màu nào hợp với tất cả mọi người.
+
+**Ta.** Năm 1828, vua Minh Mạng cấm mặc váy. Dân hát: “Tháng tám có chiếu vua ra, / Cấm quần không đáy người ta hãi hùng.” “Quần không đáy” chính là cái váy.
+:::
