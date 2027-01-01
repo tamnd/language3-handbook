@@ -87,3 +87,10 @@ word-tamago: {show: "an icon: an egg", search: [icon]}
 word-nabe: {show: "an icon: a hot pot", search: [icon]}
 word-happyou: {show: "an icon: a teacher in front of a board", search: [icon]}
 word-hakushu: {show: "an icon: a hand", search: [icon]}
+word-jisho: {show: "an icon: an open book", search: [icon]}
+word-soba: {show: "an icon: a hot bowl of soup", search: [icon]}
+word-kane: {show: "an icon: a bell", search: [icon]}
+word-marui: {show: "an icon: a football", search: [icon]}
+word-karui: {show: "an icon: a leaf", search: [icon]}
+word-shinbun: {show: "an icon: a newspaper", search: [icon]}
+word-sakura: {show: "an icon: a flower", search: [icon]}

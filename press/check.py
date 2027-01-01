@@ -55,10 +55,16 @@ def faults(book, lesson):
                 parts = fields(rest, 3)
                 if who not in book.people:
                     yield n, f"{who} is not in the people of book.yaml"
-                if not parts[1]:
+                if book.translated and not parts[1]:
                     yield n, "this line has no meaning"
+                if not book.translated and re.search(r"\S = \S", parts[1]):
+                    yield n, "a gloss is the third part: `person: line | | word = gloss`"
                 if len(parts) > 3:
                     yield n, "this line has more than three parts"
+        elif b.kind == "story":
+            for n, x in rows:
+                if not book.translated and len(fields(x, 1)) > 2:
+                    yield n, "a line of a story has only its glosses after it: `line | word = gloss`"
         elif b.kind == "recall":
             if len(rows) != 4 or any(len(x.split(" | ")) != 2 for _, x in rows):
                 yield b.line, "recall has four lines, each one with a situation and its answer"
