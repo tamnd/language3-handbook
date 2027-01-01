@@ -1,0 +1,77 @@
+Cả khu mất điện, và… => 整条街停电了，还有人干活干得飞快
+nói về lúc chưa tới:… => 说还没到的时候：*cuando llegues*
+nói để làm gì: *para… => 说为了什么：*para que sepas*
+bàn chuyện tiết kiệm… => 商量怎么省电，最后达成一致
+Tôi loại bỏ ý đó. => 我排除这个想法。
+Các lời kể không khớp nhau. => 几个说法对不上。
+Đừng dịch cái ghế.… => 别挪动它。（对 *usted* 说）
+*No mueva la silla.* => *No lo mueva.*
+Nếu không ai nói thì… => 要是没人说话，我就说。
+Anh Memo canh cửa sổ… => Memo，你守着窗户。灯一亮，你就按喇叭。
+còi xe => 汽车喇叭
+Để làm gì? => 按了干什么？
+Để mọi người cùng ra… => 让大家一起出来。
+Sắp có giông đấy. Nhỡ… => 暴风雨要来了。万一停电呢？
+mưa giông => 暴风雨
+Phố này không bao giờ… => 这条街从来不停电。
+Ôi! Ai tắt đèn thế? => 哎呀！谁关的灯？
+Mất điện rồi. Đừng… => 停电了。谁也别动。哎哟！
+vụ mất điện => 停电
+Ai ngã đấy? => 谁摔了？
+Không ai cả. Tôi ngồi… => 没人摔。我是坐下了。
+Tôi thấy ánh sáng!… => 我看见光了！按吗？
+Chớp đấy anh Memo. => 那是闪电，Memo。
+tia chớp => 闪电
+tiếng sấm => 雷声
+bị ngập => 被水淹
+áo mưa => 雨衣
+dòng điện => 电流，电
+trong bóng tối => 摸着黑，没有灯
+trong bóng tối => 摸着黑
+pin => 电池，电量
+máy phát điện => 发电机
+lãng phí => 浪费
+sự khan hiếm => 短缺
+môi trường => 环境
+tái tạo được => 可再生的
+khi nào => 等……的时候
+bạn đến => 你到
+gọi tôi nhé => 给我打电话
+Nhà đó cũng tối. Hôm… => 那边也没有灯。今天没人干活了。
+Khoan. Anh nghe đi. => 等等。您听。
+Tiếng sấm. => 是打雷。
+Không, ở trong kia.… => 不，是里面。一个箱子。三步。又一个箱子。
+Trong bóng tối á? Anh… => 摸着黑？我摔了两次，那还是我自己的摊子。
+Người đó đi nhanh.… => 他走得很快，什么都没绊着。
+Chắc có đèn pin. => 大概有手电筒吧。
+Thế sao mình không… => 那怎么看不见光？
+Hết pin rồi. => 没电了呗。
+Thế thì phải vấp chứ.… => 那他就该绊倒了。像您一样。
+Mình đợi đến khi có… => 我们等来电再说吧。
+Không. Bà phải về cửa… => 不。我得先去一趟我的铺子。
+Sube antes de la coma… => La *ll* suena como la *y* de *yo*: *llegues*, *llámame*. No es una *l*.
+Una voz más larga.… => Una voz más larga. Escucha dos veces. (*La energía*: 能源。)
+"Khi nào có điện lại… => “来电了就给我打电话。”
+"Đừng lãng phí pin." => “别浪费电池。”
+"Tôi mang nến để các… => “我带蜡烛来，让你们看得见。”
+Trong bóng tối => 摸着黑
+va vào => 撞上
+đứng yên => 一动不动
+Tôi lỡ làm rơi cây… => 我摸着黑，不小心把蜡烛掉地上了。
+Nếu có mưa giông thì… => 要是有暴风雨，我们就待在家里。
+Tôi quên mất áo mưa. => 我把雨衣忘了。
+*Vecinos: propongo una… => *Vecinos: propongo una cena a oscuras cada mes. Hay escasez de luz, y mi refrigerador trabaja más que yo. Cuando sea de noche, apagamos todo y bajamos al patio. Traigan velas para que nos veamos. Yo hago fideos para que nadie cocine. Si un fideo está muy duro, es una vela.*
+***Luz* là ánh sáng,… => ***Luz* 是光，是灯，也是家里的电。** *Se fue la luz* 是停电，*volvió la luz* 是来电。冰箱用的也算 *luz*，一样要交钱。中文的“来电”还有一个意思：两个人互相看上了。这种电，不用交钱。
+*Luz, chubasquero*:… => *Luz, chubasquero*：Wiktionary，[luz](https://en.wiktionary.org/wiki/luz)，[chubasquero](https://en.wiktionary.org/wiki/chubasquero)。“来电”：Wiktionary，[來電](https://en.wiktionary.org/wiki/來電)。
+
+@ core p 4, mistake 1
+
+@ p 2
+事情还没发生，*cuando* 和 *hasta que* 后面就要变词尾。*Para que* 后面总要变。
+
+@ mistake 1
+::: mistake
+no: Cuando vuelve la luz, te llamo.
+why: 电还没来，词尾要变。
+yes: Cuando vuelva la luz, te llamo.
+:::
