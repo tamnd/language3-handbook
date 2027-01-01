@@ -1,1 +1,1 @@
-- Added: Units 1 to 12 of the second Hindi book for Vietnamese speakers, with the board that sells the street, a letter for each neighbour, a tap without water and a film in the street.
+- Added: units 1 to 12 of the second Hindi book for Vietnamese speakers.
