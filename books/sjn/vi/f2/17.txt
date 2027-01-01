@@ -146,3 +146,4 @@ go round a missing word => đi vòng quanh một từ còn thiếu
 say what a thing does => nói một vật làm gì
 say what it is not => nói nó không làm gì
 Idris stands in the… => Idris đứng trong mưa. Anh nói có dấu khắc trên một băng ghế, mà không phải tengwar. Đây có phải dòng cuối không?
+*Twelve cups* => Mười hai cái tách

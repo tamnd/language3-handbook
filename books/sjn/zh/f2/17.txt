@@ -146,3 +146,4 @@ go round a missing word => 绕过一个没有的词
 say what a thing does => 说一样东西做什么
 say what it is not => 说它不做什么
 Idris stands in the… => Idris站在雨里。他说，一条长椅上刻着记号，不是tengwar。这就是最后一行吗？
+*Twelve cups* => 十二个杯子
