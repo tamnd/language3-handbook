@@ -26,3 +26,6 @@ people:
   karolus: {name: Karolus, age: 58, voice: m2, about: "The king. He rules half of Europe and cannot make the letter g."}
   coquaregis: {name: Coqua, age: 55, voice: f3, about: "The king's cook. She knows what everybody eats, and nobody has asked her name."}
   magisteraulae: {name: Magister, age: 65, voice: m1, about: "He teaches at the king's court and has a riddle for every meal."}
+  garrulus: {name: Garrulus, age: 50, voice: m2, about: "He sells books in Rome. His name means talkative. He knows the first line of everything."}
+  attenta: {name: Attenta, age: 28, voice: f3, about: "Her name means attentive. She reads a letter three times: for the sea, for the gold, and for what isn't there."}
+  promptus: {name: Prōmptus, age: 25, voice: m1, about: "He draws maps. His name means ready, and his pen always is. Then somebody asks him a question."}
