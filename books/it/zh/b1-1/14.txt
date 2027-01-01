@@ -1,0 +1,67 @@
+Leave in anger, or… => 一气之下走人，或者找个理由留下
+say that you are leaving,… => 说你要走了，或者说你应付得了
+talk about something… => 接着谈一件事，不用再提它的名字
+clear up a misunderstanding => 把误会说清楚
+Calm the count. (*Lei*) => 让伯爵放心。（*Lei*）
+It's raining, and you… => 下着雨，你还是出门。
+In an office: how is… => 在办公室里：这事该怎么办？
+By now you're too old… => 到现在，你干这个已经太老了。
+*Il film finisce qui.… => e basta = 就这样，没了
+*Ci penso da una settimana.… => ci penso = 我在想这件事; per nome = 叫名字
+*Sarà un malinteso.* => il malinteso = 误会
+*Allora ne parli!* => ne parli! = 那您就说说这件事！
+*Ho il mio orgoglio. Me… => l'orgoglio = 自尊心; me ne vado = 我走了
+the clash => 冲突
+(ohr-GOH-lyoh) => (or-GO-lio)
+the pride => 自尊心，骄傲
+stubborn => 固执的
+(een-SEES-teh-reh) => (in-SIS-te-re)
+to insist => 坚持，一再要求
+to leave, to go away => 走开，离开
+the farewell, for ever => 永别，诀别
+to hold back, to keep => 留住
+(di) => di
+to pretend => 假装
+by chance => 碰巧
+the misunderstanding => 误会
+to clear up => 说清楚
+(kohn-VEEN-cheh-reh) => (kon-VIN-che-re)
+to convince => 说服
+(CHEH-deh-reh) => (CHE-de-re)
+to give in => 让步
+to manage, to make it => 办得到，赶得上
+me from here => 我，从这儿
+I go => 走
+Do you think about… => 你会想起那部电影吗？我一直在想。
+About the film? We'll… => 电影的事？我们明天再谈。
+*Ci* stands for *a*… => *Ci* 代替“*a* 加一件事”，*ne* 代替“*di* 加一件事”。
+*Anche Lei? È il quarantesimo.* => il quarantesimo = 第四十个
+*Ci sto pensando.* => ci sto pensando = 我正在想
+*Non insistete! Io non cedo.* => insistere = 一再劝; cedere = 让步
+*L'addio. Non me l'hai… => l'addio = 道别
+The small words have… => 这些小词都念得很轻，一带而过，直奔动词。
+Three buses => 三班公共汽车
+*Al terzo il conte ha… => si è aperta = 自己开了
+*Un secondo, non di più.… => una camicia = 一件衬衫; l'angolo = 角
+*L'autobus se n'è andato… => ce la poteva fare = 他本来赶得上; fare finta = 假装
+I can't take any more. => 我撑不住了。
+Why are you leaving? (*tu*) => 你为什么要走？（*tu*）
+I met her by chance. => 我碰巧遇见了她。
+Let's talk about it… => 趁他还没走，我们谈谈这件事。
+There must have been… => 大概有什么误会。
+He's pretending to read. => 他在假装看书。
+The great goodbye => 最有名的告别
+In Manzoni's *I promessi… => 在曼佐尼的小说 *I promessi sposi*（《约婚夫妇》）里，露琪亚只好连夜坐小船逃走。她在心里默默告别家乡的山。意大利人把这一页叫作 *l'Addio ai monti*。
+leave, and say so => 走，并且说出来
+say that it's too much => 说我受不了了
+clear something up => 把事情说清楚
+Italian Wikipedia, [I promessi sposi](https://it.wikipedia.org/wiki/I_promessi_sposi). => 意大利语维基百科：[I promessi sposi](https://it.wikipedia.org/wiki/I_promessi_sposi).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Il film? Lo penso sempre.
+yes: Il film? Ci penso sempre.
+why: 中文说“想它”，直接就想。意大利语是 *pensare a*，“想它”就成了 *ci penso*。
+:::
