@@ -1,0 +1,48 @@
+Tell an evening with… => Kể lại một buổi tối bằng đủ các thì quá khứ
+tell a story with three… => kể chuyện bằng ba thì quá khứ
+say what each person… => nói ai biết, ai tưởng, ai không biết gì
+say that you're angry,… => nói là mình giận, rồi làm lành
+Here's the letter that… => Đây là con chữ Paul đã làm.
+We sold it to him.… => Chúng tôi đã bán nó cho ông ấy. (*la lettre*)
+If he knew, he'd be sad. => Nếu biết thì ông ấy sẽ buồn.
+I was there before… => Tôi có mặt ở đó trước khi bạn đến. (*ton arrivée*)
+hold it against => giận, trách
+once was enough => một lần là đủ rồi
+anger => cơn giận
+to hold it against… => giận ai, để bụng chuyện của ai
+a reproach => lời trách
+to quarrel => cãi nhau
+to make up => làm lành
+tenderness => sự âu yếm, lòng thương
+not to know => không biết
+to suppose => đoán là, cho là
+a coincidence => sự trùng hợp
+a confession => lời thú nhận
+to sigh => thở dài
+wishes => lời chúc
+a space => khoảng trống
+a row => hàng, dãy
+a widow, a widower => người goá vợ hay goá chồng
+a place, a spot => chỗ, nơi
+It was raining => trời đang mưa
+when => lúc
+she left => cô ấy đi
+*Il pleuvait* paints,… => *Il pleuvait* vẽ ra cảnh, *elle est partie* là việc xảy ra, *il avait lu* nhìn lại chuyện trước đó.
+One push, on the second verb. => Chỉ nhấn một lần, ở động từ thứ hai.
+There were four of us => Chúng ta có bốn người
+I thought that you were asleep. => Tôi tưởng bạn đang ngủ.
+He had understood,… => Ông ấy đã hiểu, mà ông ấy không nói gì.
+I gave already => Tôi cho rồi
+You can say _J'ai déjà… => Bạn chỉ cần nói _J'ai déjà donné_, không cần thêm gì. Đó là một lời từ chối.
+say what I thought => nói mình đã tưởng thế nào
+say that I'm angry… => nói mình giận anh ấy
+tell what came before => kể chuyện xảy ra trước đó
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Je croyais que tu sais.
+yes: Je croyais que tu savais.
+why: “Tôi tưởng bạn biết”: chữ “biết” của ta không đổi. Tiếng Pháp đã *croyais* thì vế sau cũng về quá khứ.
+:::

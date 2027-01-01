@@ -1,0 +1,52 @@
+Solve it, and name… => Giải câu đố, và gọi tên các dấu ở cuối câu
+say which one you read,… => nói rõ cái nào mình đã đọc, đã tìm ra, đã làm
+name the marks of a… => gọi tên các dấu trong một câu
+explain how you found… => giải thích mình tìm ra câu trả lời thế nào
+I'm giving it to her.… => Tôi đưa nó cho cô ấy. (*la clé*)
+He wrote it to me. => Anh ấy đã viết cho tôi điều đó.
+If I were sure, I'd say so. => Nếu chắc thì tôi đã nói.
+I don't think that… => Tôi không nghĩ chuyện đó là thật.
+a mark, a full stop => dấu; dấu chấm
+punctuation => dấu câu
+a question mark => dấu chấm hỏi
+an exclamation mark => dấu chấm than
+a mark of doubt => dấu ngờ
+a capital letter => chữ hoa
+crooked => lệch, xiên
+an author => tác giả
+to invent => nghĩ ra, phát minh
+ours => cái của chúng tôi
+a library; a bookcase => thư viện; tủ sách
+a solution => cách giải quyết
+to notice, to realise => nhận ra
+to file => giũa
+a joke => câu nói đùa
+to make fun of => trêu, chế giễu
+a burst of laughter => tràng cười
+the page => trang
+that => mà
+I've => tôi đã
+read => đọc
+With *avoir*, the end… => Với *avoir*, cái đuôi chỉ đổi khi vật được nói ra trước. Phần lớn những đuôi ấy chỉ để nhìn.
+Paul made this letter. => Con chữ này là Paul làm.
+Push the end, and it's… => Nhấn ở cuối thì là một cái dấu. Nhấn ở đầu thì là không còn nghi ngờ gì.
+An old 3 => Con số 3 cũ
+Here's the page that I read. => Đây là trang tôi đã đọc.
+These are the cards… => Đây là những tấm thiệp ông ấy đã in.
+Who invented this mark? => Ai nghĩ ra cái dấu này?
+*Mon signe s'appelle le… => *Mon signe s'appelle le point de nuit. C'est un point qui dort, couché sur la ligne. On le met à la fin des phrases qu'on a écrites après minuit. Il veut dire : « Je relirai ça demain. »* (couché = nằm)
+Let's pluck the bird => Vặt lông con chim nào
+The book is real: _Plumons… => Cuốn sách ấy có thật: _Plumons l'oiseau_ của Hervé Bazin, năm 1966. Dấu mỉa mai của ông lấy từ một chữ cái Hy Lạp. Vậy là ông chuyên gia đoán suýt đúng.
+Wikipédia, [Hervé Bazin](https://fr.wikipedia.org/wiki/Herv%C3%A9_Bazin),… => Wikipédia, [Hervé Bazin](https://fr.wikipedia.org/wiki/Herv%C3%A9_Bazin), [Ponctuation](https://fr.wikipedia.org/wiki/Ponctuation). Ouvroir de ponctuation potentielle, [Ponctuaire](https://oupoli.fr/ponctuaire/), về sáu cái dấu. Hình cái dấu trong sách là do chúng tôi tự vẽ.
+say which one I mean => nói rõ mình nói cái nào
+say what I noticed => nói mình vừa nhận ra điều gì
+ask who made it => hỏi ai đã nghĩ ra
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: C'est la page j'ai lue.
+yes: C'est la page que j'ai lue.
+why: “Đây là trang tôi đọc”: ta bỏ chữ “mà” cũng được. Tiếng Pháp không bao giờ bỏ *que*.
+:::
