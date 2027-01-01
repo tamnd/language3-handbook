@@ -30,3 +30,7 @@ face-celia: {show: "a drawn woman of 49, Brazilian, dark brown skin, short grey 
 face-caio: {show: "a drawn boy of 10, Brazilian, light brown skin, black hair that stands up, white school shirt, one arm straight up, a curious look", search: [drawing]}
 face-davi: {show: "a drawn man of 22, Brazilian, brown skin, short black hair, a cap turned back, an orange life jacket, one hand on a boat's wheel, a shy smile", search: [drawing]}
 face-lia: {show: "a drawn woman of 38, Brazilian, dark brown skin, long braids tied back, a yellow dress, a pile of school notebooks in her arm, a patient smile", search: [drawing]}
+face-zuleide: {show: "a drawn woman of 79, Brazilian, brown skin, thin white hair in a clip, a flowered apron, behind the counter of a small snack bar, a cake under a glass cover, a straight and friendly look", search: [drawing]}
+face-renata: {show: "a drawn woman of 39, Brazilian, light brown skin, dark hair in a short ponytail, grey work jacket with a pen in the pocket, a black box with a cable in her hands, a curious look", search: [drawing]}
+face-domingas: {show: "a drawn woman of 35, from Luanda in Angola, dark brown skin, long thin braids under a yellow scarf, blue work overall, a form and a red pen in her hands, one eyebrow up", search: [drawing]}
+face-lucio: {show: "a drawn man of 44, Brazilian, brown skin, black curly hair with grey at the sides, big headphones, a loud flowered shirt, a radio microphone near his open mouth, both hands in the air", search: [drawing]}
