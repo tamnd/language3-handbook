@@ -1,0 +1,32 @@
+id: fr/face-leonie-surprised
+file: face-leonie-surprised.svg
+title: 'Notionists: Léonie Pastorel'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a walking stick; own drawing of a brooch
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Léonie Pastorel: a woman of 104 with white hair in a high knot, a patterned blouse, a brooch and a cane, who waits until the others have finished. The face is surprised.'
+  vi: 'Hình vẽ nét Léonie Pastorel: cụ bà 104 tuổi, tóc bạc búi cao, áo có hoa văn, cài trâm, chống gậy, chờ mọi người nói xong mới nói. Vẻ mặt ngạc nhiên.'
+  zh: Léonie Pastorel（线条画）：一百零四岁的老太太，白发高高盘起，穿有花纹的衬衫，别着胸针，拄着拐杖，等别人说完才开口。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '57'
+  body: '22'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 4b61e7742b15607dd7d165705c323247139005c7bef2c8da6ed0c8d58d1b92ab
+retrieved: '2027-01-01'

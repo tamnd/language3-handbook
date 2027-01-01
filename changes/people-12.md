@@ -1,0 +1,2 @@
+- Changed: The mediator and the train attendant of Chinese B2 have hair to their shoulders. The faces of Iucundus in Latin B2 and of the cupboard man in Khmer F1 no longer show a piece of the key and of the cupboard.
+- Added: Drawings of Gus Petrakis of English C1, Frau Nguyen of German B1, Amparo of Spanish B2, Yanis and Madame Léonie of French B2, and the doctor and the motorbike driver of Khmer F1.

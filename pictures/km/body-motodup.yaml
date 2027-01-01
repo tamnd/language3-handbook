@@ -1,0 +1,34 @@
+id: km/body-motodup
+file: body-motodup.svg
+title: 'Notionists: the motorbike taxi driver'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; the cap in black; own drawing of a motorbike
+width: 1584
+height: 1404
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the motorbike taxi driver: a man of 40 with a black cap, a small moustache and a small motorbike, who points the way and hears half of the question.'
+  vi: 'Hình vẽ nét anh xe ôm: người đàn ông 40 tuổi, đội mũ lưỡi trai đen, ria mép nhỏ, ngồi trên chiếc xe máy nhỏ, giơ tay chỉ đường, câu hỏi chỉ nghe được một nửa.'
+  zh: 摩托车司机（线条画）：四十岁的男人，戴黑色鸭舌帽，留着小胡子，骑着一辆小摩托车，抬手指路，问题只听见一半。
+people: 'no'
+language: km
+role: body
+mood: normal
+options:
+  hair: hat
+  body: '13'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '05'
+  gesture: pointLongArm
+sha256: b23627515bb831ef781ce3ae7c3123f99d925bab446927c5a37d9a484c017688
+retrieved: '2027-01-01'
