@@ -210,6 +210,18 @@ A unit quotes 20 to 80 words and never changes one without saying so. Old words 
 
 If one can't be opened, the unit takes another text. No quote from memory.
 
+## Set in units 1 to 4
+
+- **Dates.** Tuesdays: 11 January (1), 18 January (2), 25 January (3) and 1 February 2028 (4). The office is on the third floor; a messenger from Veracruz comes by.
+- **The notices at the lift**: *FUERA DE SERVICIO* (1), *TEMPORALMENTE FUERA DE SERVICIO* (2), *ESTAMOS TRABAJANDO PARA USTED* (3), *SU ELEVADOR VOLVERÁ EN BREVE. GRACIAS POR SU PACIENCIA.* (4).
+- **Bets so far.** Inma: a washing machine (1). Delfina: the last night of a theatre, four actors (2). Hà: a very polite divorce (3). Wilber: an airport (4).
+- **Clues so far.** The line *¿Para quién?* is empty, don Evaristo has a cold and waters a plant that has enough (1). *Destinatarios: 4* (2). He pays in coins, from an envelope, and *Particular* is the only client who doesn't answer "Díganos para quién" (3). At eleven at night there is still light on the third floor (4).
+- **Wilber** wrote letters for companies for nine years. He put 200 clear sheets on the lamp posts, and said *Se procedió a la colocación de las hojas* (2). He has a table of the ways in which the boss says no. The boss has said *ándele*, his yes, to him in 2024 and to Hà on 28 January 2028 (3).
+- **Licenciada Pardo** of the gas company (f3) can come back: *el precio va después del cansancio* (2).
+- **Inma** says *ahora voy* and goes home (4). She is always with *tú*. Her divorce isn't told yet: the joke of unit 3 about it goes past her.
+- **The film** of unit 4 is invented: a woman on a platform, and a hero who never comes. Its subtitle is *Ya voy*.
+- **For whom?** is the title of an exercise in 1, 2 and 3; in 4 it is *¿Cuándo es ahora?*
+
 ## Not to do
 
 - No joke about a country, and none about *mañana*. The joke is the man who wants one word for twenty countries.
