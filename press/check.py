@@ -10,7 +10,7 @@ import sys
 
 from . import strokes
 from .book import Book
-from .lesson import FIRST_LEVELS, SKILLS, LessonError, fields, plain, song_parts, task_parts, write_parts
+from .lesson import FIRST_LEVELS, NO_MEANING, SKILLS, LessonError, fields, plain, song_parts, task_parts, write_parts
 from .puzzle import square
 from .script import TALL, faults as typing
 
@@ -55,7 +55,7 @@ def faults(book, lesson):
                 parts = fields(rest, 3)
                 if who not in book.people:
                     yield n, f"{who} is not in the people of book.yaml"
-                if not parts[1]:
+                if not parts[1] and (book.level not in NO_MEANING or any(fields(y.partition(": ")[2], 2)[1] for _, y in rows)):
                     yield n, "this line has no meaning"
                 if len(parts) > 3:
                     yield n, "this line has more than three parts"

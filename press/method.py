@@ -13,7 +13,7 @@ import unicodedata
 
 from . import lesson, script
 from .book import Book
-from .lesson import FIRST_LEVELS, LessonError, fields, song_parts, task_parts, write_parts
+from .lesson import FIRST_LEVELS, NO_MEANING, LessonError, fields, song_parts, task_parts, write_parts
 from .levels import earlier
 
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
@@ -174,8 +174,13 @@ def makes(b, book):
         return True
     intro, items, answers, bank, _ = task_parts(b.lines)
     text = " ".join([b.title, *intro]).lower()
-    offers = bank or any(re.search(r"\S / \S", x) for x in items) or re.search(CHOOSE[book.learner], text)
+    offers = bank or any(re.search(r"\S / \S", x) for x in items) or re.search(says(CHOOSE, book), text)
     return not offers and sum(has_target(x, book.learner, book.target) for x in answers) * 2 >= max(1, len(answers))
+
+
+def says(rule, book):
+    """The words of a rule in the language of the learner, and from B2 also in the language of the book, because the instructions can be in it."""
+    return "|".join(rule[x] for x in dict.fromkeys([book.learner] + [book.target] * (book.level in NO_MEANING)) if x in rule)
 
 
 def step(unit, name):
@@ -306,7 +311,7 @@ def check(book, unit, before):
 
     # 9. get faster
     pages = [x for name in ("speak", "read") for b in step(unit, name) for x in [b.title, *b.lines] if isinstance(x, str) and b.kind not in ("talk", "story", "real")]
-    if not any(re.search(FASTER[learner], TARGET.sub("", x), re.I) for x in pages):
+    if not any(re.search(says(FASTER, book), TARGET.sub("", x), re.I) for x in pages):
         say(look, 1, "I find no line in speak or read for getting faster, such as: Read the story again in one minute")
 
     # 10 and 11. the task and the checks
@@ -325,9 +330,9 @@ def check(book, unit, before):
         for i, x in enumerate([b.title, *b.lines]):
             text = TARGET.sub("", x) if isinstance(x, str) else ""
             at = b.line + (i if b.kind != "p" else 0)
-            if m := re.search(PHOTO[learner], text, re.I):
+            if m := re.search(says(PHOTO, book), text, re.I):
                 say(look, at, f"a text speaks of a picture: {m[0]}")
-            if m := re.search(NEVER[learner], text, re.I):
+            if m := re.search(says(NEVER, book), text, re.I):
                 say(faults, at, f"we never write this: {m[0]}")
     return faults, look
 

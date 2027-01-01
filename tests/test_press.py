@@ -110,6 +110,31 @@ class Sign(unittest.TestCase):
         self.assertIn("ミルク</span> = 牛奶</p>", page)
 
 
+class NoTranslation(unittest.TestCase):
+    """From B2 a talk and the title of a story can stand without a translation."""
+    TALK = lesson.blocks(["::: talk Snow", "linh: It's snowing. |  | snow = tuyết", "sam: Again?", ":::"])[0]
+    STORY = lesson.blocks(["::: story Snow", "It snowed.", ":::"])[0]
+
+    def test_the_page_has_no_empty_box(self):
+        book = Book(ROOT / "books/en/vi/b2-1")
+        unit = book.lessons[0]
+        self.assertIn("translation: [])", Writer(book).b_talk(self.TALK, 1))
+        self.assertNotIn('class="meaning"', Epub(book).b_talk(self.TALK, unit))
+        self.assertIn("translation: []", Writer(book).b_story(self.STORY, 1))
+        self.assertNotIn('<p class="m">', Epub(book).b_story(self.STORY, unit))
+
+    def test_all_lines_or_none(self):
+        book = Book(ROOT / "books/en/vi/b2-1")
+        unit = book.lessons[0]
+
+        def found(level, *lines):
+            book.level, unit.blocks = level, lesson.blocks(["::: talk Snow", *lines, ":::"])
+            return sum(x == "this line has no meaning" for _, x in check.faults(book, unit))
+        self.assertEqual(found("B2", "linh: Snow.", "sam: Again?"), 0)
+        self.assertEqual(found("B2", "linh: Snow. | Tuyết.", "sam: Again?"), 1)
+        self.assertEqual(found("B1", "linh: Snow.", "sam: Again?"), 2)
+
+
 class Pattern(unittest.TestCase):
     def test_a_part_can_be_empty(self):
         rows = lesson.pattern_rows(["Tôi | uống | trà", "I | drink | tea", "+ | uống | trà", "+  |  | trà", "+ Tôi |  | trà", "+ Tôi | uống |", "+ {茶|ちゃ} | を"])

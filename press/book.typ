@@ -518,7 +518,7 @@
 // ---- Reading
 
 #let story(title: [], translation: [], qr: none, paras: ()) = {
-  n(glue: true, headline(qr, context { set par(leading: 0.3em); big-type(18pt, fill: accent.get(), title); linebreak(); v(0.6mm); text(size: 9pt, fill: quiet, translation) }))
+  n(glue: true, headline(qr, context { set par(leading: 0.3em); big-type(18pt, fill: accent.get(), title); if translation != [] { linebreak(); v(0.6mm); text(size: 9pt, fill: quiet, translation) } }))
   for (i, p) in paras.enumerate() { n(gap: if i == 0 { 3.4mm } else { 3.2mm }, chain: "story", stack(spacing: 1.7mm, text(size: 11.3pt, { set par(leading: 0.56em); p.target }), ..if p.notes.len() > 0 { (glosses(p.notes),) })) }
 }
 // A song or a poem. Each line has its translation beside it, and there is air between the lines and between the verses.

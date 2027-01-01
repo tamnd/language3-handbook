@@ -29,6 +29,8 @@ covers: [a1-greet, a1-name]
 
 `title` is in the target language. `subtitle` and `goals` are in the language of the learner. A goal is a thing that the learner can do.
 
+From B2 a book can have one text for all learners. Then the subtitle, the goals, the instructions, the items, the notes and the culture are in simple sentences of the target language, and a talk and the title of a story have no translation. Only the meanings of words, the glosses, the block `mistake` and at most one line for a hard rule are in the language of the learner.
+
 ## The text
 
 One paragraph is one line. `## skill: Title` starts a step of the unit, for example `## listen: Anna finds the coffee cart`. The skills are `listen`, `words`, `build`, `speak`, `read` and `write`. `### Title` starts a small part.
@@ -52,7 +54,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | --- | --- | --- |
 | `first` | normal text | one guess before unit 1 starts |
 | `recall` | `situation \| answer` | the start of each unit from unit 2: four questions about older units. From level A2 it can also stand in unit 1, after `first`, with questions about the book before. The answers go into the key |
-| `talk Title` | `person: line \| meaning \| word = gloss; word = gloss` | a dialogue. The person is a key of `people` in `book.yaml`. Gloss each word that is new |
+| `talk Title` | `person: line \| meaning \| word = gloss; word = gloss` | a dialogue. The person is a key of `people` in `book.yaml`. Gloss each word that is new. From B2 all lines of a talk can be without a meaning: `person: line \|  \| word = gloss`, with two spaces in the empty part |
 | `words Title` | `word (reading) \| meaning \| example \| picture` | new words. The example has the target language between stars. The picture is the name of a record |
 | `big` | normal text | one idea in very large letters. The last line is small |
 | `note Title` | normal text | a warning or a piece of advice |

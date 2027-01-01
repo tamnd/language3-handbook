@@ -178,10 +178,11 @@ class Writer:
             who, _, rest = line.partition(": ")
             target, mean, notes = fields(rest, 3)[:3]
             lines.append(f"(person: {people.index(who)}, target: {self.target(target)}, notes: {self.notes(notes)})")
-            meaning.append(f"#text(weight: 700)[{self.parts(inline(self.book.people[who]['name']))}] {self.parts(inline(mean))}")
-        head = f"#label({self.x(self.labels['translation'])}) #linebreak()"
+            if mean:
+                meaning.append(f"#text(weight: 700)[{self.parts(inline(self.book.people[who]['name']))}] {self.parts(inline(mean))}")
+        head = f"#label({self.x(self.labels['translation'])}) #linebreak()\n" if meaning else ""
         return (f"talk(title: {self.target(b.title) if b.args and b.args[0] == 'target' else self.x(b.title)}, qr: {self.qr(b)}, people: {self.list(self.person(x) for x in people)}, lines: {self.list(lines)}, "
-                f"translation: [{head}\n{' #linebreak() '.join(meaning)}])")
+                f"translation: [{head}{' #linebreak() '.join(meaning)}])")
 
     def b_role(self, b, u):
         cards = []
