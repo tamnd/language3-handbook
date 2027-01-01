@@ -389,7 +389,7 @@ class Pages(unittest.TestCase):
 
     def test_a_latin_font_has_no_khmer_sign(self):
         """A Latin font with an empty circle for a vowel sign would put the sign before the wrong letter."""
-        code = '#for x in (sans, display, hand) [#metadata(("\u{17c1}", "\u{1780}", "a").map(y => y.contains(x.at(0).covers))) <x>]'
+        code = r'#for x in (sans, display, hand) [#metadata(("\u{17c1}", "\u{1780}", "a").map(y => y.contains(x.at(0).covers))) <x>]'
         self.assertEqual(self.typst(code), [[False, False, True]] * 3)
 
     def test_a_tone_mark_has_room_below_the_label(self):
