@@ -1,6 +1,6 @@
 # The third French book: Point de doute
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *Le passé composé*. Units 1 to 12 are written. The place, the kind of French, the rules of the sound and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *Le passé composé*. All 18 units are written. The place, the kind of French, the rules of the sound and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
 
 Level B1 has 36 units in two books, `b1-1`, *Point de doute*, and `b1-2`, *Reviens, Josette* (a working title). This file plans only `b1-1`. The last section says what is left for `b1-2`.
 
@@ -158,7 +158,18 @@ The mark is not in Unicode, so a normal font does not have it. The units need a 
 - **The flight** from Marseille to Montréal on a Sunday, and what Josette needs to get in. She must have the paper for it before unit 18, so let her ask Madame Fabre for a passport in unit 13, "for the cat".
 - **Names.** Inès Carle, *Monsieur Roumestan*, *docteur Lormel*, Madame Perrin, the radio and the paper are invented. One search each on 31 December 2026 found no journalist with the name Inès Carle, but a person in another trade has it, and no expert with the name Roumestan. The first plan had another name for the expert. A real expert for old books has it, so it is gone. The name comes from a novel by Alphonse Daudet, *Numa Roumestan*, about a man of the south who promises much. The first plan called the doctor by another name, too: a real orthopaedic surgeon in Marseille has it as half of his. One search on 1 January 2027 found no surgeon Lormel in Marseille, and no restorer Perrin at the museum in Lyon.
 
+## What units 13 to 18 changed
+
+- **13**: the letter for the site is from Josette, and it says *Elle chante faux.* Madame Fabre is only in the story and has no voice.
+- **14 and 15**: the price of 12 330 € is that of the new quote for the whole roof, so the cheque is exactly the roof. Hugo's message comes on Thursday 15 October.
+- **16**: the six marks are named in a chat: irony, love, conviction, authority, acclamation, doubt. We read them at Ponctuaire and in Wikipédia, not in the book of Bazin.
+- **17**: Simone remembers the sentence, and Josette lays out the thirty-two cards. Madame Costa closes the worst place for 900 euros until spring, and the first orders for the new sign come in.
+- **18**: *Monsieur Roumestan* hears the truth one hour before the programme and not in front of others. He leaves the piece of lead in the shop, and that is how Simone has it at midnight. The flight is *ce matin, à neuf heures*, because it is already Sunday. The last line has the wide space and no mark. Its next line says that somebody rings on a Monday: nobody has decided yet who it is.
+
 ## Not checked
+
+- The flight of nine o'clock on a Sunday, the taxi at six, and what the law says about the cheque and the sale.
+- If a clock that is put back at three by hand is a thing that shops still do.
 
 - Nobody who grew up with French has read this plan. A person from Québec, one from Dakar, one from Brussels and one from Lausanne must read unit 12.
 - A script compared the words of the table with the lists of the first two books. They are a first choice. A word that a unit does not need can go.
