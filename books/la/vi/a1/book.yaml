@@ -14,3 +14,4 @@ people:
   albus: {name: Albus, age: 9, voice: m1, about: "Nó là một con quạ, nghe gì nói nấy. Tên nó nghĩa là trắng. Bạn nhìn nó mà xem."}
   medicus: {name: Medicus, age: 60, voice: m2, about: "Ông là thầy thuốc, ai gọi thì đến. Ông thấy hết mọi thứ, trừ căn bệnh."}
   rogata: {name: Rogāta, age: 50, voice: f2, about: "Bà bán cá ngoài chợ, có bốn cô con gái. Tên bà hay gặp ở châu Phi, nghĩa là được cầu xin. Chẳng ai mặc cả với bà đến lần thứ hai."}
+  verus: {name: Vērus, age: 30, voice: m2, about: "Anh là anh trai của Fēlīx, mũi giống hệt. Tên anh nghĩa là thật. Anh nợ Hilara hai mươi tư đồng bạc."}
