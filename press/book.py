@@ -13,7 +13,7 @@ COLOURS = {"vi": "#0A6C63", "en": "#1455C0", "es": "#8A6A00", "fr": "#0F5E8C", "
 AUTHOR = "Duc-Tam Nguyen"
 # The sources of the drawings that show how to write a sign, with their licence.
 ARPHIC = "[Arphic Public License](https://github.com/tamnd/language3-handbook/blob/main/press/signs/ARPHICPL.TXT), © 1999 Arphic Technology Co., Ltd."
-STROKES = {"zh": f"[Make Me a Hanzi](https://github.com/skishore/makemeahanzi), {ARPHIC}", "ja": f"[AnimCJK](https://github.com/parsimonhi/animCJK), {ARPHIC}", "sjn": "Language 3.0, CC BY-SA 4.0. The sounds are from the [Tengwar Handbook](https://www.tecendil.com/tengwar-handbook/) of Tecendil, and the names from [Amanye Tenceli](https://at.boktypografen.se/teng_names.htm). No text of Tolkien gives the order of the strokes. Ours follows a page about [calligraphy](https://at.boktypografen.se/teng_calligraphy.htm) there. For the letters that it does not show, the order is our own."}
+STROKES = {"zh": f"[Make Me a Hanzi](https://github.com/skishore/makemeahanzi), {ARPHIC}", "ja": f"[AnimCJK](https://github.com/parsimonhi/animCJK), {ARPHIC}", "ko": "Language 3.0, CC BY-SA 4.0", "sjn": "Language 3.0, CC BY-SA 4.0. The sounds are from the [Tengwar Handbook](https://www.tecendil.com/tengwar-handbook/) of Tecendil, and the names from [Amanye Tenceli](https://at.boktypografen.se/teng_names.htm). No text of Tolkien gives the order of the strokes. Ours follows a page about [calligraphy](https://at.boktypografen.se/teng_calligraphy.htm) there. For the letters that it does not show, the order is our own."}
 TAGS = {"zh": "zh", "sjn": "en"}
 
 
