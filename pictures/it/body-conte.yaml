@@ -1,0 +1,33 @@
+id: it/body-conte
+file: body-conte.svg
+title: 'Notionists: the count'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of long hair in the neck; own drawing of a hand on the heart; own drawing of a cape
+width: 1334
+height: 1491
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the count: an old actor of about 84 with long white hair combed back, a thin moustache and a black cape, who lays a hand on his heart.'
+  vi: 'Hình vẽ nét ông bá tước: ông diễn viên già khoảng 84 tuổi, tóc bạc dài chải ngược, ria mép mỏng, khoác áo choàng đen, đặt tay lên ngực.'
+  zh: 伯爵（线条画）：八十四岁左右的老演员，白色长发向后梳，留着细细的小胡子，披着黑色斗篷，一只手放在胸口。
+people: 'no'
+language: it
+role: body
+mood: normal
+options:
+  hair: '35'
+  body: '21'
+  nose: '10'
+  brows: '05'
+  eyes: '05'
+  lips: '22'
+  beard: '05'
+sha256: d7ba4093d4d40f8760e3d0c1a5d4736a13bf1dda841992a84f0581410941bc54
+retrieved: '2026-12-31'
