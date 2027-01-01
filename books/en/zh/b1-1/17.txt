@@ -1,0 +1,69 @@
+Bữa cơm chia tay, và… => 一顿告别饭，每人讲一个别人的故事
+kể một câu chuyện có… => 讲一个有头有尾的故事
+nói cảm ơn và nói lời… => 道谢，告别
+chỉ cho người khác… => 教别人做一道菜
+Tôi cứ tưởng bạn giận. => 你以为对方生气了。跟他说。
+Bạn bỏ sót một chữ rồi. => 朋友写的句子里少了一个词。
+Bạn chuyển tới đây… => 问问新邻居，什么时候搬来的。
+Hồi trước tôi hay đi trễ. => 你从前老迟到，现在不了。
+Bữa chia tay này có… => 今天是告别饭，所以有一条规矩：每人讲一个故事，讲的得是别人。
+chia tay => 告别
+Chuyện của tôi là về… => 我讲 Wei。起初我以为他不会看钟。他天天晚四分钟。
+lúc đầu => 起初
+Bốn phút đâu phải trễ! => 四分钟哪算晚！
+Rồi thứ Ba vừa rồi… => 后来，上星期二，他准点到了。我担心得给医院打了电话。
+Đúng. Tôi nghe máy. => 是真的。电话是我接的。
+Cuối cùng tôi hỏi anh… => 最后我问了他为什么。每天早上，他都等 Bell 太太。她下楼梯要四分钟。
+cuối cùng => 最后
+Thứ Ba bà xuống sớm.… => 星期二她下来得早。她想给我一个惊喜。
+làm bất ngờ => 给……惊喜
+/ət ˈfɜːrst/ lúc đầu => /ət ˈfɜːrst/ 起初
+/ˈlʌkɪli/ may mà => /ˈlʌkɪli/ 幸好
+/ɪn ði ˈend/ cuối cùng,… => /ɪn ði ˈend/ 最后，结果
+/ˈstɔːritelər/ người… => /ˈstɔːritelər/ 讲故事的人
+/ˈspiːtʃləs/ không… => /ˈspiːtʃləs/ 说不出话来的
+/ˌferˈwel/ lời chia tay => /ˌferˈwel/ 告别
+/ˈɡæðər/ tụ họp => /ˈɡæðər/ 聚在一起
+/trəˈdɪʃn/ truyền thống => /trəˈdɪʃn/ 传统
+/ˈɡreɪtfl/ biết ơn => /ˈɡreɪtfl/ 感激的
+/ɪnˈɡriːdiənt/ nguyên liệu => /ɪnˈɡriːdiənt/ 原料，配料
+/ɡræm/ gam => /ɡræm/ 克
+/ˌpæs ˈɑːn/ truyền lại => /ˌpæs ˈɑːn/ 传给，传下去
+lời chia tay => 告别
+tụ họp => 聚在一起
+truyền thống => 传统
+biết ơn => 感激的
+may mà => 幸好
+không nói nên lời => 说不出话来的
+không biết nấu => 不会做饭
+Mẹ tôi bảo là cần mười… => 我妈说，盐要放十一克。
+gam => 克
+Mười một! Bác chưa… => 十一！她从来没跟我说过一个数！
+Mẹ bảo hồi đó em chưa… => 她说，那时候你还没准备好。
+Em ghi lại được không? => 我能记下来吗？
+Bà ngoại truyền lại… => 这是她妈妈传给她的。不是秘密，是传统。
+truyền lại => 传给
+Bác còn nói gì nữa? => 她还说什么了？
+Là em cắt hành to quá.… => 说你洋葱切得太大。说你老跟汤说话。还说，汤很好喝。
+Bác nói vậy, hay chị nói? => 这是她说的，还是你说的？
+Từng chữ một, Sam à. => 一字不差，Sam。
+Make a little pause… => Make a little pause after the first words. Everybody waits. *Laughed* is only one beat.
+Bốn chữ cái và cái mũ => 四个字母，一顶帽子
+Lúc đầu tôi cứ tưởng… => 起初我以为他没礼貌。
+May mà cô ấy hỏi vì sao. => 幸好她问了为什么。
+Cuối cùng chúng tôi… => 最后，我们又用起了旧杯子。
+*This story is about my… => *This story is about my grandfather. At first he didn't want a phone, because he had nothing to say to it. Then I moved to Shenzhen. Luckily, my cousin showed him how to send a voice message. In the end he sent me one every night at nine, and it was always the weather in my city. I have an app for that, but I'm so grateful.*
+**Một muỗng là bao… => **中文菜谱爱写“少许”“适量”，美国菜谱爱写 *tsp.* 和 *tbsp.*。** 前面的是茶匙，大约 5 毫升；后面的是汤匙，大约 15 毫升，都是平平的一勺。看漏一个 *b*，盐就差三倍。
+Muỗng cà phê: Wikipedia,… => 茶匙和汤匙：Wikipedia, [Teaspoon](https://en.wikipedia.org/wiki/Teaspoon), [Tablespoon](https://en.wikipedia.org/wiki/Tablespoon)。
+
+@ core p 4, mistake 1
+
+@ p 2
+四个词一搭，就是一个故事。
+
+@ mistake 1
+::: mistake
+no: At last, we missed the train.
+why: *At last* 是“总算”，盼来的好事才用。
+yes: In the end, we missed the train.
+:::
