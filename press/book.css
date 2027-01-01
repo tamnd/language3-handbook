@@ -66,6 +66,7 @@ dd { margin: 0 0 .6em; line-height: 1.35; }
 .pic { float: right; width: 2em; height: 2em; background: #fff; margin: 0 0 0 .8em; }
 .sign { font-size: 2.6em; line-height: 1.2; } .sign.small { font-size: 1.8em; }
 .strokes { margin-bottom: 1.6em; } .strokes strong .t { font-weight: 700; } .strokes svg.model { width: 7em; max-height: 9em; } .strokes svg.stroke { width: 3.2em; max-height: 4.6em; margin: 0 .25em .25em 0; } .strokes svg.tengwar { height: 4.5em; max-width: 100%; } .strokes .hand { font-size: 2em; line-height: 1.3; }
+.script { margin: 0 0 1.4em; border-collapse: collapse; } .script td { padding: .2em .3em; text-align: center; vertical-align: top; font-size: .85em; border: 0; } .script svg.model { width: 3.8em; height: 3.8em; }
 table { border-collapse: collapse; margin: 1em 0 1.3em; }
 td, th { padding: .4em .9em .4em 0; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(128, 128, 128, .3); }
 th { font-size: .85em; opacity: .72; }
@@ -93,7 +94,7 @@ th { font-size: .85em; opacity: .72; }
 .song { margin: 1em 0 1.6em; } .song .verse { margin: 0 0 1.4em; page-break-inside: avoid; break-inside: avoid; } .song p { margin: 0 0 .5em; line-height: 1.4; } .song .t { font-size: 1.1em; }
 
 /* Real texts look like the real thing, so these have a colour. */
-.real { padding: 1.1em 1.3em .7em; margin: 1.4em 0; } .real h4 { margin: 0 0 .7em; color: inherit; } .real p { margin: 0 0 .5em; }
+.real { padding: 1.1em 1.3em .7em; margin: 1.4em 0; } .real h4 { margin: 0 0 .7em; color: inherit; } .real p { margin: 0 0 .5em; } .real .gloss { font-size: .7em; } .real.note .gloss, .real.chat .gloss { font-size: .8em; } .real .gloss .t { font-weight: 700; } .real.sign .gloss { font-weight: 400; }
 .real.sign { background: #0b5cad; color: #fff; font-size: 1.3em; } .real.sign h4 { font-size: .7em; font-weight: 400; } .real.sign p { font-weight: 700; } .real.sign .price { float: right; margin-left: 1em; color: inherit; font-weight: 400; }
 .real.menu { background: #23201c; color: #fff6e3; } .real.menu h4 { color: #ffc21a; font-size: 1.4em; } .price { color: #ffc21a; }
 .real.note { background: #fff0a8; color: #161616; } .real.note .price { color: #161616; } .real.ticket { border: 1px solid #888; border-top: 1em solid #161616; } .real.ticket .price { color: inherit; font-weight: 700; }

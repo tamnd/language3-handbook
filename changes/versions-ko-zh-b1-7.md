@@ -1,1 +1,0 @@
-- Added: Units 7 to 12 of the first Korean B1 book for Chinese speakers. Each unit has a new mistake that Chinese speakers make, new exercise items and a new model text. The notes tell where the name Haeundae comes from, what a carp-shaped cake says about a child, how honest "1+1" is, two idioms with rice soup, the archive of the 1983 broadcast, and a tea rite without tea.

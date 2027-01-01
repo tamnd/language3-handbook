@@ -1,0 +1,62 @@
+Read the news, and… => Đọc báo, và đọc với chút nghi ngờ
+see what a newspaper… => thấy tờ báo biết điều gì, và chỉ nghe nói điều gì
+give advice => khuyên một người
+tell in a few lines… => kể trong vài dòng một chuyện chưa chắc có thật
+You all need a vote. Say so. => Cả nhóm cần bỏ phiếu. Nói ra đi.
+Don't throw it away! => Đừng vứt nó đi!
+He knows it. Who told… => Anh ấy biết chuyện rồi. Ai nói? Hỏi anh ấy.
+Teresa is quiet. You… => Teresa im lặng. Bạn đoán là cô ấy mệt.
+*E con una star,… => costerebbe = sẽ tốn bao nhiêu (nếu có)
+*"Due ... milioni." E… => dove sarebbe? = (nghe nói) nó ở đâu?
+*Io, una pagina così,… => la metterei in banca = tôi thì tôi gửi nó ở ngân hàng
+*Benissimo! Il titolo… => il titolo = tít báo; ce l'ho già = tôi có rồi
+the reporter => nhà báo
+(TEE-toh-loh) => (TI-tô-lô)
+the title, the headline => tên sách, tên phim; tít báo
+the source => nguồn tin
+the reader => độc giả
+to publish => đăng, xuất bản
+the opinion => ý kiến
+according to => theo
+the figure, the sum => con số, số tiền
+the million => triệu
+to exaggerate => nói quá, phóng đại
+to deny a piece of news => cải chính, nói tin ấy sai
+to spread => tung tin, lan truyền
+the crowd => đám đông
+to attract => thu hút
+the film => bộ phim
+is said to cost => nghe nói tốn
+two million => hai triệu
+In the news it means… => Trên báo, dạng này có nghĩa là “nghe nói”, “được cho là”. Người viết chưa dám chắc.
+You should deny it. => Bạn nên cải chính đi.
+I would laugh. => Tôi thì tôi cười.
+*Non c'è scritto. "Secondo… => secondo = theo; la fonte = nguồn tin
+*Ma io ho detto "la metterei"!* => la metterei = “tôi sẽ gửi”, chỉ là giả dụ
+*Dovremmo smentire.* => dovremmo = chúng ta nên; smentire = cải chính
+*Direi di no. Qui tutto… => direi di no = tôi nghĩ là không
+*Senti questa! "Il regista… => avrebbe undici anni = nghe nói mười một tuổi
+The *b* of *sarebbe*… => Chữ *b* trong *sarebbe* đọc dài: ngậm môi lại một nhịp rồi mới mở. Chỗ mạnh ở ngay trước nó.
+One litre each => Mỗi người một lít
+*Trecento litri per trecento… => a testa = mỗi người
+*Silenzio. Poi una donna… => gridare = hét lên
+*E trecento persone bagnate… => bagnato = ướt; applaudire = vỗ tay
+According to the newspaper,… => Theo tờ báo, một ngôi sao đang ở Lecce.
+You should deny the… => Bạn nên cải chính tin này. (*tu*)
+I wouldn't exaggerate. => Tôi thì tôi không nói quá.
+It has to rain. => Trời phải mưa thôi.
+We had already thrown… => Lúc đó chúng tôi đã vứt vé đi rồi.
+I hope they publish it. => Tôi mong họ đăng nó.
+The news steps back => Tờ báo lùi lại một bước
+When an Italian paper… => Khi báo Ý chỉ nghe người khác kể lại, họ dùng *condizionale*. Bách khoa toàn thư Treccani gọi đó là *condizionale* của *dissociazione*: người viết giữ khoảng cách với tin.
+Treccani, La grammatica… => Treccani, La grammatica italiana, [Condizionale](https://www.treccani.it/enciclopedia/condizionale_%28La-grammatica-italiana%29/).
+tell news that isn't sure => kể một tin chưa chắc
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Costarebbe due milioni euro.
+yes: Costerebbe due milioni di euro.
+why: Chữ *a* của *-are* đổi thành *e*. Sau *milioni* phải có *di*, dù ta nói liền “hai triệu euro”.
+:::

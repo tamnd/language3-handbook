@@ -125,9 +125,9 @@ The words below were compared with the lists of A1 to B1, and none of them is in
 | **13. 얼굴이 없는 그림** | May, part five. Three readers draw the people of the novel, and the pictures hang in the welfare centre. Noah gives the opening talk and loses his cards. Each of the three has drawn the man of room 6 from behind, at a window. The text never says that he has a face. | *(으)ㄹ 만큼*, *는 듯하다* | 삽화, 화가, 초상화, 붓, 물감, 색감, 구도, 윤곽, 감상해요, 작품, 전시해요, 인상, 추상적, 사실적, 밑그림, 영감, 해석해요, 비평, 여백, 전달력 | as-if, tell-talk |
 | **14. 습도 83퍼센트** | June, part six. Nana checks the one thing that nobody has checked: the weather. Each part begins with it, to one place after the comma, and each number is right. So the writer looks up the weather, each time on a Monday. She is proud of it and tells it in the office. "내일은 비가 오겠네요," says 부장님. | *는 데 반해*; numbers in a report | 습도, 기압, 풍속, 기상청, 관측소, 통계, 평균, 수치, 소수점, 오차, 실험, 자료, 분석해요, 일치율, 과학자, 측정해요, 확률, 그래프, 원리, 증명해요 | explain, read-fast, tell-clear |
 | **15. 말하지 말았어야 했는데** | Nana counts the steps once more and gets 82. In her old notebook she finds 83. Only one person in the world has counted wrongly, and she told it at lunch, on a Monday, because somebody had asked what she had done on Sunday. She is the source. | *았어야 했다*; *눈치를 채다, 입 밖에 내다* | 구내식당, 도시락, 수첩, 상사, 승진, 업무, 사적, 무심코, 입 밖, 흘려요, 자책해요, 곰곰이, 비롯돼요, 되짚어요, 민망해요, 말수, 사교성, 무뚝뚝해요, 경청해요, 허물없어요 | regret, idioms, talk-free |
-| **16. 월요일의 점심** | The rain season. She reads all parts again, and now she sees who is missing in them: the one who listens. A man eats instant noodles at a window below the hill. A report on people who live alone lies beside it, and it has the same man in it as a number. She tells nobody. | *(으)ㄹ지라도*; *(으)로 인해* in a report | 1인 가구, 기러기 아빠, 유학, 송금해요, 고독, 끼니, 즉석식품, 컵라면, 복지, 공동체, 통계청, 증가율, 형편, 부양해요, 이민, 적응해요, 정, 돌봄, 고립, 안부 전화 | concede, cause, read-prose, read-views |
-| **17. 취재원은 말할 수 없습니다** | July. The publisher offers Mai money for the name. On the radio she has to defend why a newspaper keeps a secret that it does not know. Nana sits beside her and knows it. Both keep their word. The listeners vote, and the moderator is on the side of room 6. | *지 않는 이상* in a debate; *(으)므로* | 취재원, 보호해요, 양심, 윤리, 공정해요, 신념, 압력, 제보, 기밀, 폭로해요, 갈등, 선택, 대가, 유혹, 거액, 토론자, 청취자, 진행자, 설문, 여론 | hear-argument, debate, only-then, work-style |
-| **18. 밥은 있어요** | Review and test. The last part comes, and it has no end. The writer does not know how it goes on. So they answer in the paper, with one line and a time. See "The end of book one". | the whole book | 결말, 후속, 감동적, 식구, 정체, 드러나요, 사연, 응답해요, 초대장, 머뭇거려요, 계단참, 한 칸, 맞이해요, 인연, 보답해요, 작별, 재회, 여운, 완성해요, 마침표 | read-prose, write-letter, bridge, far-from |
+| **16. 월요일의 점심** | The rain season. She reads all parts again, and now she sees who is missing in them: the one who listens. A man eats instant noodles at a window below the hill. A report on people who live alone lies beside it, and it has the same man in it as a number. She tells nobody. | *(으)ㄹ지라도*; *(으)로 인해* in a report | 1인 가구, 기러기 아빠, 유학, 송금해요, 고독, 끼니, 즉석식품, 컵라면, 복지, 공동체, 응답자, 증가율, 형편, 부양해요, 이민, 적응해요, 정, 돌봄, 고립, 안부 전화 | concede, cause, read-prose, read-views |
+| **17. 취재원은 말할 수 없습니다** | July. The publisher offers Mai money for the name. On the radio she has to defend why a newspaper keeps a secret that it does not know. Nana sits beside her and knows it. Both keep their word. The listeners vote, and the moderator is on the side of room 6. | *(으)ㄴ 이상* next to *지 않는 이상* in a debate; *지 않을 수 없다* | 취재원, 보호해요, 양심, 윤리, 공정해요, 신념, 압력, 제보, 기밀, 폭로해요, 갈등, 선택, 대가, 유혹, 거액, 토론자, 청취자, 진행자, 설문, 여론 | hear-argument, debate, only-then, work-style |
+| **18. 밥은 있어요** | Review and test, with *(으)ㄹ 뿐*. The last part comes, and it has no end. The writer does not know how it goes on. So they answer in the paper, with one line and a time. See "The end of book one". | the whole book | 결말, 후속, 감동적, 식구, 정체, 드러나요, 사연, 응답해요, 초대장, 머뭇거려요, 계단참, 한 칸, 맞이해요, 인연, 보답해요, 작별, 재회, 여운, 완성해요, 마침표 | read-prose, write-letter, bridge, far-from |
 
 ### Book two: 이 집은 누구 거예요?
 
@@ -210,7 +210,7 @@ Read on 1 January 2027, unless a date stands beside it.
 - **Advice from a lawyer** (10): the court of Busan has lawyers from Monday to Friday, 13:00 to 15:00 ([court of Busan](https://busan.scourt.go.kr/busan/civil_complaint/civil_03/civil_03_01/lawadvice_01.html)). The hour in the office of our district is invented.
 - **The schoolbook of 1948** (11): *바둑이와 철수* begins "이리 와. 이리 와. 바둑아, 이리 와." ([Wikisource](https://ko.wikisource.org/wiki/페이지:바둑이와_철수(국어_1-1)(문교부,_1948).pdf/4)).
 - **갑, 을, 갑질** (12): [Korean Learners' Dictionary](https://krdict.korean.go.kr/). That the names stand in contracts is common knowledge and has no source here.
-- **Not checked yet**: numbers of people who live alone and of fathers who send money abroad (16), what a journalist may keep silent about (17), what a paper of 1983 from a letter writer looked like and what it is worth (23, 26), fees for a film in a house (22). Each unit reads its sources before it is written.
+- **Not checked yet**: numbers of people who live alone and of fathers who send money abroad (16), what a journalist may keep silent about (17), what a paper of 1983 from a letter writer looked like (23, invented after the style of contracts) and what it is worth (26), what a film company pays for a house (22, so the unit names no usual fee). Each unit reads its sources before it is written.
 - **The bridge of Yeongdo** was not lifted at the end of 2026. No scene needs it.
 - The house, the paper, the novel, the publisher, the radio, the film and all people are invented.
 
@@ -229,3 +229,89 @@ Read on 1 January 2027, unless a date stands beside it.
 - No laughing at a man who eats alone, and none at 영순, 금희 or anybody's accent.
 - No scene that explains the law as if the book were a lawyer. The lawyer says "보통" and sends people to an office.
 - No unit in which the reader is told who is right.
+
+## What units 13 to 18 fixed
+
+- Unit 13: three readers, the hairdresser, a pupil (`pupil`, f2) and a retired captain (`captain`, m2), draw room 6 from behind. Cards of Noah hang beside them as a fourth work. The visitors' book has a line on humidity.
+- Unit 14: the 18 figures of the weather in the novel are right, and all are of a Monday. Nobody asks further but Nana.
+- Unit 15: in December 2027 부장님 asked his first question at lunch. On that Sunday Nana had fallen in the snow and counted 83 steps. Since then he comes to the canteen only on Mondays.
+- Unit 16: Nana sees him at his window on the third floor, with cup noodles. He looks at the kitchen of the house. His family is in Toronto.
+- Unit 17: the offer is ten million won. 마이 understands on the night bus that Nana knows the name, and she does not ask. The vote of the listeners: 48 for the name, 49 against, 3 others.
+- Unit 18: in part seven the man of room 6 says that he lives below the hill and that nobody had called him. The line of Imo stands where *끝* is missing. 부장님 comes on a Thursday in July 2028, and the seventh bowl does not get cold.
+
+## Sources of units 13 to 18
+
+Read on 1 January 2027.
+
+- **A portrait without ears** (13): the self-portrait of 윤두서 ([Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/Article/E0042298)).
+- **Weather of Busan** (14): observed since 1 April 1904, and the first snow counts when it is seen at the station ([Kookje Shinmun](http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20230128.99099008189), [Hankook Ilbo](https://www.hankookilbo.com/news/article/201706151696377526)).
+- **The hour of lunch** (15): labour standards law, article 54 ([law.go.kr](https://www.law.go.kr/법령/근로기준법)).
+- **One-person households** (16): 8,244,000, or 36.6 percent, in 2025 ([Ministry of Data and Statistics, 15 December 2026](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793803)). 48.9 percent of those asked in 2025 feel lonely often or sometimes, and 38.2 percent of all people ([the same office, 9 December 2025](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156734077)). The newer release has no such table. The office has a new name, 국가데이터처, so the word 통계청 is not taught. No number of fathers who live alone for the school of a child was found.
+- **기러기 아빠** (16): a word of the 1990s ([Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/Article/E0068872)).
+- **Sources of a journalist** (17): code of the Journalists Association of Korea, article 7 ([journalist.or.kr](https://www.journalist.or.kr/news/section4.html?p_num=4)). What the law says about it was not looked up, and the unit says only that the law is another matter.
+- **마침표** (18): the name since 1 January 2015 ([Ministry of Culture, 27 October 2014](https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=13842)).
+- That *언제 한번* is often only a greeting (18) is common knowledge and has no source here.
+
+## What units 19 to 24 fixed
+
+- Unit 19: September 2028, a first printing of 3,000. The book keeps the 83 steps. To the public the author has no name. The paper with the review, *새아침일보*, is invented.
+- Unit 20: 박 실장 rents out a cupboard as room 6, fifteen minutes for 20,000 won. His sign *환불 불가* gives the key to a line of unit 23.
+- Unit 21: October 2028, 63 people at the audition. In the novel Noah is called 조나. 올리버 gets the part, and four seconds of Noah's "어..." are in the film. The shooting is in the spring of 2029.
+- Unit 22: November 2028. The registered owner is Imo. What she says once is serious.
+- Unit 23: Imo can read only the particles and *국수* in the sheet. The man who wrote it asked "읽어 드릴까요?", and both women said no out of shame. The second sign of 영순 (永順) is the last one of 말순, so Imo knows it from her own seal. Her mother-in-law wept when she first heard the name 말순.
+- Unit 24: the text of the sheet. *4호실은 영순의 방으로 함. 임대는 할 수 있으나 제삼자와의 매매는 불가함. 임대료는 매월 국수 한 그릇으로 함. 며느리 말순은 이 약속을 이행하며 대대로 물려줌.* It says nothing about a broken promise. Imo reads the last line aloud herself. Of seven bowls one stands at the door of room 4. Nobody has told 영순, and nobody speaks of the rent of 마이 before unit 25. The film people hear only that room 4 is not to be filmed.
+
+New words of units 19 to 24:
+
+- 19: 출간해요, 초판, 표지, 편집해요, 판매량, 베스트셀러, 사인회, 서평, 평론가, 평가해요, 호평, 혹평, 논란, 공감해요, 상징, 국민, 시대, 유명세, 쑥스러워요, 과분해요.
+- 20: 관광객, 명소, 번호표, 대기해요, 입장료, 새치기, 질서, 대여해요, 꾸며요, 체험해요, 실물, 비좁아요, 후기, 신기해요, 거주민, 일상, 통행, 항의해요, 철거해요, 공존해요.
+- 21: 감독, 제작사, 촬영해요, 배우, 배역, 오디션, 지원자, 대본, 연기해요, 흉내, 유창해요, 즉흥적, 완벽해요, 소질, 합격해요, 탈락해요, 관객, 고정관념, 의외, 아쉬워요.
+- 22: 계약서, 소유자, 등기, 허가, 세부, 생략해요, 해지해요, 지급해요, 부담해요, 손해, 위약금, 별도, 전액, 초과해요, 장비, 소품, 일정, 제공해요, 복구해요, 반드시.
+- 23: 문서, 획, 세로, 모서리, 얼룩, 먹물, 희미해요, 한자어, 옥편, 뜻풀이, 암호, 해독해요, 추정해요, 호실, 인감, 인주, 뚜껑, 작성해요, 심부름, 까닭.
+- 24: 매매, 불가, 임대, 임대료, 제삼자, 명시해요, 이행해요, 풀어 써요, 간추려요, 번역해요, 의도, 한마디로, 헛갈려요, 본래, 며느리, 어겨요, 물려줘요, 대대로, 정성, 울컥해요.
+
+## Sources of units 19 to 24
+
+Read on 1 January 2027.
+
+- **A copy of each book for the National Library** (19): 도서관법, article 21 ([law.go.kr](https://www.law.go.kr/법령/도서관법)).
+- **Visitors in Bukchon** (20), **films in Busan** (21): the links stand in the units.
+- **Who may see the register of a house** (22): 부동산등기법, article 19 ([law.go.kr](https://www.law.go.kr/법령/부동산등기법)).
+- **The script of official documents** (23): 국어기본법, article 14 ([law.go.kr](https://www.law.go.kr/법령/국어기본법)).
+- **Men who wrote for others** were still at work in the 1980s ([Hankook Ilbo, 20 September 2010](https://www.hankookilbo.com/news/article/201009200644708989)).
+- **One character, two meanings** (24): 소심하다, 기차 and 박사 in the learners' dictionary of the [National Institute of Korean Language](https://krdict.korean.go.kr/kor/mainAction), 小心 and 汽車 in [moedict](https://www.moedict.tw/), *bác sĩ*, the normal Vietnamese word for a physician, in the [Vietnamese Wiktionary](https://vi.wiktionary.org/wiki/bác_sĩ), and its characters in the [dictionary of Thivien](https://hvdic.thivien.net/hv/bác%20sĩ).
+
+## What units 25 to 30 fixed
+
+The winter goes from November 2028 to 1 March 2029, so the rent grows by one bowl each month after unit 25.
+
+- Unit 25: 540 months are 540 bowls. Imo owes 507 of them and 마이 33. At the price of a room that is 162,000,000 won, and at the price of noodles 3,780,000 won. In 금희's credit book 태오 owes 11 bowls, and 금희 owes 노아 4. On the phone Imo tells 영순 of "a friend" with a debt of 507 bowls. 영순 says "빚이 아니라 잔치예요. 사람을 불러야지요." and asks if the friend says everything twice. So she may know, and nobody has told her.
+- Unit 26: the sheet is not a will and not a gift, because 영순 never said yes. Rent older than three years has lapsed, which leaves 36 bowls. 마이 wants only these, and Imo refuses. The lawyer (`lawyer`) hangs a photo of the sheet on her wall. The cleaner of the office knows the hand from a letter in her mother's wardrobe.
+- Unit 27: 문 사장님 (`mun`), 63, sells pens and paper below the hill. His father, 편지 선생, wrote letters for others from 1961 at a desk before the post office, for the price of a bowl of noodles, and kept carbon copies. The son sat beside the desk in December 1983. A pencil note on the copy says that the mother-in-law wanted no rent at all, and that the writer said "공짜라고 쓰면 미안해서 못 온다". So the bowl of noodles was his idea. The eleventh box holds the letters that were never sent.
+- Unit 28: of 27 families 23 agree and 4 refuse. 미경 (`mikyung`) is one of the four. 복순 할머니 sends her own letter of 1974. The paper prints four white boxes.
+- Unit 29: 18 January 2029, the hearing on the 벽화. The steps are 82 and the book says 83. The first person who counted 83 was Nana, in the snow. The neighbour rests at step 20 and at step 40 and wants a place to sit.
+- Unit 30: 24 February 2029, the new step at the top, and places to sit at steps 20 and 40. No picture, no queue after nine in the evening, and the left end belongs to the cat. In the cement are 83, seven footprints of the cat and one small round hole. On 1 March the neighbour sees cement on the end of 부장님's umbrella and calls him 작가 선생 before the whole hill. Until then only the house knew.
+- 영순 does not know of the sheet yet. 금희 has told Imo of 품앗이, work that is paid back with work.
+
+New words of units 25 to 30:
+
+- 25: 집세, 세입자, 보증금, 시세, 빚, 이자, 외상, 밀려요, 갚아요, 장부, 영수증, 환산해요, 청구해요, 정산해요, 흥정해요, 독촉해요, 면제해요, 염치, 억울해요, 몫.
+- 26: 법적, 유효해요, 무효, 시효, 공증, 유언, 상속, 원본, 사본, 증서, 형식, 구속력, 기한, 분쟁, 도덕적, 의무, 가치, 권위, 맹세해요, 정당해요.
+- 27: 대서소, 대필해요, 받아써요, 만년필, 잉크, 먹지, 수수료, 서랍, 수신인, 빛바래요, 고인, 유품, 생전, 그리움, 솜씨, 생계, 품삯, 세심해요, 다듬어요, 묵묵히.
+- 28: 보존해요, 분류해요, 기증해요, 훼손해요, 발신인, 유족, 후손, 취지, 전제, 타당해요, 사례, 의의, 한편, 요컨대, 거부해요, 철회해요, 존엄, 사후, 대변해요, 세대.
+- 29: 공청회, 사업, 예산, 벽화, 상권, 경관, 재개발, 페인트, 지저분해요, 혼잡해요, 쾌적해요, 개선해요, 유지해요, 활성화, 발언해요, 우려해요, 호소해요, 반발해요, 촉구해요, 균형.
+- 30: 양측, 절충안, 중재해요, 타협해요, 걸림돌, 실마리, 물러서요, 공사, 공사비, 시멘트, 벽돌, 삽, 굳어요, 완공, 꼭대기, 발자국, 기념해요, 개방해요, 이웃사촌, 뿌듯해요.
+
+Forms of units 25 to 30: 25 *(으)ㄹ지라도*, *다시피 하다*; 26 *기는 하지만*, *는 것하고 ... 는 것은 다른 문제예요*; 27 *는/(으)ㄴ 덕분에*, *았어야/었어야 했다*; 28 *(으)므로 ... 고자 한다*, *다는 데에 의의가 있다*; 29 *(으)ㄹ 뿐만 아니라*, *지 않는 이상*; 30 *는 대신*, *한쪽은 ..., 다른 쪽은 ...*.
+
+## Sources of units 25 to 30
+
+Read on 1 January 2027.
+
+- **Noodles at a feast** (25): [Encyclopedia of Korean Folk Culture](https://folkency.nfm.go.kr/topic/detail/12130) and the [webzine of the National Folk Museum](https://webzine.nfm.go.kr/2016/09/30/좋은-날-국수-먹는-날/). The price of the room and of the noodles is invented.
+- **Will, gift and lapse** (26): civil law, articles 1065 and 1066 (forms of a will), 554 (a gift needs a yes) and 163 (three years) ([law.go.kr](https://www.law.go.kr/법령/민법)). Whether a court would treat such bowls as rent was not looked up, so the lawyer says "보통".
+- **Men who wrote for others** (27): [Hankook Ilbo, 20 September 2010](https://hankookilbo.com/News/Read/201009200644708989), and 행정사법, article 2 ([law.go.kr](https://www.law.go.kr/법령/행정사법)). The writer on the hill is invented. No source for such a desk in Busan was found.
+- **Letters of the dead** (28): copyright law, articles 11 and 39 ([law.go.kr](https://www.law.go.kr/법령/저작권법)).
+- **The painted steps of 이화동** (29): [Hankook Ilbo, 13 May 2016](https://www.hankookilbo.com/news/article/201605131770108746), [SBS](https://news.sbs.co.kr/news/endPage.do?news_id=N1003578859), [Edaily](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01420246612648592).
+- **품앗이** (30): [Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/Article/E0060329).
+- How long cement needs to harden, and which checks an office asks for on public steps (30), was not looked up. The two days stand on a note of the neighbours.

@@ -43,10 +43,16 @@
 // Devanagari and Khmer: Noto Sans for the text, Baloo 2 and Noto Sans Khmer for titles, Playpen Sans Deva and Fasthand for the hand.
 #let deva(font) = (name: font, covers: regex("[\u{0900}-\u{097f}]"))
 #let khmer(font) = (name: font, covers: regex("[\u{1780}-\u{17ff}]"))
-#let sans = ("Source Sans 3", hangul("Noto Sans KR"), deva("Noto Sans Devanagari"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
-#let display = ("Baloo 2", hangul("Noto Sans KR"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
-#let hand = ("Playpen Sans", hangul("Poor Story"), deva("Playpen Sans Deva"), khmer("Fasthand"), cjk, "Klee One", "LXGW WenKai GB")
+// A font for Latin letters must not touch a sign of these scripts, or a vowel sign before its letter (U+17C1, U+17C2, U+093F) is an empty circle. Baloo 2 has Devanagari of its own.
+#let latin(font) = (name: font, covers: regex("[^\u{0900}-\u{097f}\u{1780}-\u{17ff}]"))
+#let not-khmer(font) = (name: font, covers: regex("[^\u{1780}-\u{17ff}]"))
+#let sans = (latin("Source Sans 3"), hangul("Noto Sans KR"), deva("Noto Sans Devanagari"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
+#let display = (not-khmer("Baloo 2"), hangul("Noto Sans KR"), khmer("Noto Sans Khmer"), cjk, "Klee One", "LXGW WenKai GB")
+#let hand = (latin("Playpen Sans"), hangul("Poor Story"), deva("Playpen Sans Deva"), khmer("Fasthand"), cjk, "Klee One", "LXGW WenKai GB")
 #let kana(body) = text(font: ("Klee One", "LXGW WenKai GB"), body)   // Japanese in a book for people who read Chinese
+
+// ！ and ？ before a closing bracket: Typst cuts the right half of the mark. Klee One has the mark in the middle, so it keeps its room as in Japanese, and LXGW WenKai GB gets a little room back.
+#let before-bracket(x) = context if "klee one" in lower(repr(text.font)).split("lxgw").first() { text(lang: "ja", x) } else { text(tracking: 0.12em, x) }
 
 #let line-grey = rgb("#d5dade")
 #let pale(c, p) = color.mix((c, p), (white, 100% - p), space: rgb)
@@ -72,6 +78,7 @@
   set text(font: sans, size: 9.7pt, lang: lang, fill: ink, number-type: "lining")
   set par(leading: 0.58em, spacing: 0.95em, justify: false)
   set list(marker: context text(fill: accent.get(), weight: 700, [•]), indent: 0pt, body-indent: 0.5em, spacing: 0.6em)
+  show regex("[！？]+[」』）》〉】]"): before-bracket
   show regex("[\u{AC00}-\u{D7A3}]+[.,?!]*"): box       // a line does not end inside a Korean word
   show: it => if target == none { it } else {
     tall-book.update(true)
@@ -83,7 +90,8 @@
   body
 }
 
-#let t(body) = text(weight: 600, body)
+// The language of the book inside other text. In a title it keeps the weight of the title.
+#let t(body) = context text(weight: if text.weight in ("bold", "extrabold", "black") { text.weight } else { 600 }, body)
 #let key(body) = box(fill: soft, inset: (x: 2.5pt), outset: (y: 2.5pt), text(size: 0.94em, body))
 #let blank(n) = box(width: n * 1.6mm + 8mm, height: 0.8em, stroke: (bottom: 0.7pt + quiet))
 #let writeline = block(width: 100%, height: 4.6mm, stroke: (bottom: 0.7pt + quiet))
@@ -93,7 +101,7 @@
   let w = calc.max(measure(r).width + 0.28em.to-absolute(), own)     // two readings do not touch
   let up = if base.contains(tall-script) { 0.34em } else { 0em }       // signs above the headline or above a Khmer consonant
   if after == none { return box(width: w, inset: (top: 0.62em + up), { place(top + center, dy: -0.7em - up, r); align(center, base) }) }
-  let end = (w + own) / 2 + measure(after).width      // the marks after the word stay at the word, also under a wide reading
+  let end = (w - own) / 2 + measure({ base; after }).width + 0.1pt      // the marks after the word stay at the word, also under a wide reading
   box(width: calc.max(w, end), inset: (top: 0.62em + up), { place(top + left, dy: -0.7em - up, box(width: w, align(center, r))); h((w - own) / 2); base; after })
 }
 #let label(body, fill: none) = context text(size: 8.2pt, weight: 700, fill: if fill == none { accent.get() } else { fill }, body)
@@ -115,6 +123,12 @@
 #let label-of(unit, n) = std.label("u" + str(unit) + "-" + str(n))
 #let step(unit: 1, n: 0, skill: "listen", name: [], title: []) = ((kind: "step", unit: unit, n: n, skill: skill, name: name, title: title),)
 
+// The room between a small label and the title below it. A capital with a tone mark (Ý, Số, Ảnh) is higher than other letters, so the title goes down and the mark does not touch the label. Use it in a context.
+#let under-label(room, size, title) = {
+  let line(edge) = measure(text(font: display, size: size, weight: 800, top-edge: edge, bottom-edge: "baseline", title)).height
+  calc.max(room, line("bounds") - line("cap-height") + 2mm)
+}
+
 // The head of a step: one tile of colour with the icon, and the title on white paper.
 #let band-high(s, top) = if top { 31mm } else { 15mm }
 #let band(s, high, top: false) = {
@@ -124,9 +138,9 @@
   block(width: FULL, height: high, {
     set par(leading: 0.3em, spacing: 0pt)
     place(bottom + left, dy: -2mm, block(width: 12.6mm, height: 12.6mm, fill: k.at(0), align(center + horizon, icon(k.at(3), k.at(2), size: 9mm))))
-    place(bottom + left, dx: 17mm, dy: -2mm, block(width: FULL - 17mm, height: 12.6mm, align(horizon, {
+    place(bottom + left, dx: 17mm, dy: -2mm, block(width: FULL - 17mm, height: 12.6mm, align(horizon, context {
       text(size: 8.6pt, weight: 700, fill: quiet, if s.n > 0 [#s.n #h(0.6mm) #s.name] else { s.name })
-      v(2.6mm)
+      v(under-label(2.6mm, 19pt, s.title))
       big-type(19pt, fill: k.at(1), s.title)
     })))
   })
@@ -139,7 +153,7 @@
 }
 
 // What it costs to cut a block: between the two columns of a page, between two pages, and more if fewer than two items stand alone.
-#let cuts = (talk: (3, 30, 12), words: (6, 160, 12), story: (1, 12, 6), signs: (1, 4, 14), parts: (0, 16, 0))
+#let cuts = (talk: (3, 30, 12), words: (6, 160, 12), story: (1, 12, 6), signs: (1, 4, 14), strokes: (1, 8, 20), parts: (0, 16, 0))
 
 // Sets the parts of a unit on pages. It tries all good places for the end of a page and takes the way with few pages, equal pages, and few cuts in a block. The numbers in it are in mm.
 #let flow(unit: "", running: [], own: none, items) = context {
@@ -251,16 +265,28 @@
   // 3. Put the parts on each page. A page with free space gets larger gaps, up to a limit.
   let last = path.len() - 1
   for (i, (y, segs)) in path.enumerate() {
-    // Signs are larger if all signs of the list are on this page and the page has room for them.
+    // Signs are larger if all signs of the list are on this page and the page has room for them. The signs to write come before the signs to read.
     let runs = segs.filter(g => g.kind == "run")
     let signs = runs.map(g => range(g.a, g.b)).flatten().filter(k => "large" in atoms.at(k))
+    let write = signs.filter(k => atoms.at(k).chain == "strokes")
+    if write.len() > 0 { signs = write }
     let growth-of(a, b) = signs.filter(k => a <= k and k < b).map(k => atoms.at(k).large.h - atoms.at(k).h).sum(default: 0)
-    let growth = runs.map(g => calc.max(growth-of(g.a, g.k), growth-of(g.k, g.b))).sum(default: 0)
+    let long(a, b) = range(a, b).map(k => atoms.at(k).h + if k > a { atoms.at(k).gap * s } else { 0 }).sum(default: 0)
+    // A sign grows and a word does not, so the second column of a run with large signs can start at another place. `was` is the height of the run before.
+    let after(g, k) = calc.max(long(g.a, k) + growth-of(g.a, k), long(k, g.b) + growth-of(k, g.b))
+    let grow(g) = {
+      if g.kind != "run" or growth-of(g.a, g.b) == 0 { return g }
+      let score(k) = after(g, k) + if k < g.b { column-cut.at(k) } else { 0 }
+      (..g, was: calc.max(long(g.a, g.k), long(g.k, g.b)), k: range(g.a + 1, g.b + 1).fold(g.k, (best, k) => if score(k) < score(best) { k } else { best }))
+    }
+    let larger = segs.map(grow)
+    let growth = larger.filter(g => "was" in g).map(g => after(g, g.k) - g.was).sum(default: 0)
     let large = signs.len() > 0 and signs.len() == atoms.at(signs.first()).of and y + growth < area - 10
+    if large { segs = larger }
     if large { y += growth }
     let gaps(a, b) = range(a + 1, b).filter(k => atoms.at(k).gap > 0).len()
     let units = segs.map(g => if g.kind == "run" { calc.max(gaps(g.a, g.k), gaps(g.k, g.b)) } else { 0 }).sum(default: 0) + 2.5 * (segs.len() - 1)
-    let more = if units == 0 { 0 } else { calc.min(if i == last and own != none { 1.6 } else { 3 }, 0.8 * calc.max(0, area - y) / units) }
+    let more = if units == 0 { 0 } else { calc.min(if i == last and own != none { 1.6 } else if y < area * 0.75 { 4.6 } else { 3 }, 0.8 * calc.max(0, area - y) / units) }
     let out = (); let down = 0
     for (n, g) in segs.enumerate() {
       if n > 0 { down += 2.5 * more }
@@ -277,7 +303,7 @@
             out.push((x: x, y: at * 1mm, w: if g.b == g.a + 1 and one.alone { FULL } else { COL }, body: one.body))
             at += one.h
           }
-          grown = calc.max(grown, gaps(a, b) * more + if large { growth-of(a, b) } else { 0 })
+          grown = calc.max(grown, gaps(a, b) * more + if "was" in g { long(a, b) + growth-of(a, b) - g.was } else { 0 })
         }
         down += grown
       }
@@ -359,7 +385,7 @@
     let above = block(width: FULL, {
       set par(leading: 0.28em, spacing: 0pt)
       text(size: 11pt, weight: 700, fill: c, name)
-      v(if tall-book.get() { 9mm } else { 5mm })
+      v(under-label(if tall-book.get() { 9mm } else { 5mm }, 44pt, title))
       show heading: it => big-type(44pt, fill: c, it.body)
       heading(level: 1, title)
       v(5mm)
@@ -386,7 +412,7 @@
 #let tint(i, c) = (soft, pale(c, 9%), rgb("#F8F6F1"), pale(c, 16%)).at(calc.rem(i, 4))
 // A person without a drawing gets a quiet outline.
 #let face(p, i, c, size: 13mm, flip: false) = box(width: size, height: size, radius: 50%, clip: true, fill: if p.face != none { white } else { tint(i, c) }, stroke: 0.8pt + ink, scale(x: if flip { -100% } else { 100% }, image(if p.face != none { p.face } else { "icons/person.svg" }, width: size, height: size, fit: "cover")))
-#let glosses(xs) = { set text(size: 7.9pt); set par(leading: 0.45em); xs.map(x => box[#text(weight: 700, x.at(0)) #text(fill: quiet, x.at(1))]).join([#h(2.2mm) ]) }
+#let glosses(xs, fill: quiet) = { set text(size: 7.9pt); set par(leading: 0.45em); xs.map(x => box[#text(weight: 700, x.at(0)) #text(fill: fill, x.at(1))]).join([#h(2.2mm) ]) }
 #let bubble(l, people, first) = context {
   let p = people.at(l.person); let i = l.person; let c = accent.get(); let left-side = i == first; let fill = tint(i, c)
   let say(..x) = block(..x, fill: fill, radius: 1.6mm, inset: (x: 3.2mm, y: 2.5mm), {
@@ -580,20 +606,38 @@
 // Two cards for two people. Each one sees only one side.
 #let role(items: ()) = context grid(columns: (1fr,) * calc.min(2, items.len()), gutter: GUT, ..items.enumerate().map(((i, x)) => { let c = if calc.even(i) { accent.get() } else { orange }; block(width: 100%, stroke: (top: 1.6pt + c), inset: (top: 2.8mm), { block(below: 2.4mm, big-type(12pt, fill: c, x.at(0))); x.at(1) }) }))
 
+// The rows of a menu, a ticket or a note: a text and its second part, and below them the meaning of a word. A price stands at the right. If a second part is too long for that, the first part is a label and the second part is text beside it.
+#let pairs(rows, size, gap, each: false, quiet: quiet, ..more) = layout(room => {
+  let wide(x) = measure(text(size: size, weight: 600, x)).width
+  let two = rows.filter(r => r.at(1) != []).map(r => (wide(r.at(0)), wide(r.at(1))))
+  let long((a, b)) = a + b + 3mm > room.width and b > 0.4 * room.width
+  let some = two.filter(x => not each or long(x))
+  let label = if two.any(long) { let most = calc.max(..some.map(x => x.at(0))); calc.min(most, calc.max(0.38 * room.width, room.width - 3mm - calc.max(..some.map(x => x.at(1))))) }
+  for r in rows {
+    let beside = label != none and (not each or long((wide(r.at(0)), wide(r.at(1)))))
+    block(above: 0mm, below: gap, {
+      if r.at(1) == [] { text(size: size, weight: 600, r.at(0)) }
+      else { grid(columns: if beside { (label, 1fr) } else { (1fr, auto) }, column-gutter: 3mm, text(size: size, weight: 600, r.at(0)), text(size: size, weight: 600, ..more, r.at(1))) }
+      if r.at(2) != () { block(above: 1.6mm, below: 0mm, text(font: sans, glosses(r.at(2), fill: quiet))) }
+    })
+  }
+})
+
 // Things from life: a sign, a menu, a ticket, a message on a phone.
 #let real(kind: "sign", title: [], rows: ()) = align(center, {
   set par(leading: 0.42em, spacing: 0.6em)
-  let line-of(r, size, ..more) = grid(columns: (1fr, auto), column-gutter: 3mm, text(size: size, weight: 600, r.at(0)), text(size: size, weight: 600, ..more, r.at(1, default: [])))
+  let on-dark = rgb("#DCE6EE")
+  let with-words(body, r) = if r.at(2) == () { body } else { body; block(above: 1.8mm, below: 0mm, glosses(r.at(2), fill: on-dark)) }
   if kind == "sign" { block(fill: rgb("#0B5CAD"), inset: 1.2mm, block(stroke: 1pt + white, inset: (x: 7mm, top: 4.6mm, bottom: 5mm), {
     set text(fill: white)
     if title != [] { block(above: 0mm, below: 4mm, text(size: 8.8pt, title)) }
-    if rows.any(r => r.at(1, default: []) != []) { grid(columns: 2, column-gutter: 8mm, row-gutter: 3mm, align: (left + bottom, right + bottom), ..rows.map(r => if r.at(1) != [] { (text(size: 13pt, weight: 700, r.at(0)), text(size: 11pt, r.at(1))) } else { (grid.cell(colspan: 2, text(size: 13pt, weight: 700, r.at(0))),) }).flatten()) }
-    else { for (i, r) in rows.enumerate() { block(above: 0mm, below: if i + 1 < rows.len() { 3mm } else { 0mm }, text(size: if i == 0 { 16pt } else { 13pt }, weight: 700, r.at(0))) } }
+    if rows.any(r => r.at(1) != []) { grid(columns: 2, column-gutter: 8mm, row-gutter: 3mm, align: (left + bottom, right + bottom), ..rows.map(r => if r.at(1) != [] { (with-words(text(size: 13pt, weight: 700, r.at(0)), r), text(size: 11pt, r.at(1))) } else { (grid.cell(colspan: 2, with-words(text(size: 13pt, weight: 700, r.at(0)), r)),) }).flatten()) }
+    else { for (i, r) in rows.enumerate() { block(above: 0mm, below: if i + 1 < rows.len() { 3mm } else { 0mm }, with-words(text(size: if i == 0 { 16pt } else { 13pt }, weight: 700, r.at(0)), r)) } }
   })) }
-  else if kind == "menu" { block(width: 78mm, fill: rgb("#26352F"), inset: 1.6mm, block(width: 100%, stroke: 0.8pt + rgb("#C9B27A"), inset: 5mm, align(left, { set text(fill: rgb("#fff6e3")); block(below: 4mm, big-type(17pt, fill: sun, title)); for r in rows { block(above: 0mm, below: 2.6mm, line-of(r, 11.4pt, fill: sun)) } }))) }
-  else if kind == "chat" { context block(width: 74mm, radius: 4mm, fill: rgb("#20242A"), inset: (x: 1.8mm, y: 4mm), block(width: 100%, fill: soft, align(left, { block(width: 100%, spacing: 0pt, fill: white, inset: (x: 3.4mm, y: 2.6mm), text(size: 9.6pt, weight: 700, title)); block(width: 100%, inset: 3.4mm, { for r in rows { let mine = r.at(1, default: []) != []; align(if mine { right } else { left }, block(above: 0mm, below: 1.8mm, radius: 1.6mm, fill: if mine { accent.get() } else { white }, inset: (x: 3mm, y: 2.1mm), text(size: 10.4pt, weight: 500, fill: if mine { white } else { ink }, align(left, r.at(0))))) } }) }))) }
-  else if kind == "ticket" { block(width: 80mm, fill: soft, align(left, { block(width: 100%, spacing: 0pt, fill: ink, inset: (x: 5mm, y: 3mm), text(size: 11.4pt, weight: 700, fill: white, title)); block(width: 100%, inset: (x: 5mm, y: 4.4mm), { for r in rows { block(above: 0mm, below: 2.2mm, line-of(r, 11pt)) } }) })) }
-  else { rotate(-1.2deg, block(width: 76mm, fill: rgb("#FFEE9E"), inset: 5.4mm, align(left, { set text(font: hand); if title != [] { block(below: 3.4mm, text(size: 11.4pt, weight: 700, title)) }; for r in rows { block(above: 0mm, below: 2.4mm, line-of(r, 10.4pt)) } }))) }
+  else if kind == "menu" { block(width: 78mm, fill: rgb("#26352F"), inset: 1.6mm, block(width: 100%, stroke: 0.8pt + rgb("#C9B27A"), inset: 5mm, align(left, { set text(fill: rgb("#fff6e3")); block(below: 4mm, big-type(17pt, fill: sun, title)); pairs(rows, 11.4pt, 2.6mm, each: true, quiet: on-dark, fill: sun) }))) }
+  else if kind == "chat" { context block(width: 74mm, radius: 4mm, fill: rgb("#20242A"), inset: (x: 1.8mm, y: 4mm), block(width: 100%, fill: soft, align(left, { block(width: 100%, spacing: 0pt, fill: white, inset: (x: 3.4mm, y: 2.6mm), text(size: 9.6pt, weight: 700, title)); block(width: 100%, inset: 3.4mm, { for r in rows { let mine = r.at(1) != []; align(if mine { right } else { left }, block(above: 0mm, below: 1.8mm, radius: 1.6mm, fill: if mine { accent.get() } else { white }, inset: (x: 3mm, y: 2.1mm), text(size: 10.4pt, weight: 500, fill: if mine { white } else { ink }, align(left, { r.at(0); if r.at(2) != () { block(above: 1.8mm, below: 0mm, glosses(r.at(2), fill: if mine { on-dark } else { quiet })) } })))) } }) }))) }
+  else if kind == "ticket" { block(width: 80mm, fill: soft, align(left, { block(width: 100%, spacing: 0pt, fill: ink, inset: (x: 5mm, y: 3mm), text(size: 11.4pt, weight: 700, fill: white, title)); block(width: 100%, inset: (x: 5mm, y: 4.4mm), pairs(rows, 11pt, 2.2mm)) })) }
+  else { rotate(-1.2deg, block(width: 76mm, fill: rgb("#FFEE9E"), inset: 5.4mm, align(left, { set text(font: hand); if title != [] { block(below: 3.4mm, text(size: 11.4pt, weight: 700, title)) }; pairs(rows, 10.4pt, 2.4mm) }))) }
 })
 
 // Lines to write on. The start of the text helps.
@@ -660,10 +704,47 @@
   (set-on-pages(contents, units, ("wide", "high", "pair", "tight").map(form => some => toc(some, form))) + set-on-pages(people, items, (if items.len() < 5 { ("one",) } + ("large", "middle", "small")).map(form => some => cast(some, form: form)))).join(pagebreak())
 }
 #let part(body) = { show heading: it => context big-type(26pt, fill: accent.get(), it.body); block(below: 6mm, heading(level: 1, body)) }
-#let answers(title: [], items: ()) = block(breakable: false, above: 3.6mm, below: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
-#let wordlist(items: ()) = {
-  set text(size: 8.6pt); set par(leading: 0.42em)
-  let k = calc.max(1, calc.ceil(items.len() / 4))
-  let entry(x) = block(above: 0mm, below: 1.9mm, breakable: false, { text(weight: 700, size: 9.4pt, x.at(0)); if x.at(1) != [] { h(1mm); text(fill: quiet, x.at(1)) }; for (i, (m, u)) in x.at(2).enumerate() { if i > 0 [;]; h(1.4mm); m; h(1.4mm); context text(size: 7.4pt, weight: 700, fill: accent.get(), u) } })
-  if items.len() < 200 { grid(columns: (1fr,) * 4, column-gutter: 5mm, ..items.chunks(k).map(c => c.map(entry).join())) } else { columns(4, gutter: 5mm, items.map(entry).join()) }
+#let answers(title: [], items: ()) = block(breakable: false, spacing: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
+// Short texts in columns of equal width, each text as (gap above it, body). They fill the columns of a page before they go on to the next page, and on the last page the columns are equal. `from` is the height that the first page has used already. It gives the pages, and the height that the last one has used. Use it in a context.
+#let in-columns(k, gutter, from, xs) = {
+  let wide = (FULL - gutter * (k - 1)) / k; let many = xs.len()
+  let high = xs.map(x => measure(block(width: wide, x.at(1))).height)
+  // The ends of the columns that start at text i, and the height of the highest one, if each column has this room.
+  let fill(i, room) = {
+    let (ends, most) = ((), 0mm)
+    while ends.len() < k {
+      let start = i; let used = 0mm
+      while i < many and (i == start or used + xs.at(i).at(0) + high.at(i) <= room) { used += high.at(i) + if i == start { 0mm } else { xs.at(i).at(0) }; i += 1 }
+      ends.push(i); most = calc.max(most, used)
+    }
+    (ends, most)
+  }
+  let (pages, i, room, used) = ((), 0, AREA - from, from)
+  while i < many {
+    let (ends, most) = fill(i, room)
+    if ends.last() == many {
+      let (low, top) = (0mm, room)
+      for _ in range(14) { let half = (low + top) / 2; if fill(i, half).at(0).last() == many { top = half } else { low = half } }
+      (ends, most) = fill(i, top)
+    }
+    pages.push(grid(columns: (wide,) * k, column-gutter: gutter, ..(i, ..ends.slice(0, k - 1)).zip(ends).map(((a, b)) => stack(..range(a, b).map(n => { if n > a { v(xs.at(n).at(0)) }; block(width: 100%, xs.at(n).at(1)) })))))
+    i = ends.last(); used = most + if pages.len() == 1 { from } else { 0mm }; room = AREA
+  }
+  (pages.join(pagebreak()), used)
+}
+
+// The end of the book: the key in three columns, the list of all words in four, and a last part. A part starts on the page of the part before it if that page is nearly empty, or if the whole part has room there. It measures all parts, and does not ask for a place, because the numbers of the pages need the rounds of Typst.
+#let back-pages(key: [], answers: (), words: [], items: (), last) = context {
+  let low(body) = block(width: FULL, spacing: 0mm, { body; v(6mm) })
+  let high(body) = measure(block(width: FULL, body)).height
+  let small(body) = { set text(size: 8.6pt); body }
+  let word(x) = { set par(leading: 0.42em); text(weight: 700, size: 9.4pt, x.at(0)); if x.at(1) != [] { h(1mm); text(fill: quiet, x.at(1)) }; for (i, (m, u)) in x.at(2).enumerate() { if i > 0 [;]; h(1.4mm); m; h(1.4mm); context text(size: 7.4pt, weight: 700, fill: accent.get(), u) } }
+  let y = 0mm
+  for (k, gutter, head, xs) in ((3, 6mm, key, answers), (4, 5mm, words, items.map(x => (1.9mm, word(x))))) {
+    if y > 0mm { if y < AREA * 0.4 { y += 12mm; v(12mm) } else { y = 0mm; pagebreak() } }
+    let (pages, used) = in-columns(k, gutter, y + high(low(head)), xs.map(x => (x.at(0), small(x.at(1)))))
+    low(head); pages; y = used
+  }
+  if last != [] { if y + 12mm + high(last) < AREA { v(12mm) } else { pagebreak() } }
+  last
 }

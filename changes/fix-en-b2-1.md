@@ -1,1 +1,0 @@
-- Fixed: 17 points from a second reading of units 1 to 12 of the first English B2 book, in the versions for Vietnamese and for Chinese speakers: American words (*weigh the pros and cons*, *sick*, *three feet high*), one year in the story of Joan, a meeting that never came, and clearer rules for *had been doing* and *couldn't have*.

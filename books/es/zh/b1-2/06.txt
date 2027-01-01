@@ -1,0 +1,75 @@
+Ôn tập bài 1 đến 5:… => 复习第 1 到 5 课：一行字，等了三十年
+phỏng vấn một người… => 采访一个人，一直问到故事出来
+đọc một truyện ngắn… => 读一篇短故事，找到线索
+kể chuyện với các mẫu… => 用第 1 到 5 课的句型讲一个故事
+Tôi ở lại, dù tôi lạnh. => 我留下，虽然我冷。
+Hợp đồng hết hạn khi nào? => 合同什么时候到期？
+Tôi đang chán. => 我觉得很无聊。
+Đừng chế giễu tôi. => 别取笑我。
+Ông Eusebio, ông mang… => Eusebio 先生，您带了什么？
+Tất cả câu đố của đài.… => 电台所有的谜语。我每天晚上都记下来，有日期，有钟点。
+ghi lại => 记下来
+Ông sưu tầm từ bao giờ ạ? => 您从什么时候起收集的？
+sưu tầm => 收集
+Từ khi có cái máy thu.… => 从我有收音机那天起。八点整，我就调到那个台。
+máy => 机器
+dò đài => 调台
+Ông không bỏ buổi nào ạ? => 您一次也没缺过？
+Một lần. Tôi cưới vợ. => 缺过一次。我结婚。
+Thế lúc nào ông cũng… => 您每次都知道答案吗？
+Gần như không bao giờ.… => 差不多没有一次知道。可我不认输。他们总是说：“答案，明天揭晓。”
+chịu thua => 认输
+Ông còn thiếu mấy câu ạ? => 您还差几个？
+Một. Câu cuối cùng.… => 一个。最后一个。电台关了，这一行到现在还空着。
+dòng kẻ => （本子上的）一行
+trang bìa => 封面
+nắp; bìa cứng => 盖子；硬封皮
+nắp; bìa cứng => 盖子
+thuộc lòng => 背下来，凭记忆
+thuộc lòng => 背下来
+cái máy => 机器，收音机
+cái máy => 机器
+sự trùng hợp => 巧合
+trung thành => 忠实的
+sốt ruột => 着急的，没耐心的
+hy vọng => 希望
+(giới từ) => （小词）
+đêm ấy => 那个晚上
+*Ya que* => *Ya que* / *Aunque*
+Ông đọc cho chúng cháu… => 请给我们念念，好吗？
+Tôi thuộc lòng rồi.… => 我背得出来。“人人都等我。我每次都到。等我到了，我已经换了名字。”
+Tàu hỏa. => 火车。
+Tàu đâu phải lần nào… => 火车可不是每次都到。那它到了以后叫什么呀？
+Cái đó họ không nói, cháu ạ. => 这个他们没说，小姑娘。
+Hôm nay! Nó tên là… => 今天！它叫今天！
+Ngày mai... Là cuốn… => 明天……就是那盘磁带！那个人说的是答案！
+Trùng hợp ghê. => 真巧。
+Hay quá! Thế là xong!… => 太好了！行了！磁带可以收起来了！
+Này ông, tôi quen giọng… => 先生，您的声音我认识。您从前是不是在电台工作？
+Mai mình nói chuyện. => 明天聊。
+trò chuyện => 聊天
+Una adivinanza va despacio.… => Una adivinanza va despacio. En *siempre* la *p* y la *r* van juntas.
+"Ông ghi lại từ bao giờ ạ?" => “您从什么时候起记下来的？”
+"Vì sao ông không chịu thua?" => “您那时候为什么没认输？”
+"Ông đọc câu đố cho… => “从前，您把谜语念给谁听？”
+Một từ và một tiếng động => 一个词，一个响声
+nghĩa trang => 墓地
+rỗng => 空心的
+Hãy để ý trang bìa. => 你留心看那个封面。
+Tôi gia hạn, dù điều… => 我续签，虽然这个条款模棱两可。
+Ai cũng sốt ruột vì… => 大家都因为比赛很着急。
+*Desde que tengo ocho… => *Desde que tengo nueve años guardo boletos de tren. Los primeros eran rosas, y los otros, azules. Ahora ya no hay boletos: el tren está en el teléfono. Los guardaba para mi papá, que trabajaba lejos. En cada uno apuntaba cuántos días faltaban para verlo. Ayer mi esposo los puso en orden. "Falta uno", me dijo. Ese fue el viaje en el que él regresó.*
+**Tục ngữ Tây Ban Nha:… => **西班牙语有句老话：*No dejes para mañana lo que puedas hacer hoy*，今天能做的事，别留到明天。** 明朝的钱福写过一首《明日歌》：“明日复明日，明日何其多？”两边的话，Fermín 先生都没听。
+Wikiquote, [Mañana… => Wikiquote，[Mañana (futuro)](https://es.wikiquote.org/wiki/Ma%C3%B1ana_%28futuro%29)。维基文库，[明日歌](https://zh.wikisource.org/wiki/明日歌)。
+
+@ core p 4, mistake 1
+
+@ p 2
+每句话缺一块“接头”。先读完整句，再选。
+
+@ mistake 1
+::: mistake
+no: Escucho la radio desde treinta años.
+why: 有多久了，要说 *desde hace*。
+yes: Escucho la radio desde hace treinta años.
+:::

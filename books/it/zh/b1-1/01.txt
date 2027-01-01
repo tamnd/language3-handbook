@@ -1,0 +1,72 @@
+Say what you think, and why => 说出你的看法，再说为什么
+follow a talk in which… => 五个人乱猜，你也跟得上
+say what you think… => 说出你怎么想，有多大把握
+read a page of a film script => 读一页电影剧本
+Every evening a man buys… => 有个男人每天晚上买两张电影票，然后一个人进场。第二张是给谁的？
+The letter from Rome:… => 罗马来的信：少了哪一页？
+Carmela's answer to… => 不管问什么，Carmela 都这么回答。
+You have read three… => 你已经读了三页。
+Give your view on the… => 你觉得伯爵的帽子怎么样？
+*Ogni sera un uomo… => un uomo = 一个男人; da solo = 一个人，独自
+*È un mistero, per… => un anno intero = 整整一年
+*Per me sono due ladri.… => un ladro = 小偷; rubare = 偷
+the plot => 情节
+(pehr-soh-NAHD-joh) => (per-so-NAJ-jo)
+the character => 人物，角色
+the line => 行，一行字
+to tear, to tear out => 撕，撕下来
+halfway, half => 半截，到一半
+the customer => 顾客
+(skoh-noh-SHOO-toh) => (sko-no-SHU-to)
+the stranger => 陌生人
+(MOH-lyeh) => (MO-lie)
+is => 是
+the wife => 妻子
+(VEH-doh-voh) => (VE-do-vo)
+widowed => 丧偶的
+curious; strange => 好奇的；奇怪的
+the reason => 理由，原因
+the mystery => 谜
+the doubt => 疑问
+sure, convinced => 深信不疑的
+to seem => 好像，看起来
+to suspect => 怀疑（某人）
+I think => 我觉得
+that => （连接两句）
+it's => 是
+for his wife => 给妻子的
+*È* knows. *Sia* only thinks. => 知道，用 *è*。只是觉得，用 *sia*。
+I think you're right. => 我觉得你说得对。
+I think I'm right. => 我觉得我自己是对的。
+*Il personaggio non ha neanche un nome.* => il personaggio = 人物; neanche un nome = 连名字都没有
+*È vedovo. Ne sono convinta!* => vedovo = 死了妻子的; ne sono convinta = 这个我敢肯定
+*Io sospetto di lui.* => sospetto di lui = 我怀疑他
+*Recito io!… => recito io = 我来演
+*Un cliente così non… => un cliente così = 这样的顾客
+No pause inside a group. => 中文一个字一个字地念。意大利语这里要一口气连下去，中间不停。
+One is for the hat => 一张给帽子
+a dog => 一条狗
+sold => 卖掉了
+just like that => 一字不差
+I think the character… => 我觉得这个人物死了妻子。
+Somebody has torn out… => 有人把最后一页撕掉了。
+I've already told him… => 我已经跟他说了我会来。
+We were waiting when… => 我们正等着，就下起雨来了。
+A song about *sia* => 一首唱 *sia* 的歌
+In 2018 a former maths… => 2018 年，一位当过数学老师的歌手在圣雷莫音乐节的新人组拿了第四名。他那首歌就叫 *Il congiuntivo*，唱的正是你刚学的这种动词形式。
+say what I think => 说我的看法
+say how sure I am => 说我有多大把握
+talk about a doubt => 说我有疑问
+Wikipedia, [Lorenzo Baglioni](https://it.wikipedia.org/wiki/Lorenzo_Baglioni). => 意大利语维基百科：[Lorenzo Baglioni](https://it.wikipedia.org/wiki/Lorenzo_Baglioni).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Penso è vedovo.
+yes: Penso che sia vedovo.
+why: 中文说“我觉得他……”，后面直接往下说。意大利语中间要有 *che*，后面的动词用 *sia*。
+:::
+
+@ after mistake 1
+跟朋友说话，有人也说 *penso che è*。写的时候别这么写。
