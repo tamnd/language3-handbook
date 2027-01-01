@@ -1,0 +1,1 @@
+- Fixed: French A2 for English speakers, units 7 to 24, after a second reading: a recipe that forgot to cook the fish, the rule for the future, the rules for *y*, *qui* and *que*, exercises with two right answers, and *petit déjeuner* without a hyphen.

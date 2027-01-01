@@ -35,3 +35,6 @@ people:
   doctora: {name: La doctora, age: 36, voice: f1, about: "Fermín 的医生。病人她治得好，Ofelia 的嗓门她还没治好。"}
   rocio: {name: Rocío, age: 41, voice: f1, about: "马德里的演员。她半夜吃晚饭，还嫌早。"}
   maestra: {name: La maestra Ríos, age: 39, voice: f3, about: "配音学校的老师。她先改，然后才听。"}
+  plomero: {name: El plomero, age: 50, voice: m1, about: "水管工。哪根水管破了，他都找得到。墙是谁的，他可不知道。"}
+  paz: {name: Señora Paz, age: 63, voice: f3, about: "两家店的房东。*Paz* 是“安宁”的意思。安宁，她找了很久。"}
+  jefe: {name: Señor Luna, age: 58, voice: m1, about: "录音棚的老板。他给电影录安静，所以话越少越好。"}

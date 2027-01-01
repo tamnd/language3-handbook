@@ -1,1 +1,0 @@
-- Fixed: Units 13 to 18 of the second Spanish book (A2) for Vietnamese and for Chinese speakers after a second reading. *Se rio* now has no accent in any unit, more keys show a second right answer, and the learner finds the clue of the long *N* without help.
