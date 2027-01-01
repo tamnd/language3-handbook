@@ -1,0 +1,1 @@
+- Changed: The Chinese book "怎样学习一门语言" is new, and all three books have the new form now. It is a text for Chinese readers and not a translation: Tom orders a bowl of sugar, a poem of Li Bai goes backwards, and the old Chinese words open Vietnamese, Japanese and Korean.
