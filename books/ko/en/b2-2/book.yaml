@@ -26,3 +26,4 @@ people:
   radio: {name: 라디오, voice: f4}
   lawyer: {name: 변호사, age: 38, voice: f2, about: "구청에서 무료로 상담해요. 제일 많이 쓰는 말은 “보통은”이에요."}
   mun: {name: 문 사장님, age: 63, voice: m1, about: "언덕 아래에서 문구점을 해요. 아버지가 쓰시던 만년필은 팔지 않아요."}
+  mikyung: {name: 미경 씨, age: 60, voice: f4, about: "구청에서 청소해요. 어머니의 편지를 먼저 혼자 읽고 싶어 해요."}
