@@ -1,0 +1,23 @@
+id: km/word-cheung
+file: word-cheung.svg
+title: 'Phosphor: footprints'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: footprints.'
+  vi: 'Biểu tượng: dấu chân.'
+  zh: 图标：脚印。
+people: 'no'
+language: km
+role: icon
+sha256: 88e22adbdb037abf4312f78789b2efe8b01884de6f73e1989f0291d2ce8ef69c
+retrieved: '2027-01-01'
