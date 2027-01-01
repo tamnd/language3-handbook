@@ -1,1 +1,0 @@
-- Added: units 7 to 12 of the second Portuguese book for English speakers: two pasts in one story, saying what one thinks, what people say and what a school writes, a recipe, *me* and *lhe* at the nurse, and a review with a test. Two new people come in: Vera of the fire brigade and Jaqueline, now a nurse.

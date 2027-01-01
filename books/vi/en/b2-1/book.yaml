@@ -1,0 +1,23 @@
+name: vi-from-en-b2-1
+target: vi
+learner: en
+level: B2
+own_name: Tiếng Việt
+title: Vietnamese for English speakers
+subtitle: Word for word
+state: draft
+cover: cover
+people:
+  anna: {name: Anna, age: 30, voice: f1, about: "She came from England and stayed. She has learned to say what she thinks. Now her work is to say what other people think, and nothing more."}
+  tu: {name: Cô Tư, age: 57, voice: f3, about: "She sells bread at the new wall. She asks everybody where they go, and she says *À không!* when a question comes back."}
+  duy: {name: Duy, age: 33, voice: m2, about: "He speaks for the company. His shirt is always clean, and he never sits down to eat. One day somebody asks him why."}
+  minh: {name: Minh, age: 41, voice: m1, about: "He has the only café in the alley. Now somebody wants to open eleven more, and he counts faster than before."}
+  bay: {name: Chú Bảy, age: 59, voice: m1, about: "He loves an argument more than a football match. He can speak for each side, and he forgets to stop."}
+  thu: {name: Chị Thu, age: 45, voice: f3}
+  hanh: {name: Chị Hạnh, age: 39, voice: f1, about: "She is married to Minh, and Mét is their second daughter. She reads best at three in the morning, because nobody lets her sleep."}
+  maiuc: {name: Mai, age: 31, voice: f2, about: "Her card says May. She does business in fast English, and she has the Vietnamese of one kitchen in Australia. So she calls herself *con* before everybody."}
+  hoa: {name: Hoa, age: 36, voice: f3, about: "She loves rules, tables and coloured pens. When a rule is beautiful, she reads it aloud."}
+  ben: {name: Ben, age: 23, voice: m1, about: "He asks what the others only think. That helps more often than it hurts."}
+  hai: {name: Bác Hai, age: 61, voice: m1, about: "The brother of cô Tư. He speaks as people speak in the north, and he needs few words."}
+  tram: {name: Trâm, age: 27, voice: f2, about: "She rents a room at chú Bảy's and works with numbers. She draws what the others have left out."}
+  thay: {name: Thầy Phong, age: 45, voice: m2, about: "The teacher of the school. He carries a round table to the alley and does not say what he thinks himself."}
