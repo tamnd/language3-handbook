@@ -1,0 +1,86 @@
+Report an accident,… => Báo cáo một tai nạn, và nói về việc đã không xảy ra
+say what happened,… => kể chuyện đã xảy ra theo đúng thứ tự
+say what you would… => nói lẽ ra mình đã làm gì
+understand what a hospital… => hiểu bệnh viện muốn biết điều gì
+You stand in front… => Bạn đứng run trước đông người nghe.
+The music was loud.… => Nhạc vừa to. Giờ thì im lặng.
+The more you read,… => Bạn càng đọc càng biết ít đi.
+A guest wants to know… => Khách muốn biết nên cư xử ra sao.
+Write, Dev! Report… => Ghi đi, Dev! Báo cáo tai nạn. Có mặt: một người. Và một con chó.
+accident => tai nạn
+Don't move! The ambulance… => Bà đừng cử động! Xe cứu thương đang đến rồi.
+move => cử động
+ambulance => xe cứu thương
+Point one. I looked… => Mục một. Tôi nhìn con chó mà không nhìn vỉa hè.
+pavement => vỉa hè
+Point two. I slipped… => Mục hai. Tôi trượt trên băng. Có cái gì kêu rắc. Không phải sách.
+slip => trượt
+ice => băng
+crack => kêu rắc
+If you had called me,… => Nếu lúc ấy bà gọi cháu thì cháu đã bê sách giúp bà rồi!
+And now you would be… => Và bây giờ người nằm đây là anh. Mục ba: con chó vô tội.
+innocent => vô tội
+Helen is bringing tea. => Cô Helen đang mang trà ra đấy ạ.
+No tea! There may be… => Không trà gì hết! Có khi bà phải mổ đấy.
+operation => ca mổ
+Point four: no tea.… => Mục bốn: không trà. Gạch dưới câu ấy hai lần.
+underline => gạch dưới
+slide, slip => trượt
+a wound => vết thương
+bleed => chảy máu
+a bone => cái xương
+an ambulance => xe cứu thương
+a hospital => bệnh viện
+a nurse => y tá, điều dưỡng
+be on duty => trực, làm ca trực
+an operation => ca mổ
+a sticking plaster => băng dán vết thương
+plaster => thạch cao, bó bột
+a stick => cái gậy
+go to bed => đi nằm, lên giường ngủ
+if I => nếu tôi
+had seen => đã nhìn thấy
+the ice => băng
+*Vidus* alone shows… => *Vidus* đứng một mình thì không rõ thời gian. *Estus vidinta* cho biết cơ hội đã qua mất rồi.
+Walter, you are freezing!… => Ông Walter, ông lạnh cóng rồi kìa! Áo khoác của ông đâu?
+be freezing => lạnh cóng
+On seat fourteen. Others… => Ở ghế mười bốn. Người khác cần nó hơn.
+How is Edith? => Bà Edith thế nào rồi ạ?
+The operation ended… => Mổ xong lúc bốn giờ mười. Chân bó bột rồi.
+Did she say anything to you? => Bà ấy có nói gì với ông không?
+That I need a coat. => Rằng tôi cần một cái áo khoác.
+And you, to her? => Còn ông, ông nói gì với bà ấy?
+No. If I had said it,… => Không nói gì. Nếu tôi nói ra thì bà ấy đã ghi lại rồi.
+note down => ghi lại
+We all know. => Chúng tôi biết hết cả rồi.
+I know that you know.… => Tôi biết là mọi người biết. Mấy cái thìa kêu to lắm. Nhưng không ai đi nói điều đó với một người phụ nữ không thể bỏ đi được.
+*Gl*, *gr*, *kr*: go… => *Gl*, *gr*, *kr*: đi thẳng sang chữ thứ hai, không thêm nguyên âm.
+Your friend has cut… => Bạn của bạn bị đứt tay. Đưa cho bạn ấy thứ gì đó.
+Somebody is lying on… => Có người nằm trên vỉa hè. Gọi Dev.
+The night duty => Ca trực đêm
+medicine => thuốc
+get well again => khỏi bệnh
+foot => bàn chân
+blanket => chăn
+carefully => cẩn thận, nhẹ nhàng
+*Legu la rakonton denove*,… => *Legu la rakonton denove*, trong một phút.
+If the storm had stopped,… => Nếu cơn bão đã ngừng thì chúng tôi đã bay rồi.
+The nurse on duty was… => Người y tá đang trực tán gẫu trước bệnh viện.
+After the speech she… => Đọc diễn văn xong, bà ấy đi nằm ngay.
+The fisherman needs… => Người đánh cá cần cái gậy, không cần lời khen.
+*Se la ŝtormo estus… => *Se la ŝtormo estus ĉesinta, ni estus flugintaj.* (*ni* là số nhiều nên có *-j*)
+No tea => Không trà
+The health service… => Khi nghi bị gãy chân, cơ quan y tế của Anh khuyên: đừng cử động chân ấy, lấy chăn kê đỡ rồi tìm người cấp cứu. Đừng ăn uống gì, vì có thể phải mổ.
+NHS, [Broken leg](https://www.nhs.uk/conditions/broken-leg/).
+report an accident => báo một tai nạn
+speak of a lost chance => nói về cơ hội đã lỡ
+call for help => gọi người giúp
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Se mi vidis ĝin, mi haltis.
+why: Động từ tiếng Việt không đổi: “nếu thấy thì đã dừng”. Việc không xảy ra cần *estus* và *-inta*.
+yes: Se mi estus vidinta ĝin, mi estus haltinta.
+:::
