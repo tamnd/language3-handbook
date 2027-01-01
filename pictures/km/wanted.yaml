@@ -1,0 +1,3 @@
+# The pictures that the lessons of this language ask for. `show` says what one sees.
+face-motodup: {show: "a drawn man of 40, Khmer, a cap, a small moustache, sits on a small motorbike, one hand points round the corner", search: [drawing]}
+face-doctor: {show: "a drawn man of 45, Khmer, a white doctor's coat, round glasses, a small notebook in his hand, a calm tired look", search: [drawing]}
