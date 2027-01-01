@@ -90,3 +90,5 @@ word-hakushu: {show: "an icon: a hand", search: [icon]}
 word-jisho: {show: "an icon: an open book", search: [icon]}
 word-soba: {show: "an icon: a hot bowl of soup", search: [icon]}
 word-kane: {show: "an icon: a bell", search: [icon]}
+word-marui: {show: "an icon: a football", search: [icon]}
+word-karui: {show: "an icon: a leaf", search: [icon]}

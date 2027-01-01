@@ -288,7 +288,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{夜|よる}の{一時|いちじ}, {筆|ふで}, {掃除|そうじ}, {空|そら}, {待|ま}ちます, {寝|ね}ます*, the night of unit 18.
 - Surprise: Mr Mori says that he gave a promise 45 years ago. Mrs Tanaka: *{知|し}っていましたよ。{待|ま}っていました。* And Emma sees how he writes the date under the picture: the signs of the guest book.
 
-### 22. {一番|いちばん}{大|おお}きい{海|うみ}
+### 22. {一番|いちばん}{大|おお}きい{海|うみ} (written)
 
 - Scene: January. The bath opens again, on four days of the week. The men see their wall for the first time, and the women want to see it too.
 - Pattern: *{一番|いちばん}, ...ほど ...ません, {同|おな}じ.*
