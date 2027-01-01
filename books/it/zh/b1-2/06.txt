@@ -1,7 +1,7 @@
-A name is found, and… => 找到一个名字，第 1 到第 5 单元又回来了
+A name is found, and… => 找到一个名字，第 1 到第 5 课又回来了
 tell how a secret was… => 讲一个秘密是怎么被发现的
 solve a small riddle… => 细细读，解开一个小谜题
-use units 1 to 5 in… => 在一次谈话里用上第 1 到第 5 单元
+use units 1 to 5 in… => 在一次谈话里用上第 1 到第 5 课
 It'd be better to wait. => 最好等一等。
 I've got a form to… => 我有一张表要填。
 Anyway, never mind! => 反正，算了吧！
