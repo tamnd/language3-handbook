@@ -18,3 +18,5 @@ people:
   kowalski: {name: Herr Kowalski, age: 64, voice: m1, about: "The master baker, from Poznań in Poland. Three nights a week. He answers exactly what you asked. He also knows what you did not ask."}
   emil: {name: Emil, age: 8, voice: m3, about: "Jana's son. He counts, he corrects, and he goes to bed when he knows too much."}
   berger: {name: Frau Berger, age: 77, voice: f3, about: "She has bought her bread here for fifty years. She sees everything, and she says it when somebody asks."}
+  ionut: {name: Ionuț, age: 52, voice: m2, about: "A builder from Sibiu in Romania. He repairs everything, also what is not broken."}
+  tarek: {name: Tarek, age: 26, voice: m4, about: "Tarek Nasser from Halle, a courier on a bicycle. He laughs a lot, and since Monday with his mouth shut."}
