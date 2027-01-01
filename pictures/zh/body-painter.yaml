@@ -1,0 +1,32 @@
+id: zh/body-painter
+file: body-painter.svg
+title: 'Notionists: the painter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of paint spots; own drawing of a paint brush
+width: 1349
+height: 1465
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the painter: a young woman with black hair in a high tail, a band in it, a sweater with paint on it and a brush behind her ear.'
+  vi: 'Hình vẽ nét cô họa sĩ: cô gái trẻ, tóc đen buộc cao, cài băng đô, áo nỉ dính màu, cài cọ vẽ bên tai.'
+  zh: 画家（线条画）：年轻女人，黑发高高扎起，系着发带，连帽衫上沾着颜料，耳边别着画笔。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '46'
+  body: '23'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 4fe16ec031e7426f48d343f8117bb33186a33c624ad9fd29e3fdfa07a8520244
+retrieved: '2027-01-01'

@@ -1,6 +1,6 @@
 # The third German book: Gut aufgehoben
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *Zu wenig Salz*. Units 1 to 12 are written. The place, the kind of German, the three signs and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *Zu wenig Salz*. All 18 units are written. The place, the kind of German, the three signs and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
 
 Level B1 has 36 units in two books, `b1-1`, *Gut aufgehoben*, and `b1-2`, which has no title yet. This file plans only `b1-1`. The last section says what is left for `b1-2`.
 
@@ -14,7 +14,7 @@ Number 42 is of salt dough. For years it lay in the window of the old bakery, an
 
 **The truth about the sale.** Mai sold it. She knows it from the first page and does not say it. The night before she took the salt alone for the first time, and it was right. Now she is afraid to lose that.
 
-**The truth about the loaf.** It is hollow, and a letter is in it. In the spring of the year in which Lotte went, Helga took the examination for master bakers. The answer never came, she says: *Es wurde nie ein Brief geschickt.* It did come, and Lotte opened it. Helga had passed. Lotte hid it in the loaf, for a surprise at the supper table, as she told herself. But a master would stay in Leipzig for ever, and Lotte wanted to go. At supper they had their quarrel. So Helga believes for 35 years that she has failed, and she has never asked at the office. And because the bakery needed a master, one came from Poznań. He has been there for 34 years.
+**The truth about the loaf.** It is hollow, and a letter is in it. In the spring of the year in which Lotte went, Helga took the examination for master bakers. The answer never came, she says: *Es wurde nie ein Brief geschickt.* It did come, and Lotte opened it. Helga had passed. Lotte hid it in the loaf, for a surprise at the supper table, as she told herself. But a master would stay in Leipzig for ever, and Lotte wanted to go. At supper they had their quarrel. So Helga believes for 36 years that she has failed, and she has never asked at the office. And because the bakery needed a master, one came from Poznań. He has been there for 34 years.
 
 In the first book people did not ask. In the second one they were sure. In this one everybody tells what happened, and **nobody says who did it**. German has a fine tool for this, and the book teaches it: the passive.
 
@@ -36,6 +36,7 @@ In the first book people did not ask. In the second one they were sure. In this 
 | 11 | Lotte | *Darin wurde etwas versteckt.* | She hid it. |
 | 12 | Frau Wendt | *Die alten Akten wurden alle aufgehoben.* | She has kept them herself, box after box, when others wanted to throw them out. |
 | 13 | Emil | *Im Radio wurde ein Preis versprochen.* | He promised it. |
+| 14 | Mai | *Das wurde nicht erwähnt.* | She knew it and did not say it. |
 
 **Herr Kowalski never lies**, and this is his way to show it: he always says the *von*. *Die Brötchen wurden verbrannt. Von mir.* In unit 2 he stands at the oven and says *Das haben Sie nicht gefragt*, and nobody asks him.
 
@@ -45,7 +46,7 @@ In unit 17 each one says the same sentence again with *ich*. In unit 18 Jana wri
 
 | Lock | What they think | What is true | Shut in | Open in |
 | --- | --- | --- | --- | --- |
-| *Ihr Brot habe ich gut aufgehoben*, in a letter of Herr Brandt | He has cancelled his Friday loaf. | He has number 42. It stands between his cacti. | 6 | 16 |
+| *Den Vertrag für mein Freitagsbrot habe ich aufgehoben*, in a letter of Herr Brandt | He has cancelled his Friday loaf. | He has kept the small contract in a drawer, and number 42 stands between his cacti. Both are in the next line of the letter. | 6 | 16 |
 | *Die alten Akten wurden alle aufgehoben*, says the chamber on the phone | All files are gone. | All files are there. | 12 | 16 |
 | *H. B.* in the list of the food shelf | Hanna, Heike, Hannes | *Hubert Brandt*. For years all have called him *Herr Brandt*, and nobody has asked for his first name. | 5 | 15 |
 
@@ -98,7 +99,7 @@ Never say that something is a clue.
 
 ## The end
 
-Wednesday 10 June. Jana has found a second and a third letter, and now she reads them to the end. They go to Herr Brandt. There stands number 42. *Ich habe es aufgehoben*, he says. *Abgesagt?* asks Mai. He is a patient man. He drops his glove and picks it up. He opens a drawer with forty years of letters. He takes the order for the Friday loaf, which Jana has crossed out. Three times he says the same word. Mai stands still. Then she says: *Die Akten!* and looks for her telephone.
+Wednesday 10 June. Jana has found a second and a third letter, and now she reads them to the end. They go to Herr Brandt. There stands number 42. *Ich habe es aufgehoben*, he says. *Abgesagt?* asks Mai. He is a patient man. He drops his glove and picks it up. He opens a drawer with forty years of letters. He takes the contract for the Friday loaf, one line long, with the name of Jana under it. Three times he says the same word. Mai stands still. Then she says: *Die Akten!* and looks for her telephone.
 
 Friday 19 June. Mai says it first: *Ich war es. Ich habe es verkauft.* *Das weiß ich*, says Tarek. *Ich auch*, says Herr Kowalski. Then one after the other says a sentence with *ich*. Lotte is the last. *Ich habe einen Brief geöffnet, der nicht für mich war. Ich habe ihn aufgehoben, damit du mitkommst. Ohne ein Wort zu sagen.* Helga says nothing and bakes.
 
@@ -108,7 +109,7 @@ Sunday 21 June, the longest day. Number 42 lies on the table, and nobody wants t
 
 Herr Kowalski comes through the shop door, which now opens to the right side. He is on the wrong side of the counter for the first time in 34 years. He sits down. *Wie immer, bitte*, he says. The reader knows this line from the first page of the first book.
 
-Lotte has a ticket for the evening. Her suitcase stands at the door, and it is light now. In the second book Helga shouted two words, *Geh doch!*, and they were enough for 35 years. Now she wipes the table and does not look up. ***Bleib doch.***
+Lotte has a ticket for the evening. Her suitcase stands at the door, and it is light now. In the second book Helga shouted two words, *Geh doch!*, and they were enough for 36 years. Now she wipes the table and does not look up. ***Bleib doch.***
 
 On Monday there is a new sign over the counter, without *Bitte* and without an exclamation mark: ***Hier wird um zwei gebacken. Von Helga Schulz, Lotte Lindner und Mai Nguyen.***
 
@@ -166,7 +167,7 @@ The story runs from Monday 30 March to Monday 22 June. Units 6, 12 and 18 review
 
 The cast keeps its voices: Mai f1, Jana f2, Amara f3, Helga f4, Lotte f5, Herr Kowalski m1, Ionuț and Herr Brandt m2, Emil m3. Helga and Lotte speak with each other in many units, so these two must be easy to tell apart. Tarek needs a fourth male voice. If there is none, he takes m2 and is never in one talk with Ionuț or Herr Brandt. Frau Wendt takes f2 and speaks only with Mai. Doktor Yılmaz takes f4, and Nele f3. The audio tool has no German voices yet. A voice made for the German of Germany must not play Vienna or Zurich.
 
-New faces: Tarek, Hanna, Hannes, the man at the ticket desk (m1, only in unit 7), Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
+New faces: Tarek, Hanna, Hannes, the man at the ticket desk (m1, only in unit 7), Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele, Herr Falk (m2, only in unit 15). Ueli has m1.
 
 ## What units 1 to 6 fixed for the later units
 
@@ -177,9 +178,9 @@ New faces: Tarek, Hanna, Hannes, the man at the ticket desk (m1, only in unit 7)
 - The shop door now opens to the outside, and one must pull. Ionuț did it: *Die Ladentür wurde repariert.*
 - The contract of Tarek ended on Tuesday 31 March. He came on Thursday for his tools, and he looks for something better. The notebook of Mai has the word *aufheben*, without a meaning beside it.
 - The shelf in the yard is Hanna Kern's. Hannes Krüger quarrels with her about bananas. In their street are eleven names with H, and Herr Brandt does not live there. Hannes spoke of *ein Herr, dem immer alles zu weich ist*, and nobody asked for his name. Mai was already at Heike's door.
-- The letter of Herr Brandt stands whole in unit 6. He signs *Ihr Brandt*, without a first name. The loaf stands between cactus 20 and 21, and number 17 has grown. He asks for an answer. Jana has crossed out his Friday loaf, and she never saw the letter itself, only the envelope.
+- The letter of Herr Brandt stands whole in unit 6. He signs *Ihr Brandt*, without a first name. The loaf stands between cactus 20 and 21, and number 17 has grown. He has kept the contract for his Friday loaf. He asks for an answer. Jana has crossed out his Friday loaf, and she never saw the letter itself, only the envelope.
 - Jana must not say *wurde* without *von* about the theft, because she did not do it. She says *jemand*.
-- Voices: Frau Berger and Hanna have f3, as Amara has, and Hannes has m1, as Herr Kowalski has. None of them is in one talk with the other person of that voice.
+- Voices: Frau Berger has f3, as Amara has. Hanna has f2, as Jana has, and Hannes has m2, as Ionuț has. None of them is in one talk with the other person of that voice. So Frau Berger and Hanna can talk together, and Herr Kowalski and Hannes too.
 
 ## What units 7 to 12 fixed for the later units
 
@@ -191,6 +192,15 @@ New faces: Tarek, Hanna, Hannes, the man at the ticket desk (m1, only in unit 7)
 - **Unit 12, Friday 15 May.** The whole call stands on the page. Frau Wendt asks if there is another question, and says *Schade*. Mai says *Weg* and *Ein Satz hat nicht gepasst*, and nobody asks which. Her notebook has *Akten: weg*. Lotte has asked if it was word for word. Jana has heard only *weg*, and Helga offered her coffee. Helga still had *ein bisschen* hope. Lotte did not say that there is another paper.
 - So Mai knows of the loaf, the examination and the call. Helga does not know that the loaf holds anything. Lotte does not know that Mai sold it. Jana does not yet know that Helga is no master, and she must hear it in unit 14 at the latest.
 - The words that lie: *umfahren* has both lives in the story of unit 7. *Durchfallen* has only "to fail" in unit 10, and its other life is free for a joke.
+
+## What units 13 to 18 fixed for the second book
+
+- **Unit 13, Saturday 30 May.** Emil promised *einen Preis* on the radio of Nele, and nobody knew of it. Thirty-one people stood at the door at eleven, in the rain. A brick won, and Ionuț defended it. The prize is rolls for one year, from Jana. Herr Brandt heard the item in the evening and began a letter.
+- **Unit 14, Monday 1 June.** All voted: three for advertising, three for complaining, and Herr Kowalski for butter. Mai knew the disadvantage and did not say it. Ueli asked what Helga wants. Jana knows since this day that Helga is no master. Without a master there is no loan.
+- **Unit 15, Friday 5 June.** Three applied: Herr Falk with his app, a man who wants to sleep at night, and Frau Ritter, who was good and wanted to work without Mai. Jana wrote no. The H is for Hubert.
+- **Unit 16, Wednesday 10 June.** The loaf stood under glass between cactus 20 and 21. Jana wrote *Für immer* under the contract for the Friday loaf. Frau Wendt keeps the files behind her own chair. The copy goes only to the person herself, with a proof of who she is. Mai carried the loaf home, and something like paper moved in it.
+- **Unit 17, night of Friday 19 June.** Each one said it with *ich*. Lotte opened the letter and hid it, *damit du mitkommst*. She has not said what is in it. Helga saw the loaf on the first evening and waited. She has carried the application for the copy in her pocket for nine days. *Kannst du mir verzeihen?* *Frag mich, wenn das Brot fertig ist.*
+- **Unit 18, Sunday 21 and Monday 22 June.** Helga let the loaf fall. The letter has the date 11 May 1990 and the number 42, and it says *bestanden*. Lotte asked again in the evening, and the answer was *Bleib doch.* Herr Kowalski is a regular now and has given the scraper back to Mai. Helga leads the bakehouse for one year, as he did 34 years ago. Number 43 is a new loaf of salt dough by Helga and Lotte. The last line of the book asks: *Helga hat für ein Jahr unterschrieben. Und dann?*
 
 ## Sources, opened in December 2026 and January 2027
 
@@ -204,13 +214,14 @@ New faces: Tarek, Hanna, Hannes, the man at the ticket desk (m1, only in unit 7)
 - **Found things**: Wikipedia, [Fundbüro](https://de.wikipedia.org/wiki/Fundbüro), if unit 2 or 5 needs an office for them.
 - **Units 1 to 6**: Wikipedia, [Präteritum](https://de.wikipedia.org/wiki/Präteritum), [Fahrradhelm](https://de.wikipedia.org/wiki/Fahrradhelm), [Foodsharing.de](https://de.wikipedia.org/wiki/Foodsharing.de) and [Grußformel](https://de.wikipedia.org/wiki/Grußformel_%28Korrespondenz%29).
 - **Units 7 to 12**: Wikipedia, [Heimweh](https://de.wikipedia.org/wiki/Heimweh), [Wilhelm Conrad Röntgen](https://de.wikipedia.org/wiki/Wilhelm_Conrad_Röntgen), [Handwerksmeister](https://de.wikipedia.org/wiki/Handwerksmeister), [Dreikönigskuchen](https://de.wikipedia.org/wiki/Dreikönigskuchen) and [Deutsche Buchstabiertafel](https://de.wikipedia.org/wiki/Deutsche_Buchstabiertafel). DWDS, [durchfallen](https://www.dwds.de/wb/durchfallen). For *unverzüglich*: Bürgerliches Gesetzbuch, [§ 121](https://www.gesetze-im-internet.de/bgb/__121.html). For the back: gesundheitsinformation.de, [Bandscheiben-Operationen](https://www.gesundheitsinformation.de/bandscheiben-operationen.html) and its pages on a slipped disc and on treatment without an operation.
+- **Units 13 to 18**: Wikipedia, [Rundfunkbeitrag](https://de.wikipedia.org/wiki/Rundfunkbeitrag), [Arbeitszeugnis](https://de.wikipedia.org/wiki/Arbeitszeugnis), [Carl Spitzweg](https://de.wikipedia.org/wiki/Carl_Spitzweg) and [Brot und Salz](https://de.wikipedia.org/wiki/Brot_und_Salz). DWDS, [Schuld](https://www.dwds.de/wb/Schuld), [Aufheben](https://www.dwds.de/wb/Aufheben) and [entschuldigen](https://www.dwds.de/wb/etymwb/entschuldigen).
 
 ## To check before writing
 
-- **The book stands or falls with two sentences.** *Ihr Brot habe ich gut aufgehoben* and *Die alten Akten wurden alle aufgehoben* must be natural for "kept", and a learner must be able to take them for "cancelled". An office would perhaps rather say *aufbewahrt*. Frau Wendt speaks on the phone, so the word of daily life is possible. Somebody who grew up with German must hear both.
+- **The book stands or falls with two sentences.** In *Den Vertrag für mein Freitagsbrot habe ich aufgehoben* both readings are usual German: one cancels a contract, and one keeps a paper. It took the place of *Ihr Brot habe ich gut aufgehoben* in January 2027, because *gut* stands only with "kept", and nobody cancels a loaf. *Die alten Akten wurden alle aufgehoben* means "kept" for each person who grew up with German: DWDS has *Akten aufheben* among its examples. That Mai takes it for "cancelled" is her mistake, as she knows one meaning only. An office would perhaps rather say *aufbewahrt*. Frau Wendt speaks on the phone, so the word of daily life is possible.
 - If the chamber of today has the files of examinations from the spring of 1990. We found no source. Ask, or let Frau Wendt say that they were lucky.
 - How an examination for master bakers worked in the GDR, who sent the result, and if it came by post. We have not read about it. Say only *ein Brief* until somebody has.
-- If a loaf of salt dough lasts for 35 years and one journey, and if a letter can lie in it. Lotte put it in after the baking and shut the hole with dough. A baker who makes show loaves must say so.
+- If a loaf of salt dough lasts for 36 years and one journey, and if a letter can lie in it. Lotte put it in after the baking and shut the hole with dough. A baker who makes show loaves must say so.
 - If a woman of 80 can be the head of the workshop for the office. We know of no age limit, but we have not looked for one. She signs for one year, and the next step belongs to `b1-2`.
 - The operation of the back and the weeks after it. Keep to what one says to a doctor and give no advice. Open a medical page for each line.
 - What is paid for a broken tooth, and by whom. Leave it out if there is no source.

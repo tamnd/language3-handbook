@@ -1,6 +1,7 @@
 """Make the course books: one PDF and one EPUB for each folder.
 
 usage: python3 -m press [FOLDER ...] [--out dist]
+       python3 -m press FOLDER --units 7-12 --no-epub      only these units, to look at their pages
 """
 
 import argparse
@@ -42,10 +43,19 @@ def cause_first(diagnostic):
     return "".join(sorted(faults, key=lambda x: x.startswith("error: label ")))
 
 
+def some(text):
+    """The first and the last number of `7-12`, or of `7`."""
+    first, _, last = text.partition("-")
+    return int(first), int(last or first)
+
+
 def make(folder, a):
     import typst
 
     book = Book(folder, a.pictures, a.audio, edition=a.edition, date=a.date)
+    if a.units:
+        first, last = a.units
+        book.lessons = [x for x in book.lessons if first <= x.head["unit"] <= last]
     root = pathlib.Path("build/press") / book.name
     shutil.rmtree(root, ignore_errors=True)
     root.mkdir(parents=True)
@@ -81,6 +91,7 @@ def main():
     p.add_argument("--edition", default="")
     p.add_argument("--date", default="")
     p.add_argument("--no-epub", dest="epub", action="store_false")
+    p.add_argument("--units", type=some, metavar="7-12", help="only these units, to look at a part of a book")
     a = p.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
     folders = a.folder or sorted(x.parent for x in pathlib.Path("books").glob("*/*/*/book.yaml"))

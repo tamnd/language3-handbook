@@ -28,7 +28,8 @@ TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
 FASTER = {"en": r"fast|quick|minute|seconds|without (the|a) (page|book|text)|without looking|by heart|close the book", "vi": r"nhanh|một phút|không nhìn|không xem|gấp sách|giây|thuộc lòng",
           "zh": r"快|分钟|秒|不看|合上书|背出来",
-          "es": r"rápido|deprisa|\ben [\w ]{2,20}(minuto|segundo)s?\b|sin (mirar|parar)|de memoria|cierra el libro"}
+          "es": r"rápido|deprisa|\ben [\w ]{2,20}(minuto|segundo)s?\b|sin (mirar|parar)|de memoria|cierra el libro",
+          "ko": r"빨리|빠르게|\b(\d+|[일이삼사오십]+)분 (안|만)에|\d+초|(책|글)을? (보지 않고|안 보고|덮고)"}
 PHOTO = {"en": r"look at the (photo|picture)|(in|on|from) the (photo|picture)|the (photo|picture) (shows|above|below)", "vi": r"(nhìn|xem|trong) (vào )?(bức |tấm )?(ảnh|tranh|hình)\b", "zh": r"照片|看图|图片"}
 NEVER = {"en": r"learning styles?|like a child learns|the way (a child|children) learns?|\b([abc][12]|fluent)\b[^.]*\bin \w+ weeks", "vi": r"phong cách học|như trẻ (em|con) học|\b[abc][12]\b[^.]*trong \w+ tuần",
          "zh": r"学习风格|像(孩子|小孩|儿童)(一样|那样)学|[a-c][12][^。]*[\d一二三四五六七八九十]+(个星期|周)"}

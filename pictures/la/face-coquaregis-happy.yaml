@@ -1,0 +1,32 @@
+id: la/face-coquaregis-happy
+file: face-coquaregis-happy.svg
+title: 'Notionists: the king''s cook'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age; own drawing of an apron; own drawing of a spoon
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the king''s cook: a strong woman of 55 with black hair in a bun, full cheeks, an apron and a wooden spoon. The face is happy.'
+  vi: 'Hình vẽ nét đầu bếp của vua: người phụ nữ khỏe mạnh 55 tuổi, tóc đen búi, má đầy, đeo tạp dề, có cái thìa gỗ. Vẻ mặt vui.'
+  zh: 国王的厨师（线条画）：五十五岁的强壮女人，黑发盘起，脸颊饱满，围着围裙，带着木勺。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '30'
+  body: tunic
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: e1de21220d13f4ef8be324deccaefdc259e8b1b3c6e1969556ca223776a91437
+retrieved: '2027-01-01'

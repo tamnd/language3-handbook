@@ -1,0 +1,33 @@
+id: eo/face-tibor-surprised
+file: face-tibor-surprised.svg
+title: 'Notionists: Tibor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a card; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Tibor: a man of 52 with flat grey hair, round glasses, a white shirt, a tie and a small paper card. The face is surprised.'
+  vi: 'Hình vẽ nét Tibor: người đàn ông 52 tuổi, tóc hoa râm chải ép, đeo kính tròn, áo sơ mi trắng, thắt cà vạt, cầm một tấm thẻ giấy nhỏ. Vẻ mặt ngạc nhiên.'
+  zh: Tibor（线条画）：五十二岁的男人，灰白头发梳得很平，戴圆眼镜，穿白衬衫，系领带，拿着一张小纸卡。表情惊讶。
+people: 'no'
+language: eo
+role: face
+mood: surprised
+options:
+  hair: '13'
+  body: '19'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 36a1cce9e87197a5a37d94e00b2b210df8d244c3e993d293353727804cd6f47f
+retrieved: '2027-01-01'

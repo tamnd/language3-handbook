@@ -184,6 +184,12 @@ class Method(unittest.TestCase):
             look = method.report(self.book(unit(1).replace(line, text), target="es", level="B2"))[1]
             self.assertEqual(found, not any("getting faster" in x for x in look), text)
 
+    def test_the_line_to_get_faster_is_in_the_language_of_the_book(self):
+        line = "Say the talk again, faster, without the page."
+        for text, found in (("이야기를 2분 안에 다시 읽으세요.", True), ("이야기를 빨리 읽으세요.", True), ("이야기를 다시 읽으세요.", False), ("*빨리* 읽으세요.", False)):
+            look = method.report(self.book(unit(1).replace(line, text), target="ko", level="B2"))[1]
+            self.assertEqual(found, not any("getting faster" in x for x in look), text)
+
     def test_no_photos_and_no_promises(self):
         text = unit(1).replace("::: story Minh | Minh", "::: story Minh | Minh | a-photo").replace("Ask for a drink.\n", "Look at the photo. This fits your learning style.\n")
         faults, look = method.report(self.book(text))

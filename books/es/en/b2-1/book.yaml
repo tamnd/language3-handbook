@@ -34,3 +34,4 @@ people:
   jefe: {name: Señor Luna, age: 59, voice: m1, about: "Es el dueño de Estudio Luna. Colecciona silencios y habla de dos en dos palabras. Tres ya son un discurso."}
   jimena: {name: Jimena, age: 21, voice: f2, about: "Estudia sociología. Tiene una pregunta para cada persona y una tabla para cada pregunta."}
   visitante: {name: Una visitante, age: 51, voice: f1, about: "Vino en autobús para ver a los novios. Del diario lee la primera página y el horóscopo."}
+  nora: {name: Nora, age: 40, voice: f3, about: "Es maestra. Resume cualquier pelea en dos frases, y las dos partes se ofenden un poco."}

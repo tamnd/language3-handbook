@@ -1,1 +1,0 @@
-- Fixed: Vietnamese B2 book one for Chinese speakers, units 1 to 6, after a second reading of the English version: the shared lines are the same again, as the numbers in the table of Duy and the deposit that the company pays.
