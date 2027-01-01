@@ -60,3 +60,4 @@ give the other side => nêu mặt kia của vấn đề
 say what is being done => nói việc gì đang được làm
 ask who is responsible => hỏi ai chịu trách nhiệm
 Wikipedia in Esperanto, [Brazila Esperanto-Ligo](https://eo.wikipedia.org/wiki/Brazila_Esperanto-Ligo). => Wikipedia tiếng Esperanto, [Brazila Esperanto-Ligo](https://eo.wikipedia.org/wiki/Brazila_Esperanto-Ligo).
+own => sở hữu, có
