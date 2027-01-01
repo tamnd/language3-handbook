@@ -155,7 +155,7 @@ Read on 1 January 2027, each with the text around it.
 - **Unit 12.** Petrarch, Letters to friends 24.3 (Verona, 16 June 1345: he is angry) and 24.4 (left bank of the Rhône, 19 December of the same year: he makes peace). In 24.4 he names lost books of Cicero, and he says that the fault lies with careless ages, *incuria*. *Aeternum vale* closes both. Sērus and his letter are ours.
 - **The word of the raven:** *Māter!* (7), *Falsum!* (8), *Solve!* (9), *Aqua!* (10), *Nōndum!* (11), *Valē!* (12).
 - **The guess about the person in the corner:** a son whose mother waits for him (7), a poor man who waits for his beans (8), half a friend (9), somebody who has not paid (10), the guard of the books who looks at your hands (11), Cicero, who waits for his letter (12).
-- **Names in the margin:** Tardus, the messenger (7), Crēdula (8), *Fidēlis crās solvet* (9), Sobrius (10), Mundus, and his thumb on page nine (11), Sērus (12).
+- **Names in the margin:** Tardus, the messenger (7), Crēdula (8), *Fidēlis crās solvet* (9), Sōbrius (10), Mundus, and his thumb on page nine (11), Sērus (12).
 - **Why the last page is missing:** the mother kept it, so that the son comes home for it (7). An angel took it to heaven (8). Half a book is half the price (9). A guest paid with it (10). The mice took it, because of the cheese (11). The writer waits for an answer (12). Sērus puts his letter there, loose, and the book goes to Italy with him.
 
 ## Facts to check before you write

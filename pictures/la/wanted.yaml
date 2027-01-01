@@ -63,3 +63,5 @@ face-credula: {show: "a drawn nun of 24 with a leaf on her veil, a scratched che
 face-serena: {show: "a drawn abbess of 55 with both hands on her cheeks, worried and friendly", search: [drawing]}
 face-fidelis: {show: "a drawn merchant of 35 in a good cloak with one hand on his heart and the other on his empty purse", search: [drawing]}
 face-surdus: {show: "a drawn innkeeper of 55 with very large ears, an apron and a raised eyebrow", search: [drawing]}
+face-sobrius: {show: "a drawn student of 22 with a tonsure, a patched cloak and a lyre on his back", search: [drawing]}
+face-pura: {show: "a drawn landlady of 50 with rolled sleeves, a jug in each hand and an innocent look", search: [drawing]}
