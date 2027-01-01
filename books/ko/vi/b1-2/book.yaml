@@ -24,4 +24,5 @@ people:
   bujang: {name: 부장님, age: 51, voice: m2, about: "Trưởng phòng của Nana ở công ty tàu biển. Hỏi ông chuyện gì ông cũng trả lời bằng thời tiết."}
   eunju: {name: 은주, age: 56, voice: f4, about: "Con gái của dì, viết sách ở Seoul. Chị hứa trả lời trước cuối tháng Năm, và chị rất đúng hẹn, tới từng phút."}
   halmeoni: {name: 국숫집 할머니, age: 86, voice: f4, about: "Chủ quán mì cạnh cây cầu cũ ở Geoje. Nghe chữ đầu tiên là biết khách ăn gì. Thứ bảy, từ hai giờ tới ba giờ, bà không bán."}
+  yeongsun: {name: 영순, age: 86, voice: f4, about: "Bảy mươi bảy năm bà kể chuyện của mình như chuyện một người bạn. Giờ bà nói “tôi”. Bà không cần ai bưng giùm cái nồi."}
   munyeong: {name: 문영, age: 81, voice: m2, about: "Ông Munyeong có mặt trên cầu mỗi ngày đẹp trời. Ông đứng thay người khác được một tiếng, kể cả trong áo khoác mùa đông giữa tháng chín."}
