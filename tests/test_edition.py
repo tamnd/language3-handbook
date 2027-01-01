@@ -4,6 +4,7 @@ import contextlib
 import io
 import os
 import pathlib
+import subprocess
 import tempfile
 import unittest
 
@@ -210,6 +211,26 @@ class Files(unittest.TestCase):
     def test_one_word_by_chance_says_nothing(self):
         needs = edition.Needs({"level": "B1"}, "es", frozenset({"do", "once"}))
         self.assertEqual([needs.string(edition.Cell(x, "f")) for x in ("Son las once de la noche.", "habl**o** ahora", "Once (*una vez*)", "Dilo otra vez, muy despacio. (do it)")], [False, False, True, True])
+
+    def test_a_short_key_with_another_text_behind_it(self):
+        def git(*args):
+            subprocess.run(["git", "-c", "user.name=test", "-c", "user.email=test@example.com", "-c", "commit.gpgsign=false", *args], check=True, capture_output=True)
+        self.merged()
+        git("init", "-q")
+        git("add", ".")
+        git("commit", "-qm", "before")
+        self.assertEqual(list(edition.changed("HEAD")), [])
+        self.write("books/es/en/a1/01.md", CORE.replace("Somebody knocks.", "Nobody knocks.").replace("the house", "the house now"))
+        self.assertEqual(list(edition.changed("HEAD")), [])        # no cell for the key: press.check has the fault
+        self.write("books/es/en/a1/01.md", CORE.replace("Somebody knocks.", "Somebody sings."))
+        fault, = edition.changed("HEAD", [self.folder])
+        self.assertIn("01.txt:4: the core has another text behind Monday. Somebody… now", fault)
+        self.assertTrue(fault.endswith("before: Monday. Somebody knocks.\n    now: Monday. Somebody sings."))
+        for line in ("Monday. Somebody… => Thứ Hai. Có người hát.", "Monday. Somebody sings. => Thứ Hai. Có người gõ cửa."):      # a new string, or the same one with a longer key
+            self.merged(STRINGS.replace("Monday. Somebody… => Thứ Hai. Có người gõ cửa.", line))
+            self.assertEqual(list(edition.changed("HEAD")), [])
+        with self.assertRaises(LessonError):
+            list(edition.changed("nothing"))
 
     def test_one_form_for_a_unit(self):
         self.merged()
