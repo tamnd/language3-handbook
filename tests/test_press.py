@@ -320,12 +320,18 @@ class Pages(unittest.TestCase):
 
     def test_the_word_list_goes_on_in_each_column(self):
         """Each page of the list is full before the next one starts, and its words go down the first column and then down the next."""
-        items = "".join(f'([w{i}#context [#metadata((here().page(), here().position().x.pt(), here().position().y.pt())) <x>]], [], (([{"a long meaning " * (i % 7)}m], "1"),)),' for i in range(300))
-        places = self.typst(f"#conf.update(c => c + (running: [Words]))\n#v(40mm)\n#wordlist(items: ({items}))")
+        items = "".join(f'([#context [#metadata((here().page(), here().position().x.pt(), here().position().y.pt())) <x>]w{i}], [], (([{"a long meaning " * (i % 7)}m], "1"),)),' for i in range(300))
+        answers = '(3mm, [#part[Key] #v(20mm)]),' * 2
+        end = '#context [#metadata(here().page()) <end>] #context [#metadata(counter(page).final().first()) <end>]'
+        code = f"#back-pages(key: [#part[Key]], answers: ({answers}), words: [#part[Words]], items: ({items}))[#part[Last] {end}]"
+        places = self.typst(code)
         self.assertEqual(len(places), 300)
         self.assertEqual(places, sorted(places))
-        for page in {p for p, _, _ in places[:-1]} - {places[-1][0]}:
-            self.assertGreater(len({x for p, x, _ in places if p == page}), 1)
+        self.assertEqual(places[0][0], 1)      # the page of a short key has room for the first words
+        for page in range(2, places[-1][0]):
+            self.assertEqual(len({x for p, x, _ in places if p == page}), 4)
+        self.assertEqual(len({y for p, _, y in places if p == places[-1][0] and y == min(z for q, _, z in places if q == p)}), 1)
+        self.assertEqual(self.typst(code, "<end>"), [places[-1][0]] * 2)
 
     def test_a_heading_keeps_its_weight_for_words_with_stars(self):
         self.assertEqual(self.typst('#let w = context [#metadata(text.weight) <x>]\n#h3[A #t[#w]]\nText #t[#w]'), ["extrabold", "semibold"])

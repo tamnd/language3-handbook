@@ -373,18 +373,15 @@ class Writer:
             out.append(f"#flow(unit: {s(str(u))}, own: {self.x(l['own'])}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in OPEN], u)})")
             out.append("#pagebreak(weak: true)")
         out.append(f"#paint(rgb({s(b.colour)}))\n#conf.update(c => (:))")
-        out.append("#conf.update(c => c + (running: " + self.x(l["key"]) + f"))\n#part({self.x(l['key'])})\n{self.parts(inline(l['key_about']))} {self.parts(inline(l['other']))}\n")
-        out.append("#set text(size: 8.6pt)\n#columns(3, gutter: 6mm)[")
-        last = None
-        for u, title, answers in self.key:
-            if u != last:
-                out.append(f"#h3({self.x(self.unit(u))})")
-                last = u
-            out.append(f"#answers(title: {self.x(title)}, items: {self.list(self.x(re.sub(r'^[0-9]+[.] ', '', a)) for a in answers)})")
-        out.append("]\n#next-part()")
-        out.append(f"#conf.update(c => c + (running: {self.x(l['allwords'])}))\n#part({self.x(l['allwords'])})\n{self.parts(inline(l['wordlist_about']))}\n#wordlist(items: " +
-                   self.list(f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.list(f'({self.x(m)}, {s(str(u))})' for m, u in ms)})" for w, r, ms in b.wordlist()) + ")")
-        out.append(f"#last-part[\n#conf.update(c => c + (running: {self.x(l['about'])}))\n#part({self.x(l['about'])})\n" + "\n\n".join(self.parts(inline(x)) for x in b.about()))
+        part = lambda name, *about: f"[#conf.update(c => c + (running: {self.x(l[name])}))\n#part({self.x(l[name])})\n{' '.join(self.parts(inline(x)) for x in about)}]"
+        answers, last = [], None
+        for u, title, xs in self.key:
+            body = f"answers(title: {self.x(title)}, items: {self.list(self.x(re.sub(r'^[0-9]+[.] ', '', a)) for a in xs)})"
+            answers.append(f"(3.6mm, {body})" if u == last else f"(6mm, [#h3({self.x(self.unit(u))})#{body}])")
+            last = u
+        words = (f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.list(f'({self.x(m)}, {s(str(u))})' for m, u in ms)})" for w, r, ms in b.wordlist())
+        out.append(f"#back-pages(key: {part('key', l['key_about'], l['other'])}, answers: {self.list(answers)}, words: {part('allwords', l['wordlist_about'])}, items: {self.list(words)})[")
+        out.append(f"#conf.update(c => c + (running: {self.x(l['about'])}))\n#part({self.x(l['about'])})\n" + "\n\n".join(self.parts(inline(x)) for x in b.about()))
         if self.sources:
             out.append(f"\n#h3({self.x(l['sources'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(f"*{self.unit(u)}.* " + self.flow(lines, u) for u, lines in self.sources))
         if b.used:

@@ -685,40 +685,47 @@
   (set-on-pages(contents, units, ("wide", "high", "pair", "tight").map(form => some => toc(some, form))) + set-on-pages(people, items, (if items.len() < 5 { ("one",) } + ("large", "middle", "small")).map(form => some => cast(some, form: form)))).join(pagebreak())
 }
 #let part(body) = { show heading: it => context big-type(26pt, fill: accent.get(), it.body); block(below: 6mm, heading(level: 1, body)) }
-// A part at the end of the book starts on the page of the part before it, if that page is nearly empty.
-#let next-part() = context if here().position().y > H * 0.4 { pagebreak(weak: true) } else { v(12mm) }
-#let last-part(body) = context if measure(block(width: FULL, body)).height > AREA * 0.8 { pagebreak(weak: true); body } else { block(above: 12mm, breakable: false, body) }
-#let answers(title: [], items: ()) = block(breakable: false, above: 3.6mm, below: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
-// The list of all words, in four columns. It fills the columns of a page before it goes on to the next page, and on the last page the columns are equal.
-#let wordlist(items: ()) = {
-  set text(size: 8.6pt); set par(leading: 0.42em)
-  let entry(x) = block(above: 0mm, below: 1.9mm, breakable: false, { text(weight: 700, size: 9.4pt, x.at(0)); if x.at(1) != [] { h(1mm); text(fill: quiet, x.at(1)) }; for (i, (m, u)) in x.at(2).enumerate() { if i > 0 [;]; h(1.4mm); m; h(1.4mm); context text(size: 7.4pt, weight: 700, fill: accent.get(), u) } })
-  let wide = (FULL - 15mm) / 4; let many = items.len(); let air = 1.9mm
-  v(6mm, weak: true)
-  context {
-    let high = items.map(x => measure(block(width: wide, entry(x))).height + air)
-    // The ends of the four columns that start at word i, if each one has this room.
-    let fill(from, room) = {
-      let ends = (); let k = from
-      while ends.len() < 4 {
-        let used = 0mm
-        while k < many and (used == 0mm or used + high.at(k) - air <= room) { used += high.at(k); k += 1 }
-        ends.push(k)
-      }
-      ends
+#let answers(title: [], items: ()) = block(breakable: false, spacing: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
+// Short texts in columns of equal width, each text as (gap above it, body). They fill the columns of a page before they go on to the next page, and on the last page the columns are equal. `from` is the height that the first page has used already. It gives the pages, and the height that the last one has used. Use it in a context.
+#let in-columns(k, gutter, from, xs) = {
+  let wide = (FULL - gutter * (k - 1)) / k; let many = xs.len()
+  let high = xs.map(x => measure(block(width: wide, x.at(1))).height)
+  // The ends of the columns that start at text i, and the height of the highest one, if each column has this room.
+  let fill(i, room) = {
+    let (ends, most) = ((), 0mm)
+    while ends.len() < k {
+      let start = i; let used = 0mm
+      while i < many and (i == start or used + xs.at(i).at(0) + high.at(i) <= room) { used += high.at(i) + if i == start { 0mm } else { xs.at(i).at(0) }; i += 1 }
+      ends.push(i); most = calc.max(most, used)
     }
-    let (i, room) = (0, H - BOT - here().position().y)
-    while i < many {
-      let ends = fill(i, room)
-      if ends.last() == many {
-        let (low, top) = (0mm, room)
-        for _ in range(14) { let half = (low + top) / 2; if fill(i, half).last() == many { top = half } else { low = half } }
-        ends = fill(i, top)
-      }
-      let starts = (i, ..ends.slice(0, 3))
-      grid(columns: (wide,) * 4, column-gutter: 5mm, ..starts.zip(ends).map(((a, b)) => items.slice(a, b).map(entry).join()))
-      i = ends.last(); room = AREA
-      if i < many { pagebreak() }
-    }
+    (ends, most)
   }
+  let (pages, i, room, used) = ((), 0, AREA - from, from)
+  while i < many {
+    let (ends, most) = fill(i, room)
+    if ends.last() == many {
+      let (low, top) = (0mm, room)
+      for _ in range(14) { let half = (low + top) / 2; if fill(i, half).at(0).last() == many { top = half } else { low = half } }
+      (ends, most) = fill(i, top)
+    }
+    pages.push(grid(columns: (wide,) * k, column-gutter: gutter, ..(i, ..ends.slice(0, k - 1)).zip(ends).map(((a, b)) => stack(..range(a, b).map(n => { if n > a { v(xs.at(n).at(0)) }; block(width: 100%, xs.at(n).at(1)) })))))
+    i = ends.last(); used = most + if pages.len() == 1 { from } else { 0mm }; room = AREA
+  }
+  (pages.join(pagebreak()), used)
+}
+
+// The end of the book: the key in three columns, the list of all words in four, and a last part. A part starts on the page of the part before it if that page is nearly empty, or if the whole part has room there. It measures all parts, and does not ask for a place, because the numbers of the pages need the rounds of Typst.
+#let back-pages(key: [], answers: (), words: [], items: (), last) = context {
+  let low(body) = block(width: FULL, spacing: 0mm, { body; v(6mm) })
+  let high(body) = measure(block(width: FULL, body)).height
+  let small(body) = { set text(size: 8.6pt); body }
+  let word(x) = { set par(leading: 0.42em); text(weight: 700, size: 9.4pt, x.at(0)); if x.at(1) != [] { h(1mm); text(fill: quiet, x.at(1)) }; for (i, (m, u)) in x.at(2).enumerate() { if i > 0 [;]; h(1.4mm); m; h(1.4mm); context text(size: 7.4pt, weight: 700, fill: accent.get(), u) } }
+  let y = 0mm
+  for (k, gutter, head, xs) in ((3, 6mm, key, answers), (4, 5mm, words, items.map(x => (1.9mm, word(x))))) {
+    if y > 0mm { if y < AREA * 0.4 { y += 12mm; v(12mm) } else { y = 0mm; pagebreak() } }
+    let (pages, used) = in-columns(k, gutter, y + high(low(head)), xs.map(x => (x.at(0), small(x.at(1)))))
+    low(head); pages; y = used
+  }
+  if y + 12mm + high(last) < AREA { v(12mm) } else { pagebreak() }
+  last
 }
