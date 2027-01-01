@@ -24,3 +24,7 @@ people:
   agente: {name: El agente, age: 36, voice: m2, about: "房屋中介。在他眼里，每个地方都有优点。没有屋顶，就有天空。"}
   duena: {name: La dueña, age: 48, voice: f1, about: "第六个铺面的房东。她要押金，要担保人，还要有人解释一下那两半椰子壳。"}
   abuela: {name: La abuela, age: 81, voice: f3, about: "Hà 的奶奶，住在顺化。她说的是越南语，书里的西班牙语是 Hà 转述的。每天晚上，她都在窗边留一盏灯。"}
+  tere: {name: Tere, age: 49, voice: f3, about: "在 Estudio Luna 工作了二十年。她一个人说两个人的话：她自己的，和 Luna 先生的。"}
+  jefe: {name: Señor Luna, age: 58, voice: m1, about: "Estudio Luna 的老板。他卖给电影的是安静。他说话太少，谁想听见“可以”，就听成“可以”。"}
+  arquitecto: {name: El arquitecto, age: 40, voice: m2, about: "他画得很漂亮。他的图纸上一个人也没有，所以哪儿都安静。"}
+  nina: {name: Luz María, age: 8, voice: f1, about: "她有一张嫌疑人名单，和一支从 Ofelia 那儿借来的红铅笔。一行字写得下的事，她才信。"}
