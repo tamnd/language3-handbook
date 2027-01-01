@@ -1,1 +1,0 @@
-- Added: units 7 to 12 of the second Chinese book for Vietnamese speakers, written for them and not translated. They cover a recipe, a full shop, a typhoon and a lost purse.
