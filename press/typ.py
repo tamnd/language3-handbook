@@ -381,11 +381,12 @@ class Writer:
             answers.append(f"(3.6mm, {body})" if u == last else f"(6mm, [#h3({self.x(self.unit(u))})#{body}])")
             last = u
         words = (f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.list(f'({self.x(m)}, {s(str(u))})' for m, u in ms)})" for w, r, ms in b.wordlist())
-        charts = []
+        out.append(f"#back-pages(key: {part('key', l['key_about'], l['other'])}, answers: {self.list(answers)}, words: {part('allwords', l['wordlist_about'])}, items: {self.list(words)})" + ("[]\n#pagebreak(weak: true)" if b.head.get("charts") else "["))
         for c in b.head.get("charts", []):
             columns = self.list(self.list(self.list(self.list("none" if x is None else f"(data: json(bytes({s(json.dumps(strokes.sign(x[0], b.target)))})), name: {self.x(x[1])})" for x in row) for row in rows) for rows in groups) for groups in strokes.chart(c["kind"]))
-            charts.append(f"#conf.update(c => c + (running: {self.x(c['title'])}))\n#part({self.x(c['title'])})\n{self.parts(inline(c['about']))}\n#v(3mm)\n#script-chart(columns: {columns})")
-        out.append(f"#back-pages(key: {part('key', l['key_about'], l['other'])}, answers: {self.list(answers)}, words: {part('allwords', l['wordlist_about'])}, items: {self.list(words)}, charts: {self.list(f'[{x}]' for x in charts)})[")
+            out.append(f"#conf.update(c => c + (running: {self.x(c['title'])}))\n#part({self.x(c['title'])})\n{self.parts(inline(c['about']))}\n#v(3mm)\n#script-chart(columns: {columns})\n#pagebreak(weak: true)")
+        if b.head.get("charts"):
+            out.append("#[")
         out.append(f"#conf.update(c => c + (running: {self.x(l['about'])}))\n#part({self.x(l['about'])})\n" + "\n\n".join(self.parts(inline(x)) for x in b.about()))
         if self.sources:
             out.append(f"\n#h3({self.x(l['sources'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(f"*{self.unit(u)}.* " + self.flow(lines, u) for u, lines in self.sources))

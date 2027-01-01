@@ -1,0 +1,82 @@
+An animal with a square… => 一种动物，有广场，还有教堂
+say what had already… => 说在那之前已经发生了什么
+say that a thing is… => 说一样东西是开着，关着，做好了还是付过了
+ask about the past… => 打听一个地方的过去
+Which girl? You spoke… => 哪个女孩？你跟她说过话。
+"What do you know?"… => “你还知道什么？”就这些。
+You go to the market… => 哪天你去市场，就买青柠。
+You are late. The reason:… => 你迟到了。原因：没赶上渡船。
+*Um animal na estrada* => *Um animal na estrada* (o animal = 动物)
+*Segunda, 2 de novembro.… => *Segunda, 2 de novembro. É feriado.* (novembro = 十一月; o feriado = 公共假日)
+Look, I'd already drawn… => 看，海牛我都画好了！
+manatee => 海牛
+Nice. But Peixe-Boi… => 画得好。可 Peixe-Boi 是一座城。
+A town? With a square?… => 一座城？有广场？有教堂？那当然！
+What was that noise? => 什么声音？
+The tyre is flat. Keep… => 轮胎破了。别急。昨天就已经破过一次。
+tyre => 轮胎
+get a hole => 破个洞
+And you didn't change it? => 那您没换吗？
+I did. For that one. => 换了。换的就是这个。
+What a delay! => 真够久的！
+delay => 耽搁，久等
+The route is beautiful. => 这条路线风景好。
+route => 路线
+(pee-NEH-oo) => (pi-NEU)
+delay, a long wait => 耽搁，久等
+*O peixe-boi come plantas.* => *O peixe-boi come plantas.* (as plantas = 植物)
+building => 楼，建筑物
+resident => 居民
+shops, trade => 商店；商业
+archive; file => 档案馆；档案，文件
+counter; balcony => 柜台；阳台
+old, of long ago => 古老的，从前的
+abandoned => 废弃的
+train => 火车
+railway => 铁路
+rail => 铁轨
+station; season => 车站；季节
+hook => 钩子
+the train => 火车
+already => 已经
+had => （过去）
+left => 开走
+The train was first. => “我到的时候，火车已经开了”：先发生的那件事用 *tinha*。
+*Foi contar um filme,… => *Foi contar um filme, mas todo mundo já ___.* (ver; o filme = 电影)
+*tinha pago* (or *tinha… => *tinha pago* （*tinha pagado* 也对）
+*A Bia ligou para a… => *A Bia ligou para a Nazaré. Já tinha ido dormir, mas atendeu.* (atender = 接电话)
+*Uma resposta exata* => *Uma resposta exata* (exato = 精确的)
+*Em Peixe-Boi. Tudo… => *Em Peixe-Boi. Tudo está fechado, menos um balcão.* (menos = 除了)
+Do you live here? => 您是本地人吗？
+I do. => 是。
+What happened here… => 84 年这里出过什么事？案子？节日？肯定是节日！
+In '84? Nothing. The… => 84 年？什么事也没有。那时火车都停了二十年了。
+gone away => 离开了
+We aren't looking for… => 我们找的不是火车。那是船上的钟！
+No boats come through here. => 这里不过船。
+Thank you! You helped a lot. => 谢谢！您帮了大忙。
+Any other question? => 还有别的问题吗？
+Just one. Is there cake? => 就一个。有蛋糕吗？
+*Tinha* is quick and… => *Tinha* 又快又轻。最后一个词要重。
+The hat => 帽子
+inside => 里面
+hung => 挂
+iron => 铁
+maybe => 说不定
+When we arrived, the… => 我们到的时候，火车已经开走了。
+That's the abandoned… => 那就是我爸爸以前上班的废弃大楼。
+The author hadn't signed… => 作者没有在纸条上签过名。
+When you go to the… => 你去车站的时候，买两张票。
+IBGE, [Peixe-Boi](https://biblioteca.ibge.gov.br/biblioteca-catalogo.html?id=3785&view=detalhes).… => IBGE, [Peixe-Boi](https://biblioteca.ibge.gov.br/biblioteca-catalogo.html?id=3785&view=detalhes)。Wikipedia, [Peixe-boi-da-amazônia](https://pt.wikipedia.org/wiki/Peixe-boi-da-amaz%C3%B4nia)。
+say what had happened before => 说在那之前已经发生了什么
+say how a thing is now => 说一样东西现在怎么样
+
+@ core p 4, culture 1
+
+@ p 2
+*Trocar* 变成 *trocado*，*sair* 变成 *saído*。下面这些不照规则：
+
+@ culture 1
+::: culture 不是鱼，也不是牛
+*Peixe-boi* 的意思是“鱼牛”，中文叫海牛。它是哺乳动物。亚马孙的海牛从 1967 年起受到保护。一条河跟着它取了名，这座城又跟着河取了名。
+:::

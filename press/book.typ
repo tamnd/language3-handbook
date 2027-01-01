@@ -723,8 +723,8 @@
   (pages.join(pagebreak()), used)
 }
 
-// The end of the book: the key in three columns, the list of all words in four, the pages of charts, and a last part. A part starts on the page of the part before it if that page is nearly empty, or if the whole part has room there. It measures all parts, and does not ask for a place, because the numbers of the pages need the rounds of Typst.
-#let back-pages(key: [], answers: (), words: [], items: (), charts: (), last) = context {
+// The end of the book: the key in three columns, the list of all words in four, and a last part. A part starts on the page of the part before it if that page is nearly empty, or if the whole part has room there. It measures all parts, and does not ask for a place, because the numbers of the pages need the rounds of Typst.
+#let back-pages(key: [], answers: (), words: [], items: (), last) = context {
   let low(body) = block(width: FULL, spacing: 0mm, { body; v(6mm) })
   let high(body) = measure(block(width: FULL, body)).height
   let small(body) = { set text(size: 8.6pt); body }
@@ -735,7 +735,6 @@
     let (pages, used) = in-columns(k, gutter, y + high(low(head)), xs.map(x => (x.at(0), small(x.at(1)))))
     low(head); pages; y = used
   }
-  for x in charts { pagebreak(); x }
-  if charts == () and y + 12mm + high(last) < AREA { v(12mm) } else { pagebreak() }
+  if last != [] { if y + 12mm + high(last) < AREA { v(12mm) } else { pagebreak() } }
   last
 }

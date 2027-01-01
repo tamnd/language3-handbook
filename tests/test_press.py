@@ -14,7 +14,7 @@ import typst
 import yaml
 
 from press import check, lesson, order, puzzle, script, strokes, tracks
-from press.__main__ import FACES, cause_first, small_fonts
+from press.__main__ import FACES, cause_first, small_fonts, some
 from press.book import AUTHOR, Book, translated
 from press.epub import OWN, Epub
 from press.typ import Writer
@@ -38,6 +38,16 @@ class Lesson(unittest.TestCase):
 
     def test_inline(self):
         self.assertEqual(lesson.plain("Say *{日本|にほん}* **now**, ___!"), "Say 日本 now,  !")
+        self.assertEqual(lesson.inline("***Mày***: you"), [("strong", [("target", [("text", "Mày")])]), ("text", ": you")])
+        self.assertEqual(lesson.inline("***Mày* is you.**"), [("strong", [("target", [("text", "Mày")]), ("text", " is you.")])])
+
+    def test_a_star_with_no_partner(self):
+        for text, loose in (("*a* and **b *c***", False), ("***a***", False), ("**a***b* c", False), ("**a *b***", False), ("* word | *Le suilon.*", False), ("[a](https://x.org/10*.html)", False), ("*a* and *b", True), ("**a* b", True), ("= 1. a*", True)):
+            self.assertEqual(check.loose_star(text), loose, text)
+
+    def test_a_link_with_brackets_in_its_address(self):
+        url = "https://it.wikipedia.org/wiki/Ben-Hur_(film_1959)"
+        self.assertEqual(lesson.inline(f"See [Ben-Hur]({url}) (1959)."), [("text", "See "), ("link", ("Ben-Hur", url)), ("text", " (1959).")])
 
     def test_exercise(self):
         intro, items, answers, bank, heard = lesson.task_parts(["Choose.", "bank: a / b", "1. ___ x", "2. y", "= 1. a", "= 2. b"])
@@ -119,6 +129,9 @@ class Talk(unittest.TestCase):
 
     def faults(self, rows, *level, **head):
         return [text for _, text in check.faults(self.book(*level, **head), lesson.Lesson(pathlib.Path("01.md"), {"unit": 1}, lesson.blocks(rows))) if "gloss" in text or "meaning" in text]
+
+    def test_a_part_of_a_book(self):
+        self.assertEqual((some("7-12"), some("7")), ((7, 12), (7, 7)))
 
     def test_the_first_levels_need_a_translation(self):
         self.assertEqual(self.faults(self.LINES), ["this line has no meaning"] * 2)
