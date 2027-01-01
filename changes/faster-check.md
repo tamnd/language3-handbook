@@ -1,0 +1,1 @@
+- Changed: `press.check`, `press.levels` and `press.method` are about ten times faster. With a folder, `press.check` also compares the dialogues of that book with its other versions.
