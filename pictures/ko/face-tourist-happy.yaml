@@ -1,0 +1,32 @@
+id: ko/face-tourist-happy
+file: face-tourist-happy.svg
+title: 'Notionists: the tourist'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the tourist: a woman of 24 with long black hair with a band, a backpack and a telephone in her hand, who is delighted with all she sees. The face is happy.'
+  vi: 'Hình vẽ nét cô khách du lịch: cô gái 24 tuổi, tóc đen dài cài băng đô, đeo ba lô, cầm điện thoại, thấy gì cũng thích. Vẻ mặt vui.'
+  zh: 女游客（线条画）：二十四岁的年轻女人，黑色长发，系着发带，背着背包，手里拿着电话，看到什么都高兴。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '46'
+  body: '01'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 3b49420e0429528a9480a2bf9692eab4233418dd7dd07d81575ee2f4acba2d6a
+retrieved: '2027-01-01'

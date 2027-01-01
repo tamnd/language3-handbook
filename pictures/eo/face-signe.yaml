@@ -1,0 +1,32 @@
+id: eo/face-signe
+file: face-signe.svg
+title: 'Notionists: Signe'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of the stitches of a jumper; own drawing of a hot mug
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Signe: a woman of 66 with a light ponytail, a knitted sweater and a mug of something hot.'
+  vi: 'Hình vẽ nét Signe: người phụ nữ 66 tuổi, tóc sáng màu buộc đuôi ngựa, mặc áo len, cầm cốc đồ uống nóng.'
+  zh: Signe（线条画）：六十六岁的女人，浅色头发扎成马尾，穿毛衣，端着一杯热饮。
+people: 'no'
+language: eo
+role: face
+mood: normal
+options:
+  hair: '39'
+  body: '21'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 46b4a343de86ed9e9d7c1052e034e04d4de51af76b5b1e2dc1439cc7cafe6baf
+retrieved: '2027-01-01'

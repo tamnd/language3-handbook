@@ -1,0 +1,30 @@
+name: ko-from-en-b2-2
+target: ko
+learner: en
+level: B2
+own_name: 한국어
+title: Korean for English speakers
+subtitle: "이 집은 누구 거예요?"
+state: draft
+cover: cover
+# The text of the units is the same for all learners: only meanings, glosses and the block `mistake` are in English.
+narrator: nana
+about: "이 책도 처음부터 끝까지 한국어예요. 새 단어 옆에만 영어가 있어요. 앞의 책에서 한 사람이 소설을 썼어요. 이제 그 소설이 책이 되고, 영화 회사가 집을 빌리고 싶어 해요. 그래서 이상한 질문이 생겨요. 이 집은 누구 거예요? 대답은 오래된 종이 한 장에 있어요. 집, 책, 영화, 계약, 사람은 모두 지어낸 거예요. 영도는 부산에 정말 있어요."
+people:
+  mai: {name: 마이, age: 25, voice: f1, about: "대학교에서 신문을 공부하고, 부엌에서 신문을 만들어요. 좋은 이야기가 있으면 먼저 인쇄하고 나중에 생각해요."}
+  nana: {name: 나나, age: 27, voice: f2, about: "작은 배 회사에 다녀요. 이제 정규직이에요. 틀린 글자, 틀린 숫자, 틀린 띄어쓰기를 금방 찾아요."}
+  noah: {name: 노아, age: 28, voice: m1, about: "아이들한테 영어를 가르치고, 가끔 통역도 해요. 제일 먼저 알고 제일 늦게 말해요. “어...”"}
+  taeo: {name: 태오, age: 31, voice: m2, about: "지하철 유실물 센터에서 일해요. 동네 사람을 다 알아요. 비밀은 믿는 사람한테만 말해요. 그런데 모두를 믿어요."}
+  imo: {name: 이모, age: 76, voice: f3, about: "집주인이에요. 이제 글을 다 읽어요. 빨간 연필을 들고 읽어요. 국은 언제나 넉넉하고, 중요한 말은 두 번 해요."}
+  eunju: {name: 은주, age: 57, voice: f4, about: "이모의 딸이에요. 교과서를 삼십 년 썼고, 이번에는 소설의 띄어쓰기를 고쳤어요. 단어는 하나도 안 고쳤어요."}
+  geumhui: {name: 금희, age: 44, voice: f4, about: "국숫집 주인이에요. 마이신문의 상자가 이 가게에 있어요. 본 것은 많지만 다 말하지는 않아요."}
+  park: {name: 박 실장, age: 47, voice: m1, about: "부동산 실장이에요. 집도 팔고, 커피도 팔고, 이 책에서는 벽장도 빌려줘요."}
+  gamdok: {name: 감독님, age: 45, voice: f4, about: "영화감독이에요. 진짜를 좋아해요. 그런데 진짜를 보면 조금 고치고 싶어 해요."}
+  bujang: {name: 부장님, age: 52, voice: m2, about: "나나 씨의 부장님이에요. 소설을 썼어요. 목요일에는 이모 집에서 저녁을 먹어요. 쑥스러우면 아직도 날씨 이야기를 해요."}
+  son: {name: 손 편집자, age: 41, voice: f4, about: "서울의 출판사에서 일해요. 아주 공손해서, 무슨 말인지 세 번 읽어야 알아요."}
+  tourist: {name: 관광객, age: 24, voice: f4}
+  radio: {name: 라디오, voice: f4}
+  lawyer: {name: 변호사, age: 38, voice: f2, about: "구청에서 무료로 상담해요. 제일 많이 쓰는 말은 “보통은”이에요."}
+  mun: {name: 문 사장님, age: 63, voice: m1, about: "언덕 아래에서 문구점을 해요. 아버지가 쓰시던 만년필은 팔지 않아요."}
+  mikyung: {name: 미경 씨, age: 60, voice: f4, about: "구청에서 청소해요. 어머니의 편지를 먼저 혼자 읽고 싶어 해요."}
+  gongmu: {name: 구청 직원, age: 35, voice: f4, about: "구청에서 공청회를 맡았어요. 삼 분이 지나면 종을 쳐요. 이모한테는 못 쳐요."}

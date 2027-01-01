@@ -1,0 +1,63 @@
+Say what was done,… => Nói việc gì đã bị làm, rồi mới nói ai làm
+say what was done, with… => nói việc gì đã xảy ra, có hoặc không có thủ phạm
+present a dish from… => giới thiệu một món của vùng bạn
+admit something => nhận là mình làm
+At that time you lived… => Hồi đó bạn sống ở Roma.
+*Non venne.* Say it… => *Non venne.* Nói lại như người ta nói.
+You've had enough,… => Bạn chán rồi, và đứng dậy.
+First one eats, then… => Ăn đã, rồi hãy nói chuyện.
+*Ecco la scarcella. È una… => la specialità = đặc sản; l'uovo = quả trứng
+*Questa è la colomba. È… => la colomba = bánh hình chim bồ câu; è stata inventata = được nghĩ ra
+*Dalla Liguria, torta pasqualina!… => lo strato = lớp
+*La pagina 120: da chi… => da chi = bởi ai; strappare = xé
+Easter Monday => thứ Hai sau lễ Phục sinh
+(reh-JOH-neh) => (rê-JÔ-nê)
+the region => vùng
+(TEE-pee-koh) => (TI-pi-kô)
+typical, traditional => đặc trưng của một nơi
+the speciality => đặc sản, món tủ
+the filling => nhân bánh
+the layer => lớp
+the tradition => truyền thống
+(kohl-PEH-voh-leh) => (kôl-PÊ-vô-lê)
+the guilty one => thủ phạm
+innocent => vô tội
+to admit => thừa nhận
+to find again => tìm lại được
+(sohl-LYEH-voh) => (xôl-LIE-vô)
+the relief => sự nhẹ nhõm
+the inheritance => tài sản thừa kế
+the page => trang giấy
+was => đã bị
+torn out => xé ra
+*Viene* is for what… => *Viene* dùng cho việc người ta vẫn thường làm. Ai làm thì đứng sau *da*: *strappata dal conte*.
+*Con amore. Sono stato io.* => sono stato io = chính tôi làm
+*E io l'ho aperta. C'era… => una parte = một vai; morivo = tôi chết
+*Lo ammetto. Avevo paura… => lo ammetto = tôi nhận; felice = hạnh phúc
+*La colpa è mia. Non ho… => la colpa = lỗi
+*Allora chi è il colpevole?* => il colpevole = thủ phạm
+The guilty one stands… => Thủ phạm đứng cuối câu. Đến đó thì đọc mạnh.
+Thirty-three pages => Ba mươi ba trang
+*Nell'ultima non moriva… => moriva = chết
+*Ha restituito la pagina… => restituire = trả lại; l'ha passata a = đưa nó cho
+*"Non chiedetemelo", ha… => non chiedetemelo = đừng hỏi tôi chuyện đó
+*Teresa ha preso il piatto… => un erede = một người thừa kế
+What a relief! => Nhẹ cả người!
+I admit it, it was me. => Tôi nhận, chính tôi làm.
+The letter was hidden… => Lá thư đã bị bố cô ấy giấu.
+It's a typical dish… => Đó là một món đặc trưng của vùng tôi.
+He's leaving, even… => Anh ấy bỏ đi, dù anh ấy vô tội.
+Thirty-three sheets => Ba mươi ba lớp bột
+The *torta pasqualina*… => *Torta pasqualina* là bánh mặn có trứng của vùng Liguria, ăn vào lễ Phục sinh. Tương truyền người ta xếp đến ba mươi ba lớp bột mỏng, mỗi lớp cho một năm tuổi của Chúa Giêsu.
+say what was done => nói việc gì đã bị làm
+say by whom => nói ai làm
+Italian Wikipedia, [Torta pasqualina](https://it.wikipedia.org/wiki/Torta_pasqualina), [Scarcella](https://it.wikipedia.org/wiki/Scarcella), [Colomba pasquale](https://it.wikipedia.org/wiki/Colomba_pasquale), [Lunedì dell'Angelo](https://it.wikipedia.org/wiki/Luned%C3%AC_dell%27Angelo). => Wikipedia tiếng Ý, [Torta pasqualina](https://it.wikipedia.org/wiki/Torta_pasqualina), [Scarcella](https://it.wikipedia.org/wiki/Scarcella), [Colomba pasquale](https://it.wikipedia.org/wiki/Colomba_pasquale), [Lunedì dell'Angelo](https://it.wikipedia.org/wiki/Luned%C3%AC_dell%27Angelo).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: La torta ha mangiato.
+yes: La torta è stata mangiata.
+why: Ta nói “bánh ăn hết rồi”, ai cũng hiểu. Câu tiếng Ý kia thì có nghĩa là cái bánh đã ăn.
+:::
