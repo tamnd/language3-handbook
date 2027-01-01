@@ -28,3 +28,4 @@ people:
   eusebio: {name: Don Eusebio, age: 85, voice: m2, about: "Apunta en un cuaderno la fecha de todo. Su cuaderno nunca se equivoca. Él, a veces."}
   tere: {name: Tere, age: 57, voice: f3, about: "Lleva veinte años en Estudio Luna. Hace quince quiso irse y se quedó por el café. El café es malísimo."}
   fabiola: {name: Fabiola, age: 36, voice: f1, about: "Organiza bodas. Habla de todo en pequeño: la bodita, el pastelito. La cuenta nunca es pequeña."}
+  doctora: {name: La doctora, age: 38, voice: f1, about: "Es la médica de Fermín. Se entera de la salud de la calle por la farmacia, y del resto también."}
