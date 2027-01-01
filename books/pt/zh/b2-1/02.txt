@@ -26,4 +26,9 @@ futuro aberto
 *fizer, vier, disser*
 beans => 豆子
 burnt => 烧焦的
+cage => 笼子
+chin => 下巴
+to scratch => 挠，抓
+to burst out laughing => 放声大笑
 ear => 耳朵
+puddle => 水洼
