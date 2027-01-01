@@ -4,7 +4,7 @@ import pathlib
 import re
 
 from . import edition as editions
-from . import lesson, order
+from . import lesson, more, order
 from .data import load
 from .tracks import tracks
 
@@ -37,6 +37,8 @@ class Book:
         self.volume = self.labels["volume"].format(number[1]) if number else ""
         self.full_title = f"{self.own_name} {' '.join(filter(None, [self.level, self.volume]))}. {self.title}"
         self.lessons = editions.units(self.folder)
+        for x in self.lessons:
+            x.more = more.page(self.folder, self.learner, x.head["unit"])
         self.pictures, self.used = pathlib.Path(pictures), []
         self.audio = pathlib.Path(audio) / self.name
         self.tracks = {t["id"]: t for x in self.lessons for t in tracks(x, self)}
@@ -73,17 +75,20 @@ class Book:
         m = re.fullmatch(r"(.+?) \((.+)\)", word)
         return (m[1], m[2], meaning, example, pic) if m else (word, "", meaning, example, pic)
 
-    def wordlist(self):
-        """Each new word with its reading and its meanings, and the unit of each meaning."""
+    def more_word(self, w):
+        """A word of a word page with the same parts as `word`. The sound of an English word stands before its meaning, as in the lists of the units."""
+        sound = w.reading.startswith("/")
+        return w.word, "" if sound else w.reading, f"{w.reading} {w.gloss}" if sound else w.gloss, f"*{w.phrase.replace('*', '')}*" if w.phrase else "", ""
+
+    def wordlist(self, more=True):
+        """Each new word with its reading and its meanings, and the unit of each meaning. Without `more`, only the words of the lists in the units and not those of the word pages."""
         seen = {}
         for x in self.lessons:
-            for b in x.blocks:
-                if b.kind == "words":
-                    for line in filter(str.strip, b.lines):
-                        word, reading, meaning, _, _ = self.word(line)
-                        meanings = seen.setdefault((lesson.plain(word), lesson.plain(reading)), (word, reading, []))[2]
-                        if meaning not in [m for m, _ in meanings]:
-                            meanings.append((meaning, x.head["unit"]))
+            words = [self.word(line) for b in x.blocks if b.kind == "words" for line in filter(str.strip, b.lines)]
+            for word, reading, meaning, _, _ in words + [self.more_word(w) for w in (x.more.words if more and x.more else ())]:
+                meanings = seen.setdefault((lesson.plain(word), lesson.plain(reading)), (word, reading, []))[2]
+                if meaning not in [m for m, _ in meanings]:
+                    meanings.append((meaning, x.head["unit"]))
         return sorted(seen.values(), key=lambda x: order.key(x[0], x[1], self.target))
 
     def about(self):

@@ -232,12 +232,24 @@ class Epub:
         return '<div class="splash">' + "".join(f'<p class="big">{self.x(x)}</p>' for x in lines) + (f'<p class="after">{self.x(last)}</p>' if last else "") + "</div>"
 
     def b_words(self, b, u):
+        return self.lab(b.title) + self.sound(b) + self.words(self.book.word(x) for x in b.lines if x.strip())
+
+    def words(self, rows):
         items = []
-        for line in filter(str.strip, b.lines):
-            word, reading, meaning, example, pic = self.book.word(line)
+        for word, reading, meaning, example, pic in rows:
             wide = self.book.wide(pic)
             items.append(f"<dt>{'' if wide else self.drawing(pic, 'pic', '')}{self.t(word)}" + (f' <span class="r">{self.raw(reading)}</span>' if reading else "") + f"</dt><dd>{self.raw(meaning)}" + (f'<br/><span class="x">{self.x(example)}</span>' if example else "") + (f"<br/>{self.drawing(pic, 'longpic', '')}" if wide else "") + "</dd>")
-        return self.lab(b.title) + self.sound(b) + f'<dl>{"".join(items)}</dl>'
+        return f'<dl>{"".join(items)}</dl>'
+
+    def more(self, p, u):
+        """The word page of a unit."""
+        if not p:
+            return ""
+        out = f'<div class="more">{self.lab(self.labels["more"])}<h2>{self.t(p.title)} <span class="r">{self.raw(p.gloss)}</span></h2>'
+        for g in p.groups:
+            out += f'<h3>{self.t(g.title)} <span class="r">{self.raw(g.gloss)}</span></h3>' + "".join(f"<p>{self.t(x)}</p>" for _, x in g.phrases) + self.words(map(self.book.more_word, g.words))
+        out += f'<h4>{self.x(self.labels["more_" + p.kind])}</h4><ol>' + "".join(f"<li><span {self.lang}>{self.raw(x)}</span></li>" for _, x, _ in p.items) + "</ol>"
+        return out + self.answers(u, self.labels["more"], [f"*{a}*" for _, _, a in p.items]) + "</div>"
 
     def b_note(self, b, u):
         return f'<div class="note"><h4>{self.x(b.title)}</h4>{self.flow(b.lines, u)}</div>'
@@ -372,7 +384,7 @@ class Epub:
             text = f'<p class="unit">{unit}</p><h1 {self.lang}>{self.raw(h["title"])}</h1><p class="sub">{self.x(h["subtitle"])}</p>'
             text += self.lab(l["goals"]) + '<ul class="goals">' + "".join(f"<li>{self.x(g)}</li>" for g in h["goals"]) + "</ul>"
             text += '<div class="map">' + "".join(f'<p class="{y.args[0]}"><a href="#s{i}"><strong>{i} {e(l[y.args[0]])}</strong> {self.x(y.title)}</a></p>' for i, y in enumerate(x.steps(), 1)) + "</div>"
-            pages.append((f'unit-{h["unit"]:02}', f'{h["unit"]}. {plain(h["title"])}', text + "<div>" + "".join(self.block(y, h["unit"]) for y in x.blocks) + "</div>", ""))
+            pages.append((f'unit-{h["unit"]:02}', f'{h["unit"]}. {plain(h["title"])}', text + "<div>" + "".join(self.block(y, h["unit"]) for y in x.blocks) + self.more(x.more, h["unit"]) + "</div>", ""))
         key, last = [f'<h1>{e(l["key"])}</h1><p>{self.x(l["key_about"])} {self.x(l["other"])}</p>'], None
         for n, (u, title, answers) in enumerate(self.key, 1):
             if u != last:

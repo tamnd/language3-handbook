@@ -15,6 +15,7 @@ from . import lesson, script
 from .book import Book
 from .lesson import FIRST_LEVELS, LATER_LEVELS, LessonError, fields, song_parts, task_parts, write_parts
 from .levels import earlier
+from .levels import later as next_books
 
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
 
@@ -351,6 +352,28 @@ def later(book, finders):
                     yield u.path, f"not again {name}: {', '.join(lost)}"
 
 
+def pages(book):
+    """What to look at on the word pages: a word in a phrase or in the exercise that the reader did not see before, and a word that a later book teaches, as (place, message)."""
+    if not any(u.more for u in book.lessons):
+        return
+    signs, texts = book.target in SIGNS, lambda u: [x for b in u.blocks for x in [b.title, *b.lines]] + [str(u.head["title"])]
+    split = lambda text: {x.strip("'’") for x in re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)*", plain(str(text)).lower())}
+    known = {w for b in map(Book, earlier(book.folder)) for u in b.lessons for x in texts(u) + ([y for w in u.more.words for y in (w.word, w.phrase)] if u.more else []) for w in split(x)} if not signs else set()
+    after = {clean(w[0]): f"unit {u.head['unit']} of {b.folder.name}" for b in reversed([*map(Book, next_books(book.folder))]) for u in reversed(b.lessons) for w in words(b, u)}
+    for u in book.lessons:
+        known |= {w for x in texts(u) for w in split(x)} if not signs else set()
+        if not u.more:
+            continue
+        known |= {x for w in u.more.words for y in (w.word, w.reading, *TARGET.findall(w.phrase)) for x in split(y)}
+        for w in u.more.words:
+            if clean(w.word) in after:
+                yield f"{u.more.path}:{w.line}", f"{after[clean(w.word)]} teaches {w.word}"
+        for line, text in [*((w.line, w.phrase) for w in u.more.words), *(x for g in u.more.groups for x in g.phrases), *((n, f"{x} {a}") for n, x, a in u.more.items)] if not signs else ():
+            new = sorted(x for x in split(text) if x not in known and not any(x.startswith(k) and len(x) - len(k) < 4 for k in known if len(k) > 2))
+            if new:
+                yield f"{u.more.path}:{line}", f"no unit has {', '.join(new)} before this page"
+
+
 def report(book):
     """All faults and all lines to look at, as text."""
     faults, look, finders = [], [], {}
@@ -362,7 +385,7 @@ def report(book):
         n = unit.head["unit"]
         finders[n] = [(plain(w[0]), finder(w[0], book.target)) for w in words(book, unit)]
         before += [(n, w, f) for w, f in finders[n]]
-    look += [f"{path}: look: {text}" for path, text in later(book, finders)]
+    look += [f"{path}: look: {text}" for path, text in [*later(book, finders), *pages(book)]]
     if m := re.search(NEVER[book.learner], str(book.head.get("about", "")), re.I):
         faults.append(f"{book.folder}/book.yaml: we never write this: {m[0]}")
     return faults, look

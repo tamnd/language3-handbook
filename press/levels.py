@@ -58,16 +58,23 @@ def earlier(folder):
     return sorted(x.parent for x in folder.parent.glob("*/book.yaml") if LEVEL.fullmatch(x.parent.name) and x.parent.name < folder.name)
 
 
+def later(folder):
+    """The books that the reader starts after this one."""
+    folder = pathlib.Path(folder)
+    return sorted(x.parent for x in folder.parent.glob("*/book.yaml") if LEVEL.fullmatch(x.parent.name) and x.parent.name > folder.name) if LEVEL.fullmatch(folder.name) else []
+
+
 def clean(word):
     return re.sub(r" \(.*\)$", "", lesson.plain(word)).strip().lower()
 
 
 def found_in(books):
-    """The words of the word lists, the words with a gloss, the signs to write, and all signs, each as a set."""
-    use = {clean(w[0]) for b in books for w in b.wordlist()}
+    """The words of the word lists, the words with a gloss or on a word page, the signs to write, and all signs, each as a set."""
+    use = {clean(w[0]) for b in books for w in b.wordlist(more=False)}
     blocks = [x for b in books for u in b.lessons for x in u.blocks]
     glossed = {clean(word) for b in blocks if b.kind in ("talk", "story") for x in b.lines if " | " in x
                for word, _ in lesson.glosses(lesson.fields(x, 1)[-1]) if word}
+    glossed |= {clean(w.word) for b in books for u in b.lessons if u.more for w in u.more.words}
     write = {c for b in blocks if b.kind in ("signs", "strokes") for x in b.lines if not x.startswith(("word: ", "hand: ")) for c in HAN.findall(lesson.plain(lesson.fields(x, 1)[0]))}
     return use, use | glossed, write, write | set(HAN.findall("".join(use | glossed)))
 
