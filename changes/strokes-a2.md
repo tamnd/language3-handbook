@@ -1,0 +1,2 @@
+- Added: The second books of Chinese and Japanese (A2) show three or four signs to write, stroke by stroke, in each unit.
+- Fixed: The write step divides large signs and words better, so that the two columns end at about the same height.
