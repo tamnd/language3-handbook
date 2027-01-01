@@ -1,0 +1,63 @@
+Say what you want from others => Nói bạn muốn người khác làm gì
+read a notice for a job => đọc một thông báo tìm người
+say what you want others to do => nói mình muốn người khác làm gì
+speak about your good… => kể ưu điểm của mình, và cả cái kia
+The letter? You hadn't… => Lá thư à? Bạn (nữ) đã không để ý.
+You rang, but Vito… => Bạn gọi, mà Vito đã đi mất rồi.
+Your view of the stranger:… => Theo bạn, người lạ ấy goá vợ.
+Is there still a seat? => Còn chỗ nào không?
+*"Cercasi cattivo." Nico,… => cercasi = cần tìm, trong thông báo; un cattivo = vai ác
+*Lo so. Ma per fare… => fare la comparsa = đóng vai quần chúng
+*E se vengono in cento?* => in cento = cả trăm người
+*Quello che arriva… => fa ridere = làm người ta cười
+*E io voglio che faccia paura!* => faccia paura = làm người ta sợ
+the main character => nhân vật chính
+the extra, in a film => vai quần chúng trong phim
+the villain => vai ác, kẻ xấu
+right for, suited to => hợp với
+(PREH-joh) => (PRE-jô)
+the good point => ưu điểm
+the fault => nhược điểm, tật
+punctual => đúng giờ
+(ahf-fee-DAH-bee-leh) => (aph-phi-ĐA-bi-lê)
+reliable => đáng tin
+keen, thrilled => hào hứng, thích lắm
+disappointed => thất vọng
+the applicant => người đến xin việc, xin vai
+(ahs-SOO-meh-reh) => (ax-XU-mê-rê)
+to hire => nhận vào làm
+to demand, to expect => đòi hỏi
+to hope, a little formal => mong, hơi trang trọng
+I want => tôi muốn
+that => rằng
+you come => bạn đến
+early => sớm
+*Parla*, *parli*. *Prende*,… => *Parla*, *parli*. *Prende*, *prenda*. *Apre*, *apra*. Hai nguyên âm đổi chỗ cho nhau.
+*Grazie. Il prossimo!* => il prossimo = người tiếp theo
+*Gli altri non se ne accorgono.* => non se ne accorgono = không nhận ra
+*Spero che Lei mi assuma,… => assumere = nhận vào làm; muoio = tôi chết
+*Lo so, ma non si… => il finale = đoạn kết
+The order is short.… => Câu ra lệnh thì gọn. Câu mong thì nhẹ, và xuống giọng ở cuối.
+Seventeen dead => Mười bảy người chết
+what a pity => tiếc thật
+*"Io vorrei fare una cliente"… => una che trova posto = một người tìm được chỗ
+I hope the candidate… => Tôi mong người đến xin việc này đáng tin.
+I want you to come… => Tôi muốn bạn đến sớm. (*tu*)
+I think he has a secret. => Tôi nghĩ anh ấy có bí mật.
+When we arrived, the… => Lúc chúng tôi đến, phim đã bắt đầu rồi.
+If nobody comes, we'll… => Nếu không ai đến, chúng tôi sẽ gọi Vito.
+Six thousand extras => Sáu nghìn vai quần chúng
+The chariot race of… => Cảnh đua xe ngựa trong *Ben-Hur*, bộ phim năm 1959, cần khoảng 6.000 *comparse*. Nico thì có một con mèo.
+say what I want from others => nói tôi muốn người khác làm gì
+say what I hope => nói điều tôi mong
+name my good side and… => kể ưu điểm và nhược điểm của tôi
+Italian Wikipedia, [Ben-Hur](https://it.wikipedia.org/wiki/Ben-Hur_(film_1959)). => Wikipedia tiếng Ý, [Ben-Hur](https://it.wikipedia.org/wiki/Ben-Hur_%28film_1959%29).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Voglio tu venire presto.
+yes: Voglio che tu venga presto.
+why: Ta ghép thẳng “muốn bạn đến”. Tiếng Ý cần *che*, rồi đổi động từ: *venga*.
+:::

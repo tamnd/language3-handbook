@@ -29,3 +29,9 @@ people:
   tere: {name: Tere, age: 57, voice: f3, about: "Lleva veinte años en Estudio Luna. Hace quince quiso irse y se quedó por el café. El café es malísimo."}
   fabiola: {name: Fabiola, age: 36, voice: f1, about: "Organiza bodas. Habla de todo en pequeño: la bodita, el pastelito. La cuenta nunca es pequeña."}
   doctora: {name: La doctora, age: 38, voice: f1, about: "Es la médica de Fermín. Se entera de la salud de la calle por la farmacia, y del resto también."}
+  paz: {name: Señora Paz, age: 64, voice: f3, about: "Es la dueña de la casa de la radio. Cuando algo le gusta, se pone roja. Con los contratos se pone seria."}
+  julian: {name: Julián Paz, age: 33, voice: m3, about: "Sobrino de la señora Paz. Vende casas y dice la verdad sobre los techos. Por eso vende pocas."}
+  jefe: {name: Señor Luna, age: 59, voice: m1, about: "Es el dueño de Estudio Luna. Colecciona silencios y habla de dos en dos palabras. Tres ya son un discurso."}
+  jimena: {name: Jimena, age: 21, voice: f2, about: "Estudia sociología. Tiene una pregunta para cada persona y una tabla para cada pregunta."}
+  visitante: {name: Una visitante, age: 51, voice: f1, about: "Vino en autobús para ver a los novios. Del diario lee la primera página y el horóscopo."}
+  nora: {name: Nora, age: 40, voice: f3, about: "Es maestra. Resume cualquier pelea en dos frases, y las dos partes se ofenden un poco."}

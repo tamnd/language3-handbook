@@ -1,0 +1,67 @@
+Plan with others, and decide => Bàn với mọi người, rồi quyết
+say what is necessary,… => nói việc gì cần, việc gì tốt hơn
+make a proposal and… => đưa ra đề xuất và bỏ phiếu
+say no in a group,… => nói không giữa đám đông, mà vẫn giúp
+Tell them that one… => Bảo họ là ở đây không được quay phim.
+The milk was good until… => Sữa này hôm qua còn uống được.
+Somebody rings. You… => Có người bấm chuông. Bạn đoán là Vito.
+The script? He gave… => Kịch bản à? Chính anh ấy đưa cho bạn.
+*Bisogna che piova. Chi ha una proposta?* => bisogna che = cần phải; la proposta = đề xuất
+*È meglio che aspettiamo. Forse piove ad aprile.* => è meglio che = tốt hơn là
+*Io propongo l'acqua dei piatti. Oggi la buttiamo via.* => l'acqua dei piatti = nước rửa bát; buttare via = đổ đi
+*Vito, per favore.… => quanta ce ne vuole? = cần bao nhiêu?
+*Trenta secchi.* => il secchio = cái xô
+*Ma c'è dentro il sapone!* => il sapone = xà phòng
+the bucket => cái xô
+(SEHK-kyoh) => (XÊK-kiô)
+to pour => rót, đổ
+(rahk-KOH-lyeh-reh) => (rak-KOL-liê-rê)
+to collect, to pick up => gom lại, nhặt lên
+to throw away => vứt đi, đổ đi
+to use again => dùng lại
+the environment => môi trường
+the proposal => đề xuất
+to propose => đề xuất, đề nghị
+to vote => bỏ phiếu
+the majority => đa số
+the solution => giải pháp
+to work together => cùng làm, hợp tác
+the turn; the shift => lượt; ca làm
+the effort => sự cố gắng
+it's necessary => cần
+that => sao cho
+all => mọi người
+vote => bỏ phiếu
+One has to vote. => Phải bỏ phiếu thôi.
+It's better to wait. => Đợi thì tốt hơn.
+*Io propongo secchi… => con lo sconto = có giảm giá
+*Io sto sotto la… => versare = đổ, rót
+*Chi vota per l'acqua… => la maggioranza = đa số
+the shift => ca làm
+*Adesso stanno tutti zitti.* => stare zitto = im, không nói
+Do not stop after *che*.… => Đừng dừng ngay sau *che*. Nếu phải nghỉ lấy hơi, hãy nghỉ muộn hơn.
+The six o'clock shift => Ca sáu giờ
+*"È lo sforzo che… => lo sforzo = sự cố gắng; contare = đáng kể
+the barrel => thùng gỗ
+*"La mia valigia è… => sulla luna = trên mặt trăng
+You have to bring a… => Bạn phải mang một cái xô. (*tu*)
+It's better to vote. => Bỏ phiếu thì tốt hơn.
+It's important that everybody… => Điều quan trọng là mọi người cùng làm.
+Plates are not washed here. => Ở đây không rửa bát đĩa.
+She's probably annoyed. => Chắc cô ấy đang bực.
+I can't manage to find… => Tôi tìm mãi không ra giải pháp.
+Thirsty Puglia => Puglia khát nước
+Two thousand years… => Hai nghìn năm trước, nhà thơ Horace đã gọi Puglia là đất khát. Hơn một thế kỷ nay, một công trình dẫn nước đưa nước sông Sele về đây, qua đường hầm dưới dãy núi Apennine.
+say what is necessary => nói việc gì cần
+make a proposal => đưa ra một đề xuất
+say what is better => nói cái gì tốt hơn
+Italian Wikipedia, [Acquedotto pugliese](https://it.wikipedia.org/wiki/Acquedotto_pugliese). => Wikipedia tiếng Ý, [Acquedotto pugliese](https://it.wikipedia.org/wiki/Acquedotto_pugliese).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Bisogna la pioggia.
+yes: Ci vuole la pioggia. / Bisogna che piova.
+why: “Cần mưa”, “cần đi”: ta dùng một chữ “cần”. Trước danh từ là *ci vuole*. *Bisogna* đi với động từ.
+:::

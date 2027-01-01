@@ -1,0 +1,2 @@
+- Added: Italian for Vietnamese speakers, level B1, book 1, *Hai vé, như mọi khi*, units 1 to 18.
+- Added: Italian for Chinese speakers, level B1, book 1, *两张，老样子*, units 1 to 18.
