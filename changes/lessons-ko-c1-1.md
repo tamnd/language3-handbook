@@ -1,0 +1,1 @@
+- Added: the plan of Korean C1, two books of 16 units about an old film without sound, and the question who may speak for somebody who cannot be heard.
