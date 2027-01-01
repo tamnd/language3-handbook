@@ -1,0 +1,1 @@
+- Fixed: Korean A2 for Vietnamese and Chinese speakers, units 20 to 24, after a second reading. The list on the refrigerator now has as many things to do as Nana counts, two practice sentences tell how Taeo and Mai really came to the house, the family misses the end of the song contest because it switches off too early, and six Korean lines are more natural.

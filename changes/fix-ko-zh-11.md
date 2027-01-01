@@ -1,1 +1,0 @@
-- Fixed: Korean A1 for Chinese speakers, units 11 to 20, after a second reading. Unit 13 now says what a stem (词干) is, before the later units use the word, one key about Imo's name is true to unit 2 in all three versions of the book, five keys accept a second answer, and unit 19 practises 반, 공책 and 하지만.
