@@ -1,0 +1,2 @@
+- Added: The Korean B1 book for Vietnamese speakers, units 7 to 12. Imo goes out each Saturday in her best coat, Nana follows her to the bridge, and at the new year there is one bowl too many on the table. Each new unit has one longer voice.
+- Fixed: The last line of Korean B1 unit 6 tells what really comes in unit 7.
