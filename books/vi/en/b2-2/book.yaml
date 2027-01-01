@@ -31,6 +31,5 @@ people:
   phuc: {name: Phúc, age: 21, voice: m1, about: "He once forgot the last line of a song on a train. Now he has a stage, a guitar and a cable."}
   nhan: {name: Cô Nhàn, age: 70, voice: f2, about: "She teaches cải lương and has forbidden the cable. Her highest praise has one syllable, and it does not sound like praise."}
   lanh: {name: Bà Lành, age: 71, voice: f3, about: "She makes up the lines that others forget. This time she forgets something herself, or so she says."}
-  quang: {name: Ông Quang, age: 63, voice: m2}
   thu: {name: Chị Thu, age: 45, voice: f3, about: "The mother of Tí. She sells clothes for school, and she does not complain. That is how one line of a report stays empty."}
   toan: {name: Anh Toàn, age: 40, voice: m2}
