@@ -111,7 +111,7 @@ Units 24, 30 and 36 review, and unit 36 has the test of the book and of the leve
 - The table shows the words that the units really teach. All of them are checked in ReVo on 31 December 2026 and 1 January 2027, and no unit of A1, A2 or `b1-1` has taught them. ReVo has these only as a root with regular parts: *gvidanto, aŭskultantaro, mallumiĝi, aŭdaca, ĉeestanto, sendaĵo, elĉerpita*.
 - We did not find *kontrasto*, *nulo* and *tiraĵo* in ReVo, so no unit teaches them. Unit 21 says *cifero*, and unit 34 teaches *severa*. Unit 26 teaches *kapitano* and not *konektas*, because the captain speaks and nothing is connected.
 - **Words to use:** 513 of 480 for the level, by the count of `press.levels`.
-- **Words to know:** 662 of 900 for the level. So 238 are missing. The plan hoped for 700. The rough count takes in the words with a gloss: 273 after `b1-1`, 369 after unit 24, 524 after unit 30, 662 after unit 36.
+- **Words to know:** 668 of 900 for the level. So 232 are missing. The plan hoped for 700. The rough count takes in the words with a gloss: 273 after `b1-1` and 668 after unit 36.
 - Why so few: units 31 to 36 have 12 to 15 words with a gloss in their talks and reading texts, but only 6 to 12 of them were really new. The others had a gloss before. A unit has 1,100 words at most, so there was no room for more. The first units of B2 bring the rest.
 - These words of `b1-1` came late and only once or twice after their unit. They are answers in units 19 to 22: *verkas, paliĝas, segas, tabulo, etikedo, sojlo, ĉagreno, malespero, memfido, daŭrigo, aprobas, ĉirkaŭas*.
 
