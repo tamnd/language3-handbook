@@ -614,6 +614,11 @@ class Quotes(unittest.TestCase):
                            ("'Where's the bus?'", "‘Where’s the bus?’"), ("*'Some tea?'*", "‘Some tea?’"), ("The word 'cause' and the letter 's'.", "The word ‘cause’ and the letter ‘s’."), ("\"'Hola', he says.\"", "“‘Hola’, he says.”")):
             self.assertEqual(lesson.plain(text), good)
 
+    def test_a_quote_after_the_spanish_marks(self):
+        """A Spanish question or shout can start with a quote. The quote opens there too."""
+        for text, good in (('¿"Nos"?', "¿“Nos”?"), ('¡"Ñiiic"! ¡Oigo la puerta!', "¡“Ñiiic”! ¡Oigo la puerta!"), ("¿'Nos'?", "¿‘Nos’?"), ('*¿"Mañana"?*', "¿“Mañana”?"), ('Dijo: "¿Qué?"', "Dijo: “¿Qué?”")):
+            self.assertEqual(lesson.plain(text), good)
+
     def test_the_pdf_and_the_epub(self):
         book = Book(ROOT / "books/en/vi/a2")
         block = lesson.blocks(["::: pattern", "I | 'm going to | paint", "a | b | c", ":::"])[0]
