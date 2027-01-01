@@ -1,0 +1,77 @@
+Say what was done to… => Nói một vật đã được làm gì, và đoán tiếp
+describe an old text… => tả một văn bản cũ, và nói nó được làm ra thế nào
+guess, and give a short reason => đoán, và nêu một lý do ngắn
+follow a short story… => theo một truyện ngắn đến dòng cuối
+What makes this club?… => Câu lạc bộ này có những ai? Hai hội viên!
+Your friend still has… => Bạn của bạn vẫn giữ mười euro của bạn.
+Give your opinion:… => Nêu ý kiến: dài quá.
+A tail shows beside… => Có cái đuôi thò ra cạnh ghế sofa. Con mèo ở đâu?
+It is a novel, but… => Đây là một cuốn tiểu thuyết, nhưng chưa ai xuất bản.
+novel => tiểu thuyết
+publish => xuất bản
+And the author? => Thế tác giả?
+author => tác giả
+"Written by N. Ajbaro." => “N. Ajbaro viết.”
+He is Brazilian! My… => Ông ấy là người Brazil! Chị có ông anh họ tên Alvaro.
+cousin => anh em họ
+No, a Pole! I carried… => Không, người Ba Lan! Bác từng đưa thư cho một ông Bajbar.
+In Chinese "ai" means… => Trong tiếng Trung, “ai” là yêu. Vậy ông ấy là người Trung Quốc.
+Everybody guesses their… => Ai cũng đoán ra nước mình!
+guess => đoán
+own => riêng, của chính mình
+I know that I am right. => Bác biết là bác đúng.
+a novel => cuốn tiểu thuyết
+an author => tác giả
+a chapter => chương
+a text => văn bản, bài viết
+be missing => thiếu
+a letter (a, b, c) => chữ cái (a, b, c)
+ink => mực
+type => đánh máy
+draw => vẽ
+sign => ký tên
+cover => phủ, che
+a mystery => điều bí ẩn
+a letter => chữ cái
+the book => cuốn sách
+was => đã
+found => được tìm thấy
+by Dev => bởi Dev
+*-it-*: somebody did… => *-it-*: có người đã làm, và việc đã xong. Muốn nói ai làm thì thêm *de*.
+Each hat is drawn by… => Cái mũ nào cũng vẽ bằng tay, mực xanh lá!
+hat, also the one on ĉ => mũ, cả cái mũ trên chữ ĉ
+It was an English machine.… => Đó là máy chữ tiếng Anh. Nó thiếu chữ ĉ và chữ ŝ.
+letter => chữ cái
+Edith, do you know… => Bà Edith, bà có biết bài này không ạ?
+text => bài viết
+It was found in our… => Người ta thấy nó trong hòm thư của câu lạc bộ năm 1979.
+letter box => hòm thư
+And is it good? => Thế nó có hay không ạ?
+It is free of charge. => Nó miễn phí.
+Who put it there? => Ai bỏ nó vào đấy ạ?
+You are the first who asks. => Anh là người đầu tiên hỏi câu ấy.
+The last sheet => Tờ cuối cùng
+pale => nhạt, mờ
+spoon => cái thìa
+sheet, leaf => tờ giấy
+turn => lật, xoay
+*Kial, laŭ vi?* Give… => *Kial, laŭ vi?* Nêu một lý do.
+*Legu denove*, in one minute. => *Legu denove*, trong một phút.
+This cake was made… => Cái bánh này là do người đàn ông ở tầng trên làm.
+I am interested in… => Tôi quan tâm đến tiểu thuyết, nhưng không bao giờ đọc chương cuối.
+The secretary proposed… => Thư ký đề nghị xuất bản bài viết.
+The first novel => Cuốn tiểu thuyết đầu tiên
+Esperanto was twenty… => Esperanto hai mươi tuổi mới có cuốn tiểu thuyết đầu tiên của riêng mình. *Kastelo de Prelongo* của Henri Vallienne ra mắt ở Paris năm 1907. Sách dày 515 trang, có một toà lâu đài và một đứa bé bị bắt cóc.
+say what was done,… => nói việc gì đã được làm, và ai làm
+say that something… => nói còn thiếu cái gì
+guess, with a reason => đoán, có lý do
+Wikipedia in Esperanto, [Kastelo de Prelongo](https://eo.wikipedia.org/wiki/Kastelo_de_Prelongo). => Wikipedia tiếng Esperanto, [Kastelo de Prelongo](https://eo.wikipedia.org/wiki/Kastelo_de_Prelongo).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: La libro trovis en la kesto.
+why: Ta nói “sách tìm thấy trong hòm” là đủ. Ở đây, nói thế là cuốn sách đi tìm.
+yes: La libro estis trovita en la kesto.
+:::
