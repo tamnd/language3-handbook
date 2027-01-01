@@ -1,1 +1,0 @@
-- Fixed: Units 1 to 10 of the first Hindi book for English speakers, after a second reading: the form for things that happen now, *नहीं* without *हूँ*, and more readings above new letters. Units 11 to 20 follow the same rules.

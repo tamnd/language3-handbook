@@ -1,0 +1,1 @@
+- Added: units 11 to 20 of the Latin book for Chinese speakers, `la-from-zh-a1`: from the way to the harbour to the white raven. The book now has all its units. The dialogues, stories and words are those of the main version. The tips, sound pairs, exercises and culture are new for this reader.

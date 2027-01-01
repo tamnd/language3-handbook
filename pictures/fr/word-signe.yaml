@@ -1,0 +1,23 @@
+id: fr/word-signe
+file: word-signe.svg
+title: 'The mark on the seventh piece of lead'
+author: Language 3.0
+source: https://github.com/tamnd/language3-handbook
+licence: CC BY-SA 4.0
+licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+made_with: 'our own drawing, by hand in SVG'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'A mark that looks like a figure 3 above a dot.'
+  vi: 'Một dấu trông giống số 3 nằm trên một dấu chấm.'
+  zh: 一个符号，像数字3，下面有一个点。
+people: 'no'
+language: fr
+role: icon
+sha256: 6d5985c967da3fb7fac9022c9a5612e558de97894a524ba08bcc55ce76ff956f
+retrieved: '2026-12-31'
