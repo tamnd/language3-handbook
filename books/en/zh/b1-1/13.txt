@@ -1,0 +1,69 @@
+Một tờ giấy hai cột,… => 一张单子，两边各十一条
+nói chuyện không có… => 说说不是真的、只是想象的事
+so sánh cái được và… => 一个选择，讲讲好处，也讲讲坏处
+cho lời khuyên nhẹ nhàng => 委婉地劝人
+Tôi xin phát biểu được không? => 听证会上，你也想发个言。
+Đừng hoãn nó nữa. => 朋友牙疼，又想下个月再去看。劝劝他。
+Bà ấy hỏi tôi có hạnh… => 她问你幸不幸福。讲给朋友听。
+Có thể tôi sai. => 你的答案不一定对。先说一声。
+Tôi lập danh sách.… => 我列了张单子。左边是 Cedar Bend，右边是岘港。
+danh sách => 单子
+Mười một điểm với mười… => 十一条对十一条。你没数错？
+Tôi là kế toán. Tôi… => 我是会计。我数了两遍。
+Vậy chị muốn gì? => 那你想要什么？
+Nếu có hai cuộc đời,… => 要是我有两辈子，两座城市我都住。
+Vậy thì chị sẽ nhớ cả hai. => 那样的话，两边你都会想念。
+Anh cũng từng lập danh sách à? => 你也列过单子？
+Sáu năm trước. Ngày… => 六年前列过。天天揣在口袋里。
+Rồi anh chọn bằng cách nào? => 那你是怎么选的？
+lựa chọn => 选择
+Tôi đâu có chọn. Một… => 我没选。有一天单子丢了，我也没去找。
+/tʃɔɪs/ lựa chọn => /tʃɔɪs/ 选择
+/ədˈvæntɪdʒ/ cái lợi => /ədˈvæntɪdʒ/ 好处
+/ˌdɪsədˈvæntɪdʒ/ cái bất lợi => /ˌdɪsədˈvæntɪdʒ/ 坏处
+/əˈfɔːrd/ đủ tiền mua => /əˈfɔːrd/ 买得起，负担得起
+/ɪˈmædʒɪn/ tưởng tượng => /ɪˈmædʒɪn/ 想象
+/rɪˈɡret/ hối tiếc => /rɪˈɡret/ 后悔
+/ˈhoʊmtaʊn/ quê, nơi lớn lên => /ˈhoʊmtaʊn/ 家乡，老家
+/əˈbrɔːd/ ở nước ngoài => /əˈbrɔːd/ 在国外
+/flaɪt/ chuyến bay => /flaɪt/ 航班
+/ˈdɪstəns/ khoảng cách => /ˈdɪstəns/ 距离
+/ˌmuːv ˈbæk/ dọn về lại => /ˌmuːv ˈbæk/ 搬回去
+/bɪˈlɔːŋ/ thuộc về => /bɪˈlɔːŋ/ 属于
+đủ tiền mua => 买得起
+hối tiếc => 后悔
+ở nước ngoài => 在国外
+chuyến bay => 航班
+thuộc về => 属于
+có => 有
+thời gian => 时间
+ngủ => 睡觉
+Your friend is tired.… => Your friend is tired. Give advice: *If I were you ...*
+Thử tưởng tượng mọi… => 想象一下，你们有整整一年空闲。你们会做什么？
+tưởng tượng => 想象
+Tôi sẽ lái xe số 9… => 我会把九路车一直开到海边。
+Nếu đủ tiền, em sẽ… => 要是买得起，我就换个新炉子。
+Tôi có một năm rảnh… => 我在海边闲过一年。后来想念这儿的吵闹，就回来了。
+Còn nếu bà là tôi thì sao ạ? => 那如果你是我呢？
+Nếu tôi là cô, tôi… => 我要是你，就去问问你妈妈。
+Tôi không dám. Mẹ sẽ… => 不行。她会跟我说实话的。
+*I would* gets very… => *I would* gets very short: *I'd*. But keep the *d*: *I sleep* is another sentence.
+Bên trái => 左边
+Nếu tôi là bạn, tôi… => 我要是你，就不会放弃。
+Nếu có xe, chúng tôi… => 我们要是有车，今天就交上去。（没有车。）
+Quê tôi nhỏ tới mức… => 我老家小得人人都认识那只猫。
+*If I had two lives, I would be… => *If I had two lives, I would be a nurse in the first one and a noodle cook in the second. I would live in Lanzhou, and I would get up at four. The advantage is hot soup. The disadvantage is four o'clock. I would miss the ocean, so I would call my sister in Qingdao, and she would hold her phone out of the window.*
+**Một bài thơ Mỹ hay… => **《未选择的路》，你也许在初中课本里读过。** 诗人 Robert Frost 写它，本来是跟朋友开玩笑：两个人散步，这位朋友走了哪条路，都后悔没走另一条。朋友却当真了。
+Bài thơ: Wikipedia,… => 诗的来历：Wikipedia, [The Road Not Taken](https://en.wikipedia.org/wiki/The_Road_Not_Taken)。课本：维基百科, [未选择的路](https://zh.wikipedia.org/wiki/未选择的路)。
+
+@ core p 3, mistake 1
+
+@ p 2
+现在**不是真的**：*if* 后面用过去式，另一半用 *would*。*If I were you* 是劝人的话。
+
+@ mistake 1
+::: mistake
+no: If I were you, I will ask her.
+why: 中文真假都说“会”。不是真的，英语用 *would*。
+yes: If I were you, I would ask her.
+:::
