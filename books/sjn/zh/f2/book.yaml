@@ -1,0 +1,18 @@
+name: sjn-from-zh-f2
+target: sjn
+learner: zh
+readings: own
+level: F2
+own_name: Sindarin
+title: 中国人学辛达林语
+subtitle: 墙纸下面的字
+state: draft
+cover: cover
+about: "辛达林语是J. R. R. 托尔金为自己的故事创造的语言。这本书是学习者写给学习者的，与托尔金遗产管理方（Tolkien Estate）没有关系，也不是官方出版物。没有人以辛达林语为母语，所以也没有人能说哪句话听着自然。书里用的是托尔金在已出版的文稿中留下的词和形式。凡是后人造的词，或者取自他早期语言的词，意思前面都有一个星号。书中只引用托尔金的单个词、名字和很短的词组，并注明出处。人物、小镇、故事和墙上的十二行字都是新写的。"
+people:
+  nora: {name: Nora, age: 29, voice: f1, about: "半年前，她只会一个词。现在桌子搬进了她唯一的房间，门上还有一张卡片。她终于翻开了托尔金的书，第一次知道了一件Idris不知道的事。总得有人去跟Mair说那面墙，Nora答应得太快了。"}
+  idris: {name: Idris, age: 36, voice: m1, about: "他开夜班公交车。去年冬天，他第一次用辛达林语真正聊了一回，聊的是一块蛋糕。他想亲眼看看这种语言的一页字，从来没有印出来过的那种。他爱唱歌，可没有人请他唱。"}
+  randir: {name: Huw, age: 48, voice: m1, about: "他是个装修工，口袋里总有一把卷尺。老茶馆他量了一个冬天，现在正在撕那里的墙纸，发现了一些自己不认识的字。他用铅笔抄下来，还抄错。"}
+  mair: {name: Mair, age: 63, voice: f2, about: "她在港口有了新家。问题问得太近，她照样端蛋糕。谁一提墙，她就聊天气。蓝色的字是她丈夫Alun写的，他去世很久了。"}
+  owen: {name: Owen, age: 11, voice: m2, about: "Mair的外孙，在这本书里就满十二岁了。他不想再当这张桌子上的小孩。新词他照样造，不过现在他会老实说出来。"}
+  carys: {name: Carys, age: 37, voice: f3, about: "Mair和Alun的女儿，Owen的妈妈。墙上贴纸的那年，她七岁。她说自己从来没学过这种语言，而且说得特别快。"}
