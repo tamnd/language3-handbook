@@ -20,3 +20,8 @@ people:
   claes: {name: Monsieur Claes, age: 52, voice: m3, about: "Chú là người Bruxelles, bán phô mai ở chợ. Chú có một tấm thiệp không ai khác có."}
   haddad: {name: Monsieur Haddad, age: 45, voice: m3, about: "Hiệu thuốc của chú ở số 8. Chú quen rất nhiều bạn của bạn."}
   fanny: {name: Fanny, age: 24, voice: f4, about: "Cô bán giày gần cảng và không chê đôi nào. Đôi nào xấu, cô gọi là thú vị."}
+  nadia: {name: Nadia, age: 29, voice: f4, about: "Cô trực đêm ở quầy lễ tân một khách sạn tại Bruxelles. Số nào cô cũng chỉ nói một lần, và nói đúng."}
+  samir: {name: Samir, age: 41, voice: m3, about: "Anh soát vé trên chuyến tàu đêm. Anh có một danh sách đồ thất lạc, và chưa bao giờ thấy nó trống."}
+  aissatou: {name: Aïssatou, age: 61, voice: f3, about: "Mẹ của Awa, sống ở Dakar, trước kia là cô giáo. Qua màn hình điện thoại bà thấy hết, kể cả thứ bạn giấu."}
+  odile: {name: Odile, age: 67, voice: f3, about: "Bà bán sách cũ ở chợ. Sách của bà sạch hơn sách của Félix, và khách nào bà cũng nói cho biết."}
+  felix: {name: Félix, age: 35, voice: m3, about: "Anh bán sách cũ ngay cạnh Odile, giá rẻ hơn. Cuốn nào dở, anh đọc hai lần."}
