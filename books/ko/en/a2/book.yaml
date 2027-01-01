@@ -1,0 +1,24 @@
+name: ko-from-en-a2
+target: ko
+learner: en
+level: A2
+own_name: 한국어
+title: Korean for English speakers
+subtitle: The first letter
+state: draft
+cover: cover
+narrator: nana
+people:
+  mai: {name: 마이, age: 23, voice: f1, about: "Mai has room 4 now, with a window to the sea. She still reads two letters and guesses the rest. This spring she gets twenty-nine letters to practise on."}
+  noah: {name: 노아, age: 26, voice: m1, about: "Noah is American and teaches English to children. He keeps the secrets of the whole house, and one of his own."}
+  nana: {name: 나나, age: 25, voice: f2, about: "Nana came from China to study business. She writes songs, and she writes rules. When she counts, the number is right."}
+  imo: {name: 이모, age: 74, voice: f3, about: "Imo owns the house. She learned to read last winter, so now she reads everything aloud. There is one letter that she never mentions."}
+  taeo: {name: 태오, age: 29, voice: m2, about: "Taeo comes from Daegu and has room 5. He works at the lost property office of the underground. He finds the things of a whole city, and loses one umbrella a week."}
+  sajang: {name: 사장님, age: 66, voice: m2, about: "The owner of the bakery where Mai works. He says little. One sentence of his makes Mai wish for a hole in the floor."}
+  jeomwon: {name: 점원, age: 38, voice: m1, about: "The shop assistant sells skirts one day and fried chicken the next. Every customer looks wonderful to him."}
+  eunju: {name: 은주, age: 55, voice: f4, about: "Imo's daughter lives in Seoul. For thirty years she has sent potatoes and letters. Now, for the first time, a letter came back."}
+  seonsaeng: {name: 선생님, age: 31, voice: f2, about: "Seo Jiwoo teaches Mai's class and Imo's class. She sees everything and says nothing, because she once promised."}
+  uisa: {name: 의사, age: 52, voice: m2, about: "The doctor round the corner. His first question sounds as if he asks for the way, and Noah answers it like that."}
+  gwan: {name: 관광객, age: 34, voice: m1, about: "A tourist from a province with no sea. He writes down every tip, even the word \"eat\"."}
+  jigwon: {name: 직원, age: 33, voice: f2, about: "The bank clerk asks the same question as the doctor. This time Noah has half of the answer."}
+  munyeong: {name: 문영, age: 80, voice: m2, about: "Munyeong learns to read in Imo's class. He always wears a hat, and his pockets are full of sweets. The word he reads fastest is \"hospital\"."}
