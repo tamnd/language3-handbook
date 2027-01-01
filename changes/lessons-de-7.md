@@ -1,2 +1,0 @@
-- Added: units 19 to 24 of the second German book for English speakers, *Zu wenig Salz* (A2).
-- Added: the plan of the third German book, *Gut aufgehoben* (B1, first book).

@@ -1,0 +1,43 @@
+name: es-from-en-b2-2
+target: es
+learner: en
+level: B2
+own_name: Español
+title: Spanish
+subtitle: "¿De quién es esta voz?"
+state: draft
+cover: cover
+# The voices speak the Spanish of Mexico City, also Hà. The listener from Cuzco speaks the Spanish of the Andes: each s is clear.
+# Chayo speaks the Spanish of Veracruz, Lautaro of Buenos Aires (vos), Gonzalo of Santiago, Rocío and the people of the village of Spain.
+# El jabón has the voice f3 on purpose: it sounds like Ofelia. Nadia has the voice f2 on purpose: Renata has lent her own.
+# A core book: the text is in Spanish only. English stands only for the meaning of a word and in a gloss.
+narrator: ofelia
+about: "Este libro enseña el español de la Ciudad de México. Cada unidad tiene una línea sobre lo que cambia en España. Es el sexto libro, y casi todo está en español: el inglés solo explica palabras. La historia empieza en marzo, unas semanas después de la boda del quinto. La colonia Santa María la Ribera existe. La calle Mango, la radio, las marcas, los programas de computadora y las personas son inventados."
+people:
+  ofelia: {name: Ofelia, age: 73, voice: f3, about: "Vende papel y lápices, y es la Voz de la radio. La reconocen hasta cuando no habla ella."}
+  jabon: {name: El jabón, voice: f3, about: "Hace espuma y habla en la radio. Alguien le prestó la voz. Él no dice quién."}
+  fermin: {name: Fermín, age: 70, voice: m1, about: "Repara cualquier cosa en una tarde. En marzo repara sobre todo radios: la gente quiere oír el anuncio."}
+  beto: {name: Beto, age: 42, voice: m2, about: "Tiene un puesto de tacos en la esquina y una radio que nunca apaga. Este año ya pregunta casi todo."}
+  abril: {name: Abril, age: 24, voice: f1, about: "Hace el programa de las ocho. Tarda tres semanas en leer un libro en voz alta, y se ríe donde toca."}
+  marisol: {name: Marisol, age: 48, voice: f3, about: "Es la mamá de Abril. Nadie sale de su cocina sin café y sin un jabón."}
+  nacho: {name: Don Nacho, age: 53, voice: m3, about: "Cuida mil doscientas cintas. Hace un nudo en un hilo por cada voz que no conoce. Este mes no ha hecho ninguno."}
+  nina: {name: Luz María, age: 9, voice: f1, about: "Tiene un lápiz rojo y buena memoria. Quiere saber si las máquinas también van a la escuela."}
+  renata: {name: Renata, age: 35, voice: f2, about: "Ingeniera. Hace voces con una computadora y no se pierde el programa de las ocho. Le gustan los números y las personas, en ese orden."}
+  nadia: {name: Nadia, voice: f2, about: "Un programa que lee en voz alta. Nunca se cansa, nunca se enoja y nunca se equivoca de página. Tiene once risas."}
+  ochoa: {name: Licenciado Ochoa, age: 50, voice: m1, about: "Habla por la marca de jabón. Es tan amable que uno tarda un día en notar que dijo que no."}
+  julian: {name: Julián Paz, age: 33, voice: m3, about: "Sobrino de la señora Paz. Antes vendía casas. Ahora ordena los papeles de su tía y pierde las llaves."}
+  paz: {name: Señora Paz, age: 64, voice: f3, about: "Es la dueña de la casa de la radio y la viuda de don Julián. Guarda su abrigo, sus contratos y su silla."}
+  hilario: {name: Hilario Quispe, age: 58, voice: m2, about: "Profesor en el Cuzco. Oye el programa por internet. Tiene doce alumnos, una garganta y los cuentos de su abuela."}
+  chayo: {name: Chayo, age: 75, voice: f3, about: "Fue maestra en Veracruz. Contesta el teléfono con miedo y cuelga con pena. Su mamá le dejó una olla y una historia."}
+  ha: {name: Hà, age: 29, voice: f2, about: "Técnica de sonido en Huế. Lee listas de pasajeros hasta que amanece. Para ella, hoy ya fue ayer."}
+  lautaro: {name: Lautaro, age: 41, voice: m2, about: "Panadero de Buenos Aires. Su horno tiene más de ochenta años y mejor memoria que él."}
+  gonzalo: {name: Gonzalo Robles, age: 78, voice: m1, about: "Vive en Santiago de Chile. Guarda las cartas de su padre, también las que volvieron. Sobre todo esas."}
+  rocio: {name: Rocío, age: 42, voice: f1, about: "Actriz de Madrid. Hace dos veces la misma pregunta, una en cada acera, y en medio camina mucho."}
+  celso: {name: Celso, age: 94, voice: m1, about: "Vive en un campanario torcido del centro de España. Desde ahí oye a todo el mundo y no le da la razón a nadie."}
+  abuela: {name: La abuela, age: 83, voice: f3, about: "La abuela de Hà, en Huế. Habla vietnamita, y Hà lo cuenta en español. Contesta a todo lo que le preguntan, y a nada más."}
+  iker: {name: Iker, age: 22, voice: m2, about: "Estudia doblaje. Pregunta siempre lo que no se debe, y casi siempre tiene un motivo."}
+  ximena: {name: Ximena, age: 21, voice: f1, about: "Estudia doblaje y se sienta al lado de Iker. Pide perdón por él unas seis veces al día."}
+  amparo: {name: Amparo, age: 26, voice: f2, about: "Maestra. Habla en un disco de 1941, tan deprisa que todavía nadie la alcanza."}
+  jefe: {name: Señor Luna, age: 59, voice: m1, about: "Marido de Tere. Colecciona silencios. Dice dos palabras, y suelen ser las que faltaban."}
+  doctora: {name: La doctora, age: 38, voice: f1, about: "Conoce la garganta de media calle. Esta vez receta lo más difícil: silencio."}
+  memo: {name: Memo, age: 43, voice: m2, about: "Técnico en Estudio Luna. Come dos tacos cada lunes. Contesta todo lo que le preguntan, y nadie pregunta."}

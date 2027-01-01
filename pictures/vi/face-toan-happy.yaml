@@ -1,0 +1,33 @@
+id: vi/face-toan-happy
+file: face-toan-happy.svg
+title: 'Notionists: Anh Toàn'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Anh Toàn: a man of 40 with short black hair, glasses and a shirt with pens in the pocket, who holds up a finger and asks the hard question. The face is happy.'
+  vi: 'Hình vẽ nét Anh Toàn: người đàn ông 40 tuổi, tóc đen ngắn, đeo kính, áo sơ mi cài bút ở túi, giơ tay hỏi câu khó. Vẻ mặt vui.'
+  zh: Anh Toàn（线条画）：四十岁的男人，黑色短发，戴眼镜，衬衫口袋里插着笔，举起手指问难回答的问题。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '27'
+  body: '25'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: 08
+sha256: 18cfdbd97ad77c3e93f7500ae40c8ed062a788dbcef1e93318e16d1cadb5c186
+retrieved: '2027-01-01'

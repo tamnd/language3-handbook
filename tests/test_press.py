@@ -326,6 +326,7 @@ class Script(unittest.TestCase):
             with tempfile.TemporaryDirectory() as t:
                 root = pathlib.Path(t)
                 shutil.copytree(ROOT / "press/icons", root / "icons")
+                shutil.copytree(ROOT / "pictures" / target, root / "pictures" / target)
                 shutil.copy(ROOT / "press/book.typ", root)
                 shutil.copy(ROOT / "press/strokes.typ", root)
                 (root / "main.typ").write_text(Writer(book).write(), encoding="utf-8")

@@ -1,0 +1,33 @@
+id: eo/face-grant
+file: face-grant.svg
+title: 'Notionists: Mr Grant'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a drawing in a pocket
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr Grant: a man of 41 with black hair, a short beard and a dark work jacket, with a child''s drawing in the pocket.'
+  vi: 'Hình vẽ nét Mr Grant: người đàn ông 41 tuổi, tóc đen, râu ngắn, mặc áo khoác lao động sẫm màu, túi áo có bức tranh trẻ con vẽ.'
+  zh: Mr Grant（线条画）：四十一岁的男人，黑头发，短胡子，穿深色工作外套，口袋里插着一张孩子画的画。
+people: 'no'
+language: eo
+role: face
+mood: normal
+options:
+  hair: '18'
+  body: '10'
+  nose: '19'
+  brows: '07'
+  eyes: '05'
+  lips: '23'
+  beard: '02'
+sha256: 9aabe7903ea5fd700dbc8541750ad41ec519f85d819a924728ff00fdeea18ae5
+retrieved: '2027-01-01'

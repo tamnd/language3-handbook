@@ -1,0 +1,34 @@
+id: en/face-whitlock
+file: face-whitlock.svg
+title: 'Notionists: Mr. Whitlock'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a newspaper; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mr. Whitlock: a man of 79 with smooth white hair, round glasses, a white moustache, a waistcoat and his newspaper.'
+  vi: 'Hình vẽ nét Mr. Whitlock: cụ ông 79 tuổi, tóc bạc chải mượt, đeo kính tròn, ria mép bạc, mặc áo gi lê, cầm tờ báo của mình.'
+  zh: Mr. Whitlock（线条画）：七十九岁的老人，白发梳得光滑，戴圆眼镜，白胡子，穿马甲，拿着自己的报纸。
+people: 'no'
+language: en
+role: face
+mood: normal
+options:
+  hair: '06'
+  body: '17'
+  nose: '20'
+  brows: '07'
+  eyes: '05'
+  lips: '24'
+  glasses: '11'
+  beard: '07'
+sha256: 8bb6de5f12ac29d0a78d9b0072ce826792c952afacd4794974b713c512210ee6
+retrieved: '2027-01-01'

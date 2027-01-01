@@ -1,0 +1,33 @@
+id: zh/body-curator
+file: body-curator.svg
+title: 'Notionists: the head of the museum'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a cord; own drawing of a brooch; brows moved up
+width: 1418
+height: 1407
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the head of the museum: a woman of about 55 with a long grey bob, glasses on a cord, a waistcoat and a brooch, who looks at all and touches nothing.'
+  vi: 'Hình vẽ nét bà giám đốc bảo tàng: người phụ nữ khoảng 55 tuổi, tóc hoa râm ngang vai, đeo kính có dây, áo gi lê, cài trâm áo, cái gì cũng nhìn mà không chạm vào.'
+  zh: 馆长（线条画）：五十五岁左右的女人，灰白头发及肩，戴着有挂绳的眼镜，穿马甲，别着胸针，什么都看，什么都不摸。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '02'
+  body: '17'
+  nose: '16'
+  brows: 08
+  eyes: '05'
+  lips: '22'
+  glasses: '03'
+sha256: e10e712d8ab5b0282f9e7ac1920557f1f18a4b970157ea5e5177a169c4f6f341
+retrieved: '2027-01-01'
