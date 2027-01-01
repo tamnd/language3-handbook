@@ -23,3 +23,4 @@ people:
   choe: {name: 최 대리, age: 35, voice: f4, about: "나나 씨의 옆자리 동료예요. 부장님의 날씨 이야기를 한국어로 통역할 수 있어요."}
   son: {name: 손 편집자, age: 41, voice: f4, about: "서울의 출판사에서 일해요. 아주 공손해서, 무슨 말인지 세 번 읽어야 알아요."}
   radio: {name: 라디오, voice: f4}
+  prof: {name: 윤 교수님, age: 61, voice: m1, about: "마이 씨의 교수님이에요. 학생이 쓴 글에서 국 냄새도 맡아요."}
