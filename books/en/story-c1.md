@@ -43,7 +43,7 @@ She wrote it herself. At two in the morning she wanted to know what people would
 
 The signs: the letter has no mistake, and it says *whom* (19). The *e* is broken (19), and for two units everybody looks at Dale. Linh answers all 200 letters and never says that she would like to know who it was (20). Dr. Quinn has asked the nine people who have read the paper for forty years, and none of them says *whom* (21, 24). Nora finds the ribbon of the typewriter, and one can read it (26).
 
-It is a small lie, and it was made with good intentions, and two hundred people gave it their heart. So the largest text of the level is a correction. Linh needs nine versions to get from "mistakes were made" to "I wrote it" (27). Nora doesn't accept it for a month.
+It is a small lie, and it was made with good intentions, and two hundred people gave it their heart. So the largest text of the level is a correction. Linh needs nine versions to get from "mistakes were made" to "I wrote it" (27). Nora doesn't accept it. She comes back in unit 31, for another reason, and she is still angry.
 
 ## The people
 
@@ -63,7 +63,7 @@ Voices: Mr. Whitlock m3, so he never speaks in one talk with Kofi, Frank or Mayo
 
 Book one ends in May. Linh, who was only going to help for one issue, and then until spring, pays Mr. Whitlock his dollar. He gives her a receipt, and for the first time he asks how she spells her name. The masthead has said *Lynn Tran, acting editor* for sixteen weeks. Now it says *Linh Trần, editor*. The first call comes at eight: "There's a mistake on page one."
 
-Book two ends on the last Monday of August, five years to the day since a tired woman wanted a coffee. Mr. Whitlock is dead, Nora is back, the offer has been refused, and Linh makes the page with the corrections. There is a slip of paper from Ruth, in pencil:
+Book two ends on a Monday, five years after a tired woman wanted a coffee. Unit 32 names no month, because units 23 to 31 take longer than the rest of August. Mr. Whitlock is dead, Nora is back, the offer has been refused, and Linh makes the page with the corrections. There is a slip of paper from Ruth, in pencil:
 
 > Five years ago on a Monday I wrote LYNN on a cup. It should have been LINH. The cook regrets the eror.
 
@@ -187,14 +187,12 @@ All are in the public domain in the United States, because they were published b
 - Thorstein Veblen, [The Theory of the Leisure Class](https://www.gutenberg.org/ebooks/833): "the esteem of men", in unit 18
 - Accents and trust (21): the study of 2010 found that a foreign accent was believed a little less. In 2013 others didn't find it again, and neither did [an Italian study of 2024](https://journalofcognition.org/articles/10.5334/joc.353) with sixty listeners. [A study from Tübingen](https://www.frontiersin.org/journals/language-sciences/articles/10.3389/flang.2023.1292344/full), 2024, found no difference between adults with an accent and children, and children were believed more than adult native speakers. Both are CC BY
 - Speakers of English (21): about 400 million have it as a first language and about 1.1 billion as a second one, [Wikipedia](https://en.wikipedia.org/wiki/English_language), with sources. Estimates differ a lot, and the unit says so
+- Ida B. Wells, [Southern Horrors](https://www.gutenberg.org/ebooks/14975), 1892 (29), Kate Chopin, [The Story of an Hour](https://en.wikisource.org/wiki/The_Story_of_an_Hour), 1894 (30), William Allen White, *Mary White*, 1921, in [Modern Essays](https://www.gutenberg.org/ebooks/38280) (31), and John Ruskin, [The Stones of Venice](https://www.gutenberg.org/ebooks/30755), volume 2, 1853 (32)
 
 **Found, but not read in full. Open them before the unit is written:**
 
 - [The Plain Writing Act](https://www.govinfo.gov/content/pkg/STATUTE-124/html/STATUTE-124-Pg2861.htm): "clear, concise, well-organized"
-- William Allen White, [Mary White](http://www2.ku.edu/~jschool/school/waw/writings/waw/newspaper/editorials/marywhite.html), 1921
-- Ida B. Wells, [Southern Horrors](https://www.gutenberg.org/ebooks/14975), 1892: "The people must know before they can act". The subject is murder by mobs, so the unit says what it is about and takes care
 - O. Henry ([text](https://www.gutenberg.org/ebooks/2776)), William James ([text](https://www.gutenberg.org/ebooks/16287)) and Bernard Shaw ([text](https://www.gutenberg.org/ebooks/3825)): the files are there, and no passage has been chosen
-- Kate Chopin, *The Story of an Hour*: only an article about it was read. The text is on Wikisource
 - Franklin's letters as Silence Dogood: only an article was read. The letters themselves are on Founders Online
 
 ## Set in units 1 to 4
@@ -262,3 +260,16 @@ A writer of unit 23 needs this.
 - Dr. Quinn called the nine readers, and nobody said *whom* (21). She knows three people in town who say it without noticing: Mr. Whitlock, the man with the green cap, and a third whom she doesn't name. Only Linh heard it. The guest asked whether anybody had asked the speakers.
 - "American soup" (22) is on page three, the second week of August, as it came. Linh had changed nineteen places and put all of them back. Mrs. Hiền took one spoon from the diner, and Ruth has counted the spoons every night since.
 - The guest sat at the counter in units 19 and 22 and in the hall in 21. His next one is 25.
+
+## Set in units 29 to 32
+
+The level ends here. The writer of an edition, and of C2, needs this.
+
+- *The Independent* (29) came out in sixty copies, free. Page one says what Linh did, when, and who was hurt by it, without a mistake. Linh asked Nora by a note under the soup bowl whether the Courier may print it. The answer: "Yes. With my byline." It stood above the fold, word for word. Linh let one comma slide. The guest laid both papers side by side and put his pencil away. Mr. Whitlock tucked *The Independent* into the pocket over his heart.
+- Mr. Whitlock died in the night to Friday (30), of a cold, in his sleep, at 79. Sam said it at the counter, and everybody laughed, because of January. Ruth put a second plate over the two eggs, and they stood there until the bell at noon. His next of kin on the form of the hospital was the Courier. He has no children, and his wife Helen died before him. Linh went to Nora's door without soup. Nora asked, "Who says so?" and gave the spoon back.
+- On Saturday the hat came down from its hook (31). Behind the lining were the dollar from May and his own obituary, with a gap for the date and the note "No adverbs." It has none. Line six says that Linh "was born into this language at the age of thirty". Karen calls it an error. Linh corrected it on the proof, made a new proof without the correction, and gave it to Nora. Nora read it and asked, "Where?" He left the hat to her, and it is too large. The press card lies a little to one side, and she hasn't put it on.
+- Dale spoke at the grave on Sunday. The town still does not know who Constance is, and the mourners did not notice whose last line he used.
+- On Monday (32) the man with the green cap found no mistake on page one and took back his cancellation. He didn't say "until Monday". The correction of 1974 is printed: Mr. Whitlock had called the bride Ellen, her name was Helen, and he was the groom. The stone says his name, hers, the years and "Editor".
+- The guest turned his cup around and wrote his name on it. Ruth had had it wrong all summer. She asked who else says "It doesn't matter", and he said, "All of us." His pencil lies on the counter. The book doesn't give his name and doesn't explain him. He sat there in units 29 and 32, not in 31.
+- Ruth's slip is printed as she wrote it, with *eror*.
+- The test of the level in unit 32 has 45 points and brings back about 120 words of both books. With it, about one new word of C1 in four has no second appearance. Those words come back in C2, see `story-c2.md`.
