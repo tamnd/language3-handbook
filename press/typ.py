@@ -300,11 +300,11 @@ class Writer:
         """One part for each sign and for each word, so that the block can go over a page."""
         target, sjn = self.book.target, self.book.target == "sjn"
         signs, words = strokes.block(b.lines, target)
-        items = self.list(f"(data: json(bytes({s(json.dumps(strokes.sign(a, target)))})), name: {self.target(a) if sjn else '[]'}, sound: {self.x(r)}, meaning: {self.x(m)}, help: {self.x(h)})" for a, r, m, h in signs)
+        items = self.list(f"(data: json(bytes({s(json.dumps(strokes.sign(a, target)))})), name: {self.target(a) if sjn else '[]'}, sound: {self.x(r)}, meaning: {self.x(m)}, help: {self.x(h)}, more: {self.with_words(e) if e else '[]'})" for a, r, m, h, e in signs)
         rows = self.list(f"(kind: {s(kind)}, text: {self.target(a)}, reading: {self.x(r)}, meaning: {self.x(m)}, "
                          f"data: {'json(bytes(' + s(json.dumps(strokes.word(a, letters, target))) + '))' if sjn or kind == 'word' else '()'})" for kind, a, r, m, letters in words)
         fonts = "(sans: (\"Source Sans 3\", cjk), hand: (" + s({"zh": "Long Cang", "ja": "Zen Kurenaido"}.get(target, "Source Sans 3")) + ", cjk))"
-        return (f"n([#h3({self.x(b.title)})], gap: 7mm, glue: true) + " if b.title else "") + f"stroke-parts(items: {items}, words: {rows}, fonts: {fonts}).map(x => n(x, gap: 6.5mm)).flatten()"
+        return (f"n([#h3({self.x(b.title)})], gap: 7mm, glue: true) + " if b.title else "") + f"stroke-parts(items: {items}, words: {rows}, fonts: {fonts}).map(x => n(x.body, large: x.large, chain: \"strokes\", gap: 5.4mm)).flatten()"
 
     def b_sources(self, b, u):
         self.sources.append((u, b.lines))       # they stand at the end of the book
@@ -350,7 +350,7 @@ class Writer:
     def cover(self):
         b = self.book
         many = {"A1": 1, "F1": 1, "A2": 2, "F2": 2}.get(b.level, 3)
-        return (f'#import "book.typ": *\n#import "strokes.typ": stroke-parts\n#show: book.with(lang: {s(b.learner)}, {f'target: {s(b.target)}, ' if b.target in TALL else ''}title: {s(b.full_title)}, author: {s(AUTHOR)}, color: rgb({s(b.colour)}))\n'
+        return (f'#import "book.typ": *\n#import "strokes.typ": stroke-parts, script-chart\n#show: book.with(lang: {s(b.learner)}, {f'target: {s(b.target)}, ' if b.target in TALL else ''}title: {s(b.full_title)}, author: {s(AUTHOR)}, color: rgb({s(b.colour)}))\n'
                 f"#cover(name: {self.target(b.own_name)}, title: {self.x(b.title)}, subtitle: {self.x(b.subtitle)}, "
                 f"level: {s(b.level)}, volume: {s(b.volume)}, author: {s(AUTHOR)}, people: {self.crowd(list(b.people)[:many])}, color: rgb({s(b.colour)}))")
 
@@ -381,7 +381,12 @@ class Writer:
             answers.append(f"(3.6mm, {body})" if u == last else f"(6mm, [#h3({self.x(self.unit(u))})#{body}])")
             last = u
         words = (f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.list(f'({self.x(m)}, {s(str(u))})' for m, u in ms)})" for w, r, ms in b.wordlist())
-        out.append(f"#back-pages(key: {part('key', l['key_about'], l['other'])}, answers: {self.list(answers)}, words: {part('allwords', l['wordlist_about'])}, items: {self.list(words)})[")
+        out.append(f"#back-pages(key: {part('key', l['key_about'], l['other'])}, answers: {self.list(answers)}, words: {part('allwords', l['wordlist_about'])}, items: {self.list(words)})" + ("[]\n#pagebreak(weak: true)" if b.head.get("charts") else "["))
+        for c in b.head.get("charts", []):
+            columns = self.list(self.list(self.list(self.list("none" if x is None else f"(data: json(bytes({s(json.dumps(strokes.sign(x[0], b.target)))})), name: {self.x(x[1])})" for x in row) for row in rows) for rows in groups) for groups in strokes.chart(c["kind"]))
+            out.append(f"#conf.update(c => c + (running: {self.x(c['title'])}))\n#part({self.x(c['title'])})\n{self.parts(inline(c['about']))}\n#v(3mm)\n#script-chart(columns: {columns})\n#pagebreak(weak: true)")
+        if b.head.get("charts"):
+            out.append("#[")
         out.append(f"#conf.update(c => c + (running: {self.x(l['about'])}))\n#part({self.x(l['about'])})\n" + "\n\n".join(self.parts(inline(x)) for x in b.about()))
         if self.sources:
             out.append(f"\n#h3({self.x(l['sources'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(f"*{self.unit(u)}.* " + self.flow(lines, u) for u, lines in self.sources))

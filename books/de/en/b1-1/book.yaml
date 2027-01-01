@@ -22,3 +22,7 @@ people:
   tarek: {name: Tarek, age: 26, voice: m4, about: "Tarek Nasser from Halle, a courier on a bicycle. He laughs a lot, and since Monday with his mouth shut."}
   hanna: {name: Hanna, age: 48, voice: f3, about: "The shelf in the yard is hers. She has saved a great many bananas."}
   hannes: {name: Hannes, age: 51, voice: m1, about: "The man with whom Hanna quarrels about bananas, every Saturday."}
+  schalter: {name: Der Mann am Schalter, age: 38, voice: m1, about: "He works at the station. He has never met so many questions in one person."}
+  amara: {name: Amara, age: 33, voice: f3, about: "A nurse from Lagos in Nigeria. She helps before anybody asks."}
+  yilmaz: {name: Doktor Yılmaz, age: 45, voice: f4, about: "A doctor. She knows a great deal about backs, and since April also about questions."}
+  wendt: {name: Frau Wendt, age: 55, voice: f2, about: "She works at the chamber. She answers each question perfectly, and then she waits for the next one."}
