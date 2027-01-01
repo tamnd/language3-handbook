@@ -84,3 +84,10 @@ face-brevis: {show: "a drawn professor of 62 in a wig of 1741, almost hidden beh
 face-levis: {show: "a drawn bookbinder of 24 with rolled sleeves, a huge book on one flat hand, laughing", search: [drawing]}
 face-prima: {show: "a drawn woman of 29 in a grey work coat, a small brush behind her ear, out of breath", search: [drawing]}
 face-ultimus: {show: "a drawn guard of 66 with a big bunch of keys and a thermos flask, a kind tired face", search: [drawing]}
+face-tiroscriba: {show: "a drawn clerk of 24 today with a pencil behind each ear, a pile of files up to his chin, an eager look", search: [drawing]}
+face-memoria: {show: "a drawn woman of 70 today with white hair and a grey cardigan, one hand on her head as if she looks for her glasses", search: [drawing]}
+face-oblivio: {show: "a drawn elegant woman of 68 today, silver hair, a light scarf, a cup of tea in her hand, a friendly look that goes past us", search: [drawing]}
+face-fama: {show: "a drawn messenger of 19 today in a cycling jacket, mouth open in the middle of a word, hair in the wind", search: [drawing]}
+face-parsimonius: {show: "a drawn man of 51 today in a worn brown suit, a folding ruler half open, a tired and fair face", search: [drawing]}
+face-hortensia: {show: "a drawn old Roman lady in a plain stola on a wooden bench, very straight back, quiet sharp eyes", search: [drawing]}
+face-lien: {show: "a drawn woman of 60 today who sells flowers in the street, an apron, a bunch of flowers held out, a teasing smile", search: [drawing]}
