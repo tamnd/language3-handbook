@@ -26,6 +26,7 @@ face-tadeu: {show: "a drawn man of 29, Brazilian, dark brown skin, short curls, 
 face-alcides: {show: "a drawn man of 74, Brazilian, brown skin, white hair with a neat parting, a buttoned checked shirt, a coffee pot in one hand and a plate with cake in the other, hopeful eyes", search: [drawing]}
 face-duda: {show: "a drawn girl of 9, Brazilian, dark brown skin, two thick plaits with blue ribbons, a small white wooden boat on her head, chin up, a serious look", search: [drawing]}
 face-vizinho: {show: "a drawn man of 60, Brazilian, light brown skin, grey stubble, striped pyjamas, hair on end, one fist out of a window, half awake", search: [drawing]}
+face-marta: {show: "a drawn woman of 45, Brazilian, dark brown skin, short black hair under a white headband, light green nurse's uniform, a blood pressure cuff in one hand, a pen in the other, eyes that wait for the real answer", search: [drawing]}
 face-celia: {show: "a drawn woman of 49, Brazilian, dark brown skin, short grey curls, round red glasses on a chain, a big clock in her hand, a stern mouth and warm eyes", search: [drawing]}
 face-caio: {show: "a drawn boy of 10, Brazilian, light brown skin, black hair that stands up, white school shirt, one arm straight up, a curious look", search: [drawing]}
 face-davi: {show: "a drawn man of 22, Brazilian, brown skin, short black hair, a cap turned back, an orange life jacket, one hand on a boat's wheel, a shy smile", search: [drawing]}
