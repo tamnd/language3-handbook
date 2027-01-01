@@ -106,6 +106,7 @@ The names in "Covers" are those of `levels/ja.yaml` without the start `b1-`.
 - In unit 5 Emma stands outside at two in the night and looks only at the mountain. The village is behind her, and the text says so. This is what Mr Mori means in unit 11.
 - Lisa is 25. Her CV of 20 November: strong point *{何|なん}でもよく{覚|おぼ}えること*, weak point left empty, reason *{日本語|にほんご}を{使|つか}って{働|はたら}くため*. Emma's weak point is that she cannot say no.
 - Haru writes one short note, in unit 3: it rains, he eats lunch alone, he has found no public bath in York.
+- These new words have come back least and can return in units 7 to 12: *{尊敬|そんけい}, {役割|やくわり}, {芸術|げいじゅつ}, {看板|かんばん}, {公民館|こうみんかん}, {曖昧|あいまい}, {評判|ひょうばん}, {満足|まんぞく}, {妖怪|ようかい}, {正体|しょうたい}, {気配|けはい}, {不気味|ぶきみ}, {工夫|くふう}, {発想|はっそう}, {混乱|こんらん}, {焦|あせ}る, {傷|きず}つく*.
 
 ## The units
 
