@@ -1,2 +1,0 @@
-- Added: units 13 to 15 of the fifth English course (B2, part 1) for Chinese speakers: one article that two sides read as two, forty thousand copies of a cat, and a key as long as a finger.
-- Changed: this course is now an edition of English B2 for Vietnamese speakers, with only its own strings. Units 1 to 12 have the same text as before.
