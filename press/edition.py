@@ -172,7 +172,7 @@ def glosses(text):
     return out
 
 
-ROWS = {"words": "rmfp", "examples": "tf", "ladder": "fff", "puzzle": "tm", "recall": "ff", "can": "fo", "real": "to", "pitch": "rm==", "tones": "rmo=", "signs": "toffo"}
+ROWS = {"words": "rmfp", "examples": "tf", "ladder": "fff", "puzzle": "tm", "recall": "ff", "can": "fo", "pitch": "rm==", "tones": "rmo=", "signs": "toffo"}
 TITLES = {"story": "tf", "song": "tm", "real": "=o"}
 
 
@@ -196,7 +196,9 @@ def cells(chunk, i, target=""):
     if kind == "story":
         return row(line, "vg")
     if kind in ("words", "examples", "ladder", "recall", "can", "pitch", "tones", "signs", "real") or kind == "puzzle" and " | " in line:
-        return [Cell(x.text) if kind == "real" and x.text == "me" else x for x in row(line, ROWS[kind])]      # `me`: a line of a chat at the right
+        if kind == "real":      # after the text: a price, `me` for a line of a chat at the right, or the words that the row explains
+            return row(line, "t" + "".join("=" if x == "me" else "g" if " = " in x else "o" for x in parts(line)[1:]))
+        return row(line, ROWS[kind])
     if kind == "song":
         return [Cell("by: "), Cell(line[4:], "o")] if line.startswith("by: ") else row(line, "vm", "")
     if kind == "pattern":
