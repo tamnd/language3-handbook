@@ -96,3 +96,10 @@ say that I do not know => 承认自己不知道
 come back to the plan => 回到正题
 give a remark => 给一句点评
 One syllable, five… => 一个音节，五个亲戚。游戏不难，直到 Hai 伯伯看了一眼那面墙。
+
+@ core sources 1
+
+@ sources 1
+::: sources
+Nguyên Lacquer，*Quy trình làm tranh sơn mài truyền thống*，2026。田辉，[中国漆画与越南磨漆画比较研究](https://www.chinashj.com/ysll_ysllsy/12239.html)，没有日期。
+:::
