@@ -1,0 +1,1 @@
+- Added: Units 1 to 6 of the first Spanish B1 book for Chinese speakers. The instructions are in easy Spanish now, and Chinese stands only where a learner needs it.
