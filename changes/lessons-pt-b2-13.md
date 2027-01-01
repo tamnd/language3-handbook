@@ -1,2 +1,0 @@
-- Added: Units 13 to 18 of the first Portuguese B2 book, as one text for all learners, with a review and a test of the book in unit 18. The book is complete.
-- Added: The plan of the second Portuguese B2 book, unit by unit.

@@ -1,2 +1,0 @@
-- Added: the guide "How to learn a language" has a page about Khmer, in English, Vietnamese and Chinese.
-- Changed: the EPUB of the guide brings a font for Khmer, next to the one for Hindi.

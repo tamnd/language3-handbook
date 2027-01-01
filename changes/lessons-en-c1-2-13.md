@@ -1,1 +1,0 @@
-- Added: English C1, book 2, units 13 to 16. The level is complete. And the plan of English C2.

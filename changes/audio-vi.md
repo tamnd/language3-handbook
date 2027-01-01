@@ -1,2 +1,0 @@
-- Added: Sound for units 1 to 3 of Vietnamese A1, for English and for Chinese speakers.
-- Changed: The sound of units 1 to 3 of Latin A1 for Vietnamese speakers is made again after corrections of the text.

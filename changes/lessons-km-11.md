@@ -1,2 +1,0 @@
-- Added: units 11 to 15 of `km-from-en-f1`, Khmer for English speakers: forty grandchildren, a song that stops after one verse, a boat on four ropes, the way to the hospital by way of two bowls of noodles, and the whole note of Yeay.
-- Added: units 16 to 20 of `km-from-en-f1`: a river that turns round, "wait for me" that is read as "remember me", a small funeral for a duck that is well, one missing letter, and a race that ends last and loud. The book now has all its 20 units.

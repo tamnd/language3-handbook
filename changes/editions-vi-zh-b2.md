@@ -1,1 +1,0 @@
-- Added: Vietnamese B2 book 1 for Chinese speakers has all its 18 units. It is now an edition of the English core, with its own notes where Chinese helps or misleads the reader.

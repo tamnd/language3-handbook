@@ -1,1 +1,0 @@
-- Fixed: the Vietnamese help lines for the stroke pages of Chinese B1, book 1.

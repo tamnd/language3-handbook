@@ -1,2 +1,0 @@
-- Added: Korean B1, book 2, for English speakers and for Chinese speakers, 18 units each, as editions of the book for Vietnamese speakers.
-- Fixed: In Korean B1, book 2, the Sino-Vietnamese hint for 표시 (unit 6) and one answer of unit 9.
