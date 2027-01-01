@@ -209,8 +209,52 @@ class Files(unittest.TestCase):
         self.assertFalse({"Casa => ", "me => "} & set(lines))
 
     def test_one_word_by_chance_says_nothing(self):
-        needs = edition.Needs({"level": "B1"}, "es", frozenset({"do", "once"}))
+        needs = edition.Needs({"level": "B1"}, "es", edition.Speech(frozenset({"do", "once"}), frozenset({"son", "las", "once", "noche"})))
         self.assertEqual([needs.string(edition.Cell(x, "f")) for x in ("Son las once de la noche.", "habl**o** ahora", "Once (*una vez*)", "Dilo otra vez, muy despacio. (do it)")], [False, False, True, True])
+
+    def test_a_cell_that_stays_in_the_base_language_is_missing(self):
+        core = CORE + """
+::: say
+The voice falls.
+はしが | down
+はしが | {箸|はし}が
+:::
+
+::: signs Signs
+洗 | あら | wash | Water. | 洗います = wash
+静 | しず | quiet | Blue. | 静か
+:::
+
+::: real sign | A door
+押 | Push here
+:::
+
+::: exercise Where?
+bank: India / Canada
+1. *x*
+= 1. India
+:::
+"""
+        self.write("books/ja/en/a1/book.yaml", split.head_text(HEAD | {"target": "ja"}))
+        self.write("books/ja/en/a1/01.md", core)
+        self.write("books/ja/vi/a1/book.yaml", "name: ja-from-vi-a1\nlearner: vi\n")
+        folder = pathlib.Path("books/ja/vi/a1")
+        cells = ("*down* => ", "*洗います = wash* => ", "*A door* => ", "*Push here* => ", "*India / Canada* => ")
+        (_, lines), = edition.needed(folder, ["01"])
+        self.assertTrue({*cells, "wash => ", "quiet => "} <= set(lines), lines)
+        self.assertFalse([x for x in lines if x.startswith(("*静か", "*{箸", "*はしが", "*あら", "あら"))])
+        self.write("books/ja/vi/a1/01.txt", "wash => giặt\n*洗います = wash* => 洗います = giặt\n*A door* => *A door*\n*Push here*\n")      # a string of another cell is not enough, and a text can stay on purpose
+        (_, lines), = edition.needed(folder, ["01"])
+        self.assertEqual([x for x in cells if x in lines], ["*down* => ", "*India / Canada* => "])
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            check.main([folder])
+        self.assertIn("no string for `*down*`", out.getvalue())
+        self.assertNotIn("no string for `*Push here*`", out.getvalue())
+
+    def test_short_forms_and_short_parts_of_the_base_language(self):
+        needs = edition.Needs({"level": "B1", "people": {"ana": {"name": "Ana"}}}, "la", edition.Speech(frozenset({"let", "somebody", "map", "wall", "under"}), frozenset({"est", "omnia", "stat"})))
+        self.assertTrue(all(needs.string(edition.Cell(x, "o")) for x in ("Let's!", "Let’s!", "Ana's list", "Somebody's hidden my keys!", "Under a statue in Pompeii", "fēlēs (map)", "In assēs, on a wall")))
+        self.assertFalse(any(needs.string(edition.Cell(x, "o")) for x in ("Omnia stat in map est.", "Ana est.", "va_ca_ta map_pa")))
 
     def test_a_short_key_with_another_text_behind_it(self):
         def git(*args):
