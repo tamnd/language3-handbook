@@ -114,13 +114,6 @@ August 2030 to Saturday 26 July 2031. Helen is the new treasurer. The till holds
 
 The truth: nobody, and many. The card with the number 1 went from hand to hand, first among people for whom it was forbidden to be a member of anything abroad, later also among people who were only alone. Who had it was a member. Who did not need it any more gave it on. On the back stands the rule: "Pagu en januaro. Skribu unu linion. Ne bezonas plu? Donu plu."
 
-
-## The second book: member number one
-
-August 2030 to Saturday 26 July 2031. Helen is the new treasurer. The till holds four pounds and a button, and of 57 members one has paid: number one. This member has paid each January since 1952, 79 times, and nobody has ever seen him, her or them. Each envelope holds one reply coupon (in the first years a postage stamp) and one line, never a name and never an address. So nobody could reply, and nobody ever used a coupon. "Ĝi estas respondkupono," says Edith. "Kaj mankas adreso." The club prepares a small congress in Leeds and wants to give number one a medal. **Kiu estas numero unu?**
-
-The truth: nobody, and many. The card with the number 1 went from hand to hand, first among people for whom it was forbidden to be a member of anything abroad, later also among people who were only alone. Who had it was a member. Who did not need it any more gave it on. On the back stands the rule: "Pagu en januaro. Skribu unu linion. Ne bezonas plu? Donu plu."
-
 The first hand was the **father of Edith**, who founded the club with his choir. In 1952 he gave his own card away, so the founder himself is not in the list. That is the clue: "Ŝia patro ne staras en la listo." The last hand is the **night nurse** of the hospital in Leeds, who read "Ĉeestis: unu" and "Li estas mia aŭtoro" in the fourth book and has just begun to learn. An old patient gives him the card in the winter. He brings it to the congress. The last report of Edith: "Ĉeestis: unu. Kaj ĉiuj aliaj."
 
 This time Edith does not know it. In the fifth book she knew and told nobody. In the sixth one she asks, and that is new for her.
