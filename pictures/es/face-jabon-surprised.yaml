@@ -1,0 +1,23 @@
+id: es/face-jabon-surprised
+file: face-jabon-surprised.svg
+title: 'Drawing: the soap'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 880
+height: 880
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the soap: a bar of soap with bubbles above it and the round grille of a small radio in its middle. The face is surprised.'
+  vi: 'Hình vẽ nét cục xà phòng: cục xà phòng có bong bóng bay phía trên, ở giữa có lưới loa tròn như radio. Vẻ mặt ngạc nhiên.'
+  zh: 肥皂（线条画）：一块肥皂，上面飘着泡泡，中间有收音机那样的圆形喇叭网。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+sha256: 53ca673caa67ea0159cfc9b9be27a862e1f958f978cda34c07616a65cef6969a
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: pt/face-candidato
+file: face-candidato.svg
+title: 'Notionists: the candidate'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the candidate: a man of 27 with black hair full of gel, a tie and a very sure smile.'
+  vi: 'Hình vẽ nét anh ứng viên: chàng trai 27 tuổi, tóc đen vuốt keo bóng, thắt cà vạt, cười rất tự tin.'
+  zh: 应聘者（线条画）：二十七岁的年轻男人，黑发抹满发胶，系领带，笑得非常自信。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '35'
+  body: '19'
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: dc2c0c1a25df0a1b19d6afa6129a77205dc2376a833a28715d0ef90df144e706
+retrieved: '2027-01-01'

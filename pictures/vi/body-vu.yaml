@@ -1,0 +1,32 @@
+id: vi/body-vu
+file: body-vu.svg
+title: 'Notionists: Vũ'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones
+width: 1349
+height: 1477
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Vũ: a man of 24 with black hair, a hooded sweater and headphones, who records every voice.'
+  vi: 'Hình vẽ nét Vũ: chàng trai 24 tuổi, tóc đen, mặc áo nỉ có mũ, đeo tai nghe, giọng nào cũng thu.'
+  zh: Vũ（线条画）：二十四岁的年轻男人，黑头发，穿连帽衫，戴着耳机，每一个声音都录下来。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '56'
+  body: '23'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 8f7eb12c1113074af825af2b25de134cb8e6819e7053f93787e6caf6a4f2b94d
+retrieved: '2027-01-01'

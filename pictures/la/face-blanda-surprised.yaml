@@ -1,0 +1,32 @@
+id: la/face-blanda-surprised
+file: face-blanda-surprised.svg
+title: 'Notionists: Blanda'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of an oil lamp; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Blanda: a woman of 22 with black curls, a dusty apron over her tunic and a small oil lamp. The face is surprised.'
+  vi: 'Hình vẽ nét Blanda: cô gái 22 tuổi, tóc đen xoăn, tạp dề bám bụi ngoài áo dài La Mã, cầm ngọn đèn dầu nhỏ. Vẻ mặt ngạc nhiên.'
+  zh: Blanda（线条画）：二十二岁的年轻女人，黑色卷发，古罗马长衣外面围着沾灰的围裙，拿着一盏小油灯。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '36'
+  body: tunic
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: da170efe9473841dc6ae19a699b9fbd9669ededdb243df3272d6b7255f7c3fd8
+retrieved: '2027-01-01'

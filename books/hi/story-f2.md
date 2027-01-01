@@ -1,6 +1,6 @@
 # The second book of Hindi: line 21
 
-This is the plan of level F2: 24 units for a reader who has finished the first book. All units are written for English speakers, and units 1 to 12 also for Vietnamese speakers. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same for all learners. If a unit changes something, change this file too.
+This is the plan of level F2: 24 units for a reader who has finished the first book. All units are written for English speakers, and also for Vietnamese and Chinese speakers. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same for all learners. If a unit changes something, change this file too.
 
 ## The question of the book
 
