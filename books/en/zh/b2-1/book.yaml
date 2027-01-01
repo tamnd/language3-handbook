@@ -21,8 +21,10 @@ people:
   hazel: {name: Hazel, age: 52, voice: f1, about: "这么多年，大家只叫她“Dale 的女儿”。农场、账本，还有山羊 Gloria，都归她管。她想把地卖掉。"}
   frank: {name: Frank, voice: m3}
   nora: {name: Nora, voice: f1}
+  hien: {name: Mrs. Hiền, voice: f1}
   bell: {name: Mrs. Bell, voice: f1}
   dale: {name: Dale, voice: m2}
+  pete: {name: Pete, voice: m1}
   daughter: {name: "Dale's daughter", voice: f1}
   mayor: {name: Mayor Dunn, voice: m3}
   karen: {name: Karen, voice: f3}
