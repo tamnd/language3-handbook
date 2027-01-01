@@ -1,0 +1,55 @@
+Look back, and hear… => 复习，听五个国家怎么说同一样东西
+follow a talk between… => 听懂不同国家的人聊天
+pass on who says what => 转述谁怎么说
+use units 7 to 11 together => 把第 7 到第 11 单元学的一起用上
+You dropped your keys. => 你把钥匙掉地上了。
+They're having the… => 他们正请人修屋顶。
+It's a pity that he's alone. => 可惜他是一个人。
+You learned it by singing. => 这个是你唱歌学会的。
+a mobile phone => 手机
+common => 常用的，常见的
+a game => 游戏
+an expression => 说法
+an accent => 口音
+a difference => 区别
+to joke => 开玩笑
+a car => 汽车
+a petrol station => 加油站
+a short, heavy rain => 阵雨
+a round of drinks;… => 请大家喝的一轮；也指邮递员送信的一趟
+a waiting room => 候诊室，等候室
+a nurse => 护士
+impatient => 着急的，不耐烦的
+to calm somebody's fear => 让人放心
+to wake up, awake => 醒来，醒着的
+*Il a regardé sa montre… => *Il a regardé sa montre dix fois.*（une montre = 手表）
+We wait, playing. => 我们一边等一边玩。
+She plays instead of crying. => 她不哭，她玩游戏。
+That's the word I was… => 我刚才说的就是这个词。
+I'm afraid that he's… => 我怕他疼。
+He's having an operation. => 他在动手术。
+a season => 季节
+last => 持续
+awake => 醒着的
+A list goes up, and… => 一样一样数的时候，声音往上，再往上，最后往下。
+Nine => 第九个
+a round for everybody => 请所有人喝一轮
+We're glad that he's awake. => 他醒了，我们很高兴。
+She made us wait. (*faire*) => 她让我们等。（*faire*）
+He told jokes instead… => 他不回答，倒开起玩笑来。（*au lieu de*）
+The winter that is hot => 热的冬天
+_Hivernage_ has _hiver_,… => _Hivernage_ 里面有 _hiver_，冬天。可是在塞内加尔，它是雨季，从六月到十月。
+say what I do meanwhile => 说我同时在做什么
+say which word I mean => 说清楚我说的是哪个词
+say that I'm glad for… => 说我为别人高兴
+say that I have a thing done => 说我请别人做一件事
+ask how others say it => 问别人那儿怎么说
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: C'est le mot que j'ai besoin.
+yes: C'est le mot dont j'ai besoin.
+why: 中文的“需要”直接带“词”。法语 *avoir besoin* 后面有 *de*，所以用 *dont*。
+:::
