@@ -1,0 +1,23 @@
+id: km/word-dai
+file: word-dai.svg
+title: 'Phosphor: hand'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a hand.'
+  vi: 'Biểu tượng: một bàn tay.'
+  zh: 图标：一只手。
+people: 'no'
+language: km
+role: icon
+sha256: b615e5742f2bc28444e7ca8e3837e02b1ddf57d7985850ee4fa1833813fe4aac
+retrieved: '2027-01-01'

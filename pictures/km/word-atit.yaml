@@ -1,0 +1,23 @@
+id: km/word-atit
+file: word-atit.svg
+title: 'Phosphor: calendar-blank'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a page of a calendar.'
+  vi: 'Biểu tượng: một tờ lịch trống.'
+  zh: 图标：空白日历。
+people: 'no'
+language: km
+role: icon
+sha256: 8efc21fd69156b20a370d9bf718db9aad51cd0205edd3811865fcf0fad289f31
+retrieved: '2027-01-01'

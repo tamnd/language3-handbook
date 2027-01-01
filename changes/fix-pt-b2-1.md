@@ -1,0 +1,4 @@
+- Fixed: In Portuguese B2 book 1, exercises with two right answers now have one or show both, and lines that are not natural in Brazil are new: for example, *que bom que ela veio*, and not *que bom que ela tenha vindo*.
+- Fixed: Some facts in Portuguese B2 book 1 now follow the opened sources: the Cine Olympia, letter endings, *maka*, yellow paper, tapioca, recipes in a censored newspaper and Jânio Quadros.
+- Changed: Unit 14 of Portuguese B2 book 1 has the name *Não acredito que ele tenha escrito*, and unit 7 has a new text to hear.
+- Added: The stories and talks of units 1 to 12 have more words to understand, each with a gloss.
