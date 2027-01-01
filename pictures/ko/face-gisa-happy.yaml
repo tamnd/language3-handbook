@@ -1,0 +1,32 @@
+id: ko/face-gisa-happy
+file: face-gisa-happy.svg
+title: 'Notionists: the bus driver'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of sunglasses on the hair; own drawing of a steering wheel
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the bus driver: a man of about 50 with short black hair, sunglasses on his head, a tie and a steering wheel. The face is happy.'
+  vi: 'Hình vẽ nét bác tài xế: người đàn ông khoảng 50 tuổi, tóc đen ngắn, kính râm gài trên đầu, thắt cà vạt, cầm vô lăng. Vẻ mặt vui.'
+  zh: 公交车司机（线条画）：五十岁左右的男人，黑色短发，墨镜推在头上，系领带，握着方向盘。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '27'
+  body: '19'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 3600b79c1f921d28ca0eb5a9daa676d77a31efb120951deb1e0021730ed08f8b
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: ja/face-makoto
+file: face-makoto.svg
+title: 'Notionists: Kikuchi Makoto'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a hat
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Kikuchi Makoto: a thin farmer of 67 with a straw hat, very short grey hair and a work shirt, who is very polite.'
+  vi: 'Hình vẽ nét Kikuchi Makoto: bác nông dân gầy 67 tuổi, đội nón rơm, tóc bạc rất ngắn, mặc áo lao động, rất lễ phép.'
+  zh: Kikuchi Makoto（线条画）：六十七岁的瘦农民，戴草帽，灰白头发很短，穿工作衬衫，非常客气。
+people: 'no'
+language: ja
+role: face
+mood: normal
+options:
+  hair: '60'
+  body: '25'
+  nose: '17'
+  brows: '13'
+  eyes: '04'
+  lips: '22'
+sha256: 9fd33a34a4e6e92ab99a0e8c85ef381be39bb329ba419af132826b00b70d84d6
+retrieved: '2027-01-01'

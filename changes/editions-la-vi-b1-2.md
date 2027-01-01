@@ -1,0 +1,1 @@
+- Added: Latin B1, book 2, for Vietnamese speakers, 18 units, as an edition of the English text.

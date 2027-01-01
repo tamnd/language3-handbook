@@ -1,0 +1,33 @@
+id: vi/face-diep
+file: face-diep.svg
+title: 'Notionists: Cô Diệp'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a paint brush; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cô Diệp: a woman of 52 with short black curls, round glasses, a jacket and a paint brush, who trusts no picture where everybody smiles.'
+  vi: 'Hình vẽ nét Cô Diệp: người phụ nữ 52 tuổi, tóc đen ngắn xoăn, đeo kính tròn, mặc áo vest, cầm cọ vẽ, không tin bức tranh nào mà ai cũng cười.'
+  zh: Cô Diệp（线条画）：五十二岁的女人，黑色短卷发，戴圆眼镜，穿西装外套，拿着画笔，不相信人人都在笑的画。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '22'
+  body: '16'
+  nose: '17'
+  brows: 08
+  eyes: '05'
+  lips: '23'
+  glasses: '11'
+sha256: c7add97cdf97e03510eb33f9c523748f20937b254df8485d19075d89f14aa639
+retrieved: '2027-01-01'

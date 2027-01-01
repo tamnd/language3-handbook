@@ -1,0 +1,23 @@
+id: ko/face-radio-surprised
+file: face-radio-surprised.svg
+title: 'Drawing: the radio'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the radio: a small old radio with a handle, a round dial and a friendly face. The face is surprised.'
+  vi: 'Hình vẽ nét cái radio: cái radio nhỏ kiểu cũ có quai xách, núm xoay tròn và khuôn mặt thân thiện. Vẻ mặt ngạc nhiên.'
+  zh: 收音机（线条画）：一台小小的老收音机，有提手、圆形旋钮和友善的脸。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+sha256: 24be89cd1707f215ed1af31ea702469bf64ab1771dd75629bd3680f73c2f6a13
+retrieved: '2027-01-01'
