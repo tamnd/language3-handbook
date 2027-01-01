@@ -1,0 +1,90 @@
+The best answer in… => 面试里最好的一个回答
+ask for something politely,… => 客气地提要求，工作时也用得上
+say what you would do => 说你会怎么做
+answer questions in… => 回答面试的问题，也会说自己不知道
+You came too late.… => 你来晚了。火车呢？
+Somebody paid the bill.… => 有人付了账单。现在呢？
+You guess, and you… => 你猜的，可是几乎有把握。
+You did not understand.… => 你没听懂。亲切地请对方再讲。
+*Quinta, nove horas.… => *Quinta, nove horas. Uma empresa faz barcos elétricos para escolas.* (a empresa = 公司)
+Good morning. I'd like… => 早上好。我想在贵公司工作。
+Can you weld? => 你会焊接吗？
+weld => 焊接
+Yes. => 会。
+Yes. => 会。
+Yes. => 有。
+Do you speak English? => 会说英语吗？
+Do you have experience… => 有电动机方面的经验吗？
+experience => 经验
+electric => 电的，电动的
+The route to here is… => 到这里来路很远。会有问题吗？
+Yes! => 会！
+Yes! => 能！
+Would you be available… => 你昨天能来上班吗？
+available => 有空的
+available => 有空的；可以用的
+Yesterday? How punctual! => 昨天？真准时！
+on time => 准时的
+a free job; a free… => 职位空缺；空车位
+CV => 简历
+form => 表格
+to fill in => 填写
+experience; also a trial => 经验；也指试用
+company, firm => 公司
+boss => 上司，老板
+boss => 上司
+(eh-KEE-pee) => (e-KI-pi)
+team => 团队
+to hire => 雇用
+salary => 工资
+to demand => 严格要求
+interview => 面试；采访
+big battery; also drums => 蓄电池；也指架子鼓
+on time, punctual => 准时的
+*Está lá a sua vida… => *Está lá a sua vida inteira, em uma página.* (inteiro = 整个的)
+free job => 空缺
+battery => 电池
+battery => 蓄电池
+company => 公司
+I => 我
+would like => 想
+to work here => 在这里工作
+Whole verb plus *-ia*.… => 整个动词加 *-ia*。有三个短一些：*fazer, faria*，*dizer, diria* 和 *trazer, traria*。在柜台前，人们说 *eu queria*。
+*Gostar* keeps its *de*. => 中文“想工作”中间不加词。*Gostar* 后面总要跟着 *de*。
+*Eu gostaria de falar com o chefe.* (*Eu… => *Eu gostaria de falar com o chefe.* （*Eu queria* 也对。）
+What's wrong with this… => 这块电池哪里出了毛病？
+May I have a close look? => 我能凑近看看吗？
+You may. => 可以。
+I don't know. I'd need… => 不知道。我得打开看看才行。
+I've asked nine people… => 这个问题我问过九个人了。八个都知道。
+It's a loaf tin with… => 这是个面包模子，接了根电线。
+tin => 烤模
+cable => 电线
+You're hired! Ninety… => 你被录用了！试用九十天。
+hire => 雇用
+Yes! I mean... I'd… => 是！我是说……那太好了。
+I mean => 我是说
+Left goes down hard.… => 左边往下压，很硬。右边一直很柔和。
+One more yes => 又一个“是”
+crossed out => 划掉了
+contract => 合同
+I'd like to talk to… => 我想跟老板谈谈。
+Could you repeat the… => 您能把问题再说一遍吗？
+That's the company… => 那就是我想去工作的公司。
+He had already filled… => 他已经填好了表格。
+The delay was long,… => 等了很久，团队都饿了。
+Undime, [Barco solar… => Undime, [Barco solar fará o transporte de alunos](https://undime.org.br/noticia/barco-solar-fara-o-transporte-de-alunos-no-interior-paraense/)。
+ask politely => 客气地提要求
+say what I would do => 说我会怎么做
+say honestly that I… => 老实说我不知道
+
+*Sábado. Nazaré canta o bilhete, e alguém chora na escada.* (a escada = stairs) => *Sábado. Nazaré canta o bilhete, e alguém chora na escada.* (a escada = 楼梯)
+@ core p 5, culture 1
+
+@ p 3
+*Renata põe uma caixa preta na mesa.* (põe = 放)
+
+@ culture 1
+::: culture 安静的校船
+2012 年，巴西一所大学展示了一条坐 22 个人的太阳能船，准备送 Pará 州河边的孩子上学。它的电动机没有声音，河里的动物也不会受惊。
+:::
