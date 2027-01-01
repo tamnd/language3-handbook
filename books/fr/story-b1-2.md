@@ -58,7 +58,7 @@ It is the one that Simone has hummed since August. The text is ours. Line 1 come
 > On a fermé la porte, on a gardé la clé,
 > On a laissé des lampes et des chaises partout.
 > On a dit « Tout va bien », on s'est trompés d'année.
-> *— On, c'est qui ? — C'est nous.*
+> *On, c'est qui ? C'est nous.*
 
 ## The clues
 
