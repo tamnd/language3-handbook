@@ -53,3 +53,4 @@ The day before, I had… => Hôm trước đó, tôi đã mang đến một cái
 At the bottom of the case => Ở phần dưới khay chữ
 Printers kept most… => Thợ in xếp phần lớn chữ thường ở phía dưới khay, ngay gần tay. Đến nay tiếng Pháp vẫn gọi chữ thường là _bas de casse_, “phần dưới của khay”.
 tell what had happened before => kể chuyện đã xảy ra từ trước đó
+disagree politely => nói là mình không đồng ý, mà vẫn lịch sự
