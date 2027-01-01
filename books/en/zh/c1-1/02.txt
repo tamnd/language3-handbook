@@ -1,0 +1,44 @@
+The price is fair, and that is what worries Linh
+keep the news for the end of the sentence
+follow a long explanation with numbers and a hidden answer
+turn down an offer and leave the door open
+the frame: nothing new yet
+the news
+uy tín, thiện cảm của khách => 商誉
+cái xô => 水桶
+giấy bán => 买卖契据
+không kèm điều kiện gì => 没有附加条件
+/ˈledʒər/ sổ cái, sổ thu chi => /ˈledʒər/ 账本，总账
+/səbˈskraɪbər/ người đặt báo dài hạn => /səbˈskraɪbər/ 订户
+/dɪˈsiːst/ đã qua đời (trang trọng) => /dɪˈsiːst/ 已故的（正式）
+/læps/ hết hiệu lực vì không gia hạn => /læps/ 因没续而失效
+/ɪn ðə ˈred/ lỗ, âm tiền => /ɪn ðə ˈred/ 亏损，有赤字
+/ˈdefɪsɪt/ khoản thâm hụt => /ˈdefɪsɪt/ 亏空，赤字
+/ˌbɪl əv ˈseɪl/ giấy bán => /ˌbɪl əv ˈseɪl/ 买卖契据，转让字据
+/ˈæset/ tài sản, điểm mạnh => /ˈæset/ 资产，长处
+/ˌlaɪəˈbɪləti/ khoản nợ, gánh nặng => /ˌlaɪəˈbɪləti/ 负债，累赘
+/ˈvaɪəbl/ khả thi, sống được => /ˈvaɪəbl/ 可行的，能维持的
+/ˈnɑːmɪnl/ tượng trưng (số tiền) => /ˈnɑːmɪnl/ 象征性的（金额）
+/ˌɡʊdˈwɪl/ uy tín, thiện cảm => /ˌɡʊdˈwɪl/ 商誉，好感
+/ˌɑːbsəˈliːt/ lỗi thời, không còn dùng => /ˌɑːbsəˈliːt/ 过时的，淘汰的
+/ˈdwɪndl/ teo dần, ít dần => /ˈdwɪndl/ 越来越少，缩减
+/ˈtɔːk ˌɪntuː/ thuyết phục ai làm gì => /ˈtɔːk ˌɪntuː/ 说服……去做
+/ˌθɪŋk ˈtwaɪs/ nghĩ cho kỹ => /ˌθɪŋk ˈtwaɪs/ 三思，再想想
+/ˌsel jərself ˈʃɔːrt/ tự đánh giá mình thấp => /ˌsel jərself ˈʃɔːrt/ 低估自己
+/ˌnoʊ ˈstrɪŋz əˌtætʃt/ không kèm điều kiện gì => /ˌnoʊ ˈstrɪŋz əˌtætʃt/ 没有附加条件
+/ˌiːziər ˌsed ðən ˈdʌn/ nói dễ hơn làm => /ˌiːziər ˌsed ðən ˈdʌn/ 说起来容易做起来难
+/fər ˌɔːl aɪ ˈnoʊ/ biết đâu, tôi nào biết => /fər ˌɔːl aɪ ˈnoʊ/ 说不定，谁知道呢
+/ɑːn ˈpeɪpər/ trên lý thuyết => /ɑːn ˈpeɪpər/ 理论上，账面上
+/ˌstrɪktli ˈspiːkɪŋ/ nói cho đúng ra => /ˌstrɪktli ˈspiːkɪŋ/ 严格说来
+/ˈmɪrəkl/ phép màu => /ˈmɪrəkl/ 奇迹
+/əˈpiːl/ sức hấp dẫn => /əˈpiːl/ 吸引力
+/dɪˈvoʊtɪd/ tận tụy, hết lòng => /dɪˈvoʊtɪd/ 忠诚的，全心投入的
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: It was Ruth called him.
+why: 是 stands alone. *It was* needs *who* or *that*.
+yes: It was Ruth who called him.
+:::

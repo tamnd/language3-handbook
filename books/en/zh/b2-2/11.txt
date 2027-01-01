@@ -1,0 +1,50 @@
+Thirty-one words without a name, eighty thousand readers, and a man with a blue pen
+report a rumor without saying that it's true
+hear how sure a speaker really is
+answer an unfair letter in a fair way
+people say so, not I
+*to have* + third form: earlier
+kẻ phản diện => 反派
+sự đồn đoán => 猜测
+đoạn phim giới thiệu => 预告片
+được cho là => 被认为
+người bình luận => 评论的人
+tẩy chay => 抵制
+/ˌspekjəˈleɪʃn/ sự đồn đoán => /ˌspekjəˈleɪʃn/ 猜测
+/əˈledʒɪdli/ nghe nói là (chưa chứng minh) => /əˈledʒɪdli/ 据说（还没有证实）
+/bɪˈliːvd tə/ được cho là (đi với *be*) => /bɪˈliːvd tə/ 被认为（和 *be* 连用）
+/ˈtreɪlər/ đoạn phim giới thiệu => /ˈtreɪlər/ 预告片
+/ˈvɪlən/ kẻ phản diện, kẻ ác => /ˈvɪlən/ 反派，坏人
+/ˈsteriətaɪp/ định kiến rập khuôn => /ˈsteriətaɪp/ 刻板印象
+/ˌaʊt əv ˈkɑːntekst/ bị tách khỏi ngữ cảnh => /ˌaʊt əv ˈkɑːntekst/ 断章取义
+/ˈaʊtreɪdʒ/ sự phẫn nộ => /ˈaʊtreɪdʒ/ 公愤
+/ˈbæklæʃ/ phản ứng dữ dội => /ˈbæklæʃ/ 强烈反对
+/ˈheɪtfl/ đầy thù ghét => /ˈheɪtfl/ 充满仇恨的
+/ˈkɑːmentər/ người bình luận => /ˈkɑːmentər/ 评论的人
+/θret/ lời đe dọa => /θret/ 威胁
+/ˈbɔɪkɑːt/ tẩy chay => /ˈbɔɪkɑːt/ 抵制
+/ˌmɪsˈkwoʊt/ trích dẫn sai => /ˌmɪsˈkwoʊt/ 错误引用
+/ʌnˈfaʊndɪd/ vô căn cứ => /ʌnˈfaʊndɪd/ 没有根据的
+/smɪr/ bôi nhọ; lời bôi nhọ => /smɪr/ 抹黑，诽谤
+/suː/ kiện => /suː/ 起诉
+/dɪˈfend/ bảo vệ, bênh vực => /dɪˈfend/ 辩护，维护
+/ˈɡɪlti/ có tội => /ˈɡɪlti/ 有罪的
+/ˈɪnəsnt/ vô tội => /ˈɪnəsnt/ 无辜的
+kiện => 起诉
+lời đe dọa => 威胁
+bôi nhọ => 抹黑
+có tội => 有罪的
+bảo vệ => 辩护
+vô tội => 无辜的
+lời bôi nhọ => 抹黑
+bị tách khỏi ngữ cảnh => 断章取义
+bênh vực => 辩护
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: He is said that he fired them.
+why: “据说他……”有两种说法：*It is said that he ...*，或者 *He is said to ...*。不能各取一半。
+yes: He is said to have fired them.
+:::

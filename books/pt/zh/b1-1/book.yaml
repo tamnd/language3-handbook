@@ -27,4 +27,16 @@ people:
   domingas: {name: Domingas, age: 35, voice: f4, about: "罗安达人，跟 Renata 一起工作。她说，有口音的是别人。"}
   vizinho: {name: Vizinho, age: 60, voice: m1, about: "住在 Bia 家楼上，只想睡觉。他只在楼梯上哭。"}
   lucio: {name: Lúcio, age: 44, voice: m2, about: "Rádio Toró 的播音员。他爱他的嘉宾，从来没让谁把话说完过。"}
+  dentista: {name: Dentista, age: 62, voice: m3, about: "牙医，因为一张纸条来到厨房。你说话的时候，他也顺便看看你的牙。"}
+  noivo: {name: Noivo, age: 55, voice: m2, about: "新郎。他等新娘等了三十年。她说的是一小会儿。"}
+  jonas: {name: Jonas, age: 36, voice: m2, about: "他想要那口钟。他发誓发得很快，衬衫上一道褶也没有。"}
+  ivo: {name: Doutor Ivo, age: 50, voice: m2, about: "眼科医生。他说话慢，别人会笑的地方，他就停一停。"}
+  iracema: {name: Iracema, age: 50, voice: f2, about: "在汽车站卖票。那里发生过的事她都知道，她等着别人来问。"}
+  benedito: {name: Seu Benedito, age: 66, voice: m1, about: "Vigia 的渔民。他是冲着蛋糕来的，而且按时醒了。"}
+  # The voice of Duarte is the Portuguese of Lisbon, not of Brazil.
+  duarte: {name: Duarte, age: 45, voice: m1, about: "里斯本人，在 Marajó 的海滩上开餐馆。你问什么，他都答得一点不差，可是没人信。"}
+  nair: {name: Dona Nair, age: 58, voice: f4, about: "她管着爷爷留下的废品站。进门的东西她都要称一称，客人也一样。"}
+  nonato: {name: Seu Nonato, age: 55, voice: m1, about: "在贝伦卖冰淇淋。每次开会他都自己带冰淇淋来，所以没人投票反对他。"}
+  graca: {name: Dona Graça, age: 72, voice: f4, about: "在 Abaetetuba 有一家造船厂。每条船她都记得，还记得一个人。"}
+  atendente: {name: Atendente, age: 34, voice: f1, about: "在机场帮人找丢失的行李。她问得短，别人答得更短。"}
 readings: own

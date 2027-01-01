@@ -1,0 +1,1 @@
+- Added: Italian for English speakers, level B2, book 1 (*Falso d'autore*), units 1 to 6.

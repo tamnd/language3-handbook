@@ -1,0 +1,35 @@
+name: pt-from-zh-b1-2
+target: pt
+learner: zh
+level: B1
+own_name: Português
+title: 写给中文读者的葡萄牙语
+subtitle: 两张回程票
+state: draft
+cover: cover
+# The voices speak the Portuguese of Brazil, as in Belém. Dona Thủy says one Portuguese word at a time, and no voice plays an accent.
+narrator: nazare
+about: "书里用葡萄牙语向你提问，你还不可能认识的词，旁边就有意思。这是巴西的葡萄牙语，照巴西北部的说法。贝伦、那里的市场和机场是真的。旅行社、电台和所有人物是虚构的。"
+people:
+  hai: {name: Hải, age: 28, voice: m2, about: "机修工，越南芹苴人。巴西人叫他 Raí。他有工作，有房子，还有一个没回答的问题。"}
+  thuy: {name: Dona Thủy, age: 55, voice: f4, about: "Hạnh 和 Hải 的妈妈，巴西人叫她 Dona Tuí。她每课学一个葡语词，这就够用了。"}
+  hanh: {name: Hạnh, age: 30, voice: f2, about: "Hải 的姐姐。有事的时候，她就说没事。"}
+  marta: {name: Enfermeira Marta, age: 45, voice: f3, about: "卫生站的护士。她有十一个问题，还会把没人说出来的话记下来。"}
+  iracema: {name: Iracema, age: 50, voice: f2, about: "在汽车站卖票，也卖没人要去的国家的旅行指南。"}
+  bia: {name: Bia, age: 10, voice: f1, about: "换了新本子，四号案件。她记下大家想要什么，又说了什么。"}
+  raimundo: {name: Raimundo, age: 70, voice: m1, about: "当年在河上开船。他一口气问三个问题，觉得答案就是他自己。"}
+  socorro: {name: Socorro, age: 63, voice: f3, about: "她做饭。她用汤说服人，而且很管用。"}
+  danilo: {name: Danilo, age: 33, voice: m2, about: "Hạnh 的丈夫，教葡语。他喜欢讲解。"}
+  nazare: {name: Nazaré, age: 31, voice: f2, about: "Bia 的妈妈，歌手。她的新歌上了电台，可是还缺一句“可以”。"}
+  alcides: {name: Seu Alcides, age: 74, voice: m3, about: "他前屋住着一位客人，架子上有一只哨子，口袋里有一封信。"}
+  jussara: {name: Jussara, age: 34, voice: f1, about: "在贝伦机场的航空公司柜台工作。她说了实话，偏偏是在没人相信的那一天。"}
+  feirante: {name: O feirante, age: 42, voice: m1, about: "在 Ver-o-Peso 市场卖鱼。他懂得怎么在讲价时认输，身上总带着一张照片。"}
+  lucio: {name: Lúcio, age: 44, voice: m2, about: "他在 Rádio Toró 从八点说到十点，常常说到中午。在这本书里，他发现了停顿。"}
+  vizinho: {name: Vizinho, age: 60, voice: m1, about: "住在 Bia 家楼上，只想睡觉。他抱怨排队的人，自己却排在第一个。"}
+  gilberto: {name: Seu Gilberto, age: 50, voice: m3, about: "市里的检查员。他喝汤只是为了检查，一共检查了三次。"}
+  renata: {name: Renata, age: 39, voice: f1, about: "工程师，Hải 的上司。她总是先问弱点在哪里。"}
+  domingas: {name: Domingas, age: 35, voice: f4, about: "罗安达人，跟 Renata 一起工作。她看合同，一个字一个字地看。"}
+  candidato: {name: O candidato, age: 27, voice: m1, about: "他想当学徒。他什么都懂，而且很谦虚。"}
+  aline: {name: Aline, age: 19, voice: f2, about: "新来的学徒。不懂她就问，还会把东西拆开看。"}
+  funcionario: {name: O funcionário, age: 48, voice: m1, about: "在公证处工作。他在印章上再盖一个印章。"}
+readings: own

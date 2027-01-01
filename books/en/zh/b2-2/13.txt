@@ -1,0 +1,47 @@
+Two women, one sink, and ten years of running water
+follow a story in which the most important thing isn't said
+say what would have happened if somebody had turned around
+say how long something has been going on
+it began then, and it's still going on
+what
+how long
+quay lưng với, bỏ mặc => 不理
+tráng, xả nước => 冲洗
+/ˈfɔːsət/ vòi nước => /ˈfɔːsət/ 水龙头
+/ˌrʌnɪŋ ˈwɔːtər/ nước chảy, nước máy => /ˌrʌnɪŋ ˈwɔːtər/ 流动的水，自来水
+/rɪns/ tráng, xả nước => /rɪns/ 冲洗
+/ˌdraʊn ˈaʊt/ át tiếng => /ˌdraʊn ˈaʊt/ 盖过（声音）
+/ˈswɑːloʊ/ nuốt => /ˈswɑːloʊ/ 咽下去
+/ˈmʌmbl/ nói lí nhí => /ˈmʌmbl/ 含糊地小声说
+/ˌoʊvərˈhɪr/ tình cờ nghe thấy => /ˌoʊvərˈhɪr/ 无意中听到
+/ʌnˈspoʊkən/ không nói ra => /ʌnˈspoʊkən/ 没说出口的
+/ˌhoʊld ˈbæk/ kìm lại => /ˌhoʊld ˈbæk/ 忍住，压住
+/ˌbreɪk ðə ˈsaɪləns/ phá vỡ im lặng => /ˌbreɪk ðə ˈsaɪləns/ 打破沉默
+/ˌtɜːrn jər ˈbæk ɑːn/ quay lưng với, bỏ mặc => /ˌtɜːrn jər ˈbæk ɑːn/ 不理，抛下不管
+/ˌmɪsrɪˈmembər/ nhớ nhầm => /ˌmɪsrɪˈmembər/ 记错
+/ˌmeɪk ˈʌp fər/ bù đắp => /ˌmeɪk ˈʌp fər/ 弥补
+/ɡriːf/ nỗi đau buồn, tang thương => /ɡriːf/ 悲痛
+/eɪk/ đau âm ỉ => /eɪk/ 隐隐作痛
+/ˈlɔːŋ fər/ khao khát, mong mỏi => /ˈlɔːŋ fər/ 渴望
+/ˈbɪtər/ đắng, cay đắng => /ˈbɪtər/ 苦的，苦涩的
+/ˈtendərli/ dịu dàng, trìu mến => /ˈtendərli/ 温柔地
+/ˈkʌmfərtɪŋ/ an ủi, làm ấm lòng => /ˈkʌmfərtɪŋ/ 安慰人的
+/fərˈɡɪvnəs/ sự tha thứ => /fərˈɡɪvnəs/ 原谅
+vòi nước => 水龙头
+tráng => 冲洗
+nuốt => 咽下去
+nói lí nhí => 含糊地小声说
+nỗi đau buồn => 悲痛
+đắng => 苦的
+nhớ nhầm => 记错
+cay đắng => 苦的
+đau âm ỉ => 隐隐作痛
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: I am waiting for an answer for ten years.
+why: “我等了十年了”，从以前一直等到现在，用 *have been* 加 *-ing*。
+yes: I have been waiting for an answer for ten years.
+:::

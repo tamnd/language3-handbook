@@ -1,0 +1,46 @@
+Three hundred strangers, a man in the third row, and a review of units 7 to 11
+defend somebody and begin with what he did wrong
+stay calm when somebody interrupts you, and find the point you agree on
+check what you know from units 7 to 11
+what they think you mean
+what you really mean
+một chiều, phiến diện => 单一的
+phức tạp => 复杂的
+la ó, hét chen ngang => 起哄
+điềm tĩnh => 镇定的
+/pɔːrˈtreɪəl/ cách khắc họa => /pɔːrˈtreɪəl/ 刻画，描写
+/ˈkærɪkətʃər/ biếm họa, hình ảnh méo mó => /ˈkærɪkətʃər/ 漫画，丑化的形象
+/ˌwʌn dɪˈmenʃənl/ một chiều, phiến diện => /ˌwʌn dɪˈmenʃənl/ 单一的，片面的
+/ˌoʊvərˈsɪmplɪfaɪ/ đơn giản hóa quá mức => /ˌoʊvərˈsɪmplɪfaɪ/ 过于简单化
+/kəmˈpleks/ phức tạp, nhiều mặt => /kəmˈpleks/ 复杂的
+/ˈnuːɑːns/ sắc thái => /ˈnuːɑːns/ 细微的差别
+/ˈbælənst/ cân bằng, công bằng => /ˈbælənst/ 公正的，平衡的
+/ˌpʌblɪk əˈpɪnjən/ dư luận => /ˌpʌblɪk əˈpɪnjən/ 舆论
+/mɑːb/ đám đông hung hăng => /mɑːb/ 一伙乱哄哄的人，暴民
+/ˈhekl/ la ó, hét chen ngang => /ˈhekl/ 起哄，打断发言
+/ˌdʒʌmp tə kənˈkluːʒnz/ kết luận vội vàng => /ˌdʒʌmp tə kənˈkluːʒnz/ 匆忙下结论
+/ˌhoʊld əˈɡenst/ để bụng, trách => /ˌhoʊld əˈɡenst/ 记……的仇，怪罪
+/ˈsɪmpəθi/ sự thông cảm => /ˈsɪmpəθi/ 同情
+/ˌsɪmpəˈθetɪk/ thông cảm => /ˌsɪmpəˈθetɪk/ 同情的，体谅的
+/rɪˈtrækt/ rút lại (lời đã nói) => /rɪˈtrækt/ 收回（说过的话）
+/ˌklærəfɪˈkeɪʃn/ lời nói rõ, đính chính => /ˌklærəfɪˈkeɪʃn/ 澄清，说明
+/ədˈmɪʃn/ lời thừa nhận => /ədˈmɪʃn/ 承认
+/ˈdɪɡnəti/ phẩm giá, tư cách => /ˈdɪɡnəti/ 尊严
+/kəmˈpoʊzd/ điềm tĩnh => /kəmˈpoʊzd/ 镇定的
+/ˌset ðə ˌrekərd ˈstreɪt/ nói lại cho đúng => /ˌset ðə ˌrekərd ˈstreɪt/ 澄清事实
+đám đông hung hăng => 一伙乱哄哄的人
+sắc thái => 细微的差别
+la ó => 起哄
+rút lại => 收回
+phẩm giá => 尊严
+sự thông cảm => 同情
+thông cảm => 同情的
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: I'm not agree with you.
+why: 中文说“我不同意”。*Agree* 本身就是动词，前面不要 *am*，否定用 *don't*。
+yes: I don't agree with you.
+:::

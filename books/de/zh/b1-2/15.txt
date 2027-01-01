@@ -1,0 +1,74 @@
+Say it as an office… => 像机关那样说话，把想问的都问完
+turn verbs into nouns,… => 像表格那样，把动词变成名词
+talk to an office,… => 跟机关打交道，把该问的都问到
+write a formal email => 写一封正式的邮件
+First she left. *Nachdem… => 她先走了。*Nachdem sie gegangen ..., schwieg er.*
+You look like him.… => 你长得像他。*Du ... deinem Vater.*
+It's raining, but we're… => 下着雨，我们还是去。*... des Regens gehen wir.*
+I have only this. *Das… => 我只有这些。*Das ist alles, ... ich habe.*
+We'd like to shorten… => 我们想缩短学徒期。
+to shorten => 缩短
+At the request of both sides? => 双方共同申请？
+joint, together => 共同的，一起
+Yes. My boss is signing too. => 对。我老板也签字。
+Is the copy of the… => 毕业证的复印件认证过吗？
+to certify => 认证（复印件）
+I was just going to… => 我正想问这个呢！
+In your case, that's… => 您的情况，这样就够了。您知道中期考试在什么时候吗？
+the intermediate exam => 中期考试
+In May. Can you fail it? => 五月。会考不及格吗？
+No. It only shows how… => 不会。它只看您学到了哪一步。
+That was question twelve. => 这是第十二个问题。
+the trainer => 带教师傅
+the apprentice => 学徒
+practical => 实践的，实际操作的
+theoretical => 理论的
+the final exam (in… => 出师考试（手工业）
+to hand in => 提交，递交
+to recognise, to accept => 承认，认可
+the recognition => 承认，认可（名词）
+the shortening => 缩短（名词）
+the beginning => 开始，开头
+the length (of time) => 时长
+the flight back => 回程航班
+I => 我
+wait for => 等
+the opening => 开门
+of the office => 办公室的
+Nouns in *-ung* take… => 以 *-ung* 结尾的名词用 *die*。在信件和表格里，冠词可以省去：*nach Abgabe*。
+after it has opened => 开门以后
+after you've handed it in => 交上去以后
+before it begins => 开始以前
+*vor* (or *vor dem*)… => *vor*（或者 *vor dem*）*Beginn der Gesellenprüfung*
+*nach* (or *nach der*)… => *nach*（或者 *nach der*）*Abgabe der Kopie*
+And who's your trainer? => 那么您的带教师傅是谁？
+Helga Schulz.
+Until when? => 到什么时候？
+*Bis Mai.*
+"Trainer: *bis Mai*."… => “带教师傅：*bis Mai*。”哦，原来如此！
+Why are you smiling? => 您笑什么？
+Is that on your list? => 这个问题在您的单子上吗？
+No. => 不在。
+What a pity. One really… => 可惜。真该有人再吃一回像样的面包。
+Yes, one ought to. => 对，真该有人。
+Long words have one… => 长词里有一处要读得响。找到它，然后一口气跑完。
+Five kilos of bread => 五公斤面包
+the back of the hand => 手背
+by heart => 背得出来
+We're waiting for the… => 我们在等考试开始。（*der Beginn*）
+I'd like to ask about… => 我想问一下学徒期有多长。（*die Dauer*）
+After the guests had… => 客人吃完以后就走了。
+Two words for one person => 一个人，两个叫法
+The law for the trades… => 手工业的法律写的是 *Lehrling*。一般的职业培训法写的是 *Auszubildender*，大家嘴上说 *Azubi*。中期考试必须参加，但不必及格。
+Wikipedia, [Auszubildender](https://de.wikipedia.org/wiki/Auszubildender).… => Wikipedia, [Auszubildender](https://de.wikipedia.org/wiki/Auszubildender)。Handwerkskammer der Pfalz, [Infos für Auszubildende](https://www.hwk-pfalz.de/artikel/infos-fuer-auszubildende-51,0,2315.html)。法律原文：[§ 27c HwO](https://www.gesetze-im-internet.de/hwo/__27c.html)。
+ask about a thing => 打听一件事
+say it as an office => 像机关那样说
+hand something in => 提交东西
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Ich warte die Anerkennung.
+yes: Ich warte auf die Anerkennung.
+why: “我等认可”，中间什么都不用加。*Warten* 一定要带 *auf*。动词和介词要一起记。
+:::
