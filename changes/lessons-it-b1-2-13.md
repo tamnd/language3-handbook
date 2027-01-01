@@ -1,0 +1,1 @@
+- Added: Italian for English speakers, level B1, book 2 (*Come si chiama?*), units 13 to 18. The book and the level are complete.
