@@ -124,3 +124,4 @@ say what must be done (14) => 说必须做的事（14）
 explain a custom (16) => 说明一个风俗（16）
 say what was promised (17) => 说别人答应过什么（17）
 The page is empty.… => 那一页还空着。笔在Hilara手里。
+*Suetonius, Claudius 2* => 苏维托尼乌斯《克劳狄传》2

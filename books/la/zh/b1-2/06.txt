@@ -118,3 +118,4 @@ speak of both => 说两个人都怎么样
 say that somebody is wise => 说某人很聪明
 laugh at myself => 笑笑自己
 A queue at the door:… => 门口排起了队：人人都还想要一页。
+*Phaedrus 4.10* => 费德鲁斯4.10

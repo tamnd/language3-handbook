@@ -52,6 +52,7 @@ for ever => 永远的
 *Pōculum vacuum est.*… => *Pōculum vacuum est.* 你做什么？
 *Post mortem meam domus… => *Post mortem meam domus tua erit.* 你在做什么？
 *Post eum nēmō venit.*… => *Post eum nēmō venit.* 他是哪一个？
+One man, seven ways => 一个人，七种说法
 the book finished => 书写完了
 asked => 问
 who => 谁

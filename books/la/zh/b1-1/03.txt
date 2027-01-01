@@ -105,6 +105,7 @@ find a fact in it => 从里面找出答案
 say what I think that he was => 说我觉得他当过什么
 say what somebody did, I think => 说我觉得他做了什么
 One word is missing… => 书里少了一个词。渡鸦知道是哪个。
+*Caesar, Gallic War 1.1* => 恺撒《高卢战记》1.1
 
 @ core mistake 1
 
