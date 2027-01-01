@@ -25,3 +25,4 @@ people:
   awa: {name: Awa, age: 34, voice: f4, about: "She comes from Dakar and brings the post. She says what she sees, one time. Then it is your problem."}
   claes: {name: Monsieur Claes, age: 52, voice: m3, about: "He is from Brussels and sells cheese at the market. He can wait longer than anybody."}
   douanier: {name: Le douanier, age: 50, voice: m3, about: "He works at the airport of Montréal. He asks each passenger the same question, and he has never had this answer."}
+  employee: {name: L'employée, age: 50, voice: f3, about: "She sits at a counter until five. Nobody has ever asked her how long she wants to stay."}
