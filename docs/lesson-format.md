@@ -54,7 +54,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | --- | --- | --- |
 | `first` | normal text | one guess before unit 1 starts |
 | `recall` | `situation \| answer` | the start of each unit from unit 2: four questions about older units. From level A2 it can also stand in unit 1, after `first`, with questions about the book before. The answers go into the key |
-| `talk Title` | `person: line \| meaning \| word = gloss; word = gloss` | a dialogue. The person is a key of `people` in `book.yaml`. Gloss each word that is new. From B2 all lines of a talk can be without a meaning: `person: line \|  \| word = gloss`, with two spaces in the empty part |
+| `talk Title` | `person: line \| meaning \| word = gloss; word = gloss` | a dialogue. The person is a key of `people` in `book.yaml`. Gloss each word that is new. In books of the levels B2, C1, C2, F3 and F4, and in a book with `lines: target` in `book.yaml`, a line has no meaning: `person: line` or `person: line \| \| word = gloss` |
 | `words Title` | `word (reading) \| meaning \| example \| picture` | new words. The example has the target language between stars. The picture is the name of a record |
 | `big` | normal text | one idea in very large letters. The last line is small |
 | `note Title` | normal text | a warning or a piece of advice |

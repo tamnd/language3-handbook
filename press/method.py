@@ -13,7 +13,7 @@ import unicodedata
 
 from . import lesson, script
 from .book import Book
-from .lesson import FIRST_LEVELS, NO_MEANING, LessonError, fields, song_parts, task_parts, write_parts
+from .lesson import FIRST_LEVELS, LATER_LEVELS, LessonError, fields, song_parts, task_parts, write_parts
 from .levels import earlier
 
 lesson.BLOCKS.add("recall")      # the block that opens a unit from unit 2
@@ -180,7 +180,7 @@ def makes(b, book):
 
 def says(rule, book):
     """The words of a rule in the language of the learner, and from B2 also in the language of the book, because the instructions can be in it."""
-    return "|".join(rule[x] for x in dict.fromkeys([book.learner] + [book.target] * (book.level in NO_MEANING)) if x in rule)
+    return "|".join(rule[x] for x in dict.fromkeys([book.learner] + [book.target] * (book.level in LATER_LEVELS)) if x in rule)
 
 
 def step(unit, name):
