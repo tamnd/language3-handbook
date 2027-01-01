@@ -64,7 +64,7 @@ Người ta đã dán nó… => 他们是故意把它粘上的。
 
 @ mistake 1
 ::: mistake
-no: La bici fue robada por alguien.
-why: “被偷了”，不说是谁：动词用复数，不加 *ellos*。
+no: Mi bici robó.
+why: 自行车自己不会偷东西。“被偷了”，不说是谁：动词用复数，不加 *ellos*。
 yes: Me robaron la bici.
 :::
