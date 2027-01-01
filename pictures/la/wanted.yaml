@@ -56,3 +56,6 @@ face-clarapuella: {show: "a drawn girl of 12 with a kitchen cloth over her hair,
 face-karolus: {show: "a drawn big king of 58 with a grey moustache, a round head and a guilty look", search: [drawing]}
 face-coquaregis: {show: "a drawn cook of 55 with strong arms, rolled sleeves and a wooden spoon", search: [drawing]}
 face-magisteraulae: {show: "a drawn thin teacher of 65 in a dark robe, one finger raised, pleased with his own riddle", search: [drawing]}
+face-tardus: {show: "a drawn messenger of 30 with a sleepy face, a travel hat and a bag held tight to his chest", search: [drawing]}
+face-dhuoda: {show: "a drawn noble lady of 38 in a veil of the ninth century, a pen in her hand, tired and kind eyes", search: [drawing]}
+face-willelmus: {show: "a drawn boy of 16 in the short cloak of a Frankish noble, chin up, a little lost", search: [drawing]}
