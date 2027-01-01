@@ -1,0 +1,32 @@
+id: zh/face-show
+file: face-show.svg
+title: 'Notionists: the maker of the television programme'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a headset; own drawing of a few cards
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the maker of the television programme: a woman of about 35 with a high black tail, a fringe, a headset and a few cards, with a wide smile.'
+  vi: 'Hình vẽ nét chị biên tập truyền hình: người phụ nữ khoảng 35 tuổi, tóc đen buộc cao, mái ngang, đeo tai nghe có micro, cầm vài tấm thẻ, cười tươi.'
+  zh: 编导（线条画）：三十五岁左右的女人，黑发高高扎起，留刘海，戴着耳麦，拿着几张卡片，笑得很开心。
+people: 'no'
+language: zh
+role: face
+mood: normal
+options:
+  hair: '47'
+  body: '10'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 3848dbab1df26f7b146309818ec93f29b0aedf81366516f3e8f163123b990165
+retrieved: '2027-01-01'

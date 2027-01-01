@@ -1,0 +1,32 @@
+id: vi/face-ha-happy
+file: face-ha-happy.svg
+title: 'Notionists: Cô Hạ'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a microphone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cô Hạ: a reporter of 30 with straight black hair to her shoulders, a light jacket and a microphone. The face is happy.'
+  vi: 'Hình vẽ nét Cô Hạ: nữ phóng viên 30 tuổi, tóc đen thẳng ngang vai, áo khoác sáng màu, cầm micro. Vẻ mặt vui.'
+  zh: Cô Hạ（线条画）：三十岁的女记者，黑色直发到肩，穿浅色外套，拿着话筒。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '10'
+  body: '07'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 4200e563329774dfdb9d85707972b9da6f7a658f5b5a382275759f1c7647875c
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: vi/face-churre
+file: face-churre.svg
+title: 'Notionists: the groom'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a flower; own drawing of a bow tie
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the groom: a young groom with swept black hair, a light suit, a bow tie and a flower.'
+  vi: 'Hình vẽ nét chú rể: chú rể trẻ, tóc đen vuốt ngược, com lê sáng màu, thắt nơ, cài hoa.'
+  zh: 新郎（线条画）：年轻的新郎，黑发向后梳，穿浅色西装，打领结，别着一朵花。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '18'
+  body: '16'
+  nose: '13'
+  brows: '12'
+  eyes: '05'
+  lips: '23'
+sha256: acf0fc1affe82cb844d3deb0c0791d3cdc47f1019a42e634797cf65ce7814d1b
+retrieved: '2027-01-01'

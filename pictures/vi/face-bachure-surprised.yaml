@@ -1,0 +1,33 @@
+id: vi/face-bachure-surprised
+file: face-bachure-surprised.svg
+title: 'Notionists: the father of the groom'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a flower
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the father of the groom: a man of about 60 with short grey hair, a dark moustache, a white shirt, a black tie and a flower. The face is surprised.'
+  vi: 'Hình vẽ nét ba chú rể: người đàn ông khoảng 60 tuổi, tóc hoa râm ngắn, ria mép đen, sơ mi trắng, cà vạt đen, cài hoa. Vẻ mặt ngạc nhiên.'
+  zh: 新郎的父亲（线条画）：六十岁左右的男人，灰白短发，黑胡子，穿白衬衫，打黑领带，别着一朵花。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '55'
+  body: '20'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: f42c26663ac66f313bb5f8792c39aa234ad0d7b34e072f916ac0f56847a0a186
+retrieved: '2027-01-01'

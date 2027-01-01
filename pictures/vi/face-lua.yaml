@@ -1,0 +1,33 @@
+id: vi/face-lua
+file: face-lua.svg
+title: 'Notionists: Bà Lựa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a pencil; own drawing of a letter; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bà Lựa: a woman of 76 with white hair in a knot, glasses, a pencil behind her ear and a letter, who has written for others for fifty years.'
+  vi: 'Hình vẽ nét Bà Lựa: người phụ nữ 76 tuổi, tóc bạc búi, đeo kính, cài bút chì trên tai, cầm một lá thư, đã viết thuê năm mươi năm.'
+  zh: Bà Lựa（线条画）：七十六岁的女人，白发挽成髻，戴眼镜，耳朵上夹着铅笔，拿着一封信，替人写信写了五十年。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '30'
+  body: '21'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  glasses: 08
+sha256: 082aa97c5984a7886b3a675165af5b532b1789c2ad6ddc0d1e684158b944c6d0
+retrieved: '2027-01-01'

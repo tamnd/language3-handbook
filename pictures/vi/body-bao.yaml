@@ -1,0 +1,33 @@
+id: vi/body-bao
+file: body-bao.svg
+title: 'Notionists: Bảo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1418
+height: 1456
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bảo: a boy of 16 with black hair on end, a T-shirt with a flash and a telephone, who writes messages of four words.'
+  vi: 'Hình vẽ nét Bảo: cậu bé 16 tuổi, tóc đen dựng, áo thun có hình tia chớp, cầm điện thoại, nhắn tin chỉ bốn chữ.'
+  zh: Bảo（线条画）：十六岁的男孩，黑发竖起，穿有闪电图案的T恤，拿着手机，发信息只写四个字。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '56'
+  body: '18'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '23'
+  gesture: handPhone
+sha256: f40ab5b1a83e921859a6958dbececaa9ce76a19162695ac5a50a6f6a9dae624f
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: vi/body-kiet
+file: body-kiet.svg
+title: 'Notionists: Anh Kiệt'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an umbrella; own drawing of a name tag
+width: 1352
+height: 1479
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Anh Kiệt: a man of 45 with black hair, tired brows, a shirt with a name tag and a wet umbrella.'
+  vi: 'Hình vẽ nét Anh Kiệt: người đàn ông 45 tuổi, tóc đen, nét mày mệt mỏi, áo sơ mi đeo bảng tên, cầm chiếc ô còn ướt.'
+  zh: Anh Kiệt（线条画）：四十五岁的男人，黑头发，眉头有些疲倦，衬衫上别着名牌，拿着一把湿雨伞。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '27'
+  body: '14'
+  nose: '02'
+  brows: '13'
+  eyes: '05'
+  lips: '23'
+sha256: 45eb7aee58f3245c57713f4d7a4743349d3a3baf90c0228812c98364c349526a
+retrieved: '2027-01-01'

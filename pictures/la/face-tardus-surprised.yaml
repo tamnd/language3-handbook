@@ -1,0 +1,32 @@
+id: la/face-tardus-surprised
+file: face-tardus-surprised.svg
+title: 'Notionists: Tardus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a hat; own drawing of a bag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Tardus: a messenger of 30 with a wide travel hat, sleepy eyes and a bag on a strap. The face is surprised.'
+  vi: 'Hình vẽ nét Tardus: người đưa tin 30 tuổi, đội mũ rộng vành đi đường, mắt buồn ngủ, đeo túi. Vẻ mặt ngạc nhiên.'
+  zh: Tardus（线条画）：三十岁的信使，戴宽边旅行帽，眼睛困倦，斜挎着包。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '51'
+  body: tunic-strap
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 1bc26ac4bcb0b266092c6286f5d04e44e88da6ef3a8aed61d5b31e2cae61ed49
+retrieved: '2027-01-01'

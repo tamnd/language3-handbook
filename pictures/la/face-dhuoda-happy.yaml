@@ -1,0 +1,32 @@
+id: la/face-dhuoda-happy
+file: face-dhuoda-happy.svg
+title: 'Notionists: Dhuoda'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age; own drawing of a veil; own drawing of a quill
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dhuoda: a noble lady of 38 with long dark hair under a veil, a cloak and a quill, with tired and kind eyes. The face is happy.'
+  vi: 'Hình vẽ nét Dhuoda: bà quý tộc 38 tuổi, tóc đen dài dưới khăn trùm, khoác áo choàng, cầm bút lông chim, mắt mệt mỏi mà hiền. Vẻ mặt vui.'
+  zh: Dhuoda（线条画）：三十八岁的贵族妇人，头纱下是黑色长发，披着斗篷，拿着羽毛笔，眼神疲倦而和善。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '28'
+  body: tunic-mantle
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 9d870f252fc780ef989d70d453ff18083d3482e9b278fd7ae8cc26c2a36243c9
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: vi/face-ha
+file: face-ha.svg
+title: 'Notionists: Cô Hạ'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a microphone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cô Hạ: a reporter of 30 with straight black hair to her shoulders, a light jacket and a microphone.'
+  vi: 'Hình vẽ nét Cô Hạ: nữ phóng viên 30 tuổi, tóc đen thẳng ngang vai, áo khoác sáng màu, cầm micro.'
+  zh: Cô Hạ（线条画）：三十岁的女记者，黑色直发到肩，穿浅色外套，拿着话筒。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '10'
+  body: '07'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 5296590988ab7f274e6d989819d9ec7d99fea396bb7e96d238d657f8c85ebbd1
+retrieved: '2027-01-01'

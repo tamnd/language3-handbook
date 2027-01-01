@@ -1,0 +1,34 @@
+id: zh/face-david-happy
+file: face-david-happy.svg
+title: 'Notionists: David'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of David: a man of 64 with grey hair, glasses, a full grey beard and a plain shirt, who has one Chinese sentence. The face is happy.'
+  vi: 'Hình vẽ nét David: người đàn ông 64 tuổi, tóc hoa râm, đeo kính, râu quai nón bạc, áo sơ mi trơn, chỉ biết một câu tiếng Trung. Vẻ mặt vui.'
+  zh: 大卫（线条画）：六十四岁的男人，灰白头发，戴眼镜，留着灰白的大胡子，穿素色衬衫，只会一句中文。表情高兴。
+people: 'no'
+language: zh
+role: face
+mood: happy
+options:
+  hair: '18'
+  body: '14'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '02'
+  glasses: 08
+sha256: b3d64ed6b749ff5f08437913720c15c82cb41923ad4b40a210ed06164999b6ec
+retrieved: '2027-01-01'

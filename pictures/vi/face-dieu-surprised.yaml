@@ -1,0 +1,32 @@
+id: vi/face-dieu-surprised
+file: face-dieu-surprised.svg
+title: 'Notionists: Chị Diệu'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Chị Diệu: a woman of 41 with thick black hair to her shoulders and a soft scarf, who never says no. The face is surprised.'
+  vi: 'Hình vẽ nét Chị Diệu: người phụ nữ 41 tuổi, tóc đen dày ngang vai, quàng khăn mềm, không bao giờ nói không. Vẻ mặt ngạc nhiên.'
+  zh: Chị Diệu（线条画）：四十一岁的女人，浓密的黑发到肩，围着柔软的围巾，从来不说不。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '36'
+  body: '12'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: bf28d2931409c7aa5abf07e10ca964353f57895d2bd3d094d3103890e0e4adff
+retrieved: '2027-01-01'

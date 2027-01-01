@@ -1,0 +1,32 @@
+id: vi/face-suco-happy
+file: face-suco-happy.svg
+title: 'Notionists: Sư cô Liễu Minh'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of the clothes; own drawing of a string of beads
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Sư cô Liễu Minh: a nun of 38 with a shaved head, a plain robe and a string of beads, who adds up what was said. The face is happy.'
+  vi: 'Hình vẽ nét Sư cô Liễu Minh: sư cô 38 tuổi, đầu cạo, áo tràng giản dị, đeo chuỗi hạt, cộng lại những điều đã nói. Vẻ mặt vui.'
+  zh: Sư cô Liễu Minh（线条画）：三十八岁的尼姑，剃了头，穿朴素的长袍，戴念珠，把说过的话加起来算。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: shaved
+  body: robe
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 4a3fdf179d2528771b6dcd4e068afd9a1775df7b77ebe9bd8e057d8463463900
+retrieved: '2027-01-01'

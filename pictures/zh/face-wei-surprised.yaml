@@ -1,0 +1,32 @@
+id: zh/face-wei-surprised
+file: face-wei-surprised.svg
+title: 'Notionists: Head Nurse Wei'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a hand behind the ear
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Head Nurse Wei: a woman of 84 with short white hair and a patterned blouse, who holds a hand behind her right ear. The face is surprised.'
+  vi: 'Hình vẽ nét bà y tá trưởng Vi: bà cụ 84 tuổi, tóc bạc ngắn, áo hoa văn, khum tay sau tai phải để nghe. Vẻ mặt ngạc nhiên.'
+  zh: 韦护士长（线条画）：八十四岁的老太太，白色短发，穿花纹衬衫，把手放在右耳后面听。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '04'
+  body: '22'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: afbe99a630ea7d1054010361513ad73b3ffb201d348af845c5d16ee41bb44812
+retrieved: '2027-01-01'

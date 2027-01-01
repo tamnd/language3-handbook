@@ -1,0 +1,33 @@
+id: vi/face-lua-surprised
+file: face-lua-surprised.svg
+title: 'Notionists: Bà Lựa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a pencil; own drawing of a letter; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bà Lựa: a woman of 76 with white hair in a knot, glasses, a pencil behind her ear and a letter, who has written for others for fifty years. The face is surprised.'
+  vi: 'Hình vẽ nét Bà Lựa: người phụ nữ 76 tuổi, tóc bạc búi, đeo kính, cài bút chì trên tai, cầm một lá thư, đã viết thuê năm mươi năm. Vẻ mặt ngạc nhiên.'
+  zh: Bà Lựa（线条画）：七十六岁的女人，白发挽成髻，戴眼镜，耳朵上夹着铅笔，拿着一封信，替人写信写了五十年。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '30'
+  body: '21'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: 08
+sha256: c77b20146a3726a4ab0f237e22fc08456308a9feb6f8cb5e03be75d9497745a1
+retrieved: '2027-01-01'

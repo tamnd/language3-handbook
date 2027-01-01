@@ -1,0 +1,32 @@
+id: vi/face-ha-surprised
+file: face-ha-surprised.svg
+title: 'Notionists: Cô Hạ'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a microphone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cô Hạ: a reporter of 30 with straight black hair to her shoulders, a light jacket and a microphone. The face is surprised.'
+  vi: 'Hình vẽ nét Cô Hạ: nữ phóng viên 30 tuổi, tóc đen thẳng ngang vai, áo khoác sáng màu, cầm micro. Vẻ mặt ngạc nhiên.'
+  zh: Cô Hạ（线条画）：三十岁的女记者，黑色直发到肩，穿浅色外套，拿着话筒。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '10'
+  body: '07'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: f60c2f23d8d2d115cef0e39551e4692076d83d76345d7d1353b88a47617c5076
+retrieved: '2027-01-01'

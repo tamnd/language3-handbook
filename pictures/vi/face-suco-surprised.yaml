@@ -1,0 +1,32 @@
+id: vi/face-suco-surprised
+file: face-suco-surprised.svg
+title: 'Notionists: Sư cô Liễu Minh'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of the clothes; own drawing of a string of beads
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Sư cô Liễu Minh: a nun of 38 with a shaved head, a plain robe and a string of beads, who adds up what was said. The face is surprised.'
+  vi: 'Hình vẽ nét Sư cô Liễu Minh: sư cô 38 tuổi, đầu cạo, áo tràng giản dị, đeo chuỗi hạt, cộng lại những điều đã nói. Vẻ mặt ngạc nhiên.'
+  zh: Sư cô Liễu Minh（线条画）：三十八岁的尼姑，剃了头，穿朴素的长袍，戴念珠，把说过的话加起来算。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: shaved
+  body: robe
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 4c84b5db55d0ef177e5efd4451f54ebbed8835c1b73fc4a8faaf28b158d1454b
+retrieved: '2027-01-01'

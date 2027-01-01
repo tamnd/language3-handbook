@@ -1,0 +1,32 @@
+id: vi/face-bao-happy
+file: face-bao-happy.svg
+title: 'Notionists: Bảo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Bảo: a boy of 16 with black hair on end, a T-shirt with a flash and a telephone, who writes messages of four words. The face is happy.'
+  vi: 'Hình vẽ nét Bảo: cậu bé 16 tuổi, tóc đen dựng, áo thun có hình tia chớp, cầm điện thoại, nhắn tin chỉ bốn chữ. Vẻ mặt vui.'
+  zh: Bảo（线条画）：十六岁的男孩，黑发竖起，穿有闪电图案的T恤，拿着手机，发信息只写四个字。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '56'
+  body: '18'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 2a9e51971e4df5e3bdbedfbcf3b7c542bce6954393eeb2275345046e37c5cbd0
+retrieved: '2027-01-01'

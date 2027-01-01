@@ -1,0 +1,32 @@
+id: vi/face-chutam-surprised
+file: face-chutam-surprised.svg
+title: 'Notionists: Chú Tám'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a short beard; own drawing of a checked scarf
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Chú Tám: a ferryman of 64 with a cap, grey stubble and a checked scarf, who laughs. The face is surprised.'
+  vi: 'Hình vẽ nét Chú Tám: chú lái đò 64 tuổi, đội mũ lưỡi trai, râu lởm chởm, quàng khăn rằn, đang cười. Vẻ mặt ngạc nhiên.'
+  zh: Chú Tám（线条画）：六十四岁的摆渡人，戴鸭舌帽，满脸胡茬，围着格子围巾，正在笑。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: hat
+  body: '13'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: bc7fc173c9fb7494287212b4a57e83a343652a3ad86283fd1f8b355ed700b429
+retrieved: '2027-01-01'
