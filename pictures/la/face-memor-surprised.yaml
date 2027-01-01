@@ -1,0 +1,33 @@
+id: la/face-memor-surprised
+file: face-memor-surprised.svg
+title: 'Notionists: Memor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own drawing of the eyes; own lines of age; own drawing of a long beard; own drawing of a cowl
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Memor: a blind monk of 80 with long white hair, a long white beard and closed eyes, who knows all the books by heart. The face is surprised.'
+  vi: 'Hình vẽ nét Memor: thầy tu mù 80 tuổi, tóc bạc dài, râu bạc dài, mắt nhắm, thuộc lòng mọi cuốn sách. Vẻ mặt ngạc nhiên.'
+  zh: Memor（线条画）：八十岁的盲修士，白色长发，长长的白胡子，闭着眼睛，所有的书都会背。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '36'
+  body: tunic
+  nose: '17'
+  brows: '01'
+  eyes: closed
+  lips: '29'
+  beard: '02'
+sha256: b6bd53b394fc0ad5400084ead7ebbe79eb440106a6e728cf3f03a7f11057e726
+retrieved: '2027-01-01'
