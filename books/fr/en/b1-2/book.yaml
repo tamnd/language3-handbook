@@ -1,0 +1,31 @@
+name: fr-from-en-b1-2
+target: fr
+learner: en
+level: B1
+own_name: Français
+title: French for English speakers
+subtitle: La voix passive
+state: draft
+cover: cover
+# The voices speak the French of France. Simone has lived in Montréal for forty-one years, and a voice for that is not there. Josette has the sound of Marseille, Awa that of Dakar.
+# Monsieur Haddad, Monsieur Claes, Monsieur Roumestan and the customs officer share one voice: never put two of them into one talk. Denis has it, too. Zoé has the voice of Josette, and Vy's father that of Riri.
+narrator: helene
+about: "The roof of a print shop in Marseille has been paid for, and nobody says by whom. Le Panier, the old quarter of Marseille, is real. The print shop, the café, their street and all people are invented."
+people:
+  vy: {name: Vy, age: 26, voice: f1, about: "She comes from Huế in Vietnam and sets metal letters. Josette has left her the key of the shop. She wants to thank one person, and she looks for him everywhere."}
+  josette: {name: Josette, age: 63, voice: f3, about: "The print shop is hers. She is in Montréal, in an aeroplane for the first time in her life. She comes back on Monday."}
+  simone: {name: Simone, age: 64, voice: f4, about: "She wrote the songs of the four and lived in Montréal for forty-one years. Now she shows Josette where."}
+  riri: {name: Riri, age: 71, voice: m1, about: "He sets the letters and plays the accordion. Josette is away, so he says twenty words a day. You can count them."}
+  helene: {name: Hélène, age: 38, voice: f2, about: "Her café is opposite the shop, and she knows everything first. This time she says that she knows nothing."}
+  hugo: {name: Hugo, age: 18, voice: m2, about: "Josette's grandson goes to a school for printers in Brussels. He rings up on Sundays."}
+  haddad: {name: Monsieur Haddad, age: 45, voice: m3, about: "His pharmacy is at number 8. He is the only one in the street who says that he may be wrong."}
+  ines: {name: Inès Carle, age: 31, voice: f4, about: "She makes a programme on a small radio. Since October she rings up before she says something."}
+  roumestan: {name: Monsieur Roumestan, age: 58, voice: m3, about: "He collects the letters of old alphabets and lives in Aix. He has asked his first question, and now he can't stop."}
+  costa: {name: Madame Costa, age: 45, voice: f4, about: "She is a plumber and knows roofs, too. She gives a number and no name."}
+  awa: {name: Awa, age: 34, voice: f4, about: "She comes from Dakar and brings the post. She says what she sees, one time. Then it is your problem."}
+  claes: {name: Monsieur Claes, age: 52, voice: m3, about: "He is from Brussels and sells cheese at the market. He can wait longer than anybody."}
+  douanier: {name: Le douanier, age: 50, voice: m3, about: "He works at the airport of Montréal. He asks each passenger the same question, and he has never had this answer."}
+  employee: {name: L'employée, age: 50, voice: f3, about: "She sits at a counter until five. Nobody has ever asked her how long she wants to stay."}
+  denis: {name: Denis, age: 70, voice: m3, about: "He lives next to Simone in Montréal. He waters her eleven plants and tells them about hockey."}
+  zoe: {name: Zoé, age: 19, voice: f3, about: "She wants to learn the trade. She says five thousand words a day, and Riri says twenty."}
+  pere: {name: Thành, age: 61, voice: m1, about: "He is Vy's father and a postman in Huế. Everybody calls him Papa. He has very few words of French and uses them with care."}
