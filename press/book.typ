@@ -83,7 +83,8 @@
   body
 }
 
-#let t(body) = text(weight: 600, body)
+// The language of the book inside other text. In a title it keeps the weight of the title.
+#let t(body) = context text(weight: if text.weight in ("bold", "extrabold", "black") { text.weight } else { 600 }, body)
 #let key(body) = box(fill: soft, inset: (x: 2.5pt), outset: (y: 2.5pt), text(size: 0.94em, body))
 #let blank(n) = box(width: n * 1.6mm + 8mm, height: 0.8em, stroke: (bottom: 0.7pt + quiet))
 #let writeline = block(width: 100%, height: 4.6mm, stroke: (bottom: 0.7pt + quiet))
@@ -115,6 +116,12 @@
 #let label-of(unit, n) = std.label("u" + str(unit) + "-" + str(n))
 #let step(unit: 1, n: 0, skill: "listen", name: [], title: []) = ((kind: "step", unit: unit, n: n, skill: skill, name: name, title: title),)
 
+// The room between a small label and the title below it. A capital with a tone mark (Ý, Số, Ảnh) is higher than other letters, so the title goes down and the mark does not touch the label. Use it in a context.
+#let under-label(room, size, title) = {
+  let line(edge) = measure(text(font: display, size: size, weight: 800, top-edge: edge, bottom-edge: "baseline", title)).height
+  calc.max(room, line("bounds") - line("cap-height") + 2mm)
+}
+
 // The head of a step: one tile of colour with the icon, and the title on white paper.
 #let band-high(s, top) = if top { 31mm } else { 15mm }
 #let band(s, high, top: false) = {
@@ -124,9 +131,9 @@
   block(width: FULL, height: high, {
     set par(leading: 0.3em, spacing: 0pt)
     place(bottom + left, dy: -2mm, block(width: 12.6mm, height: 12.6mm, fill: k.at(0), align(center + horizon, icon(k.at(3), k.at(2), size: 9mm))))
-    place(bottom + left, dx: 17mm, dy: -2mm, block(width: FULL - 17mm, height: 12.6mm, align(horizon, {
+    place(bottom + left, dx: 17mm, dy: -2mm, block(width: FULL - 17mm, height: 12.6mm, align(horizon, context {
       text(size: 8.6pt, weight: 700, fill: quiet, if s.n > 0 [#s.n #h(0.6mm) #s.name] else { s.name })
-      v(2.6mm)
+      v(under-label(2.6mm, 19pt, s.title))
       big-type(19pt, fill: k.at(1), s.title)
     })))
   })
@@ -260,7 +267,7 @@
     if large { y += growth }
     let gaps(a, b) = range(a + 1, b).filter(k => atoms.at(k).gap > 0).len()
     let units = segs.map(g => if g.kind == "run" { calc.max(gaps(g.a, g.k), gaps(g.k, g.b)) } else { 0 }).sum(default: 0) + 2.5 * (segs.len() - 1)
-    let more = if units == 0 { 0 } else { calc.min(if i == last and own != none { 1.6 } else { 3 }, 0.8 * calc.max(0, area - y) / units) }
+    let more = if units == 0 { 0 } else { calc.min(if i == last and own != none { 1.6 } else if y < area * 0.75 { 4.6 } else { 3 }, 0.8 * calc.max(0, area - y) / units) }
     let out = (); let down = 0
     for (n, g) in segs.enumerate() {
       if n > 0 { down += 2.5 * more }
@@ -359,7 +366,7 @@
     let above = block(width: FULL, {
       set par(leading: 0.28em, spacing: 0pt)
       text(size: 11pt, weight: 700, fill: c, name)
-      v(if tall-book.get() { 9mm } else { 5mm })
+      v(under-label(if tall-book.get() { 9mm } else { 5mm }, 44pt, title))
       show heading: it => big-type(44pt, fill: c, it.body)
       heading(level: 1, title)
       v(5mm)
@@ -386,7 +393,7 @@
 #let tint(i, c) = (soft, pale(c, 9%), rgb("#F8F6F1"), pale(c, 16%)).at(calc.rem(i, 4))
 // A person without a drawing gets a quiet outline.
 #let face(p, i, c, size: 13mm, flip: false) = box(width: size, height: size, radius: 50%, clip: true, fill: if p.face != none { white } else { tint(i, c) }, stroke: 0.8pt + ink, scale(x: if flip { -100% } else { 100% }, image(if p.face != none { p.face } else { "icons/person.svg" }, width: size, height: size, fit: "cover")))
-#let glosses(xs) = { set text(size: 7.9pt); set par(leading: 0.45em); xs.map(x => box[#text(weight: 700, x.at(0)) #text(fill: quiet, x.at(1))]).join([#h(2.2mm) ]) }
+#let glosses(xs, fill: quiet) = { set text(size: 7.9pt); set par(leading: 0.45em); xs.map(x => box[#text(weight: 700, x.at(0)) #text(fill: fill, x.at(1))]).join([#h(2.2mm) ]) }
 #let bubble(l, people, first) = context {
   let p = people.at(l.person); let i = l.person; let c = accent.get(); let left-side = i == first; let fill = tint(i, c)
   let say(..x) = block(..x, fill: fill, radius: 1.6mm, inset: (x: 3.2mm, y: 2.5mm), {
@@ -580,20 +587,38 @@
 // Two cards for two people. Each one sees only one side.
 #let role(items: ()) = context grid(columns: (1fr,) * calc.min(2, items.len()), gutter: GUT, ..items.enumerate().map(((i, x)) => { let c = if calc.even(i) { accent.get() } else { orange }; block(width: 100%, stroke: (top: 1.6pt + c), inset: (top: 2.8mm), { block(below: 2.4mm, big-type(12pt, fill: c, x.at(0))); x.at(1) }) }))
 
+// The rows of a menu, a ticket or a note: a text and its second part, and below them the meaning of a word. A price stands at the right. If a second part is too long for that, the first part is a label and the second part is text beside it.
+#let pairs(rows, size, gap, each: false, quiet: quiet, ..more) = layout(room => {
+  let wide(x) = measure(text(size: size, weight: 600, x)).width
+  let two = rows.filter(r => r.at(1) != []).map(r => (wide(r.at(0)), wide(r.at(1))))
+  let long((a, b)) = a + b + 3mm > room.width and b > 0.4 * room.width
+  let some = two.filter(x => not each or long(x))
+  let label = if two.any(long) { let most = calc.max(..some.map(x => x.at(0))); calc.min(most, calc.max(0.38 * room.width, room.width - 3mm - calc.max(..some.map(x => x.at(1))))) }
+  for r in rows {
+    let beside = label != none and (not each or long((wide(r.at(0)), wide(r.at(1)))))
+    block(above: 0mm, below: gap, {
+      if r.at(1) == [] { text(size: size, weight: 600, r.at(0)) }
+      else { grid(columns: if beside { (label, 1fr) } else { (1fr, auto) }, column-gutter: 3mm, text(size: size, weight: 600, r.at(0)), text(size: size, weight: 600, ..more, r.at(1))) }
+      if r.at(2) != () { block(above: 1.6mm, below: 0mm, text(font: sans, glosses(r.at(2), fill: quiet))) }
+    })
+  }
+})
+
 // Things from life: a sign, a menu, a ticket, a message on a phone.
 #let real(kind: "sign", title: [], rows: ()) = align(center, {
   set par(leading: 0.42em, spacing: 0.6em)
-  let line-of(r, size, ..more) = grid(columns: (1fr, auto), column-gutter: 3mm, text(size: size, weight: 600, r.at(0)), text(size: size, weight: 600, ..more, r.at(1, default: [])))
+  let on-dark = rgb("#DCE6EE")
+  let with-words(body, r) = if r.at(2) == () { body } else { body; block(above: 1.8mm, below: 0mm, glosses(r.at(2), fill: on-dark)) }
   if kind == "sign" { block(fill: rgb("#0B5CAD"), inset: 1.2mm, block(stroke: 1pt + white, inset: (x: 7mm, top: 4.6mm, bottom: 5mm), {
     set text(fill: white)
     if title != [] { block(above: 0mm, below: 4mm, text(size: 8.8pt, title)) }
-    if rows.any(r => r.at(1, default: []) != []) { grid(columns: 2, column-gutter: 8mm, row-gutter: 3mm, align: (left + bottom, right + bottom), ..rows.map(r => if r.at(1) != [] { (text(size: 13pt, weight: 700, r.at(0)), text(size: 11pt, r.at(1))) } else { (grid.cell(colspan: 2, text(size: 13pt, weight: 700, r.at(0))),) }).flatten()) }
-    else { for (i, r) in rows.enumerate() { block(above: 0mm, below: if i + 1 < rows.len() { 3mm } else { 0mm }, text(size: if i == 0 { 16pt } else { 13pt }, weight: 700, r.at(0))) } }
+    if rows.any(r => r.at(1) != []) { grid(columns: 2, column-gutter: 8mm, row-gutter: 3mm, align: (left + bottom, right + bottom), ..rows.map(r => if r.at(1) != [] { (with-words(text(size: 13pt, weight: 700, r.at(0)), r), text(size: 11pt, r.at(1))) } else { (grid.cell(colspan: 2, with-words(text(size: 13pt, weight: 700, r.at(0)), r)),) }).flatten()) }
+    else { for (i, r) in rows.enumerate() { block(above: 0mm, below: if i + 1 < rows.len() { 3mm } else { 0mm }, with-words(text(size: if i == 0 { 16pt } else { 13pt }, weight: 700, r.at(0)), r)) } }
   })) }
-  else if kind == "menu" { block(width: 78mm, fill: rgb("#26352F"), inset: 1.6mm, block(width: 100%, stroke: 0.8pt + rgb("#C9B27A"), inset: 5mm, align(left, { set text(fill: rgb("#fff6e3")); block(below: 4mm, big-type(17pt, fill: sun, title)); for r in rows { block(above: 0mm, below: 2.6mm, line-of(r, 11.4pt, fill: sun)) } }))) }
-  else if kind == "chat" { context block(width: 74mm, radius: 4mm, fill: rgb("#20242A"), inset: (x: 1.8mm, y: 4mm), block(width: 100%, fill: soft, align(left, { block(width: 100%, spacing: 0pt, fill: white, inset: (x: 3.4mm, y: 2.6mm), text(size: 9.6pt, weight: 700, title)); block(width: 100%, inset: 3.4mm, { for r in rows { let mine = r.at(1, default: []) != []; align(if mine { right } else { left }, block(above: 0mm, below: 1.8mm, radius: 1.6mm, fill: if mine { accent.get() } else { white }, inset: (x: 3mm, y: 2.1mm), text(size: 10.4pt, weight: 500, fill: if mine { white } else { ink }, align(left, r.at(0))))) } }) }))) }
-  else if kind == "ticket" { block(width: 80mm, fill: soft, align(left, { block(width: 100%, spacing: 0pt, fill: ink, inset: (x: 5mm, y: 3mm), text(size: 11.4pt, weight: 700, fill: white, title)); block(width: 100%, inset: (x: 5mm, y: 4.4mm), { for r in rows { block(above: 0mm, below: 2.2mm, line-of(r, 11pt)) } }) })) }
-  else { rotate(-1.2deg, block(width: 76mm, fill: rgb("#FFEE9E"), inset: 5.4mm, align(left, { set text(font: hand); if title != [] { block(below: 3.4mm, text(size: 11.4pt, weight: 700, title)) }; for r in rows { block(above: 0mm, below: 2.4mm, line-of(r, 10.4pt)) } }))) }
+  else if kind == "menu" { block(width: 78mm, fill: rgb("#26352F"), inset: 1.6mm, block(width: 100%, stroke: 0.8pt + rgb("#C9B27A"), inset: 5mm, align(left, { set text(fill: rgb("#fff6e3")); block(below: 4mm, big-type(17pt, fill: sun, title)); pairs(rows, 11.4pt, 2.6mm, each: true, quiet: on-dark, fill: sun) }))) }
+  else if kind == "chat" { context block(width: 74mm, radius: 4mm, fill: rgb("#20242A"), inset: (x: 1.8mm, y: 4mm), block(width: 100%, fill: soft, align(left, { block(width: 100%, spacing: 0pt, fill: white, inset: (x: 3.4mm, y: 2.6mm), text(size: 9.6pt, weight: 700, title)); block(width: 100%, inset: 3.4mm, { for r in rows { let mine = r.at(1) != []; align(if mine { right } else { left }, block(above: 0mm, below: 1.8mm, radius: 1.6mm, fill: if mine { accent.get() } else { white }, inset: (x: 3mm, y: 2.1mm), text(size: 10.4pt, weight: 500, fill: if mine { white } else { ink }, align(left, { r.at(0); if r.at(2) != () { block(above: 1.8mm, below: 0mm, glosses(r.at(2), fill: if mine { on-dark } else { quiet })) } })))) } }) }))) }
+  else if kind == "ticket" { block(width: 80mm, fill: soft, align(left, { block(width: 100%, spacing: 0pt, fill: ink, inset: (x: 5mm, y: 3mm), text(size: 11.4pt, weight: 700, fill: white, title)); block(width: 100%, inset: (x: 5mm, y: 4.4mm), pairs(rows, 11pt, 2.2mm)) })) }
+  else { rotate(-1.2deg, block(width: 76mm, fill: rgb("#FFEE9E"), inset: 5.4mm, align(left, { set text(font: hand); if title != [] { block(below: 3.4mm, text(size: 11.4pt, weight: 700, title)) }; pairs(rows, 10.4pt, 2.4mm) }))) }
 })
 
 // Lines to write on. The start of the text helps.
@@ -660,10 +685,31 @@
   (set-on-pages(contents, units, ("wide", "high", "pair", "tight").map(form => some => toc(some, form))) + set-on-pages(people, items, (if items.len() < 5 { ("one",) } + ("large", "middle", "small")).map(form => some => cast(some, form: form)))).join(pagebreak())
 }
 #let part(body) = { show heading: it => context big-type(26pt, fill: accent.get(), it.body); block(below: 6mm, heading(level: 1, body)) }
+// A part at the end of the book starts on the page of the part before it, if that page is nearly empty.
+#let next-part() = context if here().position().y > H * 0.4 { pagebreak(weak: true) } else { v(12mm) }
+#let last-part(body) = layout(room => if measure(block(width: room.width, body)).height > AREA * 0.8 { pagebreak(weak: true); body } else { block(above: 12mm, breakable: false, body) })
 #let answers(title: [], items: ()) = block(breakable: false, above: 3.6mm, below: 0mm, { text(weight: 700, title); for (i, x) in items.enumerate() { block(above: 1.4mm, below: 0mm, grid(columns: (4.6mm, 1fr), context text(weight: 700, fill: accent.get(), str(i + 1)), { set par(leading: 0.45em); x })) } })
+// The list of all words, in four columns. It fills the columns of a page before it goes on to the next page, and on the last page the columns are equal.
 #let wordlist(items: ()) = {
   set text(size: 8.6pt); set par(leading: 0.42em)
-  let k = calc.max(1, calc.ceil(items.len() / 4))
   let entry(x) = block(above: 0mm, below: 1.9mm, breakable: false, { text(weight: 700, size: 9.4pt, x.at(0)); if x.at(1) != [] { h(1mm); text(fill: quiet, x.at(1)) }; for (i, (m, u)) in x.at(2).enumerate() { if i > 0 [;]; h(1.4mm); m; h(1.4mm); context text(size: 7.4pt, weight: 700, fill: accent.get(), u) } })
-  if items.len() < 200 { grid(columns: (1fr,) * 4, column-gutter: 5mm, ..items.chunks(k).map(c => c.map(entry).join())) } else { columns(4, gutter: 5mm, items.map(entry).join()) }
+  let wide = (FULL - 15mm) / 4; let many = items.len(); let air = 1.9mm
+  block(above: 6mm, below: 0mm, spacing: 0mm, context {
+    let high = items.map(x => measure(block(width: wide, entry(x))).height + air)
+    // The ends of the four columns that start at word i, if each one has this room.
+    let fill(i, room) = range(4).map(_ => { let used = 0mm; while i < many and (used == 0mm or used + high.at(i) - air <= room) { used += high.at(i); i += 1 }; i })
+    let (i, room) = (0, H - BOT - here().position().y)
+    while i < many {
+      let ends = fill(i, room)
+      if ends.last() == many {
+        let (low, top) = (0mm, room)
+        for _ in range(14) { let half = (low + top) / 2; if fill(i, half).last() == many { top = half } else { low = half } }
+        ends = fill(i, top)
+      }
+      let starts = (i, ..ends.slice(0, 3))
+      grid(columns: (wide,) * 4, column-gutter: 5mm, ..starts.zip(ends).map(((a, b)) => items.slice(a, b).map(entry).join()))
+      i = ends.last(); room = AREA
+      if i < many { pagebreak() }
+    }
+  })
 }

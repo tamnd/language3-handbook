@@ -1,6 +1,7 @@
 """Read a lesson: Markdown with blocks. The same tree makes the PDF and the EPUB. docs/lesson-format.md describes the format."""
 
 import dataclasses
+import json
 import pathlib
 import re
 import unicodedata
@@ -46,7 +47,24 @@ def read(path):
     if not m:
         raise LessonError(f"{path}: the head between two lines --- is missing")
     start = text[:m.end()].count("\n")
-    return Lesson(path, yaml.safe_load(m[1]), blocks(text[m.end():].split("\n"), path, start))
+    return Lesson(path, head(m[1], path), blocks(text[m.end():].split("\n"), path, start))
+
+
+OPEN = re.compile(r"""(?m)^(title: |subtitle: |\s*- )([^\s"'\[{].*?:(?: .*)?)$""")      # a title or a goal with a colon and without quotes
+
+
+def head(text, path=""):
+    """The head of a unit. A title and a goal are plain text, so a colon in them is a colon and not YAML. The check asks for the quotes, because other programs read the head too."""
+    try:
+        out = yaml.safe_load(OPEN.sub(lambda m: m[1] + json.dumps(m[2].strip(), ensure_ascii=False), text))
+    except yaml.YAMLError as e:
+        mark = getattr(e, "problem_mark", None)
+        raise LessonError(f"{path}:{mark.line + 2 if mark else 1}: the head has a fault in this line; put a text with marks between two \"") from None
+    for i, goal in enumerate(out.get("goals") or []):
+        if not isinstance(goal, str):
+            lines = [n for n, x in enumerate(text.split("\n"), 2) if re.match(r"\s*- ", x)]
+            raise LessonError(f"{path}:{lines[i] if i < len(lines) else 1}: a goal is one line of text")
+    return out
 
 
 def blocks(lines, path="", start=0):
@@ -179,9 +197,12 @@ def short_answers(lines):
 
 
 def real_parts(b):
-    """A thing from life: its kind, its title and its rows. The title goes away if the first line of a sign says the same."""
+    """A thing from life: its kind, its title and its rows. A row is a text, a second part (a price, or `me` in a chat), and the words that it explains: `text | word = meaning`. The title goes away if the first line of a sign says the same."""
     kind, title = b.title, b.args[0] if b.args else ""
-    rows = [fields(x, 2)[:2] for x in b.lines if x.strip()]
+    rows = []
+    for text, *more in (fields(x, 1) for x in b.lines if x.strip()):
+        second = [x for x in more if x and " = " not in x]
+        rows.append((text, second[0] if second else "", "; ".join(x for x in more if " = " in x)))
     if kind == "sign" and rows and plain(title).lower() == plain(rows[0][0]).lower():
         title = ""
     return kind, title, rows

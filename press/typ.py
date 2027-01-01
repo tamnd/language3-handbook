@@ -194,7 +194,7 @@ class Writer:
 
     def b_real(self, b, u):
         kind, title, rows = real_parts(b)
-        return f"#real(kind: {s(kind)}, title: {self.target(title) if title else '[]'}, rows: {self.list(f'({self.target(a)}, {self.target(c) if c else chr(91) + chr(93)})' for a, c in rows)})"
+        return f"#real(kind: {s(kind)}, title: {self.target(title) if title else '[]'}, rows: {self.list(f'({self.target(a)}, {self.target(c) if c else chr(91) + chr(93)}, {self.notes(n)})' for a, c, n in rows)})"
 
     def b_write(self, b, u):
         text, start, answer, n = write_parts(b.lines)
@@ -381,12 +381,13 @@ class Writer:
                 out.append(f"#h3({self.x(self.unit(u))})")
                 last = u
             out.append(f"#answers(title: {self.x(title)}, items: {self.list(self.x(re.sub(r'^[0-9]+[.] ', '', a)) for a in answers)})")
-        out.append("]\n#pagebreak(weak: true)")
+        out.append("]\n#next-part()")
         out.append(f"#conf.update(c => c + (running: {self.x(l['allwords'])}))\n#part({self.x(l['allwords'])})\n{self.parts(inline(l['wordlist_about']))}\n#wordlist(items: " +
-                   self.list(f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.list(f'({self.x(m)}, {s(str(u))})' for m, u in ms)})" for w, r, ms in b.wordlist()) + ")\n#pagebreak(weak: true)")
-        out.append(f"#conf.update(c => c + (running: {self.x(l['about'])}))\n#part({self.x(l['about'])})\n" + "\n\n".join(self.parts(inline(x)) for x in b.about()))
+                   self.list(f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.list(f'({self.x(m)}, {s(str(u))})' for m, u in ms)})" for w, r, ms in b.wordlist()) + ")")
+        out.append(f"#last-part[\n#conf.update(c => c + (running: {self.x(l['about'])}))\n#part({self.x(l['about'])})\n" + "\n\n".join(self.parts(inline(x)) for x in b.about()))
         if self.sources:
             out.append(f"\n#h3({self.x(l['sources'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(f"*{self.unit(u)}.* " + self.flow(lines, u) for u, lines in self.sources))
         if b.used:
             out.append(f"\n#h3({self.x(l['pictures'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(self.parts(inline(x)) for x in b.credits()))
+        out.append("]")
         return "\n".join(out)
