@@ -6,7 +6,7 @@ The books are `b2-1`, *谁记错了？* (Who remembers it wrong?), units 1 to 18
 
 ## The question of the level
 
-A publisher in Guangzhou wants the work of 林美 about the boat as a book for everybody. So she must write down what happened, and she asks those who were there. Who opened the iron box? Eight people were on the boat, and she gets eight answers. Nobody lies.
+A publisher in Guangzhou wants the work of 林美 about the boat as a book for everybody. So she must write down what happened, and she was not there. Who opened the iron box? She asks eight people and gets eight answers. Two of the eight were not on the boat, and one of these two is the only one who is right. Nobody lies.
 
 Book 1 was about a 没事 that is not true. Book 2 was about a person who asks nobody for help. Level B1 was about a thing that you owe somebody. This level asks: **Is it true, because I remember it? 每个人记得的都不一样，那真的是什么？**
 
@@ -28,7 +28,7 @@ She was born in the first weeks of 2001 and found at the door of a hospital in N
 
 **How the book speaks about it.** A child was found, and nobody knows why. We name no policy and no politics, we do not guess, and nobody in the story may say "abandoned by bad people" or "lucky". Her parents in America are her parents. A reader of this book may be adopted too. So each sentence about it must be one that she can read without pain or anger. *亲生父母* (birth parents) is the word for the one side, and plain *父母* for the other.
 
-**The clues, in order:** she writes down where eight people stood, and 吴奶奶 asks what she herself remembers from her childhood: 我的事以后再说 (1); she has no photo of herself as a small child, and says so as a joke (2); the machine asks for a voice from before the age of three, and she looks at her bag (3); at the festival the riddle 梅、兰、菊，少了谁？ has an answer that the father does not give (6); she hums 狗也走 at the grave, and only the father hears it (8); a picture with four plants hangs in the room of the father, and a cloth hangs over one of them (11); 小兰 dreams of a child that is called like a plant (14); 关爷爷 hears in one word of 林美 that somebody from Nanning sang to her (15).
+**The clues, in order:** she asks eight people what they remember, and 吴奶奶 asks what she herself remembers from her childhood: 我的事以后再说 (1); she has no photo of herself as a small child, and says so as a joke (2); the machine asks for a voice from before the age of three, and she looks at her bag (3); at the festival the riddle 梅、兰、菊，少了谁？ has an answer that the father does not give (6); she hums 狗也走 at the grave, and only the father hears it (8); a picture with four plants hangs in the room of the father, and a cloth hangs over one of them (11); 小兰 dreams of a child that is called like a plant (14); 关爷爷 hears in one word of 林美 that somebody from Nanning sang to her (15).
 
 ## The people
 
