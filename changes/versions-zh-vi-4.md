@@ -1,1 +1,0 @@
-- Added: units 11 to 20 of the first Chinese book for Vietnamese speakers, written for them and not translated. The book uses Sino-Vietnamese readings and shows where the word order of the two languages differs.
