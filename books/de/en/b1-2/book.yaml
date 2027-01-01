@@ -7,7 +7,7 @@ title: German for English speakers
 subtitle: Bis Mai
 state: draft
 cover: cover
-# The voices speak the standard German of Germany. Lotte has lived in Vienna for 35 years, and Ueli comes from Zurich. A voice made for Germany does not play them.
+# The voices speak the standard German of Germany. Lotte has lived in Vienna for 36 years, and Ueli comes from Zurich. A voice made for Germany does not play them.
 narrator: jana
 about: "The story goes on two months after the last book. Lindenau, in the west of Leipzig, is real. The bakery, Mondgasse and all people are invented."
 people:
@@ -22,5 +22,8 @@ people:
   tarek: {name: Tarek, age: 26, voice: m4, about: "Tarek Nasser from Halle. He drives for the bakery, and sometimes he makes a joke too many."}
   brandt: {name: Herr Brandt, age: 72, voice: m2, about: "The house is his, and forty cactuses too. He writes long letters, and somebody reads them now."}
   ueli: {name: Ueli, age: 70, voice: m1, about: "From Zurich, and long in Vienna. He waters Lotte's plants, and he is the most polite man in this book."}
+  berger: {name: Frau Berger, age: 77, voice: f3, about: "She sees everything from her window. When she starts to tell it, somebody gives her cake."}
+  makler: {name: Der Makler, age: 46, voice: m2, about: "An estate agent. He knows a beautiful adjective for every flat."}
+  beamtin: {name: Die Beamtin, age: 50, voice: f2, about: "She sits at window four of the office. She has a form for every question."}
   nguyen: {name: Frau Nguyen, age: 51, voice: f3, about: "Mai's mother, from Hải Phòng. She smiles, and she says that she has forgotten something."}
   wendt: {name: Frau Wendt, age: 55, voice: f2, about: "She works at the chamber. She used to wait for the next question. Now she asks it herself."}

@@ -1,0 +1,32 @@
+id: la/face-clarapuella-happy
+file: face-clarapuella-happy.svg
+title: 'Notionists: Clāra'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of the head; own drawing of the clothes; own drawing of a cabbage
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Clāra: a girl of 12 with a kitchen cloth round her hair, a tunic and a cabbage. The face is happy.'
+  vi: 'Hình vẽ nét Clāra: cô bé 12 tuổi, quấn khăn bếp quanh tóc, mặc áo dài La Mã, ôm cái bắp cải. Vẻ mặt vui.'
+  zh: Clāra（线条画）：十二岁的女孩，用厨房的布包着头发，穿古罗马长衣，抱着一棵圆白菜。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: headwrap
+  body: tunic
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 253d0b4b40a57dcccb75a3a9e4c18a55e737033bcc200c3ba9e2ca98b54dff65
+retrieved: '2027-01-01'

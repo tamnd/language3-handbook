@@ -1,0 +1,72 @@
+Read the past of books… => Đọc thì quá khứ của sách và nhật ký cũ
+understand a story… => hiểu một câu chuyện viết bằng thì quá khứ của sách
+tell the same story… => kể lại chuyện đó như người ta nói
+say why somebody kept quiet => nói vì sao một người đã im lặng
+It's too much for you. => Bạn chịu hết nổi rồi.
+The film? Tomorrow, please. => Bộ phim à? Để mai nói.
+Vito doesn't answer.… => Vito không trả lời. Chắc đang xếp hàng.
+You hadn't noticed… => Lúc đó bạn chẳng nhận ra gì.
+*È il diario di mio padre.… => il diario = nhật ký; la grafia = nét chữ
+*Un nome su una busta,… => non ci siamo mai visti = chúng tôi chưa gặp nhau bao giờ
+*Ascoltate. "Giovedì 8… => comprai = tôi đã mua
+*"Teresa non venne."* => venne = đã đến
+the diary => nhật ký
+the handwriting => nét chữ, chữ viết tay
+(grah-FEE-ah) => (gra-PHI-a)
+the passage => đoạn văn
+(sfoh-LYAH-reh) => (xphô-LIA-rê)
+to turn the pages => lật từng trang
+to read again => đọc lại
+(een-FAHN-tsyah) => (in-PHAN-txia)
+the childhood => tuổi thơ
+the absence => sự vắng mặt
+(tah-CHEH-reh) => (ta-CHÊ-rê)
+to say nothing => im lặng, không nói ra
+moved, touched => xúc động
+(EH-poh-kah) => (E-pô-ka)
+at that time => hồi đó
+said => đã nói
+came => đã đến
+saw => đã thấy
+(DYEH-deh) => (ĐIE-đê)
+gave => đã đưa, đã cho
+he gave => ông ấy đã đưa
+the keys => chùm chìa khoá
+to Vito => cho Vito
+Books and old diaries… => Sách và nhật ký cũ kể chuyện đã qua như thế này. Bạn chỉ cần đọc hiểu. Khi nói thì dùng *ho comprato*.
+*Perché mio padre ha sempre… => tacere, taciuto = im lặng
+*Anch'io aspettavo. All'epoca… => all'epoca = hồi đó
+*Uno compra il biglietto,… => uno = người ta
+*Ma anche tu ne compri… => ne compri due = mua hai (vé)
+The seat next to him => Cái ghế bên cạnh
+*"15 ottobre. Chiesi a… => chiesi = tôi đã hỏi; disse = đã nói; andai = tôi đã đi
+*"Non andai al cinema. Finii… => finii = tôi đã viết xong; scrissi = tôi đã viết; il vetro = tấm kính
+*"Diedi la busta ad Aldo."* => diedi = tôi đã đưa
+At that time I was… => Hồi đó tôi mười sáu tuổi.
+She read the passage again. => Cô ấy đọc lại đoạn văn.
+Nobody noticed his… => Không ai nhận ra là anh ấy vắng mặt.
+I said nothing because… => Tôi im lặng vì tôi sợ.
+I think about it every… => Thứ Năm nào tôi cũng nghĩ về chuyện đó.
+I'll tell you before… => Tôi nói với bạn trước khi quá muộn. (*tu*)
+A past with a map => Một thì quá khứ có bản đồ
+In northern Italy and… => Ở miền Bắc Ý và đảo Sardegna, *comprai* gần như chỉ còn trong sách. Ở miền Nam, nhiều người vẫn dùng nó khi nói chuyện.
+read a story in an… => đọc một chuyện trong sách cũ
+tell it as people speak => kể lại như người ta nói
+say why somebody said nothing => nói vì sao một người im lặng
+Italian Wikipedia, [Passato remoto](https://it.wikipedia.org/wiki/Passato_remoto). => Wikipedia tiếng Ý, [Passato remoto](https://it.wikipedia.org/wiki/Passato_remoto).
+
+@ core mistake 1, say 1
+
+@ mistake 1
+::: mistake
+no: Stamattina comprai il pane.
+yes: Stamattina ho comprato il pane.
+why: Chữ “đã” của ta dùng cho mọi quá khứ. *Comprai* thì không: sáng nay vẫn là hôm nay, nên nói *ho comprato*.
+:::
+
+@ say 1
+::: say
+Dấu ở cuối dời chỗ đọc mạnh. Đổi chỗ là đổi cả người lẫn thì. Dấu này không phải dấu huyền, đừng xuống giọng.
+PARlo, tôi nói | parLÒ, ông ấy đã nói
+COMpro | comPRÒ
+:::

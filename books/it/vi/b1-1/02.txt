@@ -1,0 +1,61 @@
+Tell what had happened before => Kể việc đã xảy ra từ trước đó
+go back in time inside a story => đang kể thì lùi lại một quãng
+say whose fault it… => nói lỗi của ai, hay không phải lỗi của ai
+follow people who remember slowly => nghe những người nhớ ra rất chậm
+Who is the second ticket… => Vé thứ hai cho ai? Bạn nghĩ là cho vợ.
+You aren't sure. => Bạn không chắc lắm.
+You cried, but you… => Bạn khóc, mà không phải vì buồn.
+Water drips from the tap. => Vòi nước nhỏ từng giọt.
+*Carmela, perché non… => avevi risposto = đã trả lời, hồi đó
+*Non mi ero accorta… => non mi ero accorta = tôi không hề nhận ra; aveva nascosto = đã giấu đi
+the counter => cái quầy
+*Aspettavo il momento giusto.* => il momento giusto = lúc thích hợp
+to put off => hoãn, để sau
+(ahk-KOHR-jehr-see) => (ak-KOR-jêr-xi)
+to notice => nhận ra, để ý thấy
+to regret, to be sorry => hối hận
+to trust => tin ai
+to give up => bỏ cuộc, chịu thua
+surprised => ngạc nhiên
+the producer, who pays => nhà sản xuất, người bỏ tiền
+the contract => hợp đồng
+to make, to make real => làm ra, thực hiện
+the phone call => cuộc điện thoại
+(soo-CHEH-deh-reh) => (xuch-CHE-đê-rê)
+to happen => xảy ra
+the chance => cơ hội, dịp
+by now, too late to… => đến nước này rồi, hết đổi được
+in the meantime => trong lúc đó
+my father => cha tôi
+had => đã (trước đó)
+hidden => giấu
+the letter => lá thư
+*Ho visto, avevo visto. Sono uscito, ero uscito.* => *Ho visto, avevo visto. Sono uscito, ero uscito.* Động từ nào đi với *essere* thì vẫn đi với *essere*.
+*Devo dire una cosa.… => me ne sono accorto = tôi mới nhận ra; stanotte = đêm qua
+*Nel 1988 avevo ricevuto… => una telefonata = một cuộc điện thoại
+*Il mio numero era… => quasi uguale a = gần giống; si tagliano i capelli = cắt tóc
+In *avevano* the voice… => Ta quen đọc tiếng nào cũng đều nhau. *Avevano* thì chỉ mạnh ở *VE*, ba âm còn lại lướt qua.
+More or less => Áng chừng thế
+*"Seicento lire", aveva… => dall'altra parte = ở phía bên kia
+*Nico non si è arreso.… => arrendersi = bỏ cuộc
+the word before a take => tiếng hô trước mỗi cảnh quay
+When I called, she… => Lúc tôi gọi thì cô ấy đã đi rồi.
+The producer hadn't… => Nhà sản xuất đã không để ý đến bản hợp đồng.
+While I was cooking,… => Tôi nấu ăn, còn con mèo thì ngủ.
+In the meantime they… => Trong lúc đó họ đã bỏ cuộc.
+If it rains, we'll stay. => Nếu trời mưa, chúng tôi sẽ ở lại.
+A coin for a call => Đồng xèng gọi điện
+For a public telephone… => Muốn gọi điện thoại công cộng thì phải có *gettone*, một đồng xèng có rãnh. Năm 1988 nó đáng 200 lia, và cửa hàng nhận nó như tiền.
+tell what had happened before => kể việc đã xảy ra trước đó
+say that I hadn't noticed => nói tôi đã không để ý
+say that it is too late => nói là muộn mất rồi
+Wikipedia, [Gettone telefonico](https://it.wikipedia.org/wiki/Gettone_telefonico). => Wikipedia tiếng Ý, [Gettone telefonico](https://it.wikipedia.org/wiki/Gettone_telefonico).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Sono arrivato, ma il film è già cominciato.
+yes: Sono arrivato, ma il film era già cominciato.
+why: Ta nói “đã” cho cả hai việc. Tiếng Ý phân biệt: việc xảy ra trước nữa thì dùng *era*, *aveva*.
+:::

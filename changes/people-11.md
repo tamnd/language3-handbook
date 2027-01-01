@@ -1,0 +1,7 @@
+- Added: Icons of a banana, a hen and a cupboard for Khmer F1. Drawings of the new people of German B1, English B2 and C1, Esperanto B2, Spanish B2 and French B1, with the talking soap and the reading program of Spanish B2.
+- Added: Drawings of the new people of Italian B1, Japanese A2, Khmer F1, Korean B2 and Latin B2, with a talking radio and the camel of Obodas.
+- Added: Drawings of the new people of Portuguese B1, Vietnamese B2 and Chinese B2, with the soup machine and the girl with the hen.
+- Added: Drawings of 22 people of the newest lessons: eight of Latin B2, four of Japanese B1, three each of Esperanto B2, Spanish B2 and French B2, and one each of English B2 and Korean B2.
+- Added: An icon of corn for English.
+- Fixed: The lists of wanted pictures name only what has no drawing. All names of all languages on main have one now.
+- Added: Drawings of two people of German B1, four of Korean B2 and the teacher Clemens of Latin B2.
