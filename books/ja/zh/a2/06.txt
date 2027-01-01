@@ -158,7 +158,7 @@ Send somebody a message:… => 给谁发条信息：*{久|ひさ}しぶり！*
 understand when a plane leaves => 听懂飞机几点起飞
 ask what a word means => 问一个词是什么意思
 write that I am thankful => 写信道谢
-June. Twelve children… => 六月。大堂里站着十二个小孩，个个跑得飞快。
+June. Twelve children… => 六月。大厅里站着十二个小孩，个个跑得飞快。
 
 @ core words 3
 
