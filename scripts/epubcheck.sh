@@ -20,5 +20,6 @@ if [ "${#files[@]}" -eq 0 ]; then
   echo "epubcheck: no new books"
   exit 0
 fi
-printf '%s\0' "${files[@]}" | xargs -0 -n 1 -P 4 java -jar "$folder/epubcheck.jar" --failonwarnings --quiet
+# One process for all books: a process for each book uses most of its time to start.
+java -cp "$folder/epubcheck.jar" scripts/EpubCheckAll.java "${files[@]}"
 echo "epubcheck: ${#files[@]} books, no errors and no warnings"
