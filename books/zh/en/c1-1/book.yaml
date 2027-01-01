@@ -1,0 +1,28 @@
+name: zh-from-en-c1-1
+target: zh
+learner: en
+level: C1
+own_name: 中文
+title: Chinese for English speakers
+subtitle: 有什么用？
+state: draft
+cover: cover
+narrator: linmei
+# From C1 on the text is in Chinese. English stands in the meanings of words, in the glosses, in the second row of a pattern and in the help for signs.
+about: "From this book on, everything on the page is in Chinese, also the goals, the notes and the tasks. English stands only where you need it: in the meaning of a word, in a gloss beside a line, in the second row of a pattern. You are in the story now. You are the guest on the red chair, and each text that you write is a part of it. Pinyin stands above a word only in the first two units that use it. Old texts are real and have their source in the unit. Papers and people are our invention."
+people:
+  linmei: {name: 林美 Lín Měi, age: 29, voice: f1, about: "Her book is in its second printing. Nobody waits for the next one, and she does not know what to do with both hands."}
+  xiaomei: {name: 小梅 Xiǎoméi, age: 30, voice: f2, about: "She has a noodle shop, a loud voice and two opinions, one for Monday and one for Tuesday."}
+  xiaolan: {name: 小兰 Xiǎolán, age: 37, voice: f1, about: "She has a shop in Nanning with a sign on the door: the boss is away, she is being a mother."}
+  tom: {name: 汤姆 Tāngmǔ, age: 33, voice: m1, about: "He sleeps in any position, and explains it in two languages."}
+  father: {name: 爸爸 bàba, age: 72, voice: m1, about: "He comes on Sunday evening to see his granddaughter, and on Tuesday morning he is gone. He washes the cups."}
+  wu: {name: 吴奶奶 Wú nǎinai, age: 83, voice: f3, about: "She lives on the fourth floor and has looked at the tree for eighty years. She has never been on the metro."}
+  wang: {name: 王叔叔 Wáng shūshu, age: 71, voice: m2, about: "A machine does his accounts now. So he has time to correct the rest of the world."}
+  wei: {name: 韦护士长 Wéi hùshizhǎng, age: 85, voice: f3, about: "She was a nurse for 36 years. Since December she sits in a wheelchair and gives orders to the four men who carry it."}
+  huang: {name: 黄工 Huáng gōng, age: 36, voice: f2, about: "An engineer of the metro. Each of her sentences has a number in it. Her name is 黄静, and nobody asks for it."}
+  mo: {name: 莫老师 Mò lǎoshī, age: 67, voice: f3, about: "A doctor for trees. She says out loud what she does not know, and this makes people angry."}
+  aming: {name: 阿明 Āmíng, age: 32, voice: m1, about: "He films people who tell a story. This time nobody can find the one who tells it."}
+  chen: {name: 陈阿姨 Chén āyí, age: 64, voice: f3, about: "The mother of 阿明. She can keep a secret for almost an hour."}
+  dingyi: {name: 丁一 Dīng Yī, age: 35, voice: m1, about: "The editor. He strikes out one word in every sentence, also when he speaks."}
+  landlord: {name: 方东 Fāng Dōng, age: 50, voice: m2, about: "He owns the house, three lifts and a storehouse. He has never thrown a thing away."}
+  reader: {name: 读者 dúzhě, voice: m1}

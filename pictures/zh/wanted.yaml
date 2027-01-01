@@ -8,3 +8,5 @@ face-guard: {show: "a drawn man of 60 in the uniform of a guard with a flat cap 
 face-waiter: {show: "a drawn man of 25 in the black apron of a waiter with a small notebook", search: [drawing]}
 face-music: {show: "a drawn woman of 51 who leads a choir, with short black hair, a red scarf and a small stick in her hand", search: [drawing]}
 face-qin: {show: "a drawn woman of 70 in a dark winter coat with a grey scarf and wet hair, with a kind and serious look", search: [drawing]}
+face-huang: {show: "a drawn woman of 36, an engineer, with a yellow helmet, short black hair and a tape measure in her hand", search: [drawing]}
+face-mo: {show: "a drawn woman of 67 with a straw hat and a small hammer in her shirt pocket, who looks up", search: [drawing]}
