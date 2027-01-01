@@ -41,6 +41,7 @@ lề => 页边空白
 ngắn gọn => 简短的
 lược bỏ => 省掉
 sự ghi công => 功劳
+Ilona
 viết những chữ này => 写了这些字
 *The words were written from Ilona.* => The words wrote by Ilona.
 Trong câu bị động,… => 字不会自己写字，所以要用 *were written*。

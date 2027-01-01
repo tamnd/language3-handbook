@@ -1,6 +1,6 @@
 """How to write a sign, stroke by stroke. The data are in press/signs/, and docs/strokes.md describes them.
 
-sign() gives {"name", "kind", "strokes", "box"}. The kind is zh, ja or tengwar. Each stroke has a shape (an SVG path), a centre line (points in the direction of the hand) and a place for its number. A sign stands in a square of 1000 units, and y goes down. The box is the part of the square that a picture shows. A tengwar letter also has its width for the words, and the two lines on which it stands, "base" and "mean". "under" is a pale letter below a mark that stands alone.
+sign() gives {"name", "kind", "strokes", "box"}. The kind is zh, ja, ko or tengwar. Each stroke has a shape (an SVG path), a centre line (points in the direction of the hand) and a place for its number. A sign stands in a square of 1000 units, and y goes down. The box is the part of the square that a picture shows. A tengwar letter also has its width for the words, and the two lines on which it stands, "base" and "mean". "under" is a pale letter below a mark that stands alone.
 """
 
 import functools
@@ -14,13 +14,15 @@ import unicodedata
 from .lesson import plain
 
 HERE = pathlib.Path(__file__).parent / "signs"
-SIGN = re.compile(r"[\u3041-\u3096\u30a1-\u30fa\u30fc\u3005\u3400-\u9fff]")
+SIGN = re.compile(r"[\u3041-\u3096\u309b-\u309e\u30a1-\u30fa\u30fc-\u30fe\u3131-\u3163\u3005\u3400-\u9fff]")
 SCALE, BASE, SPACE = 0.86, 665, 46      # the size of a tengwar letter in the square, its baseline, and the space between two letters
 SAME = {        # other names of the letters and the vowel marks
     "suule": "thule", "sule": "thule", "aha": "harma", "anto-dh": "anto", "ngoldo": "noldo", "ngwalme": "nwalme", "oore": "ore", "vilja": "vilya", "wilya": "vilya",
     "roomen": "romen", "aaze": "esse", "aze": "esse", "are": "esse", "are-nuquerna": "esse-nuquerna", "uure": "ure", "short-carrier": "telco", "long-carrier": "ara", "aara": "ara", "thuule": "thule", "nuumen": "numen",
     "line-above": "nasal", "line-below": "double", "line-inside": "inside", "line": "nasal",
 }
+
+LOCAL = [(r"^dau |^符号", "the mark for "), (r"^gach tren$|^上横线$", "the line above"), (r" voi |加", " with ")]     # Vietnamese without its accents, and Chinese
 
 SPACE_BETWEEN = {"name": " ", "kind": "tengwar", "strokes": [], "box": [0, 321, 0, BASE], "width": 130, "left": 0, "base": BASE, "mean": 321}
 
@@ -42,9 +44,11 @@ def kind_of(target):
 def names(text):
     """The letters of a word with their marks: [["malta"], ["lambe", "e", "inside"], ["numen", "o"]].
 
-    There are two forms: "malta, lambe with e and the line inside, númen with o" and "malta lambe+e+inside númen+o". Capitals and accents do not count.
+    There are two forms: "malta, lambe with e and the line inside, númen with o" and "malta lambe+e+inside númen+o". Capitals and accents do not count. A sign may also have its Vietnamese or Chinese name: "dấu e", "gạch trên", "anna với a", "符号e", "上横线", "anna加a".
     """
     text = "".join(c for c in unicodedata.normalize("NFD", text) if not unicodedata.combining(c)).lower().strip()
+    for a, b in LOCAL:
+        text = re.sub(a, b, text)
     if "," in text or " " in text and "+" not in text and re.search(r"\b(with|the)\b", text):
         tokens = [[re.sub(r"^(the |a )?(mark for |mark )?(the )?", "", x.strip()).replace(" ", "-") for x in re.split(r" with | and ", token)] for token in text.split(",") if token.strip()]
     else:
@@ -147,7 +151,7 @@ def spaced(signs):
 
 
 def block(lines, target):
-    """The lines of a strokes block: the signs [(name, sound, meaning, help)] and the words [(kind, word, reading, meaning, letters)]. The kind is "word" for a word to trace and "hand" for a text as a hand writes it. For Tengwar the letters are the last field, and the reading and the meaning may be missing."""
+    """The lines of a strokes block: the signs [(name, sound, meaning, help, example)] and the words [(kind, word, reading, meaning, letters)]. The kind is "word" for a word to trace and "hand" for a text as a hand writes it. For Tengwar the letters are the last field, and the reading and the meaning may be missing."""
     def parts(line):        # an empty part can be ` | | `
         return [x.strip() for x in re.split(r" \|(?= |$)", line)]
 
@@ -159,21 +163,21 @@ def block(lines, target):
             reading, meaning = rest if len(rest) == 2 else ("", *rest, "")[:2]
             words.append((m[1], text, reading, meaning, letters))
         elif line.strip():
-            signs.append(tuple([*parts(line), "", "", ""][:4]))
+            signs.append(tuple([*parts(line), "", "", "", ""][:5]))
     return signs, words
 
 
 def faults(lines, target):
     """All faults of a block, as text."""
-    if target not in ("zh", "ja", "sjn"):
-        yield "a strokes block is only for Chinese, Japanese and Sindarin"
+    if target not in ("zh", "ja", "ko", "sjn"):
+        yield "a strokes block is only for Chinese, Japanese, Korean and Sindarin"
         return
     signs, words = block(lines, target)
     hint = "no tengwar letter and no mark has the name {}" if target == "sjn" else "{} has no stroke data in press/signs; docs/strokes.md says how to make them"
     if not 2 <= len(signs) <= 6:
         yield f"a strokes block has 2 to 6 signs, and this one has {len(signs)}"
-    for name, sound, _, about in signs:
-        if not sound:
+    for name, sound, meaning, about, _ in signs:
+        if not (sound or target == "ko" and meaning):       # ㅇ at the start of a syllable has no sound
             yield f"{name} has no sound"
         if len(plain(about).split()) > 8:
             yield f"the help for {name} has more than 8 words"
@@ -198,7 +202,7 @@ LINE, DONE, NEXT, PALE = "#d5dade", "#77797d", "#e4e7ea", "#dfe2e5"
 
 
 def guides(kind):
-    """The quiet lines of a practice square: a star for Chinese, a cross for Japanese, and two lines for Tengwar."""
+    """The quiet lines of a practice square: a star for Chinese, a cross for Japanese and Korean, and two lines for Tengwar."""
     if kind == "tengwar":
         return f'<path d="M-900 {BASE}H1900M-900 {round(BASE - 400 * SCALE)}H1900" stroke="{LINE}" stroke-width="7" fill="none"/>'
     d = "M500 0V1000M0 500H1000" + ("M0 0L1000 1000M1000 0L0 1000" if kind == "zh" else "")
@@ -261,3 +265,26 @@ def svg_word(signs, label):
         x += d["width"]
     top, foot = min(d["box"][1] for d in signs) - 20, max(d["box"][3] for d in signs) + 20
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 {top} {x + 80} {foot - top}" class="tengwar" role="img" aria-label="{label}"><g fill="currentColor">{"".join(out)}</g></svg>'
+
+
+# The tables of a script. An empty text is an empty cell.
+
+VOWELS = "a i u e o".split()
+ROWS = [("あいうえお", ""), ("かきくけこ", "k"), ("さしすせそ", "s"), ("たちつてと", "t"), ("なにぬねの", "n"), ("はひふへほ", "h"), ("まみむめも", "m"), ("や ゆ よ", "y"), ("らりるれろ", "r"), ("わゐ ゑを", "w"), ("ん", "n")]
+VOICED = [("がぎぐげご", "g"), ("ざじずぜぞ", "z"), ("だぢづでど", "d"), ("ばびぶべぼ", "b"), ("ぱぴぷぺぽ", "p")]
+SMALL = [("ぁぃぅぇぉ", ""), ("ゃ ゅ ょ", "y")]
+LATIN = {"し": "shi", "ち": "chi", "つ": "tsu", "ふ": "fu", "じ": "ji", "ぢ": "ji", "づ": "zu", "を": "o", "ん": "n", "ゐ": "(i)", "ゑ": "(e)", "っ": "tsu", "ゔ": "vu", "゛": "", "゜": "", "ー": ""}
+
+
+def chart(kind):
+    """The table of the hiragana or of the katakana: two columns of groups, and a group is a list of rows of (sign, sound). The old signs ゐ and ゑ have their sound in brackets."""
+    if kind not in ("hiragana", "katakana"):
+        raise ValueError(f"no chart has the name {kind}")
+
+    def turn(c):
+        return chr(ord(c) + 96) if kind == "katakana" and "\u3041" <= c <= "\u3096" else c
+
+    def rows(group):
+        return [[(turn(c), LATIN.get(c, k + VOWELS[i])) if c != " " else None for i, c in enumerate(row)] for row, k in group]
+    more = "っゔ゛゜ー" if kind == "katakana" else "っ゛゜"
+    return [[rows(ROWS)], [rows(VOICED), rows(SMALL) + [[(turn(c), LATIN[c]) for c in more]]]]
