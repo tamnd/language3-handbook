@@ -33,3 +33,4 @@ people:
   gilvan: {name: Gilvan, age: 50, voice: m1, about: "Correspondente de um jornal do Recife. Uma história sem foto é, para ele, meia boa notícia."}
   taina: {name: Tainá, age: 28, voice: f2, about: "Atriz do Rio. Já fez uma árvore, uma médica e uma porta. Agora quer ser a mulher do guarda-chuva."}
   cleide: {name: Cleide, age: 52, voice: f4, about: "Vende tapioca na esquina há dezenove anos. Dá o troco antes de você pagar."}
+  augusto: {name: Seu Augusto, age: 88, voice: m1, about: "Pai do Henrique. Foi dono da gráfica. Esquece o nome do filho, mas não esquece que falta um fim."}
