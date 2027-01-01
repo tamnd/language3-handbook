@@ -31,4 +31,4 @@ people:
   pina: {name: Pina, age: 39, voice: f4, about: "水管工。隔着墙她也听得见水滴，大多数水滴她都叫得出名字。"}
   porta: {name: La porta, age: 12, voice: f3, about: "银行的玻璃门。它对谁都说话，谁的话也不听。"}
   impiegata: {name: L'impiegata, age: 50, voice: f4, about: "上午在银行上班，然后去邮局上班。Acquasecca 很小，你明天去哪儿，她都知道。"}
-  zia: {name: La zia, age: 60, voice: f1, about: "Wen 在普拉托的阿姨。她见谁都要问一个问题，年年都是同一个。"}
+  zia: {name: La zia, age: 60, voice: f1, about: "Wen 在普拉托的姨妈。她见谁都要问一个问题，年年都是同一个。"}
