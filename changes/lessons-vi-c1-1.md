@@ -2,3 +2,4 @@
 - Added: Unit 1 of the first Vietnamese C1 book for English speakers: *căn cứ ..., tôi đề nghị ...* and *... là một chuyện, còn ... lại là chuyện khác*, an application for one iced coffee, and a price list on which silence is free.
 - Added: Unit 2 of the first Vietnamese C1 book for English speakers: *việc ... đã và đang được ...* and *tuy ..., song vẫn còn ...*, a report of twelve pages on a broken bridge, and a shoe full of water on page seven.
 - Added: Unit 3 of the first Vietnamese C1 book for English speakers: *... thì được, chớ ... thì ...* and *đặng*, the speech of the south, and a letter that a woman who cannot read corrects by ear.
+- Added: Unit 4 of the first Vietnamese C1 book for English speakers: *không phải là không ..., có điều ...* and *chưa chắc đã*, words of Huế, four speeches for one wedding, and a laugh from 1913 in place of an answer.
