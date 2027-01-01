@@ -1,0 +1,13 @@
+At the counter = Ở quầy
+Something sweet = món ngọt
+sweet = ngọt
+ice cream = kem
+chocolate = sô cô la
+cookie = bánh quy
+juice = nước ép
+Menu and money = thực đơn và tiền
+menu = thực đơn
+cash = tiền mặt
+cent = xu (100 xu là 1 đô la)
+credit card = thẻ tín dụng
+change = tiền thối lại

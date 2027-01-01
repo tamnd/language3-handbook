@@ -1,0 +1,13 @@
+Big dreams = 大梦想
+Jobs = 职业
+actor = 演员
+artist = 艺术家，画家
+scientist = 科学家
+journalist = 记者
+police officer = 警察
+Dreams = 梦想
+study = 学习，攻读
+earn = 挣（钱）
+famous = 有名
+tourist = 游客
+international = 国际的

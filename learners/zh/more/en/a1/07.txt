@@ -1,0 +1,13 @@
+More of the town = 镇上还有什么
+In town = 镇上
+post office = 邮局
+police station = 警察局
+supermarket = 超市
+gas station = 加油站
+museum = 博物馆
+Where I live = 我住的地方
+apartment = 公寓
+garden = 花园
+tree = 树
+village = 村庄
+swimming pool = 游泳池

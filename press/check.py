@@ -10,8 +10,9 @@ import pathlib
 import re
 import sys
 
-from . import strokes
+from . import method, more, strokes
 from .book import Book
+from .levels import earlier
 from .lesson import FIRST_LEVELS, OPEN, SKILLS, LessonError, fields, inline, plain, song_parts, task_parts, write_parts
 from .puzzle import square
 from .script import TALL, faults as typing
@@ -178,6 +179,71 @@ def faults(book, lesson):
                 yield b.line, str(e)
 
 
+def width(text):
+    """The width of a text in letters. A sign of Chinese, Japanese or Korean is as wide as two."""
+    return sum(2 if ord(c) > 0x2e7f else 1 for c in plain(text))
+
+
+def length(page):
+    """About how high a word page is, in mm."""
+    def rows(text, most):
+        return -(-width(text) // most)
+    words = sum(2 + 4.2 * max(1, rows(f"{w.reading} {w.gloss}", 34) + rows(w.phrase, 37)) for w in page.words)
+    heads = sum(13 + 5 * sum(rows(x, 50) for _, x in g.phrases) for g in page.groups)
+    return 32 + (words + heads) / 2 + 6.5 * sum(rows(x, 46) for _, x, _ in page.items) / 2
+
+
+PAGE = 250      # mm of a page for the words
+
+
+def head_word(word, target):
+    """The word as we compare it: without its article, and for English without `to`."""
+    return re.sub(rf"^(?:{'|'.join(sorted(method.ARTICLES.get(target, {'-'}) | ({'to'} if target == 'en' else set())))}) (?=\S)", "", method.clean(word))
+
+
+def taught(books):
+    """The words of the lists and of the word pages as {word: its first place}."""
+    out = {}
+    for b in books:
+        for x in b.lessons:
+            where = f"unit {x.head['unit']} of {b.folder.name}"
+            for w in [*(w[0] for w in method.words(b, x)), *(w.word for w in (x.more.words if x.more else ()))]:
+                out.setdefault(head_word(w, b.target), where)
+    return out
+
+
+def page_faults(book, before=()):
+    """The faults of the word pages of a book as (place, message). `before` has the books that the reader finished."""
+    if not any(x.more for x in book.lessons):
+        return
+    old, here = taught(before), {}
+    for x in book.lessons:
+        for w in method.words(book, x):
+            here.setdefault(head_word(w[0], book.target), f"unit {x.head['unit']} of {book.folder.name}")
+    for x in book.lessons:
+        p = x.more
+        if not p:
+            continue
+        own = more.files(book.folder, book.learner, x.head["unit"])[1]
+        for name, gloss, line in [(p.title, p.gloss, 1), *((g.title, g.gloss, g.line) for g in p.groups), *((w.word, w.gloss, w.line) for w in p.words)]:
+            if not gloss:
+                yield f"{p.path}:{line}", f"{name} has no meaning in {own}"
+        names = {p.title, *(g.title for g in p.groups), *(w.word for w in p.words)}
+        for name, (line, _) in more.glosses(own).items():
+            if name not in names:
+                yield f"{own}:{line}", f"{name} is not on the page {p.path}"
+        for g in p.groups:
+            for w in g.words:
+                key, find = head_word(w.word, book.target), method.finder(w.word, book.target)
+                if where := old.get(key) or here.get(key):
+                    yield f"{p.path}:{w.line}", f"{where} teaches {w.word}; take another word"
+                here.setdefault(key, f"the word page of unit {x.head['unit']}")
+                if not any("*" in y or find.search(plain(y)) for y in ([w.phrase] if w.phrase else [y for _, y in g.phrases])):
+                    yield f"{p.path}:{w.line}", f"no phrase has a form of {w.word}; put stars around a form that is very different"
+        if length(p) > PAGE:
+            yield f"{p.path}:1", f"{len(p.words)} words with their phrases are more than one page"
+
+
 def main(folders):
     count, sound, missing = 0, {}, set()
     every = folders or sorted(x.parent for x in pathlib.Path("books").glob("*/*/*/book.yaml"))
@@ -190,6 +256,15 @@ def main(folders):
                 print(e if isinstance(e, LessonError) else f"{folder}: {type(e).__name__} {e}")
                 count += 1
             continue
+        for place, message in page_faults(book, map(Book, earlier(folder))) if folder not in others else ():
+            print(f"{place}: {message}")
+            count += 1
+        pages, own = ({y.stem for y in x.glob("[0-9][0-9].txt")} for x in more.files(folder, book.learner))
+        if folder not in others and pages - own:
+            print(f"check: {folder} has no word page for the units {', '.join(sorted(pages - own))}: their meanings are not in {more.files(folder, book.learner)[1]} yet")
+        for x in sorted(own - pages) if folder not in others else ():
+            print(f"{more.files(folder, book.learner)[1] / x}.txt: there is no word page {x}")
+            count += 1
         for name in sorted(set(book.head) - LINES) if folder not in others else ():
             print(f"{folder}/book.yaml: no program reads the line `{name}`")
             count += 1

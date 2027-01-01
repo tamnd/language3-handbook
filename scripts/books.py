@@ -60,11 +60,12 @@ def books(data, courses):
         name = line(folder, "name")
         target = folder.parts[1]
         learner, core = folder.parts[2], folder.parent.parent / (line(folder, "base") or ("vi" if target == "en" else "en")) / folder.name
+        more = [pathlib.Path("books") / target / "more" / folder.name, pathlib.Path("learners") / learner / "more" / target / folder.name]      # see docs/word-pages.md
         if learner != core.parts[2] and any(folder.glob("*.txt")):       # an edition has only its strings, see docs/editions.md
-            shared = [core, pathlib.Path("learners") / learner]
+            shared = [core, *sorted((pathlib.Path("learners") / learner).glob("*.txt"))]
         else:
             shared = []
-        shared += ["press", "scripts/fonts.py", "uv.lock", "pictures/all", f"pictures/{target}", f"audio/{name}"]
+        shared += [*more, "press", "scripts/fonts.py", "uv.lock", "pictures/all", f"pictures/{target}", f"audio/{name}"]
         out[name] = (key([folder, *shared]), [sys.executable, "-m", "press", str(folder)])
     return out
 

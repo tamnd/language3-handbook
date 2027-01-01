@@ -1,0 +1,13 @@
+More good food = Thêm món ngon
+Fruit and vegetables = trái cây và rau củ
+fruit = trái cây
+vegetable = rau củ
+tomato = cà chua
+carrot = cà rốt
+lemon = chanh vàng
+On the plate = trên đĩa
+bread = bánh mì
+meat = thịt
+salad = món xà lách trộn
+oven = lò nướng
+delicious = rất ngon

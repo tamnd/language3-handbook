@@ -40,6 +40,7 @@ class Lesson:
     blocks: list
     places: list = dataclasses.field(default_factory=list)      # for an edition: the file and the line where each line comes from
     strings: object = None                                      # for an edition: its strings, see edition.py
+    more: object = None                                         # its word page, see more.py
 
     def at(self, line):
         """The place of a line, as `file:line`."""

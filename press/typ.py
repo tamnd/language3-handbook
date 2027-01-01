@@ -231,14 +231,19 @@ class Writer:
         return f"#big(lines: {self.list(self.x(x) for x in b.lines if x.strip())})"
 
     def b_words(self, b, u):
-        items = []
-        for line in b.lines:
-            if not line.strip():
-                continue
-            word, reading, meaning, example, pic = self.book.word(line)
-            long = max(plain(word).split(), key=len, default="")
-            items.append(f"(word: {self.target(word)}, long: {s(long if len(long) > 11 else '')}, icon: {self.drawing(pic)}, wide: {str(self.book.wide(pic)).lower()}, reading: {self.x(reading) if reading else '[]'}, meaning: {self.x(meaning)}, example: {self.x(example) if example else '[]'})")
-        return f"wordrows(title: {self.x(b.title)}, qr: {self.qr(b)}, items: {self.list(items)})"
+        return f"wordrows(title: {self.x(b.title)}, qr: {self.qr(b)}, items: {self.list(self.row(*self.book.word(x)) for x in b.lines if x.strip())})"
+
+    def row(self, word, reading, meaning, example, pic):
+        long = max(plain(word).split(), key=len, default="")
+        return f"(word: {self.target(word)}, long: {s(long if len(long) > 11 else '')}, icon: {self.drawing(pic)}, wide: {str(self.book.wide(pic)).lower()}, reading: {self.x(reading) if reading else '[]'}, meaning: {self.x(meaning)}, example: {self.x(example) if example else '[]'})"
+
+    def more(self, p, u):
+        """The word page of a unit, or none."""
+        if not p:
+            return "none"
+        self.key.append((u, self.labels["more"], [f"*{a}*" for _, _, a in p.items]))
+        groups = self.list(f"(title: {self.target(g.title)}, gloss: {self.x(g.gloss)}, phrases: {self.list(self.target(x) for _, x in g.phrases)}, items: {self.list(self.row(*self.book.more_word(w)) for w in g.words)})" for g in p.groups)
+        return f"more-page(unit: {u}, color: rgb({s(self.book.colour)}), name: {self.x(self.labels['more'])}, title: {self.target(p.title)}, gloss: {self.x(p.gloss)}, groups: {groups}, ask: {self.x(self.labels['more_' + p.kind])}, xs: {self.list(self.target(x) for _, x, _ in p.items)})"
 
     def b_note(self, b, u):
         return f"#note(title: {self.x(b.title)})[{self.flow(b.lines, u)}]"
@@ -385,7 +390,8 @@ class Writer:
             out.append(f"#paint(rgb({s(b.colour)}))")
             out.append(f"#opener(first: {f'[{first}]' if first else 'none'}, people: {self.crowd(here[:3])}, steps: {steps}, unit: {u}, name: {self.x(self.unit(u))}, title: {self.target(h['title'])}, subtitle: {self.x(h['subtitle'])}, goals: {self.list(self.x(g) for g in h['goals'])}, goals-label: {self.x(l['goals'])}, "
                        f"running: {self.target(h['title'])})")
-            out.append(f"#flow(unit: {s(str(u))}, own: {self.x(l['own'])}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in OPEN], u)})")
+            items = self.items([x for x in lesson.blocks if x.kind not in OPEN], u)
+            out.append(f"#flow(unit: {s(str(u))}, own: {self.x(l['own'])}, extra: {self.more(lesson.more, u)}, running: {self.target(h['title'])}, {items})")
             out.append("#pagebreak(weak: true)")
         out.append(f"#paint(rgb({s(b.colour)}))\n#conf.update(c => (:))")
         part = lambda name, *about: f"[#conf.update(c => c + (running: {self.x(l[name])}))\n#part({self.x(l[name])})\n{' '.join(self.text(x) for x in about)}]"

@@ -157,7 +157,7 @@
 #let cuts = (talk: (3, 30, 12), words: (6, 160, 12), story: (1, 12, 6), signs: (1, 4, 14), strokes: (1, 8, 20), parts: (0, 16, 0))
 
 // Sets the parts of a unit on pages. It tries all good places for the end of a page and takes the way with few pages, equal pages, and few cuts in a block. The numbers in it are in mm.
-#let flow(unit: "", running: [], own: none, items) = context {
+#let flow(unit: "", running: [], own: none, extra: none, items) = context {
   let high(body, width) = measure(block(width: width, body)).height / 1mm
   let area = AREA / 1mm
   // 1. A very long exercise becomes parts. Things that must stay together become one group.
@@ -265,6 +265,8 @@
   if tight-cost + 12 < cost { path = tight; s = 0.8 }
   // 3. Put the parts on each page. A page with free space gets larger gaps, up to a limit.
   let last = path.len() - 1
+  let running-head = context place(top + left, dy: -TOP + 7mm, { big-type(10pt, fill: accent.get(), unit); h(2.4mm); text(size: 8.4pt, fill: quiet, running) })
+  let own-at(y, least: 52) = if own != none and area - y > least { place(top + left, dy: (y + 12) * 1mm, block(width: FULL, own-lines(own, (area - y - 12) * 1mm))) }
   for (i, (y, segs)) in path.enumerate() {
     // Signs are larger if all signs of the list are on this page and the page has room for them. The signs to write come before the signs to read.
     let runs = segs.filter(g => g.kind == "run")
@@ -313,14 +315,24 @@
     block(width: FULL, height: AREA - 0.2mm, spacing: 0pt, {
       if segs.first().kind != "step" {
         // The head of a page that continues a step.
-        context {
-          place(top + left, dy: -TOP + 7mm, { big-type(10pt, fill: accent.get(), unit); h(2.4mm); text(size: 8.4pt, fill: quiet, running) })
-        }
+        running-head
       }
       for x in out { place(top + left, dx: x.x, dy: x.y, block(width: x.w, x.body)) }
-      let free = area - y - down - 12
-      if i == last and own != none and free > 40 { place(top + left, dy: (area - free) * 1mm, block(width: FULL, own-lines(own, free * 1mm))) }
+      if i == last {
+        // The word page stands below the end of the unit when the page has the room. Else it has a page of its own.
+        let used = y + down
+        let room = if extra == none { 52 } else { 75 }      // mm for the lines for own words: under a word page, 6 lines or none
+        if extra != none and used + 14 + high(extra(false), FULL) <= area { place(top + left, dy: (used + 14) * 1mm, block(width: FULL, extra(false))); used += 14 + high(extra(false), FULL); extra = none }
+        if extra == none { own-at(used, least: room) }
+      }
     })
+  }
+  if extra != none {
+    let body = if high(extra(false), FULL) <= area { extra(false) } else { extra(true) }
+    let used = high(body, FULL)
+    assert(used <= area, message: "the word page of unit " + unit + " is longer than one page by " + str(calc.round(used - area)) + " mm")
+    pagebreak()
+    block(width: FULL, height: AREA - 0.2mm, spacing: 0pt, { place(top + left, block(width: FULL, body)); running-head; own-at(used, least: 75) })
   }
 }
 
@@ -443,7 +455,7 @@
   let sized(size) = { text(size: size, weight: 700, x.word); if x.reading != [] { linebreak(); text(size: 8pt, fill: quiet, x.reading) } }
   if x.long == "" { sized(11pt) } else { layout(room => sized(11pt * calc.min(1, room.width / measure(text(size: 11pt, weight: 700, x.long)).width))) }
 }
-#let wordrow(x) = context block(width: 100%, spacing: 0pt, breakable: false, inset: (y: 1.75mm), stroke: (bottom: 0.5pt + line-grey), grid(columns: (29%, 1fr) + if x.icon != none and not x.wide { (8mm,) }, column-gutter: 3mm, row-gutter: 2.4mm,
+#let wordrow(x, pad: 1.75mm) = context block(width: 100%, spacing: 0pt, breakable: false, inset: (y: pad), stroke: (bottom: 0.5pt + line-grey), grid(columns: (29%, 1fr) + if x.icon != none and not x.wide { (8mm,) }, column-gutter: 3mm, row-gutter: 2.4mm,
   { set par(leading: 0.35em); headword(x) },
   { set par(leading: 0.42em, spacing: 0.5em); x.meaning; if x.example != [] { linebreak(); text(size: 8.8pt, fill: quiet, x.example) } }, ..if x.wide { (grid.cell(colspan: 2, align(center, image(x.icon, width: 100%, height: 15mm, fit: "contain"))),) } else if x.icon != none { (align(horizon, image(x.icon, width: 8mm)),) }))
 // A list in a column has one part for each word, so it can go on in the next column.
@@ -541,6 +553,49 @@
   ((kind: "n", body: body, glue: false, gap: 6.4mm, parts: parts, alone: true),)
 }
 #let ask(head: [], body) = panel(grid(columns: (8.4mm, 1fr), icon("hand-pointing", orange, size: 5.8mm), { block(below: 2mm, big-type(11.5pt, fill: orange, head)); body }))
+
+// ---- The word page
+
+// The word page of a unit: one icon, thin lines and no field of colour. The groups fill two columns. `tight` is for a page with many words. Use it in a context.
+#let more-page(unit: 1, color: black, name: [], title: [], gloss: [], groups: (), ask: [], xs: ()) = tight => {
+  // The rows of each group, as (gap above, body, height). The first row has the title of its group.
+  let rows = groups.map(g => {
+    let head = { wordhead({ g.title; if g.gloss != [] { h(2mm); text(font: sans, size: 9pt, weight: 400, fill: quiet, g.gloss) } }, none); for p in g.phrases { block(above: 2mm, below: 1mm, text(size: 9.4pt, p)) }; if g.phrases.len() > 0 { v(1.2mm) } }
+    for (i, x) in g.items.enumerate() {
+      let row = wordrow(x, pad: if tight { 1mm } else { 1.75mm })
+      if i == 0 { row = block(spacing: 0pt, { block(spacing: 0pt, width: 100%, head); row }) }
+      ((if i == 0 { 6.4mm } else { 0mm }, row, measure(block(width: COL, row)).height),)
+    }
+  })
+  let long(xs) = xs.enumerate().map(((i, x)) => x.at(2) + if i > 0 { x.at(0) } else { 0mm }).sum(default: 0mm)
+  // A group goes to the left or to the right, and the way with the shortest page wins. A group is cut only when that makes the page much shorter.
+  let ways = ()
+  for code in range(calc.pow(2, calc.min(groups.len(), 8) - 1)) {
+    let right = range(groups.len()).map(i => calc.rem(calc.quo(code * 2, calc.pow(2, calc.min(i, 7))), 2) == 1)
+    let side(want) = rows.enumerate().filter(((i, r)) => right.at(i) == want).map(((i, r)) => r).sum(default: ())
+    // The groups keep their order, down the left and then down the right, when that costs less than 6 mm.
+    ways.push((side(false), side(true), if right == right.sorted() { 0mm } else { 6mm }))
+  }
+  let all = rows.sum()
+  for k in range(2, all.len() - 1) { if all.slice(k - 1, k + 2).all(x => x.at(0) == 0mm) { ways.push((all.slice(0, k), all.slice(k), 20mm)) } }
+  let cost(way) = calc.max(long(way.at(0)), long(way.at(1))) + way.at(2)
+  let best = ways.fold(none, (best, way) => { let c = cost(way); if best == none or c < best.at(0) - 1mm { (c, way) } else { best } }).at(1)
+  let column(xs) = stack(..xs.enumerate().map(((i, x)) => { if i > 0 { v(x.at(0)) }; block(width: 100%, x.at(1)) }))
+  paint(color)
+  block(width: FULL, spacing: 0pt, {
+    set par(leading: 0.3em, spacing: 0pt)
+    grid(columns: (12mm, 1fr), align: horizon, icon("cards-three", color, size: 9mm), context {
+      text(size: 8.6pt, weight: 700, fill: quiet, name)
+      v(2.6mm)
+      big-type(19pt, fill: color, title)
+      if gloss != [] { h(3mm); text(size: 10.5pt, fill: quiet, gloss) }
+    })
+  })
+  v(if tight { 5mm } else { 7mm }, weak: false)
+  grid(columns: (COL, COL), column-gutter: GUT, column(best.at(0)), column(best.at(1)))
+  v(if tight { 6mm } else { 9mm }, weak: false)
+  block(spacing: 0pt, width: 100%, { block(above: 0mm, below: 3mm, text(size: 11pt, weight: 700, ask)); items(..xs) })
+}
 
 // ---- Reading
 

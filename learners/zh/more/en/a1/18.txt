@@ -1,0 +1,13 @@
+Seasons and weather = 季节和天气
+The year = 一年
+season = 季节
+spring = 春天
+fall = 秋天
+winter = 冬天
+holiday = 节日，假日
+The sky today = 今天的天空
+windy = 风大
+cloudy = 多云
+foggy = 有雾
+temperature = 温度
+moon = 月亮

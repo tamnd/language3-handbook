@@ -1,0 +1,13 @@
+Party time = Giờ tiệc tùng
+For the birthday = cho ngày sinh nhật
+gift = quà
+balloon = bóng bay
+pizza = bánh pizza
+candy = kẹo
+toy = đồ chơi
+Music and fun = âm nhạc và niềm vui
+band = ban nhạc
+guitar = đàn ghi ta
+piano = đàn piano
+game = trò chơi
+fun = vui

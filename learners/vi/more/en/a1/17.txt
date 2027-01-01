@@ -1,0 +1,13 @@
+From head to toe = Từ đầu đến chân
+Head = đầu
+face = khuôn mặt
+nose = mũi
+mouth = miệng
+ear = tai
+neck = cổ
+Body = cơ thể
+body = cơ thể
+arm = cánh tay
+leg = chân (từ hông xuống)
+stomach = bụng, dạ dày
+healthy = khỏe mạnh, tốt cho sức khỏe

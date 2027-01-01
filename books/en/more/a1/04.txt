@@ -1,0 +1,24 @@
+# Things and colors
+
+## In my bag
+laptop (/ˈlæptɑːp/) | Is this your laptop?
+wallet (/ˈwɑːlɪt/) | My wallet is lost.
+purse (/pɜːrs/) | That's my purse.
+pencil (/ˈpensəl/) | two red pencils
+notebook (/ˈnoʊtbʊk/) | a new notebook
+
+## In the office
+desk (/desk/) | My keys are on my desk.
+clock (/klɑːk/) | a very old clock
+
+## How it looks
+brown (/braʊn/) | brown shoes
+yellow (/ˈjeloʊ/) | a yellow umbrella
+dirty (/ˈdɜːrti/) | Your glasses are dirty!
+
+? odd
+1. brown / red / yellow / pencil = pencil
+2. tea / desk / milk / coffee = desk
+3. wallet / purse / cook / bag = cook
+4. dirty / old / new / clock = clock
+5. book / laptop / notebook / soup = soup

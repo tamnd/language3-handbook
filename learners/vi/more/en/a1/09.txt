@@ -1,0 +1,13 @@
+In the house = Trong nhà
+Rooms = các phòng
+living room = phòng khách
+bedroom = phòng ngủ
+bathroom = phòng tắm, nhà vệ sinh
+garage = nhà để xe
+roof = mái nhà
+In the rooms = trong các phòng
+sofa = ghế sofa
+lamp = đèn
+mirror = gương
+shelf = kệ, giá
+pillow = gối

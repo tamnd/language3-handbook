@@ -1,0 +1,13 @@
+On the map = 地图上
+Which way? = 哪个方向？
+north = 北
+south = 南
+east = 东
+west = 西
+mile = 英里（1.6 公里）
+In the street = 街上
+cross = 穿过
+taxi = 出租车
+highway = 公路
+square = 广场
+accident = 事故

@@ -1,0 +1,14 @@
+Things and colors = Đồ vật và màu sắc
+In my bag = trong túi của tôi
+laptop = máy tính xách tay
+wallet = ví tiền
+purse = túi xách nữ
+pencil = bút chì
+notebook = vở, sổ tay
+In the office = trong văn phòng
+desk = bàn làm việc
+clock = đồng hồ treo tường, để bàn
+How it looks = trông thế nào
+brown = màu nâu
+yellow = màu vàng
+dirty = bẩn

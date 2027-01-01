@@ -101,6 +101,7 @@ th { font-size: .85em; opacity: .72; }
 .real.chat { border: 1px solid #888; } .chat .mine { text-align: right; } .chat span span { font-weight: 400; } .chat .mine > span, .chat .yours > span { padding: .4em .7em; display: inline-block; } .chat .yours > span { background: rgba(128, 128, 128, .13); }
 .life { margin-top: 2em; page-break-before: always; break-before: page; } .life h2, .life .lab { color: #b04a00; }
 .turn { margin: 2.4em 0 1.6em; page-break-before: always; break-before: page; } .turn h2, .turn .lab { color: #0f7c78; } .turn h2, .life h2 { margin-top: 0; }
+.more { margin-top: 2.4em; page-break-before: always; break-before: page; } .more h2 { margin-top: 0; } .more .r { font-weight: 400; font-size: .76em; font-family: Sans3, sans-serif; }
 .credits, .tokey { font-size: .85em; }
 audio { width: 100%; margin: .2em 0 1em; }
 :lang(ko) { word-break: keep-all; }

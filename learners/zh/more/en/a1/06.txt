@@ -1,0 +1,13 @@
+Party time = 派对时间
+For the birthday = 过生日
+gift = 礼物
+balloon = 气球
+pizza = 披萨
+candy = 糖果
+toy = 玩具
+Music and fun = 音乐和快乐
+band = 乐队
+guitar = 吉他
+piano = 钢琴
+game = 游戏
+fun = 好玩

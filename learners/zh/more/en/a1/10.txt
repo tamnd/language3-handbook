@@ -1,0 +1,13 @@
+Play and win = 比赛和胜利
+Play = 玩
+play = 玩，打（球）
+sport = 体育运动
+soccer = 足球
+basketball = 篮球
+tennis = 网球
+Who wins? = 谁赢？
+team = 球队
+player = 球员
+win = 赢
+race = 赛跑，比赛
+usually = 通常

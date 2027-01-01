@@ -1,0 +1,13 @@
+The big family = 大家庭
+Family = 家人
+grandfather = 爷爷，外公
+uncle = 叔叔，舅舅
+aunt = 姑姑，阿姨
+cousin = 堂（表）兄弟姐妹
+pet = 宠物
+Two people = 两个人
+parent = 父亲或母亲
+married = 已婚
+single = 单身
+boyfriend = 男朋友
+girlfriend = 女朋友

@@ -1,0 +1,30 @@
+# Hotel, bank and mail
+
+## The room
+single room (/ˌsɪŋɡəl ˈruːm/) | Could I have a single room?
+double room (/ˌdʌbəl ˈruːm/) | A double room is ninety dollars.
+available (/əˈveɪləbəl/) | Is a room available tonight?
+included (/ɪnˈkluːdɪd/) | Breakfast is included.
+air conditioning (/ˈer kənˌdɪʃənɪŋ/) | The air conditioning is broken.
+
+## At the front desk
+receptionist (/rɪˈsepʃənɪst/) | The receptionist gave me the key.
+reservation (/ˌrezərˈveɪʃən/) | I have a reservation for two nights.
+check in (/ˌtʃek ˈɪn/) | You can check in after three.
+check out (/ˌtʃek ˈaʊt/) | We checked out at ten.
+service (/ˈsɜːrvɪs/) | The service here is excellent.
+
+## Bank and mail
+ATM (/ˌeɪ tiː ˈem/) | Is there an ATM near here?
+lend (/lend/, *lent*) | Could you lend me five dollars?
+owe (/oʊ/) | You *owe* me ten dollars.
+mail (/meɪl/) | Did the mail come today?
+mailbox (/ˈmeɪlbɑːks/) | There's a mailbox on the corner.
+
+? fill
+1. There are two of us. Could we have a ___? = double room
+2. I need some cash. Is there an ___ in the hotel? = ATM
+3. Could you ___ me your pen for a minute? = lend
+4. It's so hot in this room! Could you turn on the ___? = air conditioning
+5. Do I have to pay for breakfast? No, it's ___. = included
+6. We have to ___ before eleven, and our train leaves at noon. = check out

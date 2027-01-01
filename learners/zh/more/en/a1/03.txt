@@ -1,0 +1,13 @@
+At the counter = 在柜台
+Something sweet = 甜的东西
+sweet = 甜
+ice cream = 冰淇淋
+chocolate = 巧克力
+cookie = 饼干
+juice = 果汁
+Menu and money = 菜单和钱
+menu = 菜单
+cash = 现金
+cent = 美分（100 美分是 1 美元）
+credit card = 信用卡
+change = 找的零钱

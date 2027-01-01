@@ -1,0 +1,22 @@
+# Jobs and places
+
+## Jobs
+engineer (/ˌendʒɪˈnɪr/) | I'm an engineer.
+farmer (/ˈfɑːrmər/) | He's a farmer.
+waiter (/ˈweɪtər/) | Sam is not a waiter.
+singer (/ˈsɪŋər/) | She's a great singer.
+manager (/ˈmænɪdʒər/) | She's the new manager.
+
+## Places
+country (/ˈkʌntri/) | My country is Vietnam.
+world (/wɜːrld/) | Good morning, world!
+company (/ˈkʌmpəni/) | a new company
+factory (/ˈfæktəri/) | I work in a factory.
+capital (/ˈkæpɪtəl/) | Hanoi is the capital.
+
+? fill
+1. Coffee, please! Are you the ___? = waiter
+2. I'm from China. It's a great ___. = country
+3. La la la! She's a great ___. = singer
+4. He's an ___ in a bus factory. = engineer
+5. She's a coffee ___ in Vietnam. = farmer

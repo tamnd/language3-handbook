@@ -1,0 +1,13 @@
+More good food = 更多好吃的
+Fruit and vegetables = 水果和蔬菜
+fruit = 水果
+vegetable = 蔬菜
+tomato = 西红柿
+carrot = 胡萝卜
+lemon = 柠檬
+On the plate = 盘子里
+bread = 面包
+meat = 肉
+salad = 沙拉
+oven = 烤箱
+delicious = 好吃

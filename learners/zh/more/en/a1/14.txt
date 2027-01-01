@@ -1,0 +1,13 @@
+More clothes = 更多衣服
+Clothes = 衣服
+clothes = 衣服
+T-shirt = T恤
+sweater = 毛衣
+skirt = 裙子（半身裙）
+suit = 西装
+Does it fit? = 合身吗？
+fit = 合身
+tight = 紧
+sock = 袜子
+boot = 靴子
+pair = 一双

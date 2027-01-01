@@ -1,0 +1,30 @@
+# Out of the bus window
+
+## Animals in the snow
+bear (/ber/) | A bear was sleeping behind a tree.
+wolf (/wʊlf/) | We heard a wolf at midnight.
+fox (/fɑːks/) | A fox was running across the road.
+deer (/dɪr/) | Two deer were eating grass.
+rabbit (/ˈræbɪt/) | The white rabbit was sitting in the snow.
+
+## Nature
+nature (/ˈneɪtʃər/) | I love nature, but not when I'm wet.
+flower (/ˈflaʊər/) | There are no flowers in winter.
+plant (/plænt/) | Water the plants, please.
+leaf (/liːf/, *leaves*) | The *leaves* were falling.
+stone (/stoʊn/) | There was a big stone on the road.
+valley (/ˈvæli/) | The village is in a valley.
+
+## The weather
+fog (/fɑːɡ/) | We were driving in thick *fog*.
+freeze (/friːz/, *froze*) | The lake *froze* last night.
+melt (/melt/) | The snow was melting on the road.
+smoke (/smoʊk/) | Smoke was coming from the engine.
+
+? fill
+1. It was a cold night, and the lake ___. = froze
+2. We didn't see the road because of the ___. = fog
+3. It was warm in the kitchen, and the ice cream was ___. = melting
+4. There's ___ in the kitchen! Sam, your pie! = smoke
+5. In fall, the ___ are red and yellow. = leaves
+6. It's small, it has long ears, and it loves carrots. It's a ___. = rabbit

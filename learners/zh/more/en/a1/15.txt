@@ -1,0 +1,13 @@
+Right now = 就在这时候
+Outside = 外面
+bike = 自行车
+ride = 骑
+jump = 跳
+throw = 扔
+draw = 画
+In the house = 家里
+turn on = 打开（电器）
+turn off = 关掉（电器）
+take off = 脱
+garbage = 垃圾
+thirsty = 口渴

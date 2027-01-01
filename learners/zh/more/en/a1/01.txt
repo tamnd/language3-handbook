@@ -1,0 +1,13 @@
+More hellos = 更多问候
+All day long = 从早到晚
+hello = 你好
+good afternoon = 下午好
+good evening = 晚上好（见面时说）
+good night = 晚安（分别时说）
+goodbye = 再见
+With this book = 用这本书
+easy = 容易
+difficult = 难
+sentence = 句子
+repeat = 重复
+correct = 正确

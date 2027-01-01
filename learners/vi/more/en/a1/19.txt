@@ -1,0 +1,13 @@
+On the computer = Trên máy tính
+The computer = máy tính
+computer = máy tính
+internet = mạng internet
+password = mật khẩu
+app = ứng dụng
+text message = tin nhắn
+What do you do? = bạn làm gì?
+click = nhấp chuột
+save = lưu
+print = in
+reply = trả lời
+forget = quên
