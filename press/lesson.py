@@ -71,7 +71,7 @@ def head(text, path=""):
         out = parse(OPEN.sub(lambda m: m[1] + json.dumps(m[2].strip(), ensure_ascii=False), text)) or {}
     except yaml.YAMLError as e:
         mark = getattr(e, "problem_mark", None)
-        raise LessonError(f"{path}:{mark.line + 2 if mark else 1}: the head has a fault in this line; put a text with marks between two \"") from None
+        raise LessonError(f"{path}:{min(mark.line + 2, text.count(chr(10)) + 2) if mark else 1}: the head has a fault in this line; put a text with marks between two \"") from None
     for i, goal in enumerate(out.get("goals") or []):
         if not isinstance(goal, str):
             lines = [n for n, x in enumerate(text.split("\n"), 2) if re.match(r"\s*- ", x)]
