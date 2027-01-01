@@ -1,0 +1,1 @@
+- Changed: In books from level B2 and F3, and in a book with `lines: target`, a line of a dialogue can stand without its translation. The PDF, the EPUB and the online lessons then show only the glosses.
