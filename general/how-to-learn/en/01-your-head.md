@@ -24,9 +24,9 @@
 
 !layers: The Vietnamese sentence "Cho em một ly cà phê", with four layers under it. Sounds: each word has its own tune. Words: give, me, one, glass, coffee. Pattern: the last part can change. People: Anna says "em", because she is younger than Minh.
 | sounds | Sounds | Each syllable has a tune. | cho : 3.6 3.6 ; em : 3.6 3.6 ; một : 2 1 ; ly : 3.6 3.6 ; cà : 2 1 ; phê : 3.6 3.6
-| words | Words | One of them you know already. | give ; me ; one ; glass ; coffee
+| words | Words | One of them you know already. | give ; me ; one ; glass ; coffee : 2
 | patterns | Patterns | Change the end, and you order tea. | *Cho em một ly* | *cà phê* | *trà*
-| people | People | Anna calls herself *em*, "younger one", and Minh *anh*, "older brother". | anna ; minh
+| people | People | Anna calls herself *em*, "younger one", and Minh *anh*, "older brother". | vi/anna : em ; vi/minh : anh
 
 A language is sounds, words, patterns and people. Learn only words, and nobody understands your sounds. Learn only rules, and you know everything about the coffee but you do not get one.
 
