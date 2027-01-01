@@ -1,0 +1,1 @@
+- Added: the second German B1 book, *Bis Mai*, units 1 to 12, for Vietnamese speakers and for Chinese speakers.

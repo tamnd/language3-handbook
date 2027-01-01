@@ -1,0 +1,49 @@
+A contract on the counter, a lot of money, and nine words that cost more than half of it
+negotiate without getting loud
+say what would have happened, and under which condition you agree
+understand the most important words of a contract
+*had* + third form: you didn't ask
+*would have* + third form: he didn't pay
+khoản trả một lần => 一次性付款
+lấy thì lấy, không thì thôi => 要就要
+có tính ràng buộc => 有约束力的
+/klɔːz/ điều khoản => /klɔːz/ 条款
+/ˈliːɡl/ thuộc pháp lý, hợp pháp => /ˈliːɡl/ 合法的，法律上的
+/ˈbaɪndɪŋ/ có tính ràng buộc => /ˈbaɪndɪŋ/ 有约束力的
+/ˈluːphoʊl/ kẽ hở => /ˈluːphoʊl/ 漏洞
+/briːtʃ/ sự vi phạm => /briːtʃ/ 违反
+/ˈpenəlti/ tiền phạt, hình phạt => /ˈpenəlti/ 罚款，处罚
+/ˌlʌmp ˈsʌm/ khoản trả một lần => /ˌlʌmp ˈsʌm/ 一次性付款
+/sʌm/ số tiền, tổng => /sʌm/ 金额，总数
+/ˈkaʊntərˌɔːfər/ lời trả giá lại => /ˈkaʊntərˌɔːfər/ 还价
+/ɪn ɪksˈtʃeɪndʒ fər/ để đổi lấy => /ɪn ɪksˈtʃeɪndʒ fər/ 用来交换
+/ˈsetl fər/ đành chấp nhận (ít hơn) => /ˈsetl fər/ 勉强接受（更少的）
+/wɜːrθ/ đáng giá => /wɜːrθ/ 值得，值……钱
+/ˌteɪk ɪt ər ˈliːv ɪt/ lấy thì lấy, không thì thôi => /ˌteɪk ɪt ər ˈliːv ɪt/ 要就要，不要拉倒
+/ˌriːd ˈaʊt/ đọc to lên => /ˌriːd ˈaʊt/ 念出来
+/wɪðˈdrɔː/ rút lại, rút lui => /wɪðˈdrɔː/ 收回，撤回
+/ˌwɔːk əˈweɪ/ bỏ đi, không mua bán nữa => /ˌwɔːk əˈweɪ/ 走人，不谈了
+/ˌhoʊld ˈaʊt fər/ nhất quyết đòi cho được => /ˌhoʊld ˈaʊt fər/ 坚持要到
+/ˈstɪk tə/ giữ vững, bám lấy => /ˈstɪk tə/ 坚持，不改
+/blʌf/ đòn dọa, dọa suông => /blʌf/ 虚张声势
+/tʌf/ cứng rắn, khó nhằn => /tʌf/ 强硬的，难对付的
+số tiền => 金额
+đáng giá => 值得
+cứng rắn => 强硬的
+điều khoản => 条款
+sự vi phạm => 违反
+dọa suông => 虚张声势
+tiền phạt => 罚款
+lời trả giá lại => 还价
+giữ vững => 坚持
+rút lại => 收回
+đòn dọa => 虚张声势
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: If I knew the price yesterday, I wouldn't come.
+why: “要是昨天就知道价钱，我就不来了。”可是你已经来了，两半句都要退一步：*had known*，*wouldn't have come*。
+yes: If I had known the price yesterday, I wouldn't have come.
+:::

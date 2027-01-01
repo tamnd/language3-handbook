@@ -1,2 +1,0 @@
-- Fixed: in the books for Chinese speakers, the mark that closes a German quote no longer starts a line.
-- Fixed: one English word in Latin B1, book 2, for Vietnamese speakers, and one English line in Spanish A1 for Chinese speakers.

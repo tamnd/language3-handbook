@@ -1,2 +1,0 @@
-- Added: Units 7 to 12 of the first Portuguese B2 book, as one text for all learners, with a review and a test in unit 12.
-- Fixed: Three source lines in units 3, 5 and 6 of the first Portuguese B2 book name pages that support the text.
