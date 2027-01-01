@@ -1,0 +1,23 @@
+id: km/word-daer
+file: word-daer.svg
+title: 'Phosphor: person-simple-walk'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a person who walks.'
+  vi: 'Biểu tượng: một người đi bộ.'
+  zh: 图标：步行的人。
+people: 'no'
+language: km
+role: icon
+sha256: 2b3d690925442f72fdf200a31916f65c7d9e893295e1070352427584890dd09d
+retrieved: '2027-01-01'

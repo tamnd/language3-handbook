@@ -16,3 +16,4 @@ people:
   seller: {name: អ្នកលក់, age: 50, voice: f3, about: "She sells fruit, fish and eggs on the quay. She hears what a customer says, and she never asks why."}
   tuman: {name: អ្នកលក់​ទូ, age: 45, voice: m3, about: "He sells old furniture on a quay. He has one cupboard that is larger than most boats, and he is happy to lose it."}
   yeay: {name: យាយ, age: 65, voice: f3, about: "The wife of Ta. She rests at home and rules by telephone. She says the most important thing last, when the line is already dead."}
+  motodup: {name: ម៉ូតូឌុប, age: 40, voice: m3, about: "He drives a motorbike taxi, a *ម៉ូតូឌុប*. He loves noodles, and his engine is so loud that he hears only half of each question."}

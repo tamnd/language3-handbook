@@ -1,0 +1,23 @@
+id: km/word-moto
+file: word-moto.svg
+title: 'Phosphor: motorcycle'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a motorcycle.'
+  vi: 'Biểu tượng: một chiếc xe máy.'
+  zh: 图标：一辆摩托车。
+people: 'no'
+language: km
+role: icon
+sha256: f01e7096dd5ab4dffc36736205fe0441e81f6546e27d248d7056478270098e9f
+retrieved: '2027-01-01'
