@@ -183,6 +183,13 @@ Units 8, 16, 24 and 32 review. Unit 16 has the test of the first book, and unit 
 
 Topics of the level: the own field 2, 4, 6, 28, public debate 8, 12, 15, 24, literature 3, 9, 13, 25, 29, 31, philosophy 3, 7, 8, 25, 27, economy 10, 19, 20, 28. Texts: commentary 12, 19, interview 11, speech 14, 15, contract 20, scientific article 23, satire 3, 13, 18, 26, literary prose 7, 9.
 
+## Facts of units 1 to 4
+
+- Unit 1, Friday, 15 February 2030. 丁一 brings 31 letters of readers: 20 on the soup, 10 on the cover, one without a name on the tree. The letter without a name is from the guest, that is the reader. Ten people draw the corner from memory and nobody draws the tree, or it stands on the wrong side. 陈阿姨 finds her hat in the top of it, lost a year ago.
+- Unit 2, Tuesday, 19 February. On the plan of the station the tree is 障碍物三号, after a manhole and a rubbish bin. 黄工 has looked for six months and made 11 holes, because of a gas pipe and a cable. 韦护士长 broke a bone on her 85th birthday in December. She lives above the shoe shop, where a lift goes, and the metro has 32 steps. 吴奶奶 calls the tree 八点. The notice of 30 days says: 该处现有树木一棵，拟迁移. A blue fence stands round the tree.
+- Unit 3. Page one hangs at the fence on Monday, 25 February, page two on 4 March, page three on 11 March, page four on 18 March. Blue ink, neat signs, no exclamation mark, a wet ring of a cup in the corner. 王叔叔 gives 85 marks in red. Below stands on the next Monday: 谢谢王先生。树不识字，难免写错.
+- Unit 4, Tuesday, 12 March. The record card of 1981 has the number 31 and says 约五十年（据街坊说）. The rope was too short for the trunk. 王叔叔 says that he is 1.72 m, and page four says 1.63 m, up to the second scar of the trunk. In a form he then writes 约一米七二. The hammer of 莫老师 sounds different in one place, and she writes a question mark in her notebook. 虚岁 would make the tree a hundred, and the rules do not know it.
+
 ## Not to do
 
 - No tree is a person, and no adopted person is a tree. The one joke in unit 6 belongs to 林美 and to nobody else.
@@ -204,6 +211,7 @@ We opened these pages on 1 January 2027. The plan above is a story, and all peop
 | In this city a tree of 100 years is an old tree by law. A tree of 80 to 99 years, or with a trunk of 80 cm, is a 古树后续资源. It may not be felled, and building must avoid it. For a work of public use one can ask the office to move it, experts must say if this is necessary, and the public is heard for at least 15 days. Nobody may hang a thing on it. Valid since 1 October 2022. | [广州市绿化条例, articles 43, 45, 50 to 54](https://www.rd.gz.cn/rdhy/cwhhy/cwhgg/content/post_233773.html) | Units 4, 5 and 15. The diary hangs on the fence and not on the tree. Look again before the book is printed. |
 | The state rules on old trees are valid since 15 March 2025: 100 years, three levels, not to be moved with three exceptions. | [古树名木保护条例](https://www.gov.cn/zhengce/zhengceku/202501/content_7001414.htm) | Units 4 and 24: since the tree is a hundred, it is harder to move. |
 | Stations that exist must be changed so that everybody can use them, and where this is not possible there must be another way. Valid since 1 September 2023. | [无障碍环境建设法, articles 18, 21, 22](https://www.gov.cn/yaowen/liebiao/202306/content_6888910.htm) | Unit 2. |
+| By 虚岁 a child is one at birth and gets a year older at each Spring Festival. | [Wikipedia, 虚岁](https://zh.wikipedia.org/wiki/%E8%99%9A%E5%B2%81) | Units 4 and 24. |
 | A banyan of 8.22 m girth had rings for 94 years, perhaps for more: roots from the air and hollow trunks make the count uncertain. | [温小凡 and others](https://www.penjing8.com/yuanlin/1/3529.html) | Units 4 and 23. 莫老师 is right to say a span. |
 | In 1930 the week from 9 to 15 March was for planting, with a ceremony on 12 March, the day on which 孙中山 had died. | [Beijing Jiaotong University](https://news.bjtu.edu.cn/info/1013/6816.htm) | Units 23 and 24. The school and its tree are invented. |
 | 橘生淮南则为橘，生于淮北则为枳, 《晏子春秋》. 能顺木之天，以致其性焉尔, 柳宗元. 庭有枇杷树，吾妻死之年所手植也，今已亭亭如盖矣, 归有光. 蔽芾甘棠，勿翦勿伐, 《诗经》. 一丛深色花，十户中人赋, 白居易. 故有之以为利，无之以为用, 《道德经》. 惟江上之清风，与山间之明月, 苏轼. Also 《病梅馆记》, 《红楼梦》 chapter one, 《孟子》 and 《韩非子》. | the pages of these works on [Wikisource](https://zh.wikisource.org/), and each unit gives the full address of its text | Units 6, 9, 12, 18, 19, 22, 26, 27 and 30. |
