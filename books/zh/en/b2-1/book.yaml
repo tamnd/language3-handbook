@@ -30,3 +30,4 @@ people:
   visitor: {name: 客人 kèrén, voice: m1}
   manager: {name: 店长 diànzhǎng, voice: m1}
   clerk: {name: 店员 diànyuán, voice: f2}
+  curator: {name: 馆长 guǎnzhǎng, voice: f2}

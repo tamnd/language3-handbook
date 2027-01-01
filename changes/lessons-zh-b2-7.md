@@ -1,0 +1,1 @@
+- Added: Unit 7 of the first Chinese B2 book for English speakers: a museum wants the boat behind glass, *即使*, *哪怕* and *尽管*, and a page that is fair to both sides.
