@@ -19,3 +19,5 @@ people:
   wilber: {name: Wilber Huanca, age: 39, voice: m1, about: "Traduce contratos. Es de Juliaca, en el sur del Perú. Cuando se calla, conviene apuntar la fecha."}
   evaristo: {name: Don Evaristo Puga, age: 67, voice: m3, about: "Fue el jefe de los cuatro. Ahora es el primer cliente. Saluda con la hora equivocada."}
   bolero: {name: El bolero, age: 61, voice: m2, about: "Limpia zapatos en el parque desde hace treinta años. Lo ha visto todo, y dice que no."}
+  jacinta: {name: Jacinta Olmedo, age: 27, voice: f1, about: "Heredó un libro envuelto en una toalla. Solo quería vaciar un desván."}
+  chelo: {name: Doña Chelo, age: 81, voice: f3, about: "Abuela de Jacinta. Dice que nunca tuvo modales. Se enoja con su difunto marido, pero con cariño."}
