@@ -78,6 +78,8 @@ show that I see it now => 表示我这才看见
 say "but you know that" => 说“你明明知道嘛”
 ask with real interest => 真心想知道地问
 say what I guess => 说出我的猜测
+*Komm her!*
+*Komm mal her!*
 
 @ core mistake 1
 

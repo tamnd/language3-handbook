@@ -78,6 +78,8 @@ show that I see it now => cho thấy giờ mình mới nhận ra
 say "but you know that" => nói “bạn biết rồi mà”
 ask with real interest => hỏi vì thật lòng muốn biết
 say what I guess => nói điều mình đoán
+*Komm her!*
+*Komm mal her!*
 
 @ core mistake 1
 
