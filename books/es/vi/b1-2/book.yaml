@@ -29,3 +29,5 @@ people:
   jefe: {name: Señor Luna, age: 58, voice: m1, about: "Giám đốc Estudio Luna. Mỗi lần ông nói hai từ. Hợp đồng thì ông viết đủ câu, mà không ai đọc."}
   eusebio: {name: Don Eusebio, age: 84, voice: m2, about: "Ông nghe đài từ trẻ và ghi lại mọi câu đố. Ba mươi năm nay ông để trống một dòng, bút vẫn cài sẵn."}
   doctora: {name: La doctora, age: 37, voice: f1, about: "Bác sĩ của bác Fermín. Cô đo mạch hai lần: một lần khi bà Ofelia im, một lần khi bà gọi."}
+  guia: {name: La guía, age: 30, voice: f1, about: "Chị dẫn khách đi xem nơi không có gì để nghe. Chị cũng bán áo phông ghi đúng như thế."}
+  abuela: {name: La abuela, age: 82, voice: f3, about: "Bà của Hà, ở Huế. Bà nói tiếng Việt, nên lời bà trong sách là do Hà dịch. Bà có mười một câu hỏi và một hộ chiếu mới."}
