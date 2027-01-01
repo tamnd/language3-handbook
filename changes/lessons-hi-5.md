@@ -1,0 +1,1 @@
+- Added: Units 7 to 12 of the second Hindi book for English speakers, with what you must do, the past with *ने*, how it was and what was going on, and a small test.
