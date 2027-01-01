@@ -1,0 +1,1 @@
+- Changed: units 2 to 6 of the second B1 book of German for English speakers: Helga, who gives Lotte the room, confirms it at the office, as the law asks, one exercise of unit 5 is free now, and more words come back in the units after their own.

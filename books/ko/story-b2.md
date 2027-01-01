@@ -233,11 +233,11 @@ Read on 1 January 2027, unless a date stands beside it.
 ## What units 13 to 18 fixed
 
 - Unit 13: three readers, the hairdresser, a pupil (`pupil`, f2) and a retired captain (`captain`, m2), draw room 6 from behind. Cards of Noah hang beside them as a fourth work. The visitors' book has a line on humidity.
-- Unit 14: the 18 figures of the weather in the novel are right, and all are of a Monday. Nobody asks further but Nana.
-- Unit 15: in December 2027 부장님 asked his first question at lunch. On that Sunday Nana had fallen in the snow and counted 83 steps. Since then he comes to the canteen only on Mondays.
-- Unit 16: Nana sees him at his window on the third floor, with cup noodles. He looks at the kitchen of the house. His family is in Toronto.
+- Unit 14: the 18 records of the weather in the novel (temperature, humidity and wind, six times) are right, and all are of a Monday. Nobody asks further but Nana.
+- Unit 15: in December 2027 부장님 asked his first question at lunch. On that Sunday Nana had fallen in the snow and counted 83 steps. Since then he comes to the canteen only on Mondays. The story of this unit is the night before the talk at lunch.
+- Unit 16: Nana sees him at his window on the third floor, with cup noodles. This is the Sunday before the talk at lunch. He looks at the kitchen of the house. His family is in Toronto.
 - Unit 17: the offer is ten million won. 마이 understands on the night bus that Nana knows the name, and she does not ask. The vote of the listeners: 48 for the name, 49 against, 3 others.
-- Unit 18: in part seven the man of room 6 says that he lives below the hill and that nobody had called him. The line of Imo stands where *끝* is missing. 부장님 comes on a Thursday in July 2028, and the seventh bowl does not get cold.
+- Unit 18: in part seven the man of room 6 says that he lives below the hill and that nobody had called him. The line of Imo stands where *끝* is missing, and no box or key before the story gives its words. 부장님 comes on a Thursday in July 2028, and the seventh bowl does not get cold.
 
 ## Sources of units 13 to 18
 
@@ -279,7 +279,7 @@ Read on 1 January 2027.
 - **Who may see the register of a house** (22): 부동산등기법, article 19 ([law.go.kr](https://www.law.go.kr/법령/부동산등기법)).
 - **The script of official documents** (23): 국어기본법, article 14 ([law.go.kr](https://www.law.go.kr/법령/국어기본법)).
 - **Men who wrote for others** were still at work in the 1980s ([Hankook Ilbo, 20 September 2010](https://www.hankookilbo.com/news/article/201009200644708989)).
-- **One character, two meanings** (24): 소심하다, 기차 and 박사 in the learners' dictionary of the [National Institute of Korean Language](https://krdict.korean.go.kr/kor/mainAction), 小心 and 汽車 in [moedict](https://www.moedict.tw/), *bác sĩ* in the [dictionary of Thivien](https://hvdic.thivien.net/hv/bác%20sĩ).
+- **One character, two meanings** (24): 소심하다, 기차 and 박사 in the learners' dictionary of the [National Institute of Korean Language](https://krdict.korean.go.kr/kor/mainAction), 小心 and 汽車 in [moedict](https://www.moedict.tw/), *bác sĩ*, the normal Vietnamese word for a physician, in the [Vietnamese Wiktionary](https://vi.wiktionary.org/wiki/bác_sĩ), and its characters in the [dictionary of Thivien](https://hvdic.thivien.net/hv/bác%20sĩ).
 
 ## What units 25 to 30 fixed
 

@@ -1,0 +1,32 @@
+id: la/face-placidus-happy
+file: face-placidus-happy.svg
+title: 'Notionists: Placidus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age; own drawing of a stylus
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Placidus: a heavy man of 60 with very short white hair, full cheeks and a tunic with stripes, who holds a stylus like a dart. The face is happy.'
+  vi: 'Hình vẽ nét Placidus: người đàn ông đẫy đà 60 tuổi, tóc bạc rất ngắn, má đầy, áo dài La Mã có sọc, cầm bút nhọn như cầm phi tiêu. Vẻ mặt vui.'
+  zh: Placidus（线条画）：六十岁的胖男人，白发很短，脸颊饱满，穿有条纹的古罗马长衣，像拿飞镖一样拿着尖笔。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '60'
+  body: tunic-clavi
+  nose: '20'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: b8adbc914d79dd17bc096066090387a8829fc2d65a12a2b88ee04d7fc1824f4e
+retrieved: '2027-01-01'

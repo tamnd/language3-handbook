@@ -1,0 +1,62 @@
+Say which one you mean,… => Nói rõ cái nào, và kể lại điều mình nghe được
+link sentences with… => nối câu bằng *dont*, *ce qui*, *ce que*
+follow a longer memory => theo dõi một ký ức dài hơn
+pass on something that… => thuật lại điều mình chỉ nghe được một nửa
+Check before leaving! (*tu*) => Cậu (*tu*) kiểm tra trước khi đi nhé!
+How did you learn French?… => Bạn học tiếng Pháp bằng cách nào? Nhờ nghe.
+It isn't old, you think.… => Bạn không nghĩ là nó cổ. (*ancien*)
+You looked at it, and… => Bạn đã xem kỹ, và bạn chịu, không biết.
+thunder => sấm
+run => chạy
+catch up with => đuổi kịp
+hand => chìa ra, đưa
+shout => hét
+hear => nghe thấy
+soaked => ướt sũng
+to run => chạy
+to shout => hét
+to hear => nghe thấy
+a corner => góc
+to join, to catch up with => đến gặp, đuổi kịp
+to remember => nhớ, nhớ lại
+a memory => kỷ niệm
+hardly => hầu như không
+a silence => sự im lặng
+a riddle => câu đố
+to hand; another *tendre*… => chìa ra, đưa; còn một từ *tendre* khác nghĩa là dịu dàng
+the lines of a song… => điệp khúc
+to mean => có nghĩa là
+absurd => vô lý
+it's the sentence => đó là câu
+about which => mà (nói về)
+he was talking => ông ấy nói đến
+*Dont* takes the *de*… => *Dont* mang theo chữ *de* của động từ: *parler de, se souvenir de, avoir besoin de*. Không có danh từ thì dùng *ce*:
+Tell me what happened. => Kể cho tôi nghe chuyện gì đã xảy ra.
+Write what you heard. => Viết điều bạn nghe được.
+Take what you need. => Cần gì thì lấy.
+fresh => tươi
+a strawberry => quả dâu tây
+a kiss => nụ hôn, hôn nhé
+next => tiếp theo
+Before a vowel, the… => Trước nguyên âm, chữ *t* của *dont* mới được đọc lên.
+Forty-one years ago => Bốn mươi mốt năm trước
+cold => lạnh
+towards => về phía
+It's a day that I remember. => Đó là một ngày mà tôi nhớ.
+Tell me what you (*tu*) heard. => Nói cho mình biết cậu (*tu*) nghe thấy gì.
+This is the book that… => Đây là quyển sách mà tôi nói đến hôm trước.
+The strawberry's last letters => Mấy chữ cuối của quả dâu
+A strawberry was once… => Ngày xưa quả dâu tây là _fraie_. Rồi nó mượn cái đuôi của quả mâm xôi, _framboise_, và thành _fraise_. Vài chữ ở cuối có thể đổi khác nhiều lắm.
+*Écoutez une chanson… => *Écoutez une chanson française. Écrivez ce que vous entendez, et devinez le reste.* (devinez = hãy đoán)
+say which one I mean => nói rõ mình nói cái nào
+pass on what I heard => thuật lại điều mình nghe được
+talk about a memory => kể một kỷ niệm
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: C'est la phrase que je parle.
+yes: C'est la phrase dont je parle.
+why: Tiếng Việt chỗ nào cũng dùng chữ “mà”. Tiếng Pháp phải nhìn động từ: *je parle* cần *de*, nên dùng *dont*.
+:::
