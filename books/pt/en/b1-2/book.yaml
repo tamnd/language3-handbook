@@ -20,3 +20,4 @@ people:
   danilo: {name: Danilo, age: 33, voice: m2, about: "He is the husband of Hạnh and teaches Portuguese. He explains."}
   nazare: {name: Nazaré, age: 31, voice: f2, about: "She is the mother of Bia and a singer. Her new song is on the radio, and she needs a word of permission for it."}
   alcides: {name: Seu Alcides, age: 74, voice: m3, about: "He has a guest in his front rooms, a whistle on his shelf and a letter in his pocket."}
+  jussara: {name: Jussara, age: 34, voice: f1, about: "She works at the airline desk in Belém. She says the truth on the one day on which nobody believes it."}
