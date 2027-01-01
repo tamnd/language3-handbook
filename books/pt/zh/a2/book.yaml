@@ -29,3 +29,5 @@ people:
   jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "现在是护士了，在一条医疗船上。手机里还是那两百首伤心歌，她一边干活一边哼。"}
   jonas: {name: Jonas, age: 36, voice: m2, about: "在贝伦港卖旧船。每条都几乎全新，每条都有一点小毛病。他的保修到出口为止。"}
   dalva: {name: Dalva, age: 58, voice: f1, about: "港口念广播的。她的话，还没有人听全过一句。"}
+  duarte: {name: Duarte, age: 45, voice: m1, about: "里斯本人，在 Marajó 的沙滩上开餐馆。他的第一家餐馆开在一条船上。如今他只求地板别歪。"}
+  tadeu: {name: Tadeu, age: 29, voice: m2, about: "Duarte 餐馆里的服务员。听到什么就端什么，从来不问有没有道理。走到哪儿都带着一条蓝毯子。"}
