@@ -1,1 +1,0 @@
-- Fixed: English B1, book 1, units 13 to 18, for Vietnamese and for Chinese speakers, after a second reading. In unit 15 Linh came in August, not in June, and the note on job interviews now says that some questions are risky, not that they are illegal. The stories of units 15 and 17 no longer need a past perfect, and some lines and keys are clearer.
