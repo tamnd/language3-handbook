@@ -1,0 +1,33 @@
+id: fr/body-roumestan
+file: body-roumestan.svg
+title: 'Notionists: Monsieur Roumestan'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a waistcoat; own drawing of a magnifying glass
+width: 1352
+height: 1491
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Monsieur Roumestan: a man of about 58 with silver hair combed back, a small white beard, a dark waistcoat and a magnifying glass, who smiles and asks nothing.'
+  vi: 'Hình vẽ nét ông Roumestan: người đàn ông khoảng 58 tuổi, tóc bạc chải ngược, râu cằm bạc nhỏ, mặc áo gi lê đen, cầm kính lúp, mỉm cười và không hỏi gì.'
+  zh: 鲁梅斯唐先生（线条画）：五十八岁左右的男人，银发向后梳，留着一小撮白胡子，穿黑马甲，拿着放大镜，微笑着，什么也不问。
+people: 'no'
+language: fr
+role: body
+mood: normal
+options:
+  hair: '35'
+  body: '19'
+  nose: '10'
+  brows: '05'
+  eyes: '05'
+  lips: '22'
+  beard: '12'
+sha256: c82f57fa52cda8c0524bdc5cf91fdf29b132566655794b5f862a8af9a7b8f205
+retrieved: '2027-01-01'

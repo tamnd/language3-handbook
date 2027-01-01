@@ -1,0 +1,23 @@
+id: vi/face-may
+file: face-may.svg
+title: 'Drawing: the machine that translates'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 620
+height: 620
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the machine that translates: a small machine with a friendly face on its screen, between a white and a black speech bubble.'
+  vi: 'Hình vẽ nét cái máy dịch: cái máy nhỏ có khuôn mặt thân thiện trên màn hình, ở giữa một bong bóng thoại trắng và một bong bóng đen.'
+  zh: 翻译机（线条画）：一台小机器，屏幕上有友善的笑脸，两边各有一个白色和一个黑色的对话框。
+people: 'no'
+language: vi
+role: face
+mood: normal
+sha256: 71643302276ddce0a7f388702e3e184783d4bf7e14627fc33298425d305a9f5c
+retrieved: '2027-01-01'

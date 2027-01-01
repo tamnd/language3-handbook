@@ -1,0 +1,32 @@
+id: zh/body-reporter
+file: body-reporter.svg
+title: 'Notionists: the reporter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring; own drawing of a microphone
+width: 1413
+height: 1372
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the reporter: a woman of about 30 with long smooth black hair, earrings, a jacket and a microphone, who is moved very fast.'
+  vi: 'Hình vẽ nét phóng viên: người phụ nữ khoảng 30 tuổi, tóc đen dài mượt, đeo khuyên tai, mặc áo vest, cầm micro, rất dễ xúc động.'
+  zh: 记者（线条画）：三十岁左右的女人，黑色长发顺滑，戴耳环，穿西装外套，拿着麦克风，很容易感动。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '41'
+  body: '16'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: d771ba2165ab71382d09b64d53d66c66bebcd1ae71bbbc729b82a9d1d4602e97
+retrieved: '2027-01-01'
