@@ -97,6 +97,14 @@ class Blocks(unittest.TestCase):
         b = one("::: real chat | Lan\nChào!\nChào em! | me\n:::")
         self.assertEqual((b["form"], b["title"], b["rows"]), ("chat", ["Lan"], [{"text": ["Chào!"]}, {"text": ["Chào em!"], "me": True}]))
 
+    def test_the_strokes_of_the_signs(self):
+        def drawn(target, *rows):
+            return web.drawn(mock.Mock(blocks=[lesson.Block("signs", lines=[*rows, "word: x | y | z | tinco"])]), target)
+        self.assertEqual([len(x["strokes"]) for x in drawn("zh", "口 | kǒu | mouth", "龘 | dá | dragons").values()], [3])
+        found = drawn("sjn", "númen with a | na | sun", "dấu e | e | ")
+        self.assertEqual({k: "under" in v for k, v in found.items()}, {"númen with a": False, "dấu e": True})
+        self.assertEqual(drawn("el", "α | a | alpha"), {})
+
     def test_the_meaning_of_a_word_in_a_real(self):
         """The meaning is not the second part of the line."""
         rows = one("::: real menu | Trà\ntrà đá | 5.000 | đá = ice\ntrà | trà = tea\n:::")["rows"]
