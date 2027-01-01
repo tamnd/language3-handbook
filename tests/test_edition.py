@@ -182,6 +182,15 @@ class Files(unittest.TestCase):
         row = edition.cells(edition.Chunk("pattern", ["::: pattern", "A ponte | da | Ana", "opened | | Ana"]), 2)
         self.assertEqual([needs.string(c) for c in row], [True, False, False, False, False])
 
+    def test_the_second_part_of_a_thing_from_life(self):
+        """A price and `me` need no string, and each word with its meaning has one cell for the meaning."""
+        def sorts(line):
+            return [(x.text, x.sort) for x in edition.cells(edition.Chunk("real", ["::: real chat", line]), 1) if x.sort != "="]
+        self.assertEqual(sorts("Sí. | me"), [("Sí.", "t")])
+        self.assertEqual(sorts("Café | 2 €"), [("Café", "t"), ("2 €", "o")])
+        self.assertEqual(sorts("Café | 2 € | la casa = house; aquí = here"), [("Café", "t"), ("2 €", "o"), ("la casa", "w"), ("house", "m"), ("aquí", "w"), ("here", "m")])
+        self.assertEqual(sorts("Sí. | sí = yes | me"), [("Sí.", "t"), ("sí", "w"), ("yes", "m")])
+
     def test_a_gloss_in_brackets_always_needs_its_string(self):
         needs = edition.Needs({"level": "B1"}, "pt")
         self.assertEqual([needs.string(edition.Cell(x, "f")) for x in ("*Alguém chora na escada.* (a escada = stairs)", "*Quando você ___, toque o sino.* (chegar)")], [True, False])
