@@ -1,0 +1,32 @@
+id: la/face-quieta-happy
+file: face-quieta-happy.svg
+title: 'Notionists: Quiēta'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of freckles; own drawing of a strap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Quiēta: a woman of 45 with a black bob, freckles from the sun, a travel cloak and a bag on a strap. The face is happy.'
+  vi: 'Hình vẽ nét Quiēta: người phụ nữ 45 tuổi, tóc đen ngang cằm, mặt có tàn nhang vì nắng, khoác áo choàng đi đường, đeo túi chéo. Vẻ mặt vui.'
+  zh: Quiēta（线条画）：四十五岁的女人，黑色短发齐下巴，脸上有晒出来的雀斑，披着旅行斗篷，斜背着包。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '43'
+  body: cloak
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 2121c1968a914cc7ee41deb649f05a59320926364b8d9f109ba4f50f7ca38c61
+retrieved: '2027-01-01'

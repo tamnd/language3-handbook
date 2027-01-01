@@ -1,0 +1,32 @@
+id: ko/face-gongmu-surprised
+file: face-gongmu-surprised.svg
+title: 'Notionists: the clerk of the district office'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a name tag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the clerk of the district office: a woman of 35 with a black ponytail, a white shirt, a black tie and a name tag, who rings the bell after three minutes. The face is surprised.'
+  vi: 'Hình vẽ nét cô cán bộ quận: người phụ nữ 35 tuổi, tóc đen buộc đuôi ngựa, áo sơ mi trắng, cà vạt đen, đeo bảng tên, cứ hết ba phút là rung chuông. Vẻ mặt ngạc nhiên.'
+  zh: 区政府职员（线条画）：三十五岁的女人，黑色马尾，穿白衬衫，系黑领带，别着名牌，三分钟一到就摇铃。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+options:
+  hair: '45'
+  body: '20'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: dc6c9d88e12adc9c97b63d49b78bf295ed70523263e57362f3b063a00faa5fa7
+retrieved: '2027-01-01'

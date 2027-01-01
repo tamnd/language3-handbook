@@ -1,0 +1,34 @@
+id: en/face-miles
+file: face-miles.svg
+title: 'Notionists: Miles'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Miles: a man of 45 with black hair, round glasses, a short beard and a scarf, who smiles and has fourteen small changes.'
+  vi: 'Hình vẽ nét Miles: người đàn ông 45 tuổi, tóc đen, đeo kính tròn, râu ngắn, quàng khăn, luôn cười và có mười bốn chỗ nhỏ muốn sửa.'
+  zh: Miles（线条画）：四十五岁的男人，黑头发，戴圆眼镜，短胡子，围着围巾，总是微笑，还有十四处小改动。
+people: 'no'
+language: en
+role: face
+mood: normal
+options:
+  hair: '56'
+  body: '12'
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '11'
+  beard: '02'
+sha256: 61fa7042db4090697a5433ff1a0623356579ee97871a8378ac363df17b83af3f
+retrieved: '2027-01-01'
