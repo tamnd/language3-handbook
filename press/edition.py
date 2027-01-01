@@ -33,6 +33,8 @@ GLOSS = re.compile(r"\([^()]*= [^()]*[^\W\d_][^()]*\)")      # a word with its m
 OTHER_SCRIPTS = ("zh", "ja", "ko", "hi", "km")
 SOUND = re.compile(r"/[^/\s]+/")      # how an English word sounds: /tə/
 WORD = re.compile(r"[^\W\d_]+(?:['’][^\W\d_]+)?")
+LINK = re.compile(r"\[[^\]]+\]\((?:[^()]|\([^()]*\))+\)")      # a source: its name is the same in all books
+SAME = ("wikipedia",)      # names that are the same in all languages
 TAUGHT = re.compile(r"\*[^*]+\*")      # a text only in the language that the book teaches
 
 
@@ -173,7 +175,7 @@ def glosses(text):
 
 
 ROWS = {"words": "rmfp", "examples": "tf", "ladder": "fff", "puzzle": "tm", "recall": "ff", "can": "fo", "real": "to", "pitch": "rm==", "tones": "rmo=", "signs": "toffo"}
-TITLES = {"story": "tf", "song": "tm", "real": "=o"}
+TITLES = {"story": "tm", "song": "tm", "real": "=o"}
 
 
 def cells(chunk, i, target=""):
@@ -187,7 +189,7 @@ def cells(chunk, i, target=""):
         if not title:
             return [Cell(line)]
         sorts = TITLES.get(kind) or ("t=" if kind == "talk" and parts(title)[1:] == ["target"] else "f=")
-        return [Cell(f"::: {name} "), *row(title, sorts, "f")]
+        return [Cell(f"::: {name} "), *row(title, sorts, "fm" if kind == "story" else "f")]
     if line == ":::" or not line:
         return [Cell(line)]
     if kind == "talk":
@@ -221,8 +223,8 @@ def cells(chunk, i, target=""):
 class Needs:
     """If a cell of a book must have a string."""
 
-    def __init__(self, head, target, speech=frozenset()):
-        self.target, self.base, self.speech = target, base_of(target, head), speech
+    def __init__(self, head, target, speech=None):
+        self.target, self.base, self.speech = target, base_of(target, head), speech or Speech()
         self.readings = head.get("readings", "same")
         self.lines = head.get("lines") != "target"
         self.first = head["level"] in (*FIRST_LEVELS, "A2", "F2")
@@ -252,39 +254,77 @@ class Needs:
             return bool(re.search(r"[^\W\d_]", text))
         if self.target in OTHER_SCRIPTS and cell.sort == "f":
             return bool(re.search(r"[^\W\d_]{2}", text))
-        return bool(SPEAKS[self.base].search(text) or GLOSS.search(text)) or any(self.spoken(x) for x in (text, *re.findall(r"\(([^()]*)\)", text)))
+        return bool(SPEAKS[self.base].search(text) or GLOSS.search(text)) or any(self.spoken(x) for x in (text, *re.findall(r"\(([^()]*)\)", text))) or self.mostly(self.words(LINK.sub("", cell.text)))
 
     def spoken(self, text):
         """If a third of the words, or more, are words that only the base language has. One such word in a long text says nothing."""
         found = [x.lower() for x in WORD.findall(SOUND.sub("", text)) if len(x) > 1]
-        return 3 * sum(x in self.speech for x in found) >= max(1, len(found))
+        return 3 * sum(x in self.speech.sure for x in found) >= max(1, len(found))
+
+    def mostly(self, text):
+        """If more words are from the base language than from the language that the book teaches: `discuss a plan` in a book that never explains these words."""
+        found = [x.lower() for x in WORD.findall(SOUND.sub("", text)) if len(x) > 1]
+        return sum(x in self.speech.base for x in found) > sum(x in self.speech.taught for x in found)
+
+
+@dataclasses.dataclass(frozen=True)
+class Speech:
+    """The words that show in which language a short cell is."""
+    sure: frozenset = frozenset()       # only the base language has them, in the books of this language
+    base: frozenset = frozenset()       # the base language has them, in the books of all languages
+    taught: frozenset = frozenset()     # the language that the book teaches has them
 
 
 def speech_of(core, target):
-    """The words that only the base language has: they stand in a meaning or a translation of a core of this language, and not (or only as a rare quotation) in the texts that the book teaches. They show a short cell that waits for its string, as `One word` or `Now`. All levels give their words, because a short title often has a word that its own book does not explain."""
-    paths = sorted(pathlib.Path(core).parent.glob("*/[0-9][0-9].md"))
-    return _speech(tuple((p, (s := p.stat()).st_mtime_ns, s.st_size) for p in paths), target, base_of(target, head_of(core)))
+    """The words that only the base language has: they stand in a meaning or a translation of a core, and not (or only as a rare quotation) in the texts that the book teaches. They show a short cell that waits for its string, as `One word` or `Now`. All levels give their words, because a short title often has a word that its own book does not explain. The books of the other languages give theirs too, but not for a core in Vietnamese: there the signs over the letters are enough."""
+    core = pathlib.Path(core)
+    base, books = core.parts[-2], core.parents[2]
+    return _speech(stamps(core.parent.glob("*/[0-9][0-9].md")), stamps(books.glob(f"*/{base}/*/[0-9][0-9].md") if base == "en" else ()), target)
+
+
+def stamps(paths):
+    return tuple((p, (s := p.stat()).st_mtime_ns, s.st_size) for p in sorted(paths))
 
 
 @functools.cache
-def _speech(paths, target, base_language):
+def _counts(path, time, size, target):
+    """How often a unit has each word in its meanings, and how often in the texts that it teaches."""
     base, taught = collections.Counter(), collections.Counter()
 
     def add(to, text):
         to.update(x.lower() for x in WORD.findall(SOUND.sub("", text)))
-    own = functools.cache(lambda folder: base_of(target, head_of(folder)) == base_language)
+    head, body = _core(path, time, size)
+    add(taught, str(head["title"]))
+    for c in (c for x in body for i in range(len(x.lines)) for c in cells(x, i, target)):
+        if c.sort in "md":
+            add(base, TAUGHT.sub("", c.text))
+        elif c.sort in "vtw":
+            add(taught, c.text)
+        for x in TAUGHT.findall(c.text):
+            add(taught, x)
+    return base, taught
+
+
+@functools.cache
+def _meanings(paths):
+    """The words in the meanings of all books with this base language, if the books of two languages or more have them."""
+    books = collections.defaultdict(collections.Counter)
+    for x in paths:
+        books[target := x[0].parts[-4]].update(_counts(*x, target)[0])
+    many = collections.Counter(w for count in books.values() for w in count)
+    return collections.Counter({w: sum(count[w] for count in books.values()) for w, n in many.items() if n > 1})
+
+
+@functools.cache
+def _speech(paths, every, target):
+    base, taught, other = collections.Counter(), collections.Counter(), _meanings(every)
     for path in paths:
-        head, body = _core(*path)
-        add(taught, str(head["title"]))
-        for c in (c for x in body for i in range(len(x.lines)) for c in cells(x, i, target)):
-            if c.sort in "md":
-                if own(path[0].parent):
-                    add(base, TAUGHT.sub("", c.text))
-            elif c.sort in "vtw":
-                add(taught, c.text)
-            for x in TAUGHT.findall(c.text):
-                add(taught, x)
-    return frozenset(w for w, n in base.items() if n > 5 * taught[w])      # a book can quote a word of the base language in stars
+        meanings, texts = _counts(*path, target)
+        taught.update(texts)
+        base.update(meanings)
+    sure = frozenset(w for w, n in base.items() if n > 5 * taught[w])      # a book can quote a word of the base language in stars
+    both = frozenset(w for w, n in other.items() if n > 10 * taught[w] and w not in SAME)
+    return Speech(sure, both, frozenset(w for w, n in taught.items() if n > other[w] and w not in both))
 
 
 def key_of(cell):
@@ -464,7 +504,7 @@ def line_of(chunk, i, needs, strings, missing, place):
     return normal(text) if chunk.kind in ("pattern", "table") else re.sub(r"(?: \|)+$", "", normal(text)), first
 
 
-def merge(core, text, head, target, words=None, path="", core_path="", speech=frozenset()):
+def merge(core, text, head, target, words=None, path="", core_path="", speech=None):
     """The complete unit from a core (head, chunks) and the text of NN.txt. `head` is the head of the book, and `speech` has the words of the base language."""
     entries, own, size = sections(text, path)
     strings, missing, places = Strings(entries, words), [], []
