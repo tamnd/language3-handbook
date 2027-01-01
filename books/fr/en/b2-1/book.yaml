@@ -33,3 +33,4 @@ people:
   aissatou: {name: Aïssatou, age: 61, voice: f3, about: "La mère d'Awa, institutrice à la retraite, à Dakar. Elle pose une question, et elle attend la réponse."}
   denis: {name: Denis, age: 71, voice: m3, about: "Le voisin de Simone à Montréal. Il arrose onze plantes qui ne sont pas à lui. Quand il est midi ici, chez lui il est six heures du matin."}
   roumestan: {name: Monsieur Roumestan, age: 59, voice: m3, about: "Il cherche des noms depuis longtemps. Aux archives, il enlève sa veste, et il reste."}
+  archiviste: {name: L'archiviste, age: 47, voice: f4, about: "Elle parle tout bas, même chez elle. Elle trouve ce qu'on demande, et elle attend qu'on demande bien."}
