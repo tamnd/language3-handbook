@@ -1,0 +1,23 @@
+id: km/word-bros
+file: word-bros.svg
+title: 'Phosphor: gender-male'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: the sign for male.'
+  vi: 'Biểu tượng: ký hiệu nam.'
+  zh: 图标：男性符号。
+people: 'no'
+language: km
+role: icon
+sha256: 64fdcfe3064ae1b964a950fea1b74274621ed14f4caaf2f383a31a200736b0e1
+retrieved: '2027-01-01'

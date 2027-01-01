@@ -1,0 +1,23 @@
+id: km/word-srei
+file: word-srei.svg
+title: 'Phosphor: gender-female'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: the sign for female.'
+  vi: 'Biểu tượng: ký hiệu nữ.'
+  zh: 图标：女性符号。
+people: 'no'
+language: km
+role: icon
+sha256: 09f68a4ac3e849128a63fb4084f10f066ea3ea865e1bc27dcfe9b6703f1737b3
+retrieved: '2027-01-01'
