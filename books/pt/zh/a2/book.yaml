@@ -32,3 +32,4 @@ people:
   duarte: {name: Duarte, age: 45, voice: m1, about: "里斯本人，在 Marajó 的沙滩上开餐馆。他的第一家餐馆开在一条船上。如今他只求地板别歪。"}
   tadeu: {name: Tadeu, age: 29, voice: m2, about: "Duarte 餐馆里的服务员。听到什么就端什么，从来不问有没有道理。走到哪儿都带着一条蓝毯子。"}
   alcides: {name: Seu Alcides, age: 74, voice: m1, about: "一个人住在贝伦的另一头。船卖了十年，广告一直没撤。多亏它，家里有客人，桌上有蛋糕。"}
+  duda: {name: Duda, age: 9, voice: f1, about: "她捧着一条小木船，走过 Pará 最大的人群，没让它掉下来。她的话只说一遍，也不等烟花响完。"}
