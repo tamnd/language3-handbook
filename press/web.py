@@ -13,7 +13,7 @@ import sys
 
 from . import strokes
 from .book import TAGS, Book
-from .lesson import blocks, changes, fields, glosses, inline, task_parts, write_parts
+from .lesson import blocks, changes, fields, glosses, inline, real_parts, task_parts, write_parts
 from .tracks import tracks
 
 FORM = 1
@@ -128,8 +128,7 @@ def role(b, learner):
 
 
 def real(b, learner):
-    lines = [fields(x, 2)[:2] for x in rows(b.lines)]
-    out = [{"text": spans(a), "me": True} if b.title == "chat" and c == "me" else {"text": spans(a), "second": spans(c)} if c else {"text": spans(a)} for a, c in lines]
+    out = [{"text": spans(text)} | ({"me": True} if b.title == "chat" and second == "me" else {"second": spans(second)} if second else {}) | ({"glosses": gloss(words)} if words else {}) for text, second, words in real_parts(b)[2]]
     return {"form": b.title, "title": spans(b.args[0]) if b.args else [], "rows": out}
 
 
