@@ -1,0 +1,61 @@
+Go to the doctor, and… => Đi khám bệnh, và nhờ người làm việc gì cho mình
+say what you have done… => nói việc gì mình nhờ hay thuê người khác làm
+explain a pain to a doctor => kể cho bác sĩ nghe mình đau thế nào
+understand what must… => hiểu tiếp theo phải làm gì
+You're glad that he's here. => Bạn mừng là có anh ấy ở đây.
+You're afraid that… => Bạn sợ cô ấy bị ốm.
+This is the tool that… => Đây là dụng cụ mà bạn đang cần.
+You looked before you spoke. => Bạn đã nhìn trước khi nói.
+drop, let fall => làm rơi, để rơi
+on purpose => cố ý
+let go of => buông ra
+swollen => bị sưng
+shake => run
+get treatment => đi chữa bệnh
+health => sức khoẻ
+pain => cơn đau
+to shake => run
+to let go of => buông ra
+(ex-PREH) => (ekx-PRE)
+a hospital => bệnh viện
+an appointment => cuộc hẹn
+an X-ray; also a radio => phim chụp X quang; cũng là cái đài
+what the doctor writes… => đơn thuốc
+to treat => chữa bệnh, chăm sóc
+an operation => ca mổ
+a surgeon => bác sĩ mổ
+a dressing => băng vết thương
+to replace => thay thế
+to hand something to… => giao cho người mình tin
+retirement => hưu, việc nghỉ hưu
+I => tôi
+have somebody => cho người
+repair => sửa
+the roof => mái nhà
+*Faire* and a verb:… => *Faire* rồi một động từ: người khác làm. *Laisser* rồi một động từ: mình để mặc nó. Những từ nhỏ đứng trước (*je le fais réparer*), trừ khi ra lệnh:
+Let me speak! => Để tôi nói!
+Forget it! => Thôi, bỏ đi!
+Show her in. => Mời cô ấy vào.
+*Je ne traduis pas… => *Je ne traduis pas la lettre moi-même.* (moi-même = tự tôi)
+No pause between the… => Hai động từ đọc liền, không ngắt.
+The stick => Cái thước xếp chữ
+put away => cất, xếp lại
+a printer's metal stick => thước kim loại để xếp chữ in
+I dropped my telephone. => Tôi làm rơi điện thoại.
+We're having the roof… => Chúng tôi đang thuê người sửa mái nhà.
+She must have an operation.… => Cô ấy phải đi mổ. (*Il faut que*)
+One word, three machines => Một từ, ba cái máy
+_Un composteur_ holds… => _Un composteur_ giữ các con chữ của thợ in. Ở ga, nó từng đóng dấu lên vé của bạn. Trong vườn, nó biến rau cũ thành đất.
+Wiktionnaire, [composteur](https://fr.wiktionary.org/wiki/composteur).… => Wiktionnaire, [composteur](https://fr.wiktionary.org/wiki/composteur). Docteur Lormel là nhân vật hư cấu, và bài này không phải lời khuyên y tế.
+say that I have a thing done => nói việc gì mình nhờ người làm
+say that I dropped… => nói mình làm rơi cái gì
+explain a pain => kể mình đau thế nào
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Je coupe mes cheveux chez Marco.
+yes: Je me fais couper les cheveux chez Marco.
+why: “Tôi đi cắt tóc” thì người cầm kéo là thợ. *Je coupe* là tự tay tôi cắt.
+:::

@@ -1,0 +1,75 @@
+Say exactly which person… => 说清楚是哪个人，哪样东西
+say which person you… => 用一句话说清你指的是谁
+find facts in a text => 在文章里找出事实
+ask a group for views,… => 问大家的看法，再说出决定了什么
+Make a rule for all:… => 给大家定条规矩：不许抽烟。
+Something is missing… => 报告里少了点什么。
+This is the man who… => 这就是那个总是帮我的男人。
+Say that the bag is yours. => 说这个包是你的。
+Welcome! We save food here. => 欢迎！我们在这儿抢救食物。
+the food => 食品
+to save => 抢救
+We're looking for a… => 我们在找一个谁也吃不了的面包。
+Oh, the loaf that everybody… => 哦，就是那个人人都笑的面包！
+This is Hannes, the… => 这是 Hannes，我老跟他吵架。他把香蕉扔掉！
+to throw away => 扔掉
+They were black! => 香蕉都黑了！
+And where's the loaf? => 那面包在哪儿？
+Gone since yesterday.… => 昨天就没了。名单在那儿。
+the list => 名单，清单
+(plural) => (复数)
+the food, the groceries => 食品
+it keeps => 能放的，耐放的
+past its date, expired => 过期的
+the yard => 院子
+to save, to rescue => 抢救
+to waste => 浪费
+to hand out, to share out => 分给大家
+the rubbish, the trash => 垃圾
+the environment => 环境
+the group => 小组，一群人
+unpaid work for others => 义务工作
+of your own free will => 自愿的
+to look after (with *um*) => 照管，负责（加 *um*）
+the short form; the… => 缩写；近路
+the woman => 女人
+with whom => 和她
+I => 我
+work => 工作
+The word takes its… => 用哪个形式，由后半句决定：*mit* 要 *dem*，*helfen* 也要 *dem*。中文把这句话放在“的”前面，德语放在名词后面。
+whom I see, whom I help => 我看见的，我帮助的
+the same, for her => ▲ 也一样
+the same, for them => 很多人也一样
+The group's here. What… => 人到齐了。这些香蕉怎么办？大家怎么看？
+In the rubbish! => 扔垃圾桶！
+the rubbish => 垃圾
+We don't waste anything… => 这里什么都不许浪费。拿来做蛋糕！
+I'm for cake. => 我赞成做蛋糕。
+Hannes, do you agree? => Hannes，你同意吗？
+If I don't have to eat it. => 只要不让我吃就行。
+So, once more: we're… => 那再说一遍：我们烤蛋糕，由 Hannes 来负责。
+to look after => 负责，照管
+We didn't say that! => 我们没这么说！
+The voice waits a moment… => 到了逗号，声音停一下。
+Eleven names => 十一个名字
+in good condition => 保存得好的
+firm => 结实，硬
+That's the colleague… => 这就是我总跟他一起吃午饭的同事。
+The milk is past its… => 牛奶过期了，可是不会被扔掉。
+Somebody must look… => 得有人管这件事。
+The man she was looking… => 她找的那个男人站在院子里。（写进报告）
+*Das ist der Kollege,… => *Das ist der Kollege, mit dem ich immer zu Mittag esse.*（或者 *die Kollegin, mit der*）
+Fair and shared => 公平分享
+*Der Verteiler* hands… => *Der Verteiler* 是分东西用的。把它写成 *fair*，听起来差不多。foodsharing 网站就是这样写的。
+say which person I mean => 说清楚我指的是谁
+ask for views => 问大家的看法
+say what was decided => 说出决定了什么
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: die Frau, mit ich arbeite
+yes: die Frau, mit der ich arbeite
+why: “跟我一起工作的女人”，有“的”就够了。德语的 *mit* 后面不能空着。
+:::
