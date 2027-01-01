@@ -29,3 +29,5 @@ people:
   garrulus: {name: Garrulus, age: 50, voice: m2, about: "He sells books in Rome. His name means talkative. He knows the first line of everything."}
   attenta: {name: Attenta, age: 28, voice: f3, about: "Her name means attentive. She reads a letter three times: for the sea, for the gold, and for what isn't there."}
   promptus: {name: Prōmptus, age: 25, voice: m1, about: "He draws maps. His name means ready, and his pen always is. Then somebody asks him a question."}
+  cautus: {name: Cautus, age: 52, voice: m2, about: "He prints books in Basel. His name means careful. He corrects everything, and some of it was wrong."}
+  prisca: {name: Prisca, age: 47, voice: f3, about: "She is married to a printer. Her name means old-fashioned. She has carried paper for twenty years and read all of it."}

@@ -59,3 +59,5 @@ face-magisteraulae: {show: "a drawn thin teacher of 65 in a dark robe, one finge
 face-garrulus: {show: "a drawn bookseller of 50 in the dress of Rome in 1493, a printed sheet in each hand, mouth open", search: [drawing]}
 face-attenta: {show: "a drawn woman of 28 in the dress of Rome in 1493, her finger on a line of a small book, a serious look", search: [drawing]}
 face-promptus: {show: "a drawn young map maker of 25 with ink on his cheek and a pen behind his ear", search: [drawing]}
+face-cautus: {show: "a drawn printer of 52 in an apron of 1524, a metal letter held close to his eye, a worried look", search: [drawing]}
+face-prisca: {show: "a drawn woman of 47 with a linen cap of 1524, a pile of paper on her arm and a very small smile", search: [drawing]}
