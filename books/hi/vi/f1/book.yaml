@@ -1,0 +1,27 @@
+name: hi-from-vi-f1
+target: hi
+learner: vi
+level: F1
+own_name: हिंदी
+title: Tiếng Hindi cho người Việt
+subtitle: Hai mươi tấm biển trước ngày cưới
+state: draft
+cover: cover
+narrator: naina
+people:
+  tara: {name: तारा, age: 22, voice: f1, about: "Tara từ Leicester bên Anh sang vẽ biển hiệu cùng ông ngoại. Vẽ gì cô cũng thêm một chút: một nét, một chấm, một bông hoa. Qua điện thoại, cô khoe với ông là mình biết viết chữ Hindi. Thật ra cô không đọc được chữ nào."}
+  nana: {name: नाना, age: 73, voice: m2, about: "Ông ngoại của Tara, thợ vẽ biển của cả phố. Tay ông bây giờ hay run. Chẳng bao giờ ông nói thẳng điều gì. Ông nói *बाद में*, “để sau”."}
+  naina: {name: नैना, age: 66, voice: f3, about: "Bà có tiệm ở bên kia đường, thêu hoa trắng trên vải trắng. Chuyện gì bà cũng đáp *ठीक है*, “được”, kể cả khi chẳng có gì được cả."}
+  bablu: {name: बबलू, age: 24, voice: m1, about: "Anh bán trà. Có tin gì anh cũng báo đầu tiên, nhiều khi báo sớm quá: chuyện chưa xảy ra."}
+  munna: {name: मुन्ना, age: 45, voice: m3, about: "Chú bán xoài. Ai hỏi gì, chú cũng tưởng người ta hỏi về xoài."}
+  samosa: {name: समोसे वाला, age: 50, voice: m3, about: "Ông bán samosa, hai cái 20 rupee. Chảo dầu ồn, ngoài phố cũng ồn. Nghe hai con số, ông tin con số lớn hơn."}
+  naai: {name: नाई, age: 40, voice: m3, about: "Thợ cắt tóc. Anh có một cái ghế, một tấm gương và đôi tay rất nhanh. Nghe *थोड़ा*, “một chút”, anh tưởng đó là lệnh."}
+  darzii: {name: दर्ज़ी, age: 60, voice: m3, about: "Ông thợ may. Ông không từ chối ai bao giờ. Ông nói “ngày mai”, và có hẳn một tấm biển để nói thay."}
+  teacher: {name: टीचर, age: 35, voice: f2, about: "Cô giáo dạy nhạc. Cô hát cả ngày, và từ tuần này cô còn nấu ăn."}
+  bachchaa: {name: बच्चा, age: 8, voice: f3, about: "Học trò lớp một. Chữ nào em cũng biết, và em sửa bài cho Tara."}
+  band: {name: बैंड वाला, age: 35, voice: m3, about: "Anh đánh trống trong ban nhạc đám cưới. Anh bảo cả ban nhạc đều là anh em của anh."}
+  shaayar: {name: शायर, age: 55, voice: m3, about: "Nhà thơ. Từng chữ ông đều rất nghiêm trang, cho đến khi ông thấy con sư tử."}
+  sunaar: {name: सुनार, age: 50, voice: m3, about: "Ông thợ kim hoàn. Ông bán nhẫn, và ông không giữ được bí mật."}
+  rikshaa1: {name: रिक्शा वाला, age: 40, voice: m3, about: "Bác tài xe lôi. Bác lịch sự đến mức chẳng bao giờ tới nơi."}
+  rikshaa2: {name: दूसरा रिक्शा वाला, age: 45, voice: m2, about: "Bác tài của chiếc xe lôi kia. Bác còn lịch sự hơn."}
+  doctor: {name: डॉक्टर, age: 45, voice: f2, about: "Bác sĩ giỏi. Bác sĩ viết gì thì không ai đọc nổi."}
