@@ -1,0 +1,23 @@
+id: ko/face-moksori-surprised
+file: face-moksori-surprised.svg
+title: 'Drawing: the voice on the telephone'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 800
+height: 800
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the voice on the telephone: an old telephone with a friendly face on its body and the receiver on top. The face is surprised.'
+  vi: 'Hình vẽ nét giọng nói trong điện thoại: cái điện thoại bàn kiểu cũ có khuôn mặt thân thiện, ống nghe nằm phía trên. Vẻ mặt ngạc nhiên.'
+  zh: 电话里的声音（线条画）：一部老式电话，机身上有友善的笑脸，听筒放在上面。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+sha256: c70b65a68db54b7baacbf585335bf3893a08587888ed30ae3639cecee78da994
+retrieved: '2027-01-01'
