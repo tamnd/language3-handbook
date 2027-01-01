@@ -1,0 +1,1 @@
+- Fixed: source links no longer print asterisks around a title.
