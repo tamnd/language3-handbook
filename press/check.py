@@ -51,6 +51,8 @@ def raw_gloss(kind, text):
         return ""
     if gloss:
         return f"{place} sets no gloss, so the page prints `| {more[-1]}`; say it in the sentence, or put the word into a talk, a story or a block words"
+    if kind == "mistake":      # a bar here shows the two halves of a verse
+        return ""
     return f"{place} has no parts, so the page prints the bar" if len(fields(STARS.sub("*", text), 1)) > 1 else ""
 
 

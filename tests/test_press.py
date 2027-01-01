@@ -281,7 +281,7 @@ class Check(unittest.TestCase):
         self.assertIn("the page prints the bar", self.raw("::: culture T", "one | two", ":::")[0][1])
         for rows in (["::: exercise T", "1. ___", "= 1. *Noc-te di- | ēqu' e-go*", ":::"], ["::: culture T", "| a | b = c |", "| --- | --- |", "| d | e |", ":::"],
                      ["| a | b = c |", "| --- | --- |"], ["::: note T", "{日本|にほん} a = b", ":::"], ["::: real chat", "a | me", "b | c = d", ":::"],
-                     ["::: story T", "a | b = c", ":::"], ["::: signs", "女 | nǚ | woman | about | 女人 = woman", ":::"], ["::: words", "a | b | *c* = d", ":::"]):
+                     ["::: mistake", "no: Est meum | mori.", ":::"], ["::: story T", "a | b = c", ":::"], ["::: signs", "女 | nǚ | woman | about | 女人 = woman", ":::"], ["::: words", "a | b | *c* = d", ":::"]):
             self.assertEqual(self.raw(*rows), [], rows)
 
     def test_a_colon_in_a_goal_needs_quotes(self):
