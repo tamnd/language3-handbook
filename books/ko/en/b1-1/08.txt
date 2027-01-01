@@ -2,7 +2,7 @@ Son mới, áo đẹp, và… => A new lipstick, a good coat and three street co
 thấy dấu hiệu rồi đoán,… => see a clue, guess, and show that it is only a guess
 nói lý do cho đàng… => give proper reasons in an application
 viết email cho một… => write an email to a person you do not know
-Dì đi đây, đi đây!… => I'm off, I'm off! Have dinner without me, you lot.
+Dì đi đây, đi đây!… => I'm off, I'm off! Have lunch without me, you lot.
 tụi con với nhau => just you, among yourselves
 Thấy chưa? Son mới đó. => Did you see? That lipstick is new.
 Mặc cả áo khoác đẹp… => And she has her best coat on. Every Saturday she leaves at half past one.
@@ -74,3 +74,5 @@ viết email hỏi trường => write to a university with a question
 *1월 토요일, 오후 한 시 반. 복도에* (hành lang) *상자가 쌓여 있어요. 이모가 방에서 나와요.* => *1월 토요일, 오후 한 시 반. 복도에* (corridor) *상자가 쌓여 있어요. 이모가 방에서 나와요.*
 *추측해요* nghe là *추츠캐요*, *입학* nghe là *이팍*. => *추측해요* sounds like *추츠캐요*, and *입학* like *이팍*.
 ngoài kia => outside
+*연애* Hoặc: *데이트* => *연애* Or: *데이트*
+

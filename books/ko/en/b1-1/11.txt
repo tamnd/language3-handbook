@@ -31,7 +31,7 @@ hẹn => an arrangement to meet
 rồi mà vẫn => although we had
 không gặp được => couldn't meet
 *는데도*: việc có thật… => *는데도*: it is a fact, and still the result goes the other way. *아도, 어도*: even if it is so, nothing changes. It often comes with *아무리*, “no matter how”.
-Bên trái là một việc.… => On the left is a plain statement. On the right, the upper line means “although”. The lower one means “even if”.
+Bên trái là một việc.… => On the left is a plain statement. On the right, the upper line means “although”. The lower one means “even if”. With a noun: *비밀인데도*.
 Ngày mai mưa hay không… => Nobody knows yet whether it will rain tomorrow. You need *아도, 어도*.
 Ông cũng coi chương… => Did you watch that programme, too, sir?
 Coi chứ. Coi suốt đêm. => I certainly did. I watched it all night.
@@ -59,3 +59,5 @@ Chương trình 1983:… => The ship: [Wikipedia](https://en.wikipedia.org/wiki/
 nói điều ngược với… => say something that goes against what you expect
 nghe đài và ghi được… => listen to the radio and note the main number
 đọc bài báo, phân biệt… => read a report, and tell a record from somebody's memory
+*포기* (*포기해요* tách ra) => *포기* (*포기해요*, taken apart)
+

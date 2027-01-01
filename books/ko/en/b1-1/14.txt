@@ -38,7 +38,7 @@ là đôi giày => it's a shoe
 *던*: việc hồi trước… => *던*: somebody used to do it, or was in the middle of it. *았던, 었던*: it is over, and now you look back at it.
 Bên trái là hiện tại.… => On the left is the present. On the right, the upper line is a habit or something unfinished. The lower one is over.
 Mua một lần là xong,… => You buy a thing once and it's done. Nothing is left unfinished, so use the ordinary past form.
-*저녁, 부엌. 태오 씨가 분실물센터*… => *저녁, 부엌. 태오 씨가 분실물센터* (lost property office) *종이를 한 장 가지고 왔어요.*
+*저녁, 부엌. 태오 씨가 유실물 센터*… => *저녁, 부엌. 태오 씨가 유실물 센터* (lost property office) *종이를 한 장 가지고 왔어요.*
 Màu gì? => Colour?
 À ... vốn là đen. Giờ… => Ah ... black at first. It's grey now.
 màu xám => grey
@@ -68,3 +68,5 @@ tả một món đồ bị mất => describe something you have lost
 *토요일 오후 두 시, 4호 방. 이모는 외출했어요* (ra ngoài)*. 세 사람이 새 벽지를 붙이려고* (dán) *해요.* => *토요일 오후 두 시, 4호 방. 이모는 외출했어요* (went out)*. 세 사람이 새 벽지를 붙이려고* (put up) *해요.*
 bà => my grandmother
 *오래돼서* (cũ) *혼자 열렸나 봐요.* => *오래돼서* (because it is old) *혼자 열렸나 봐요.*
+*어릴 때 살던 동네예요.* Hoặc:… => *어릴 때 살던 동네예요.* Or: *살았던*.
+

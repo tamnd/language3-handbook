@@ -70,3 +70,5 @@ nói cái gì không mở được => say that something will not open
 nói mình lấy tin từ đâu => say where your facts come from
 *우리가 주우면 사람들이 또 버려요. 다른 방법을* (cách) *말하세요.* => *우리가 주우면 사람들이 또 버려요. 다른 방법을* (way) *말하세요.*
 *왜 장갑을 껴요?* (mang) *유리가 있어요. 친구는 몰라요.* => *왜 장갑을 껴요?* (put on) *유리가 있어요. 친구는 몰라요.*
+*쌓였어요* Hoặc: *쌓여요* => *쌓였어요* Or: *쌓여요*
+

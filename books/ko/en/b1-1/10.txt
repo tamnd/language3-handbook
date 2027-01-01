@@ -4,7 +4,7 @@ nói vì sao một việc bị hỏng => say why something went wrong
 nêu vấn đề và cùng… => name a problem and solve it together
 *목요일 저녁, 3호 방. 이모가… => *목요일 저녁, 3호 방. 이모가 누워 있어요* (is lying down). *모두 이모 옆에 있어요.*
 Dì ơi, sốt ba mươi… => Imo, you have a temperature of thirty-eight point five!
-năm phần mười độ => point five, for degrees
+phẩy (trong số lẻ) => point, in a number
 Không sao, không sao.… => It's fine, it's fine. That's only because the wind was blowing.
 Dì đứng gió ở đâu vậy? => Where were you standing in the wind?
 ... Ở chợ. => ... At the market.
@@ -75,3 +75,5 @@ chuyển lời giữa hai người => pass words on between two people
 *의사는 한국어만 하고, 엄마는… => *의사는 한국어만 하고, 엄마는 영어만 해요. 여러분이 두 사람 말을 전하세요.*
 dì => Imo
 *이모가 가고 싶어 했거든요. 이모 대신* (thay) *간 것 같아요.* => *이모가 가고 싶어 했거든요. 이모 대신* (in her place) *간 것 같아요.*
+*삼 일 됐대요. 밤새 기침을 한대요.* Hoặc:… => *삼 일 됐대요. 밤새 기침을 한대요.* Or: *하신대요*.
+
