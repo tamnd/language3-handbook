@@ -1,6 +1,6 @@
 # The third Portuguese book: Sujeito oculto
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *Cadê a Esperança?*. Units 1 to 12 are written. The kind of Portuguese, the forms of address and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *Cadê a Esperança?*. All 18 units are written. The kind of Portuguese, the forms of address and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
 
 Level B1 has 36 units in two books, `b1-1`, *Sujeito oculto*, and `b1-2`, *Duas passagens de volta* (a working title). This file plans only `b1-1`. The last section says what is left for `b1-2`.
 
@@ -53,7 +53,7 @@ The first book asked who sings. The second one asked who asks. This one asks **w
 
 Old small parts. *Danilo*, 33, explains the grammar and is right, and it helps nobody. *Dona Graça*, 72, has the yard in Abaetetuba. *Edson*, 38, drives the bus, *Iracema*, 50, sells the tickets. *Professora Célia*, 49, and *Caio*, 10. *Professora Lia*, 38, *Davi*, 22, and *Duda*, 9, in the village near Breves, where the bell belongs now. *Seu Nonato*, 55, *Jonas*, 36, and *Duarte*, 45, who is still from Lisbon. *Vizinho*, 60, who wants to sleep.
 
-New small parts. *Dona Zuleide*, 79, has a snack bar in the old station of Peixe-Boi. *Lúcio*, 44, speaks at *Rádio Toró* and has never let a guest finish. (*Toró* is a downpour.) *Renata*, 39, an engineer, builds electric school boats. *Domingas*, 35, from Luanda, works with her. *Doutor Ivo*, 50, tests eyes. *Dona Thủy*, 55, is the mother of Hải and Hạnh. Her name means water. Radio, firm and all people are invented.
+New small parts. *Dona Zuleide*, 79, has a snack bar in the old station of Peixe-Boi. *Lúcio*, 44, speaks at *Rádio Toró* and has never let a guest finish. (*Toró* is a downpour.) *Renata*, 39, an engineer, builds electric school boats. *Domingas*, 35, from Luanda, works with her. *Doutor Ivo*, 50, tests eyes. *Dona Thủy*, 55, is the mother of Hải and Hạnh. Her name means water. *Dona Nair*, 58, has the scrapyard and the book of her grandfather. Radio, firm, scrapyard and all people are invented.
 
 **Nobody is stupid here.** Each wrong answer has a good reason, and the unit gives it. The five men who say in unit 7 that they wrote the note do not lie for money. Each of them has once waited for somebody.
 
@@ -73,6 +73,15 @@ New small parts. *Dona Zuleide*, 79, has a snack bar in the old station of Peixe
 - Unit 15: *Cidinho!*, says Dona Graça. The reader who looks at the list of unit 12 has it one unit before the people.
 
 Never say that something is a clue.
+
+## What units 13 to 18 have fixed
+
+- **The bell** (13). The grandfather of Dona Nair wrote in February 1965: *1 sino, ferrovia, Peixe-Boi, 9 kg. Não derreter!* He rang it once, it went *tum*, and he said that it was sad. So he kept it, and it lay there for twenty years.
+- **The five who paid** (14). Dona Nair's grandfather, Seu Raimundo, Dona Graça, the father of Seu Nonato (in ice cream), and Hải, who bought its ticket to Breves. The school owns it, lends it for one night and gets it back on 2 January.
+- **The paper** (15). Front: the note. Back: *Estaleiro do meu pai, Rua da Maré, 12, Abaetetuba. Escreve logo! G.* Something shines in a drawer of Dona Graça. She says only that it is not hers. It is the whistle.
+- **The last train** (16). 31 December 1964, with fog, 18:00 by the plan and 18:07 in fact. She looked for him at the front, he waited at the back. He tied the note with string from his pocket, then remembered the address and ran back. The bell had gone. (The plan above says "some weeks later", and unit 16 leaves the time open.)
+- **The airport** (17). Dona Thủy lands on 30 December at 14:10, with a passport check in São Paulo and without her bag. She gives Seu Alcides a small boat of cardboard. Hạnh looks at the floor when the mother asks Hải: *E quando você volta?*
+- **The night** (18). Dona Zuleide knew both children and says so only now: *Ninguém perguntou.* One of the two tickets back has the name of Hải.
 
 ## The end
 
@@ -151,8 +160,10 @@ What we have read is marked.
 - **Electric school boats.** In 2012 a university showed one with solar cells for 22 people, for river children of Pará, and its motors are silent (read: [Undime](https://undime.org.br/noticia/barco-solar-fara-o-transporte-de-alunos-no-interior-paraense/)); a later one we know only from a search result ([WEG](https://www.weg.net/institutional/BR/en/news/products-and-solutions/barco-utilizado-para-o-transporte-escolar-de-comunidade-ribeirinha-conta-com-tecnologia-weg)). The firm in the book is invented.
 - **The animal.** The manatee of the Amazon has been protected by law since 1967 (read: Wikipedia, [Peixe-boi-da-amazônia](https://pt.wikipedia.org/wiki/Peixe-boi-da-amaz%C3%B4nia)).
 - **The words.** *Sujeito oculto* (read: Wikipedia, [Sujeito](https://pt.wikipedia.org/wiki/Sujeito)); *apelido* (read: Wikipedia, [Apelido](https://pt.wikipedia.org/wiki/Apelido)); *machimbombo* in [Angola](https://pt.wikipedia.org/wiki/Portugu%C3%AAs_angolano) and [Mozambique](https://pt.wikipedia.org/wiki/Portugu%C3%AAs_mo%C3%A7ambicano) (read). In Angola the law on names says *apelido* for the family name (read: [Lei n.º 10/85](https://angolex.com/paginas/leis/lei-composicao-nome-10a-85a.html)).
-- **New Year.** The seven waves come from the religions of African origin, for Iemanjá, and many others jump them too (read: Wikipedia, [Pular sete ondas](https://pt.wikipedia.org/wiki/Pular_sete_ondas)). Peixe-Boi has a river and no waves, so somebody must make them. White clothes, grapes and lentils are still to be read.
-- **Not read yet**: who may test eyes in Brazil (unit 9 only says *oculista*), what a scrapyard writes down (13), the way of a passenger from Vietnam through São Paulo, and where the passport is looked at (17), the words of songs in the public domain, if one is to stand in a unit.
+- **New Year.** The seven waves come from the religions of African origin, for Iemanjá, and many others jump them too (read: Wikipedia, [Pular sete ondas](https://pt.wikipedia.org/wiki/Pular_sete_ondas)). Peixe-Boi has a river and no waves, so somebody must make them. White clothes come from there too, and the twelve grapes from Spain (read: [Exame](https://exame.com/pop/simpatias-de-ano-novo-por-que-usamos-branco-e-comemos-lentilha/)). *Réveillon* is a French word (read: Wikipedia, [Réveillon](https://pt.wikipedia.org/wiki/R%C3%A9veillon)).
+- **The address.** Brazil has had a postal code since May 1971, with five digits, and with eight since 1992 (read: Wikipedia, [CEP](https://pt.wikipedia.org/wiki/C%C3%B3digo_de_Endere%C3%A7amento_Postal)). So a letter of 1964 has none.
+- **The airport.** In Guarulhos the passport comes first, then the belt and customs, and the bag is usually handed in again (read: [Resolvvi](https://portal.resolvvi.com/desembarque-internacional-guarulhos/)).
+- **Not read yet**: who may test eyes in Brazil (unit 9 only says *oculista*), what a scrapyard must write down (13 shows only an old private book), if a guest from Vietnam needs a visa (17 only teaches the word), the words of songs in the public domain, if one is to stand in a unit.
 
 ## Not checked
 

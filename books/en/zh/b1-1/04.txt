@@ -1,0 +1,87 @@
+Đã đọc rồi, đọc sáng… => 看过了，今天早上看的，还有一只出了名的猫
+nói việc đã làm, rồi… => 说你做过什么，再说是什么时候做的
+đọc một bài báo và… => 读一篇报道，看看写得对不对
+nói về tin tức trên mạng => 聊聊网上的新闻
+Chị có biết cái vung… => 客气地问 Linh 锅盖在哪儿。
+Tôi có cách sắp xếp riêng. => 你有自己的一套办法。
+Nó vẫn ngủ. => Max 还在睡。
+Tôi thuộc trọn bài hát. => 整首歌你都会唱。
+Chú đọc bài báo của… => 你看过我写的报道了吗？
+bài báo => 文章，报道
+bài báo => 这篇报道
+Sáng nay chú đọc rồi.… => 今天早上看的。“猫成为第 200 位乘客”。上头版了！
+trang nhất => 头版
+Đấy là cái tít. => 那是标题。
+tít báo => 新闻标题
+Chú đọc cái tít rồi. => 标题我看过了。
+Cô đọc cả bài rồi.… => 我整篇都看了，Nora。每个事实都对。
+chi tiết đúng => 事实
+Cháu có hai nguồn tin:… => 我有两个消息来源：Karen 和 Max。
+nguồn tin => 消息来源
+Max nói gì? => Max 说什么了？
+Không nói gì. Cháu… => 什么也没说。这个我也写了。
+Cháu có bao nhiêu người đọc? => 你有多少读者？
+người đọc => 读者
+Bốn mươi. Rồi tối qua… => 四十个。昨天晚上，我哥哥又把它放到网上去了。
+trên mạng => 在网上
+Còn bây giờ? => 那现在呢？
+Sáu mươi nghìn. => 六万。
+/ˈɑːrtɪkl/ bài báo => /ˈɑːrtɪkl/ 文章，报道
+/ˈhedlaɪn/ tít báo => /ˈhedlaɪn/ 新闻标题
+/ˌfrʌnt ˈpeɪdʒ/ trang nhất => /ˌfrʌnt ˈpeɪdʒ/ 头版
+/ˈpʌblɪʃ/ đăng, xuất bản => /ˈpʌblɪʃ/ 刊登，出版
+/rɪˈpɔːrtər/ phóng viên => /rɪˈpɔːrtər/ 记者
+/ˈriːdər/ người đọc => /ˈriːdər/ 读者
+/fækt/ sự thật, chi… => /fækt/ 事实
+/sɔːrs/ nguồn tin => /sɔːrs/ 消息来源
+/fɔːls/ sai, không đúng => /fɔːls/ 假的，不对的
+/ˌɑːnˈlaɪn/ trên mạng => /ˌɑːnˈlaɪn/ 在网上
+/ˈvaɪrəl/ lan khắp mạng => /ˈvaɪrəl/ 火遍全网
+/spred/ lan ra => /spred/ 传开
+/ˈfeɪməs/ nổi tiếng => /ˈfeɪməs/ 有名的
+/ˈkæmərə/ máy ảnh => /ˈkæmərə/ 相机，镜头
+/ˈtʊrɪst/ khách du lịch => /ˈtʊrɪst/ 游客
+/əˈsliːp/ đang ngủ => /əˈsliːp/ 睡着的
+/ˈkɑːment/ lời bình luận => /ˈkɑːment/ 评论
+/ˈriːsntli/ gần đây => /ˈriːsntli/ 最近
+phóng viên => 记者
+sai => 假的
+máy ảnh => 相机
+đang ngủ => 睡着的
+tôi đã đọc => 我看过
+Karen, trên xe tôi… => Karen，我车上有四十个游客。
+khách du lịch => 游客
+Ai cũng trả tiền rồi.… => 都付过钱了。我还有一套办法：拍一张，往左走一步。
+Có cô hỏi tên tôi.… => 有一位问我叫什么。然后她写的是“Max 的司机”。
+Max nói gì chưa ạ? => Max 说什么了没有？
+Nó ngủ từ phố Church… => 从 Church Street 起，他就一直睡着。
+"Chú mèo nổi tiếng… => “这只名猫不予置评。”
+nổi tiếng => 有名的
+lời bình luận => 评论
+Có một ông chưa chụp… => 有个男的一张也没给他拍。
+Thế tới làm gì? => 那他来干什么？
+Tôi cũng tự hỏi. Ông… => 我也纳闷。他拍的是乘车规定。
+Cuối cùng cũng có người… => 总算来了个真正的读者！
+Người đọc giỏi nhất => 最好的读者
+Tôi đọc bài này rồi.… => 这篇文章我看过了，是星期一看的。
+Hồi trước chẳng ai… => 他从前没人认识，现在出名了。
+Bạn có biết ai đăng… => 你知道这张相片是谁登出来的吗？
+*DOG WAITS FOR BREAD.… => *GRANDMOTHERS DANCE IN THE SNOW. Yesterday forty grandmothers danced in front of the market at six in the morning. They have danced there every day since May. My sources are my grandmother and a neighbor who can't sleep.*
+Mèo Stubbs: Wikipedia,… => Stubbs：Wikipedia, [Stubbs (cat)](https://en.wikipedia.org/wiki/Stubbs_%28cat%29)。花花：[华龙网](https://news.cqnews.net/1/detail/1233097060400652288/h5/content_1233097060400652288.html)。
+
+@ core p 4, mistake 1, culture 1
+
+@ p 2
+没说什么时候：*I've read*。一说出时间，就用过去式：*I read it yesterday.*
+
+@ mistake 1
+::: mistake
+no: I've been to Beijing last year.
+why: 有了“去年”，就不用管“过”。
+yes: I went to Beijing last year.
+:::
+
+@ culture 1
+::: culture A cat in the mayor's office
+**猫也能当官。** 阿拉斯加的小镇 Talkeetna 有只猫叫 Stubbs，当了二十年荣誉镇长。Wei 的老乡、大熊猫花花，也是成都文旅局的荣誉局长。
+:::

@@ -1,0 +1,1 @@
+- Added: units 13 to 18 of the second Chinese book for Vietnamese speakers, written for them and not translated. They go from the counters of a bank and a train to the wrong city to a bad phone line and a football match.
