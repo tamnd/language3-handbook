@@ -1,0 +1,32 @@
+id: la/face-prima-happy
+file: face-prima-happy.svg
+title: 'Notionists: Prīma'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a paint brush
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Prīma: a woman of 29 in a work coat, with a high black tail and a small brush behind her ear, out of breath. The face is happy.'
+  vi: 'Hình vẽ nét Prīma: người phụ nữ 29 tuổi, áo khoác làm việc, tóc đen buộc cao, cài cọ nhỏ bên tai, thở không ra hơi. Vẻ mặt vui.'
+  zh: Prīma（线条画）：二十九岁的女人，穿工作服，黑发高高扎起，耳边别着小刷子，上气不接下气。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '47'
+  body: '16'
+  nose: '14'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 3eb04dd7343cfec8d66ae3c2ccf2b65219cab1f723fc195324ee99e7b4c50eb3
+retrieved: '2027-01-01'

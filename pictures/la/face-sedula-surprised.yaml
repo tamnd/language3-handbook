@@ -1,0 +1,32 @@
+id: la/face-sedula-surprised
+file: face-sedula-surprised.svg
+title: 'Notionists: Sēdula'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a pile of paper; own drawing of a linen cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Sēdula: a woman of 47 in a linen cap, with a pile of paper on her arm and a very small smile, who reads what she carries. The face is surprised.'
+  vi: 'Hình vẽ nét Sēdula: người phụ nữ 47 tuổi, đội mũ vải lanh, ôm chồng giấy, mỉm cười rất khẽ, mang giấy nào là đọc giấy ấy. Vẻ mặt ngạc nhiên.'
+  zh: Sēdula（线条画）：四十七岁的女人，戴亚麻布帽，抱着一叠纸，微微一笑，搬什么就读什么。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '30'
+  body: '21'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 1696126c943feaa16ecadc94e9f5916e8c9b6cdee9425ad698a6307b4bc2d87a
+retrieved: '2027-01-01'

@@ -1,0 +1,33 @@
+id: fr/face-serge-surprised
+file: face-serge-surprised.svg
+title: 'Notionists: Serge'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Serge: a man of 41 with short black curls, a moustache, a patterned shirt and a telephone, who tells what the audience said. The face is surprised.'
+  vi: 'Hình vẽ nét Serge: người đàn ông 41 tuổi, tóc đen xoăn ngắn, ria mép, áo hoa văn, cầm điện thoại, kể lại khán giả đã nói gì. Vẻ mặt ngạc nhiên.'
+  zh: Serge（线条画）：四十一岁的男人，黑色短卷发，留着胡子，穿花纹衬衫，拿着电话，讲观众都说了什么。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '34'
+  body: '22'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '07'
+sha256: 144a7afde1d9025b7958c501a5447655a500a54b57e610d0fbd92f179d2521c0
+retrieved: '2027-01-01'

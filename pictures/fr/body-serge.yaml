@@ -1,0 +1,34 @@
+id: fr/body-serge
+file: body-serge.svg
+title: 'Notionists: Serge'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1340
+height: 1427
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Serge: a man of 41 with short black curls, a moustache, a patterned shirt and a telephone, who tells what the audience said.'
+  vi: 'Hình vẽ nét Serge: người đàn ông 41 tuổi, tóc đen xoăn ngắn, ria mép, áo hoa văn, cầm điện thoại, kể lại khán giả đã nói gì.'
+  zh: Serge（线条画）：四十一岁的男人，黑色短卷发，留着胡子，穿花纹衬衫，拿着电话，讲观众都说了什么。
+people: 'no'
+language: fr
+role: body
+mood: normal
+options:
+  hair: '34'
+  body: '22'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '25'
+  gesture: handPhone
+  beard: '07'
+sha256: a37514fd358cd1e3fa583238e612d550e4c4fbae9a8deac83623497cee40e72e
+retrieved: '2027-01-01'

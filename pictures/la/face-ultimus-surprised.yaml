@@ -1,0 +1,33 @@
+id: la/face-ultimus-surprised
+file: face-ultimus-surprised.svg
+title: 'Notionists: Ultimus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a hot mug; own drawing of a cap; own drawing of a bunch of keys
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ultimus: a night guard of 66 with a uniform cap, a grey moustache, a bunch of keys and a warm drink, kind and tired. The face is surprised.'
+  vi: 'Hình vẽ nét Ultimus: bác gác đêm 66 tuổi, đội mũ đồng phục, ria mép bạc, đeo chùm chìa khoá, cầm cốc nước nóng, hiền và mệt. Vẻ mặt ngạc nhiên.'
+  zh: Ultimus（线条画）：六十六岁的夜班保安，戴制服帽，灰白胡子，带着一串钥匙，端着热饮，和善而疲倦。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '18'
+  body: '14'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: 78990485cea1d170d0bee9a67c2d7c69d1c3ab44689ab7fbfe930cb59368b8e8
+retrieved: '2027-01-01'

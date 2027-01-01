@@ -1,0 +1,32 @@
+id: la/face-prima-surprised
+file: face-prima-surprised.svg
+title: 'Notionists: Prīma'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a paint brush
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Prīma: a woman of 29 in a work coat, with a high black tail and a small brush behind her ear, out of breath. The face is surprised.'
+  vi: 'Hình vẽ nét Prīma: người phụ nữ 29 tuổi, áo khoác làm việc, tóc đen buộc cao, cài cọ nhỏ bên tai, thở không ra hơi. Vẻ mặt ngạc nhiên.'
+  zh: Prīma（线条画）：二十九岁的女人，穿工作服，黑发高高扎起，耳边别着小刷子，上气不接下气。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '47'
+  body: '16'
+  nose: '14'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 28fe9d6affd10be77f11ffbec3630bd37b2259c1f8a3c7490e2d696e2ea8732e
+retrieved: '2027-01-01'

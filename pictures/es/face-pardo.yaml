@@ -1,0 +1,32 @@
+id: es/face-pardo
+file: face-pardo.svg
+title: 'Notionists: Licenciada Pardo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a brooch
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Licenciada Pardo: a woman of 49 with dark hair to her shoulders, a dark jacket with a pin and a telephone, with a polite smile.'
+  vi: 'Hình vẽ nét Licenciada Pardo: người phụ nữ 49 tuổi, tóc đen ngang vai, áo khoác sẫm màu cài trâm, cầm điện thoại, cười lịch sự.'
+  zh: Licenciada Pardo（线条画）：四十九岁的女人，深色头发及肩，深色外套上别着胸针，拿着电话，礼貌地微笑。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: '02'
+  body: '17'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: bfc39ade18c86e3c6fb54564ec781f5028199396dda74c2a70c86efeb807571d
+retrieved: '2027-01-01'
