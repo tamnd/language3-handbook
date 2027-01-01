@@ -322,15 +322,15 @@
   let stands = people != ()
   place(top + left, rect(width: W, height: H, fill: color))
   place(bottom + center, dy: 40mm, circle(radius: 96mm, fill: pale(color, 78%)))
-  if stands { place(bottom + center, context { let wide = measure(close-crowd(people, 152mm, gap: gap)).width; close-crowd(people, 152mm * calc.min(1, (W - 8mm) / wide), gap: gap) }) }
+  if stands { place(bottom + center, context { let wide = measure(close-crowd(people, 142mm, gap: gap)).width; close-crowd(people, 142mm * calc.min(1, (W - 8mm) / wide), gap: gap) }) }
   else if level != "" { place(bottom + center, dy: -34mm, text(font: display, size: 230pt, weight: 800, fill: white, level)) }
   place(top + left, dx: L, dy: 16mm, block(width: FULL, {
     set par(leading: 0.24em, spacing: 0pt); set text(fill: white)
-    block(width: 100%, height: 19mm, {
-      place(top + left, { text(size: 16pt, weight: 700, author); v(2.8mm); text(size: 12pt)[Language 3.0] })
-      place(top + right, align(right, { if stands { text(font: display, size: 72pt, weight: 800, fill: sun, top-edge: "cap-height", level) }; if volume != "" { v(3.4mm); text(size: 14pt, weight: 700, volume) } }))
+    block(width: 100%, height: if stands { 50mm } else { 19mm }, {
+      place(top + left, { text(size: 16pt, weight: 700, author); v(2.8mm); text(size: 12pt)[Language 3.0]; if volume != "" { v(5mm); text(size: 20pt, weight: 700, fill: if stands { sun } else { white }, volume) } })
+      if stands { place(top + right, dx: 2mm, text(font: display, size: 200pt, weight: 800, fill: sun, top-edge: "cap-height", bottom-edge: "baseline", level)) }
     })
-    v(if volume != "" { 15mm } else { 11mm })
+    v(if stands { 9mm } else if volume != "" { 15mm } else { 11mm })
     fit(136pt, FULL, 80mm, x => big-type(x, fill: white, text(top-edge: "bounds", bottom-edge: "bounds", name)))
     v(9mm)
     text(size: 23pt, weight: 700, title)
@@ -520,7 +520,7 @@
 // ---- Reading
 
 #let story(title: [], translation: [], qr: none, paras: ()) = {
-  n(glue: true, headline(qr, context { set par(leading: 0.3em); big-type(18pt, fill: accent.get(), title); linebreak(); v(0.6mm); text(size: 9pt, fill: quiet, translation) }))
+  n(glue: true, headline(qr, context { set par(leading: 0.3em); big-type(18pt, fill: accent.get(), title); if translation != [] { linebreak(); v(0.6mm); text(size: 9pt, fill: quiet, translation) } }))
   for (i, p) in paras.enumerate() { n(gap: if i == 0 { 3.4mm } else { 3.2mm }, chain: "story", stack(spacing: 1.7mm, text(size: 11.3pt, { set par(leading: 0.56em); p.target }), ..if p.notes.len() > 0 { (glosses(p.notes),) })) }
 }
 // A song or a poem. Each line has its translation beside it, and there is air between the lines and between the verses.

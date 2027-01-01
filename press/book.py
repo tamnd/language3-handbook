@@ -17,6 +17,11 @@ STROKES = {"zh": f"[Make Me a Hanzi](https://github.com/skishore/makemeahanzi), 
 TAGS = {"zh": "zh", "sjn": "en"}
 
 
+def translated(level, head):
+    """If each line of a dialogue needs its translation. From B2 and F3 on, and in a book with `lines: target`, only the new words have a meaning."""
+    return level not in lesson.LATER_LEVELS and head.get("lines") != "target"
+
+
 class Book:
     def __init__(self, folder, pictures="pictures", audio="audio", edition="", date=""):
         self.folder = pathlib.Path(folder)
@@ -24,6 +29,7 @@ class Book:
         h = self.head
         self.name, self.target, self.learner = h["name"], h["target"], h["learner"]
         self.title, self.subtitle, self.own_name, self.level, self.people = h["title"], h["subtitle"], h["own_name"], h["level"], h["people"]
+        self.translated = translated(self.level, h)
         self.colour, self.tag = COLOURS.get(self.target, "#3F5566"), TAGS.get(self.target, self.target)
         labels = yaml.safe_load((HERE / "labels.yaml").read_text(encoding="utf-8"))
         self.labels = labels[self.learner] | {"own": labels["own"][self.learner]}

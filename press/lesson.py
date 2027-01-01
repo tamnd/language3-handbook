@@ -12,6 +12,7 @@ from .script import BREAK, sounds
 BLOCKS = {"first", "recall", "talk", "big", "words", "note", "ladder", "try", "pattern", "mistake", "examples", "tones", "pitch", "say", "exercise", "story", "song",
           "culture", "task", "can", "next", "signs", "strokes", "sources", "role", "real", "write", "puzzle", "smile"}
 FIRST_LEVELS = ("A1", "F1")      # no book of the same language comes before a book of these levels
+LATER_LEVELS = ("B2", "C1", "C2", "F3", "F4")      # the lines of a dialogue need no translation, and the instructions can be in the language of the book
 SKILLS = ("listen", "words", "build", "speak", "read", "write")      # the steps of a unit
 QUOTES = {"en": "“”‘’", "vi": "“”‘’", "zh": "“”‘’"}
 
@@ -101,8 +102,8 @@ def blocks(lines, path="", start=0):
 
 
 def fields(line, n):
-    """The parts of a line between ` | `, filled up to n."""
-    parts = [x.strip() for x in line.split(" | ")]
+    """The parts of a line between ` | `, filled up to n. A part can be empty: `line | | word = gloss`."""
+    parts = [x.strip() for x in re.split(r" \|(?= )", line)]
     return parts + [""] * (n - len(parts))
 
 
