@@ -35,3 +35,6 @@ people:
   gus: {name: Gus, voice: m2}
   marsh: {name: Mr. Marsh, voice: m1}
   ames: {name: Ms. Ames, voice: f1}
+  szabo: {name: Mr. Szabó, voice: m3}
+  theo: {name: Theo, voice: m3}
+  jonas: {name: Jonas, voice: m1}

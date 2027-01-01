@@ -1,0 +1,63 @@
+Say what you want from others => 说你想让别人做什么
+read a notice for a job => 看懂一张招人启事
+say what you want others to do => 说你希望别人怎么做
+speak about your good… => 讲讲你的优点，还有另外那个
+The letter? You hadn't… => 那封信？你（女）当时没发觉。
+You rang, but Vito… => 你打了电话，可是 Vito 已经出门了。
+Your view of the stranger:… => 你觉得那个陌生人死了妻子。
+Is there still a seat? => 还有座位吗？
+*"Cercasi cattivo." Nico,… => cercasi = 招聘，诚征; un cattivo = 反派
+*Lo so. Ma per fare… => fare la comparsa = 当群众演员
+*E se vengono in cento?* => in cento = 一百个人一起
+*Quello che arriva… => fa ridere = 让人发笑
+*E io voglio che faccia paura!* => faccia paura = 让人害怕
+the main character => 主角
+the extra, in a film => 群众演员
+the villain => 反派，坏人
+right for, suited to => 适合
+(PREH-joh) => (PRE-jo)
+the good point => 优点
+the fault => 缺点
+punctual => 准时的
+(ahf-fee-DAH-bee-leh) => (af-fi-DA-bi-le)
+reliable => 靠得住的
+keen, thrilled => 非常兴奋的
+disappointed => 失望的
+the applicant => 应聘的人
+(ahs-SOO-meh-reh) => (as-SU-me-re)
+to hire => 录用
+to demand, to expect => 硬要，要求
+to hope, a little formal => 希望，稍微正式
+I want => 我要
+that => （连接两句）
+you come => 你来
+early => 早一点
+*Parla*, *parli*. *Prende*,… => *Parla*, *parli*。*Prende*, *prenda*。*Apre*, *apra*。词尾的 *a* 和 *i*、*e* 正好对调。
+*Grazie. Il prossimo!* => il prossimo = 下一位
+*Gli altri non se ne accorgono.* => non se ne accorgono = 没发觉
+*Spero che Lei mi assuma,… => assumere = 录用; muoio = 我死
+*Lo so, ma non si… => il finale = 结局
+The order is short.… => 命令很短，很干脆。希望说得平和，到句尾慢慢降下来。
+Seventeen dead => 十七个死人
+what a pity => 真可惜
+*"Io vorrei fare una cliente"… => una che trova posto = 一个找得到座位的人
+I hope the candidate… => 我希望这位应聘的人靠得住。
+I want you to come… => 我要你早点来。（*tu*）
+I think he has a secret. => 我觉得他有秘密。
+When we arrived, the… => 我们到的时候，电影已经开始了。
+If nobody comes, we'll… => 要是没人来，我们就给 Vito 打电话。
+Six thousand extras => 六千名群众演员
+The chariot race of… => 1959 年的电影《宾虚》，光那场战车比赛就用了大约六千名 *comparse*。Nico 有一只猫。
+say what I want from others => 说我想让别人做什么
+say what I hope => 说我希望什么
+name my good side and… => 说我的优点和缺点
+Italian Wikipedia, [Ben-Hur](https://it.wikipedia.org/wiki/Ben-Hur_(film_1959)). => 意大利语维基百科：[Ben-Hur](https://it.wikipedia.org/wiki/Ben-Hur_%28film_1959%29).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Voglio tu vieni presto.
+yes: Voglio che tu venga presto.
+why: “我要你早点来”，中文两句直接连上。意大利语中间要加 *che*，动词也要变：*venga*。
+:::
