@@ -1,0 +1,33 @@
+id: pt/face-amelia-happy
+file: face-amelia-happy.svg
+title: 'Notionists: Dona Amélia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a letter; own drawing of a brooch; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dona Amélia: a woman of 89 with white hair pinned up, round glasses, a brooch and a letter, who writes as in old times. The face is happy.'
+  vi: 'Hình vẽ nét Dona Amélia: cụ bà 89 tuổi, tóc bạc búi cao, kính tròn, cài trâm ngực, cầm lá thư, viết văn theo lối xưa. Vẻ mặt vui.'
+  zh: Dona Amélia（线条画）：八十九岁的老太太，白发高高盘起，戴圆眼镜，别着胸针，拿着一封信，写信还像从前一样。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '57'
+  body: 09
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '11'
+sha256: 2ace82a0dc74720c0480e4d7291c5549e2c2995ec56a35d1838b7b18f71c3493
+retrieved: '2027-01-01'

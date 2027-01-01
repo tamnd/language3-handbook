@@ -1,0 +1,32 @@
+id: la/body-credula
+file: body-credula.svg
+title: 'Notionists: Crēdula'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a veil; own drawing of a scratch; own drawing of a leaf
+width: 1346
+height: 1520
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Crēdula: a nun of 24 with a leaf on her veil and a scratch on her cheek, who climbs trees to see for herself.'
+  vi: 'Hình vẽ nét Crēdula: nữ tu 24 tuổi, khăn trùm vướng một chiếc lá, má bị xước, trèo cây để tận mắt nhìn.'
+  zh: Crēdula（线条画）：二十四岁的修女，头巾上沾着一片叶子，脸上有划痕，爬到树上亲眼去看。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '30'
+  body: robe
+  nose: '16'
+  brows: '07'
+  eyes: '05'
+  lips: '22'
+sha256: d3a0b0835f9b5fcfad25821cb8b4332eb129ae3721fddf1c33439f2b37884710
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: la/face-sobrius-surprised
+file: face-sobrius-surprised.svg
+title: 'Notionists: Sōbrius'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of the clothes; own drawing of a lyre
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Sōbrius: a student of 22 with a shaved crown, a dark cloak and a lyre on his back. The face is surprised.'
+  vi: 'Hình vẽ nét Sōbrius: sinh viên 22 tuổi, cạo đỉnh đầu, khoác áo choàng sẫm màu, đeo đàn lia sau lưng. Vẻ mặt ngạc nhiên.'
+  zh: Sōbrius（线条画）：二十二岁的学生，头顶剃光，披着深色斗篷，背着一把里拉琴。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: tonsure
+  body: cloak
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 5f5d1cb4abaf512ba0a92642c6f8de97ac1f418911d8b1fa69c191d3c6a5e477
+retrieved: '2027-01-01'

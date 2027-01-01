@@ -1,0 +1,33 @@
+id: pt/face-gilvan
+file: face-gilvan.svg
+title: 'Notionists: Gilvan'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a pencil; own drawing of a notebook
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Gilvan: a journalist of 50 with short curls, a dark beard, a pencil behind his ear and a notebook.'
+  vi: 'Hình vẽ nét Gilvan: nhà báo 50 tuổi, tóc xoăn ngắn, râu quai nón đen, cài bút chì bên tai, cầm sổ tay.'
+  zh: Gilvan（线条画）：五十岁的记者，短卷发，深色络腮胡，耳边别着铅笔，拿着笔记本。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '31'
+  body: '14'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '14'
+  beard: '02'
+sha256: f5459398a0a24c32870fd4bdccd3ee06f27b53027266fcda308bed4dfb19423b
+retrieved: '2027-01-01'

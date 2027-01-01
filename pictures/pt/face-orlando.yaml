@@ -1,0 +1,32 @@
+id: pt/face-orlando
+file: face-orlando.svg
+title: 'Notionists: Seu Orlando'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a straw hat
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Seu Orlando: a man of 87 with thin white hair and an old shirt, who holds a straw hat and doesn''t smile.'
+  vi: 'Hình vẽ nét Seu Orlando: cụ ông 87 tuổi, tóc bạc thưa, áo sơ mi cũ, cầm mũ rơm, không cười.'
+  zh: Seu Orlando（线条画）：八十七岁的老人，白发稀疏，穿旧衬衫，拿着草帽，不笑。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '13'
+  body: '21'
+  nose: '17'
+  brows: '12'
+  eyes: '04'
+  lips: '21'
+sha256: d11ebf58912470565ba3a3df7093ae0563767c5c24a6a2f93d4e60eac2d7dbf7
+retrieved: '2027-01-01'

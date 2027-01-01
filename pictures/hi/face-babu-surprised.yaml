@@ -1,0 +1,33 @@
+id: hi/face-babu-surprised
+file: face-babu-surprised.svg
+title: 'Notionists: the head clerk'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of the stitches of a jumper; own drawing of an old register; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the head clerk: a clerk of 59 with grey hair, glasses, a knitted jumper and an old register under his hand. The face is surprised.'
+  vi: 'Hình vẽ nét ông thư ký trưởng: thư ký 59 tuổi, tóc hoa râm, đeo kính, áo len đan, ôm cuốn sổ cái cũ. Vẻ mặt ngạc nhiên.'
+  zh: 老文书（线条画）：五十九岁的文书，灰白头发，戴眼镜，穿针织毛衣，抱着一本旧登记簿。表情惊讶。
+people: 'no'
+language: hi
+role: face
+mood: surprised
+options:
+  hair: '06'
+  body: '14'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '03'
+sha256: 42783520a4dce659f64c2782d478361cd78bc50759269317cfc89b65889450a8
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: ja/face-sasaki-happy
+file: face-sasaki-happy.svg
+title: 'Notionists: Sasaki'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age; own drawing of a wooden bucket
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Sasaki: a man of 71 with white hair, a kimono and a wooden bucket for the bath, who finds all things interesting. The face is happy.'
+  vi: 'Hình vẽ nét ông Sasaki: người đàn ông 71 tuổi, tóc bạc, mặc kimono, cầm xô gỗ của nhà tắm, chuyện gì cũng thấy thú vị. Vẻ mặt vui.'
+  zh: 佐佐木先生（线条画）：七十一岁的男人，白发，穿和服，提着澡堂的木桶，觉得什么事都有意思。表情高兴。
+people: 'no'
+language: ja
+role: face
+mood: happy
+options:
+  hair: '54'
+  body: kimono
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 0a88040d69d96ffff6abd01fb88081e42053ddee8e5651e40c556a62076ce222
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: la/face-franciscus
+file: face-franciscus.svg
+title: 'Notionists: Franciscus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a quill; own drawing of a cowl; own drawing of a bundle of letters
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Franciscus: a poet of 41 with a dark hood on his shoulders, a quill and a bundle of letters that came back.'
+  vi: 'Hình vẽ nét Franciscus: nhà thơ 41 tuổi, mũ trùm sẫm màu vắt trên vai, cầm bút lông chim và một bó thư bị gửi trả.'
+  zh: Franciscus（线条画）：四十一岁的诗人，深色兜帽搭在肩上，拿着羽毛笔和一捆退回来的信。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '27'
+  body: robe
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 546a84950e9bc93544737b3ad9c44da35915e302d4b0c8e7baf68344426e33c6
+retrieved: '2027-01-01'

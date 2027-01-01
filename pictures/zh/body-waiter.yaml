@@ -1,0 +1,32 @@
+id: zh/body-waiter
+file: body-waiter.svg
+title: 'Notionists: the waiter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a waistcoat; own drawing of a notebook
+width: 1352
+height: 1500
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the waiter: a young man with short black curls, a white shirt, a tie, a dark waistcoat and a notebook for orders.'
+  vi: 'Hình vẽ nét anh phục vụ: chàng trai trẻ tóc đen xoăn ngắn, sơ mi trắng, cà vạt, áo gi lê sẫm màu, cầm sổ ghi món.'
+  zh: 服务员（线条画）：年轻男人，黑色短卷发，穿白衬衫和深色马甲，打领带，拿着点菜的小本子。
+people: 'no'
+language: zh
+role: body
+mood: normal
+options:
+  hair: '33'
+  body: '20'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: fe6bcdd672e0366974f99deb47fd35e3e5d9c871f5dc050b37bdd8639f6a61d1
+retrieved: '2027-01-01'

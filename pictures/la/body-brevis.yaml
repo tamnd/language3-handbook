@@ -1,0 +1,33 @@
+id: la/body-brevis
+file: body-brevis.svg
+title: 'Notionists: Brevis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age; own drawing of a thick book; brows moved up
+width: 1418
+height: 1474
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Brevis: a professor of 62 in a white wig and round glasses, behind a very thick book.'
+  vi: 'Hình vẽ nét Brevis: giáo sư 62 tuổi, đội tóc giả trắng, đeo kính tròn, đứng sau một cuốn sách rất dày.'
+  zh: Brevis（线条画）：六十二岁的教授，戴白色假发和圆眼镜，站在一本很厚的书后面。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: wig
+  body: '17'
+  nose: '20'
+  brows: '12'
+  eyes: '04'
+  lips: '22'
+  glasses: '11'
+sha256: d5ce1f588169fc782ec7c12259b54eba3f3bd5444f23e47c5040d0727c5a0f04
+retrieved: '2027-01-01'

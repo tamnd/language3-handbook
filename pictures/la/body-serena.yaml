@@ -1,0 +1,32 @@
+id: la/body-serena
+file: body-serena.svg
+title: 'Notionists: Serēna'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age; own drawing of hands on the cheeks; own drawing of a veil
+width: 1346
+height: 1520
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Serēna: an abbess of 55 with grey hair under a veil and both hands on her cheeks, worried and friendly.'
+  vi: 'Hình vẽ nét Serēna: nữ tu viện trưởng 55 tuổi, tóc hoa râm dưới khăn trùm, hai tay áp lên má, lo lắng mà thân thiện.'
+  zh: Serēna（线条画）：五十五岁的女修道院院长，头巾下是灰白头发，双手捧着脸，又担心又和气。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '04'
+  body: robe
+  nose: '17'
+  brows: '13'
+  eyes: '05'
+  lips: '18'
+sha256: 336b042a64c2aebf5e7e141b4228765cc6f24eb0f3643730eebcc39debaa955a
+retrieved: '2027-01-01'

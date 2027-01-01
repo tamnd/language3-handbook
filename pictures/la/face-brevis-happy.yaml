@@ -1,0 +1,33 @@
+id: la/face-brevis-happy
+file: face-brevis-happy.svg
+title: 'Notionists: Brevis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age; own drawing of a thick book; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Brevis: a professor of 62 in a white wig and round glasses, behind a very thick book. The face is happy.'
+  vi: 'Hình vẽ nét Brevis: giáo sư 62 tuổi, đội tóc giả trắng, đeo kính tròn, đứng sau một cuốn sách rất dày. Vẻ mặt vui.'
+  zh: Brevis（线条画）：六十二岁的教授，戴白色假发和圆眼镜，站在一本很厚的书后面。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: wig
+  body: '17'
+  nose: '20'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  glasses: '11'
+sha256: 2ac728689bc6af811d75a819bb2779e3dc2a7da7bc25d026d230261129a1c9c1
+retrieved: '2027-01-01'

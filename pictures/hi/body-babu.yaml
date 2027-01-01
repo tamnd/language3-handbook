@@ -1,0 +1,33 @@
+id: hi/body-babu
+file: body-babu.svg
+title: 'Notionists: the head clerk'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of the stitches of a jumper; own drawing of an old register; brows moved up
+width: 1352
+height: 1413
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the head clerk: a clerk of 59 with grey hair, glasses, a knitted jumper and an old register under his hand.'
+  vi: 'Hình vẽ nét ông thư ký trưởng: thư ký 59 tuổi, tóc hoa râm, đeo kính, áo len đan, ôm cuốn sổ cái cũ.'
+  zh: 老文书（线条画）：五十九岁的文书，灰白头发，戴眼镜，穿针织毛衣，抱着一本旧登记簿。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '06'
+  body: '14'
+  nose: '19'
+  brows: '12'
+  eyes: '04'
+  lips: '21'
+  glasses: '03'
+sha256: 002ff91f6ccfb6cf24c9f91d4ec1acf12fb54cc99adecd1fbca4753b1081bacd
+retrieved: '2027-01-01'

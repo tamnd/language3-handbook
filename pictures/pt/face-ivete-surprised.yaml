@@ -1,0 +1,33 @@
+id: pt/face-ivete-surprised
+file: face-ivete-surprised.svg
+title: 'Notionists: Ivete'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a strip of film; own drawing of a chain for glasses; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ivete: a librarian of 52 with short grey curls and round glasses on a chain, who holds a strip of film to the light. The face is surprised.'
+  vi: 'Hình vẽ nét Ivete: thủ thư 52 tuổi, tóc hoa râm xoăn ngắn, kính tròn có dây đeo, giơ một dải phim lên ánh sáng. Vẻ mặt ngạc nhiên.'
+  zh: Ivete（线条画）：五十二岁的图书管理员，灰白短卷发，圆眼镜带着链子，把一条胶片举到光下看。表情惊讶。
+people: 'no'
+language: pt
+role: face
+mood: surprised
+options:
+  hair: '22'
+  body: '21'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 5c409d73df9aa78c06d36d2b4df00460473f9507b0c4ff05fed62de06c815608
+retrieved: '2027-01-01'

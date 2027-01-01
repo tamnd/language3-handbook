@@ -1,0 +1,1 @@
+- Added: Drawings of thirty-eight people: twenty of Latin B2, nine of Portuguese B2, four of Hindi F3, Sasaki and Fumi of Japanese B1, and one each of Chinese B2, French B2 and English C1.

@@ -1,0 +1,32 @@
+id: ja/body-sasaki
+file: body-sasaki.svg
+title: 'Notionists: Sasaki'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age; own drawing of a wooden bucket
+width: 1346
+height: 1482
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Sasaki: a man of 71 with white hair, a kimono and a wooden bucket for the bath, who finds all things interesting.'
+  vi: 'Hình vẽ nét ông Sasaki: người đàn ông 71 tuổi, tóc bạc, mặc kimono, cầm xô gỗ của nhà tắm, chuyện gì cũng thấy thú vị.'
+  zh: 佐佐木先生（线条画）：七十一岁的男人，白发，穿和服，提着澡堂的木桶，觉得什么事都有意思。
+people: 'no'
+language: ja
+role: body
+mood: normal
+options:
+  hair: '54'
+  body: kimono
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: d4675a1251e245e01fbff788711b00ce9b0307a4107fee836fb310e7399b4154
+retrieved: '2027-01-01'

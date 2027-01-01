@@ -1,0 +1,32 @@
+id: la/face-attenta-surprised
+file: face-attenta-surprised.svg
+title: 'Notionists: Attenta'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of an open book
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Attenta: a woman of 28 in a plain dress, with straight dark hair to her shoulders, an open book and a raised finger, who reads each line three times. The face is surprised.'
+  vi: 'Hình vẽ nét Attenta: người phụ nữ 28 tuổi, tóc đen thẳng ngang vai, áo dài giản dị, cầm sách mở, giơ một ngón tay, dòng nào cũng đọc ba lần. Vẻ mặt ngạc nhiên.'
+  zh: Attenta（线条画）：二十八岁的女人，黑色直发及肩，穿朴素的长裙，拿着打开的书，举起一根手指，每一行都读三遍。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '10'
+  body: tunic
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: ce80a018d9da418e584f15f320614ab2b62402a2c9569b977b26593955e0dd31
+retrieved: '2027-01-01'

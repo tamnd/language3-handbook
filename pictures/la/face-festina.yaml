@@ -1,0 +1,32 @@
+id: la/face-festina
+file: face-festina.svg
+title: 'Notionists: Festīna'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an apron; own drawing of a cap with a frill
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Festīna: a landlady of 45 in a cap with a frill and an apron, with calm eyes, who never runs.'
+  vi: 'Hình vẽ nét Festīna: bà chủ quán 45 tuổi, đội mũ vải có bèo, đeo tạp dề, mắt điềm tĩnh, không bao giờ chạy.'
+  zh: Festīna（线条画）：四十五岁的女店主，戴花边布帽，围着围裙，眼神平静，从来不跑。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '30'
+  body: '14'
+  nose: '05'
+  brows: '04'
+  eyes: '04'
+  lips: '22'
+sha256: 96f87e6036e488c7636187971aee2072619e8da1355c41855d995e3b44d21a64
+retrieved: '2027-01-01'

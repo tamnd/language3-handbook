@@ -1,0 +1,32 @@
+id: la/face-festina-surprised
+file: face-festina-surprised.svg
+title: 'Notionists: Festīna'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an apron; own drawing of a cap with a frill
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Festīna: a landlady of 45 in a cap with a frill and an apron, with calm eyes, who never runs. The face is surprised.'
+  vi: 'Hình vẽ nét Festīna: bà chủ quán 45 tuổi, đội mũ vải có bèo, đeo tạp dề, mắt điềm tĩnh, không bao giờ chạy. Vẻ mặt ngạc nhiên.'
+  zh: Festīna（线条画）：四十五岁的女店主，戴花边布帽，围着围裙，眼神平静，从来不跑。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '30'
+  body: '14'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 869e94edb153519767b3d2eb5cbeb92f7c9dfa1d93bcec325967a6f32d823226
+retrieved: '2027-01-01'

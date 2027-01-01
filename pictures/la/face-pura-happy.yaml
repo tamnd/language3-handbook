@@ -1,0 +1,32 @@
+id: la/face-pura-happy
+file: face-pura-happy.svg
+title: 'Notionists: Pūra'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of two jugs; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Pūra: a landlady of 50 with black hair in a knot, rolled sleeves, an apron, a jug in each hand and an innocent look. The face is happy.'
+  vi: 'Hình vẽ nét Pūra: bà chủ quán 50 tuổi, tóc đen búi cao, xắn tay áo, đeo tạp dề, mỗi tay một bình rượu, vẻ mặt ngây thơ. Vẻ mặt vui.'
+  zh: Pūra（线条画）：五十岁的女店主，黑发盘起，卷着袖子，围着围裙，两手各提一个酒壶，一脸无辜。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '29'
+  body: '13'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 6e354b438675350bb89d1df441417f28b54cca7423f7a53b4cc103faaf87d657
+retrieved: '2027-01-01'

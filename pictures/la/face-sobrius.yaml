@@ -1,0 +1,32 @@
+id: la/face-sobrius
+file: face-sobrius.svg
+title: 'Notionists: Sōbrius'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own drawing of the clothes; own drawing of a lyre
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Sōbrius: a student of 22 with a shaved crown, a dark cloak and a lyre on his back.'
+  vi: 'Hình vẽ nét Sōbrius: sinh viên 22 tuổi, cạo đỉnh đầu, khoác áo choàng sẫm màu, đeo đàn lia sau lưng.'
+  zh: Sōbrius（线条画）：二十二岁的学生，头顶剃光，披着深色斗篷，背着一把里拉琴。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: tonsure
+  body: cloak
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: fdd033295069afc1d2e4405c1df5bb1d8c3b36f25d8b14032c2963dd022f97de
+retrieved: '2027-01-01'

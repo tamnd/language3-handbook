@@ -1,0 +1,32 @@
+id: la/face-levis-surprised
+file: face-levis-surprised.svg
+title: 'Notionists: Levis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron; own drawing of a large book
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Levis: a bookbinder of 24 with curls, short sleeves and an apron, who lifts a huge book with one hand and laughs. The face is surprised.'
+  vi: 'Hình vẽ nét Levis: thợ đóng sách 24 tuổi, tóc xoăn, áo cộc tay, đeo tạp dề, một tay nâng cuốn sách khổng lồ và cười. Vẻ mặt ngạc nhiên.'
+  zh: Levis（线条画）：二十四岁的装订工，卷发，短袖，围着围裙，一只手托起一本巨大的书，笑着。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '33'
+  body: '13'
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 674820adf7db7bea5d6006688c48bbca2c3f14aa63dba366c469452a30c86b27
+retrieved: '2027-01-01'

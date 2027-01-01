@@ -1,0 +1,33 @@
+id: hi/face-babu-happy
+file: face-babu-happy.svg
+title: 'Notionists: the head clerk'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of the stitches of a jumper; own drawing of an old register; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the head clerk: a clerk of 59 with grey hair, glasses, a knitted jumper and an old register under his hand. The face is happy.'
+  vi: 'Hình vẽ nét ông thư ký trưởng: thư ký 59 tuổi, tóc hoa râm, đeo kính, áo len đan, ôm cuốn sổ cái cũ. Vẻ mặt vui.'
+  zh: 老文书（线条画）：五十九岁的文书，灰白头发，戴眼镜，穿针织毛衣，抱着一本旧登记簿。表情高兴。
+people: 'no'
+language: hi
+role: face
+mood: happy
+options:
+  hair: '06'
+  body: '14'
+  nose: '19'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  glasses: '03'
+sha256: 7e5508ef0545c4a0eed85e8522553193bc9bcdc099219bf153ba42527da97ddb
+retrieved: '2027-01-01'

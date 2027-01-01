@@ -1,0 +1,32 @@
+id: la/body-pura
+file: body-pura.svg
+title: 'Notionists: Pūra'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of two jugs; own drawing of an apron
+width: 1360
+height: 1474
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Pūra: a landlady of 50 with black hair in a knot, rolled sleeves, an apron, a jug in each hand and an innocent look.'
+  vi: 'Hình vẽ nét Pūra: bà chủ quán 50 tuổi, tóc đen búi cao, xắn tay áo, đeo tạp dề, mỗi tay một bình rượu, vẻ mặt ngây thơ.'
+  zh: Pūra（线条画）：五十岁的女店主，黑发盘起，卷着袖子，围着围裙，两手各提一个酒壶，一脸无辜。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '29'
+  body: '13'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '03'
+sha256: 6f3bbb510aeb8715efe6140657d2e7eea4f9c90b77468d71c87908a924f7334c
+retrieved: '2027-01-01'
