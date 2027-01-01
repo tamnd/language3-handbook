@@ -1,1 +1,0 @@
-- Changed: English B1 for Chinese speakers, books 1 and 2, is now an edition of English B1 for Vietnamese speakers, with only its own strings. The text of the books is the same as before.

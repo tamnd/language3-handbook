@@ -69,3 +69,5 @@ face-mundus: {show: "a drawn student of 19 with a red nose, ink on his cheek and
 face-lenis: {show: "a drawn old keeper of books with keys at his belt and two narrow eyes", search: [drawing]}
 face-franciscus: {show: "a drawn man of 41 in a hood, writing, with a pile of letters that came back", search: [drawing]}
 face-serus: {show: "a drawn clerk of 28 with ink on his fingers, out of breath, holding one folded letter", search: [drawing]}
+face-candidus: {show: "a drawn man of 38 in a very white toga, with combed hair, a thin smile and one hand over his bag", search: [drawing]}
+face-placidus: {show: "a drawn heavy man of 60 with white eyebrows, red in the face, who holds a stylus like a dart", search: [drawing]}
