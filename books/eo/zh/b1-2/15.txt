@@ -34,10 +34,9 @@ betray => 出卖，背叛
 delicate => 微妙的，不好开口的
 sensible => 谨慎的，明智的
 a compromise => 折中的办法
-Ni => 我们
-dev**us** => 应该
-silenti. => 不说话
-we should => 我们应该
+You could ask him. => 你可以问问他。
+We should be silent. => 我们应该不说话。
+Nobody would have the right to speak. => 谁都没有权利说话。
 *Devas* is an order.… => *Devas* 是命令。*Devus* 只是建议。
 You are late. Where… => 你来晚了。刚才大家都在哪儿？
 At Helen's. She has… => 在海伦家。她买了新的……鞋。
@@ -74,8 +73,6 @@ Silver and gold => 银和金
 Zamenhof published… => 1910 年，柴门霍夫出版了 2630 条谚语，是根据他父亲收集的谚语写成的。其中一条是：*Parolo estas arĝento, oron similas silento.* 意思是：说话是银，沉默像金。
 stay out of it => 说自己不掺和
 name a dilemma => 说出一个难题
-*you could… => 你可以
-*nobody would have the right… => 谁都没有权利
 
 @ core mistake 1
 
