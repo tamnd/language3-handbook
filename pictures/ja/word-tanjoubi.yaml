@@ -1,0 +1,23 @@
+id: ja/word-tanjoubi
+file: word-tanjoubi.svg
+title: 'Phosphor: cake'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a cake with a candle.'
+  vi: 'Biểu tượng: bánh ngọt có cây nến.'
+  zh: 图标：插着蜡烛的蛋糕。
+people: 'no'
+language: ja
+role: icon
+sha256: 35c4e2565c291492c0b7138bfd4f207afd2c9ca9b732631914e0c421f7af9d45
+retrieved: '2026-12-30'
