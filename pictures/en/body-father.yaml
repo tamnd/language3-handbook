@@ -1,0 +1,33 @@
+id: en/body-father
+file: body-father.svg
+title: 'Notionists: Karen''s father'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a bow tie; brows moved up
+width: 1413
+height: 1482
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Karen''s father: a man of about 75 with white hair combed to the side, glasses, a dress jacket and a bow tie, who has counted the chairs.'
+  vi: 'Hình vẽ nét bố của Karen: người đàn ông khoảng 75 tuổi, tóc bạc chải lệch, đeo kính, mặc áo vest, thắt nơ, đã đếm đủ số ghế.'
+  zh: Karen 的爸爸（线条画）：七十五岁左右的男人，白发梳向一边，戴眼镜，穿礼服，系领结，已经数过椅子了。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '54'
+  body: '16'
+  nose: '02'
+  brows: 08
+  eyes: '05'
+  lips: '22'
+  glasses: '03'
+sha256: db117abedae82abdbd20ac9947b144ec72c7352d701e79d02218244c8a64277c
+retrieved: '2027-01-01'

@@ -1,0 +1,33 @@
+id: it/face-portiere-surprised
+file: face-portiere-surprised.svg
+title: 'Notionists: the hotel porter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age; own drawing of a waistcoat; own drawing of a big key
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the hotel porter: a bald man of about 52 with a short dark beard, a black waistcoat, a tie and a big key, with a very serious look. The face is surprised.'
+  vi: 'Hình vẽ nét người trực khách sạn: người đàn ông hói khoảng 52 tuổi, râu ngắn sẫm màu, mặc áo gi lê đen, thắt cà vạt, cầm chìa khóa to, vẻ mặt rất nghiêm. Vẻ mặt ngạc nhiên.'
+  zh: 旅馆前台（线条画）：五十二岁左右的秃顶男人，留着深色短胡子，穿黑马甲，系领带，拿着一把大钥匙，表情很严肃。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: bald
+  body: '20'
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: 08
+sha256: 2c30c1ba7142cd3b6250b823c0a6f3d67d3376e40098bd73c0811c999cdb6472
+retrieved: '2026-12-31'

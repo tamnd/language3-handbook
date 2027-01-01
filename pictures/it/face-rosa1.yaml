@@ -1,0 +1,32 @@
+id: it/face-rosa1
+file: face-rosa1.svg
+title: 'Notionists: the first Rosa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a rose behind the ear
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the first Rosa: a woman of 36 with very long black hair, a rose behind her ear and an open white collar, who is too young for the film.'
+  vi: 'Hình vẽ nét Rosa thứ nhất: người phụ nữ 36 tuổi, tóc đen rất dài, cài hoa hồng bên tai, cổ áo trắng mở, còn quá trẻ so với bộ phim.'
+  zh: 一号罗莎（线条画）：三十六岁的女人，黑发很长，耳边别着一朵玫瑰，敞着白衣领，对那部电影来说太年轻了。
+people: 'no'
+language: it
+role: face
+mood: normal
+options:
+  hair: '28'
+  body: '05'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: bcac296871369ce58f9fab6e443b3302592c8572027a61c53371fa862f3a1622
+retrieved: '2027-01-01'

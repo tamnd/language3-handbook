@@ -1,6 +1,6 @@
 # The fourth book of Esperanto: the first page
 
-This is the plan of `b1-2`, the second book of level B1: units 19 to 36, for a reader who has finished *The last chapter*. Units 19 to 30 are written. The files start again at 01, so unit 19 of this plan is `en/b1-2/01.md` and unit 30 is `12.md`. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) and [story-b1.md](story-b1.md) have fixed. If a unit changes something, change this file too.
+This is the plan of `b1-2`, the second book of level B1: units 19 to 36, for a reader who has finished *The last chapter*. All 18 units are written, and the table shows their real words. The files start again at 01, so unit 19 of this plan is `en/b1-2/01.md` and unit 36 is `18.md`. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) and [story-b1.md](story-b1.md) have fixed. If a unit changes something, change this file too.
 
 ## The question of the book
 
@@ -58,11 +58,11 @@ Walter looks at the teapot (19). He is the only one who does not want a man on t
 | 28 | *Kiom longe daŭras saluto?* | Twenty minutes. Edith, who gives answers of one word, does it better than all others, and she asks for the goat too. |
 | 29 | *Kie staris la domo de la avino?* | In the sea. An uncle of Ama stands there each morning, up to his knees, and says good morning to his mother. The door of the house is now the table of the stall. |
 | 30 | *Kiu silentigas ducent homojn?* | The rain. The light goes out, the roof is loud, and nobody hears the reader. So two hundred people wait together, and it is the sound of his chapter 4. |
-| 31 | *Kiu skribas la raporton de la akcidento?* | Edith, on the ice, before the ambulance comes. "Ĉeestis: unu. Kaj unu hundo." |
+| 31 | *Kiu skribas la raporton de la akcidento?* | Dev, in the words of Edith, on the ice, before the ambulance comes. "Ĉeestis: unu. Kaj unu hundo." |
 | 32 | *Kion Dev kaŝas malantaŭ la ŝranko?* | Pencil marks with dates, and the last one is from 14 February 1979. |
 | 33 | *Kiu ne povas silenti?* | Nobody can, and all do. Even Kate says "Ne". |
 | 34 | *Kial homoj aĉetas malplenan paĝon?* | The printed line *Al ...* is empty, so each reader writes a name into it and gives the book away. |
-| 35 | *Kial Edith movas ŝrankon je la kvara matene?* | It stood the wrong way round. She reads the wall, reads her own old reports next to it, and compares the dates. Then she writes a report for herself. |
+| 35 | *Kial Edith movas ŝrankon je la kvara matene?* | It stood the wrong way round. She reads the wall, reads her own old reports next to it, and compares the dates. Then she writes a report for herself. This question stands over `read`. The one of `listen` is *Kion Karlo envias?*: the rain, because it may knock on every window. |
 | 36 | *Al kiu estas la libro?* | See "The end". |
 
 ## The long voice and the long text
@@ -76,7 +76,7 @@ One longer voice per unit was good for units 7 to 18. In `b1-2` it changes: nine
 | 26 | the captain, and what he does not say | 21 | the offer of the printer |
 | 27 | Walter leads, with closed eyes | 22 | the rules of a house in Potsdam |
 | 30 | the talk of Walter | 24 | a day at the fair, by Helen |
-| 31 | Edith tells the ambulance what is wrong with it | 28 | Edith writes home about greetings |
+| 31 | Edith dictates her report, point by point | 28 | Edith writes home about greetings |
 | 34 | Iara reviews the book | 29 | an article on the coast |
 | 35 | Marek reads chapter 5 for the talking book | 32 | the wall, line by line |
 | 36 | Walter reads to the children | 33 | two letters for and against |
@@ -102,18 +102,18 @@ Units 24, 30 and 36 review, and unit 36 has the test of the book and of the leve
 | **31. Glacio** | December, Leeds, and there is real snow. Edith falls in front of the post office with a stack of books and dictates the report to the nurse. Walter waits for nine hours in a corridor, without a coat. | a thing that did not happen: *Se vi estus dirinta ...* | glitas, glacio, ambulanco, operacio, osto, gipso, bastono, vundo, flegisto, hospitalo, deĵoras, sangas, enlitiĝas, plastro | solve, interview, adverb-participle |
 | **32. La muro** | Edith cannot climb stairs. Next to the nursery a flat on the ground floor is free, and it is cheap, because forty children live behind its wall. Dev takes off the old wallpaper. Under it stand small marks and dates: "Ŝi ridis." He calls Kate. Then he calls everybody but Edith. | all parts, third time: *-um-, -aĉ-, -ad-* | ŝtupo, truo, ŝovas, kurteno, signo, dato, gratas, plafono, farbo, supozas, malnovaĵo, angulo, ĵetas, pendas | whole-parts, tell-story, solve |
 | **33. Kiu diru ĝin al ŝi?** | The club meets without its chair for the first time in 58 years, and that alone is a secret too many. Has a friend the right to tell? They hear both sides and vote for silence. Edith asks Kate: "Ĉu vi scias ion?" "Ne," says Kate. | *devus, povus, rajtus* to give a view with care | konscienco, moralo, dilemo, deziras, miksiĝas, klaĉo, delikata, perfidas, kompromiso, prudenta, hezitas, diskreta, evitas, malkaŝas | discuss, group, read-view |
-| **34. Al ...** | January. Iara writes that the best page of the book is the empty one. Photos come from thirty countries: "Al mia panjo", "Al neniu", "Al la hundo". The stairs are free again. Only the copy of Edith has a red mark on page one. | free order for weight, third time, and titles of articles | recenzo, furoras, disvastigas, populara, ricevanto, tiraĵo, reklamo, fenomeno, amaskomunikilo, sukceso, elĉerpita, antaŭjuĝo, afiŝo, sendaĵo | hear-media, read-view, write-mail, cases-free |
+| **34. Al ...** | January. Iara writes that the best page of the book is the empty one. The man from Lyon writes three bad reviews under three names, with the same comma missing. Then he knocks on his own wall, and the neighbour answers: "Finfine!" Photos come from thirty countries. The stairs are free again. Only the copy of Edith has a red mark on page one. | free order for weight, third time, and titles of articles | recenzo, furoras, disvastigas, populara, ricevanto, severa, reklamo, fenomeno, amaskomunikilo, sukceso, elĉerpita, antaŭjuĝo, afiŝo, sendaĵo | hear-media, read-view, write-mail, cases-free |
 | **35. Kvara horo, dek minutoj** | The night before the feast. Edith cannot sleep, and the wardrobe stands the wrong way round. She moves it with one leg and a stick. In the morning all is as before. On her table lies a report: "Ĉeestis: unu. La decido estis unuanima." | the long story: all times and participles; *kvazaŭ* | palpas, ekkomprenas, emocio, karesas, frunto, vango, larmo, lumas, envias, maldormas, brilas, kunmetas, insultas, ĵaluza | read-story, tell-story, je-prepositions |
 | **36. La rido malantaŭ la muro** (review, test) | See "The end". The last page asks the reader for a first page. | the whole book | fidela, serena, ĝuas, ĉarma, ĉeestanto, scenaro, eksilentas, enamiĝas, geamikoj, aŭdaca, kunulo, tenera, proksimiĝas, mirinda | read-story, tell-talk, write-text |
 
 ## Words
 
-- The table had 252 words before the first unit was written. The rows of units 19 to 30 now show the words that the units really teach. The units of `b1-1` have 248 of the 480 words to use of the level, so this book must bring at least 232.
-- All words of the table are checked in ReVo on 31 December 2026, and no unit of A1, A2 or `b1-1` has taught them. ReVo has these only as a root with regular parts: *gvidanto, aŭskultantaro, mallumiĝi, aŭdaca, ĉeestanto, sendaĵo, elĉerpita*.
-- We did not find *kontrasto* and *nulo* in ReVo, so the table does not have them. Unit 21 says *cifero*. Unit 26 teaches *kapitano* and not *konektas*, because the captain speaks and nothing is connected.
-- `levels` counts 273 of 900 words to know for `b1-1`. The rough count takes in the words with a gloss. After unit 24 it counted 369 words to know, and after unit 30 it counts 524. The words to use are 429 of 480.
-- From unit 25 on the talks and the reading texts bring 8 to 15 more words with a gloss in each unit, and the lists stay at 14. All of these words are checked in ReVo. With about 15 of them in each of units 31 to 36 the book ends near 700 of 900. The first units of B2 bring the rest.
-- These words of `b1-1` came late and only once or twice after their unit. They must be answers in units 19 to 22: *verkas, paliĝas, segas, tabulo, etikedo, sojlo, ĉagreno, malespero, memfido, daŭrigo, aprobas, ĉirkaŭas*.
+- The table shows the words that the units really teach. All of them are checked in ReVo on 31 December 2026 and 1 January 2027, and no unit of A1, A2 or `b1-1` has taught them. ReVo has these only as a root with regular parts: *gvidanto, aŭskultantaro, mallumiĝi, aŭdaca, ĉeestanto, sendaĵo, elĉerpita*.
+- We did not find *kontrasto*, *nulo* and *tiraĵo* in ReVo, so no unit teaches them. Unit 21 says *cifero*, and unit 34 teaches *severa*. Unit 26 teaches *kapitano* and not *konektas*, because the captain speaks and nothing is connected.
+- **Words to use:** 513 of 480 for the level, by the count of `press.levels`.
+- **Words to know:** 662 of 900 for the level. So 238 are missing. The plan hoped for 700. The rough count takes in the words with a gloss: 273 after `b1-1`, 369 after unit 24, 524 after unit 30, 662 after unit 36.
+- Why so few: units 31 to 36 have 12 to 15 words with a gloss in their talks and reading texts, but only 6 to 12 of them were really new. The others had a gloss before. A unit has 1,100 words at most, so there was no room for more. The first units of B2 bring the rest.
+- These words of `b1-1` came late and only once or twice after their unit. They are answers in units 19 to 22: *verkas, paliĝas, segas, tabulo, etikedo, sojlo, ĉagreno, malespero, memfido, daŭrigo, aprobas, ĉirkaŭas*.
 
 ## What must be in it
 
@@ -122,7 +122,7 @@ Units 24, 30 and 36 review, and unit 36 has the test of the book and of the leve
 - **Topics**: travel 25 to 27, customs of the world 28, environment 29, science in simple words 29 and 31, media in Esperanto 23 and 34, relationships 22, 33 and 35, culture of the movement 24 and 30.
 - **Texts**: article 20 and 29, story 27, 32 and 35, podcast 23, formal email 21 and 25, talk 30 and 36.
 - **Sound**: Walter, Ama and Lena read the same page in units 24, 30 and 36.
-- **What comes back**: "Mi scias, ke ..." in each unit, the clock at ten past four, the spoons, the lamp, the mattress and the pot, "Jes!", the reports of Edith, the new game of Rozo and Kate with three more moves, and Togo, where it has stopped snowing.
+- **What comes back**: "Mi scias, ke ..." in each unit, the clock at ten past four, the spoons, the lamp, the mattress and the pot, "Jes!", the reports of Edith, and Togo, where it has stopped snowing (in the message of Ama in unit 36). The game of Rozo and Kate did not come back. B2 can end it.
 
 ## Voices
 
@@ -130,7 +130,7 @@ Walter speaks in most units now, and he has a voice of his own: `m4`. The table 
 
 ## Faces
 
-These people of the book have no drawing yet: Edith, Dev, Walter (he is also *najbaro* in unit 18 of `b1-1`), Lena, Priya, Iara and Ama. Three small roles of older books have none either: *paciento* (A2 and `b1-1`), *Zofia* (A2) and *viro*, the man from Lyon (`b1-1`). They stand in `pictures/eo/wanted.yaml`.
+All people of the book have a drawing now, also *najbaro*, *paciento*, *Zofia* and *viro*, the man from Lyon. They stand in `pictures/eo/`.
 
 ## To check before writing
 

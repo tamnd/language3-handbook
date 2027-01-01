@@ -1,0 +1,32 @@
+id: en/face-daughter-happy
+file: face-daughter-happy.svg
+title: 'Notionists: Dale''s daughter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of the head of a goat
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dale''s daughter: a woman of 52 with black hair to her shoulders, a shirt with short sleeves and a goat at her side. The face is happy.'
+  vi: 'Hình vẽ nét con gái ông Dale: người phụ nữ 52 tuổi, tóc đen ngang vai, áo sơ mi ngắn tay, bên cạnh là một con dê. Vẻ mặt vui.'
+  zh: Dale 的女儿（线条画）：五十二岁的女人，黑发及肩，穿短袖衬衫，身边有一只山羊。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '02'
+  body: '13'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: b1ccb37614e5bb85ad94ce2f7acb900df5cf3fcfccfa59f3203e5c75ec543d8c
+retrieved: '2027-01-01'

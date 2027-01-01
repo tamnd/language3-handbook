@@ -1,0 +1,32 @@
+id: pt/face-zuleide
+file: face-zuleide.svg
+title: 'Notionists: Dona Zuleide'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an apron; own drawing of a hot mug
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dona Zuleide: a woman of 79 with white hair in a low bun, a blouse with a pattern, an apron and a mug of coffee, who says only what you ask.'
+  vi: 'Hình vẽ nét Dona Zuleide: bà cụ 79 tuổi, tóc bạc búi thấp, mặc áo có hoa văn, đeo tạp dề, cầm cốc cà phê, hỏi gì mới đáp nấy.'
+  zh: Dona Zuleide（线条画）：七十九岁的老太太，白发低低地盘着，穿有花纹的衬衫，围着围裙，端着一杯咖啡，问什么才答什么。
+people: 'no'
+language: pt
+role: face
+mood: normal
+options:
+  hair: '30'
+  body: '15'
+  nose: '17'
+  brows: '13'
+  eyes: '04'
+  lips: '14'
+sha256: 359471b28d53f61e6864c6519d2bd596ec98ba025cc92080f5e50f10f260bf66
+retrieved: '2027-01-01'
