@@ -1,0 +1,1 @@
+- Added: The plan of Latin B2, two books of 18 units, and units 1 to 6 of the first one. A man from Rome brings a copy of the book of Fortis and a doubt: was Hilara ever free? The units are in simple Latin, with English for glosses, and read Seneca, Gaius, Pliny and Cicero.

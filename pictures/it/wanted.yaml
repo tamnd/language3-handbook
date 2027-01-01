@@ -24,3 +24,5 @@ face-zia: {show: "a drawn woman of 60, Chinese, permed short black hair, a red s
 face-teresa: {show: "a drawn woman of 55, Italian, straight grey hair to the chin, a dark blue suit, a thick folder held in both arms, one eyebrow up, lips closed", search: [drawing]}
 face-vigile: {show: "a drawn man of 40, Italian, short brown beard, a white police cap and a dark blue jacket, a small book open in one hand, the other hand up to say stop", search: [drawing]}
 face-giornalista: {show: "a drawn man of 34, Italian, short fair hair, round glasses, a light raincoat, a pencil behind his ear, a small notebook in his hand, already turned to go", search: [drawing]}
+face-professoressa: {show: "a drawn woman of 47, Italian, long brown hair with a pencil in it, a green jacket, a red pen in her hand, a strict look with a small smile", search: [drawing]}
+face-pubblicitario: {show: "a drawn man of 36, Italian, dark hair tied back, a white shirt and a thin yellow scarf, a small cup of coffee held up to the light, a smile that sells it", search: [drawing]}
