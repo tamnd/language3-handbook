@@ -193,7 +193,7 @@ A unit quotes 20 to 80 words and never changes one without saying so. Old words 
 - Mariano José de Larra, [El castellano viejo](https://es.wikisource.org/wiki/El_castellano_viejo): *el pan pan y el vino vino* (3), and [¿Quién es el público y dónde se le encuentra?](https://www.gutenberg.org/ebooks/67676) (17)
 - *Ahorita* in the [Diccionario de americanismos](https://www.asale.org/damer/ahorita): "dentro de un momento, más tarde" in sixteen countries, and "hace un rato" in Cuba, Puerto Rico, the Dominican Republic and Colombia (4)
 - Roberto Arlt, [El idioma de los argentinos](https://es.wikisource.org/wiki/El_idioma_de_los_argentinos): the man who can't write that he ate a sandwich (7)
-- Chiara Mazzitelli and Fuensanta Garrido, [Las variedades del español a través del doblaje cinematográfico](https://doi.org/10.19130/iifl.adel.7.2.2.2019.1549), 2019: the abstract. Look at the licence before you quote more than a line (8)
+- Chiara Mazzitelli and Fuensanta Garrido, [Las variedades del español a través del doblaje cinematográfico](https://doi.org/10.19130/iifl.adel.7.2.2019.1549), 2019: the abstract. Look at the licence before you quote more than a line (8)
 - Antonio de Nebrija, [prologue of the Gramática](https://es.wikisource.org/wiki/Primera_Gram%C3%A1tica_de_la_lengua_Castellana/0.01): *siempre la lengua fue compañera del imperio* (9)
 - Sor Juana Inés de la Cruz, [Respuesta a sor Filotea](https://es.wikisource.org/wiki/Respuesta_a_sor_Filotea_de_la_Cruz): on how to address the reader, and the close (14)
 - Horacio Quiroga, [Decálogo del perfecto cuentista](https://es.wikisource.org/wiki/Dec%C3%A1logo_del_perfecto_cuentista), rule ten (16)
@@ -202,7 +202,7 @@ A unit quotes 20 to 80 words and never changes one without saying so. Old words 
 
 **Found, but the passage isn't chosen or not read. Open them before the unit is written:**
 
-- Storni, *La caricia perdida* (5); Palma, [Neologismos y americanismos](https://es.wikisource.org/wiki/Neologismos_y_americanismos/Antecedentes) (6); Gutiérrez Nájera, [La novela del tranvía](https://www.textos.info/manuel-gutierrez-najera/la-novela-del-tranvia/pdf) (11); the Inca Garcilaso on the language, in the *Comentarios reales* (12); Quevedo, *Aguja de navegar cultos* (13)
+- Storni, [Al viento](https://es.wikisource.org/wiki/Al_viento), and not *La caricia perdida* as planned (5); Palma, [Neologismos y americanismos](https://es.wikisource.org/wiki/Neologismos_y_americanismos/Antecedentes) (6); Gutiérrez Nájera, [La novela del tranvía](https://www.textos.info/manuel-gutierrez-najera/la-novela-del-tranvia/pdf) (11); the Inca Garcilaso on the language, in the *Comentarios reales* (12); Quevedo, *Aguja de navegar cultos* (13)
 - Bécquer (19), Nervo (20), Unamuno's sonnet (21) and [San Manuel Bueno, mártir](https://es.wikisource.org/wiki/San_Manuel_Bueno,_m%C3%A1rtir) (26), Clorinda Matto (23), Rodó in [Parábolas](https://www.gutenberg.org/ebooks/79262) (25), Lorca's speech in Fuente Vaqueros (27), Cervantes (29), Gracián, [aphorism 105](https://es.wikisource.org/wiki/Or%C3%A1culo_manual_y_arte_de_prudencia/Aforismos_(101-125)) (30)
 - Machado's short lines on truth and on today (28, 31): check that they stand in a printed edition, and which year
 - Where *echar de menos* comes from (10): a dictionary of the academies, and no other story
@@ -221,6 +221,21 @@ If one can't be opened, the unit takes another text. No quote from memory.
 - **Inma** says *ahora voy* and goes home (4). She is always with *tú*. Her divorce isn't told yet: the joke of unit 3 about it goes past her.
 - **The film** of unit 4 is invented: a woman on a platform, and a hero who never comes. Its subtitle is *Ya voy*.
 - **For whom?** is the title of an exercise in 1, 2 and 3; in 4 it is *¿Cuándo es ahora?*
+
+## Set in units 5 to 10
+
+- **Dates.** Tuesdays: 8 February (5), 15 February (6), 22 February (7), 29 February (8), 7 March (9) and 14 March 2028 (10).
+- **The notices at the lift**: *SU ELEVADOR SE ENCUENTRA EN PROCESO DE RECUPERACIÓN* (5), *ESTIMADO USUARIO, ESTA PAUSA ES POR SU BIEN*, and from Monday 21 February a second one in a frame, *LA CAJA DUERME. GRACIAS POR SU SILENCIO.* (6), *ESTIMADÍSIMO USUARIO, LA CAJA SUEÑA CON USTED* (7), *CABE SEÑALAR QUE EL ELEVADOR NO HA SUFRIDO NINGUNA OTRA AVERÍA DESDE OCTUBRE* (8), *DISTINGUIDO USUARIO: SI BIEN NO SUBIMOS, CABE SEÑALAR QUE TAMPOCO BAJAMOS* (9), *QUERIDÍSIMO USUARIO: TAMBIÉN NOSOTROS LO ECHAMOS DE MENOS* (10).
+- **Bets.** The bets of 5 to 9 are as in the table. In 10 nobody bets.
+- **Clues so far.** Don Evaristo brings a new coffee pot and has sticking plasters on two fingers (5). He no longer goes out for lunch and has half a banana, and the owner of the building calls him *muy comprensivo* (6). His car is at the workshop, and he walks to the metro (8). He puts more water in the coffee, *que es más sano* (9). He asks who would take the plant if one had to travel, and says *Es un decir* (10). Nobody in the book points at any of them.
+- **The coffee pot** (5): four people think that they did it. He is the fifth, and only the plasters say so.
+- **The list** (6) has 412 words. *Manteca, jugo, zumo, elevador, ascensor, subir* are on it.
+- **Lautaro** is the baker of the earlier books, now 42. Hà knows him. The name of his roll is never printed (7).
+- **Delfina** has not said *ta* for thirteen years. She says it to Lautaro and then to her mother in Montevideo. She went away for two years. Number 214 is crossed out (7).
+- **Inma** is from Valladolid, and Delfina calls her accent Andalusian on purpose (7). *He estado casada* is the first word about it (9). She left a good man, a teacher, *con el plato en la mesa*. He writes each Christmas with one mistake, so that she answers, and she sends it back corrected (10). The word *divorcio* is still free for unit 11.
+- **The study** of unit 8 is real: Lopukhina and others, 2026. 127 British children, six weeks, both groups read better. The channel, the headline and the letters of eleven children are invented. Delfina put the truth in small print.
+- **The two editorials** of unit 9 are signed Clara Llano and Justo Tierra, and both are Hà. The town has no name. Doña Remedios, 86, keeps her sign *Aquí mero*.
+- **Rocío** calls from Madrid (10). Her cat died, and Hà said nothing on the telephone, and that helped.
 
 ## Not to do
 
