@@ -1,2 +1,0 @@
-- Added: Korean B2, book 2, units 1 to 6. The novel becomes a book, and a sheet of 1983 says whose room 4 is.
-- Fixed: Korean B2, unit 16, has the numbers of one-person households of 2025.

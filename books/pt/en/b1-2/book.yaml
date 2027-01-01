@@ -14,6 +14,8 @@ people:
   hai: {name: Hải, age: 28, voice: m2, about: "He is a mechanic from Cần Thơ in Vietnam. The Brazilians call him Raí. He has a job, a flat and a question that he has not answered."}
   thuy: {name: Dona Thủy, age: 55, voice: f4, about: "She is the mother of Hải and Hạnh, and the Brazilians call her Dona Tuí. She learns one Portuguese word in each unit and needs no more."}
   hanh: {name: Hạnh, age: 30, voice: f2, about: "She is the sister of Hải. When something is wrong, she says that it is nothing."}
+  marta: {name: Enfermeira Marta, age: 45, voice: f3, about: "She is a nurse at the health post. She has eleven questions, and she writes down what nobody says."}
+  iracema: {name: Iracema, age: 50, voice: f2, about: "She sells tickets at the bus station, and guides to countries that nobody asked for."}
   bia: {name: Bia, age: 10, voice: f1, about: "She has a new notebook, Case 4. She writes down what people want and what they say."}
   raimundo: {name: Raimundo, age: 70, voice: m1, about: "He was a river pilot. He asks three questions in one breath and thinks that the answer is he."}
   socorro: {name: Socorro, age: 63, voice: f3, about: "She cooks. She persuades people with soup, and it works."}

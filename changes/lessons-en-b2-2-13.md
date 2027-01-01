@@ -1,1 +1,0 @@
-- Added: units 13 to 18 of the sixth English course for Vietnamese speakers (B2, part 2), the end of level B2. A mother says something for the second time, a scene comes back out of the trash, and the last unit tests the whole level with twenty questions.

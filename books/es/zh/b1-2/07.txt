@@ -1,0 +1,73 @@
+Quả tim đập nhanh,… => 每个星期五晚上八点，心跳得很快
+khuyên và dặn với *usted*:… => 用 *usted* 给人建议和嘱咐：*siga caminando*, *deje de fumar*
+kể triệu chứng và hỏi… => 说出症状，把原因问出来
+tìm cách giải quyết… => 一步一步地想办法
+Cô ghi lại số điện… => 请您记下电话号码。
+Tôi không chịu thua. => 我不认输。
+Hãy báo trước. => 请提前告诉我。
+Ông đừng ký gì cả. => 您什么都别签。
+Ông Fermín, ông làm… => Fermín，你怎么了？
+Không sao. Quả tim… => 没什么。就是心跳得很快。
+đập => 跳动
+Bác có đau ngực không ạ? => 您胸口疼吗？
+ngực => 胸口
+Không. Nó chạy thôi. => 不疼。它就是在跑。
+Có lây không ạ? => 会传染吗？
+lây => 会传染的
+Ông có triệu chứng… => 你从什么时候起有这些症状的？
+triệu chứng => 症状
+Chỉ thứ Sáu thôi. Lúc… => 只有星期五。八点。
+Tám giờ thì chương… => 八点节目开始。
+Dị ứng với đài rồi! => 那是对电台过敏！
+dị ứng => 过敏
+Bác đi khám đi bác Fermín. => 您去看医生吧，Fermín 先生。
+Mai. => 明天。
+Mai họ mở cửa lúc chín… => 明天九点开门。我陪你去。
+đập (tim) => （心脏）跳动
+bác sĩ chuyên khoa => 专科医生
+mạch => 脉搏
+huyết áp => 血压
+xét nghiệm => 化验，检查
+thở => 呼吸
+kê đơn => 开药
+cách điều trị => 治疗
+xi-rô thuốc => 药水，糖浆
+khỏi bệnh => 病好了
+tái phát => 病又犯了
+hãy tiếp tục => 请继续
+đi bộ => 走路
+trong công viên => 在公园里
+Sau *siga* là *-ando,… => *siga* 后面用 *-ando, -iendo*。*deje de* 和 *vuelva a* 后面，动词用原形。
+Ông ngồi xuống và thở… => 请坐，慢慢呼吸。别说话。
+Tại vì... => 因为……
+Ông đừng nói. Mạch… => 别说话。脉搏正常。血压也正常。
+Ông Fermín! Thở đi! => Fermín！呼吸！
+Ối! Một trăm hai mươi.… => 哎哟！一百二十。太太也来了？
+Vâng. Bà ấy ở ngoài… => 来了。她在走廊里。
+Tôi hiểu rồi. Tim ông… => 我明白了。从什么时候起心跳成这样？
+Từ ba mươi năm nay. => 三十年了。
+Thế ba mươi năm trước… => 三十年前出了什么事？
+Tôi làm rơi một quả dừa. => 我把一个椰子掉在了地上。
+Ông nói ba mươi ba đi. => 您说“三十三”。
+Ba mươi ba. => 三十三。
+Tốt lắm. Câu này thì… => 很好。这一句您倒说得出来。我给您开另一句话。
+Una voz más larga.… => Una voz más larga. Escucha dos veces. (*Estornudar*：打喷嚏。)
+"Ông thở chậm thôi,… => “您慢慢呼吸，别说话。”
+"Ông bị triệu chứng… => “您从什么时候起有这些症状的？”
+"Ông cứ uống xi-rô… => “药水您继续喝，别再抽烟了。”
+Hai đôi giày => 两双鞋
+gấp => 对折
+làm phiền => 打扰
+Xin ông dò đài tiếp đi. => 请您继续听那个台。
+Dù tôi khỏi rồi, tôi… => 虽然我病好了，我还是走路。
+Đây là bác sĩ chuyên… => 她就是我信得过的那位专科医生。
+**Bác sĩ nghe ngực… => **医生一边听病人的胸口，一边说：*Diga treinta y tres*。** 选这个数，是因为里面 *r* 多，说起来胸腔会跟着震。
+
+@ core can 1, culture 1, exercise 7, mistake 1, next 1, note 1, p 4, pattern 1, real 1, recall 1, role 1, say 1, sources 1, step 6, story 1, talk 2, task 1, try 1, words 3, write 1
+
+@ mistake 1
+::: mistake
+no: Siga camina por el parque.
+why: 两个动词不能直接连起来。*siga* 后面用 *-ando, -iendo*。
+yes: Siga caminando por el parque.
+:::

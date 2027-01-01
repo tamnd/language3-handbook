@@ -1,1 +1,0 @@
-- Added: units 1 to 6 of the fourth Japanese book, "The wall in the north", level B1, for English speakers. A village with 38 houses invites Emma to paint the wall of its bath. Everybody says that her sketch is interesting, and nobody says more. Each morning a radish lies at her door, and each one is larger than the one before. Unit 6 has a test for units 1 to 5.
