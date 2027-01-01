@@ -1,0 +1,82 @@
+Greet for a long time,… => 打一个长长的招呼，聊聊习惯
+talk about what people… => 说大家平常都怎么做
+give advice without… => 给人提建议，又不伤人
+understand a letter… => 看懂一封信，了解另一种生活
+A hundred people stand… => 你和朋友之间隔着一百个人。
+The seller wants a… => 卖东西的要一百。你出四十。
+Everything turns when… => 你一站到墙上，什么都在转。
+You read the letter… => 你大声念信，好让大家都听见。
+Hello, Ama! We have… => 您好，阿玛！我们有个关于学校的问题。
+Kate, not at once!… => 凯特，别马上问！平常都是先问好。
+How did you sleep, Edith? => 您睡得好吗，伊迪丝？
+Well, thank you. And… => 很好，谢谢。您呢？您的孩子们、亲戚们，还有您家里的人都好吗？
+relative => 亲戚
+All well. And the people… => 都好。路上的人呢？
+They sweated and laughed.… => 他们又出汗又笑。山羊怎么样？
+Very well! She ate… => 好极了！它把我的伞吃了。伊迪丝，您的态度真好。
+attitude => 态度
+A rule that everybody… => 一条人人都遵守的规矩！真是太高兴了！
+respect => 尊重，遵守
+pleasure => 高兴，乐趣
+And ... when will we… => 那……我们什么时候谈学校的事？
+Now, my daughter. Twenty… => 现在，孩子。二十分钟过去了。谁着急，谁就得罪人。
+daughter => 女儿
+offend => 得罪，冒犯
+hospitality => 好客，热情招待
+a custom => 风俗
+an attitude => 态度
+patience => 耐心
+a pleasure => 高兴，乐趣
+a compliment => 夸奖的话
+a fork, knife or spoon => 餐具（刀、叉或勺）
+common, shared => 共同的，公用的
+nod => 点头
+bend, bow => 弯，低下
+chat => 聊天
+be amazed => 惊讶
+get used to => 习惯（某事）
+one => 人们
+usually does it => 平常会
+greet for long => 问候很久
+*Kutimas*: a habit.… => *Kutimas*：平常这样做。*Emas*：很容易就这样做。*Devus*：好建议。
+On which day were you… => 沃尔特，您是星期几出生的？
+On a Thursday. => 星期四。
+You always keep a chair… => 您总是给她留一把椅子。她还没开口，您就点头。
+I only want to be polite. => 我只是想有礼貌。
+Does she know? => 她知道吗？
+She knows everything. So no. => 她什么都知道。所以她不知道。
+We wait for twenty… => 我们等二十分钟，沃尔特。不等五十年。
+I have much patience. => 我很有耐心。
+That is not patience.… => 那不是耐心。那是害怕。
+fear => 害怕
+*Kn*, *kv*, *kl*: no… => *Kn*、*kv*、*kl*：前面和中间都不加元音。
+Your friend offends… => 你的朋友得罪了客人。给他提个建议。
+Thank a family for… => 有一家人热情招待了你。谢谢他们。
+Somebody praises your… => 有人夸你跳舞跳得好。接受他的夸奖。
+A letter from Edith => 伊迪丝的信
+interrupt => 打断
+stranger => 陌生人
+chew => 嚼
+porridge => 粥，糊
+portion => 一份
+full => 吃饱的
+bother => 使不自在，打扰
+*Legu la leteron denove*,… => *Legu la leteron denove*，两分钟。
+I heard the guests… => 我听见客人们在聊那个气味。
+The captain bent over… => 机长朝公用的盘子弯下腰。
+We got used to the… => 我们习惯了鼓声，也习惯了他的态度。
+The seller nodded and… => 卖东西的人点点头，把布给了我们。
+Woven voices => 织在一起的声音
+Felix Ameka, a linguist… => 语言学家 Felix Ameka 的母语是埃维语。他写过西非那种长长的问候：一个人先问孩子、亲戚和同路的人身体好不好，然后换另一个人问。埃维语里这种问候叫做*把声音织在一起*。
+name a habit => 说一个习惯
+give advice => 提建议
+thank a host => 感谢主人
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Mi kutimas al la bruo.
+why: 中文都说“习惯”，世界语有两个动词。*Kutimas* 后面是平常做的事。习惯了什么，要说 *kutimiĝis al*。
+yes: Mi kutimiĝis al la bruo.
+:::

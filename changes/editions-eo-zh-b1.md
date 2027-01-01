@@ -1,1 +1,2 @@
 - Added: Esperanto B1, book 1, for Chinese speakers, 18 units, as an edition of the English text.
+- Added: Esperanto B1, book 2, for Chinese speakers, 18 units, as an edition of the English text.
