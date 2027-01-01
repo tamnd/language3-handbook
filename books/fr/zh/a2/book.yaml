@@ -1,27 +1,28 @@
 name: fr-from-zh-a2
-target: fr
 learner: zh
-level: A2
-own_name: Français
+readings: own
 title: 写给中文读者的法语
 subtitle: 六个字母的名字
-state: draft
-cover: cover
-# The voices speak the French of France. Josette has the sound of Marseille, Awa that of Dakar, Monsieur Claes that of Brussels.
-narrator: helene
 about: "本书教今天法国人说的法语。马赛、比利时、瑞士和魁北克有什么不同，书里会注明。这是第二本，故事从 A1 结尾那场聚会的第二天早上讲起。马赛的老城区 Le Panier 是真的。印刷店、咖啡馆、那条街和所有人物都是虚构的。"
 people:
-  vy: {name: Vy, age: 26, voice: f1, about: "从越南顺化来，排铅字，现在是正式员工了。她以前什么都信，现在没有两个证人，她什么都不信。"}
-  josette: {name: Josette, age: 63, voice: f3, about: "印刷店的老板。问她从前什么样，她讲得很精彩。问她出了什么事，她就谈天气。"}
-  riri: {name: Riri, age: 71, voice: m1, about: "排字师傅，会拉手风琴。他现在一天说七个词。你问什么，他就答什么，多一个词也没有。"}
-  helene: {name: Hélène, age: 38, voice: f2, about: "她的咖啡馆就在印刷店对面。她学会了好好听，现在传话一字不差。这下更糟。"}
-  hugo: {name: Hugo, age: 18, voice: m2, about: "Josette 的外孙，骑自行车送货。从六月起他每天准时，而且逢人就说。"}
-  awa: {name: Awa, age: 34, voice: f4, about: "从达喀尔来的邮递员。她看见什么说什么，只说一遍。没听清，是你的事。"}
-  claes: {name: Monsieur Claes, age: 52, voice: m3, about: "布鲁塞尔人，在市场上卖奶酪。他有一张别人都没有的卡片。"}
-  haddad: {name: Monsieur Haddad, age: 45, voice: m3, about: "他的药店在 8 号。他认识很多朋友的朋友。"}
-  fanny: {name: Fanny, age: 24, voice: f4, about: "在港口附近卖鞋。她从不说哪双鞋不好。难看的，她就说“有意思”。"}
-  nadia: {name: Nadia, age: 29, voice: f4, about: "在布鲁塞尔一家酒店的前台上夜班。每个号码她只说一遍，而且从不说错。"}
-  samir: {name: Samir, age: 41, voice: m3, about: "夜班火车上的列车员。他有一张失物单，从来没见它空过。"}
-  aissatou: {name: Aïssatou, age: 61, voice: f3, about: "Awa 的妈妈，住在达喀尔，从前是老师。隔着手机屏幕，她什么都看得见，你藏起来的也看得见。"}
-  odile: {name: Odile, age: 67, voice: f3, about: "在市场上卖旧书。她的书比 Félix 的干净，每位顾客都听她这么说过。"}
-  felix: {name: Félix, age: 35, voice: m3, about: "在 Odile 旁边卖旧书，卖得更便宜。写得差的书，他都读了两遍。"}
+  vy: {about: "从越南顺化来，排铅字，现在是正式员工了。她以前什么都信，现在没有两个证人，她什么都不信。"}
+  josette: {about: "印刷店的老板。问她从前什么样，她讲得很精彩。问她出了什么事，她就谈天气。"}
+  riri: {about: "排字师傅，会拉手风琴。他现在一天说七个词。你问什么，他就答什么，多一个词也没有。"}
+  helene: {about: "她的咖啡馆就在印刷店对面。她学会了好好听，现在传话一字不差。这下更糟。"}
+  hugo: {about: "Josette 的外孙，骑自行车送货。从六月起他每天准时，而且逢人就说。"}
+  awa: {about: "从达喀尔来的邮递员。她看见什么说什么，只说一遍。没听清，是你的事。"}
+  claes: {about: "布鲁塞尔人，在市场上卖奶酪。他有一张别人都没有的卡片。"}
+  haddad: {about: "他的药店在 8 号。他认识很多朋友的朋友。"}
+  fanny: {about: "在港口附近卖鞋。她从不说哪双鞋不好。难看的，她就说“有意思”。"}
+  nadia: {about: "在布鲁塞尔一家酒店的前台上夜班。每个号码她只说一遍，而且从不说错。"}
+  samir: {about: "夜班火车上的列车员。他有一张失物单，从来没见它空过。"}
+  aissatou: {about: "Awa 的妈妈，住在达喀尔，从前是老师。隔着手机屏幕，她什么都看得见，你藏起来的也看得见。"}
+  odile: {about: "在市场上卖旧书。她的书比 Félix 的干净，每位顾客都听她这么说过。"}
+  felix: {about: "在 Odile 旁边卖旧书，卖得更便宜。写得差的书，他都读了两遍。"}
+  rochat: {about: "住在洛桑，从前是印刷店的顾客。她有八十八个盒子，一张纸也没扔过。"}
+  bruno: {about: "在视频里教手风琴。对他来说什么都容易。他从来没听过学生拉琴。"}
+  meteo: {about: "在电台播天气预报。每来一朵云，她都觉得过意不去。"}
+  costa: {about: "水管工，夜里干活。她问得很准。水管比顾客答得快。"}
+  machine: {about: "银行里的取款机。星期天只有它上班，它做什么都要说出来。"}
+  fabre: {about: "一个人坐在市政厅的柜台后面。她说 *nous*，指的是她自己。"}
+  simone: {about: "从前在店里排字，也写歌词。四十一年来她住在蒙特利尔，等着一个词。"}

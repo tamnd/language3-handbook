@@ -1,27 +1,28 @@
 name: fr-from-vi-a2
-target: fr
 learner: vi
-level: A2
-own_name: Français
+readings: own
 title: Tiếng Pháp cho người Việt
 subtitle: Cái tên có sáu chữ cái
-state: draft
-cover: cover
-# The voices speak the French of France. Josette has the sound of Marseille, Awa that of Dakar, Monsieur Claes that of Brussels.
-narrator: helene
 about: "Sách này dạy tiếng Pháp mà người Pháp nói ngày nay. Điều gì khác ở Marseille, hay ở Bỉ, Thuỵ Sĩ và Québec, sách ghi rõ. Đây là cuốn thứ hai: chuyện bắt đầu ngay buổi sáng sau bữa tiệc ở cuối cuốn A1. Khu phố cổ Le Panier của Marseille là có thật. Tiệm in, quán cà phê, con phố và mọi nhân vật là do chúng tôi nghĩ ra."
 people:
-  vy: {name: Vy, age: 26, voice: f1, about: "Cô quê ở Huế, làm thợ xếp chữ chì, và lần này là làm hẳn. Trước kia điều gì cô cũng tin. Bây giờ chưa có hai nhân chứng thì cô chưa tin."}
-  josette: {name: Josette, age: 63, voice: f3, about: "Tiệm in là của cô. Hỏi ngày xưa thế nào thì cô kể rất hay. Hỏi đã xảy ra chuyện gì thì cô nói sang thời tiết."}
-  riri: {name: Riri, age: 71, voice: m1, about: "Bác xếp chữ và chơi đàn accordéon. Bây giờ mỗi ngày bác nói bảy từ. Hỏi đúng điều gì, bác đáp đúng điều ấy, không thêm một từ."}
-  helene: {name: Hélène, age: 38, voice: f2, about: "Quán cà phê của chị ở ngay trước tiệm in. Chị đã học được cách nghe, và giờ chị nhắc lại đúng từng chữ. Thế còn tệ hơn."}
-  hugo: {name: Hugo, age: 18, voice: m2, about: "Cháu của Josette, đi xe đạp giao hàng. Từ tháng sáu cậu luôn đúng giờ, và gặp ai cậu cũng khoe."}
-  awa: {name: Awa, age: 34, voice: f4, about: "Chị quê ở Dakar, làm nghề đưa thư. Thấy gì chị nói nấy, đúng một lần. Nghe không kịp thì ráng chịu."}
-  claes: {name: Monsieur Claes, age: 52, voice: m3, about: "Chú là người Bruxelles, bán phô mai ở chợ. Chú có một tấm thiệp không ai khác có."}
-  haddad: {name: Monsieur Haddad, age: 45, voice: m3, about: "Hiệu thuốc của chú ở số 8. Chú quen rất nhiều bạn của bạn."}
-  fanny: {name: Fanny, age: 24, voice: f4, about: "Cô bán giày gần cảng và không chê đôi nào. Đôi nào xấu, cô gọi là thú vị."}
-  nadia: {name: Nadia, age: 29, voice: f4, about: "Cô trực đêm ở quầy lễ tân một khách sạn tại Bruxelles. Số nào cô cũng chỉ nói một lần, và nói đúng."}
-  samir: {name: Samir, age: 41, voice: m3, about: "Anh soát vé trên chuyến tàu đêm. Anh có một danh sách đồ thất lạc, và chưa bao giờ thấy nó trống."}
-  aissatou: {name: Aïssatou, age: 61, voice: f3, about: "Mẹ của Awa, sống ở Dakar, trước kia là cô giáo. Qua màn hình điện thoại bà thấy hết, kể cả thứ bạn giấu."}
-  odile: {name: Odile, age: 67, voice: f3, about: "Bà bán sách cũ ở chợ. Sách của bà sạch hơn sách của Félix, và khách nào bà cũng nói cho biết."}
-  felix: {name: Félix, age: 35, voice: m3, about: "Anh bán sách cũ ngay cạnh Odile, giá rẻ hơn. Cuốn nào dở, anh đọc hai lần."}
+  vy: {about: "Cô quê ở Huế, làm thợ xếp chữ chì, và lần này là làm hẳn. Trước kia điều gì cô cũng tin. Bây giờ chưa có hai nhân chứng thì cô chưa tin."}
+  josette: {about: "Tiệm in là của cô. Hỏi ngày xưa thế nào thì cô kể rất hay. Hỏi đã xảy ra chuyện gì thì cô nói sang thời tiết."}
+  riri: {about: "Bác xếp chữ và chơi đàn accordéon. Bây giờ mỗi ngày bác nói bảy từ. Hỏi đúng điều gì, bác đáp đúng điều ấy, không thêm một từ."}
+  helene: {about: "Quán cà phê của chị ở ngay trước tiệm in. Chị đã học được cách nghe, và giờ chị nhắc lại đúng từng chữ. Thế còn tệ hơn."}
+  hugo: {about: "Cháu của Josette, đi xe đạp giao hàng. Từ tháng sáu cậu luôn đúng giờ, và gặp ai cậu cũng khoe."}
+  awa: {about: "Chị quê ở Dakar, làm nghề đưa thư. Thấy gì chị nói nấy, đúng một lần. Nghe không kịp thì ráng chịu."}
+  claes: {about: "Chú là người Bruxelles, bán phô mai ở chợ. Chú có một tấm thiệp không ai khác có."}
+  haddad: {about: "Hiệu thuốc của chú ở số 8. Chú quen rất nhiều bạn của bạn."}
+  fanny: {about: "Cô bán giày gần cảng và không chê đôi nào. Đôi nào xấu, cô gọi là thú vị."}
+  nadia: {about: "Cô trực đêm ở quầy lễ tân một khách sạn tại Bruxelles. Số nào cô cũng chỉ nói một lần, và nói đúng."}
+  samir: {about: "Anh soát vé trên chuyến tàu đêm. Anh có một danh sách đồ thất lạc, và chưa bao giờ thấy nó trống."}
+  aissatou: {about: "Mẹ của Awa, sống ở Dakar, trước kia là cô giáo. Qua màn hình điện thoại bà thấy hết, kể cả thứ bạn giấu."}
+  odile: {about: "Bà bán sách cũ ở chợ. Sách của bà sạch hơn sách của Félix, và khách nào bà cũng nói cho biết."}
+  felix: {about: "Anh bán sách cũ ngay cạnh Odile, giá rẻ hơn. Cuốn nào dở, anh đọc hai lần."}
+  rochat: {about: "Bà sống ở Lausanne, từng là khách của tiệm. Bà có tám mươi tám cái hộp, và chưa bao giờ vứt một tờ giấy nào."}
+  bruno: {about: "Anh dạy đàn accordéon qua video. Với anh cái gì cũng dễ. Anh chưa bao giờ nghe học trò nào chơi."}
+  meteo: {about: "Cô đọc dự báo thời tiết trên đài. Có đám mây nào cô cũng lấy làm tiếc."}
+  costa: {about: "Cô là thợ sửa ống nước, làm việc ban đêm. Cô hỏi rất chính xác. Ống nước trả lời nhanh hơn khách."}
+  machine: {about: "Máy rút tiền ở ngân hàng. Chủ nhật chỉ có nó làm việc, và làm gì nó cũng nói ra."}
+  fabre: {about: "Cô ngồi ở quầy của toà thị chính, một mình. Cô nói *nous*, và ý là chính cô."}
+  simone: {about: "Ngày xưa cô xếp chữ ở tiệm và viết lời cho các bài hát. Bốn mươi mốt năm nay cô sống ở Montréal và đợi một từ."}
