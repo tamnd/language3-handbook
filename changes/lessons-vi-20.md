@@ -1,0 +1,1 @@
+- Added: Unit 1 of the second Vietnamese B2 book for English speakers: a novel without a cover, *biết là ... mà vẫn*, a letter that asks for something hard, and a promise that lasts until noon.
