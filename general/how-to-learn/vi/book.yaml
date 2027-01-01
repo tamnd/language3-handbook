@@ -1,6 +1,25 @@
 name: how-to-learn-vi
 title: Cách học một ngôn ngữ
+subtitle: Đọc một buổi tối, làm thử năm việc
 language: vi
 state: draft
-about: "Một cuốn sách ngắn cho người học ngoại ngữ, tự học hoặc học với giáo viên. Mỗi nhận định đều có nguồn, hoặc nói rõ đó là ý của chúng tôi."
-licence: "Nội dung theo giấy phép CC BY-NC-SA 4.0. Bản gốc ở github.com/tamnd/language3-handbook."
+about: "Những thử nghiệm nhỏ, lý do đằng sau, và kế hoạch cho ba mươi ngày đầu."
+licence: "Nội dung theo giấy phép CC BY-NC-SA 4.0. Bản gốc ở [github.com/tamnd/language3-handbook](https://github.com/tamnd/language3-handbook). Hình người là Notionists của Zoish, CC0 1.0. Các biểu tượng là Phosphor Icons, MIT."
+cover: [linh, hai, mai]
+people: {linh: en/linh, ruth: en/ruth, hai: pt/hai, mai: de/mai, anna: vi/anna, emma: ja/emma, mei: eo/mei}
+parts: {01-your-head: Cái đầu của bạn, 02-your-language: Ngôn ngữ của bạn, 03-your-month: Tháng của bạn, 04-the-ground: Cơ sở}
+labels:
+  try: Thử đi
+  why: Vì sao
+  tonight: Tối nay
+  easy: Món quà
+  hard: Chỗ khó
+  say: Nói luôn
+  week: Tuần đầu
+  key: Đáp án
+  answer: "Đáp án ở trang {n}."
+  page: "ở trang {n}"
+  page_title: "ở trang “{title}”"
+  ours: ý của chúng tôi
+  contents: Mục lục
+  edition: Bản
