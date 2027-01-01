@@ -1,0 +1,1 @@
+- Fixed: in Italian B1, book 1, unit 14, the word *fare finta di* no longer shows its last part as a sound, in all three versions.

@@ -1,0 +1,33 @@
+id: ja/face-ogawa-surprised
+file: face-ogawa-surprised.svg
+title: 'Notionists: Ogawa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ogawa: a man of 35 with black hair combed to the side, glasses and a tie, who is very polite on the telephone. The face is surprised.'
+  vi: 'Hình vẽ nét Ogawa: người đàn ông 35 tuổi, tóc đen chải lệch, đeo kính, thắt cà vạt, nói chuyện điện thoại rất lịch sự. Vẻ mặt ngạc nhiên.'
+  zh: Ogawa（线条画）：三十五岁的男人，黑发梳向一边，戴眼镜，系领带，打电话时非常客气。表情惊讶。
+people: 'no'
+language: ja
+role: face
+mood: surprised
+options:
+  hair: '35'
+  body: '19'
+  nose: '02'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: 08
+sha256: c8a1178ef1d1a2792a32eb5a44f85da8a7abe2e95e41fdd81728c83f71014241
+retrieved: '2027-01-01'

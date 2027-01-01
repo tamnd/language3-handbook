@@ -1,1 +1,0 @@
-- Fixed: Units 13 to 20 of the second Sindarin book (F2) and units 13 and 14 of the first one (F1) for English speakers, after a second reading. *Aníron beth!* is now the sentence for "I want a word!", with the soft form that Tolkien wrote. *Dadwen* is "going back", *tolothen* has its star, and the notes say where a meaning is only what readers see.

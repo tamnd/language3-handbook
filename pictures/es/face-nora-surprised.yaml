@@ -1,0 +1,32 @@
+id: es/face-nora-surprised
+file: face-nora-surprised.svg
+title: 'Notionists: Nora'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an open book; own drawing of a necklace
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nora: a woman of 40 with a black ponytail, a light jacket, a necklace and an open book. The face is surprised.'
+  vi: 'Hình vẽ nét Nora: người phụ nữ 40 tuổi, tóc đen buộc đuôi ngựa, áo khoác sáng màu, đeo dây chuyền, cầm cuốn sách mở. Vẻ mặt ngạc nhiên.'
+  zh: Nora（线条画）：四十岁的女人，黑色马尾，穿浅色外套，戴项链，拿着打开的书。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '39'
+  body: '07'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 30ba206f01be456a809cef92e12ba516caf7f43363fc571ef33f23b74e9598b4
+retrieved: '2027-01-01'

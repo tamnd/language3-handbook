@@ -1,6 +1,0 @@
-- Added: Unit 13 of the second Vietnamese B2 book for English speakers: *về thì về, còn ...*, five one-way tickets in a drawer, and the small print of a ticket read against the clock.
-- Added: Unit 14 of the second Vietnamese B2 book for English speakers: *nghĩa đen là ..., còn nghĩa bóng là ...*, a last sentence that cannot be translated, and page 213, the first page that is Anna's own.
-- Added: Unit 15 of the second Vietnamese B2 book for English speakers: *hay là ..., cho khỏi ...*, an engagement with six trays or eight, and hints that a polite guest must hear.
-- Added: Unit 16 of the second Vietnamese B2 book for English speakers: *suýt nữa ..., may mà ...*, an announcement at an airport, and a whole alley at the wrong door.
-- Added: Unit 17 of the second Vietnamese B2 book for English speakers: *thế mà* and *đành*, a speech without a paper, and the answer to *Con đi đâu đó?* after forty-eight years.
-- Added: Unit 18 of the second Vietnamese B2 book for English speakers: the test of the book, the last page of the novel, and the first word of a child. The story of the level ends here.

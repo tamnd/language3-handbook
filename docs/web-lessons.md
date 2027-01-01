@@ -67,7 +67,7 @@ Each block has a `kind`. It can have a `title` and a `track`. The kinds are the 
 | `pitch` | `rows` with `text`, `meaning`, `beats` and `heights`, 5 for high and 2 for low |
 | `say` | `text`: the instructions, and `rows`: lists of words |
 | `role` | `cards` with `name` and `items` |
-| `real` | `form` is `sign`, `menu`, `chat`, `ticket` or `note`. `title`, and `rows` with `text`, and `second` or `me` |
+| `real` | `form` is `sign`, `menu`, `chat`, `ticket` or `note`. `title`, and `rows` with `text`, and `second` or `me`. A row with `text \| word = meaning` has `glosses`, as in `talk` |
 | `write` | `text`: blocks, `start`, `example` |
 | `puzzle` | `text`, `rows` with `text` and `meaning` |
 | `picture`, `pictures` | `rows` with `picture` and `caption` |
