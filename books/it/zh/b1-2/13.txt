@@ -1,0 +1,69 @@
+A review, and a letter… => 一篇影评，和一封写给影评人的信
+say what I think of a film => 说出对一部电影的看法
+see what a critic likes, and why => 看懂影评人喜欢什么，为什么
+write back in clear,… => 写一封回信，句子清楚，前后相连
+It took three days. => 花了三天。
+They must have lost… => 他们大概把讲稿弄丢了。
+He asks me if I'm hungry. => 他问我饿不饿。
+Write it in capitals,… => 请您用大写字母写！（*il nome, Lei*）
+*"Il finale è improbabile."… => il finale = 结局; improbabile = 不太可能的
+improbable => 不太可能的，难以相信的
+*È la nona volta che lo leggi.* => la nona volta = 第九遍
+*E i cornetti bruciano.* => bruciare = 烧焦
+*La pioggia. "Il migliore attore… => il migliore = 最好的
+*La pioggia era vera, perciò… => perciò = 所以; recitare = 表演
+so, therefore => 所以，因此
+(reh-chehn-SYOH-neh) => (re-chen-SYO-ne)
+the review => 评论，影评
+(KREE-tee-koh) => (KRI-ti-ko)
+the critic => 评论家，影评人
+(pah-RAH-grah-foh) => (pa-RA-gra-fo)
+the paragraph => 段落
+(VEER-goh-lah) => (VIR-go-la)
+the comma => 逗号
+to praise => 称赞
+fair, objective => 客观的，公正的
+(eem-proh-BAH-bee-leh) => (im-pro-BA-bi-le)
+(fah-voh-REH-voh-leh) => (fa-vo-RE-vo-le)
+in favour => 赞成的
+against => 反对的
+to claim, to maintain => 坚持说，主张
+(ehs-PREE-meh-reh) => (es-PRI-me-re)
+to express => 表达
+in spite of => 尽管，不顾
+(pehr-CHOH) => (per-CHO)
+In spite of the rain, I… => 尽管下雨，我还是出门了。
+It was raining, so… => 那天下雨，所以我留下了。
+He laughs, while she cries. => 他在笑，她却在哭。
+I think it's a good film. => 我觉得这是一部好电影。
+I don't think the critic… => 我不觉得影评人看懂了。
+In my opinion he's wrong. => 依我看，他错了。
+*Secondo me* wants… => *Secondo me* 后面，动词照常变位就行。
+A comma is a short… => 逗号就是短短地换一口气，有时候还能救命。
+Four sentences => 四句话
+to correct => 改正
+*Wen si è voltata.… => voltarsi = 转过身
+In spite of the rain, we're… => 尽管下雨，我们还是出门。
+I don't think he's right. => 我不觉得他说得对。
+The critic praises… => 影评人称赞结局。
+Broken like a branch => 像树枝一样折断
+An Italian critic who… => 意大利影评人讨厌一部电影，不只是批评几句。那个动词叫 *stroncare*：把它折断，像暴风折断一根树枝。
+say what I think => 说出看法
+link two thoughts => 把两个意思连起来
+see a critic's view => 看懂影评人的观点
+
+@ core mistake 1, examples 2
+
+@ mistake 1
+::: mistake
+no: Nonostante la pioggia, ma esco.
+yes: Nonostante la pioggia, esco.
+why: 中文的“虽然”和“但是”成双成对。意大利语有了 *nonostante*，就不再说 *ma*。
+:::
+
+@ after examples 2
+::: mistake
+no: Non credo il critico capisce.
+yes: Non credo che il critico capisca.
+why: “我不觉得他懂”，中间什么也不用加。意大利语少不了 *che*，后面的动词也要变。
+:::

@@ -1,0 +1,70 @@
+Link your sentences,… => 把句子连起来，把误会说清楚
+link two sentences with… => 用对一个小词，连起两句话
+tell a mix-up, step by step => 一步一步讲清一场误会
+say what was already over when… => 说你到的时候，什么已经发生了
+A lady asks if seat… => 一位女士问八号座位有没有人。她背后有人说了一声 *No*，答的却是另一个问题。这下怎么办？
+The names at the end… => 电影结尾出现的那些名字。
+Everybody was holding… => 大家都屏住呼吸。
+If you hesitate, I'll… => 你要是犹豫，我就去了。（*tu*）
+Today is your birthday.… => 今天是你的生日，你满三十岁。
+*Ah, l'otto non è libero.… => libero = 空着的; pazienza! = 算了
+*Signora, aspetti!… => l'equivoco = 误会
+*Ma no, cara, piace a tutti.… => piace a tutti = 这个座位谁都喜欢
+*Però la signora ha sentito… => però = 可是; infatti = 果然; se ne va = 她走了
+(eh-KWEE-voh-koh) => (e-KWI-vo-ko)
+the mix-up => 误会
+(pah-TSYEHN-tsah) => (pa-TSIEN-tsa)
+patience; never mind => 耐心；算了
+to run after => 追赶
+to shout => 喊，叫
+to turn round => 转过身
+(SHOHK-koh) => (SHOK-ko)
+silly => 傻的
+(eem-bah-rahts-TSAHN-teh) => (im-ba-rat-TSAN-te)
+embarrassing => 让人尴尬的
+to realise => 意识到
+but, though => 可是，不过
+(een-VEH-cheh) => (in-VE-che)
+instead, on the other hand => 却，反而
+indeed, and it's true => 果然，的确
+(koh-MOON-kweh) => (ko-MUN-kwe)
+anyway => 不管怎样，反正
+(DOON-kweh) => (DUN-kwe)
+so, well then => 那么，好吧
+She's kind. Indeed,… => 她人很好。果然，她说了句“算了”。
+He wanted a seat. Instead… => 他想要一个座位，结果却丢了那位女士。
+He said "no", but not to her. => 他是说了“不”，可不是对她说的。
+Anyway, she'll be back… => 反正她明天还会来。
+*Infatti* proves it.… => *Infatti* 拿出证据。*Invece* 把话翻过来。*Comunque* 说到这里为止。
+*Infatti* only ever agrees. => 词典上说 *infatti* 是“事实上”，可它只能证明前一句。要说“其实不然”，用 *invece*。
+When I called, she… => 我打电话的时候，她已经出去了。
+*La prossima volta di' soltanto:… => di' = 你说; soltanto = 只
+*Io, invece, direi:… => direi = 我会说
+on one's knees => 跪下
+*E se cade, chi lo alza?* => chi lo alza? = 谁扶他起来？
+*Che sciocco! Aspetto un inverno,… => l'inverno = 冬天
+to order => 点（菜、饮料）
+Stop after the small… => 说完小词停一下，正好想一想下面怎么说。
+Six ladies => 六位女士
+the corner => 街角
+it was enough => 只要……就行了
+*L'aveva vista ogni sera,… => intero = 整个的; la risata = 笑声
+the mouth => 嘴
+I ran after the bus. => 我追着公交车跑。
+She's shy. He, on the… => 她很害羞。他却话很多。
+I realise that it's late. => 我发觉已经很晚了。
+When you called, I'd… => 你打电话来的时候，我已经出门了。（*tu*）
+Anyway, it was a mix-up. => 反正那是一场误会。
+Signora, and then? => *Signora*，然后呢？
+The Accademia della… => 秕糠学会（Accademia della Crusca）守护着意大利语。它的建议是：对差不多所有女性都称 *signora*，不管结没结婚。对很年轻的姑娘，它另有一个主意：客客气气地问她叫什么。
+link two sentences => 把两句话连起来
+say what was already over => 说什么事早已发生
+
+@ core mistake 1
+
+@ after mistake 1
+::: mistake
+no: Mi rendo conto l'errore.
+yes: Mi rendo conto dell'errore.
+why: 中文直接说“意识到错误”。意大利语中间少不了 *di*。
+:::

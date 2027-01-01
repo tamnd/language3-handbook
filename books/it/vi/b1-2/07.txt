@@ -1,0 +1,66 @@
+Stand between two people,… => Đứng giữa hai người, chuyển lời cho cả hai
+report a sentence,… => thuật lại một câu nói, một câu hỏi, một lời sai bảo
+help two people who… => giúp hai người không có chung thứ tiếng nào
+decide what to pass… => chọn điều nên chuyển, điều nên bỏ qua
+I've discovered a detail. => Tôi đã phát hiện ra một chi tiết.
+We drank to Nico. => Chúng tôi đã nâng cốc chúc mừng Nico.
+Tell her! (*tu*) => Nói cho cô ấy đi! (*tu*)
+Coffee without sugar is ... => Cà phê không đường thì ...
+*Benvenuto! Subito! Wen,… => chiedigli se = hỏi ông xem có ... không
+to translate => dịch
+to point at => chỉ vào
+the gesture => cử chỉ
+the broth => nước dùng, canh
+(trah-DOOR-reh) => (tra-ĐUR-rê)
+the translator, who writes => người dịch, làm việc với chữ viết
+l'interprete, *m* or *f* => l'interprete, *m* hoặc *f*
+(een-TEHR-preh-teh) => (in-TER-prê-tê)
+the interpreter, who speaks => người phiên dịch, làm việc với lời nói
+the mother tongue => tiếng mẹ đẻ
+the dialect => phương ngữ, tiếng địa phương
+the meaning => ý nghĩa
+(JEHS-toh) => (JEX-tô)
+with gestures => bằng cử chỉ, ra dấu
+the grandchild, also… => cháu, kể cả cháu gọi bằng cô, dì, chú, bác
+thin => gầy, ốm
+salty => mặn
+he says => ông nói
+that => rằng
+he's hungry => ông đói
+"Ho fame" becomes *ha… => “Ho fame” đổi thành *ha fame*, vì người đói là ông. Lời sai bảo thì dùng *di*.
+*Dice che il brodo è ... interessante.* => interessante = hay, thú vị
+*Salato! Digli che sua… => sua nipote = cháu gái ông
+*Questo non lo traduco.* => non lo traduco = câu này tôi không dịch
+same => cùng một, giống hệt
+Small words have no… => Từ nhỏ không có sức nặng. Đọc lướt cho nó dính vào từ sau.
+What one doesn't translate => Những điều không ai dịch
+kindness => sự tử tế, lời lẽ dịu dàng
+*Wen stava in mezzo e traduceva,… => stare in mezzo = đứng ở giữa; diventare = trở nên
+*"Il dolce è finito", ha detto Carmela.… => mettere giù = đặt xuống; la forchetta = cái nĩa
+*Non era vero. E Wen è diventata… => è diventata rossa = cô đỏ mặt
+He says he's tired. => Ông nói ông mệt.
+She's asking if the… => Cô ấy hỏi canh có mặn không.
+He's telling me to wait. => Ông bảo tôi đợi.
+Ask him where he lives! (*tu*) => Hỏi xem ông sống ở đâu đi! (*tu*)
+A book of hands => Cuốn sách về những bàn tay
+Canon Andrea de Jorio… => Cha Andrea de Jorio muốn hiểu những hình người trên bình cổ. Thế là ông ngồi ngắm bàn tay của bà con láng giềng ở Naples. Cuốn sách của ông về cử chỉ ra đời năm 1832.
+Internet Archive, [the… => Internet Archive, [cuốn sách năm 1832](https://archive.org/details/lamimicadegliant00jori); Wikipedia, [Andrea de Jorio](https://it.wikipedia.org/wiki/Andrea_de_Jorio).
+pass on a question => chuyển một câu hỏi
+pass on an order => chuyển một lời sai bảo
+help two people to talk => giúp hai người nói chuyện với nhau
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Mi chiede che ho fame.
+yes: Mi chiede se ho fame.
+why: Ta hay nói “hỏi là tôi có đói không”. Chữ “là” ấy không phải *che*. Câu hỏi có hay không thì dùng *se*.
+:::
+
+@ after mistake 1
+::: mistake
+no: Mi dice aspetto.
+yes: Mi dice di aspettare.
+why: “Ông bảo tôi đợi” chẳng cần chữ nối. Tiếng Ý cần *di*.
+:::

@@ -1,0 +1,69 @@
+Who tells whom, and… => 谁告诉谁，还有什么不说
+say who tells what to whom => 说清楚谁把什么告诉谁
+say what I hope and want => 说出自己的希望和要求
+follow a talk beside me => 听懂旁边的人在聊什么
+In spite of the rain,… => 尽管下雨，我们还是出门。
+I don't think he's right. => 我不觉得他说得对。
+Money? We've only got… => 钱？我们只有十欧元。
+He's probably hungry. => 他大概饿了。
+*Dov'è la lista? Voglio che… => me la legga = 把它念给我听
+the register => 登记册，成绩册
+*E chi ce lo dice, allora?* => ce lo dice = 告诉我们
+*Ve lo dico adesso. Promosso!… => ve lo dico = 我告诉你们; promosso = 升级了
+moved up a class => 升级的，考过的
+proud => 自豪的
+(boh-CHAH-toh) => (bot-CHA-to)
+kept down => 留级的
+(pah-JEHL-lah) => (pa-JEL-la)
+the school report => 成绩单
+(MEH-dyah) => (ME-dia)
+the average => 平均分
+the school subject => 科目
+the classmate => 同班同学
+l'insegnante, *m* or *f* => l'insegnante, *m* 或 *f*
+(een-seh-NYAHN-teh) => (in-se-NIAN-te)
+the teacher => 老师
+progress => 进步
+(ohr-goh-LYOH-zoh) => (or-go-LIO-zo)
+to deserve => 值得，配得上
+Will you read it to me? => 你念给我听好吗？
+I'll explain it to… => 我来给你们讲讲。
+Ask him! Ask her! => 问他！问她！
+Don't tell him! => 别告诉他！
+With an order both… => 命令句里，两个小词都挂在动词后面。
+I hope you pass. => 我希望你能升级。
+I hope I pass. => 我希望自己能升级。
+I want Nico to read it. => 我要 Nico 来念。
+One person: *di*. Two: *che*. => 一个人用 *di*，两个人用 *che*。
+*Te ne leggo metà.* => metà = 一半
+*Chi è? Diccelo!* => diccelo! = 告诉我们！
+*Non ve lo dico. Chiedeteglielo.* => chiedeteglielo = 你们自己去问
+*Gli* is one soft sound.… => *Gli* 只是一个软软的音。重音留在动词上。
+A report for everybody => 人人都有成绩单
+the grown-up => 成年人
+*Rocco: pazienza, quattro.… => la puntualità = 守时; assente = 缺席
+*"Fermo!", ha gridato Nico.… => fermo! = 停！
+*Tutti l'hanno guardato. Nico,… => difendere = 保护
+I'll read it to you.… => 我念给你听。（*il tema, tu*）
+Don't tell him! (*il… => 别告诉他！（*il voto, tu*）
+I want you to be happy. (*tu*) => 我希望你幸福。（*tu*）
+No list on the door => 校门口没有名单
+Marks now wait in an… => 现在分数都在电子成绩册里，只有学生和家里人能看。不是毕业班的话，全班只看得到 *ammesso* 或者 *non ammesso*：升级，或者不升级。这事还没人告诉姑姑姨妈们。
+say who tells whom => 说谁告诉谁
+say what I hope => 说出希望
+
+@ core exercise 6, mistake 1
+
+@ after exercise 3
+::: mistake
+no: Lo ti dico domani.
+yes: Te lo dico domani.
+why: 中文说“把它告诉你”，先事后人。意大利语先人后事，而且 *ti* 在 *lo* 前面变成 *te*。
+:::
+
+@ mistake 1
+::: mistake
+no: Voglio Nico legge il tema.
+yes: Voglio che Nico legga il tema.
+why: “我要 Nico 念”，两个人直接连着说。意大利语中间要有 *che*，*legge* 也变成 *legga*。
+:::

@@ -1,0 +1,66 @@
+Stand between two people,… => 站在两个人中间，替他们传话
+report a sentence,… => 转述一句话、一个问题、一个吩咐
+help two people who… => 帮助两个没有共同语言的人
+decide what to pass… => 决定哪些话要传，哪些话不传
+I've discovered a detail. => 我发现了一个细节。
+We drank to Nico. => 我们为 Nico 干了杯。
+Tell her! (*tu*) => 告诉她！（*tu*）
+Coffee without sugar is ... => 不加糖的咖啡是……
+*Benvenuto! Subito! Wen,… => chiedigli se = 问问他是不是……
+to translate => 翻译
+to point at => 指着
+the gesture => 手势
+the broth => 清汤
+(trah-DOOR-reh) => (tra-DUR-re)
+the translator, who writes => 笔译，翻译文字的人
+l'interprete, *m* or *f* => l'interprete, *m* 或 *f*
+(een-TEHR-preh-teh) => (in-TER-pre-te)
+the interpreter, who speaks => 口译，翻译说话的人
+the mother tongue => 母语
+the dialect => 方言
+the meaning => 意思
+(JEHS-toh) => (JES-to)
+with gestures => 用手势，比划着
+the grandchild, also… => 孙子女、外孙子女，也指侄子、外甥
+thin => 瘦的
+salty => 咸的
+he says => 他说
+that => （连接词）
+he's hungry => 他饿了
+"Ho fame" becomes *ha… => “Ho fame” 变成 *ha fame*，因为饿的是他。转述吩咐用 *di*。
+*Dice che il brodo è ... interessante.* => interessante = 有意思
+*Salato! Digli che sua… => sua nipote = 他的外孙女
+*Questo non lo traduco.* => non lo traduco = 这句我不翻
+same => 同样的
+Small words have no… => 小词没有分量，轻轻带过，连到下一个词上去。
+What one doesn't translate => 没有翻译出来的话
+kindness => 和气，亲切
+*Wen stava in mezzo e traduceva,… => stare in mezzo = 夹在中间; diventare = 变得
+*"Il dolce è finito", ha detto Carmela.… => mettere giù = 放下; la forchetta = 叉子
+*Non era vero. E Wen è diventata… => è diventata rossa = 她脸红了
+He says he's tired. => 他说他累了。
+She's asking if the… => 她问汤咸不咸。
+He's telling me to wait. => 他叫我等一等。
+Ask him where he lives! (*tu*) => 问问他住在哪儿！（*tu*）
+A book of hands => 一本写手的书
+Canon Andrea de Jorio… => 教士 Andrea de Jorio 想弄懂古代花瓶上的人在做什么，就去观察那不勒斯街坊们的手。他写手势的那本书 1832 年出版。
+Internet Archive, [the… => Internet Archive：[1832 年的那本书](https://archive.org/details/lamimicadegliant00jori)；维基百科：[Andrea de Jorio](https://it.wikipedia.org/wiki/Andrea_de_Jorio).
+pass on a question => 转述一个问题
+pass on an order => 转述一个吩咐
+help two people to talk => 帮两个人谈话
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Mi chiede ho fame.
+yes: Mi chiede se ho fame.
+why: 中文说“他问我饿不饿”，“饿不饿”本身就是问句。意大利语要用 *se* 把它引出来。
+:::
+
+@ after mistake 1
+::: mistake
+no: Mi dice che aspetto.
+yes: Mi dice di aspettare.
+why: 第一句的意思是“他说我在等”。“他叫我等”要用 *di*。
+:::

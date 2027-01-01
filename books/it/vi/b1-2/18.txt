@@ -1,0 +1,62 @@
+The night of San Lorenzo,… => Đêm San Lorenzo, và bài tự kiểm tra trình độ
+read the end of a long story => đọc đoạn kết của một câu chuyện dài
+tell what happens after the end => kể chuyện gì xảy ra sau đoạn kết
+test myself on the… => tự kiểm tra lại cả quyển sách
+The more you wait,… => Bạn càng đợi thì càng khó. (*tu*)
+Will you lend me a… => Bạn cho tôi mượn một cái ghế nhé? (*tu*)
+She must have got off… => Chắc cô ấy xuống ở Foggia rồi.
+Here the olives are… => Ở đây người ta ăn ô liu nóng.
+*Arriverà. Eccone un altro!* => eccone un altro = lại thêm một người
+the young man => chàng trai trẻ
+(kah-DEHN-teh) => (ka-ĐEN-tê)
+the shooting star => sao băng
+(deh-zee-DEH-ryoh) => (đê-zi-ĐE-riô)
+the wish => điều ước
+the universe => vũ trụ
+to flow, to go by => chảy, trôi qua
+the blanket => cái chăn, cái mền
+to whisper => nói thầm, thì thầm
+to come nearer => lại gần
+(PYEH-dee) => (PIE-đi)
+on one's feet => đứng
+to be moved => xúc động
+to introduce oneself => tự giới thiệu
+Ask her before it's late. => Hỏi bà ấy đi, trước khi quá muộn.
+She must have missed… => Chắc bà ấy lỡ xe buýt rồi.
+It took forty-eight years. => Phải mất bốn mươi tám năm.
+*Silenzio! Si comincia.* => si comincia = bắt đầu rồi
+The words are the same.… => Chữ vẫn là chữ ấy. Chỉ có câu hỏi là lên giọng ở cuối.
+The second one => Chỗ thứ hai
+*Undici persone avevano chiesto,… => il miracolo = phép lạ
+*Poi la luce si è spenta.… => vuota = trống
+*Qualcuno si è avvicinato,… => nel buio = trong bóng tối
+In spite of the heat,… => Mặc trời nóng, tôi vẫn ở lại.
+She asks if it's free.… => Bà ấy hỏi chỗ này có trống không. (*il posto*)
+I'd like to introduce myself. => Tôi xin tự giới thiệu.
+Two nights late => Trễ hai đêm
+On 10 August Italians… => Đêm 10 tháng Tám, người Ý ngước lên trời, thấy sao băng nào cũng ước một điều. Họ gọi nó là *lacrima di San Lorenzo*, giọt nước mắt của thánh Lorenzo. Hai trăm năm trước, đó đúng là đêm đẹp nhất. Bây giờ đêm đẹp nhất là 12. Chưa ai báo cho các điều ước.
+follow a talk and the radio => nghe hiểu người bên cạnh và đài
+see a writer's view => hiểu quan điểm của người viết
+read a long story => đọc một câu chuyện dài
+help two people to talk => giúp hai người nói chuyện với nhau
+plan and solve => lên kế hoạch và gỡ rối
+talk about a choice => nói về một lựa chọn
+give a talk => phát biểu trước mọi người
+give reasons => nêu lý do
+write a polite mail => viết một lá thư lịch sự
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Mi avvicino il palco.
+yes: Mi avvicino al palco.
+why: “Lại gần sân khấu” không có gì ở giữa. *Avvicinarsi* thì cần *a*.
+:::
+
+@ after mistake 1
+::: mistake
+no: Permette? Presento: sono Vito.
+yes: Permette? Mi presento: sono Vito.
+why: “Xin giới thiệu, tôi là Vito” nghe đã đủ. Tiếng Ý mà thiếu *mi* thì người ta còn chờ xem bạn giới thiệu ai.
+:::

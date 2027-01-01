@@ -1,0 +1,70 @@
+A song in the past… => 一首歌，用的是书里的过去时
+read a song in the… => 读懂一首用书面过去时写的歌
+follow the radio when… => 听懂电台介绍一首歌
+write a few lines that rhyme => 写几句押韵的歌词
+I'll read it to you.… => 我念给你听。（*il tema, tu*）
+I want you to be happy. (*tu*) => 我希望你幸福。（*tu*）
+He must have forgotten… => 他大概全忘了。
+the evening when I met her => 我认识她的那个晚上
+*In cabina sono quarantuno.… => la cabina = 放映室; il proiettore = 放映机
+*Un ventilatore? Subito!… => il ventilatore = 电风扇
+*È il tubo nove. Se lo giro… => girare = 拧; la nota = 音
+*Ma questo è un ritmo!… => il ritmo = 节奏; ci vogliono = 需要
+*Non sulla morte, La prego.* => la morte = 死亡
+(STROH-fah) => (STRO-fa)
+the verse => （歌或诗的）一段，主歌
+the chorus => 副歌
+the line of a song or poem => 一行歌词，一行诗
+the rhyme => 韵
+the rhythm => 节奏
+(meh-loh-DEE-ah) => (me-lo-DI-a)
+the melody => 旋律
+(kohm-POHR-reh) => (kom-POR-re)
+to compose => 作曲，创作
+to dedicate => 献给
+in tune => 唱得准的
+to sing out of tune => 跑调
+the choir => 合唱团
+to sit down => 坐下
+the electric fan => 电风扇
+she => 她
+smiled => 微微一笑
+and asked for => 要了
+a seat => 一个座位
+Still only to read… => 这个时态还是只用来读、用来唱。自己讲的时候，说 *ha sorriso*。
+*Per una signora. Ci vorrebbe… => ci vorrebbe = 最好有
+Hold the vowel, then… => 元音先拖一拖，再把双辅音用力打出来。
+The night of the chorus => 唱副歌的那一夜
+*Quella sera nessuno poteva dormire,… => vennero = 他们来了
+*Il conte cantò le strofe,… => cantò = 他唱了; morì = 他死了
+*Alla prima strofa il bar… => capì = 明白了; disse = 说了
+*Il ritornello lo cantarono… => in quaranta = 四十个人一起; aprì = 张开; uscì = 出来
+*"Com'è triste!", disse… => commossa = 感动的; fece = 做了
+*Nessuno rispose. Sentirono… => rispose = 回答; sentirono = 他们听见
+*"Non lo so", disse il conte.… => dipendere da = 取决于
+She came, and nobody smiled. => 她来了，谁也没笑。
+I dedicate it to you.… => 这首歌献给你。（*la canzone, tu*）
+He's composed a melody. => 他写了一段旋律。
+Please sit down! (*Lei*) => 请坐！（*Lei*）
+The great torment => 天大的折磨
+The song that follows… => 有一种歌，整个夏天从这片海滩追你到那片海滩，叫 *tormentone*，天大的折磨。到了十月你才发现，歌词你一个字都没忘。
+Treccani, [Tormentone](https://www.treccani.it/vocabolario/tormentone/);… => Treccani：[Tormentone](https://www.treccani.it/vocabolario/tormentone/)；Romanica Cracoviensia：[2020 年的一篇文章](https://ejournals.eu/pliki_artykulu_czasopisma/pelny_tekst/edf94182-03c8-4392-9fa5-b1f597974cca/pobierz)。
+read a tale of long ago => 读懂从前的故事
+say who it's for => 说这是献给谁的
+talk about a song => 聊一首歌
+
+@ core mistake 1, words 2
+
+@ mistake 1
+::: mistake
+no: Lei venne e ha sorriso.
+yes: Lei venne e sorrise.
+why: 中文一个“了”就讲完了过去。意大利语有书里的过去和嘴上的过去，一个故事里只选一种。
+:::
+
+@ after words 2
+::: mistake
+no: La canzone manca un verso.
+yes: Alla canzone manca un verso.
+why: “这首歌缺一句”，中文的主语是歌。意大利语的主语是那一句，歌的前面要加 *a*。
+:::

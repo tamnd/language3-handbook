@@ -1,0 +1,69 @@
+A review, and a letter… => Một bài phê bình, và thư gửi người viết
+say what I think of a film => nói mình nghĩ gì về một bộ phim
+see what a critic likes, and why => hiểu nhà phê bình thích gì, và vì sao
+write back in clear,… => viết trả lời bằng những câu rõ ràng, có nối với nhau
+It took three days. => Phải mất ba ngày.
+They must have lost… => Chắc họ làm mất bài phát biểu rồi.
+He asks me if I'm hungry. => Anh ấy hỏi tôi có đói không.
+Write it in capitals,… => Xin bà viết chữ in hoa! (*il nome, Lei*)
+*"Il finale è improbabile."… => il finale = đoạn kết; improbabile = khó tin
+improbable => khó xảy ra, khó tin
+*È la nona volta che lo leggi.* => la nona volta = lần thứ chín
+*E i cornetti bruciano.* => bruciare = cháy
+*La pioggia. "Il migliore attore… => il migliore = hay nhất
+*La pioggia era vera, perciò… => perciò = cho nên; recitare = diễn
+so, therefore => cho nên, vì thế
+(reh-chehn-SYOH-neh) => (rê-chên-XIÔ-nê)
+the review => bài phê bình, bài điểm phim
+(KREE-tee-koh) => (KRI-ti-kô)
+the critic => nhà phê bình
+(pah-RAH-grah-foh) => (pa-RA-gra-phô)
+the paragraph => đoạn văn
+(VEER-goh-lah) => (VIR-gô-la)
+the comma => dấu phẩy
+to praise => khen, ca ngợi
+fair, objective => khách quan, công bằng
+(eem-proh-BAH-bee-leh) => (im-prô-BA-bi-lê)
+(fah-voh-REH-voh-leh) => (pha-vô-RÊ-vô-lê)
+in favour => ủng hộ, tán thành
+against => phản đối
+to claim, to maintain => cho rằng, khẳng định
+(ehs-PREE-meh-reh) => (êx-PRI-mê-rê)
+to express => bày tỏ, diễn đạt
+in spite of => mặc, bất chấp
+(pehr-CHOH) => (pêr-CHO)
+In spite of the rain, I… => Mặc trời mưa, tôi vẫn đi ra ngoài.
+It was raining, so… => Trời mưa, nên tôi ở lại.
+He laughs, while she cries. => Anh ấy cười, còn cô ấy khóc.
+I think it's a good film. => Tôi nghĩ đó là một bộ phim hay.
+I don't think the critic… => Tôi không nghĩ là nhà phê bình hiểu.
+In my opinion he's wrong. => Theo tôi thì ông ấy sai.
+*Secondo me* wants… => Sau *Secondo me* thì động từ cứ để như thường.
+A comma is a short… => Dấu phẩy là một hơi thở ngắn, và có khi cứu được một mạng người.
+Four sentences => Bốn câu
+to correct => sửa lỗi
+*Wen si è voltata.… => voltarsi = quay lại
+In spite of the rain, we're… => Mặc trời mưa, chúng tôi vẫn đi.
+I don't think he's right. => Tôi không nghĩ là ông ấy đúng.
+The critic praises… => Nhà phê bình khen đoạn kết.
+Broken like a branch => Gãy như một cành cây
+An Italian critic who… => Nhà phê bình Ý mà ghét một bộ phim thì không chỉ chê. Động từ là *stroncare*: ông bẻ gãy nó, như cơn bão bẻ một cành cây.
+say what I think => nói mình nghĩ gì
+link two thoughts => nối hai ý với nhau
+see a critic's view => hiểu ý nhà phê bình
+
+@ core mistake 1, examples 2
+
+@ mistake 1
+::: mistake
+no: Nonostante la pioggia, ma esco.
+yes: Nonostante la pioggia, esco.
+why: Ta nói “tuy mưa nhưng tôi vẫn đi”, đủ một cặp. Tiếng Ý đã có *nonostante* thì bỏ *ma*.
+:::
+
+@ after examples 2
+::: mistake
+no: Penso il film è bello.
+yes: Penso che il film sia bello.
+why: “Tôi nghĩ phim hay” không cần chữ nối. Tiếng Ý không bỏ *che* được, và sau *penso che* thì *è* thành *sia*.
+:::
