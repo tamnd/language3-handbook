@@ -1,0 +1,1 @@
+- Added: Portuguese B1, book 1, is now complete in two more languages: units 13 to 18 for Vietnamese speakers, and units 7 to 18 for Chinese speakers.
