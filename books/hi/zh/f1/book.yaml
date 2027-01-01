@@ -1,0 +1,27 @@
+name: hi-from-zh-f1
+target: hi
+learner: zh
+level: F1
+own_name: हिंदी
+title: 写给中文读者的印地语
+subtitle: 婚礼前的二十块招牌
+state: draft
+cover: cover
+narrator: naina
+people:
+  tara: {name: तारा, age: 22, voice: f1, about: "塔拉，从英国莱斯特来帮外公画招牌。她画什么都要多添一点：一笔、一个点、一朵花。她在电话里跟外公说，自己会写印地文。其实她一个字母也不认识。"}
+  nana: {name: नाना, age: 73, voice: m2, about: "塔拉的外公，整条街的招牌都是他画的。他的手如今会抖。他从来不把话说明白，只说 *बाद में*，“以后再说”。"}
+  naina: {name: नैना, age: 66, voice: f3, about: "奈娜，在街对面开店，在白布上绣白花。什么事她都答 *ठीक है*，“行”，哪怕什么都不行。"}
+  bablu: {name: बबलू, age: 24, voice: m1, about: "巴布鲁，卖茶的小伙子。什么消息他都第一个说，常常说得太早：事情还没发生呢。"}
+  munna: {name: मुन्ना, age: 45, voice: m3, about: "穆纳，卖芒果的。不管你问什么，他都以为你在问芒果。"}
+  samosa: {name: समोसे वाला, age: 50, voice: m3, about: "卖三角炸饺的，两个 20 卢比。油锅吵，街上也吵。听见两个数，他只信大的那个。"}
+  naai: {name: नाई, age: 40, voice: m3, about: "理发师。一把椅子，一面镜子，一双快手。你说 *थोड़ा*，“一点点”，他当成命令。"}
+  darzii: {name: दर्ज़ी, age: 60, voice: m3, about: "老裁缝。他从不说“不”，只说“明天”，还专门挂了一块牌子替他说。"}
+  teacher: {name: टीचर, age: 35, voice: f2, about: "音乐老师。她从早唱到晚，这星期还下厨了。"}
+  bachchaa: {name: बच्चा, age: 8, voice: f3, about: "一年级的小学生。字母他全认识，还给塔拉改作业。"}
+  band: {name: बैंड वाला, age: 35, voice: m3, about: "婚礼乐队的鼓手。他说，整个乐队都是他的兄弟。"}
+  shaayar: {name: शायर, age: 55, voice: m3, about: "诗人。每个字他都很严肃，直到他看见那头狮子。"}
+  sunaar: {name: सुनार, age: 50, voice: m3, about: "金匠。他卖戒指，可他守不住秘密。"}
+  rikshaa1: {name: रिक्शा वाला, age: 40, voice: m3, about: "三轮车夫。他太客气，结果哪儿也到不了。"}
+  rikshaa2: {name: दूसरा रिक्शा वाला, age: 45, voice: m2, about: "另一位三轮车夫。他更客气。"}
+  doctor: {name: डॉक्टर, age: 45, voice: f2, about: "一位好医生。她写的字，谁也看不懂。"}
