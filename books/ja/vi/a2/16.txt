@@ -71,7 +71,7 @@ these signs => chữ này
 read => đọc
 are hard to => khó
 Cut off the last *い*… => Bỏ *い* hoặc *ます* ở cuối, như trước *そう*. *やすい* ở đây là “dễ”, không phải “rẻ”.
-*(The coffee is very… => (Cà phê rất ngon.) このコーヒーは、おいしすぎます。
+*(The coffee is very… => (Cà phê rất ngon.) おいしすぎます。
 *すぎる*: something is… => *すぎる* là có gì đó không ổn. Chỉ khi đùa nó mới là lời khen, như “ngon quá thể”.
 What is wrong? => Không ổn ở đâu?
 The bag: 20 kilos. => Cái túi: 20 cân.
@@ -171,6 +171,7 @@ Try one thing that… => Thử một món bạn chưa ăn bao giờ. Kể cho ai
 say what is hard to do => nói việc gì khó làm
 try something out => xin làm thử
 November. Emma tells… => Tháng mười một. Emma kể cho Haru một câu về nhà tắm. Chị cứ tưởng cậu biết từ mấy tuần trước rồi.
+*{料理|りょうり}する = cook* => {料理|りょうり}する = nấu ăn
 
 @ core say 1
 

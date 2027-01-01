@@ -166,6 +166,7 @@ say what I make others do => nói mình bắt người khác làm gì
 *{工事|こうじ} = building work* => {工事|こうじ} = công trình sửa chữa
 *{働|はたら}きます = work* => {働|はたら}きます = làm việc
 *{持|も}っています = have, hold* => {持|も}っています = đang cầm, có
+*{頼|たの}みます = ask somebody* => {頼|たの}みます = nhờ ai đó
 
 @ core words 3
 

@@ -180,6 +180,7 @@ tell a life in order => kể một đời theo thứ tự
 speak softly of a death => nói nhẹ về người đã mất
 say what I miss => nói mình nhớ điều gì
 September. The sky… => Tháng chín. Trời vàng khè. Ai cũng có ý kiến về cái ống khói.
+*写す = copy* => 写す = chép lại
 
 @ core say 1
 

@@ -176,3 +176,6 @@ forbid something => cấm một việc
 say why => nói vì sao
 refuse a guest kindly => từ chối khách cho khéo
 The children want to… => Lũ trẻ muốn ra sông chơi. Nếu trời không mưa.
+*洗います = wash* => 洗います = rửa
+*静か = quiet* => 静か = yên tĩnh
+*{禁止|きんし} = forbidden* => {禁止|きんし} = cấm (_cấm chỉ_)
