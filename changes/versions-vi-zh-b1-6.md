@@ -1,1 +1,0 @@
-- Added: units 13 to 18 of the second Vietnamese B1 book for Chinese speakers: a door that moves one metre with sixty hands, an alley that does not cough for the sake of an exam, an interview with the same question twice, the first ambulance, a speech, and a child with a very short name. The book is complete. The mistakes, the hints and the culture notes are new for this version.

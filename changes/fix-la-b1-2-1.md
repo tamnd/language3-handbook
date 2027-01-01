@@ -1,1 +1,0 @@
-- Fixed: Latin B1, second book, for English speakers, units 1 to 6, after a second reading: the short *e* of *edit*, the *e* of *est* that falls after a vowel, a recall question that nobody could answer, what Cicero says about books against fame, the second meaning of *iūs*, and more right answers in the keys. New words come back in the example sentences.

@@ -1,1 +1,0 @@
-- Added: units 7 to 12 of the Latin A2 book for Vietnamese speakers, `la-from-vi-a2`: from the wolf and the twins to the fox and the grapes. The dialogues, stories and words are those of the main version. The tips, exercises and culture are new for this reader.

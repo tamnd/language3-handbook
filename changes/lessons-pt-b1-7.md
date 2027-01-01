@@ -1,3 +1,0 @@
-- Added: Units 7 to 12 of the first Portuguese B1 book for English speakers, with a review and a test in unit 12.
-- Changed: Unit 3 of the same book practises *tinha comido* with a small event at the bus.
-- Fixed: Rules, answers and examples in units 1 to 6 of the same book, after a second reading.

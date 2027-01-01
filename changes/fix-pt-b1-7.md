@@ -1,1 +1,0 @@
-- Fixed: Portuguese B1 book one for English speakers, units 7 to 12, after a second reading: the time words fit the tense, plastic goes into the red bag, the first part of the line to Bragança (not all of it) opened in 1884, and the station of Peixe-Boi was "opened" in 1906.

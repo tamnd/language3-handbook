@@ -1,0 +1,32 @@
+id: es/face-nora-happy
+file: face-nora-happy.svg
+title: 'Notionists: Nora'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an open book; own drawing of a necklace
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nora: a woman of 40 with a black ponytail, a light jacket, a necklace and an open book. The face is happy.'
+  vi: 'Hình vẽ nét Nora: người phụ nữ 40 tuổi, tóc đen buộc đuôi ngựa, áo khoác sáng màu, đeo dây chuyền, cầm cuốn sách mở. Vẻ mặt vui.'
+  zh: Nora（线条画）：四十岁的女人，黑色马尾，穿浅色外套，戴项链，拿着打开的书。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '39'
+  body: '07'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: f56af192add934c411a8ce0c4396389078438809e9c594739245f150495c2779
+retrieved: '2027-01-01'

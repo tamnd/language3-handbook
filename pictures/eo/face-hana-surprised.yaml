@@ -1,0 +1,33 @@
+id: eo/face-hana-surprised
+file: face-hana-surprised.svg
+title: 'Notionists: Hana'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a whistle; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hana: a woman of 85 with white hair in a high knot, glasses, a dress with flowers and a whistle from the railway. The face is surprised.'
+  vi: 'Hình vẽ nét Hana: bà cụ 85 tuổi, tóc bạc búi cao, đeo kính, mặc áo hoa, đeo chiếc còi của ngành đường sắt. Vẻ mặt ngạc nhiên.'
+  zh: Hana（线条画）：八十五岁的老太太，白发高高盘起，戴眼镜，穿花衣服，挂着铁路上用的哨子。表情惊讶。
+people: 'no'
+language: eo
+role: face
+mood: surprised
+options:
+  hair: '48'
+  body: '15'
+  nose: 08
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: 08
+sha256: 8fa81ecd2b760123971130c7b73cdd00f74c3ab6e1d6facbecd94750ccd6eec3
+retrieved: '2027-01-01'

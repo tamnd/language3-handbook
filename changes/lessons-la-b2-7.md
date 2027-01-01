@@ -1,1 +1,0 @@
-- Added: Units 7 to 12 of the first book of Latin B2. The way to Rome, nights above a bath, a verse that lost a foot, a raven on the Forum, and a will with one tablet missing. The reader learns the hexameter and the couplet, three more kinds of *sī*, and reads Ovid, Seneca, Pliny and a rule of the Senate.
