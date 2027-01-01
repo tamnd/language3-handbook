@@ -277,7 +277,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{手伝|てつだ}ってください, {働|はたら}きます, {描|か}きます, {持|も}ちます, {重|おも}い, お{願|ねが}いします*.
 - Surprise: Ruth sends a page with numbers: the bath is not poor, the coffee milk is too cheap. And Emma says: *{海|うみ}を{描|か}かせてください。* This time she asks, and nobody asked her.
 
-### 21. {年|とし}が{終|お}わる{前|まえ}に
+### 21. {年|とし}が{終|お}わる{前|まえ}に (written)
 
 - Scene: 31 December. The bath is closed for guests, and there is light. While Emma paints the sea, Mr Mori mixes the blue from the bottle of unit 9, and Mrs Tanaka looks on.
 - Pattern: *...とき, ...{前|まえ}に, ...{後|あと}で, ...ながら, ...あいだに.*

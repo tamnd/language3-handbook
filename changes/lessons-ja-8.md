@@ -1,1 +1,1 @@
-- Added: units 19 and 20 of the second Japanese book for English speakers, level A2. Haru washes people, and 28 people laugh. Everybody asks Mrs Tanaka to let them help, and she must sit on a chair.
+- Added: units 19 to 21 of the second Japanese book for English speakers, level A2. Haru washes people, and 28 people laugh. Everybody asks Mrs Tanaka to let them help, and she must sit on a chair. In the last night of the year the wall becomes blue, and Mr Mori says what he did not say for 45 years.
