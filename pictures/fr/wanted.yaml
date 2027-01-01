@@ -1,33 +1,6 @@
 # The people of the book and the icons that the lessons of this language ask for. `show` says what one sees.
-face-vy: {show: "a drawn woman of 26, Vietnamese, black hair to the chin, round glasses, a printer's apron that is too large, she reads something with her finger on the line", search: [drawing]}
-face-josette: {show: "a drawn woman of 63, French, short grey curls, glasses on a cord, sleeves rolled up, a wide smile that comes a little too fast", search: [drawing]}
-face-riri: {show: "a drawn man of 71, French, thin, white moustache, flat blue work jacket, fingers black with ink, lips shut, eyes that laugh", search: [drawing]}
-face-helene: {show: "a drawn woman of 38, French, brown hair tied up in a hurry, striped apron, a tray with four coffees, mouth open in the middle of a sentence", search: [drawing]}
-face-hugo: {show: "a drawn man of 18, French, dark brown skin, short curls, bicycle helmet under his arm, large delivery bag, looks at his watch and is surprised", search: [drawing]}
-face-awa: {show: "a drawn woman of 34, Senegalese, dark skin, long thin braids tied back, dark blue jacket of the post, a full bag of letters, one eyebrow up", search: [drawing]}
-face-claes: {show: "a drawn man of 52, Belgian, round face, reddish beard, white apron over a jumper, a small cheese in one hand, waits patiently for somebody to count", search: [drawing]}
-face-haddad: {show: "a drawn man of 45, French, black hair with some grey, short beard, white pharmacist's coat, two pens in the pocket, he listens with his head a little to the side and does not quite believe what he hears", search: [drawing]}
-face-fanny: {show: "a drawn woman of 24, French, freckles, long red hair in one plait over the shoulder, yellow shirt, holds up one very ugly shoe with a polite smile", search: [drawing]}
-face-nadia: {show: "a drawn woman of 29, Belgian, black hair in a high knot, dark green jacket with a small badge without text, behind a desk with one bell, she has begun a sentence and nobody listens", search: [drawing]}
-face-samir: {show: "a drawn man of 41, French, short black hair, thin beard, dark blue jacket and cap of a train conductor, a torch in one hand and a single shoe in the other", search: [drawing]}
-face-aissatou: {show: "a drawn woman of 61, Senegalese, dark skin, yellow and blue headscarf, large glasses, very close to the camera of her telephone, behind her a refrigerator with a postcard", search: [drawing]}
-face-odile: {show: "a drawn woman of 67, French, white hair cut very short, red scarf, white gloves, wipes a book that is already clean", search: [drawing]}
-face-felix: {show: "a drawn man of 35, French, untidy blond hair, scarf of a football supporter without text, a tower of dirty books in his arms, laughs", search: [drawing]}
-face-rochat: {show: "a drawn woman of 80, Swiss, white hair in a neat bun, grey cardigan with a brooch, an old telephone at her ear, behind her a wall of numbered boxes", search: [drawing]}
-face-bruno: {show: "a drawn man of 50, French, shiny black hair, white shirt open at the neck, a red accordion, eyes shut, a very wide smile", search: [drawing]}
-face-meteo: {show: "a drawn woman of 40, French, brown skin, short black hair, headphones, in front of a radio microphone, a wet umbrella over her arm", search: [drawing]}
-face-costa: {show: "a drawn woman of 45, French, olive skin, black hair in a short ponytail, blue work clothes, a big wrench over her shoulder, a drop of water on her nose", search: [drawing]}
-face-machine: {show: "a drawn cash machine in a wall in the sun, its screen and its slot look like a friendly face, one banknote as a tongue", search: [drawing]}
-face-fabre: {show: "a drawn woman of 50, French, brown bob, glasses on a chain, grey jacket, a rubber stamp in one hand, behind a counter with three empty chairs", search: [drawing]}
-face-simone: {show: "a drawn woman of 64, French, short silver hair, a red scarf, black coat, small bag, in her open hand six small metal letters", search: [drawing]}
-face-ines: {show: "a drawn woman of 31, French, brown curly hair in a loose knot, headphones round her neck, green jacket, holds a round microphone out to somebody and looks at her watch", search: [drawing]}
-face-roumestan: {show: "a drawn man of 58, French, grey moustache, light summer hat, bow tie, linen jacket with glasses in the breast pocket, one finger up, a drop of water falls on the hat", search: [drawing]}
-face-perrin: {show: "a drawn woman of 44, French, light brown hair in a plait round her head, grey work coat, a magnifying glass on a ribbon, looks for a long time at something very small in her palm", search: [drawing]}
-face-lormel: {show: "a drawn woman of 49, French, dark skin, very short grey hair, white coat, a pen behind the ear and one in the hand, she is drawing something in the air", search: [drawing]}
-face-zoe: {show: "a drawn woman of 20, French, short untidy dark hair that she has cut herself, ink on one cheek, printer's apron, her mouth is open in the middle of a sentence", search: [drawing]}
-face-camille: {show: "a drawn woman of 41, French, short brown hair under a cap, white dust on a blue overall, a lamp on her forehead, holds a folding ruler against something and frowns", search: [drawing]}
-face-solange: {show: "a drawn woman of 67, French, grey hair in a strict knot, glasses low on the nose, dark green cardigan, a red pen in her raised hand like a small sword", search: [drawing]}
-face-delmas: {show: "a drawn man of 58, French, silver hair combed back, black robe of a lawyer with a white band, one hand open as if everything were quite simple", search: [drawing]}
 face-yanis: {show: "a drawn man of 33, French, dark curly hair, short beard, rolled up sleeves, a pencil behind the ear, a tiny plastic person between two fingers", search: [drawing]}
 face-leonie: {show: "a drawn woman of 104, French, thin white hair, very many wrinkles, bright eyes, a blue dress, both hands on a walking stick, she looks straight at us and waits until we have finished", search: [drawing]}
 face-nora: {show: "a drawn woman of 44, French, black curly hair with one grey lock, dark blue raincoat, a rolled paper with a rising line on it, calm face, one finger up as if to say not yet", search: [drawing]}
+face-serge: {show: "a drawn man of 41, from Abidjan, short hair, orange shirt without text, a telephone at his ear, he laughs and holds up one hand as if he were telling the end of a film", search: [drawing]}
+face-vidal: {show: "a drawn man of 48, behind a desk with very high piles of files, thin moustache, grey jacket, a telephone at his ear, looks for a page that is not there", search: [drawing]}
