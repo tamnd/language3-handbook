@@ -28,4 +28,10 @@ people:
   rocio: {name: Rocío, age: 41, voice: f1, about: "马德里的演员。跟她住在一起的，有另一个演员，和一摞没洗的盘子。"}
   jefe: {name: Señor Luna, age: 58, voice: m1, about: "Estudio Luna 的老板。他一次只说两个词。合同他倒是写得完整，可是没有人看。"}
   eusebio: {name: Don Eusebio, age: 84, voice: m2, about: "他从年轻时就听电台，每个谜语都记下来。有一行空了三十年，笔还夹在那一页。"}
+  doctora: {name: La doctora, age: 37, voice: f1, about: "Fermín 的医生。她给他量两次脉搏：一次是 Ofelia 不出声的时候，一次是 Ofelia 喊他的时候。"}
+  guia: {name: La guía, age: 30, voice: f1, about: "她带游客去看一个什么都听不到的地方。她也卖 T 恤，上面写的就是这个。"}
+  abuela: {name: La abuela, age: 82, voice: f3, about: "Hà 的奶奶，住在顺化。她说越南语，书里的话是 Hà 翻译的。她有十一个问题，和一本新护照。"}
+  candidato: {name: El candidato, age: 31, voice: m3, about: "他来 Estudio Luna 面试。他唯一的缺点，就是没有缺点。"}
+  candidata: {name: La candidata, age: 29, voice: f1, about: "她很有耐心。她只想知道，还要等多久。"}
+  paz: {name: Señora Paz, age: 63, voice: f3, about: "电台创办人的遗孀。她很会保守秘密，只有脸不听话。这一回，连她自己也不知道手里有什么。"}
 base: vi

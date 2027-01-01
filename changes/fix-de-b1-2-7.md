@@ -1,1 +1,0 @@
-- Changed: units 7 to 12 of the second B1 book of German for English speakers, after a second reading: words that no unit had taught are replaced or have a gloss, the letters in the newspaper no longer look like letters of people in the story, and more words come back in the unit after their own.

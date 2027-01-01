@@ -1,0 +1,23 @@
+id: km/word-dollaa
+file: word-dollaa.svg
+title: 'Phosphor: currency-dollar'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: the sign for dollar.'
+  vi: 'Biểu tượng: ký hiệu đô la.'
+  zh: 图标：美元符号。
+people: 'no'
+language: km
+role: icon
+sha256: 8181e61ff8a9d585f110fb509769b7bd0b258093d091798f729594a02444c7f9
+retrieved: '2026-12-30'
