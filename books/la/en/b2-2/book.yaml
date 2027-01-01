@@ -26,6 +26,19 @@ people:
   karolus: {name: Karolus, age: 58, voice: m2, about: "The king. He rules half of Europe and cannot make the letter g."}
   coquaregis: {name: Coqua, age: 55, voice: f3, about: "The king's cook. She knows what everybody eats, and nobody has asked her name."}
   magisteraulae: {name: Magister, age: 65, voice: m1, about: "He teaches at the king's court and has a riddle for every meal."}
+  tardus: {name: Tardus, age: 30, voice: m1, about: "A messenger. His name means slow. His horse has no name, and it is slow too."}
+  dhuoda: {name: Dhuoda, age: 38, voice: f3, about: "She lives far from her husband and her two sons. She has written a book to be in two places."}
+  willelmus: {name: Willelmus, age: 16, voice: m2, about: "He is at the king's court so that his father behaves. He reads only when nobody looks."}
+  credula: {name: Crēdula, age: 24, voice: f1, about: "A sister in a house of nuns. Her name means that she believes everything. She climbs trees to check."}
+  serena: {name: Serēna, age: 55, voice: f3, about: "The abbess. Her name means calm weather. She has a saint, 200 guests and one pot."}
+  fidelis: {name: Fidēlis, age: 35, voice: m1, about: "A merchant who sells stories and pays tomorrow. His name means faithful."}
+  surdus: {name: Surdus, age: 55, voice: m2, about: "He keeps an inn at Huesca. His name means deaf. He hears every word, and above all numbers."}
+  sobrius: {name: Sōbrius, age: 22, voice: m2, about: "A student on the road. His name means sober. In this tavern it is true."}
+  pura: {name: Pūra, age: 50, voice: f3, about: "She keeps a tavern on the Rhine. Her name means pure. Her wine is mostly rain."}
+  mundus: {name: Mundus, age: 19, voice: m1, about: "A student at Durham. His name means clean. His thumb says something else."}
+  lenis: {name: Lēnis, age: 60, voice: m2, about: "He guards the bishop's books. His name means gentle. He has never been gentle with a wet thumb."}
+  franciscus: {name: Franciscus, age: 41, voice: m1, about: "Petrarch, a poet. He writes letters to people who have been dead for a long time, and he waits."}
+  serus: {name: Sērus, age: 28, voice: m2, about: "He copies letters for Petrarch. His name means late. This time he is 1,200 years late."}
   garrulus: {name: Garrulus, age: 50, voice: m2, about: "He sells books in Rome. His name means talkative. He knows the first line of everything."}
   attenta: {name: Attenta, age: 28, voice: f3, about: "Her name means attentive. She reads a letter three times: for the sea, for the gold, and for what isn't there."}
   promptus: {name: Prōmptus, age: 25, voice: m1, about: "He draws maps. His name means ready, and his pen always is. Then somebody asks him a question."}
