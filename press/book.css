@@ -94,7 +94,7 @@ th { font-size: .85em; opacity: .72; }
 .song { margin: 1em 0 1.6em; } .song .verse { margin: 0 0 1.4em; page-break-inside: avoid; break-inside: avoid; } .song p { margin: 0 0 .5em; line-height: 1.4; } .song .t { font-size: 1.1em; }
 
 /* Real texts look like the real thing, so these have a colour. */
-.real { padding: 1.1em 1.3em .7em; margin: 1.4em 0; } .real h4 { margin: 0 0 .7em; color: inherit; } .real p { margin: 0 0 .5em; }
+.real { padding: 1.1em 1.3em .7em; margin: 1.4em 0; } .real h4 { margin: 0 0 .7em; color: inherit; } .real p { margin: 0 0 .5em; } .real .gloss { font-size: .7em; } .real.note .gloss, .real.chat .gloss { font-size: .8em; } .real .gloss .t { font-weight: 700; } .real.sign .gloss { font-weight: 400; }
 .real.sign { background: #0b5cad; color: #fff; font-size: 1.3em; } .real.sign h4 { font-size: .7em; font-weight: 400; } .real.sign p { font-weight: 700; } .real.sign .price { float: right; margin-left: 1em; color: inherit; font-weight: 400; }
 .real.menu { background: #23201c; color: #fff6e3; } .real.menu h4 { color: #ffc21a; font-size: 1.4em; } .price { color: #ffc21a; }
 .real.note { background: #fff0a8; color: #161616; } .real.note .price { color: #161616; } .real.ticket { border: 1px solid #888; border-top: 1em solid #161616; } .real.ticket .price { color: inherit; font-weight: 700; }

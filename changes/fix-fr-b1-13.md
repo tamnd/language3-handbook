@@ -1,0 +1,1 @@
+- Fixed: French for English speakers, level B1, book 1: the points of a second reader in units 13 to 18. The wide space at the end of the last story stays wide in the EPUB.
