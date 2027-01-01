@@ -37,9 +37,9 @@ The reader has three questions. Leave the clues where they are, and explain noth
 | Cupboard | | | | the call | he buys it | | | | | "the *ទូ* is here!" | Neary: *ចង់* | | | answer | |
 | Note | | | the spot | | | | | she reads it | | | | answer | | | |
 | Noise | | the duck | on the menu | | | knocks | "where is the duck?" | | sits | | | | eggs | | ducklings |
-| Board | under the mat | | | | the thumb | | | | | | | | | the whole board | used again |
+| Board | under the mat | the leaf | | | the thumb | | | | | | | | | the whole board | used again |
 
-The board says *លក់​ទូក*, "boat for sale". In unit 5 Ta puts his thumb on the last letter, and it says *លក់​ទូ*, "cupboard for sale". In unit 20 this is true.
+The board says *លក់​ទូក*, "boat for sale". In unit 5 Ta puts his thumb on the last letter, and it says *លក់​ទូ*, "cupboard for sale". In unit 20 this is true. A palm leaf on the pole of a boat says the same without letters. The culture text of unit 2 tells it, and the `next` line puts such a leaf on the pole of Ta. Nobody on the boat says a word about it.
 
 **The end.** Neary's team needs a boat to live and to cook on during the races. Ta has a boat that he cannot look after alone any more. He sells it to the team for one riel, and he stays at the rudder, but not at the pots.
 
