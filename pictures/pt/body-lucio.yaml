@@ -1,0 +1,33 @@
+id: pt/body-lucio
+file: body-lucio.svg
+title: 'Notionists: Lúcio'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones; own drawing of a microphone
+width: 1340
+height: 1477
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lúcio: a man of 44 with black hair, a thin moustache, headphones and a microphone, who never stops talking.'
+  vi: 'Hình vẽ nét Lúcio: người đàn ông 44 tuổi, tóc đen, ria mép mỏng, đeo tai nghe, cầm micro, nói không bao giờ ngừng.'
+  zh: Lúcio（线条画）：四十四岁的男人，黑头发，留着薄薄的小胡子，戴着耳机，拿着麦克风，说个不停。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '56'
+  body: '10'
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: 09
+sha256: cf4a6f3186d8163d1ae4fd10be859e2faef12355ce5d470ff9f4ed04b24bce77
+retrieved: '2027-01-01'
