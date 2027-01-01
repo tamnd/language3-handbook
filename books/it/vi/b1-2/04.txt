@@ -39,8 +39,8 @@ neutral => trung lập
 In a list the voice… => Kể một dãy thì giữ giọng lên. Đến từ cuối mới hạ xuống.
 One line => Một dòng
 *"Numero sette: qui tutti… => la nostalgia = nỗi nhớ nhà; più piano = khẽ hơn
-*L'impiegata ha letto la riga:… => si è tolta gli occhiali = bà tháo kính ra
-*"Mi manca una fotocopia",… => mi manca = tôi còn thiếu; ha pianto = bà khóc
+*L'impiegata ha letto la riga:… => si è tolta gli occhiali = cô tháo kính ra
+*"Mi manca una fotocopia",… => mi manca = tôi còn thiếu; ha pianto = cô khóc
 *"Motivo della richiesta?",… => la richiesta = việc xin, lời đề nghị
 the mouth => cái miệng
 *"Niente da compilare",… => restituire = trả lại

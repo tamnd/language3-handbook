@@ -54,5 +54,5 @@ make a guess (11) => 猜一猜（11）
 ::: mistake
 no: Ha voluto due mesi.
 yes: Ci sono voluti due mesi.
-why: “花了两个月”里没有人，也没有复数。意大利语的主语就是 *due mesi*，而且 *volerci* 的过去时用 *essere*。
+why: “花了两个月”，不用说是谁花的。意大利语的主语就是 *due mesi*，而且 *volerci* 的过去时用 *essere*。
 :::
