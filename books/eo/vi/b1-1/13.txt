@@ -1,0 +1,74 @@
+Lead a meeting, and… => Điều khiển một buổi họp và thuật lại các quyết định
+lead a short meeting… => điều khiển một buổi họp ngắn và mời từng người nói
+say what is still to be done => nói việc gì còn phải làm
+write down what was… => ghi lại điều đã quyết định và báo cho người khác
+It must be here by Friday. => Thứ sáu là phải có rồi.
+Blue or green? Everybody… => Xanh dương hay xanh lá? Mọi người giơ tay.
+The patient shakes.… => Bệnh nhân run. Kate nói với ông thật khẽ.
+Say what spring is. => Bạn hãy nói mùa xuân là gì.
+Welcome! Today I am… => Chào mừng mọi người! Hôm nay là lần đầu tôi điều khiển buổi họp. Xin mọi người nói lần lượt nhé.
+in turn => lần lượt
+The agenda has six… => Chương trình họp có sáu điểm. Điểm một: ngôi nhà sẽ phải bán.
+agenda => chương trình họp
+to be sold => sẽ phải bán, sắp bán
+Priya wants to buy… => Chị Priya muốn mua để mở nhà trẻ. Thế là sẽ có bốn mươi đứa bé, và rất nhiều tiếng ồn.
+nursery => nhà trẻ
+Point two: three thousand… => Điểm hai: ba nghìn cuốn sách đang chờ người đọc ở Białystok. Ana được thừa hưởng cả thư viện của chúng ta.
+inherit => thừa kế, thừa hưởng
+Point three: the roof.… => Điểm ba: cái mái nhà. Mái thì rất to, còn ngân sách của chúng ta là tám bảng.
+budget => ngân sách
+I postpone point four.… => Điểm bốn tôi xin hoãn. Tôi vẫn chưa hiểu nó.
+postpone => hoãn
+Point five: the tea… => Điểm năm: chỗ trà phải uống cho hết. Trà nguội rồi.
+Point six: I will sum… => Điểm sáu: tôi sẽ tóm tắt mọi quyết định, còn mọi người ghi lại. Còn gì dễ hơn nữa?
+sum up => tóm tắt
+decision => quyết định
+an agenda => chương trình họp
+a proposal => đề nghị
+a decision => quyết định
+a majority => đa số
+a minority => thiểu số
+a nursery => nhà trẻ
+a budget => ngân sách
+an agreement => sự nhất trí, thoả thuận
+put off, postpone => hoãn, lần lữa
+inform, let know => báo cho biết
+put in => bỏ vào
+the house => ngôi nhà
+is => là
+*-ita*: it is done.… => *-ita*: đã xong. *-ata*: đang làm. *-ota*: còn chưa làm.
+What is *-onta* will… => Cái gì có *-onta* thì sắp tự tay làm. Sách có bán gì đâu.
+Priya has a proposal.… => Chị Priya có một đề nghị. Chị ấy muốn cửa màu xanh lá.
+proposal => đề nghị
+The door has been black… => Cái cửa ấy màu đen đã năm mươi năm nay. Mà nhà trẻ thì ồn lắm.
+On the other hand,… => Nhưng mặt khác, cửa xanh thì bốn mươi đứa trẻ tìm ra ngay.
+Green! => Xanh!
+That is her first word.… => Đấy là từ đầu tiên của chị ấy. Ta bỏ phiếu đi! Đa số đồng ý: mười hai cánh tay.
+majority => đa số
+But we are only eleven. => Nhưng chúng ta chỉ có mười một người.
+Two are mine. I know… => Hai cánh tay là của tôi. Tôi biết là tôi đã kêu ca. Nhưng ngôi nhà này im ắng quá lâu rồi.
+Compound words: put… => Từ ghép: nhấn vào phần cuối.
+Eight people speak… => Tám người nói cùng lúc. Bạn điều khiển.
+It is ten at night,… => Mười giờ đêm rồi, mà điểm năm thì dài.
+Two want tea, nine… => Hai người chọn trà, chín chọn cà phê.
+What did we decide? => Chúng ta đã quyết định gì?
+*Legu la historion… => *Legu la historion denove*, trong một phút.
+The majority trusts… => Đa số tin vào ngân sách mới.
+She explained the proposal… => Cô ấy giải thích đề nghị và trấn an phe thiểu số.
+I imagine a bazaar… => Tôi tưởng tượng một khu chợ ở miền nam.
+We informed the radio… => Chúng tôi đã báo cho đài biết quyết định của mình.
+A house that was really sold => Một ngôi nhà bán thật
+The Esperanto association… => Hội Esperanto của Anh đã bán ngôi nhà của hội ở London và năm 2001 dọn vào một trường học. Từ năm 2024, hội không còn văn phòng. Thư viện của hội bắt đầu lớn lên từ năm 1922, khi Montagu Butler tặng 380 cuốn sách.
+Wikipedia, [Esperanto… => Wikipedia, [Esperanto Association of Britain](https://en.wikipedia.org/wiki/Esperanto_Association_of_Britain), và bản tiếng Esperanto, [Biblioteko Butler](https://eo.wikipedia.org/wiki/Biblioteko_Butler).
+lead a talk => điều khiển một cuộc nói chuyện
+
+@ core real 1
+
+@ real 1
+::: real note | Retletero al Ana
+Kara Ana! Mi sciigas al vi nian decidon.
+Vi heredas tri mil librojn. Ili estas legotaj, ne vendotaj.
+Ili venos en majo. La seĝoj restos ĉi tie: la infanoj bezonas ilin.
+Bonvolu (xin hãy) enmeti bretojn (kệ sách) en vian buĝeton.
+Amike, Kate
+:::
