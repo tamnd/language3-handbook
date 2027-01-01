@@ -1,0 +1,23 @@
+id: km/word-thnam
+file: word-thnam.svg
+title: 'Phosphor: pill'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a pill.'
+  vi: 'Biểu tượng: một viên thuốc.'
+  zh: 图标：一粒药。
+people: 'no'
+language: km
+role: icon
+sha256: d7e09f1fd288bf42243a763bd2792c3920ec5e5076d357d70975a072c601d97b
+retrieved: '2027-01-01'

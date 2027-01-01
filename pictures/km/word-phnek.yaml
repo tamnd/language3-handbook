@@ -1,0 +1,23 @@
+id: km/word-phnek
+file: word-phnek.svg
+title: 'Phosphor: eye'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: an eye.'
+  vi: 'Biểu tượng: một con mắt.'
+  zh: 图标：一只眼睛。
+people: 'no'
+language: km
+role: icon
+sha256: f8e727302e7db69eeddff2f63b2f90cee7269dda09a8ed4dc1e5b28871876dd1
+retrieved: '2027-01-01'

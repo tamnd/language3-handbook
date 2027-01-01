@@ -17,3 +17,4 @@ people:
   tuman: {name: អ្នកលក់​ទូ, age: 45, voice: m3, about: "He sells old furniture on a quay. He has one cupboard that is larger than most boats, and he is happy to lose it."}
   yeay: {name: យាយ, age: 65, voice: f3, about: "The wife of Ta. She rests at home and rules by telephone. She says the most important thing last, when the line is already dead."}
   motodup: {name: ម៉ូតូឌុប, age: 40, voice: m3, about: "He drives a motorbike taxi, a *ម៉ូតូឌុប*. He loves noodles, and his engine is so loud that he hears only half of each question."}
+  doctor: {name: គ្រូពេទ្យ, age: 45, voice: m3, about: "He works in the children's hospital with Lan. He asks short questions, and after the answer \"Ta's food\" he asks no more."}
