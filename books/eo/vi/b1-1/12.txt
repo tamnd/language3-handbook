@@ -1,0 +1,72 @@
+Judge stories, vote,… => Chấm truyện, bỏ phiếu và tự viết một đoạn kết
+follow a long radio… => theo một buổi phát thanh dài có nhiều truyện ngắn
+say what is good in… => nói một bài viết hay chỗ nào và dở chỗ nào
+tell a story with an… => kể một câu chuyện với đoạn kết của riêng mình
+There is somebody at… => Ngoài cửa có người. Bạn nghe thấy.
+Nobody planned it. => Chẳng ai sắp đặt việc ấy cả.
+He wants money, and… => Ông ta muốn tiền, mà không nói “xin”.
+Your foot is as big… => Chân bạn to như quả bóng.
+Welcome to our competition!… => Chào mừng bạn đến với cuộc thi! *Fine* kết thúc thế nào? Hạn chót là hôm qua, và đã có mười chín đoạn kết gửi về.
+competition => cuộc thi
+deadline => hạn chót
+The first version is… => Bản thứ nhất là bi kịch: con tàu rơi xuống biển. Người viết chín tuổi.
+version => bản, phiên bản
+tragic => bi kịch, bi thảm
+In the second one Karlo… => Trong bản thứ hai, Karlo cưới vợ. Bản thứ ba cũng thế. Bản thứ tư, anh cưới hai lần.
+In the seventh he opens… => Trong bản thứ bảy, anh mở cửa, và đứng sau cửa là chính Karlo. Trí tưởng tượng ghê thật!
+imagination => trí tưởng tượng
+The eighteenth has… => Bản thứ mười tám có văn phong đẹp nhất. Nó kết thúc bằng câu: “Và thế là Karlo”.
+style => văn phong
+The nineteenth is a… => Bản thứ mười chín là một công thức nấu ăn. Ana không có thì giờ.
+Vote until midnight!… => Hãy bỏ phiếu đến nửa đêm! Giải thưởng thì bí mật, vì tôi chưa nghĩ ra.
+vote => bỏ phiếu
+prize => giải thưởng
+think up => nghĩ ra
+a version => bản, phiên bản
+a plot => cốt truyện
+a part, a role => vai, vai diễn
+a style => văn phong, phong cách
+comic => hài, khôi hài
+a competition => cuộc thi
+a deadline => hạn chót
+a point => điểm
+a winner => người thắng
+a prize => giải thưởng
+having thought up the end => nghĩ ra đoạn kết xong
+she slept => cô ấy ngủ
+Each line is from one… => Mỗi dòng lấy từ một bài: 11, 10, 9, 8, 7.
+You vote *for* it: *por*. => Bỏ phiếu *cho* cái gì thì phải có *por*.
+I vote for the tragic… => Tôi bỏ phiếu cho bản bi kịch. Kết hay thì phải đau.
+In that one the train… => Bản ấy tàu rơi xuống biển đấy ạ! Đọc xong chắc cháu chẳng bao giờ dám đi đâu nữa.
+In a good plot something… => Cốt truyện hay thì phải có cái gì đó bị mất.
+plot => cốt truyện
+On the other hand, the reader… => Nhưng mặt khác, đọc xong người ta còn muốn ngủ. Cháu thích bản nào hài hơn.
+I know that you are… => Tôi biết là cả hai đều đúng. Nhưng cánh cửa đóng vai gì? Chẳng ai gõ cửa cả!
+part => vai
+In the recipe somebody knocks. => Trong công thức nấu ăn có người gõ cửa đấy.
+Ten points for the soup. => Mười điểm cho món canh.
+point => điểm
+The report must be… => Thứ sáu là phải xong bản báo cáo.
+A child tells you about… => Một đứa bé kể về con voi xanh của nó.
+How was the film? Everybody cried. => Phim thế nào? Ai cũng khóc.
+Nineteen and one => Mười chín và một
+*Legu la historion… => *Legu la historion denove*, trong một phút.
+She demands that the… => Cô ấy đòi người thắng phải đưa ra bằng chứng.
+The spy was cheated… => Tên gián điệp bị một sợi chỉ vô hình lừa.
+On the other hand, the competition… => Mặt khác, cuộc thi ấy công bằng.
+Having read both versions,… => Đọc xong cả hai bản, anh ấy hiểu quan điểm của tôi.
+Until 31 March => Đến hết ngày 31 tháng 3
+Each year the World… => Mỗi năm Hội Esperanto Thế giới mở một cuộc thi thơ, truyện, kịch và nhiều thể loại khác. Cuộc thi có từ năm 1950. Hạn chót là ngày 31 tháng 3.
+vote and give a reason => bỏ phiếu và nêu lý do
+judge a text => nhận xét một bài viết
+tell my own version => kể theo cách của riêng mình
+Wikipedia in Esperanto, [Belartaj Konkursoj de UEA](https://eo.wikipedia.org/wiki/Belartaj_Konkursoj_de_UEA). => Wikipedia tiếng Esperanto, [Belartaj Konkursoj de UEA](https://eo.wikipedia.org/wiki/Belartaj_Konkursoj_de_UEA).
+
+@ core real 1
+
+@ real 1
+::: real note | Fino numero 19
+Por dek ok homoj: tri brasikoj (bắp cải), ses terpomoj, unu cepo.
+Tranĉu la cepon. Ploru.
+Kuiru la supon, ĝis iu frapas.
+:::
