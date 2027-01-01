@@ -1,0 +1,72 @@
+Read the past of books… => 读懂书里和旧日记里的过去时
+understand a story… => 看懂用书面过去时写的故事
+tell the same story… => 用平时说话的方式把它再讲一遍
+say why somebody kept quiet => 说一个人为什么一直没开口
+It's too much for you. => 你受不了了。
+The film? Tomorrow, please. => 电影的事？明天再谈。
+Vito doesn't answer.… => Vito 不接电话。你猜他在排队。
+You hadn't noticed… => 你当时什么也没察觉。
+*È il diario di mio padre.… => il diario = 日记; la grafia = 笔迹
+*Un nome su una busta,… => non ci siamo mai visti = 我们从没见过面
+*Ascoltate. "Giovedì 8… => comprai = 我买了
+*"Teresa non venne."* => venne = 来了
+the diary => 日记
+the handwriting => 笔迹，字迹
+(grah-FEE-ah) => (gra-FI-a)
+the passage => 一段文字
+(sfoh-LYAH-reh) => (sfo-LIA-re)
+to turn the pages => 翻阅
+to read again => 重读
+(een-FAHN-tsyah) => (in-FAN-tsia)
+the childhood => 童年
+the absence => 缺席，不在
+(tah-CHEH-reh) => (ta-CHE-re)
+to say nothing => 不说话，沉默
+moved, touched => 受感动的
+(EH-poh-kah) => (E-po-ka)
+at that time => 那时候
+said => 说了
+came => 来了
+saw => 看见了
+(DYEH-deh) => (DIE-de)
+gave => 给了
+he gave => 他给了
+the keys => 钥匙
+to Vito => 给 Vito
+Books and old diaries… => 书和旧日记这样讲过去的事。你看得懂就行。开口说话时，用 *ho comprato*。
+*Perché mio padre ha sempre… => tacere, taciuto = 沉默不说
+*Anch'io aspettavo. All'epoca… => all'epoca = 那时候
+*Uno compra il biglietto,… => uno = 一个人，人们
+*Ma anche tu ne compri… => ne compri due = 你买两张
+The seat next to him => 他旁边的座位
+*"15 ottobre. Chiesi a… => chiesi = 我问了; disse = 她说了; andai = 我去了
+*"Non andai al cinema. Finii… => finii = 我写完了; scrissi = 我写了; il vetro = 玻璃
+*"Diedi la busta ad Aldo."* => diedi = 我给了
+At that time I was… => 那时候我十六岁。
+She read the passage again. => 她把那一段又读了一遍。
+Nobody noticed his… => 谁也没发现他不在。
+I said nothing because… => 我没说，因为我害怕。
+I think about it every… => 每个星期四我都会想起这件事。
+I'll tell you before… => 趁现在还不晚，我告诉你。（*tu*）
+A past with a map => 分地区的过去时
+In northern Italy and… => 在意大利北部和撒丁岛，*comprai* 差不多只在书里见得到。在南方，还有很多人平时说话也用它。
+read a story in an… => 看懂旧书里的故事
+tell it as people speak => 用平时说话的方式讲出来
+say why somebody said nothing => 说一个人为什么不开口
+Italian Wikipedia, [Passato remoto](https://it.wikipedia.org/wiki/Passato_remoto). => 意大利语维基百科：[Passato remoto](https://it.wikipedia.org/wiki/Passato_remoto).
+
+@ core mistake 1, say 1
+
+@ mistake 1
+::: mistake
+no: Stamattina comprai il pane.
+yes: Stamattina ho comprato il pane.
+why: 中文的“了”，今天、三十年前都能用。*Comprai* 不行：今天早上还算今天，要说 *ho comprato*。
+:::
+
+@ say 1
+::: say
+词尾的重音符号告诉你最后一个音要重。重音一挪，人和时间都变了。它不是第四声，不用往下压。
+PARlo，我说 | parLÒ，他说了
+COMpro | comPRÒ
+:::

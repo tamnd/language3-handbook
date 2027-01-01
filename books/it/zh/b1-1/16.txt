@@ -1,0 +1,63 @@
+Say what was done,… => 先说事情怎么样了，再说是谁干的
+say what was done, with… => 说什么事被做了，说不说是谁干的都行
+present a dish from… => 介绍你家乡的一道菜
+admit something => 承认一件事
+At that time you lived… => 那时候你住在罗马。
+*Non venne.* Say it… => *Non venne.* 用平时说话的方式说。
+You've had enough,… => 你受够了，站起来。
+First one eats, then… => 先吃饭，再说话。
+*Ecco la scarcella. È una… => la specialità = 特产; l'uovo = 鸡蛋
+*Questa è la colomba. È… => la colomba = 鸽子形状的蛋糕; è stata inventata = 是……发明的
+*Dalla Liguria, torta pasqualina!… => lo strato = 层
+*La pagina 120: da chi… => da chi = 被谁; strappare = 撕
+Easter Monday => 复活节后的星期一
+(reh-JOH-neh) => (re-JO-ne)
+the region => 大区
+(TEE-pee-koh) => (TI-pi-ko)
+typical, traditional => 有地方特色的
+the speciality => 特产，拿手菜
+the filling => 馅儿
+the layer => 层
+the tradition => 传统
+(kohl-PEH-voh-leh) => (kol-PE-vo-le)
+the guilty one => 有错的人，干坏事的人
+innocent => 无辜的
+to admit => 承认
+to find again => 找回
+(sohl-LYEH-voh) => (sol-LIE-vo)
+the relief => 松一口气的感觉
+the inheritance => 遗产
+the page => 那一页
+was => 被
+torn out => 撕掉了
+*Viene* is for what… => *Viene* 说的是平时一直这么做的事。是谁干的，放在 *da* 后面：*strappata dal conte*，“被伯爵撕的”。
+*Con amore. Sono stato io.* => sono stato io = 是我干的
+*E io l'ho aperta. C'era… => una parte = 一个角色; morivo = 我死
+*Lo ammetto. Avevo paura… => lo ammetto = 我承认; felice = 幸福的
+*La colpa è mia. Non ho… => la colpa = 过错
+*Allora chi è il colpevole?* => il colpevole = 干这事的人
+The guilty one stands… => 是谁干的，这个词放在最后。到了那里，声音要重。
+Thirty-three pages => 三十三页
+*Nell'ultima non moriva… => moriva = 死
+*Ha restituito la pagina… => restituire = 还; l'ha passata a = 把它递给了
+*"Non chiedetemelo", ha… => non chiedetemelo = 你们别问我这个
+*Teresa ha preso il piatto… => un erede = 一个继承人
+What a relief! => 总算松了一口气！
+I admit it, it was me. => 我承认，是我干的。
+The letter was hidden… => 信被她父亲藏起来了。
+It's a typical dish… => 这是我们那儿的一道特色菜。
+He's leaving, even… => 虽然他是无辜的，他还是走了。
+Thirty-three sheets => 三十三层面皮
+The *torta pasqualina*… => *Torta pasqualina* 是利古里亚人复活节吃的咸馅饼，里面有鸡蛋。传说最多要铺三十三层薄面皮，一层代表耶稣的一岁。
+say what was done => 说什么事被做了
+say by whom => 说是被谁做的
+Italian Wikipedia, [Torta pasqualina](https://it.wikipedia.org/wiki/Torta_pasqualina), [Scarcella](https://it.wikipedia.org/wiki/Scarcella), [Colomba pasquale](https://it.wikipedia.org/wiki/Colomba_pasquale), [Lunedì dell'Angelo](https://it.wikipedia.org/wiki/Luned%C3%AC_dell%27Angelo). => 意大利语维基百科：[Torta pasqualina](https://it.wikipedia.org/wiki/Torta_pasqualina), [Scarcella](https://it.wikipedia.org/wiki/Scarcella), [Colomba pasquale](https://it.wikipedia.org/wiki/Colomba_pasquale), [Lunedì dell'Angelo](https://it.wikipedia.org/wiki/Luned%C3%AC_dell%27Angelo).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: La torta ha mangiato.
+yes: La torta è stata mangiata.
+why: “蛋糕吃完了”，中文不用“被”也听得懂。意大利语这样说，就成了蛋糕吃了东西。
+:::
