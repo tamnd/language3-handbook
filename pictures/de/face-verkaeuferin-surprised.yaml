@@ -1,0 +1,32 @@
+id: de/face-verkaeuferin-surprised
+file: face-verkaeuferin-surprised.svg
+title: 'Notionists: the bread seller'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron; own drawing of a basket of bread rolls
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the bread seller: a woman of about 40 with black hair in a high tail, a band in it, an apron and a basket of rolls. The face is surprised.'
+  vi: 'Hình vẽ nét cô bán bánh mì: người phụ nữ khoảng 40 tuổi, tóc đen buộc cao, cài băng đô, đeo tạp dề, bưng giỏ bánh mì nhỏ. Vẻ mặt ngạc nhiên.'
+  zh: 卖面包的女人（线条画）：四十岁左右的女人，黑发高高扎起，系着发带，围着围裙，端着一篮小面包。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+options:
+  hair: '46'
+  body: '13'
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 7cff06919eb93146c7125fbfcfa8b94dd990255dce46d18e02a44d7af972d7ee
+retrieved: '2027-01-01'

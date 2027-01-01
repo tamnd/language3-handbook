@@ -1,0 +1,32 @@
+id: zh/face-reporter-happy
+file: face-reporter-happy.svg
+title: 'Notionists: the reporter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring; own drawing of a microphone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the reporter: a woman of about 30 with long smooth black hair, earrings, a jacket and a microphone, who is moved very fast. The face is happy.'
+  vi: 'Hình vẽ nét phóng viên: người phụ nữ khoảng 30 tuổi, tóc đen dài mượt, đeo khuyên tai, mặc áo vest, cầm micro, rất dễ xúc động. Vẻ mặt vui.'
+  zh: 记者（线条画）：三十岁左右的女人，黑色长发顺滑，戴耳环，穿西装外套，拿着麦克风，很容易感动。表情高兴。
+people: 'no'
+language: zh
+role: face
+mood: happy
+options:
+  hair: '41'
+  body: '16'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 4c1dde2f7bbe874a22d11727d00dc95d4aa272aceb7ccc742a5d3fccbfb9021c
+retrieved: '2027-01-01'

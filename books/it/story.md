@@ -29,7 +29,6 @@ A unit can have one note: **Tonight at the Futuro**, a real Italian film whose t
 | 12 | *Matrimonio all'italiana* (1964) | *all'* |
 | 16 | *I soliti ignoti* (1958) | *i* and two words in *-i* |
 | 18 | *Pane e tulipani* (2000) | *pane* and *tulipani*, one and many |
-| 20 | *Nuovo Cinema Paradiso* (1988) | a cinema, and the end of one |
 
 Units 2, 5, 7, 8, 11, 13, 14, 15, 17 and 19 may have **In the south**, and need a source for each fact.
 
@@ -378,7 +377,6 @@ These Italian lines carry the story or a joke. Every version keeps them word for
 - Pattern: all units. The learner writes a card for the board of the cinema.
 - Words: *l'intervallo, il futuro, la vita, il brindisi, auguri, buon anno, a presto, ti voglio bene, caro / cara, importante, per sempre, grazie di tutto*.
 - Sound: *cinese* and *chiave*, *giallo* and *gatto*, *sciarpa* and *scatola*, *pizza* and *mezza*. A test of the whole book: mouth, ear, and a list of what one can do. Real: the new sign on the door. Culture: lentils on the last night of the year.
-- Tonight: *Nuovo Cinema Paradiso*.
 - Clue answered: Vito paid the medicine each December, and he does not say it. The card *Riservato* was for Rocco. The word *CHIUSO* goes into the box with the single gloves.
 - Surprise: the new badge: *Wen. Direttrice.* Vito reads it: "Buonasera, signorina Bene." "Ti voglio bene", says Nico, and nobody knows if that is her name.
 - Covers: a1-tell-self, a1-write-self, a1-tell-people, a1-read-story.

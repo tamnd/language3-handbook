@@ -1,0 +1,33 @@
+id: it/body-zia
+file: body-zia.svg
+title: 'Notionists: the aunt'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an earring
+width: 1575
+height: 1407
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the aunt: a woman of 60 with grey hair to her shoulders, earrings and a blouse with a pattern, who holds up a finger and asks the same question each year.'
+  vi: 'Hình vẽ nét bà dì: người phụ nữ 60 tuổi, tóc bạc ngang vai, đeo khuyên tai, mặc áo có hoa văn, giơ một ngón tay, năm nào cũng hỏi đúng một câu.'
+  zh: 姨妈（线条画）：六十岁的女人，灰白的头发及肩，戴耳环，穿有花纹的衬衫，举着一根手指，每年都问同一个问题。
+people: 'no'
+language: it
+role: body
+mood: normal
+options:
+  hair: '02'
+  body: '22'
+  nose: '06'
+  brows: '07'
+  eyes: '05'
+  lips: '25'
+  gesture: pointLongArm
+sha256: b6924396231aca377b4a3011a517d02465b1c4963131dbb1ff0dc2ef212d8f35
+retrieved: '2027-01-01'
