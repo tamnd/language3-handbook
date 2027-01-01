@@ -1,0 +1,32 @@
+id: la/body-mundus
+file: body-mundus.svg
+title: 'Notionists: Mundus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a spot of ink; own drawing of a piece of cheese
+width: 1346
+height: 1468
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mundus: a student of 19 with wild curls, ink on his cheek, a robe and a piece of cheese in his hand.'
+  vi: 'Hình vẽ nét Mundus: sinh viên 19 tuổi, tóc xoăn rối, má dính mực, áo thụng, tay cầm miếng pho mát.'
+  zh: Mundus（线条画）：十九岁的学生，卷发蓬乱，脸上有墨水，穿长袍，手里拿着一块奶酪。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '40'
+  body: robe
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 93cd651aa91f11d304ff3f36ce86f6c3d9081962b8ab8aa26a1983838e7e6641
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: ko/face-chunja
+file: face-chunja.svg
+title: 'Notionists: Chunja'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age; own drawing of a bunch of seaweed
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Chunja: a diver of 81 in a black diving suit, with her goggles on her forehead and a bunch of seaweed.'
+  vi: 'Hình vẽ nét bà Chunja: bà lặn biển 81 tuổi, mặc bộ đồ lặn đen, kính lặn đẩy lên trán, cầm một bó rong biển.'
+  zh: 春子奶奶（线条画）：八十一岁的海女，穿黑色潜水服，潜水镜推在额头上，拿着一把海带。
+people: 'no'
+language: ko
+role: face
+mood: normal
+options:
+  hair: diving
+  body: 08
+  nose: '17'
+  brows: '12'
+  eyes: '04'
+  lips: '22'
+sha256: ceb23c8db4c5b6eee0f0c83ab66655e5ab21d8c1e95a8483e743796eb402e1fa
+retrieved: '2027-01-01'

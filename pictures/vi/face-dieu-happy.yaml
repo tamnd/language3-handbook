@@ -1,0 +1,32 @@
+id: vi/face-dieu-happy
+file: face-dieu-happy.svg
+title: 'Notionists: Chị Diệu'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Chị Diệu: a woman of 41 with thick black hair to her shoulders and a soft scarf, who never says no. The face is happy.'
+  vi: 'Hình vẽ nét Chị Diệu: người phụ nữ 41 tuổi, tóc đen dày ngang vai, quàng khăn mềm, không bao giờ nói không. Vẻ mặt vui.'
+  zh: Chị Diệu（线条画）：四十一岁的女人，浓密的黑发到肩，围着柔软的围巾，从来不说不。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '36'
+  body: '12'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: b26c890e6cabf7f143e60e676be3cf7b2c5a530efb874177303afa8f1a368375
+retrieved: '2027-01-01'

@@ -1,0 +1,33 @@
+id: ja/body-fumi
+file: body-fumi.svg
+title: 'Notionists: Fumi'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 1186
+height: 1161
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Fumi: a girl of 9 with straight black hair and a school bag, who lifts a finger and tells everybody the truth.'
+  vi: 'Hình vẽ nét Fumi: cô bé 9 tuổi, tóc đen thẳng, đeo cặp, giơ một ngón tay và nói thật với mọi người.'
+  zh: 文（线条画）：九岁的女孩，黑色直发，背着书包，举起一根手指，对谁都说实话。
+people: 'no'
+language: ja
+role: body
+mood: normal
+options:
+  hair: '10'
+  body: '01'
+  nose: '14'
+  brows: '12'
+  eyes: '05'
+  lips: '14'
+  gesture: pointLongArm
+sha256: bfc07d9c3c420e57d4e10f33c200bd6b6bd5b7320793b4ecaea09341d30a99f9
+retrieved: '2027-01-01'

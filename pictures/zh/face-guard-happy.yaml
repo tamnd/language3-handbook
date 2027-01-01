@@ -1,0 +1,32 @@
+id: zh/face-guard-happy
+file: face-guard-happy.svg
+title: 'Notionists: the guard'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a torch; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the guard: a man of about 60 with a uniform cap, a plain shirt and a torch. The face is happy.'
+  vi: 'Hình vẽ nét chú bảo vệ: người đàn ông khoảng 60 tuổi, đội mũ đồng phục, áo sơ mi trơn, cầm đèn pin. Vẻ mặt vui.'
+  zh: 保安（线条画）：六十岁左右的男人，戴制服帽，穿素色衬衫，拿着手电筒。表情高兴。
+people: 'no'
+language: zh
+role: face
+mood: happy
+options:
+  hair: '49'
+  body: '14'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 42424419ad8ff41622355be05dde45497f3b7cb1670229a1f51265bf1be7819e
+retrieved: '2027-01-01'

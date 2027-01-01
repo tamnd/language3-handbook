@@ -1,0 +1,32 @@
+id: ko/face-oh-surprised
+file: face-oh-surprised.svg
+title: 'Notionists: the sign language interpreter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the sign language interpreter: a woman of 45 with dark hair to her shoulders, earrings and black clothes, who speaks with both hands up. The face is surprised.'
+  vi: 'Hình vẽ nét cô phiên dịch ngôn ngữ ký hiệu: người phụ nữ 45 tuổi, tóc đen ngang vai, đeo khuyên tai, mặc đồ đen, vừa nói vừa giơ hai tay. Vẻ mặt ngạc nhiên.'
+  zh: 手语翻译（线条画）：四十五岁的女人，深色头发及肩，戴耳环，穿黑衣服，举着双手说话。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+options:
+  hair: '02'
+  body: 08
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: ebb16410313ec16b4b9545759a8e2dc20a9de1641a7852371f0f5d5a98a4ac46
+retrieved: '2027-01-01'

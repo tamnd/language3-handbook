@@ -1,0 +1,32 @@
+id: pt/body-augusto
+file: body-augusto.svg
+title: 'Notionists: Seu Augusto'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age; own drawing of a walking stick
+width: 1360
+height: 1418
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Seu Augusto: a bald man of 88 with a scarf and a cane, who asks each evening for the end of the story.'
+  vi: 'Hình vẽ nét Seu Augusto: cụ ông 88 tuổi, đầu hói, quàng khăn, chống gậy, tối nào cũng hỏi đoạn kết của câu chuyện.'
+  zh: Seu Augusto（线条画）：八十八岁的秃头老人，围着围巾，拄着拐杖，每天晚上都问故事的结局。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: bald
+  body: '12'
+  nose: '12'
+  brows: '13'
+  eyes: '04'
+  lips: '14'
+sha256: 45ea3a115be13d1d4927be7621562fd9497962d1726363d8953e4afce2bb59e4
+retrieved: '2027-01-01'

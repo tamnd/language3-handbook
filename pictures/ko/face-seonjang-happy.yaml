@@ -1,0 +1,32 @@
+id: ko/face-seonjang-happy
+file: face-seonjang-happy.svg
+title: 'Notionists: the captain of the freighter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of the buttons of a uniform; own drawing of a cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the captain of the freighter: a man of 55 with a captain''s cap, grey hair and a dark uniform jacket with buttons, who waves back. The face is happy.'
+  vi: 'Hình vẽ nét thuyền trưởng tàu hàng: người đàn ông 55 tuổi, đội mũ thuyền trưởng, tóc hoa râm, áo đồng phục sẫm màu có khuy, vẫy tay chào lại. Vẻ mặt vui.'
+  zh: 货轮船长（线条画）：五十五岁的男人，戴船长帽，灰白头发，穿带扣子的深色制服，挥手回应。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '15'
+  body: 08
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 53a2ff9b2a560097933335ab2c03571f4996e8bbce5818f4ff4692071b46541e
+retrieved: '2027-01-01'

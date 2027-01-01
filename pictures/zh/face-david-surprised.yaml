@@ -1,0 +1,34 @@
+id: zh/face-david-surprised
+file: face-david-surprised.svg
+title: 'Notionists: David'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of David: a man of 64 with grey hair, glasses, a full grey beard and a plain shirt, who has one Chinese sentence. The face is surprised.'
+  vi: 'Hình vẽ nét David: người đàn ông 64 tuổi, tóc hoa râm, đeo kính, râu quai nón bạc, áo sơ mi trơn, chỉ biết một câu tiếng Trung. Vẻ mặt ngạc nhiên.'
+  zh: 大卫（线条画）：六十四岁的男人，灰白头发，戴眼镜，留着灰白的大胡子，穿素色衬衫，只会一句中文。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '18'
+  body: '14'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+  glasses: 08
+sha256: 21b9a18df24729549026dc9ca0fca36d233707514586cf16ccdc06d37cf9c9e0
+retrieved: '2027-01-01'

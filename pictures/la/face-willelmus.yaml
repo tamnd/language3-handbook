@@ -1,0 +1,32 @@
+id: la/face-willelmus
+file: face-willelmus.svg
+title: 'Notionists: Willelmus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Willelmus: a noble boy of 16 with smooth dark hair to his neck and a dark cloak with a clasp.'
+  vi: 'Hình vẽ nét Willelmus: cậu quý tộc 16 tuổi, tóc đen mượt dài đến gáy, khoác áo choàng sẫm màu có khuy cài.'
+  zh: Willelmus（线条画）：十六岁的贵族少年，黑发光滑到颈，披着带扣的深色斗篷。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '24'
+  body: cloak
+  nose: '13'
+  brows: '12'
+  eyes: '05'
+  lips: '23'
+sha256: f35c9fcd88034507bdaeee2beed286da28be9a65a246003e37decaeecd163873
+retrieved: '2027-01-01'

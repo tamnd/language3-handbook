@@ -1,0 +1,33 @@
+id: vi/face-phu
+file: face-phu.svg
+title: 'Notionists: Ông Phú'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a book with a boat
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ông Phú: a man of 63 with flat grey hair, a dark moustache, full cheeks, a jacket and his memoir with a boat on the cover.'
+  vi: 'Hình vẽ nét Ông Phú: người đàn ông 63 tuổi, tóc hoa râm chải phẳng, ria mép đen, má đầy, mặc áo khoác, cầm cuốn hồi ký có hình chiếc ghe ngoài bìa.'
+  zh: Ông Phú（线条画）：六十三岁的男人，灰白头发梳得平整，黑胡子，脸圆圆的，穿外套，拿着封面画着小船的回忆录。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '13'
+  body: 09
+  nose: '19'
+  brows: 08
+  eyes: '05'
+  lips: '23'
+  beard: '07'
+sha256: 36d419566b5a198c4bc0f304e965c402d5d4f2f0a86fdbb684454ee7aeeff6ba
+retrieved: '2027-01-01'

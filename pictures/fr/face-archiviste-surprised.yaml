@@ -1,0 +1,33 @@
+id: fr/face-archiviste-surprised
+file: face-archiviste-surprised.svg
+title: 'Notionists: the archivist'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a folder; own drawing of a chain for glasses; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the archivist: a woman of 47 with dark hair to her shoulders, glasses on a chain, a patterned blouse and a folder, who speaks very low. The face is surprised.'
+  vi: 'Hình vẽ nét bà lưu trữ viên: người phụ nữ 47 tuổi, tóc sẫm ngang vai, kính có dây đeo, áo hoa văn, cầm cặp hồ sơ, nói rất khẽ. Vẻ mặt ngạc nhiên.'
+  zh: 档案管理员（线条画）：四十七岁的女人，深色头发及肩，眼镜带着链子，穿有花纹的衬衫，拿着文件夹，说话很轻。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '02'
+  body: '22'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '03'
+sha256: 537673b32ee2e0d1d314989fae498241397178fe8e81798090eb7f392e195a06
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: it/face-direttrice-surprised
+file: face-direttrice-surprised.svg
+title: 'Notionists: the director of the festival'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a scarf; own drawing of a few cards
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the director of the festival: a woman of 51 with her hair pinned up, a black dress, a long striped scarf and a few cards, with a warm smile. The face is surprised.'
+  vi: 'Hình vẽ nét bà giám đốc liên hoan phim: người phụ nữ 51 tuổi, tóc búi gọn, váy đen, quàng khăn dài có sọc, cầm vài tấm thẻ, cười ấm áp. Vẻ mặt ngạc nhiên.'
+  zh: 电影节主任（线条画）：五十一岁的女人，头发盘起，穿黑色连衣裙，围着长条纹围巾，拿着几张卡片，笑得很亲切。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: '29'
+  body: 08
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: f9edd935b168fc68f13b011f86102543ede6c4b4449c8dd6a31c1956cd3a4cb7
+retrieved: '2027-01-01'

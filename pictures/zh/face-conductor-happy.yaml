@@ -7,26 +7,26 @@ licence: CC0 1.0
 licence_url: https://creativecommons.org/publicdomain/zero/1.0/
 made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
 made_with_url: https://github.com/dicebear/dicebear
-changes: Parts put together, cut to size; own drawing of an earring; own drawing of a small scarf; own drawing of a cap
+changes: Parts put together, cut to size; own drawing of a small scarf; own drawing of a cap
 width: 990
 height: 990
 focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Line drawing of the train attendant: a woman of about 35 with black hair in a knot, a uniform cap, a uniform jacket and a dark scarf. The face is happy.'
-  vi: 'Hình vẽ nét cô tiếp viên tàu: người phụ nữ khoảng 35 tuổi, tóc đen búi, đội mũ đồng phục, áo vest đồng phục, khăn cổ sẫm màu. Vẻ mặt vui.'
-  zh: 列车员（线条画）：三十五岁左右的女人，黑发盘起，戴制服帽，穿制服外套，系深色丝巾。表情高兴。
+  en: 'Line drawing of the train attendant: a woman of about 35 with wavy black hair to her shoulders, a uniform cap, a uniform jacket and a dark scarf. The face is happy.'
+  vi: 'Hình vẽ nét cô tiếp viên tàu: người phụ nữ khoảng 35 tuổi, tóc đen gợn sóng ngang vai, đội mũ đồng phục, áo vest đồng phục, khăn cổ sẫm màu. Vẻ mặt vui.'
+  zh: 列车员（线条画）：三十五岁左右的女人，黑色卷发及肩，戴制服帽，穿制服外套，系深色丝巾。表情高兴。
 people: 'no'
 language: zh
 role: face
 mood: happy
 options:
-  hair: '29'
+  hair: '23'
   body: '16'
-  nose: '17'
+  nose: '16'
   brows: '12'
   eyes: '05'
   lips: '25'
-sha256: db02189c0e9d1b48b690b5ca1da858fae1331ea39ef6dab2188374fad54a9d34
+sha256: a43c10aa357ed87c01b59e60c21263523b1b6ea21cec2015cd57641b34398fb1
 retrieved: '2027-01-01'

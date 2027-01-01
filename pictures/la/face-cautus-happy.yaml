@@ -1,0 +1,32 @@
+id: la/face-cautus-happy
+file: face-cautus-happy.svg
+title: 'Notionists: Cautus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age; own drawing of an apron; own drawing of a metal letter
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cautus: a printer of 52 in an apron, who holds a metal letter close to his eye and looks worried. The face is happy.'
+  vi: 'Hình vẽ nét Cautus: thợ in 52 tuổi, đeo tạp dề, đưa một con chữ kim loại lại gần mắt, vẻ lo lắng. Vẻ mặt vui.'
+  zh: Cautus（线条画）：五十二岁的印刷匠，围着围裙，把一个金属活字举到眼前，神情担忧。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '32'
+  body: robe
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: b0082925b5793c78b4218224b625b32e13f2453ba836552417661707709ed639
+retrieved: '2027-01-01'

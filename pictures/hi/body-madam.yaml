@@ -1,0 +1,33 @@
+id: hi/body-madam
+file: body-madam.svg
+title: 'Notionists: Madam'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sari; own drawing of a folder; brows moved up
+width: 1334
+height: 1430
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Madam: the head of the office, 34, with dark hair tied back, glasses, a sari and a folder, quick, fair and tired.'
+  vi: 'Hình vẽ nét bà trưởng phòng: trưởng phòng 34 tuổi, tóc đen buộc sau gáy, đeo kính, mặc sari, cầm cặp hồ sơ, nhanh nhẹn, công bằng và mệt mỏi.'
+  zh: 女主任（线条画）：三十四岁的办公室主任，黑发扎在脑后，戴眼镜，穿纱丽，拿着文件夹，利落、公正，也有点累。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '39'
+  body: '21'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '23'
+  glasses: 08
+sha256: b3bad72958d62c069e235bf814311d32c085ea35bc7571c32bfc8ddc2f0ff84b
+retrieved: '2027-01-01'

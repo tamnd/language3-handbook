@@ -1,0 +1,33 @@
+id: vi/face-que-happy
+file: face-que-happy.svg
+title: 'Notionists: Luật sư Quế'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a folder; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Luật sư Quế: a lawyer of 52 with wavy black hair, glasses, a black jacket and a folder. The face is happy.'
+  vi: 'Hình vẽ nét Luật sư Quế: nữ luật sư 52 tuổi, tóc đen gợn sóng, đeo kính, áo khoác đen, cầm cặp hồ sơ. Vẻ mặt vui.'
+  zh: Luật sư Quế（线条画）：五十二岁的女律师，黑色波浪发，戴眼镜，穿黑外套，拿着文件夹。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '02'
+  body: 08
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '03'
+sha256: 868e258594241c2f95a1c2e5e7791bb4cb363d3603d25810c5ade884313cdac9
+retrieved: '2027-01-01'

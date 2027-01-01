@@ -1,0 +1,32 @@
+id: la/face-serus
+file: face-serus.svg
+title: 'Notionists: Sērus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a spot of ink; own drawing of a letter
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Sērus: a clerk of 28 with thick black hair, a spot of ink on his cheek and a folded letter, out of breath.'
+  vi: 'Hình vẽ nét Sērus: thư ký 28 tuổi, tóc đen dày, má dính mực, cầm một lá thư gấp, thở không ra hơi.'
+  zh: Sērus（线条画）：二十八岁的抄写员，黑发浓密，脸上有墨水，拿着一封折好的信，上气不接下气。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '17'
+  body: tunic-strap
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: a1a8c397e5ac4b11a4625c46d5960581962496bdc6713184d8f377a260f11858
+retrieved: '2027-01-01'

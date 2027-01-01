@@ -1,0 +1,33 @@
+id: vi/face-trong-surprised
+file: face-trong-surprised.svg
+title: 'Notionists: Thầy Trọng'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an open book; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Thầy Trọng: a retired teacher of 70 with grey hair, round glasses and an open book, who lifts a finger and has a verse for everything. The face is surprised.'
+  vi: 'Hình vẽ nét Thầy Trọng: thầy giáo về hưu 70 tuổi, tóc bạc, kính tròn, tay cầm sách mở, giơ một ngón tay, chuyện gì cũng có câu Kiều. Vẻ mặt ngạc nhiên.'
+  zh: Thầy Trọng（线条画）：七十岁的退休教师，灰白头发，戴圆眼镜，拿着打开的书，举起一根手指，什么事都能配上一句诗。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '35'
+  body: '05'
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 7dc79f910d0b1d29eccbf7951d9902a302cd0d2480fa942b9103db0ceeb4b95f
+retrieved: '2027-01-01'

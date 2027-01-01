@@ -1,0 +1,32 @@
+id: pt/body-gisele
+file: body-gisele.svg
+title: 'Notionists: Gisele'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of stripes on the clothes; own drawing of a paint brush
+width: 1413
+height: 1427
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Gisele: a woman of 41 with short hair, a white coat over a striped jumper and a soft brush behind her ear, with a strict look.'
+  vi: 'Hình vẽ nét Gisele: người phụ nữ 41 tuổi, tóc ngắn, áo blouse trắng khoác ngoài áo len sọc, cài cọ mềm bên tai, vẻ nghiêm khắc.'
+  zh: Gisele（线条画）：四十一岁的女人，短发，条纹毛衣外面穿白大褂，耳边别着软毛刷，神情严肃。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '04'
+  body: '16'
+  nose: '05'
+  brows: 08
+  eyes: '05'
+  lips: '24'
+sha256: ae55425b723e1bb7c97a158481130b1f10c92e36c71a1e0d80fc200a40ae18a8
+retrieved: '2027-01-01'

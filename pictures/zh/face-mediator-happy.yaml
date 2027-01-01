@@ -14,19 +14,19 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Line drawing of the mediator: a woman of about 50 with short black curls, a patterned blouse and a mug of tea, who listens to both sides. The face is happy.'
-  vi: 'Hình vẽ nét bà hòa giải viên: người phụ nữ khoảng 50 tuổi, tóc đen ngắn xoăn, áo có hoa văn, cầm cốc trà, nghe cả hai bên. Vẻ mặt vui.'
-  zh: 调解员（线条画）：五十岁左右的女人，黑色短卷发，穿有花纹的衬衫，端着一杯茶，两边的话都听。表情高兴。
+  en: 'Line drawing of the mediator: a woman of about 50 with thick black hair to her shoulders, earrings, a patterned blouse and a mug of tea, who listens to both sides. The face is happy.'
+  vi: 'Hình vẽ nét bà hòa giải viên: người phụ nữ khoảng 50 tuổi, tóc đen dày ngang vai, đeo khuyên tai, áo có hoa văn, cầm cốc trà, nghe cả hai bên. Vẻ mặt vui.'
+  zh: 调解员（线条画）：五十岁左右的女人，浓密的黑发及肩，戴耳环，穿有花纹的衬衫，端着一杯茶，两边的话都听。表情高兴。
 people: 'no'
 language: zh
 role: face
 mood: happy
 options:
-  hair: '22'
+  hair: '02'
   body: '15'
   nose: '05'
   brows: '12'
   eyes: '05'
   lips: '25'
-sha256: ac0e9745ec1e022e6f1a798a5abd13cee863106d8ca3058839bad7ceaf0f2147
+sha256: b04d2a834b9d57636f0ac17de92671e753ab017d1a14c0dbc2e95db30ea618cd
 retrieved: '2027-01-01'

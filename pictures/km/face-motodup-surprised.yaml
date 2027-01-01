@@ -1,0 +1,33 @@
+id: km/face-motodup-surprised
+file: face-motodup-surprised.svg
+title: 'Notionists: the motorbike taxi driver'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; the cap in black; own drawing of a motorbike
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the motorbike taxi driver: a man of 40 with a black cap, a small moustache and a small motorbike, who points the way and hears half of the question. The face is surprised.'
+  vi: 'Hình vẽ nét anh xe ôm: người đàn ông 40 tuổi, đội mũ lưỡi trai đen, ria mép nhỏ, ngồi trên chiếc xe máy nhỏ, giơ tay chỉ đường, câu hỏi chỉ nghe được một nửa. Vẻ mặt ngạc nhiên.'
+  zh: 摩托车司机（线条画）：四十岁的男人，戴黑色鸭舌帽，留着小胡子，骑着一辆小摩托车，抬手指路，问题只听见一半。表情惊讶。
+people: 'no'
+language: km
+role: face
+mood: surprised
+options:
+  hair: hat
+  body: '13'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '05'
+sha256: 21f3c6ae56c69671eb693dfd56ff171247747f0e3765062595b85a5fa921af9e
+retrieved: '2027-01-01'

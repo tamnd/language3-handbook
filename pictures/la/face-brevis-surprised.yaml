@@ -1,0 +1,33 @@
+id: la/face-brevis-surprised
+file: face-brevis-surprised.svg
+title: 'Notionists: Brevis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age; own drawing of a thick book; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Brevis: a professor of 62 in a white wig and round glasses, behind a very thick book. The face is surprised.'
+  vi: 'Hình vẽ nét Brevis: giáo sư 62 tuổi, đội tóc giả trắng, đeo kính tròn, đứng sau một cuốn sách rất dày. Vẻ mặt ngạc nhiên.'
+  zh: Brevis（线条画）：六十二岁的教授，戴白色假发和圆眼镜，站在一本很厚的书后面。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: wig
+  body: '17'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 58bfa7450a16b305d475ba7862e58ab0a6293cd1d6cd0f618ca94f47fc291db2
+retrieved: '2027-01-01'

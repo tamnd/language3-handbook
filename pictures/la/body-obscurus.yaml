@@ -1,0 +1,34 @@
+id: la/body-obscurus
+file: body-obscurus.svg
+title: 'Notionists: Obscūrus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age; own drawing of an olive; own drawing of a small cap
+width: 1575
+height: 1491
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Obscūrus: a lens maker of 58 with a small cap, a short grey beard, a dark cloak and an olive between two fingers.'
+  vi: 'Hình vẽ nét Obscūrus: thợ mài thấu kính 58 tuổi, đội mũ nhỏ, râu ngắn hoa râm, áo choàng sẫm màu, kẹp một quả ô liu giữa hai ngón tay.'
+  zh: Obscūrus（线条画）：五十八岁的磨镜匠，戴小帽子，灰白短胡子，披着深色斗篷，两指夹着一颗橄榄。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '35'
+  body: cloak
+  nose: '20'
+  brows: 09
+  eyes: '05'
+  lips: '22'
+  beard: '02'
+  gesture: okLongArm
+sha256: 58cb2e2443a7b4b51a04203c5167bf9c2b375363c8c65a9ccb7306082adf33a1
+retrieved: '2027-01-01'

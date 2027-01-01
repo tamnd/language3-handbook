@@ -1,0 +1,32 @@
+id: pt/face-mirtes-happy
+file: face-mirtes-happy.svg
+title: 'Notionists: Dona Mirtes'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of the stitches of a jumper; own drawing of a hot mug
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dona Mirtes: a woman of 90 with white curls, a knitted jumper and a cup of coffee, who has waited 63 years for an answer. The face is happy.'
+  vi: 'Hình vẽ nét Dona Mirtes: cụ bà 90 tuổi, tóc bạc xoăn, áo len đan, cầm cốc cà phê, đợi một câu trả lời đã 63 năm. Vẻ mặt vui.'
+  zh: Dona Mirtes（线条画）：九十岁的老太太，白色卷发，穿针织毛衣，端着一杯咖啡，为一个答案等了六十三年。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: 09
+  body: '14'
+  nose: '05'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: fc6ccaf48981406f741993b8e90310c1acc23d8a357e6c9758ba56a136db09c4
+retrieved: '2027-01-01'

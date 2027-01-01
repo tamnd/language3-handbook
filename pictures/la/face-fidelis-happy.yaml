@@ -1,0 +1,33 @@
+id: la/face-fidelis-happy
+file: face-fidelis-happy.svg
+title: 'Notionists: Fidēlis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a purse; own drawing of a hand on the heart
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Fidēlis: a merchant of 35 in a dark cloak, with a moustache, one hand on his heart and a purse that is always empty. The face is happy.'
+  vi: 'Hình vẽ nét Fidēlis: thương nhân 35 tuổi, khoác áo choàng sẫm màu, có ria mép, một tay đặt lên tim, túi tiền lúc nào cũng rỗng. Vẻ mặt vui.'
+  zh: Fidēlis（线条画）：三十五岁的商人，披着深色斗篷，留着小胡子，一只手按在心口，钱袋总是空的。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '18'
+  body: cloak
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '07'
+sha256: 918d311864b25dbd0903987c1c1c20869218e38175a094297de8aa1857a97367
+retrieved: '2027-01-01'

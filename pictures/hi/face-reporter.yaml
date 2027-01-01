@@ -1,0 +1,32 @@
+id: hi/face-reporter
+file: face-reporter.svg
+title: 'Notionists: the reporter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring; own drawing of a microphone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the reporter: a reporter of 28 with a high black tail, earrings, an open jacket and a microphone.'
+  vi: 'Hình vẽ nét cô phóng viên: nữ phóng viên 28 tuổi, tóc đen buộc cao, đeo khuyên tai, áo khoác mở, cầm micro.'
+  zh: 女记者（线条画）：二十八岁的女记者，黑发高高扎起，戴耳环，敞着外套，拿着话筒。
+people: 'no'
+language: hi
+role: face
+mood: normal
+options:
+  hair: '47'
+  body: '10'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 1f33040771cbfd46c5c2f682fde1a29eb939f7bae70d6446636617915cc067d6
+retrieved: '2027-01-01'

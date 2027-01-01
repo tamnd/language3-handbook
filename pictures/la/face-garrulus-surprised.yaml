@@ -1,0 +1,32 @@
+id: la/face-garrulus-surprised
+file: face-garrulus-surprised.svg
+title: 'Notionists: Garrulus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own lines of age; own drawing of printed sheets; own drawing of a small cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Garrulus: a bookseller of 50 with curls, a small cap, a cloak and a printed sheet in each hand, who never stops talking. The face is surprised.'
+  vi: 'Hình vẽ nét Garrulus: người bán sách 50 tuổi, tóc xoăn, đội mũ nhỏ, khoác áo choàng, mỗi tay cầm một tờ in, nói không ngừng. Vẻ mặt ngạc nhiên.'
+  zh: Garrulus（线条画）：五十岁的书商，卷发，戴小帽子，披着斗篷，两手各拿一张印刷纸，说个不停。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '22'
+  body: cloak
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: bccafe1f67c398f9977c54a71a99a89384c1da62c32fbf71840eebb201807585
+retrieved: '2027-01-01'

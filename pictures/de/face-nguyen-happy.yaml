@@ -1,0 +1,32 @@
+id: de/face-nguyen-happy
+file: face-nguyen-happy.svg
+title: 'Notionists: Frau Nguyen'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a handbag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Frau Nguyen: a woman of 51 with black hair in a low knot, a scarf and a black handbag, who smiles and says that she has forgotten something. The face is happy.'
+  vi: 'Hình vẽ nét Frau Nguyen: người phụ nữ 51 tuổi, tóc đen búi thấp, quàng khăn, xách túi đen, mỉm cười bảo là mình quên một thứ. Vẻ mặt vui.'
+  zh: Frau Nguyen（线条画）：五十一岁的女人，黑发低低盘起，围着围巾，拎着黑色手提包，笑着说忘了一样东西。表情高兴。
+people: 'no'
+language: de
+role: face
+mood: happy
+options:
+  hair: '30'
+  body: '12'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 11e664e4087107c6d5bbdcfd21caa50253fd6d7a5b71098b5bc6167f01c6e593
+retrieved: '2027-01-01'

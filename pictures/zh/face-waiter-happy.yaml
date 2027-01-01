@@ -1,0 +1,32 @@
+id: zh/face-waiter-happy
+file: face-waiter-happy.svg
+title: 'Notionists: the waiter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a waistcoat; own drawing of a notebook
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the waiter: a young man with short black curls, a white shirt, a tie, a dark waistcoat and a notebook for orders. The face is happy.'
+  vi: 'Hình vẽ nét anh phục vụ: chàng trai trẻ tóc đen xoăn ngắn, sơ mi trắng, cà vạt, áo gi lê sẫm màu, cầm sổ ghi món. Vẻ mặt vui.'
+  zh: 服务员（线条画）：年轻男人，黑色短卷发，穿白衬衫和深色马甲，打领带，拿着点菜的小本子。表情高兴。
+people: 'no'
+language: zh
+role: face
+mood: happy
+options:
+  hair: '33'
+  body: '20'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 443ba247a1a5e53848abcc29b34ec73003a74c9fae534d5efb5c92adbfe31393
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: la/face-attenta
+file: face-attenta.svg
+title: 'Notionists: Attenta'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of an open book
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Attenta: a woman of 28 in a plain dress, with straight dark hair to her shoulders, an open book and a raised finger, who reads each line three times.'
+  vi: 'Hình vẽ nét Attenta: người phụ nữ 28 tuổi, tóc đen thẳng ngang vai, áo dài giản dị, cầm sách mở, giơ một ngón tay, dòng nào cũng đọc ba lần.'
+  zh: Attenta（线条画）：二十八岁的女人，黑色直发及肩，穿朴素的长裙，拿着打开的书，举起一根手指，每一行都读三遍。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '10'
+  body: tunic
+  nose: '06'
+  brows: 08
+  eyes: '05'
+  lips: '23'
+sha256: 26a262d2aa0977ed1cf2b6132bb2b6a45c05e841be1b2a81ec7d2f29e0126ca4
+retrieved: '2027-01-01'

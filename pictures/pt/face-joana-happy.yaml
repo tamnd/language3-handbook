@@ -1,0 +1,33 @@
+id: pt/face-joana-happy
+file: face-joana-happy.svg
+title: 'Notionists: Dona Joana'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the head; own lines of age; own drawing of an earring; own drawing of a sheet of paper; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dona Joana: a writer of 85 with a striped head wrap, glasses, an earring, a flowered dress and a sheet of her story. The face is happy.'
+  vi: 'Hình vẽ nét Dona Joana: nhà văn 85 tuổi, quấn khăn sọc trên đầu, đeo kính và khuyên tai, váy hoa, cầm một trang truyện của mình. Vẻ mặt vui.'
+  zh: Dona Joana（线条画）：八十五岁的女作家，裹着条纹头巾，戴眼镜和耳环，穿花裙子，拿着一页自己写的故事。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: headwrap
+  body: '15'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: 08
+sha256: 697a528c6969c42156d627a69bc43482364b97db34498b02c6ad84a10eee0830
+retrieved: '2027-01-01'

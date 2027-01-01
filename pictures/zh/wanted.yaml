@@ -2,24 +2,4 @@
 chili: {show: fresh red chili, search: [red chili peppers, 辣椒]}
 water: {show: one glass of water on a table, search: [glass of water]}
 tea: {show: one glass or cup of hot Chinese tea, search: [Chinese tea cup, 茶]}
-soy-milk: {show: one glass of white soy milk, search: [soy milk glass, 豆浆]}
 bowl: {show: one empty Chinese bowl, search: [Chinese porcelain bowl, empty rice bowl, 碗]}
-face-xiaolan: {show: a drawn woman of 34 with tied black hair and a calm smile, search: [drawing]}
-face-xiaomei: {show: a drawn woman of 27 with short black hair and a red apron, search: [drawing]}
-face-tom: {show: a drawn man of 30 from England with light brown hair and a shirt, search: [drawing]}
-face-wang: {show: a drawn man of 68 with grey hair and glasses, search: [drawing]}
-face-guest: {show: a drawn man of 50 with a cap and a friendly face, search: [drawing]}
-face-dingyi: {show: "a drawn man of 35, an editor, with short hair, round glasses and a pencil behind his ear", search: [drawing]}
-face-lawyer: {show: "a drawn man of 50, a lawyer, with a calm face, a white shirt and a dark tie", search: [drawing]}
-face-director: {show: "a drawn man of 45, a film director, with a cap and a scarf", search: [drawing]}
-face-professor: {show: "a drawn woman of 55, a professor, with grey hair and a pin on her jacket", search: [drawing]}
-face-curator: {show: "a drawn woman of 50, the head of a museum, with hair in a bun and white gloves", search: [drawing]}
-face-machine: {show: "a small loudspeaker with a friendly light, no human face", search: [drawing]}
-face-wei: {show: "a drawn woman of 84, an old head nurse, with white short hair and a hand behind her right ear", search: [drawing]}
-face-show: {show: "a drawn woman of 35 who makes television programmes, with a headset and a wide smile", search: [drawing]}
-face-karen: {show: "a drawn woman of 61 from the USA with curly grey hair and a warm smile", search: [drawing]}
-face-david: {show: "a drawn man of 64 from the USA with a grey beard and glasses", search: [drawing]}
-face-grandma: {show: "a drawn woman of 86 from the USA with white hair, a flower brooch and a small hat", search: [drawing]}
-face-guard: {show: "a drawn man of 60 in the uniform of a guard with a flat cap and a torch", search: [drawing]}
-face-waiter: {show: "a drawn man of 25 in the black apron of a waiter with a small notebook", search: [drawing]}
-face-police: {show: "a drawn man of 45 in a light blue police shirt with a kind face, no badge", search: [drawing]}

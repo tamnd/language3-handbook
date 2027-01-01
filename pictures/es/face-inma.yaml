@@ -1,0 +1,33 @@
+id: es/face-inma
+file: face-inma.svg
+title: 'Notionists: Inma Lasheras'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a pencil; own drawing of a cord; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Inma Lasheras: a woman of 57 with short grey hair, glasses on a cord, a pen behind her ear and strong eyebrows, who corrects everybody.'
+  vi: 'Hình vẽ nét Inma Lasheras: người phụ nữ 57 tuổi, tóc hoa râm ngắn, kính có dây đeo, cài bút bên tai, lông mày đậm, ai cũng sửa lỗi cho.'
+  zh: Inma Lasheras（线条画）：五十七岁的女人，灰白短发，眼镜带着绳子，耳边别着笔，眉毛很浓，谁说错都要纠正。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: '11'
+  body: 08
+  nose: '05'
+  brows: 08
+  eyes: '05'
+  lips: '23'
+  glasses: '03'
+sha256: 3d0468aa315b2c51f79c314800755e403f1c215cbfd84ff43d61243a2ae806ad
+retrieved: '2027-01-01'

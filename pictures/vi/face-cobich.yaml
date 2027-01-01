@@ -1,0 +1,32 @@
+id: vi/face-cobich
+file: face-cobich.svg
+title: 'Notionists: Cô Bích'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an earring; own drawing of a necklace
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cô Bích: a woman of 60 with short black curls, earrings, a necklace and a patterned blouse, who keeps one corner of her mouth down.'
+  vi: 'Hình vẽ nét Cô Bích: người phụ nữ 60 tuổi, tóc đen xoăn ngắn, đeo khuyên tai và vòng cổ, áo hoa văn, hơi nhếch một bên miệng.'
+  zh: Cô Bích（线条画）：六十岁的女人，黑色短卷发，戴耳环和项链，穿花纹衬衫，嘴角微微一撇。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '22'
+  body: '22'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '24'
+sha256: cbcfd160808eecaddc9911f828365c24483a404e5fe0dc1553c6b2f58a63a202
+retrieved: '2027-01-01'

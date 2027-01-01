@@ -1,0 +1,33 @@
+id: la/face-obscurus-surprised
+file: face-obscurus-surprised.svg
+title: 'Notionists: Obscūrus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age; own drawing of an olive; own drawing of a small cap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Obscūrus: a lens maker of 58 with a small cap, a short grey beard, a dark cloak and an olive between two fingers. The face is surprised.'
+  vi: 'Hình vẽ nét Obscūrus: thợ mài thấu kính 58 tuổi, đội mũ nhỏ, râu ngắn hoa râm, áo choàng sẫm màu, kẹp một quả ô liu giữa hai ngón tay. Vẻ mặt ngạc nhiên.'
+  zh: Obscūrus（线条画）：五十八岁的磨镜匠，戴小帽子，灰白短胡子，披着深色斗篷，两指夹着一颗橄榄。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '35'
+  body: cloak
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: 7cfe8d6486af5dea983d134d81d1dfef3166c7a64c1de4506036f1354b0f0d1d
+retrieved: '2027-01-01'

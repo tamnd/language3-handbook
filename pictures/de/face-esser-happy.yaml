@@ -1,0 +1,34 @@
+id: de/face-esser-happy
+file: face-esser-happy.svg
+title: 'Notionists: Herr Esser'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a letter; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Herr Esser: a man of 51 with dark hair, glasses, a moustache, a tie and a letter that he answers on the same day. The face is happy.'
+  vi: 'Hình vẽ nét Herr Esser: người đàn ông 51 tuổi, tóc sẫm màu, đeo kính, có ria mép, thắt cà vạt, cầm lá thư sẽ trả lời ngay trong ngày. Vẻ mặt vui.'
+  zh: Herr Esser（线条画）：五十一岁的男人，深色头发，戴眼镜，留着小胡子，打领带，拿着一封当天就会回的信。表情高兴。
+people: 'no'
+language: de
+role: face
+mood: happy
+options:
+  hair: '13'
+  body: '20'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: 08
+  beard: '07'
+sha256: 79076ae5f0a077e255bf3e89b72f6c7844bc23018771b1aac5ed06a709b0a95e
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: es/face-delfina-happy
+file: face-delfina-happy.svg
+title: 'Notionists: Delfina Brusco'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a scarf; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Delfina Brusco: a woman of 44 with long dark hair, a striped scarf and a pencil behind her ear, with one corner of her mouth up. The face is happy.'
+  vi: 'Hình vẽ nét Delfina Brusco: người phụ nữ 44 tuổi, tóc đen dài, quàng khăn sọc, cài bút chì bên tai, nhếch một bên mép. Vẻ mặt vui.'
+  zh: Delfina Brusco（线条画）：四十四岁的女人，深色长发，围着条纹围巾，耳边别着铅笔，一边嘴角翘起。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '23'
+  body: 09
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 322a368d17fe16c900d895e605a965ff2bf114e05416b4c9c8550f21f0f99bed
+retrieved: '2027-01-01'

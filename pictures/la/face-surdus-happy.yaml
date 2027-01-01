@@ -1,0 +1,32 @@
+id: la/face-surdus-happy
+file: face-surdus-happy.svg
+title: 'Notionists: Surdus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age; own drawing of large ears; own drawing of an apron
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Surdus: an innkeeper of 55 with grey hair, very large ears, an apron and raised eyebrows, who hears every number. The face is happy.'
+  vi: 'Hình vẽ nét Surdus: chủ quán trọ 55 tuổi, tóc hoa râm, tai rất to, đeo tạp dề, nhướng mày, con số nào cũng nghe thấy. Vẻ mặt vui.'
+  zh: Surdus（线条画）：五十五岁的客栈老板，灰白头发，耳朵很大，围着围裙，扬着眉毛，每个数字都听得见。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '38'
+  body: tunic
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 91cff6165090cc8962d8aa41e2023230c71f2eb4f519980fa56c9341c1c2325f
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: la/face-promptus
+file: face-promptus.svg
+title: 'Notionists: Prōmptus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a spot of ink; own drawing of a rolled plan; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Prōmptus: a map maker of 25 with ink on his cheek, a pen behind his ear and a rolled map.'
+  vi: 'Hình vẽ nét Prōmptus: người vẽ bản đồ 25 tuổi, má dính mực, cài bút bên tai, mang một cuộn bản đồ.'
+  zh: Prōmptus（线条画）：二十五岁的制图师，脸上有墨水，耳边别着笔，带着一卷地图。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '56'
+  body: tunic-strap
+  nose: '13'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: b2620b35f7237eaf1c2505ce2acc5968072239f94135fb89fcb0e1b220a5871a
+retrieved: '2027-01-01'

@@ -14,19 +14,19 @@ focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Line drawing of the mediator: a woman of about 50 with short black curls, a patterned blouse and a mug of tea, who listens to both sides. The face is surprised.'
-  vi: 'Hình vẽ nét bà hòa giải viên: người phụ nữ khoảng 50 tuổi, tóc đen ngắn xoăn, áo có hoa văn, cầm cốc trà, nghe cả hai bên. Vẻ mặt ngạc nhiên.'
-  zh: 调解员（线条画）：五十岁左右的女人，黑色短卷发，穿有花纹的衬衫，端着一杯茶，两边的话都听。表情惊讶。
+  en: 'Line drawing of the mediator: a woman of about 50 with thick black hair to her shoulders, earrings, a patterned blouse and a mug of tea, who listens to both sides. The face is surprised.'
+  vi: 'Hình vẽ nét bà hòa giải viên: người phụ nữ khoảng 50 tuổi, tóc đen dày ngang vai, đeo khuyên tai, áo có hoa văn, cầm cốc trà, nghe cả hai bên. Vẻ mặt ngạc nhiên.'
+  zh: 调解员（线条画）：五十岁左右的女人，浓密的黑发及肩，戴耳环，穿有花纹的衬衫，端着一杯茶，两边的话都听。表情惊讶。
 people: 'no'
 language: zh
 role: face
 mood: surprised
 options:
-  hair: '22'
+  hair: '02'
   body: '15'
   nose: '05'
   brows: '01'
   eyes: '05'
   lips: '29'
-sha256: f873c75010c4f7ad73c933e6902a83fd36dcb44c3147123a9759640ecbc93606
+sha256: 196491b09a31c7ff9f438269af355dd2bbf9e6a46f7efd128aee121ef7d5edb3
 retrieved: '2027-01-01'

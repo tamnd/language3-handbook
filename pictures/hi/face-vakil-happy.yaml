@@ -1,0 +1,34 @@
+id: hi/face-vakil-happy
+file: face-vakil-happy.svg
+title: 'Notionists: the lawyer'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of the white bands of a lawyer; own drawing of a typewriter; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the lawyer: a lawyer of 62 with grey hair, a moustache, round glasses, a black coat with white bands and a typewriter. The face is happy.'
+  vi: 'Hình vẽ nét ông luật sư: luật sư 62 tuổi, tóc hoa râm, ria mép, kính tròn, áo khoác đen có dải cổ trắng, ngồi trước máy đánh chữ. Vẻ mặt vui.'
+  zh: 律师（线条画）：六十二岁的律师，灰白头发，留着胡子，戴圆眼镜，黑外套配白色领带片，面前放着打字机。表情高兴。
+people: 'no'
+language: hi
+role: face
+mood: happy
+options:
+  hair: '38'
+  body: '17'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '11'
+  beard: '10'
+sha256: 87a9431215d73a4329a7bb2b9b0113124bd8b2a6e300e5152e7d99d90899daee
+retrieved: '2027-01-01'

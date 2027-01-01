@@ -1,0 +1,32 @@
+id: pt/face-gisele-happy
+file: face-gisele-happy.svg
+title: 'Notionists: Gisele'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of stripes on the clothes; own drawing of a paint brush
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Gisele: a woman of 41 with short hair, a white coat over a striped jumper and a soft brush behind her ear, with a strict look. The face is happy.'
+  vi: 'Hình vẽ nét Gisele: người phụ nữ 41 tuổi, tóc ngắn, áo blouse trắng khoác ngoài áo len sọc, cài cọ mềm bên tai, vẻ nghiêm khắc. Vẻ mặt vui.'
+  zh: Gisele（线条画）：四十一岁的女人，短发，条纹毛衣外面穿白大褂，耳边别着软毛刷，神情严肃。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '04'
+  body: '16'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 7af4e2b6f72513295cfd3fd820c00525ddf1a3423ca1b999ac10d93fc237ccbe
+retrieved: '2027-01-01'

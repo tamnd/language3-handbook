@@ -1,0 +1,32 @@
+id: pt/face-taina-happy
+file: face-taina-happy.svg
+title: 'Notionists: Tainá'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of sunglasses on the hair; own drawing of an umbrella
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Tainá: an actress of 28 with long black hair, large sunglasses on her head and a closed umbrella, with a dramatic look. The face is happy.'
+  vi: 'Hình vẽ nét Tainá: nữ diễn viên 28 tuổi, tóc đen dài, kính râm to gài trên đầu, cầm chiếc ô gập, vẻ mặt đầy kịch tính. Vẻ mặt vui.'
+  zh: Tainá（线条画）：二十八岁的女演员，黑色长发，头上架着大墨镜，拿着一把收起的伞，表情很有戏。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '46'
+  body: '21'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 2c286d4bf4d2439fb76595ff22f64d3d55400b6d936e77d54935d0f89b0c585c
+retrieved: '2027-01-01'

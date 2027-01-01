@@ -1,0 +1,33 @@
+id: vi/face-en-happy
+file: face-en-happy.svg
+title: 'Notionists: Én'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of an open book; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Én: a scholar of 27 with long light hair, round glasses and an open book, who orders coffee like a decree. The face is happy.'
+  vi: 'Hình vẽ nét Én: cô nghiên cứu sinh 27 tuổi, tóc dài sáng màu, kính tròn, tay cầm sách mở, gọi cà phê như ra sắc lệnh. Vẻ mặt vui.'
+  zh: Én（线条画）：二十七岁的女学者，浅色长发，戴圆眼镜，拿着一本打开的书，点咖啡像下命令一样。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '46'
+  body: '14'
+  nose: '06'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '11'
+sha256: 53ee22f16ef95e768441c3d3fbd269f243b4c54b002bb7e6ba7aad31bf8249a7
+retrieved: '2027-01-01'

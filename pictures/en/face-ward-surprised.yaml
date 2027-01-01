@@ -1,0 +1,33 @@
+id: en/face-ward-surprised
+file: face-ward-surprised.svg
+title: 'Notionists: Celia Ward'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a newspaper; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Celia Ward: a woman of 45 with black curls, glasses, a light jacket and a newspaper, who reads each paper before she buys it. The face is surprised.'
+  vi: 'Hình vẽ nét Celia Ward: người phụ nữ 45 tuổi, tóc đen xoăn, đeo kính, áo khoác sáng màu, cầm tờ báo, đọc hết rồi mới mua. Vẻ mặt ngạc nhiên.'
+  zh: Celia Ward（线条画）：四十五岁的女人，黑色卷发，戴眼镜，穿浅色外套，拿着报纸，每份都先读完再买。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '20'
+  body: '07'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: 08
+sha256: 4dca930b5860df3f7d0adea5b70efe608b2639c83a0a40c756c07d7aa2825ad7
+retrieved: '2027-01-01'

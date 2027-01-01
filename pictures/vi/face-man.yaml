@@ -1,0 +1,32 @@
+id: vi/face-man
+file: face-man.svg
+title: 'Notionists: Mận'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mận: a woman of 47 with black hair tied at the back and a shirt with short sleeves, who speaks into a telephone.'
+  vi: 'Hình vẽ nét Mận: người phụ nữ 47 tuổi, tóc đen buộc sau gáy, áo cộc tay, đang nói vào điện thoại.'
+  zh: Mận（线条画）：四十七岁的女人，黑发扎在脑后，穿短袖衬衫，对着手机说话。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '39'
+  body: '13'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 48778314e1dbf0db17f7769706b288a839a5b610a60333f6ea880259bd5d3a40
+retrieved: '2027-01-01'

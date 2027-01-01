@@ -1,0 +1,32 @@
+id: la/face-serena-happy
+file: face-serena-happy.svg
+title: 'Notionists: Serēna'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age; own drawing of hands on the cheeks; own drawing of a veil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Serēna: an abbess of 55 with grey hair under a veil and both hands on her cheeks, worried and friendly. The face is happy.'
+  vi: 'Hình vẽ nét Serēna: nữ tu viện trưởng 55 tuổi, tóc hoa râm dưới khăn trùm, hai tay áp lên má, lo lắng mà thân thiện. Vẻ mặt vui.'
+  zh: Serēna（线条画）：五十五岁的女修道院院长，头巾下是灰白头发，双手捧着脸，又担心又和气。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '04'
+  body: robe
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 6dbd6406779110b7a894b8de1951bc3962c7dfa075eaaa7f39a59e59ac4dc66e
+retrieved: '2027-01-01'

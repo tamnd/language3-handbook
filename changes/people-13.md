@@ -1,0 +1,2 @@
+- Added: Drawings of thirty-eight people: twenty of Latin B2, nine of Portuguese B2, four of Hindi F3, Sasaki and Fumi of Japanese B1, and one each of Chinese B2, French B2 and English C1.
+- Added: Drawings of ten more people: Inma, Delfina, Wilber, Don Evaristo and Licenciada Pardo of Spanish C1, Sedula, Prima and Ultimus of Latin B2, Serge of French B2 and the captain of the freighter of Korean B2.

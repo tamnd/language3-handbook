@@ -1,0 +1,33 @@
+id: en/face-petrakis-happy
+file: face-petrakis-happy.svg
+title: 'Notionists: Gus Petrakis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of an apron; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Gus Petrakis: a man of 66 with grey curls, a thick grey moustache, a work apron and a pencil behind his ear, who never asks and only mentions it. The face is happy.'
+  vi: 'Hình vẽ nét Gus Petrakis: người đàn ông 66 tuổi, tóc hoa râm xoăn, ria mép rậm hoa râm, đeo tạp dề làm việc, cài bút chì bên tai, không bao giờ đòi, chỉ nhắc qua thôi. Vẻ mặt vui.'
+  zh: Gus Petrakis（线条画）：六十六岁的男人，灰白卷发，浓密的灰白胡子，围着工作围裙，耳边别着铅笔，从不提要求，只是顺便说一句。表情高兴。
+people: 'no'
+language: en
+role: face
+mood: happy
+options:
+  hair: '31'
+  body: '25'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '10'
+sha256: ecdfe7683a036843e77b93473085f1f9ef44bbfe54e21ff8de142b8b21847271
+retrieved: '2027-01-01'

@@ -1,0 +1,33 @@
+id: vi/face-vinh-happy
+file: face-vinh-happy.svg
+title: 'Notionists: Vĩnh'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sheet of paper; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Vĩnh: a man of 34 with thick black hair, glasses, a white shirt, a black tie and a report, who can fill twelve pages and say nothing. The face is happy.'
+  vi: 'Hình vẽ nét Vĩnh: người đàn ông 34 tuổi, tóc đen dày, đeo kính, sơ mi trắng, cà vạt đen, cầm bản báo cáo, viết được mười hai trang mà không nói gì. Vẻ mặt vui.'
+  zh: Vĩnh（线条画）：三十四岁的男人，黑发浓密，戴眼镜，穿白衬衫，打黑领带，拿着一份报告，能写满十二页却什么也没说。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '54'
+  body: '20'
+  nose: '13'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '03'
+sha256: 44ed2334667658454bb58d0cb1ff8c87117d92f1010f486ae706f29037f28141
+retrieved: '2027-01-01'

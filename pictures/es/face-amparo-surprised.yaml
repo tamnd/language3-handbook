@@ -1,0 +1,32 @@
+id: es/face-amparo-surprised
+file: face-amparo-surprised.svg
+title: 'Notionists: Amparo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a piece of chalk
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Amparo: a woman of 26 from a record of 1941, with black hair pinned up, a plain dress with a white collar and a piece of chalk, who speaks very fast. The face is surprised.'
+  vi: 'Hình vẽ nét Amparo: cô giáo 26 tuổi trong chiếc đĩa hát năm 1941, tóc đen búi gọn, váy trơn cổ trắng, cầm viên phấn, nói rất nhanh. Vẻ mặt ngạc nhiên.'
+  zh: Amparo（线条画）：一九四一年唱片里的二十六岁女教师，黑发盘起，穿白领素色连衣裙，拿着一支粉笔，说话飞快。表情惊讶。
+people: 'no'
+language: es
+role: face
+mood: surprised
+options:
+  hair: '30'
+  body: '14'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 66dca1b32a71517194e2c982d06210210233987f42c207db93e7eca5e9a2f010
+retrieved: '2027-01-01'

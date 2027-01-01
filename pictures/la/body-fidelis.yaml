@@ -1,0 +1,33 @@
+id: la/body-fidelis
+file: body-fidelis.svg
+title: 'Notionists: Fidēlis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a purse; own drawing of a hand on the heart
+width: 1346
+height: 1436
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Fidēlis: a merchant of 35 in a dark cloak, with a moustache, one hand on his heart and a purse that is always empty.'
+  vi: 'Hình vẽ nét Fidēlis: thương nhân 35 tuổi, khoác áo choàng sẫm màu, có ria mép, một tay đặt lên tim, túi tiền lúc nào cũng rỗng.'
+  zh: Fidēlis（线条画）：三十五岁的商人，披着深色斗篷，留着小胡子，一只手按在心口，钱袋总是空的。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '18'
+  body: cloak
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '23'
+  beard: '07'
+sha256: 9407c0f5a1beb15e04b9f416b7d43083d1ec03b9d46d8be32ce164912e2eb9a8
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: ko/face-yeok-happy
+file: face-yeok-happy.svg
+title: 'Notionists: the station worker'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a cap; own drawing of a bunch of keys
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the station worker: a woman of 52 with a uniform cap, black hair in a bun, a light jacket and a bunch of keys, who works at night. The face is happy.'
+  vi: 'Hình vẽ nét cô nhân viên nhà ga: người phụ nữ 52 tuổi, đội mũ đồng phục, tóc đen búi sau gáy, áo khoác sáng màu, cầm chùm chìa khoá, làm ca đêm. Vẻ mặt vui.'
+  zh: 车站工作人员（线条画）：五十二岁的女人，戴制服帽，黑发在脑后盘成髻，穿浅色外套，拿着一串钥匙，上夜班。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '30'
+  body: '16'
+  nose: '05'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: a731e10c4cf9b347f9910cfb78711ae6bbbec61d8912a749ba4b8bb4e31a6c5c
+retrieved: '2027-01-01'

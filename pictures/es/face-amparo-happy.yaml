@@ -1,0 +1,32 @@
+id: es/face-amparo-happy
+file: face-amparo-happy.svg
+title: 'Notionists: Amparo'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a piece of chalk
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Amparo: a woman of 26 from a record of 1941, with black hair pinned up, a plain dress with a white collar and a piece of chalk, who speaks very fast. The face is happy.'
+  vi: 'Hình vẽ nét Amparo: cô giáo 26 tuổi trong chiếc đĩa hát năm 1941, tóc đen búi gọn, váy trơn cổ trắng, cầm viên phấn, nói rất nhanh. Vẻ mặt vui.'
+  zh: Amparo（线条画）：一九四一年唱片里的二十六岁女教师，黑发盘起，穿白领素色连衣裙，拿着一支粉笔，说话飞快。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '30'
+  body: '14'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 5f7141e10c1406db1c9a8929b4256f34196ba6988a1b13b2b9029d652f6daac4
+retrieved: '2027-01-01'

@@ -1,0 +1,33 @@
+id: en/body-petrakis
+file: body-petrakis.svg
+title: 'Notionists: Gus Petrakis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of an apron; own drawing of a pencil
+width: 1349
+height: 1413
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Gus Petrakis: a man of 66 with grey curls, a thick grey moustache, a work apron and a pencil behind his ear, who never asks and only mentions it.'
+  vi: 'Hình vẽ nét Gus Petrakis: người đàn ông 66 tuổi, tóc hoa râm xoăn, ria mép rậm hoa râm, đeo tạp dề làm việc, cài bút chì bên tai, không bao giờ đòi, chỉ nhắc qua thôi.'
+  zh: Gus Petrakis（线条画）：六十六岁的男人，灰白卷发，浓密的灰白胡子，围着工作围裙，耳边别着铅笔，从不提要求，只是顺便说一句。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '31'
+  body: '25'
+  nose: '20'
+  brows: 08
+  eyes: '05'
+  lips: '22'
+  beard: '10'
+sha256: 6f0e128f208a645ab84c3fdb1167d2970e5cc05a234d0bd0550f50e3afb308b9
+retrieved: '2027-01-01'

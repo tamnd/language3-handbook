@@ -1,0 +1,32 @@
+id: la/face-lucida-surprised
+file: face-lucida-surprised.svg
+title: 'Notionists: Lūcida'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a lens before the eye
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lūcida: a girl of 16 with a high black tail and a round lens before one eye, which looks very large. The face is surprised.'
+  vi: 'Hình vẽ nét Lūcida: cô gái 16 tuổi, tóc đen buộc cao, cầm thấu kính tròn trước một mắt, con mắt trông rất to. Vẻ mặt ngạc nhiên.'
+  zh: Lūcida（线条画）：十六岁的女孩，黑发高高扎起，把圆镜片放在一只眼睛前，那只眼睛显得特别大。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '47'
+  body: '14'
+  nose: '14'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 60a9531d0c9a9a044be48be77abdefba870de54ae55d19b9a2e048878d59a80b
+retrieved: '2027-01-01'

@@ -1,0 +1,33 @@
+id: pt/body-amelia
+file: body-amelia.svg
+title: 'Notionists: Dona Amélia'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a letter; own drawing of a brooch; brows moved up
+width: 1340
+height: 1532
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dona Amélia: a woman of 89 with white hair pinned up, round glasses, a brooch and a letter, who writes as in old times.'
+  vi: 'Hình vẽ nét Dona Amélia: cụ bà 89 tuổi, tóc bạc búi cao, kính tròn, cài trâm ngực, cầm lá thư, viết văn theo lối xưa.'
+  zh: Dona Amélia（线条画）：八十九岁的老太太，白发高高盘起，戴圆眼镜，别着胸针，拿着一封信，写信还像从前一样。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '57'
+  body: 09
+  nose: '17'
+  brows: 09
+  eyes: '05'
+  lips: '21'
+  glasses: '11'
+sha256: ffcc9c9ed1f5191f62ff970ef4e8b312903208ae6747d5957cf58d57ecc094cb
+retrieved: '2027-01-01'

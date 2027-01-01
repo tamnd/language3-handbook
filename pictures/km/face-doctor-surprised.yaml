@@ -1,0 +1,33 @@
+id: km/face-doctor-surprised
+file: face-doctor-surprised.svg
+title: 'Notionists: the doctor'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a stethoscope; own drawing of a notebook; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the doctor: a man of 45 with black hair combed back, round glasses, a white coat, a stethoscope and a notebook, calm and tired. The face is surprised.'
+  vi: 'Hình vẽ nét bác sĩ: người đàn ông 45 tuổi, tóc đen chải ngược, đeo kính tròn, áo blouse trắng, ống nghe, cầm cuốn sổ nhỏ, điềm tĩnh và mệt mỏi. Vẻ mặt ngạc nhiên.'
+  zh: 医生（线条画）：四十五岁的男人，黑发向后梳，戴圆眼镜，穿白大褂，挂着听诊器，拿着小本子，平静而疲倦。表情惊讶。
+people: 'no'
+language: km
+role: face
+mood: surprised
+options:
+  hair: '18'
+  body: '16'
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: ba24dee9a75a5416b3eebac4db36c205b15760466b08eef7d96afcd39d822bd1
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: vi/face-cobich-surprised
+file: face-cobich-surprised.svg
+title: 'Notionists: Cô Bích'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an earring; own drawing of a necklace
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Cô Bích: a woman of 60 with short black curls, earrings, a necklace and a patterned blouse, who keeps one corner of her mouth down. The face is surprised.'
+  vi: 'Hình vẽ nét Cô Bích: người phụ nữ 60 tuổi, tóc đen xoăn ngắn, đeo khuyên tai và vòng cổ, áo hoa văn, hơi nhếch một bên miệng. Vẻ mặt ngạc nhiên.'
+  zh: Cô Bích（线条画）：六十岁的女人，黑色短卷发，戴耳环和项链，穿花纹衬衫，嘴角微微一撇。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '22'
+  body: '22'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: e7794b37800c150b4999ece912d40377957d3ab7ff8f6638c61486a06b41a5d7
+retrieved: '2027-01-01'

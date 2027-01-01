@@ -1,0 +1,32 @@
+id: fr/face-malick-surprised
+file: face-malick-surprised.svg
+title: 'Notionists: Malick'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Malick: a boy of 8 with short black curls and a patterned hooded sweater, who looks for a door that he can close. The face is surprised.'
+  vi: 'Hình vẽ nét Malick: cậu bé 8 tuổi, tóc đen xoăn ngắn, mặc áo nỉ có mũ và hoa văn, đang tìm một cánh cửa đóng lại được. Vẻ mặt ngạc nhiên.'
+  zh: Malick（线条画）：八岁的男孩，黑色短卷发，穿有花纹的连帽衫，想找一扇能关上的门。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '31'
+  body: '24'
+  nose: '13'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: fe4ef6dc2d9eeec8080ca66631fa2f9ec51f0e585a1a6095c77a594c82eb3b91
+retrieved: '2027-01-01'

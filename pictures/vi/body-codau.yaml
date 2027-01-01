@@ -1,0 +1,32 @@
+id: vi/body-codau
+file: body-codau.svg
+title: 'Notionists: the bride'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the round head dress of a bride; own drawing of an earring
+width: 1352
+height: 1555
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the bride: a young bride with black hair tied at the back, a round head dress, earrings and a flowered dress.'
+  vi: 'Hình vẽ nét cô dâu: cô dâu trẻ, tóc đen buộc sau gáy, đội mấn, đeo khuyên tai, mặc áo hoa.'
+  zh: 新娘（线条画）：年轻的新娘，黑发扎在脑后，戴圆形头饰和耳环，穿花衣服。
+people: 'no'
+language: vi
+role: body
+mood: normal
+options:
+  hair: '39'
+  body: '15'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 0acd6e62f1ed72c8f4631d7852cf2a3a82cc93d759c9dc9b300c23200de3c0b2
+retrieved: '2027-01-01'

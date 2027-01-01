@@ -1,0 +1,32 @@
+id: fr/face-yanis-surprised
+file: face-yanis-surprised.svg
+title: 'Notionists: Yanis Morel'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a short beard; own drawing of a model of a house
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Yanis Morel: a man of 33 with short black hair, a beard of two days, an open jacket and the model of a house, who speaks fast when he is right. The face is surprised.'
+  vi: 'Hình vẽ nét Yanis Morel: người đàn ông 33 tuổi, tóc đen ngắn, râu hai ngày chưa cạo, áo khoác mở, cầm mô hình ngôi nhà, hễ đúng là nói nhanh. Vẻ mặt ngạc nhiên.'
+  zh: Yanis Morel（线条画）：三十三岁的男人，黑色短发，两天没刮胡子，敞着外套，拿着房子模型，一有理就说得很快。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '49'
+  body: '10'
+  nose: '12'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 78d9d3d3f68413055aa101e14cde024f4966220278ceeeb2b6701a18d58681db
+retrieved: '2027-01-01'

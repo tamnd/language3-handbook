@@ -1,0 +1,32 @@
+id: vi/face-codau-surprised
+file: face-codau-surprised.svg
+title: 'Notionists: the bride'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the round head dress of a bride; own drawing of an earring
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the bride: a young bride with black hair tied at the back, a round head dress, earrings and a flowered dress. The face is surprised.'
+  vi: 'Hình vẽ nét cô dâu: cô dâu trẻ, tóc đen buộc sau gáy, đội mấn, đeo khuyên tai, mặc áo hoa. Vẻ mặt ngạc nhiên.'
+  zh: 新娘（线条画）：年轻的新娘，黑发扎在脑后，戴圆形头饰和耳环，穿花衣服。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '39'
+  body: '15'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: b6b0fba102a6ced78832dcd50eb84d30d82df9f35e3625411357ac68044c02e6
+retrieved: '2027-01-01'

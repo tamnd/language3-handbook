@@ -1,0 +1,32 @@
+id: la/face-lenis-surprised
+file: face-lenis-surprised.svg
+title: 'Notionists: Lēnis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age; own drawing of a cross; own drawing of a bunch of keys
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lēnis: a keeper of books of 60 with grey hair, a robe, a cross and a bunch of keys, with two narrow eyes. The face is surprised.'
+  vi: 'Hình vẽ nét Lēnis: người giữ sách 60 tuổi, tóc bạc, áo tu, đeo thánh giá và một chùm chìa khoá, mắt nheo lại. Vẻ mặt ngạc nhiên.'
+  zh: Lēnis（线条画）：六十岁的图书看守人，灰白头发，穿长袍，挂着十字架和一串钥匙，眯着眼睛。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '06'
+  body: robe
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 36c0ecdba510482119095405e5ee96c55810c3f714bdf4ce04c2c249fc156fb9
+retrieved: '2027-01-01'

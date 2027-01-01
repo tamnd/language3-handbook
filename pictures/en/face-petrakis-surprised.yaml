@@ -1,0 +1,33 @@
+id: en/face-petrakis-surprised
+file: face-petrakis-surprised.svg
+title: 'Notionists: Gus Petrakis'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of an apron; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Gus Petrakis: a man of 66 with grey curls, a thick grey moustache, a work apron and a pencil behind his ear, who never asks and only mentions it. The face is surprised.'
+  vi: 'Hình vẽ nét Gus Petrakis: người đàn ông 66 tuổi, tóc hoa râm xoăn, ria mép rậm hoa râm, đeo tạp dề làm việc, cài bút chì bên tai, không bao giờ đòi, chỉ nhắc qua thôi. Vẻ mặt ngạc nhiên.'
+  zh: Gus Petrakis（线条画）：六十六岁的男人，灰白卷发，浓密的灰白胡子，围着工作围裙，耳边别着铅笔，从不提要求，只是顺便说一句。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '31'
+  body: '25'
+  nose: '20'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '10'
+sha256: 8de40ef02c9b6a4ff9a7198a86c505c615d53b49291f29b9e56e231969c89424
+retrieved: '2027-01-01'

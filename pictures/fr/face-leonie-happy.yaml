@@ -1,0 +1,32 @@
+id: fr/face-leonie-happy
+file: face-leonie-happy.svg
+title: 'Notionists: Léonie Pastorel'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a walking stick; own drawing of a brooch
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Léonie Pastorel: a woman of 104 with white hair in a high knot, a patterned blouse, a brooch and a cane, who waits until the others have finished. The face is happy.'
+  vi: 'Hình vẽ nét Léonie Pastorel: cụ bà 104 tuổi, tóc bạc búi cao, áo có hoa văn, cài trâm, chống gậy, chờ mọi người nói xong mới nói. Vẻ mặt vui.'
+  zh: Léonie Pastorel（线条画）：一百零四岁的老太太，白发高高盘起，穿有花纹的衬衫，别着胸针，拄着拐杖，等别人说完才开口。表情高兴。
+people: 'no'
+language: fr
+role: face
+mood: happy
+options:
+  hair: '57'
+  body: '22'
+  nose: '17'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+sha256: 6788283cd16b00727a34e64ca8cacbe28fe8199c9a088e8e785f4c69f084111b
+retrieved: '2027-01-01'

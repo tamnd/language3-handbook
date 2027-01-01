@@ -1,0 +1,32 @@
+id: it/face-ada
+file: face-ada.svg
+title: 'Notionists: Ada Colacicco'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a handbag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ada Colacicco: a woman of 70 with short white hair, a light raincoat and a black handbag, who lifts a finger and wants her umbrella back.'
+  vi: 'Hình vẽ nét Ada Colacicco: người phụ nữ 70 tuổi, tóc bạc ngắn, áo mưa sáng màu, xách túi đen, giơ một ngón tay đòi lại chiếc ô.'
+  zh: Ada Colacicco（线条画）：七十岁的女人，白色短发，穿浅色雨衣，拎着黑色手提包，举起一根手指，要拿回她的雨伞。
+people: 'no'
+language: it
+role: face
+mood: normal
+options:
+  hair: '11'
+  body: '07'
+  nose: '17'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: dcdecccfd548057bf1055f7d24a927d09e12e861748a88cd3b93004968dea158
+retrieved: '2027-01-01'

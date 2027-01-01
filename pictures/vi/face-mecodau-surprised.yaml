@@ -1,0 +1,32 @@
+id: vi/face-mecodau-surprised
+file: face-mecodau-surprised.svg
+title: 'Notionists: the mother of the bride'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a necklace; own drawing of a brooch
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the mother of the bride: a woman of about 55 with black hair pinned up with two sticks, a necklace, a brooch and a dark jacket. The face is surprised.'
+  vi: 'Hình vẽ nét mẹ cô dâu: người phụ nữ khoảng 55 tuổi, tóc đen búi cao cài trâm, đeo vòng cổ, áo khoác sẫm màu có ghim cài. Vẻ mặt ngạc nhiên.'
+  zh: 新娘的母亲（线条画）：五十五岁左右的女人，黑发用簪子高高盘起，戴项链，深色外套上别着胸针。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '57'
+  body: '17'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: d390907c08878031f157b01d737c8b4000114bde20d9940e9f1c20c3d9ba18ac
+retrieved: '2027-01-01'

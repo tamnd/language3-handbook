@@ -1,0 +1,32 @@
+id: vi/face-kiet-happy
+file: face-kiet-happy.svg
+title: 'Notionists: Anh Kiệt'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an umbrella; own drawing of a name tag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Anh Kiệt: a man of 45 with black hair, tired brows, a shirt with a name tag and a wet umbrella. The face is happy.'
+  vi: 'Hình vẽ nét Anh Kiệt: người đàn ông 45 tuổi, tóc đen, nét mày mệt mỏi, áo sơ mi đeo bảng tên, cầm chiếc ô còn ướt. Vẻ mặt vui.'
+  zh: Anh Kiệt（线条画）：四十五岁的男人，黑头发，眉头有些疲倦，衬衫上别着名牌，拿着一把湿雨伞。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+options:
+  hair: '27'
+  body: '14'
+  nose: '02'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: e12fcbec0f56715ccf1593621df0bed2d83ca11f04580c03f92aff54494cd2c2
+retrieved: '2027-01-01'

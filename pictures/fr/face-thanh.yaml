@@ -1,0 +1,32 @@
+id: fr/face-thanh
+file: face-thanh.svg
+title: 'Notionists: Thanh'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a notebook
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Thanh: a man of 62 with short grey hair, a shirt with pens in the pocket and a notebook, with a shy smile.'
+  vi: 'Hình vẽ nét Thanh: người đàn ông 62 tuổi, tóc hoa râm ngắn, áo sơ mi có bút trong túi, cầm quyển sổ, cười ngượng nghịu.'
+  zh: Thanh（线条画）：六十二岁的男人，灰白短发，衬衫口袋里插着笔，拿着笔记本，笑得有点害羞。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: '54'
+  body: '25'
+  nose: '10'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: aadc032ff18431f9eb4715f62ce95e0702a38498da8fc2eaae1f49c7a6b47c55
+retrieved: '2027-01-01'

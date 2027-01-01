@@ -1,0 +1,34 @@
+id: pt/body-ivete
+file: body-ivete.svg
+title: 'Notionists: Ivete'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a strip of film; own drawing of a chain for glasses; brows moved up
+width: 1575
+height: 1503
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ivete: a librarian of 52 with short grey curls and round glasses on a chain, who holds a strip of film to the light.'
+  vi: 'Hình vẽ nét Ivete: thủ thư 52 tuổi, tóc hoa râm xoăn ngắn, kính tròn có dây đeo, giơ một dải phim lên ánh sáng.'
+  zh: Ivete（线条画）：五十二岁的图书管理员，灰白短卷发，圆眼镜带着链子，把一条胶片举到光下看。
+people: 'no'
+language: pt
+role: body
+mood: normal
+options:
+  hair: '22'
+  body: '21'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '21'
+  glasses: '11'
+  gesture: okLongArm
+sha256: 70c88a82da7bea913655027c89d7302619ab6c1c0fb32b7784565291d8b8bded
+retrieved: '2027-01-01'
