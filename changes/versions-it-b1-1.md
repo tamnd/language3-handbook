@@ -1,1 +1,1 @@
-- Added: Italian for Vietnamese speakers, level B1, book 1, *Hai vé, như mọi khi*, units 1 to 12.
+- Added: Italian for Vietnamese speakers, level B1, book 1, *Hai vé, như mọi khi*, units 1 to 18.
