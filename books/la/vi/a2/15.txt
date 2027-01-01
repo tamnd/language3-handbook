@@ -1,0 +1,171 @@
+Something is broken => Có thứ hỏng rồi
+say what is broken,… => nói cái gì hỏng, và nhờ giúp
+say what is done, and by whom => nói việc gì được làm, và ai làm
+deal with a bad repair => đối phó với thợ sửa dở
+read about a buried town => đọc về một thành phố bị chôn vùi
+The film took five hours. => Phim dài năm tiếng.
+"The mule is slow." Yes! => “Con la chậm quá.” Đúng thế!
+Two friends come with… => Hai người bạn khiêng đến một cái thùng to.
+You stand at your door,… => Bạn đứng trước cửa nhà, không có chìa khoá.
+Three wheels => Ba cái bánh xe
+Nobody in Neāpolis… => Ở Neāpolis không ai nhận ra cái nồi. Thế là họ đưa ông Valēns về nhà, dưới chân núi Vesuvius.
+Too much cheese => Nhiều phô mai quá
+What is it? Why are… => Gì thế? Sao lại dừng?
+The wheel's broken! => Gãy bánh xe rồi!
+a wheel => bánh xe
+broken => gãy, vỡ, hỏng
+The load was too big. => Chở nặng quá mà.
+a load => đồ chở nặng
+What are we carrying? => Mình chở gì thế?
+Valēns' cheese. All of it! => Phô mai của bác Valēns. Tất cả!
+I have no sword. The… => Tôi có còn gươm đâu. Phô mai không được cắt!
+is cut => được cắt
+Who'll help us? => Ai giúp mình bây giờ?
+help => sự giúp đỡ
+Look for a craftsman! => Anh đi tìm thợ đi!
+a craftsman => thợ
+And you? => Còn em?
+I'm staying with the cheese. => Em ở lại với phô mai.
+Help! Help! => Cứu với! Cứu với!
+What's wrong? => Có chuyện gì?
+What is broken? => Cái gì gãy?
+Why is the load so big? => Sao đồ trên xe lại nặng thế?
+What do they need? => Họ cần gì?
+Nobody cuts the cheese. => Không ai cắt phô mai.
+Wood, iron, fire => Gỗ, sắt, lửa
+At the roadside => Bên đường
+(RO-ta) => (RO-tă)
+(O-nus) => (O-nus)
+(FA-ber) => (FĂ-ber)
+(LING-num) => (LING-num)
+wood => gỗ
+(FER-rum) => (FER-rum)
+iron => sắt
+(owk-SI-li-um) => (auk-SI-li-um)
+Break it, mend it => Làm hỏng, sửa lại
+(FRAN-goh, FRAY-gee) => (FRĂN-gô, FRÊ-ghi)
+I break, I broke => tôi làm vỡ, tôi đã làm vỡ
+(re-FI-ki-oh, re-FAY-kee) => (re-FI-ki-ô, re-FÊ-ki)
+I mend, I mended => tôi sửa, tôi đã sửa
+(DAM-num) => (ĐĂM-num)
+damage, a loss => thiệt hại
+(ING-nis) => (ING-nis)
+fire => lửa
+(KI-nis) => (KI-nis)
+ash => tro
+(se-PUL-tus, -ta) => (se-PUL-tus, -tă)
+buried => bị chôn vùi
+One word => Một từ thôi
+A cart has four, and… => Xe có bốn cái, xe của bạn còn ba.
+The fire is out. What… => Lửa tắt rồi. Còn lại gì?
+Swords and nails are… => Gươm và đinh làm bằng thứ này.
+A table was a tree,… => Cái bàn xưa là cái cây, và đến giờ vẫn là thứ này.
+The mule knows it best. => Con la rành thứ này nhất.
+Wood is afraid of it. => Gỗ sợ nó.
+Who does it to whom? => Ai làm, ai chịu?
+It is carried => Được chở
+the load => đồ nặng
+by the mule => bởi con la
+is carried => được chở
+who => ai
+is broken => bị gãy
+I => tôi
+portor
+frangor
+portāris
+frangeris
+he, she, it => anh ấy, cô ấy, nó
+portātur
+frangitur
+we => chúng tôi
+portāmur
+frangimur
+you all => các bạn
+portāminī
+frangiminī
+they => họ
+portantur
+franguntur
+You know these endings… => Mấy cái đuôi này bạn đã gặp ở *loquor*. Nhưng *loquor* là tôi nói, còn *portor* thì tôi chỉ ngồi cho người ta chở.
+By a person, *ā*. With… => Ta nói “được thợ sửa”, bỏ “bởi” cũng được. Latin thì phải có *ā* trước người. Đồ vật thì không: *gladiō*.
+Turn it round => Lật câu lại
+It is broken => Gãy rồi
+the wheel => bánh xe
+is => thì
+What has happened? => Đã xảy ra chuyện gì?
+Your cup lies on the… => Cái cốc nằm dưới sàn, vỡ làm bốn.
+The wheel turns again! => Bánh xe lại quay rồi!
+Two beds, and too many guests => Hai cái giường, mà khách đông quá
+A king lies under this stone. => Dưới tảng đá này có một ông vua nằm.
+*Pōculum frāctum est!*… => *Pōculum frāctum est!* Hoặc: *Pōculum frēgī!*
+*Rota refecta est!*… => *Rota refecta est!* Hoặc: *Rota nōn iam frācta est!*
+Solid work => Hàng chắc chắn
+The craftsman is called… => Anh thợ này tên là *Firmus*, nghĩa là “chắc chắn”.
+Ten denarii => Mười đồng bạc
+I'm Firmus. The wheel's… => Tôi là Firmus. Bánh xe đang được sửa đây!
+is mended => được sửa
+How much is it? => Bao nhiêu tiền?
+Ten denarii. Iron's dear. => Mười đồng bạc. Sắt đắt lắm.
+And the wood? => Còn gỗ?
+The wood's the best. Look! => Gỗ loại tốt nhất. Xem này!
+It's broken, I think. => Hình như gãy rồi.
+I'll change the wood. Look! => Tôi thay gỗ. Xem này!
+Now the iron's broken. => Giờ thì gãy sắt.
+That's your loss, not ours! => Anh làm hỏng thì anh chịu, đâu phải chúng tôi!
+a loss => thiệt hại
+It's broken! It's broken! => Gãy rồi! Gãy rồi!
+They mean: a load,… => Nghĩa là: đồ nặng, một; sắt, họ mang.
+You broke it => Bạn làm hỏng
+Say what is broken,… => Nói cái gì hỏng, nhưng đừng nói ai làm.
+Ask for help, and for… => Nhờ giúp, và hỏi giá.
+You mend it => Bạn sửa
+Everything is *optimum*. => Cái gì cũng *optimum*.
+Give it back. It breaks again. => Trả đồ cho khách. Nó lại hỏng.
+Under the mountain => Dưới chân núi
+Before and after => Trước và sau
+*Modo* is "just now",… => *Modo* là “mới đây”, *favilla* là “tro nóng”.
+What colour was the… => Mới đây ngọn núi còn màu gì?
+*Flammis et tristi… => *Flammis et tristi favilla*: cái gì đã đến?
+green => xanh lá
+Flames, and sad ash. => Lửa, và lớp tro buồn.
+Here => Ở đây
+was falling => rơi xuống
+stayed at home => ở lại nhà
+used to live => từng sống
+Where is his house? => Nhà của ông ở đâu?
+Which letter is this,… => Đây là lá thư nào, và gửi cho ai?
+What is new about Valēns? => Hôm nay ông Valēns có gì lạ?
+Under the ash, and… => Dưới lớp tro, ngay dưới chân Fēlīx.
+The one from unit 11,… => Lá thư ở bài 11, gửi cho mẹ ông.
+He doesn't sneeze. => Ông không hắt hơi.
+Read the story again… => Đọc lại truyện trong một phút, giọng nhỏ thôi.
+It wasn't me => Có phải tôi đâu
+Broken => Hỏng rồi
+What is broken? By… => Cái gì hỏng? Ai làm? Có thật không?
+"Firmus is the worst… => “Firmus là ông thợ dở nhất đời!” Đúng thế!
+Your cart has lost… => Xe của bạn rơi mất một bánh. Kêu to lên!
+"Who's carrying the… => “Ai mang mấy cái bao?” Con la, như mọi khi.
+Firmus' wheel holds… => Bánh xe của Firmus đi được một dặm. Người xem làm gì?
+"Is the new wheel beautiful?"… => “Bánh xe mới đẹp không?” Bạn không thấy đẹp.
+The wheel breaks again.… => Bánh xe lại gãy. Ai chịu, Firmus hay bạn?
+*Mihi turpis vidētur.*… => *Mihi turpis vidētur.* Hoặc: *Pulchra nōn est, putō.*
+The mountain: [Martial… => Ngọn núi: [Martial 4.44](https://www.thelatinlibrary.com/martial/mart4.shtml), hai trong tám câu. Ngày tối đen: [Pliny, Thư 6.16 và 6.20](https://www.thelatinlibrary.com/pliny.ep6.html). Đồng xanh: [Statius, Silvae 4.4](https://www.thelatinlibrary.com/statius/silvae4.shtml). Hòn đảo: [Hòn Tro](https://vi.wikipedia.org/wiki/H%C3%B2n_Tro). Valēns là người của chúng tôi.
+Mend it => Sửa đi
+Find something broken… => Tìm trong nhà một món bị hỏng.
+Say what it is: *...… => Nói tên nó: *... frāctum est.* Sửa đi, hoặc đem cho Firmus.
+say what is broken => nói cái gì hỏng
+ask for help => nhờ giúp
+say by whom => nói ai làm
+say who pays => nói ai chịu
+Albus is gone, and… => Albus mất tích, mà có bốn mươi người tìm thấy nó.
+Old and new => Cũ và mới
+*By Martial, about Vesuvius* => Martial viết về núi Vesuvius
+
+@ core culture 1
+
+@ culture 1
+::: culture Núi vùi, biển cuốn
+**La Mã.** Năm 79, chỉ trong hai ngày, Vesuvius vùi mất Pompeii và mấy thành phố khác. Nhà thơ Statius hỏi: đời sau nhìn đồng xanh, có ai tin bên dưới là phố xá?
+
+**Ta.** Năm 1923, gần đảo Phú Quý, một núi lửa dưới biển phun lên cả một hòn đảo. Người ta gọi nó là Hòn Tro. Vài tháng sau, sóng đánh tan mất.
+:::
