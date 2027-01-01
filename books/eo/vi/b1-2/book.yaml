@@ -1,0 +1,19 @@
+name: eo-from-vi-b1-2
+learner: vi
+title: Esperanto cho người Việt
+subtitle: Trang đầu tiên
+about: "Mỗi bài hỏi một câu nhỏ và tự trả lời, nên đọc riêng bài nào cũng được. Câu chuyện ở đây tiếp theo cuốn thứ ba. Nếu chưa muốn biết cuốn ấy kết thúc ra sao, bạn hãy đọc nó trước. Câu lạc bộ, cuốn tiểu thuyết và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  walter: {about: "Ông viết một cuốn tiểu thuyết năm 1978, rồi đợi năm mươi năm sau một bức tường. Tay ông làm nhanh, miệng ông nói chậm. Ông vẫn cứ đợi đến khi có người hỏi."}
+  edith: {about: "Bà đứng đầu câu lạc bộ Esperanto ở Leeds suốt 58 năm. Giờ bà biên tập một cuốn tiểu thuyết. Sai một chữ cái bà cũng thấy, còn câu ấy muốn nói gì thì có lúc không."}
+  kate: {about: "Nha sĩ ở Leeds. Người ta chưa hỏi hết câu, chị đã nhận lời."}
+  dev: {about: "Đồng nghiệp của Kate. Anh hỏi những câu đơn giản, mà toàn câu hay nhất. Anh sửa cái gì là cái ấy hỏng."}
+  helen: {about: "Mẹ của Kate. Bà bán giày, giờ bán cả tiểu thuyết. Cái gì bà cũng bán được."}
+  priya: {about: "Chị đứng đầu nhà trẻ có cánh cửa xanh và bốn mươi đứa bé. Chị học Esperanto mỗi lần một từ."}
+  marek: {about: "Anh có một khách sạn nhỏ ở Białystok và một giọng nói to. Đọc cuốn nào anh cũng đi tìm kẻ xấu."}
+  rozo: {about: "Bà sống ở Potsdam và cãi nhau với ông Petro đã sáu mươi năm. Bà muốn có căn hộ riêng, nhưng phải sát vách nhà ông."}
+  lena: {about: "Cô học Esperanto muộn, từng chữ cái một. Giờ cô đứng giữa hai người không hiểu nhau."}
+  kofi: {about: "Anh người Lomé, sống ở Leeds. Anh làm podcast, và anh biết đợi cho đến khi người ta nói nhiều hơn mình định nói."}
+  ama: {about: "Mẹ của Kofi. Bà bán gia vị ở chợ Lomé. Bà chào hỏi rất lâu, rồi hỏi thẳng."}
+  mei: {about: "Cô lên kế hoạch cho chuyến đi đến từng phút. Trước cô hay đến muộn, giờ cô đến sớm ba tiếng."}
+  iara: {about: "Cô dạy học ở Brazil và viết bài phê bình sách. Nghĩ gì cô nói nấy, kể cả với người mình quý."}

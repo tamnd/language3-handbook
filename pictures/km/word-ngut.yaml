@@ -1,0 +1,23 @@
+id: km/word-ngut
+file: word-ngut.svg
+title: 'Phosphor: shower'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a shower.'
+  vi: 'Biểu tượng: vòi sen.'
+  zh: 图标：淋浴。
+people: 'no'
+language: km
+role: icon
+sha256: e8a856a8a0965b12ca7923922ef048201b4035e20b7c4b31c18ea69501588fd5
+retrieved: '2026-12-30'
