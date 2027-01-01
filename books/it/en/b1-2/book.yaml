@@ -29,4 +29,3 @@ people:
   passeggera: {name: La passeggera, age: 62, voice: f4, about: "She gets on at Foggia with a bag of taralli. Nobody makes them like her, and least of all 200 kilometres further south."}
   passeggero: {name: Il passeggero, age: 48, voice: m2, about: "He gets on in the middle of the night with hot olives from Ascoli."}
   direttrice: {name: La direttrice, age: 51, voice: f4, about: "She runs the festival in Turin. She knows six hundred films, and she has never had so many guests without a name."}
-  professoressa: {name: La professoressa, age: 47, voice: f4, about: "She teaches Nico Italian. She reads a letter with a red pencil in her hand, and sometimes she does not need it."}
