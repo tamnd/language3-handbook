@@ -1,0 +1,2 @@
+- Added: Latin B1 for Chinese speakers, book 1, "从前的名字", with 18 units. It is an edition of the book for English speakers.
+- Added: Latin B1 for Chinese speakers, book 2, "最后一页", with 18 units. It is an edition of the book for English speakers.

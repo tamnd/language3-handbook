@@ -1,0 +1,76 @@
+Leave it, have it done,… => 放着别动，请人去做，再说清怎么弄混的
+say what stays, and… => 说什么留着不动，什么让别人来做
+get through a drive => 应付一趟长途车程
+explain a mix-up => 说清楚是怎么弄混的
+You want to walk along.… => 你想一起走。*Darf ich mich ...?*
+Half for you, half… => 你一半，我一半。*Wir ... das Hörnchen.*
+You'd like her to stay.… => 你希望她留下。*Wenn sie ..., wäre ich froh.*
+Neither sun nor snow.… => 没有太阳，也没有雪。*Es gibt ... Sonne noch Schnee.*
+And if there's a border check? => 要是碰上边境检查呢？
+the border check => 边境检查
+Then everybody stays seated. => 那大家就都坐着别动。
+We've got forty-two… => 我们车上有四十二个空纸箱呢！
+the van => 送货车
+Suspicious. => 可疑。
+Let me do the talking!… => 让我来说！我搬家。
+to move => 搬家
+Do you know your next tenant? => 你认识你后面的房客吗？
+the next tenant => 下一位房客
+No. Ueli says he's… => 不认识。Ueli 说，他有礼貌，还爱养植物。
+A service area! I'll… => 服务区！我去买咖啡。
+the service area => 高速公路服务区
+the (delivery) van => 送货车，小货车
+the motorway => 高速公路
+to move (to another place) => 搬家（搬到别处）
+to move house => 搬家
+(Switzerland) => (瑞士)
+the handover => 交接，交房
+the name plate => 名牌，门牌
+the crate, the box => 箱子
+the delivery address => 送货地址
+to mix up => 弄混，搞错
+the mix-up => 弄混，搞错（名词）
+the monument => 纪念像，纪念碑
+golden => 金的，金色的
+magnificent => 华丽的
+*verwechseln* (or *die… => *verwechseln*（或者 *die Verwechslung*）
+I => 我
+leave => 让
+the picture => 画
+hanging => 挂着
+Two verbs, and no *zu*… => 两个动词，中间没有 *zu*。
+don't move it => 别动它
+somebody else does it => 别人来做
+I'd like to do it => 我想自己来
+It says "free". So… => 上面写着“frei”，就是“空着”。所以这儿没人住。
+Yes. Me. => 有。我。
+And the sign? => 那这块牌子呢？
+Ueli Frei.
+"Ordered by: Frei!"… => “订货人：Frei！”纸箱是你订的！
+For Lotte. I only had… => 给 Lotte 订的。我只有一个送货地址。
+Why didn't you say… => 你怎么什么都没说？
+I've been saying it… => 我从十月就在说啊。*Ich zügle!* 我要搬家！
+And I thought you were… => 我还以为你在克制自己，少吃蛋糕呢。
+Nobody can hear a capital letter. => 大写字母，耳朵是听不出来的。
+The last drawer => 最后一个抽屉
+the violin => 小提琴
+to send off => 寄出
+Leave the golden lamp… => 把金色的灯留在这儿，别动！（对朋友说）
+I'm having the crates… => 我让人把箱子送到维也纳。（*bringen*）
+I mixed up the two… => 我把两个地址弄混了。
+Despite the handover,… => 尽管在交房，我们还是坐着没动。（*trotz*）
+*Ich habe die zwei*… => *Ich habe die zwei*（或者 *beiden*）*Adressen verwechselt.*
+*Trotz der Übergabe… => *Trotz der Übergabe sind wir sitzen geblieben*（或者 *blieben wir sitzen*）.
+Not an empty box => 不是空箱子
+In 2022 *Frei* was… => 2022 年，*Frei* 是瑞士第十五大姓。公园里拉小提琴的金色人像是约翰·施特劳斯。
+Wikipedia, [Frei](https://de.wikipedia.org/wiki/Frei_(Familienname))… => Wikipedia, [Frei](https://de.wikipedia.org/wiki/Frei_(Familienname)) 和 [Stadtpark](https://de.wikipedia.org/wiki/Stadtpark_(Wien))。Duden, [zügeln](https://www.duden.de/rechtschreibung/zuegeln_umziehen)。
+say that something stays => 说东西留着别动
+have something done => 让别人去做
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Ich lasse reparieren mein Fahrrad.
+yes: Ich lasse mein Fahrrad reparieren.
+why: “我让人修车”，“修”紧跟着“让人”。德语把 *reparieren* 放到句尾。
+:::

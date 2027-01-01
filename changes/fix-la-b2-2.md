@@ -1,0 +1,1 @@
+- Fixed: A second reading of the second book of Latin B2. Wrong vowel lengths and sounds are mended, exercises with two right answers now have one or name both, the raven no longer opens every story at the window, and about 120 words that were met once now come back in a later unit. In Latin B2, book 1, unit 2, *cōnsequor* has its stress on the first part.

@@ -207,15 +207,19 @@ A unit quotes 20 to 90 words. A free text in one of the long units can have up t
 - The literacy rate of people from 15 years on in the census of 2019: 95.8 per cent in the country ([Báo Chính phủ](https://baochinhphu.vn/cong-bo-ket-qua-tong-dieu-tra-dan-so-2019-102258564.htm)) and 94.2 per cent in the delta ([Lý luận chính trị](https://lyluanchinhtri.vn/co-cau-dan-so-o-dong-bang-song-cuu-long-thuc-trang-va-cac-khuyen-nghi-chinh-sach-1342.html)) (3)
 - Right speech in Buddhism: [Bát chánh đạo](https://vi.wikipedia.org/wiki/B%C3%A1t_ch%C3%A1nh_%C4%91%E1%BA%A1o) (10). The meanings of Sino-Vietnamese syllables: [Từ điển Hán Nôm](https://hvdic.thivien.net/) (10)
 
+- A witness for a person who cannot read: [Luật Công chứng 2024](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat46.pdf), law 46/2024/QH15, Article 49, clause 2 (11)
+- A law that adds one comma: law 12/2017/QH14, Article 2, clause 1, point o, on Wikisource (14)
+- *Mận* is the plum in the north and the rose apple in the south: [Mận (định hướng)](https://vi.wikipedia.org/wiki/M%E1%BA%ADn_(%C4%91%E1%BB%8Bnh_h%C6%B0%E1%BB%9Bng)) (13)
+- The high water from the seventh to the tenth lunar month: [Mùa nước nổi](https://vi.wikipedia.org/wiki/M%C3%B9a_n%C6%B0%E1%BB%9Bc_n%E1%BB%95i) (16)
+
 **Not yet opened. Open a source before you write the fact:**
 
-- the evening classes (14)
-- the high water in the delta and the season of *gió chướng* (9, 32); the mergers of wards (22)
+- the season of *gió chướng* (9, 32); the mergers of wards (22)
 - the price of gold by the *chỉ* (31); debts before Tết, and words on red paper (31, 32)
 
-## Set in units 1 to 10
+## Set in units 1 to 16
 
-What a writer of unit 11 needs to know:
+What a writer of unit 17 needs to know:
 
 - Bà Lựa says *con* to Én, and Én says *con* or *cháu* and *bà*. Vĩnh says *cháu* to bà Lựa and *em* to Diệu. Diệu calls bà Lựa *dì*. Bảo says *em* to Vĩnh, Diệu and Én. Bà Lựa and bà Thơm say *bà* and *tui*.
 - The price list (1): đơn từ 20.000, thơ tình 50.000, a rhyme 10.000 more, lời xin lỗi tuỳ lỗi, im lặng miễn phí. To have a letter read costs 15.000, and a second sign says: who guesses a word must say that it is a guess, and who has read must forget (3).
@@ -234,6 +238,15 @@ What a writer of unit 11 needs to know:
 - Sư cô Liễu Minh left one field of her book open: a false word with a good will, is it a loss or a gain? Nobody has filled it in (10).
 - Én has said for the first time in plain words that she is hungry, but to a dog: *Tao cũng đói*. To a person she has not said it yet (10).
 - Bà Lựa has begun to cough (10). She goes for tea when a talk comes too near (8, 10).
+- The last real letter, page one, is in unit 11 word for word. It ends with *Má đừng viết nữa,* and page two in unit 15 begins with *má nói đi.* In the first year bà Thơm sent twelve letters, all of them beautiful. Mận washed dishes and her hands were cracked.
+- The morning when Mận left: a quarrel about a very small thing, bà Thơm cooked rice for two, and the ferry was in mid-river. She told people that it was a grandchild on the way to the market (11).
+- Én read *lo* too, and bà Thơm said that bà Lựa had read it in the same way. Én told bà Lựa on the evening of unit 13 that "the friend" was she herself.
+- The cat Út was the cat of bà Lựa, and the toothaches were hers. The fruit in the letters came from the market of Bến Gió (13). The stamp with the boat was on the envelope in the tin that was once for buttons.
+- There are 324 written letters of Mận, and 324 answers of bà Thơm that bà Lựa "improved" and never sent. Bà Thơm knew that they were not sent, so she dictated only rain, sun and the price of fish (13, 14).
+- Bà Thơm learned to read at 58. Her first word was *má* (14).
+- The number on page two no longer exists. The letter of three lines has four faults (*trể, bãy, Bửa, cũa*) and the address of the old envelope. The telephone number of Bảo is on the back (15). The red pen of bà Lựa lies in the third drawer.
+- The sum of sư cô: 336 months at 15.000 are 5.040.000. She could not balance the book (16). The two old women pushed the tin toward Én. Her first wage is from it, in small notes, and nobody says so aloud. The envelope hangs beside the price list.
+- Én has said *Bà ơi, con đói* to a person (16). The price list itself has not changed yet.
 
 ## Not to do
 
