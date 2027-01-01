@@ -213,7 +213,7 @@ Units 6, 13 and 20 review and have no new rule. A `puzzle` stands in the units w
 ### 14. ឆ្ងាយ​ណាស់! ឆ្ងាញ់​ណាស់!
 
 - Goal: ask the way and follow it.
-- Happens: Lan looks for the hospital. She asks if it is far (*ឆ្ងាយ*), and people hear "delicious" (*ឆ្ងាញ់*) and send her to a noodle stall. She eats three times and arrives late.
+- Happens: Lan looks for the hospital. She asks if it is far (*ឆ្ងាយ*), and people hear "delicious" (*ឆ្ងាញ់*) and send her to a noodle stall. She eats twice and arrives late.
 - Pattern: *ទៅ​ត្រង់ បត់​ឆ្វេង។* Small thing: *ពី ... ដល់*.
 - Words: *ផ្លូវ, ឆ្ងាយ, ជិត, ឆ្វេង, ស្ដាំ, ត្រង់, បត់, ឈប់, ដើរ, ដល់, ពី, មន្ទីរពេទ្យ, ម៉ូតូ*.
 - Sound: *-យ* and *-ញ* at the end. Real: the way on a small piece of paper, a map in words. Culture: streets with numbers.
