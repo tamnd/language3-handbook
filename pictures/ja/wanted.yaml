@@ -13,6 +13,8 @@ face-tanaka: {show: "a drawn woman of 71, Japanese, short grey hair and a firm s
 face-mori: {show: "a drawn man of 74, Japanese, thin, with a small towel on his shoulder", search: [drawing]}
 face-kameda: {show: "a drawn man of 78, Japanese, round and friendly, with a small folded towel on his head", search: [drawing]}
 face-tsuruta: {show: "a drawn woman of 55, Japanese, hair tied up, with the apron of a fish shop and a big laugh", search: [drawing]}
+face-akari: {show: "a drawn woman of 20, Japanese, in the plain apron of a small shop, with a rice ball in paper in her hand", search: [drawing]}
+face-ishii: {show: "a drawn woman of 45, Japanese, the manager of a small shop, in a shop apron, very upright and polite", search: [drawing]}
 word-kasa: {show: "an icon: an umbrella", search: [icon]}
 word-kagi: {show: "an icon: a key", search: [icon]}
 word-kutsu: {show: "an icon: a shoe", search: [icon]}
@@ -87,3 +89,10 @@ word-tamago: {show: "an icon: an egg", search: [icon]}
 word-nabe: {show: "an icon: a hot pot", search: [icon]}
 word-happyou: {show: "an icon: a teacher in front of a board", search: [icon]}
 word-hakushu: {show: "an icon: a hand", search: [icon]}
+word-jisho: {show: "an icon: an open book", search: [icon]}
+word-soba: {show: "an icon: a hot bowl of soup", search: [icon]}
+word-kane: {show: "an icon: a bell", search: [icon]}
+word-marui: {show: "an icon: a football", search: [icon]}
+word-karui: {show: "an icon: a leaf", search: [icon]}
+word-shinbun: {show: "an icon: a newspaper", search: [icon]}
+word-sakura: {show: "an icon: a flower", search: [icon]}

@@ -5,12 +5,14 @@ A lesson is one Markdown file. The program in `press/` makes the PDF, the EPUB a
 ## The files
 
 - `books/<target>/<learner>/<level>/book.yaml`: the title, the level, the people and the voices of the book.
-- `books/<target>/<learner>/<level>/NN.md`: unit NN.
+- `books/<target>/<learner>/<level>/NN.md`: unit NN, complete.
+- `books/<target>/<learner>/<level>/NN.txt`: unit NN of an edition for other learners. It has only the translations of the texts of the core. Read [editions.md](editions.md) before you write one.
+- `learners/<learner>/words.txt`: the translations that all books for these learners share.
 - `pictures/<target>/<name>.yaml` or `pictures/all/<name>.yaml`: the record of a drawing, with the person who made it, the licence and the source.
 - `pictures/<target>/wanted.yaml`: the people of the book, and the icons for things that one can see. The books have no photos. A person without a drawing has a quiet outline of a head.
 - `audio/<name of the book>/NN-NN.m4a`: the sound of a track. A program makes it. It is not in git.
 
-The versions of a unit for different learners have the same dialogues and the same story, and a check compares them. The new words are the same too. The exercises, the pairs of sounds and the explanation are for the learner of that version: a speaker of Vietnamese has other problems with English than a speaker of Chinese.
+The versions of a unit for different learners have the same dialogues and the same story, and a check compares them. The new words are the same too. The first version is the core, and the other versions follow its exercises and its explanation. A tip, a pair of sounds or a mistake can be for the learner of one version only: a speaker of Vietnamese has other problems with English than a speaker of Chinese. An edition replaces these blocks.
 
 ## The head
 
@@ -28,6 +30,8 @@ covers: [a1-greet, a1-name]
 `covers` names what the unit teaches, with the short names from [levels/](../levels/README.md). `python -m press.levels` looks at it.
 
 `title` is in the target language. `subtitle` and `goals` are in the language of the learner. A goal is a thing that the learner can do.
+
+From B2 a book can have one text for all learners. Then the subtitle, the goals, the instructions, the items, the notes and the culture are in simple sentences of the target language, and a talk and the title of a story have no translation. Only the meanings of words, the glosses, the block `mistake` and at most one line for a hard rule are in the language of the learner.
 
 ## The text
 
@@ -52,7 +56,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | --- | --- | --- |
 | `first` | normal text | one guess before unit 1 starts |
 | `recall` | `situation \| answer` | the start of each unit from unit 2: four questions about older units. From level A2 it can also stand in unit 1, after `first`, with questions about the book before. The answers go into the key |
-| `talk Title` | `person: line \| meaning \| word = gloss; word = gloss` | a dialogue. The person is a key of `people` in `book.yaml`. Gloss each word that is new |
+| `talk Title` | `person: line \| meaning \| word = gloss; word = gloss` | a dialogue. The person is a key of `people` in `book.yaml`. Gloss each word that is new. In books of the levels B2, C1, C2, F3 and F4, and in a book with `lines: target` in `book.yaml`, a line has no meaning: `person: line` or `person: line \| \| word = gloss` |
 | `words Title` | `word (reading) \| meaning \| example \| picture` | new words. The example has the target language between stars. The picture is the name of a record |
 | `big` | normal text | one idea in very large letters. The last line is small |
 | `note Title` | normal text | a warning or a piece of advice |
