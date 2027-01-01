@@ -1,0 +1,1 @@
+- Added: The plan of Korean B2, two books with 36 units, and the first book for English speakers, units 1 to 6. The text is in Korean, with English only for the meanings of words.

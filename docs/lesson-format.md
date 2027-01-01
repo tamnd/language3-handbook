@@ -31,6 +31,8 @@ covers: [a1-greet, a1-name]
 
 `title` is in the target language. `subtitle` and `goals` are in the language of the learner. A goal is a thing that the learner can do.
 
+From B2 a book can have one text for all learners. Then the subtitle, the goals, the instructions, the items, the notes and the culture are in simple sentences of the target language, and a talk and the title of a story have no translation. Only the meanings of words, the glosses, the block `mistake` and at most one line for a hard rule are in the language of the learner.
+
 ## The text
 
 One paragraph is one line. `## skill: Title` starts a step of the unit, for example `## listen: Anna finds the coffee cart`. The skills are `listen`, `words`, `build`, `speak`, `read` and `write`. `### Title` starts a small part.
