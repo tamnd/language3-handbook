@@ -1,6 +1,6 @@
 # The third Spanish book: Hay luz en la casa
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *Llego tarde*. Units 1 to 12 are written. The place, the kind of Spanish and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *Llego tarde*. Units 1 to 18 are written. The place, the kind of Spanish and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
 
 Level B1 has 36 units in two books, `b1-1` and `b1-2`. This file plans only `b1-1`. The last section says what is left for `b1-2`.
 
@@ -46,6 +46,8 @@ In this book: he answers *No vi a nadie* and goes home the wrong way (1), the li
 A Saturday in December. The whole street carries two shops over three streets: boxes, machines, the cat, four hundred pencils. The new home of both is the house of the radio, downstairs. Above it is the studio, and the first programme goes out at eight through the internet and through Memo's loudspeaker. The studio of silence stays in the calle del Mango. It buys its noises from Fermín.
 
 At the end all are tired. The reader's talk, Abril's text and Ofelia's last word are over. Everybody goes home, and Luz María calls back into the house: *Don Nacho, ¿apaga la luz?* He stands on the step with the key in his hand. **"¿Cuál luz?"**
+
+In unit 18 she says it as *¿Y la luz? ¿No la apaga?*
 
 ## The units
 
@@ -109,6 +111,17 @@ From this book on Nacho has the voice m3. In the first book he had m1. Fermín a
 
 From unit 7 on each unit has one longer voice. New people with a voice are Tere (f3), *señor Luna* (m1), the architect (m2) and Luz María (f1). Abril and Luz María have the same voice, so in unit 12 Abril is hoarse when the girl speaks.
 
+## What the units 13 to 18 fixed
+
+- **13**: A Tuesday, almost eight, rain. The plan is that Memo blows his horn when the light goes on, and then all go out together. The power goes. Hà, Beto and Ofelia stand at the dark house and hear a box, three steps and another box, quick. Ofelia finds a candle and the red pencil in her shop with closed eyes.
+- **14**: A Sunday afternoon. Thirty-one people have asked Nacho what he saw, and all of them know that he is blind. He says *nos vemos* like everybody. He heard eleven neighbours, a horse, and Fermín's steps to Ofelia's window and back each night. He was a night watchman in a house with music, and Ofelia knows the smell. At 7:55 she closes her eyes and does not look where he goes. **So she knows, and tells nobody.**
+- **15**: The founder is don Julián. The station opened five decades ago, and he died ten years ago. The front was painted green, blue and green. The widow never stopped paying for the current, *por si acaso*. Fermín knows her when Ofelia covers the laugh on the photo. The old paper thanks the Voice, the man of the horses and "our man of the night". Under the paint stands *Se transmite a las ocho*.
+- **16**: A Friday. Abril forbids the word *lámpara* at dinner. Señora Paz says that the house is hers, and that she sold the other one to keep it. She does not say who works there. Marisol calls Luz María through the window, *¡Luz!*, and a neighbour answers that they have light. Then Señora Paz laughs. The mail of *señor Luna*: he pays for the move and buys noises.
+- **17**: The same Friday, six minutes past eight. The machine runs since the day before, so Nacho may speak. One knot is for news, two for music, three for a laugh, four for *¿Quién soy?*. A big knot means that he does not know who it is. He unties it when Señora Paz says *Soy yo*. She was twenty on that tape. Fermín left a coffee for Ofelia each evening and never dared to give it to her, so Nacho drank it. The rent of the two rooms downstairs is as before, and a coffee. To his question Hà says *Por los pasos*. It is not a lie, and it is not the answer.
+- **18**: One counter for both shops, in the middle or on the left, and Fermín calls himself and Ofelia *socios*. The red pencil stays with Luz María. Hà speaks for two minutes and nearly says *lámpara*. Ofelia drinks the coffee. The meeting of unit 10 never voted again: the offer of unit 16 settled the matter. Nobody has told Nacho about the lamp, and the book ends on his question.
+
+The test of the book is in unit 18: 15 points in the exercises, and the numbers in the key name the units. New people with a voice are the mother of Abril (f3), Señora Paz (f3) and Luz María (f1). Marisol, Ofelia, Señora Paz and Tere have the same voice, so only one of them speaks in a talk.
+
 ## To check before writing
 
 - How a person who does not see works with tape machines and labels, and how such people speak about it. Read what they have written themselves. *Ciego* is a plain word in Spanish, but check it. If a detail is a guess, leave it out.
@@ -122,4 +135,4 @@ From unit 7 on each unit has one longer voice. New people with a voice are Tere 
 
 ## What is left for the second book
 
-`b1-2` has units 19 to 36 and no plan yet. Open threads: 1,200 tapes, and on one of them is the answer to a riddle that nobody remembers. Hà's year at the studio ends in August, and she must say it early this time. Nora speaks with her own voice, and her pupils do not know what to do with it. *Señor Luna* wants to record the silence of other cities, so a journey is possible. The grandmother says that she has never seen a taco. Someone must tell Nacho how long the light was on.
+`b1-2` has units 19 to 36 and no plan yet. Open threads: 1,200 tapes, and on one of them is the answer to a riddle that nobody remembers. Hà's year at the studio ends in August, and she must say it early this time. Nora speaks with her own voice, and her pupils do not know what to do with it. *Señor Luna* wants to record the silence of other cities, so a journey is possible. The grandmother says that she has never seen a taco. Someone must tell Nacho how long the light was on. `b1-2` begins in the same night, at the door.
