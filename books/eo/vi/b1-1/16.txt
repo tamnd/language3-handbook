@@ -1,0 +1,76 @@
+Give a talk, and put… => Thuyết trình và sắp xếp cả một thư viện
+follow a short talk… => theo một bài nói ngắn về một cuốn sách
+give a prepared talk… => thuyết trình theo bài đã chuẩn bị và trả lời câu hỏi
+change the order of… => đổi trật tự từ để nêu chỗ khác nhau
+The motorway is closed.… => Đường cao tốc bị chặn. Làm sao đây?
+Three wheels are fine. => Ba bánh xe vẫn tốt.
+A child says that its… => Em bé bảo mèo nhà mình là vua.
+This chair is yours,… => Cái ghế này của bạn, không của họ.
+Good evening! My topic… => Xin chào mọi người! Đề tài của tôi là một cuốn sách không có tác giả. Không ai biết ai viết ra nó.
+write (a book) => viết (sách)
+Karlo visits the whole… => Karlo đi khắp thế giới, nhưng lúc nào cũng chỉ đứng ở sân ga. Anh nghe thấy hết và gần như không nói chuyện với ai.
+The pictures in the… => Hình ảnh trong sách thì sai. Âm thanh thì đúng. Rõ ràng là tác giả có đôi tai tốt.
+evidently => rõ ràng
+Where is he now? Either… => Giờ ông ấy ở đâu? Hoặc ông ấy mất rồi, hoặc ông ấy đang trốn... À, vừa rồi là một cái đĩa.
+hide => giấu
+Unexpected! But Ana… => Bất ngờ thật! Nhưng Ana có nhiều đĩa lắm.
+unexpected => bất ngờ
+If he is alive, he… => Nếu còn sống thì ông ấy đã già và ở rất xa chúng ta.
+If he were sitting… => Nếu ông ấy ngồi ở đây, tôi sẽ chỉ nói một lời: cảm ơn.
+Now your questions, please! => Bây giờ xin mời mọi người đặt câu hỏi!
+a shelf => cái kệ
+a board => tấm ván
+a nail => cái đinh
+a hammer => cái búa
+saw => cưa
+build => xây, đóng
+wide, broad => rộng
+an alphabet => bảng chữ cái
+put in order, sort => xếp thứ tự, sắp xếp
+a label => cái nhãn
+write, compose => viết, sáng tác
+turn pale => tái mặt
+evident, clear => rõ ràng, hiển nhiên
+wide => rộng
+write => viết, sáng tác
+the soup => món canh
+he => ông ấy
+cooked => đã nấu
+Two things at the start… => Nêu hai thứ ở đầu câu là thấy ngay chỗ khác nhau. Điều mới thì đứng cuối.
+Keep *-n*, or the soup… => Giữ lấy *-n*, không thì món canh nấu ông ấy.
+Marek, why are you… => Anh Marek, sao anh lại cưa bàn của tôi?
+Table? I was looking… => Bàn à? Tôi đang tìm tấm ván mà!
+board => tấm ván
+Leave that to the neighbour.… => Anh để việc ấy cho ông hàng xóm. Canh thì ông ấy nấu, kệ thì ông ấy đóng, còn sách thì ông ấy xếp theo bảng chữ cái.
+shelf => cái kệ
+sort => sắp xếp
+Three thousand books in… => Ba nghìn cuốn trong hai ngày? Ông ấy còn chẳng đọc nhãn nữa!
+label => cái nhãn
+I know that he does… => Em biết là ông ấy không ngủ. Bốn giờ sáng em còn nghe tiếng búa.
+hammer => cái búa
+Then go on sawing!… => Thế thì anh cưa tiếp đi! Hai cái bàn nhỏ cũng dùng được.
+Three thousand books lie… => Ba nghìn cuốn sách nằm dưới sàn.
+You see a mouse, and… => Bạn thấy con chuột, mặt trắng bệch.
+Eight guests come.… => Tám người khách đến. Bạn mời có hai.
+Shelf A => Kệ A
+finger => ngón tay
+*Legu la historion… => *Legu la historion denove*, trong một phút.
+He built shelves out… => Ông ấy đóng kệ bằng ván cũ.
+The audience praised… => Khán giả khen văn phong và cốt truyện.
+It is evident that… => Rõ ràng là cô ấy viết lá thư này.
+The unexpected guest… => Vị khách bất ngờ tái mặt.
+What if the machine… => Máy không có chữ đội mũ thì sao?
+The official grammar… => Sách ngữ pháp chính thức có câu trả lời: viết *h* thay cho cái mũ, tức là *ch* thay cho *ĉ*. Ngày nay nhiều người gõ *cx*, vì Esperanto không có chữ *x*. Dùng bút mực xanh lá cũng được.
+begin a talk => mở đầu bài nói
+ask for questions => mời người nghe đặt câu hỏi
+show a contrast => nêu chỗ khác nhau
+Akademio de Esperanto, [Fundamento, English grammar](https://www.akademio-de-esperanto.org/fundamento/gramatiko_angla.html). Wikipedia in Esperanto, [X-sistemo](https://eo.wikipedia.org/wiki/X-sistemo). => Akademio de Esperanto, [Fundamento, ngữ pháp bằng tiếng Anh](https://www.akademio-de-esperanto.org/fundamento/gramatiko_angla.html). Wikipedia tiếng Esperanto, [X-sistemo](https://eo.wikipedia.org/wiki/X-sistemo).
+
+@ core real 1
+
+@ real 1
+::: real note | Ĉeriza kuko
+Tri ovoj, iom da lakto, ĉerizoj (quả anh đào).
+Metu ĉion en la fornon. Fermu la pordon.
+Atendu. Poste malfermu ĝin: iu certe venos.
+:::

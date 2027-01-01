@@ -1,0 +1,68 @@
+Make an interview,… => Phỏng vấn, rồi kể lại người ta đã nói gì
+ask and answer in an… => hỏi và đáp trong một cuộc phỏng vấn
+report words and questions… => thuật lại lời nói và câu hỏi của người khác
+follow a podcast and… => theo một podcast và phần bình luận
+It is a dark night,… => Đêm tối mịt, mà bạn nghe thấy tiếng chân.
+Why do you know this whale? => Sao bạn biết con cá voi này?
+The page was not written… => Trang này không phải viết tay.
+Somebody asks for the… => Có người hỏi giá cà phê.
+Welcome to our podcast!… => Mừng các bạn đến với podcast! Bà Edith, bà làm chủ tịch lâu chưa ạ?
+podcast => podcast
+Yes. => Rồi.
+What was the club like then? => Hồi ấy câu lạc bộ thế nào ạ?
+Full. => Đông.
+And now? => Còn bây giờ?
+Empty. => Vắng.
+Have you read the novel "Fine"? => Bà đã đọc cuốn *Fine* chưa ạ?
+Of course. => Dĩ nhiên.
+And? Give us one detail! => Bà thấy sao? Bà cho xin một chi tiết đi!
+detail => chi tiết
+Long. => Dài.
+a podcast => podcast
+an episode => tập, kỳ
+a listener => người nghe, thính giả
+a sound => âm thanh
+subscribe to => đăng ký theo dõi
+make public => công bố, đăng lên
+an answer => câu trả lời
+a detail => chi tiết
+mention => nhắc đến
+confess, admit => thú nhận
+a comment => lời bình luận
+quote => trích lời
+praise => khen
+she said => bà ấy nói
+that => rằng
+she would come => bà ấy sẽ đến
+She said: "Mi venos."… => Bà ấy nói: “Mi venos.” Khi thuật lại, đuôi động từ giữ nguyên như trong lời nói.
+She talked for forty… => Bà ấy nói suốt bốn mươi phút! Nào bài hát, nào tiệc tùng, nào mái nhà!
+Did she mention the novel? => Bà có nhắc đến cuốn tiểu thuyết không?
+She quoted the first… => Bà đọc thuộc lòng cả trang đầu.
+And you recorded nothing? => Mà anh không thu âm gì à?
+She said that she would… => Bà bảo là bà sẽ không nói mà!
+Kate, I want to read… => Kate này, anh muốn đọc cuốn tiểu thuyết trên podcast. Mỗi tập một chương. Được không em?
+episode => tập, kỳ
+Yes! Of course! => Vâng! Được chứ!
+I know that I should… => Anh biết là đáng ra phải hỏi thêm một người nữa.
+Five words => Năm chữ
+*Legu la historion… => *Legu la historion denove*, trong một phút.
+She mentioned that… => Cô ấy có nhắc là cô ấy sẽ tưới cây.
+He asked if I was lonely. => Anh ấy hỏi tôi có cô đơn không.
+The report was signed… => Bản báo cáo do thư ký ký tên.
+Whistling, they hurried… => Họ vừa huýt sáo vừa vội đến thư viện.
+A voice from Warsaw => Tiếng nói từ Warszawa
+In 1959 Polish Radio… => Năm 1959, Đài phát thanh Ba Lan bắt đầu nói Esperanto với thế giới. Nhiều người sống xa mọi câu lạc bộ nhờ thế mà lần đầu nghe thấy thứ tiếng này. Buổi cuối cùng phát ngày 31 tháng 1 năm 2011. Sang tháng 3, vài người trong nhóm làm tiếp, bằng podcast.
+Wikipedia in Esperanto,… => Wikipedia tiếng Esperanto, [Pola Radio](https://eo.wikipedia.org/wiki/Pola_Radio). Năm 1959: [Libera Folio](https://www.liberafolio.org/arkivo/www.liberafolio.org/2011/la-cefa-voco-de-esperantujo-rememoras.html).
+report what somebody said => thuật lại lời ai đó
+report a question => thuật lại một câu hỏi
+ask for a detail => xin một chi tiết
+a question => câu hỏi
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Li demandis, ke ĉu mi venos.
+why: Ta hay nói “hỏi là có đến không”. Ở đây *ĉu* đứng một mình, bỏ *ke*.
+yes: Li demandis, ĉu mi venos.
+:::

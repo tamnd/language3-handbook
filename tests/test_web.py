@@ -4,6 +4,7 @@ import contextlib
 import io
 import json
 import pathlib
+import shutil
 import sys
 import tempfile
 import unittest
@@ -132,7 +133,14 @@ class Units(unittest.TestCase):
                 self.assertTrue(files)
                 for x in files:
                     self.assertEqual((t / "a" / x).read_bytes(), (t / "b" / x).read_bytes(), x)
-                with contextlib.chdir(t), mock.patch.object(sys, "argv", ["web", str(folder), "--out", str(t / "c")]), self.assertRaises(SystemExit) as stop:
+                # A copy of the edition without its first unit text has strings that are missing.
+                here = folder.relative_to(ROOT)
+                for x in (folder, edition.core_of(folder)):
+                    shutil.copytree(x, t / "copy" / x.relative_to(ROOT))
+                for x in ("learners", "levels", "press", "pictures"):
+                    (t / "copy" / x).symlink_to(ROOT / x)
+                (t / "copy" / here / "01.txt").write_text("")
+                with contextlib.chdir(t / "copy"), mock.patch.object(sys, "argv", ["web", str(here), "--out", str(t / "c")]), self.assertRaises(SystemExit) as stop:
                     web.main()
                 self.assertIn("strings are missing", str(stop.exception))
 
