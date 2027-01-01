@@ -66,7 +66,7 @@ After level B1 the reader has about 1,226 words to use and 556 signs to write. L
 
 **To know** the level asks for 4,000 words, and two books of this size cannot bring them. Each unit has eight words that are made of known signs, as in B1 (*这些字你都认识。是什么？*), and glosses in the stories. We count them when the books are written, and the plan then says the number. The reader gets the rest from reading, and unit 32 shows how to read a page with ten unknown words in it.
 
-Units 6, 12, 18, 24, 30 and 36 review. Unit 18 has the test of the first book, and unit 36 the test of the level. A `real` text has 300 to 600 signs, and a story about 900. The names in "Covers" are those of `levels/zh.yaml` without the start `b2-`. The table gives some of the words of a unit, and a unit can change them.
+Units 6, 12, 18, 24, 30 and 36 review. Unit 18 has the test of the first book, and unit 36 the test of the level. A `real` text has 200 to 600 signs, and a story 650 to 900. A story of level B1 had 450 to 600. The names in "Covers" are those of `levels/zh.yaml` without the start `b2-`. The table gives some of the words of a unit, and a unit can change them.
 
 ## The units
 

@@ -1,2 +1,3 @@
 - Added: The plan of level B2 of Chinese for English speakers: two books, 36 units, and a table that shows which unit covers which point.
 - Added: Unit 1 of the first Chinese B2 book for English speakers: one iron box and eight hands that opened it, *既然* and *无论*, and the word for a case in which each witness tells something else.
+- Added: Unit 2 of the first Chinese B2 book for English speakers: a lecture about memory, a word that nobody said, *不管* and *也就是说*, and the sign *像*, which was an elephant for 22 years.
