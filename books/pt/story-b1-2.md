@@ -166,6 +166,25 @@ Keep this.
 - New in `book.yaml`: *O feirante*, 42, m1, at the market. He is in no talk with Seu Raimundo.
 - The little words for a unit of review are *O teste, parte um: o ouvido* and *O teste, parte dois: a boca*, four and six questions, and the line with *Oito certas*.
 
+## What the units 7 to 12 fixed
+
+Keep this.
+
+- **The permit.** In unit 7 Hải wrote the email to the city, in the form *Nós solicitamos uma licença*. In the column of unit 10 it has been asked for and has not come. No answer of the city stands on a page yet. A bowl costs 25 reais, but on the night of the flood (8) the soup was free.
+- **Who did not charge.** The wall says *Deu sopa a todos. Não cobrou nada.* Nobody knows who wrote it, and nobody is named.
+- **Hạnh.** She wrote *passagem = 212 tigelas* in the corner of the sums and rubbed it out (7). She saved a blue suitcase first (8). In unit 10 she reads the table of Bia to the end, likes it, and goes to wash the bowls. In 11 the mother asks *E a Hạnh, já comeu?*, and Hải does not know it. Nobody says a word about any of this.
+- **Hai!** The third call stands in 8 (*Hạnh subiu correndo*) and the fourth in 12 (*Hạnh já estava na porta*).
+- **The photo.** In October Hải sent his mother a photo of "his flat" with twelve tables and a cook in it. She always knew. She said nothing because she trusted him. In unit 9 he translates a sentence of hers fully for the first time, a little late.
+- **The contract.** Renata gave it to him on 26 January. He signed on Friday 5 February. Clause 4 binds him to ask when he does not know. A grain of rice sticks to page five.
+- **Aline**, 19, is the apprentice. She asked if the thing was a loaf tin.
+- **Names for the soup.** 81 for, 9 against, and the vizinho on both sides.
+- **Nazaré** has the permission of Seu Alcides since unit 10: *Pode. Mas cante a estação.*
+- **Eu fico** was said in both languages (12). The mother said *Pois é.* The song of the street has four lines; it is our own.
+- **The red envelopes** are all thin, with the same sum. That of Hạnh is thick, and she takes it for an error. What is in it is not told.
+- **The letter.** Dona Graça brought it herself. Nobody has read it aloud: *Dance primeiro.*
+- New in `book.yaml`: Seu Gilberto (m3), o candidato (m1), Aline (f2), o funcionário (m1).
+- Read for the boxes: the manual of the industry confederation (7), Jornal de Brasília (8), and Wikipedia on the apprentice (9), the law of the clean record (10), the thirteenth salary (11) and the marchinha (12). That the high tide slows the drains was not found, so no page says it.
+
 ## Sources, and what to read before writing
 
 Read for this plan:
