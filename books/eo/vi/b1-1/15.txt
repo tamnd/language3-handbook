@@ -1,0 +1,77 @@
+Travel by road and… => Đi đường bộ và xử lý từng trục trặc một
+get through a border,… => qua một cửa khẩu, một chuyến tàu thuỷ và một cái lốp xịt
+fill in a simple form => điền một tờ khai đơn giản
+choose the right small… => chọn đúng từ nhỏ để nói đường đi hay giờ giấc
+Who began this choir?… => Ai lập ra dàn hợp xướng này? Mẹ tôi.
+Ten years in one house! => Mười năm ở một ngôi nhà!
+The soup is cold. What… => Canh nguội ngắt. Khách làm gì?
+The council says yes:… => Hội đồng đồng ý: được nhảy ở đây.
+*Majo. Dev sendas mesaĝon… => *Majo. Dev sendas mesaĝon al Edith. Oni aŭdas ventegon* (gió rất mạnh)*.*
+Hello, Edith! We are… => Chào bà Edith! Chúng cháu đang ở trên tàu thuỷ. Xe thì đỗ ở dưới, còn Kate thì nằm ở trên. Sóng cao lắm.
+ship => tàu thuỷ
+van => xe tải nhỏ
+In the harbour the… => Ở cảng, người hải quan hỏi chúng cháu chở gì. “Ba nghìn cuốn sách,” Kate nói. “Bằng tiếng gì?”
+harbour => bến cảng
+customs officer => nhân viên hải quan
+load => chất lên, chở
+She explained for ten… => Kate giải thích suốt mười phút. Đằng sau có bốn mươi cái ô tô đợi.
+car => ô tô
+Then we filled in a… => Rồi chúng cháu điền tờ khai. “Để bán?” Không. “Để đọc!” Kate nói. Tờ khai không có dòng ấy.
+form => tờ khai
+Mei declared everything,… => Mei khai hết mọi thứ, khai cả quả chuối của mình.
+declare => khai báo
+She has a timetable… => Cô ấy có lịch trình cho từng phút. Mai cháu lái xe qua ba nước. Thứ năm, đúng sáu giờ, chúng cháu phải có mặt ở quán của Ana.
+drive, steer => lái
+Now we are ten minutes… => Bây giờ chúng cháu đang sớm mười phút, và Mei lo lắm.
+a van => xe tải nhỏ
+a ship => tàu thuỷ
+a harbour, a port => bến cảng
+a customs officer => nhân viên hải quan
+declare, state => khai, khai báo
+a form => tờ khai, mẫu đơn
+a motorway => đường cao tốc
+a detour => đường vòng
+a wheel => bánh xe
+a tyre => lốp xe
+a garage => xưởng sửa xe, ga ra
+a field => cánh đồng
+we are too early => ta đến quá sớm
+by => (chênh)
+ten minutes => mười phút
+*Je* gives a time,… => *Je* chỉ giờ, và chỉ cả mức chênh: *pli alta je du metroj*. *Preter* là đi ngang qua mà không dừng.
+Why are we stopping?… => Sao lại dừng? Theo lịch trình thì hai tiếng nữa mới dừng!
+A tyre is flat. => Một cái lốp xịt rồi.
+tyre => lốp xe
+Have we got another wheel? => Mình có bánh xe nào khác không?
+wheel => bánh xe
+Of course. It is lying… => Có chứ. Nó nằm dưới ba nghìn cuốn sách.
+Then where is the nearest garage? => Thế xưởng sửa xe gần nhất ở đâu?
+garage => xưởng sửa xe
+I can repair it myself! => Tôi tự sửa được!
+No! I know that somebody… => Đừng! Em biết thế nào cũng có người khác đến. Nhìn kìa, ngoài cánh đồng!
+field => cánh đồng
+The road is closed,… => Đường bị chặn, nhưng có một lối nhỏ.
+The wheel says: flop,… => Bánh xe kêu: phịch, phịch, phịch.
+Dev is tired. You take… => Dev mệt rồi. Bạn ngồi vào ghế lái.
+On Thursday, at six => Thứ năm, sáu giờ
+farmer => bác nông dân
+*Legu la historion… => *Legu la historion denove*, trong một phút.
+The customs officer… => Nhân viên hải quan quan sát các bánh xe.
+The north has a wet… => Miền bắc có khí hậu ẩm ướt.
+We loaded the van in… => Chúng tôi chất đồ lên xe tải nhỏ ở bến cảng.
+She declared two glasses… => Cô ấy khai hai cái cốc thuỷ tinh vào tờ khai.
+By bicycle on the railway => Đạp xe trên đường ray
+In 1928 Lucien Péraire… => Năm 1928, Lucien Péraire rời Pháp, đạp xe sang châu Á. Anh 22 tuổi và học Esperanto qua thư. Ở Nga nhiều nơi không có đường, nên anh chế một bộ khung để đạp xe ngay trên đường ray. Năm 1930 anh đến Nhật Bản.
+fill in a form => điền tờ khai
+say how much too late => nói mình muộn bao lâu
+report a problem on… => báo một trục trặc trên đường
+Wikipedia in Esperanto, [Lucien Péraire](https://eo.wikipedia.org/wiki/Lucien_P%C3%A9raire). => Wikipedia tiếng Esperanto, [Lucien Péraire](https://eo.wikipedia.org/wiki/Lucien_P%C3%A9raire).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Ni stiris tra la garaĝo, sen halto.
+why: “Qua” của ta có hai nghĩa. *Tra* là chui vào đầu này, ra đầu kia. Đi ngang bên cạnh là *preter*.
+yes: Ni stiris preter la garaĝo, sen halto.
+:::
