@@ -1,0 +1,34 @@
+id: de/body-brandt
+file: body-brandt.svg
+title: 'Notionists: Herr Brandt'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of a sheet of paper; brows moved up
+width: 1413
+height: 1491
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Herr Brandt: a man of 72 with white hair combed to the side, glasses, a white moustache, a jacket and a long letter.'
+  vi: 'Hình vẽ nét Herr Brandt: người đàn ông 72 tuổi, tóc bạc chải lệch, đeo kính, ria mép bạc, mặc áo vest, cầm một lá thư dài.'
+  zh: Herr Brandt（线条画）：七十二岁的男人，白发梳向一边，戴眼镜，白胡子，穿西装，拿着一封长信。
+people: 'no'
+language: de
+role: body
+mood: normal
+options:
+  hair: '35'
+  body: '16'
+  nose: '02'
+  brows: 08
+  eyes: '05'
+  lips: '24'
+  glasses: '03'
+  beard: 09
+sha256: ce19a79b603e34e49cb46658d706b07b5dba176f4872d7128117d2f6233ce6dc
+retrieved: '2027-01-01'

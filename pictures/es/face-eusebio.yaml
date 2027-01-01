@@ -1,0 +1,34 @@
+id: es/face-eusebio
+file: face-eusebio.svg
+title: 'Notionists: Don Eusebio'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of an open book; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Don Eusebio: a man of 85 with short white hair, glasses, a white moustache, a waistcoat and a notebook with the date of everything.'
+  vi: 'Hình vẽ nét Don Eusebio: cụ ông 85 tuổi, tóc bạc ngắn, đeo kính, ria mép bạc, mặc áo gi lê, cầm cuốn sổ ghi ngày của mọi chuyện.'
+  zh: Don Eusebio（线条画）：八十五岁的老人，白色短发，戴眼镜，白胡子，穿马甲，拿着一本什么日期都记的本子。
+people: 'no'
+language: es
+role: face
+mood: normal
+options:
+  hair: '55'
+  body: '17'
+  nose: '20'
+  brows: '13'
+  eyes: '04'
+  lips: '14'
+  glasses: '03'
+  beard: '07'
+sha256: 6754d10b8ab8603b6b8d6310092b8b8e9cfa08089a66007712719b4215aaed67
+retrieved: '2027-01-01'

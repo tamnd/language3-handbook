@@ -95,3 +95,6 @@ word-planto: {show: "an icon: a leaf", search: [icon]}
 word-melodio: {show: "an icon: music notes", search: [icon]}
 face-tibor: {show: "a drawn man of 52, Hungarian, thin, grey hair combed flat, round glasses, a clean white shirt with sleeve bands, a small paper card between two fingers, polite and lonely", search: [drawing]}
 face-grant: {show: "a drawn man of 41, English, broad, red-brown short beard, a work jacket, arms crossed, a tired and honest look, a child's drawing sticks out of his pocket", search: [drawing]}
+face-hana: {show: "a drawn woman of 85, Czech, upright, short white hair, an old blue railway jacket, lips closed, a dry look", search: [drawing]}
+face-duarte: {show: "a drawn man of 83, Portuguese, round, white moustache, headphones around his neck, he laughs with his mouth open", search: [drawing]}
+face-signe: {show: "a drawn woman of 66, Norwegian, grey hair blown by the wind, a thick knitted pullover, calm eyes that look far away", search: [drawing]}

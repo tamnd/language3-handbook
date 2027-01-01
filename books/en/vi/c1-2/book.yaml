@@ -1,0 +1,30 @@
+name: en-from-vi-c1-2
+target: en
+learner: vi
+level: C1
+own_name: English
+title: English for a second life
+subtitle: "Who has the last word?"
+state: draft
+cover: cover
+# The voices speak American English (General American), also for Linh and Wei. The spelling is American too.
+# From C1 on the text is in English. Vietnamese stands only in the meanings of words and in the glosses.
+english: en-US
+narrator: ruth
+about: "This book teaches American English: the spelling, the sounds and the voices are American. The town of Cedar Bend, its people and its newspaper are invented. The old texts by real authors are real, and each unit names its sources. This is the eighth book of the story. A small newspaper prints a letter without a name, and somebody knows who wrote it."
+people:
+  linh: {name: Linh, age: 35, voice: f2, about: "She is the editor now, and it says so on page one, with both marks. She tells everybody that one must print what hurts."}
+  nora: {name: Nora, age: 13, voice: f1, about: "She is a reporter. She writes evidence on the right-hand page, and hearsay on the left. Linh has a page of her own."}
+  whitlock: {name: Mr. Whitlock, age: 79, voice: m3, about: "He edited the Courier for fifty-one years, and his hat still lives in the office. He says \"How interesting,\" and lately he says it to Linh."}
+  quinn: {name: Dr. Quinn, age: 58, voice: f1, about: "She teaches language at the college on the hill. She hears where people come from, and she hears who wrote a letter. She doesn't say it."}
+  sam: {name: Sam, age: 27, voice: m1, about: "He cooks, he owns half of the diner, and he measures everything in pie. He reads headlines and no further."}
+  ruth: {name: Ruth, age: 62, voice: f1, about: "She writes every name on every cup as she hears it. Nobody has ever complained, and it hasn't occurred to anybody to tell her."}
+  karen: {name: Karen, age: 48, voice: f3, about: "She reads contracts for the paper, and she's paid in pie. She notices what isn't in a text."}
+  dale: {name: Dale, age: 81, voice: m2, about: "He answers letters, by hand now, and under another name. He gave his typewriter to the office, so he knows where it stands."}
+  hazel: {name: Hazel, age: 53, voice: f1, about: "She is a farmer and the mayor. When a joke becomes a law, she has to explain it, and she does it without a smile."}
+  wei: {name: Wei, age: 40, voice: m2, about: "He drives the number 9, and in the mornings the newspaper has its own seat. He knows everything first, and most of it isn't true."}
+  hien: {name: Mrs. Hiền, age: 64, voice: f1, about: "She is Linh's mother, and she's at home in Da Nang. She has something to say about American soup, and nobody is going to correct it."}
+  petrakis: {name: Gus Petrakis, age: 66, voice: m1, about: "He has a hardware store on Mill Street, and he used to pay for the last page. He has more to say than he lets on."}
+  ward: {name: Celia Ward, age: 45, voice: f3, about: "She buys newspapers, and she reads each of them first. She pays a fair price, and she's honest about what it's for."}
+  kofi: {name: Kofi, voice: m3}
+  bell: {name: Mrs. Bell, voice: f1}

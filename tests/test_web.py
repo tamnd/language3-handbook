@@ -4,6 +4,7 @@ import contextlib
 import io
 import json
 import pathlib
+import shutil
 import sys
 import tempfile
 import unittest
@@ -96,6 +97,11 @@ class Blocks(unittest.TestCase):
         b = one("::: real chat | Lan\nChào!\nChào em! | me\n:::")
         self.assertEqual((b["form"], b["title"], b["rows"]), ("chat", ["Lan"], [{"text": ["Chào!"]}, {"text": ["Chào em!"], "me": True}]))
 
+    def test_the_meaning_of_a_word_in_a_real(self):
+        """The meaning is not the second part of the line."""
+        rows = one("::: real menu | Trà\ntrà đá | 5.000 | đá = ice\ntrà | trà = tea\n:::")["rows"]
+        self.assertEqual(rows, [{"text": ["trà đá"], "second": ["5.000"], "glosses": [{"text": ["đá"], "meaning": ["ice"]}]}, {"text": ["trà"], "glosses": [{"text": ["trà"], "meaning": ["tea"]}]}])
+
 
 class Units(unittest.TestCase):
     def test_all_units(self):
@@ -127,7 +133,14 @@ class Units(unittest.TestCase):
                 self.assertTrue(files)
                 for x in files:
                     self.assertEqual((t / "a" / x).read_bytes(), (t / "b" / x).read_bytes(), x)
-                with contextlib.chdir(t), mock.patch.object(sys, "argv", ["web", str(folder), "--out", str(t / "c")]), self.assertRaises(SystemExit) as stop:
+                # A copy of the edition without its first unit text has strings that are missing.
+                here = folder.relative_to(ROOT)
+                for x in (folder, edition.core_of(folder)):
+                    shutil.copytree(x, t / "copy" / x.relative_to(ROOT))
+                for x in ("learners", "levels", "press", "pictures"):
+                    (t / "copy" / x).symlink_to(ROOT / x)
+                (t / "copy" / here / "01.txt").write_text("")
+                with contextlib.chdir(t / "copy"), mock.patch.object(sys, "argv", ["web", str(here), "--out", str(t / "c")]), self.assertRaises(SystemExit) as stop:
                     web.main()
                 self.assertIn("strings are missing", str(stop.exception))
 

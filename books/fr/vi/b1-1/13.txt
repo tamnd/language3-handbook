@@ -1,0 +1,57 @@
+Put a file together,… => Làm một bộ hồ sơ, và viết thư điện tử cho cơ quan
+say that there's only… => nói chỉ có một, không có cái nào, hay cả hai đều không
+understand a list of… => hiểu một danh sách giấy tờ
+write a formal email => viết một lá thư điện tử trang trọng
+What do you call it… => Ở chỗ bạn gọi là gì?
+He's going to have… => Ông ấy sắp đi mổ.
+That's the word I was… => Đó là từ tôi vừa nói đến.
+I'm afraid that it's… => Tôi sợ muộn quá rồi.
+a file of papers => bộ hồ sơ
+a proof => giấy chứng minh
+nowhere => không ở đâu cả
+complete => đầy đủ, trọn vẹn
+a paper that proves… => giấy tờ chứng minh điều gì
+a contract => hợp đồng
+a photocopy => bản phô tô
+valid => còn giá trị, hợp lệ
+an employer => chủ, người thuê mình làm
+wages => tiền lương
+training => khoá đào tạo nghề
+a skill => kỹ năng
+to get => có được, xin được
+a request => đơn xin, lời đề nghị
+to fill, to fill in => điền vào; làm cho đầy
+the time that you have… => thời hạn, khoảng thời gian được phép
+to wish => mong muốn
+an attachment => tệp đính kèm
+kind regards => trân trọng
+I => tôi
+have => có
+only one => chỉ một
+photo => tấm ảnh
+*Ne ... que* means… => *Ne ... que* là “chỉ”, và *que* đứng ngay trước thứ bị giới hạn.
+You're all I have. => Tôi chỉ có bạn thôi.
+That's all we needed! => Chỉ còn thiếu mỗi chuyện đó nữa thôi!
+Spoken fast, *ne* goes.… => Nói nhanh thì *ne* rơi mất. *Que* vẫn là “chỉ”.
+An empty box => Một ô trống
+a passport => hộ chiếu
+lift => ngẩng, nâng lên
+a computer => máy tính
+Only one signature… => Chỉ thiếu một chữ ký.
+I have no idea. => Tôi không biết gì cả. (*idée*)
+She's neither ill nor late. => Cô ấy không ốm cũng không đến muộn.
+The heart at the end => Trái tim ở cuối thư
+_Cordialement_ has… => Trong _cordialement_ có từ Latin nghĩa là trái tim. Ngày nay, người ta viết nó cho các cơ quan.
+Wiktionnaire, [cordialement](https://fr.wiktionary.org/wiki/cordialement),… => Wiktionnaire, [cordialement](https://fr.wiktionary.org/wiki/cordialement), [cordial](https://fr.wiktionary.org/wiki/cordial). Trang mạng trong bài là hư cấu, và bài này không phải lời khuyên về luật.
+say that only one is missing => nói chỉ thiếu một thứ
+say no to two things => nói cả hai thứ đều không
+end a formal email => kết thúc một lá thư trang trọng
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Je n'ai pas contrat, pas photocopie.
+yes: Je n'ai ni contrat ni photocopie.
+why: “Không có hợp đồng, không có bản phô tô”: ta lặp chữ “không”. Tiếng Pháp giữ *ne* và lặp *ni*.
+:::
