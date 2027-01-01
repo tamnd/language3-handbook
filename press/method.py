@@ -27,7 +27,8 @@ HI_ODD = {"करना": "कि(?:या|ए|ये)|कीजि(?:ए|ये
 TARGET = re.compile(r"(?<!\*)\*(?!\*)(.+?)\*")
 FORM = {"pattern", "examples", "ladder", "mistake"}
 FASTER = {"en": r"fast|quick|minute|seconds|without (the|a) (page|book|text)|without looking|by heart|close the book", "vi": r"nhanh|một phút|không nhìn|không xem|gấp sách|giây|thuộc lòng",
-          "zh": r"快|分钟|秒|不看|合上书|背出来"}
+          "zh": r"快|分钟|秒|不看|合上书|背出来",
+          "es": r"rápido|deprisa|\ben [\w ]{2,20}(minuto|segundo)s?\b|sin (mirar|parar)|de memoria|cierra el libro"}
 PHOTO = {"en": r"look at the (photo|picture)|(in|on|from) the (photo|picture)|the (photo|picture) (shows|above|below)", "vi": r"(nhìn|xem|trong) (vào )?(bức |tấm )?(ảnh|tranh|hình)\b", "zh": r"照片|看图|图片"}
 NEVER = {"en": r"learning styles?|like a child learns|the way (a child|children) learns?|\b([abc][12]|fluent)\b[^.]*\bin \w+ weeks", "vi": r"phong cách học|như trẻ (em|con) học|\b[abc][12]\b[^.]*trong \w+ tuần",
          "zh": r"学习风格|像(孩子|小孩|儿童)(一样|那样)学|[a-c][12][^。]*[\d一二三四五六七八九十]+(个星期|周)"}
@@ -306,7 +307,8 @@ def check(book, unit, before):
 
     # 9. get faster
     pages = [x for name in ("speak", "read") for b in step(unit, name) for x in [b.title, *b.lines] if isinstance(x, str) and b.kind not in ("talk", "story", "real")]
-    if not any(re.search(FASTER[learner], TARGET.sub("", x), re.I) for x in pages):
+    quick = "|".join(FASTER[x] for x in (learner, book.target) if x in FASTER)      # from B2 the instructions are in the language that the book teaches
+    if not any(re.search(quick, TARGET.sub("", x), re.I) for x in pages):
         say(look, 1, "I find no line in speak or read for getting faster, such as: Read the story again in one minute")
 
     # 10 and 11. the task and the checks
