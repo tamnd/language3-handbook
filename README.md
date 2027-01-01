@@ -8,9 +8,9 @@ Language 3.0 is a free and open way to learn a language. It has a path of small 
 
 | Book | Language of the text | Newest release | State |
 | --- | --- | --- | --- |
-| [How to learn a language](general/how-to-learn/en/01-your-head.md) | English | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-en.pdf) | Draft |
-| [Cách học một ngôn ngữ](general/how-to-learn/vi/01-your-head.md) | Vietnamese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-vi.pdf) | Draft |
-| [怎样学习一门语言](general/how-to-learn/zh/01-your-head.md) | Chinese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-zh.pdf) | Draft |
+| [How to learn a language](general/how-to-learn/en/01-start.md) | English | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-en.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-en.pdf) | Draft, ten chapters |
+| [Cách học một ngôn ngữ](general/how-to-learn/vi/01-start.md) | Vietnamese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-vi.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-vi.pdf) | Draft, ten chapters |
+| [怎样学习一门语言](general/how-to-learn/zh/01-start.md) | Chinese | [EPUB](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-zh.epub), [PDF](https://github.com/tamnd/language3-handbook/releases/latest/download/how-to-learn-zh.pdf) | Draft, ten chapters |
 
 There is a course book for each pair of languages that has a unit. All course books are drafts.
 
