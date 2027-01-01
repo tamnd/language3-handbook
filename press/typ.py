@@ -358,7 +358,7 @@ class Writer:
         units = self.list(f'(unit: {x.head["unit"]}, title: {self.target(x.head["title"])}, subtitle: {self.x(x.head["subtitle"])}, goals: {self.list(self.x(g) for g in x.head["goals"])})' for x in b.lessons)
         people = self.list(f"(name: {self.target(p['name'])}, age: {s(str(p.get('age', '')))}, about: {self.x(p['about'])}, face: {self.drawing('face-' + k)})" for k, p in b.people.items() if p.get("about"))
         at = len(out)      # the front pages come last, because the small print names the drawings of all units
-        front = lambda: f"#front(contents: {self.x(l['contents'])}, people: {self.x(l['people'])}, units: {units}, items: {people}, small: {self.list(self.parts(inline(x)) for x in b.imprint())})"
+        front = lambda: f"#front(contents: {self.x(l['contents'])}, people: {self.x(l['people'])}, units: {units}, items: {people}, small: {self.list('[' + self.parts(inline(x)) + ']' for x in b.imprint())})"
         out.append("#pagebreak()")
         for lesson in b.lessons:
             h = lesson.head
