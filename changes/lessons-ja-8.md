@@ -1,1 +1,1 @@
-- Added: unit 19 of the second Japanese book for English speakers, level A2. Haru washes people, and 28 people laugh.
+- Added: units 19 and 20 of the second Japanese book for English speakers, level A2. Haru washes people, and 28 people laugh. Everybody asks Mrs Tanaka to let them help, and she must sit on a chair.

@@ -266,7 +266,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{花|はな}が{痛|いた}い* and the other mistakes of Emma, *{笑|わら}います, {学生|がくせい}, {試験|しけん}, {英語|えいご}*.
 - Surprise: After the talk 14 students want to see the bath. Lisa asks for the address. Haru sends the answer of Emma from unit 1 of the first book: how to go through the wrong curtain.
 
-### 20. {描|か}かせてください
+### 20. {描|か}かせてください (written)
 
 - Scene: Two weeks before the end. One after the other they come to the desk and ask Mrs Tanaka to let them do something. She has always done all alone.
 - Pattern: *...させてください, ...させます* (let and make).
