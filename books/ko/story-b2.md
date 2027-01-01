@@ -66,7 +66,7 @@ The film people want a paper about the house, and Imo brings the most important 
 
 ## The end of the level
 
-Winter, a year after the bridge. 영순 has read the sheet. She keeps nothing and crosses out nothing. She only wants a line more, and this time nobody puts a seal under a text that he cannot read: each of them reads it aloud first. Imo writes it herself. Then Nana comes with her old roll of labels. One is left. They argue for an evening what to write on it, and in the end Imo sticks it on the door:
+1 December 2029. 영순 has read the sheet. She keeps nothing and crosses out nothing. She only wants a line more, and this time nobody puts a seal under a text that he cannot read: each of them reads it aloud first. Imo writes it herself. Then Nana comes with her old roll of labels. One is left. They argue for an evening what to write on it, and in the end Imo sticks it on the door:
 
 > 이 집은 누구 거예요?
 > 밥 먹는 사람 거.
@@ -145,12 +145,12 @@ The words below were compared with the lists of A1 to B1, and none of them is in
 | **28. 열한 상자** | The school of the hill reads the letters with the families that they belong to. One may say no, and four do. | essay: *(으)므로, 고자* | write-essay, written-links |
 | **29. 소설의 거리** | A hearing in the office of the district: paint the steps, or leave them? Both sides love the same hill. | *지 않는 이상*; *(으)ㄹ 뿐만 아니라* | debate, hear-argument |
 | **30. 여든세 번째 계단** | Review. The sides agree on one step: a new one, at the top, so that the number in the book is right. | units 25 to 29 | negotiate, sum-up, read-views |
-| **31. 쓸 말이 없습니다** | Since everybody knows who he is, people tell the writer everything, and he cannot write any more. Part one of the new novel has only weather. | *(으)ㄹ 만큼, 는 듯이* | read-prose, as-if, idioms |
-| **32. 감독님께** | A mail to the director: nobody from the house plays 영순, and no horn is added later. | the right tone for no | write-letter, work-style |
-| **33. 열아홉 번째 촬영** | The film on the steps. A real horn swallows the best line nineteen times. They keep take nineteen. | *(으)ㄹ 뻔하다* | tell-clear, regret, hear-media |
-| **34. 영순 씨의 방** | They show 영순 the sheet and ask what she wants. She wants to see the sums first. | review of polite questions | bridge, talk-free, read-fast |
-| **35. 540그릇** | The rent is paid in one day, by the whole hill, in her shop, where she has to cook it herself. 부장님 gives a talk and leaves the weather. | a talk with a plan | tell-talk, explain |
-| **36. 이 집은 누구 거예요?** | Review and test of the level. See "The end of the level". | the whole level | read-prose, write-essay, sum-up |
+| **31. 쓸 말이 없습니다** | Since everybody knows who he is, 230 people want to tell the writer their story, and he cannot write any more. Then Nana asks him on a Monday what he did on Sunday. | *(으)ㄹ 만큼*; *마치 ... 듯이* | read-prose, as-if, idioms |
+| **32. 감독님께** | A mail to the director: nobody plays 영순, and no horn is added later. The first mail is so polite that he thanks them for the permission. | *(으)셨으면 합니다*; *유감스럽지만 ... 수 없습니다* | write-letter, work-style |
+| **33. 열아홉 번째 촬영** | The film on the steps. The captain of a freighter answers the arms of the director with his horn, eighteen times. They keep take nineteen. | *(으)ㄹ 뻔하다가*; *알고 보니* | tell-clear, regret, hear-media |
+| **34. 영순 씨의 방** | They show 영순 the sheet and ask what she wants. She wants to see the sums first, and they differ by ten bowls. | *...는지 여쭤봐도 될까요?*; *(으)ㄴ/는 셈이다* | bridge, talk-free, read-fast |
+| **35. 540그릇** | The rent is paid in one day, by the whole hill, in her shop. 부장님 gives a talk and leaves the weather. The last bowl is boiled by 은주. | *먼저 ... 이어서 ... 끝으로*; *쉽게 말하면 ... 것과 같다* | tell-talk, explain |
+| **36. 이 집은 누구 거예요?** | Review and test of the level. See "The end of the level". | *이자* and the whole level | read-prose, write-essay, sum-up |
 
 ### Which unit covers which point
 
@@ -298,7 +298,7 @@ New words of units 25 to 30:
 - 25: 집세, 세입자, 보증금, 시세, 빚, 이자, 외상, 밀려요, 갚아요, 장부, 영수증, 환산해요, 청구해요, 정산해요, 흥정해요, 독촉해요, 면제해요, 염치, 억울해요, 몫.
 - 26: 법적, 유효해요, 무효, 시효, 공증, 유언, 상속, 원본, 사본, 증서, 형식, 구속력, 기한, 분쟁, 도덕적, 의무, 가치, 권위, 맹세해요, 정당해요.
 - 27: 대서소, 대필해요, 받아써요, 만년필, 잉크, 먹지, 수수료, 서랍, 수신인, 빛바래요, 고인, 유품, 생전, 그리움, 솜씨, 생계, 품삯, 세심해요, 다듬어요, 묵묵히.
-- 28: 보존해요, 분류해요, 기증해요, 훼손해요, 발신인, 유족, 후손, 취지, 전제, 타당해요, 사례, 의의, 한편, 요컨대, 거부해요, 철회해요, 존엄, 사후, 대변해요, 세대.
+- 28: 보존해요, 분류해요, 기증해요, 훼손해요, 발신인, 유족, 우표, 취지, 문단, 타당해요, 사례, 의의, 한편, 요컨대, 거부해요, 실어요, 존엄, 사후, 대변해요, 세대.
 - 29: 공청회, 사업, 예산, 벽화, 상권, 경관, 재개발, 페인트, 지저분해요, 혼잡해요, 쾌적해요, 개선해요, 유지해요, 활성화, 발언해요, 우려해요, 호소해요, 반발해요, 촉구해요, 균형.
 - 30: 양측, 절충안, 중재해요, 타협해요, 걸림돌, 실마리, 물러서요, 공사, 공사비, 시멘트, 벽돌, 삽, 굳어요, 완공, 꼭대기, 발자국, 기념해요, 개방해요, 이웃사촌, 뿌듯해요.
 
@@ -315,3 +315,37 @@ Read on 1 January 2027.
 - **The painted steps of 이화동** (29): [Hankook Ilbo, 13 May 2016](https://www.hankookilbo.com/news/article/201605131770108746), [SBS](https://news.sbs.co.kr/news/endPage.do?news_id=N1003578859), [Edaily](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01420246612648592).
 - **품앗이** (30): [Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/Article/E0060329).
 - How long cement needs to harden, and which checks an office asks for on public steps (30), was not looked up. The two days stand on a note of the neighbours.
+
+## What units 31 to 36 fixed
+
+The units go from April to Saturday, 1 December 2029.
+
+- Unit 31: 태오 gives tickets with numbers to 230 people who want to be in the next novel. 부장님 writes only when Nana asks him at lunch what he did on Sunday. His first sentence is "나는 날씨를 좋아한 적이 없다.", and he calls his daughter for permission, because the text has two people.
+- Unit 32: 태오 has told the director about 영순. The second mail has four lines. In the film an empty chair stands for her, and nobody plays her.
+- Unit 33: June 2029. The captain (`seonjang`, 55, m2) takes the arms of the director for a signal of distress. In take nineteen the director has his hands in his pockets, and Imo waves at the kitchen window with the ladle. The real horn swallows "배가 고픕니다", and the take stays.
+- Unit 34: first Saturday of September 2029. Nana's book says 550 bowls and 영순's 540. 마이 came by the first bus for ten months and paid for "친구 집세". 마이 stays in room 4, and 영순 uses it for naps. She wants all 540 bowls in one day, with one face for each bowl. She calls Imo 올케.
+- Unit 35: second Sunday of October 2029, at her shop beside the bridge. 540 faces, 54 kilograms of dry noodles, and 540 spoons, which 노아 has bought by mistake. The last face is 영순 herself. 은주 boils that bowl, and it is as salty as that of 영순's mother. A child (`ai`, 7, f1) has one unit.
+- Unit 36: the house sees the film on a bed sheet, and the director leaves before the light is on. 영순 crosses out nothing and wants one line more, in Imo's hand: *국수는 보내지 말고, 와서 같이 먹을 것.* Eight people read it aloud and sign. The last label goes on the door. The next morning three strangers stand there who have read it, and the 540 spoons are of use.
+
+New words of units 31 to 36:
+
+- 31: 귀가 따가워요, 손에 안 잡혀요, 머리를 쥐어짜요, 입이 근질근질해요, 눈코 뜰 새 없어요, 어깨가 무거워요, 소재, 백지, 첫머리, 초고, 집필해요, 막막해요, 머릿속, 몰려들어요, 털어놔요, 하소연해요, 넋두리, 실컷, 사소해요, 떠들썩해요.
+- 32: 정중해요, 단호해요, 완곡해요, 모호해요, 무례해요, 난처해요, 유감스러워요, 각본, 각색해요, 효과음, 뱃고동, 허구, 승낙해요, 재고해요, 누설해요, 당부해요, 본의 아니게, 선을 그어요, 요점, 부득이.
+- 33: 스태프, 조명, 의상, 분장해요, 확성기, 리허설, 구경꾼, 삼켜요, 숨죽여요, 정적, 입 모양, 또렷해요, 신호, 되풀이해요, 화물선, 갑판, 정박해요, 노을, 절묘해요, 망쳐요.
+- 34: 넌지시, 되물어요, 속뜻, 호의, 헤아려요, 선뜻, 당당해요, 셈, 암산, 어긋나요, 꼬박꼬박, 여태, 진작, 시누이, 올케, 상의해요, 번갈아, 시원섭섭해요, 모른 척해요, 티.
+- 35: 인사말, 요지, 간결해요, 옆길로 새요, 즉석에서, 더듬어요, 목이 메어요, 건져요, 헹궈요, 고명, 앞치마, 불어요, 일손, 한 줌, 잔치, 인분, 북적거려요, 허기, 든든해요, 덜어요.
+- 36: 덧붙여요, 문구, 자필, 임자, 소유해요, 공유해요, 보금자리, 터전, 문패, 머물러요, 깃들어요, 허물어요, 장만해요, 상영해요, 홑이불, 막을 내려요, 실랑이, 마땅해요, 뭉클해요, 비로소.
+
+Forms of units 31 to 36: 31 *(으)ㄹ 만큼*, *마치 ... 듯이*; 32 *(으)셨으면 합니다*, *유감스럽지만 ... 수 없습니다*; 33 *(으)ㄹ 뻔하다가*, *(는 줄 알았는데) 알고 보니*; 34 *...(으)ㄴ/는지 여쭤봐도 될까요?*, *(으)ㄴ/는 셈이다*; 35 *먼저 ... 이어서 ... 끝으로 ...*, *쉽게 말하면 ... 것과 같다*; 36 *이자* for two things at once. The verb of 불어요 in unit 35 is 붇다, so *붇기 전에* and *불을 뻔하다*.
+
+## Sources of units 31 to 36
+
+Read on 1 January 2027.
+
+- **The writer and the empty page** (31): the link stands in the unit ([Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/Article/E0002419)).
+- **Saying no at work** (32): a survey of 1,477 people ([Women News, 25 August 2006](https://www.womennews.co.kr/news/articleView.html?idxno=30043)).
+- **Horns and signals** (33): 해상교통안전법, article 99, and 선박의 입항 및 출항 등에 관한 법률, article 46 (law.go.kr). That slowly raised and lowered arms are a signal of distress comes from [Money Today, 21 December 2015](https://marine.mt.co.kr/articleView.html?no=2015122113532558212&sec=industry); the page of the treaty itself did not open.
+- **What to call the family of a husband** (34): the guide of 2020 ([Kyunghyang Shinmun, 2 April 2020](https://khan.co.kr/culture/culture-general/article/202004021436001)).
+- **The pot of 괴산** (35): [Hankook Ilbo, February 2023](https://www.hankookilbo.com/News/Read/A2023020213580005247).
+- **A household cooks and sleeps together** (36): 인구주택총조사 규칙, article 2 (law.go.kr). The word 가족 does not stand in that sentence.
+- The weight of the dry noodles and the word "first snow" are out (34 to 36): neither had a source. It snows in the last story, and nobody says how rare that is.
