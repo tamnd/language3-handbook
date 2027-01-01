@@ -1,0 +1,32 @@
+id: fr/face-nora-surprised
+file: face-nora-surprised.svg
+title: 'Notionists: Nora Belkacem'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a white strand; own drawing of a sheet with a curve
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Nora Belkacem: a woman of 44 with black curls and one grey lock, a dark raincoat and a sheet with a rising line, who lifts a finger and says not yet. The face is surprised.'
+  vi: 'Hình vẽ nét Nora Belkacem: người phụ nữ 44 tuổi, tóc đen xoăn có một lọn bạc, áo mưa sẫm màu, cầm tờ giấy có đường cong đi lên, giơ một ngón tay và nói là chưa đâu. Vẻ mặt ngạc nhiên.'
+  zh: Nora Belkacem（线条画）：四十四岁的女人，黑色卷发里有一缕灰白，穿深色雨衣，拿着一张画着上升曲线的纸，举起一根手指说还没有。表情惊讶。
+people: 'no'
+language: fr
+role: face
+mood: surprised
+options:
+  hair: '20'
+  body: 08
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: d02f7e315e81b59bf15215b099f9f31cc3a2fd20e0f59fbc24aba55d1a35ed66
+retrieved: '2027-01-01'

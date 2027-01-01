@@ -1,0 +1,33 @@
+id: it/body-passeggero
+file: body-passeggero.svg
+title: 'Notionists: the man on the train'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a paper cone
+width: 1340
+height: 1424
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the man on the train: a man of 48 with a cap, full cheeks, a thick moustache, a light jacket and a paper cone of hot olives.'
+  vi: 'Hình vẽ nét ông hành khách: người đàn ông 48 tuổi, đội mũ lưỡi trai, má đầy, ria mép rậm, áo khoác sáng màu, cầm phễu giấy đựng ô liu nóng.'
+  zh: 男乘客（线条画）：四十八岁的男人，戴鸭舌帽，脸圆圆的，浓密的小胡子，穿浅色外套，拿着一纸筒热橄榄。
+people: 'no'
+language: it
+role: body
+mood: normal
+options:
+  hair: hat
+  body: '07'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  beard: '10'
+sha256: eb04886794065c1f76d79f2a11334f1a594a71ceeab324d4fce63db1ca8ce7ab
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: it/body-direttrice
+file: body-direttrice.svg
+title: 'Notionists: the director of the festival'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a scarf; own drawing of a few cards
+width: 1311
+height: 1474
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the director of the festival: a woman of 51 with her hair pinned up, a black dress, a long striped scarf and a few cards, with a warm smile.'
+  vi: 'Hình vẽ nét bà giám đốc liên hoan phim: người phụ nữ 51 tuổi, tóc búi gọn, váy đen, quàng khăn dài có sọc, cầm vài tấm thẻ, cười ấm áp.'
+  zh: 电影节主任（线条画）：五十一岁的女人，头发盘起，穿黑色连衣裙，围着长条纹围巾，拿着几张卡片，笑得很亲切。
+people: 'no'
+language: it
+role: body
+mood: normal
+options:
+  hair: '29'
+  body: 08
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 7c77492b2c5ad8efdac4039abc97763c94b77c0b9fc4552143abdcd501cf0cd3
+retrieved: '2027-01-01'

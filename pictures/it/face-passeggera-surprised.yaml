@@ -1,0 +1,32 @@
+id: it/face-passeggera-surprised
+file: face-passeggera-surprised.svg
+title: 'Notionists: the woman on the train'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a paper bag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the woman on the train: a woman of 62 with grey hair in a bun, strong brows, a flowered blouse and an open paper bag of taralli, whose look says eat. The face is surprised.'
+  vi: 'Hình vẽ nét bà hành khách: người phụ nữ 62 tuổi, tóc hoa râm búi, lông mày đậm, áo hoa, hai tay mở túi giấy đựng bánh taralli, ánh mắt như bảo ăn đi. Vẻ mặt ngạc nhiên.'
+  zh: 女乘客（线条画）：六十二岁的女人，灰白头发盘起，眉毛很浓，穿花衬衫，捧着一袋打开的塔拉利脆圈，眼神好像在说快吃。表情惊讶。
+people: 'no'
+language: it
+role: face
+mood: surprised
+options:
+  hair: '30'
+  body: '15'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: ff87067dc83d8bb79c1600ac2a01f23b320b670350f61fbbc71f5c43008139a2
+retrieved: '2027-01-01'

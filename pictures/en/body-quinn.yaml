@@ -1,0 +1,32 @@
+id: en/body-quinn
+file: body-quinn.svg
+title: 'Notionists: Dr. Imani Quinn'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an earring
+width: 1360
+height: 1503
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Dr. Imani Quinn: a woman of 58 with short grey curls, large earrings and a long scarf, who hears where people come from and doesn''t say it.'
+  vi: 'Hình vẽ nét Dr. Imani Quinn: người phụ nữ 58 tuổi, tóc hoa râm xoăn ngắn, khuyên tai to, quàng khăn dài, nghe là biết ai từ đâu đến mà không nói ra.'
+  zh: Dr. Imani Quinn（线条画）：五十八岁的女人，灰白短卷发，戴大耳环，围着长围巾，一听就知道别人从哪里来，却不说出来。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '22'
+  body: '12'
+  nose: '20'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: f2f3b4aab20e4de516f57c1d3687ff6d837a9220432ff6a5fda7eaa79a9ec61f
+retrieved: '2027-01-01'
