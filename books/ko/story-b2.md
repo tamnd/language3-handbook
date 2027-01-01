@@ -348,4 +348,4 @@ Read on 1 January 2027.
 - **What to call the family of a husband** (34): the guide of 2020 ([Kyunghyang Shinmun, 2 April 2020](https://khan.co.kr/culture/culture-general/article/202004021436001)).
 - **The pot of 괴산** (35): [Hankook Ilbo, February 2023](https://www.hankookilbo.com/News/Read/A2023020213580005247).
 - **A household cooks and sleeps together** (36): 인구주택총조사 규칙, article 2 (law.go.kr). The word 가족 does not stand in that sentence.
-- 100 grams of dry noodles for one bowl (35) is a common measure and has no source here. First snow on 1 December in Busan is early, and the unit does not say otherwise.
+- The weight of the dry noodles and the word "first snow" are out (34 to 36): neither had a source. It snows in the last story, and nobody says how rare that is.
