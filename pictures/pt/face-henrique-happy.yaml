@@ -1,0 +1,33 @@
+id: pt/face-henrique-happy
+file: face-henrique-happy.svg
+title: 'Notionists: Henrique Falcão'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a folder
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Henrique Falcão: a man of 47 with thick wavy hair, a short beard, an expensive jacket and a thin folder, who often says unfortunately. The face is happy.'
+  vi: 'Hình vẽ nét Henrique Falcão: người đàn ông 47 tuổi, tóc dày gợn sóng, râu ngắn, áo vest đắt tiền, cầm cặp hồ sơ mỏng, hay nói rất tiếc. Vẻ mặt vui.'
+  zh: Henrique Falcão（线条画）：四十七岁的男人，浓密的波浪头发，短胡子，穿昂贵的西装，拿着薄薄的文件夹，总爱说“很遗憾”。表情高兴。
+people: 'no'
+language: pt
+role: face
+mood: happy
+options:
+  hair: '26'
+  body: '16'
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '02'
+sha256: 573e53020dbeeb122637fbf6381236f21925b42239aa23162f8e21b3684c2b0e
+retrieved: '2027-01-01'

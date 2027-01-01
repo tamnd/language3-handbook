@@ -1,0 +1,22 @@
+name: ko-from-en-b1-1
+learner: en
+base: vi
+title: Korean for English speakers
+subtitle: Who says so?
+about: From this book on, the instructions are in easy Korean. New words have English beside them, and grammar is still explained in English. We made up the house, the newspaper, the people and Nana's company. Yeongdo Bridge is real.
+people:
+  mai: {about: 'Mai reads Korean well now, right down to the last page. Listening is another matter: she hears half a sentence and runs off to tell it. This winter she reports for a newspaper of exactly one sheet.'}
+  noah: {about: 'Noah stayed, and still teaches English to children. He is the only one in the house who heard the whole sentence on the bridge. Each time he opens his mouth to tell it, something else is louder.'}
+  nana: {about: Nana is a trainee at a small shipping company. Everything she says is right. Only the minute is wrong.}
+  imo: {about: 'Imo owns the house, and from this winter she writes for the paper as well. She ends every piece with the same words: "The end." She wonders why everybody is so kind to her lately.'}
+  ai: {about: 'One of the eleven children in Noah''s class. The child reads the paper with great care, then turns up with a stick of bamboo.'}
+  taeo: {about: 'Taeo is still at the lost property office, and his voice messages still last three minutes. What reaches his ears reaches the whole market five minutes later.'}
+  eunju: {about: Imo's daughter writes books in Seoul. She has just asked her mother something big on the telephone. She asked only once.}
+  seonsaeng: {about: 'Seo Jiwoo, the teacher, runs the paper of the neighbourhood. She needs reporters. She leaves the question of pay until the very end.'}
+  munyeong: {about: 'Munyeong wears a hat and has sweets in his pockets. People come to interview him, and go home having told him their own lives.'}
+  bujang: {about: The head of Nana's department. He never says what he wants. He only talks about the weather.}
+  choe: {about: 'The colleague at the next desk. Before the boss has finished his sentence, she is up and opening the window.'}
+  park: {about: 'An estate agent. When he is told not to ring, he comes to the door, with a business card in one hand and a tape measure in the other.'}
+  geumhui: {about: The cook at the welfare centre. She came from Hamhung to Busan nine years ago. Some of her words are heard here as the opposite of what she means.}
+  jik1: {about: 'The switchboard of the printing company. She is always glad to put you through, and always puts you through to herself.'}
+  jik2: {about: He handles deliveries at the printing company. Anyone who wants the printers gets him first.}

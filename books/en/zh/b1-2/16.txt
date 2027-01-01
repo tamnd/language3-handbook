@@ -1,0 +1,74 @@
+Một trăm chữ cho bức… => 写给墙的一百个词，九个版本，还有一个两个词的问题
+chọn giữa câu chủ động… => 想好用主动句还是被动句
+viết một đoạn ngắn,… => 写一小段话，再改得更短
+góp ý về bài viết của… => 给别人写的东西提意见
+Tôi mong được gặp bạn. => 我期待见到你。
+Tôi viết để bà biết… => 我写信，好让您知道真相。
+Ống nước đã được sửa rồi. => 水管已经修好了。
+Không có bằng chứng nào cả. => 一点证据也没有。
+"Các chữ được viết… => “这些字是用铅笔写的。后来被油漆盖住了。”
+Ai viết ạ? => 谁写的？
+"Chúng được phát hiện… => “修水管的时候，字被发现了。”
+Ai sửa? => 谁修的？
+Chú Bill. Nora à, mới… => Bill 修的。Nora，这只是草稿。
+bản nháp => 草稿
+Có sáu động từ mà chẳng… => 里面有六个动词，一个人也没有。
+Viết vậy là đúng. Cô… => 语法没错。Karen 会赞成的。
+Cô Karen sẽ nói "by… => Karen 会说“by whom”。不过她也会这么问。
+Cô muốn giọng văn nghiêm túc. => 我想让语气严肃一点。
+giọng văn => 语气
+Nghe như bức tường… => 听起来好像是墙自己写的。
+/dræft/ bản nháp => /dræft/ 草稿
+/ˈvɜːrʒn/ phiên bản => /ˈvɜːrʒn/ 版本
+/ˈtaɪtl/ nhan đề => /ˈtaɪtl/ 标题
+/ˈpærəɡræf/ đoạn văn => /ˈpærəɡræf/ 段落
+/freɪz/ cụm từ => /freɪz/ 短语，说法
+/ˈmɑːrdʒɪn/ lề => /ˈmɑːrdʒɪn/ 页边空白
+/toʊn/ giọng văn => /toʊn/ 语气
+/pleɪn/ giản dị => /pleɪn/ 朴素的，直白的
+/briːf/ ngắn gọn => /briːf/ 简短的
+/prɪˈsaɪs/ chính xác => /prɪˈsaɪs/ 准确的
+/əˈnɑːnɪməs/ không… => /əˈnɑːnɪməs/ 匿名的，没署名的
+/rɪˈspekt/ sự tôn trọng => /rɪˈspekt/ 敬意，尊重
+/ˌriːˈraɪt/ viết lại => /ˌriːˈraɪt/ 重写
+/ˌriːˈfreɪz/ nói cách khác => /ˌriːˈfreɪz/ 换个说法
+/ˈʃɔːrtn/ rút ngắn => /ˈʃɔːrtn/ 缩短
+/əˈmɪt/ lược bỏ => /əˈmɪt/ 省掉
+/ˌkrɔːs ˈaʊt/ gạch đi => /ˌkrɔːs ˈaʊt/ 划掉
+/ˈkredɪt/ sự ghi công => /ˈkredɪt/ 功劳
+viết lại => 重写
+lề => 页边空白
+ngắn gọn => 简短的
+lược bỏ => 省掉
+sự ghi công => 功劳
+Ilona
+viết những chữ này => 写了这些字
+*The words were written from Ilona.* => The words wrote by Ilona.
+Trong câu bị động,… => 字不会自己写字，所以要用 *were written*。
+Gạch chữ "theo ý kiến… => 把“专家认为”划掉。
+Rất sẵn lòng. => 非常乐意。
+"Bà là người giúp việc,… => “她当过女佣，后来当厨师。”这句能省掉吗？
+Không ạ. Đó là đời… => 不行。那是她的一生。不过我可以缩短。
+rút ngắn => 缩短
+"Một số chữ viết sai." => “有些词拼错了。”
+Để tôi nói cách khác. => 我换个说法。
+nói cách khác => 换个说法
+"Bà viết theo tai nghe." => “她是听着写的。”
+Chính xác, ngắn gọn,… => 准确，简短，又有敬意。Nora，你想接我的工作吗？
+chính xác => 准确的
+sự tôn trọng => 敬意
+Có nguy hiểm không ạ? => 危险吗？
+Hai cái tên => 两个名字
+Tôi viết lại đoạn này… => 我重写了这一段，好让大家都看得懂。
+Bản nháp dài quá. Vì… => 草稿太长了。结果，大家都打瞌睡了。
+Bức thư đó do ai viết? => 那封信是由谁写的？
+Giọng văn thì giản… => 语气很朴素，而标题很夸张。
+*THE CHAIR. My grandfather… => *THE CHAIR. My grandfather made this chair in 1971. My grandmother sat on it once, and it broke. He repaired it, and she sat on it for forty years. Words: Hao Zhang.*
+**Bảo tàng V&A ở London… => **伦敦的 V&A 博物馆要求：说明牌写 50 到 60 个词，第一句最好不到 16 个词。** Linh 的第一句是七个词。
+Bảng chú thích: V&A,… => 说明牌：V&A, [Gallery Text at the V&A](https://www.bu.edu/haa/files/2018/12/Gallery-Text-at-the-V-and-A-Ten-Point-Guide-Aug-2013.pdf)。
+June. The wall is behind… => The wall is behind glass. A woman of seventy comes with a photo.
+
+@ core p 4
+
+@ p 2
+做事的人重要，就放在句首。是谁做的没关系，就用被动句。

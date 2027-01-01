@@ -1,0 +1,24 @@
+name: zh-from-en-b2-2
+target: zh
+learner: en
+level: B2
+own_name: 中文
+title: Chinese for English speakers
+subtitle: Is this seat taken?
+state: draft
+cover: cover
+narrator: linmei
+about: "The page asks you in Chinese, and it asks what you think, as in the book before. A word that you cannot know has its meaning beside it. Pinyin stands above a word only in the first two units that use it, and all books count together. Signs, letters, chats and what the voice says have no pinyin. The word list at the end has each new word with its sound. The people and the papers are our invention. A fact from science or from the law has its source in the unit."
+people:
+  linmei: {name: 林美 Lín Měi, age: 28, voice: f1, about: "She has asked everybody. Now everybody asks her, and she needs a week before she can say what she wants."}
+  xiaomei: {name: 小梅 Xiǎoméi, age: 30, voice: f2, about: "She has a noodle shop, a loud voice and a good heart. In this book she learns how hard it is to wait."}
+  xiaolan: {name: 小兰 Xiǎolán, age: 37, voice: f1, about: "She is pregnant, and she remembers more each week. She is sure. She has been sure before."}
+  tom: {name: 汤姆 Tāngmǔ, age: 33, voice: m1, about: "He will be a father in January. He practises with the cat, and the cat is against it."}
+  wu: {name: 吴奶奶 Wú nǎinai, age: 83, voice: f3, about: "She asks a question only when the soup is ready. Then it is always the right question."}
+  wang: {name: 王叔叔 Wáng shūshu, age: 71, voice: m2, about: "He has corrected others for seventy years. One mistake he has known for 28 years, and it is his own."}
+  father: {name: 爸爸 bàba, age: 72, voice: m1, about: "The father of the two sisters. Whoever wants to hear him must wait until he has washed the cups."}
+  aming: {name: 阿明 Āmíng, age: 31, voice: m1, about: "He films people who tell a story on the boat. The bicycle still stands before the shop, and it has enough air."}
+  chen: {name: 陈阿姨 Chén āyí, age: 63, voice: f3, about: "The mother of 阿明. She can keep a secret for almost an hour."}
+  dingyi: {name: 丁一 Dīng Yī, age: 35, voice: m1, about: "The editor. The book is ready for the printer, and then there is a new last chapter."}
+  landlord: {name: 方东 Fāng Dōng, age: 49, voice: m2, about: "He owns the house and three lifts. He never throws a thing away, and now everybody is glad about it."}
+  visitor: {name: 客人 kèrén, voice: m2}

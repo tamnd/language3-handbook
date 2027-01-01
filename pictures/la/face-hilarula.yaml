@@ -1,0 +1,32 @@
+id: la/face-hilarula
+file: face-hilarula.svg
+title: 'Notionists: Hilara'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of the clothes; own drawing of freckles
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Hilara: a girl of 11 with black hair tied up and a tunic, who laughs at everything.'
+  vi: 'Hình vẽ nét Hilara: cô bé 11 tuổi, tóc đen buộc cao, mặc áo dài La Mã, chuyện gì cũng cười.'
+  zh: Hilara（线条画）：十一岁的女孩，黑发扎起，穿古罗马长衣，什么事都能让她笑。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '45'
+  body: tunic
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 9cf5fa3bbcdc455d07d2e4478c4b5b0a4302a7a040621ddcb98eb869c37589a7
+retrieved: '2027-01-01'

@@ -1,0 +1,79 @@
+Nóng tới mức cả phố… => 热得整条街都到外面吃晚饭
+kể một chuyện nóng,… => 说清楚有多热、多挤、多累
+giúp một người bị mệt vì nóng => 帮助热坏了的人
+gọi cấp cứu khi có… => 出了急事，会打电话求救
+Chắc là nhầm thôi. => 一杯咖啡，账单上写着一千美元。
+Có thể tôi sai. => 你没有十足的把握。
+Không thể có chuyện… => 朋友说，猫会开车。你不信。
+Quán nơi tôi làm việc… => 你上班的那家餐馆很小。
+Tủ lạnh ngưng rồi,… => 冰箱停了，风扇也停了！
+cái quạt => 风扇
+Cúp điện rồi. Cúp cả… => 停电了，整条街都停了。
+cúp điện => 停电
+Tôi đổ mồ hôi tới mức… => 我出了这么多汗，都不用放盐了。
+đổ mồ hôi => 出汗
+Mình có bốn mươi con… => 我们有四十只鸡。不到今晚就全坏了。
+hư, thiu => （食物）变坏
+Đá cũng đang tan. => 冰也在化。
+tan => 融化
+Vậy mình nấu hết luôn… => 那就现在全做了。
+Nấu hết? Rồi ai ăn? => 全做？谁来吃？
+Cả phố ăn. Mở cửa ra. => 整条街。把门打开。
+Rồi ai trả tiền? => 那谁来付钱？
+Nóng quá, trả tiền… => 天太热，付不动了，Karen。
+/ˈhiːt weɪv/ đợt nắng nóng => /ˈhiːt weɪv/ 热浪
+/ˈpaʊər ˌaʊtɪdʒ/ cúp điện => /ˈpaʊər ˌaʊtɪdʒ/ 停电
+/fæn/ cái quạt => /fæn/ 风扇
+/ʃeɪd/ bóng râm => /ʃeɪd/ 阴凉处
+/melt/ tan, chảy ra => /melt/ 融化
+/spɔɪl/ hư, thiu => /spɔɪl/ （食物）变坏
+/ɪɡˈzɔːstɪd/ kiệt sức => /ɪɡˈzɔːstɪd/ 累坏了的
+/swet/ đổ mồ hôi => /swet/ 出汗
+/ˈdɪzi/ chóng mặt => /ˈdɪzi/ 头晕的
+/ˌdiːhaɪˈdreɪtɪd/ thiếu nước => /ˌdiːhaɪˈdreɪtɪd/ 脱水的
+/feɪnt/ ngất, xỉu => /feɪnt/ 昏倒
+/pʌls/ mạch => /pʌls/ 脉搏
+/wiːk/ yếu => /wiːk/ 虚弱的，没力气的
+/ɪˈmɜːrdʒənsi/ chuyện… => /ɪˈmɜːrdʒənsi/ 紧急情况
+/ˈæmbjələns/ xe cứu thương => /ˈæmbjələns/ 救护车
+/ˌlaɪ ˈdaʊn/ nằm xuống => /ˌlaɪ ˈdaʊn/ 躺下
+/ˈsʌtʃ ə/ một ... quá => /ˈsʌtʃ ə/ 这么……的一个
+bóng râm => 阴凉处
+chóng mặt => 头晕的
+ngất => 昏倒
+mạch => 脉搏
+trời => 天
+nóng tới mức => 热得
+mà => 连
+đá tan => 冰都化了
+Tấm hình phố mình lan… => 我们这条街的相片，火遍全网了。
+lan khắp mạng => 火遍全网
+Có bình luận nào không? => 有评论吗？
+"Con phố dễ thương… => “多好的一条街！”还有“猫呢？”
+Bà Ruth, trông bà kiệt… => Ruth，你看着累坏了。到阴凉处坐坐吧。
+Tôi hơi mệt thôi. Tôi… => 我只是有点累。我还没老到要坐下。
+Bà uống nước chưa ạ? => 你喝水了吗？
+Tôi uống bốn ly cà… => 我喝了四杯咖啡。
+Sao bà vịn cái bàn vậy ạ? => 你怎么扶着桌子？
+Cái bàn nó chóng mặt. => 桌子头晕。
+Ngay => 现在
+đã quên => 忘了
+Mệt tới mức tôi không… => 我累得连报道都看不了。
+Chắc bà ấy bị thiếu nước. => 她一定是脱水了。
+Anh ấy là người đã… => 叫救护车的那个人就是他。
+*It was such a hot… => *It was such a loud wedding that nobody heard the bride. My uncle sang for so long that the fan stopped. The food was good, but there was enough for three weddings. My aunt was too polite to leave, and I was too full to stand. At midnight it was finally quiet. Then my uncle found a second song.*
+When water is wrong => One word, two dangers
+**Người mệt vì nóng… => **中文都叫“中暑”，英语要分两种。** *Heat exhaustion*：到阴凉处，小口喝水。*Heat stroke*：人糊涂了，或者叫不醒，马上打 911，**别**喂水。
+Lời khuyên khi trời… => 中暑：National Weather Service, [Heat Cramps, Exhaustion, Stroke](https://www.weather.gov/safety/heat-illness)。
+
+@ core p 4, mistake 1
+
+@ p 2
+*So* + 形容词。*Such a* + 形容词 + 名词。*Too*：太过头，做不成了。*Enough*：够，放在形容词**后面**。
+
+@ mistake 1
+::: mistake
+no: This soup is too delicious!
+why: “太好喝了”是夸奖，*too* 是嫌弃。
+yes: This soup is so delicious!
+:::

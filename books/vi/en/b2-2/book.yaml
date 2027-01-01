@@ -23,3 +23,17 @@ people:
   duy: {name: Duy, age: 33, voice: m2, about: "He speaks for the company, and he now sits down when he eats."}
   tram: {name: Trâm, age: 27, voice: f2, about: "She rents a room at chú Bảy's. She hears through the wall when he cannot sleep."}
   ti: {name: Tí, age: 8, voice: f1, about: "The son of chị Thu. He sells information, and he knows who hides what, and where."}
+  leo: {name: Leo, age: 9, voice: f2, about: "The grandson of cô Tư, in Australia. His school teaches him to be polite in Vietnamese. He finds that this is only half of a language."}
+  yen: {name: Chị Yến, age: 35, voice: f1, about: "The daughter of cô Tư and the mother of Leo. She has not come home for eleven years. Nobody has asked her why, and she has noticed it."}
+  nga: {name: Cô Nga, age: 50, voice: f3}
+  ba: {name: Bác Ba, age: 58, voice: m2, about: "The second brother lives in Huế. He reads so slowly that a person in a novel needs a whole chapter to fall."}
+  vu: {name: Vũ, age: 24, voice: m1}
+  phuc: {name: Phúc, age: 21, voice: m1, about: "He once forgot the last line of a song on a train. Now he has a stage, a guitar and a cable."}
+  nhan: {name: Cô Nhàn, age: 70, voice: f2, about: "She teaches cải lương and has forbidden the cable. Her highest praise has one syllable, and it does not sound like praise."}
+  lanh: {name: Bà Lành, age: 71, voice: f3, about: "She makes up the lines that others forget. This time she forgets something herself, or so she says."}
+  thu: {name: Chị Thu, age: 45, voice: f3, about: "The mother of Tí. She sells clothes for school, and she does not complain. That is how one line of a report stays empty."}
+  toan: {name: Anh Toàn, age: 40, voice: m2}
+  khoa: {name: Khoa, age: 37, voice: m2, about: "He measures bridges, and today he measures trays. He says only what is on the paper. Then he takes off his watch."}
+  ut: {name: Cô Út, age: 47, voice: f3, about: "The youngest of the four. She speaks for the side of the bride, and she says everything but what she wants."}
+  mekhoa: {name: Mẹ Khoa, age: 62, voice: f1, about: "She comes from Đà Nẵng with six red trays. She is too polite to say that six are enough."}
+  loa: {name: Loa, voice: f2}

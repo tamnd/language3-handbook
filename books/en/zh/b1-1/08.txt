@@ -1,0 +1,82 @@
+Đoán cho có lý, và… => 猜，也要猜得有道理；还有八十个人翻口袋
+đoán, và nói mình chắc tới đâu => 猜一件事，也说清楚有几分把握
+cùng nhau gỡ một chuyện rắc rối => 和大家一起解决一个难题
+nghe lời một nhân chứng => 听懂证人的话
+Cô có quyền hỏi. => 朋友不敢问。告诉他，他有权利问。
+Bà ấy bảo tôi là bà mất vé. => 她跟你说，票丢了。转告司机。
+Tôi biết một con mèo… => 你认识一只黑尾巴的猫。
+Tôi quen Karen bốn… => 你和 Karen 认识四年了。
+Mình có 199. Cần thêm… => 现在有 199 位。还差一位，要人，不要猫。
+Bà Bell lên xe bốn lần. => Bell 太太上了四次车。
+Vậy bà Bell chắc chắn… => 那 Bell 太太肯定就是四位乘客。规定又没说是谁。
+Có thể nào ai đó vẫn… => 会不会还有谁手里留着票？
+có thể => 有可能的
+có thể => 可能
+Không thể nào. Tôi… => 不可能。每个人我都数过了。
+không thể => 不可能的
+Lúc nửa đêm? Sau mười… => 半夜数的？忙了十九个钟头以后？
+Có thể tôi sai. => 我可能数错了。
+Linh mà sai? Chắc tôi… => Linh 会错？我一定还没睡醒！
+Người ta hay quên đồ… => 人总会把东西忘在口袋里。多半在哪件大衣里。叫大家今晚都来。
+quên => 忘记
+/dɪˈtektɪv/ thám tử => /dɪˈtektɪv/ 侦探
+/kluː/ manh mối => /kluː/ 线索
+/ˈevɪdəns/ bằng chứng => /ˈevɪdəns/ 证据
+/ˈwɪtnəs/ nhân chứng => /ˈwɪtnəs/ 证人
+/pruːv/ chứng minh => /pruːv/ 证明
+/koʊˈɪnsɪdəns/ sự trùng hợp => /koʊˈɪnsɪdəns/ 巧合
+/maɪt/ có thể => /maɪt/ 可能，也许
+/ˈprɑːbəbli/ có lẽ, chắc là => /ˈprɑːbəbli/ 多半，很可能
+/ˈpɑːsəbl/ có thể (xảy ra) => /ˈpɑːsəbl/ 有可能的
+/ɪmˈpɑːsəbl/ không thể => /ɪmˈpɑːsəbl/ 不可能的
+/fərˈɡet/ quên => /fərˈɡet/ 忘记
+/ˌtɜːrn ˈaʊt/ lộn (túi) ra => /ˌtɜːrn ˈaʊt/ 把（口袋）翻出来
+/tuːθ/ cái răng => /tuːθ/ 牙齿
+/ˈbʌtn/ cái nút, khuy => /ˈbʌtn/ 纽扣
+/ˈwɑːlɪt/ cái ví => /ˈwɑːlɪt/ 钱包
+/kɔɪn/ đồng xu => /kɔɪn/ 硬币
+manh mối => 线索
+nhân chứng => 证人
+chứng minh => 证明
+cái nút => 纽扣
+cái ví => 钱包
+nó => 这
+chắc hẳn là => 一定是
+một sự nhầm lẫn => 弄错了
+Cái này không phải… => 这不是票。上面写着“亲爱的 Karen”。
+Chắc là thư khiếu nại. => 一定是投诉信。
+"Tôi yêu cái cách chị… => “我爱看你读规定的样子。”
+Chắc là nhầm. Có thể… => 一定是弄错了。可能是另一个 Karen。
+Hai người cùng tên… => 两个女人都叫 Karen，又都爱读规定？真巧啊！
+sự trùng hợp => 巧合
+Cậu tìm thấy ở đâu?… => 你在哪儿找到的？这是线索。
+Trong cái áo khoác… => 在一件灰大衣里。从下大雪那回起，它就一直在这儿。
+Của ai vậy? => 是谁的？
+Không ai biết. => 没人知道。
+Tôi giữ lá thư. Đây… => 信我留着。这是证据。
+Bằng chứng gì ạ? => 什么的证据？
+Ai tiếp theo? => 下一位！
+A strong guess has… => A strong guess has a strong voice. At the *t* in *can't*, stop the air. Don't add a vowel.
+Không có vé => 没有票
+Chắc đây là cái ví… => 这一定是他丢的那个钱包。
+Có thể cô ấy có một… => 她手里可能有一条线索。
+Theo nhân chứng, chỉ… => 据证人说，只有一个人上了车。
+*I have found a key,… => *I have found a red envelope, four pens and half a cookie in this bag. There's no money in the envelope, so the owner must be a kind aunt. She's probably a teacher, because all the pens are red. She might have a small child: the cookie is in her wallet. She can't be Karen. Karen never leaves half a cookie.*
+He never said it => Judge Dee speaks English
+***Elementary, my dear… => **狄仁杰也用英语破案。** 1949 年，荷兰外交官高罗佩把清代小说《狄公案》译成英语出版。译完还不过瘾，他又自己动手，接着写了十六本。英语里，狄公叫 *Judge Dee*。
+Câu của Holmes: Wikipedia,… => 狄公：Wikipedia, [Judge Dee](https://en.wikipedia.org/wiki/Judge_Dee)。
+
+@ core p 4, mistake 1
+
+@ p 2
+*Must*：有根据，几乎可以肯定。*Might*：可能，一半一半。*Can't*：绝不可能。
+
+@ after p 2
+“一定不是”不说 *mustn't be*，说 *can't be*。
+
+@ mistake 1
+::: mistake
+no: He maybe has a ticket.
+why: 动词前面的“可能”，用 *might*。
+yes: He might have a ticket.
+:::

@@ -9,6 +9,8 @@ uv run python -m press.web books --out build/web
 
 The second command does it for all books. The file of unit 1 of the first Vietnamese book for speakers of English is `build/web/vi-from-en-a1/01.json`. The name of the folder is the `name` in `book.yaml`. For a book whose name has no level, it comes from `target`, `learner` and `level`. `--pictures` and `--audio` give the folders with the pictures and the sound.
 
+An [edition](editions.md) gives complete units too. Its JSON is the same as that of a unit in one file. The command stops when a string is missing, because the page would show the text of the core. It finds the dictionary in `learners/` of the folder where you start it.
+
 The files have no HTML, and they say nothing about the look. The app language3-app makes the exercises and the pages from them.
 
 ## Text
@@ -65,7 +67,7 @@ Each block has a `kind`. It can have a `title` and a `track`. The kinds are the 
 | `pitch` | `rows` with `text`, `meaning`, `beats` and `heights`, 5 for high and 2 for low |
 | `say` | `text`: the instructions, and `rows`: lists of words |
 | `role` | `cards` with `name` and `items` |
-| `real` | `form` is `sign`, `menu`, `chat`, `ticket` or `note`. `title`, and `rows` with `text`, and `second` or `me` |
+| `real` | `form` is `sign`, `menu`, `chat`, `ticket` or `note`. `title`, and `rows` with `text`, and `second` or `me`. A row with `text \| word = meaning` has `glosses`, as in `talk` |
 | `write` | `text`: blocks, `start`, `example` |
 | `puzzle` | `text`, `rows` with `text` and `meaning` |
 | `picture`, `pictures` | `rows` with `picture` and `caption` |

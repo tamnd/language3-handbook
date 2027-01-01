@@ -9,10 +9,11 @@ import argparse
 import json
 import pathlib
 import re
+import sys
 
 from . import strokes
 from .book import TAGS, Book
-from .lesson import blocks, changes, fields, glosses, inline, task_parts, write_parts
+from .lesson import blocks, changes, fields, glosses, inline, real_parts, task_parts, write_parts
 from .tracks import tracks
 
 FORM = 1
@@ -127,8 +128,7 @@ def role(b, learner):
 
 
 def real(b, learner):
-    lines = [fields(x, 2)[:2] for x in rows(b.lines)]
-    out = [{"text": spans(a), "me": True} if b.title == "chat" and c == "me" else {"text": spans(a), "second": spans(c)} if c else {"text": spans(a)} for a, c in lines]
+    out = [{"text": spans(text)} | ({"me": True} if b.title == "chat" and second == "me" else {"second": spans(second)} if second else {}) | ({"glosses": gloss(words)} if words else {}) for text, second, words in real_parts(b)[2]]
     return {"form": b.title, "title": spans(b.args[0]) if b.args else [], "rows": out}
 
 
@@ -295,6 +295,10 @@ def main():
         p.error("no book.yaml in " + ", ".join(map(str, a.folder)))
     for folder in folders:
         book = Book(folder, a.pictures, a.audio)
+        for lesson in book.lessons:
+            if lesson.strings and lesson.strings.missing:       # the page would show the text of the core
+                place, key = lesson.strings.missing[0]
+                sys.exit(f"{lesson.path}: {len(lesson.strings.missing)} strings are missing, the first is `{key}`, see {place}. Start the command in the folder with learners/.")
         out = a.out / f"{book.target}-from-{book.learner}-{level(book)}"
         out.mkdir(parents=True, exist_ok=True)
         for lesson in book.lessons:

@@ -1,0 +1,210 @@
+Say where it hurts,… => 说哪儿疼，说该怎么办
+say that you are ill,… => 说自己病了，说哪儿疼
+understand advice => 听懂别人的建议
+understand advice => 听懂建议
+say what you have to do => 说你得做什么
+ask for and give a… => 问电话号码，报电话号码
+What is that noise? => 这是什么声音？
+Which machine is broken? => 哪台机器坏了？
+Goo... goo... => 早……早……
+What's that noise?… => 这是什么声音？搅拌机？
+that => 那个
+No. It's Hà. => 不是。是 Hà。
+My throat hurts. => 我嗓子疼。
+my ... hurts => 我……疼
+the throat => 嗓子
+She's ill! It's terrible! => 她病了！太可怕了！
+ill => 病了
+ill => 病了的
+I have to wo... wo... => 我得上……上……
+I have to => 我得
+I have to => 我得，我必须
+Work? No. You have… => 上班？不行。你得休息。
+rest => 休息
+One mo... => 稍……候……
+A monkey? => 猴？
+the monkey => 猴子
+One moment, Abril.… => 是“稍候”，Abril。“稍候”。
+a moment => 稍候，等一下
+a moment => 一会儿，等一下
+When the body needs… => 身体也要修
+Where does it hurt? => 哪儿疼？
+(meh DWEH-leh) => (me DUE-le)
+(gahr-GAHN-tah) => (gar-GAN-ta)
+throat => 嗓子，喉咙
+(kah-BEH-sah) => (ka-BE-sa)
+head => 头
+(BOH-kah) => (BO-ka)
+mouth => 嘴
+(OH-hoh) => (O-jo)
+eye => 眼睛
+(ehn-FEHR-moh, -mah) => (en-FER-mo, -ma)
+(dehs-kahn-SAHR) => (des-kan-SAR)
+What to do? => 怎么办？
+(TEHN-goh keh) => (TEN-go ke)
+(eye keh) => (ai ke)
+one has to => 得（人人都得）
+(meh-HOHR) => (me-JOR)
+better => 更好，最好
+(oon moh-MEHN-toh) => (un mo-MEN-to)
+(meh-dee-SEE-nah) => (me-di-SI-na)
+medicine => 药
+(fahr-MAH-syah) => (far-MA-sia)
+chemist's => 药店
+(teh) => (te)
+tea => 茶
+The head hurts me => 头对我疼
+hurts => 疼
+the head => 头
+*Me duele mi cabeza.* => Mi cabeza duele.
+*Me* already says whose… => *Me* 已经说了，是我的头。
+You have to rest. => 你得休息。
+One has to wait a moment. => 得等一会儿。
+Everybody is a doctor => 人人都是医生
+Three pieces of advice => 三个办法
+Your throat hurts?… => 嗓子疼？喝茶，放四个青柠。要大的！
+No, no. You have to… => 不对，不对。得吃辣酱。
+With her throat like that? => 嗓子都这样了？
+like that => 这样
+Of course. Then your… => 当然。吃完就是嘴疼，嗓子不疼了。
+Better to speak very… => 最好说话轻一点。
+speak quietly => 说话很轻
+How many days, Doña Ofelia? => 几天，Ofelia 女士？
+Thirty years. ... Three… => 三十年。……三天。对不起。
+Whose number? => 谁的电话？
+Name? => 姓名？
+Hà. She can't speak. => Hà。她说不了话。
+Address? => 地址？
+the address => 地址
+Eleven Mango Street. => 芒果街十一号。
+What's her telephone number? => 她的电话是多少？
+what is ...? => ……是什么？
+55 00 20 32 80. => 55 00 20 32 80。
+zero => 零
+Is it hers? => 是她的吗？
+No. It's the taco stall's.… => 不是。是塔可摊的。她接不了电话。
+The doctor's notebook => 医生的本子
+What hurts? Which number? => 哪儿疼？几号？
+In Mexico, *z* is an… => *z* 不是拼音的 z，它就是 _s_。*Voz* 是“声音”，*vos* 是阿根廷的“你”。
+The flu is *la gripe*,… => 流感叫 *la gripe*。墨西哥叫 *la gripa*，普通感冒也这么叫。
+Only the pencil speaks => 只有铅笔会说话
+What does Hà write? => Hà 写了什么？
+I go away => 我走开
+the letter => 字母
+the paper => 纸
+the chair => 椅子
+A day off => 请一天假
+Hà's notes => Hà 的纸条
+Ask a customer to wait… => 请顾客等一下。
+You need medicine.… => 你嗓子疼。附近有药店吗？
+*Necesito medicina.… => *Me duele la garganta. ¿Hay una farmacia cerca?*
+I am not coming today => 今天我来不了
+Tell your boss what… => 告诉老板：哪儿疼，得做什么，哪天回来。
+*Buenos días. No puedo… => *Buenos días. Estoy enferma. Me duelen la cabeza y los ojos. Tengo que descansar. Regreso el jueves, con té para todos. Mei*
+Wikipedia: [Farmacias… => 药店：Wikipedia, [Farmacias Similares](https://es.wikipedia.org/wiki/Farmacias_Similares)。*Té*：Wiktionary, [té](https://en.wiktionary.org/wiki/t%C3%A9)。Wikcionario：[gripa](https://es.wiktionary.org/wiki/gripa)、[vos](https://es.wiktionary.org/wiki/vos)。
+say where it hurts => 说哪儿疼
+say that I am ill => 说我病了
+say what I have to do => 说我得做什么
+give a phone number => 报电话号码
+The riddle has its… => 谜底有了，晚了三十年。现在要让全城听见。可是，谁来说？
+
+@ core recall 1, p 7, exercise 6, words 2, h3 2, role 1, try 1, culture 1, task 1
+
+@ recall 1
+::: recall
+在喷泉那儿右转。 | *Da vuelta a la derecha en la fuente.*
+地铁站很近。 | *El metro está cerca.*
+你很喜欢唱歌。 | *Me gusta mucho cantar.*
+今天 Beto 很难过。 | *Hoy Beto está triste.*
+:::
+
+@ p 1
+Hà 在雨里站了一夜，就为了录雨声。
+
+@ exercise 1
+::: exercise Hà 想说什么？
+1. Fermín 把她的声音听成了什么？
+2. Abril 听见了什么动物？
+= 1. *La licuadora.*
+= 2. *Un mono.*
+:::
+
+@ after words 2
+*Té* 是从闽南话借去的“茶”。
+
+@ exercise 2
+::: exercise 填空
+1. *Leo toda la noche y me duelen los ___.*
+2. *La ___ abre a las ocho. Vende medicina.*
+3. *Trabajo seis días. El domingo ___.*
+= 1. *ojos*
+= 2. *farmacia*
+= 3. *descanso*
+:::
+
+@ p 2
+跟 *me gusta* 一个样：一样东西 *duele*，两样 *duelen*。
+
+@ h3 1
+### 你得，大家都得
+
+@ p 3
+“得等一会儿”，谁等？中文不说，*hay que* 也不说。
+
+@ exercise 3
+::: exercise 今天你是医生
+1. 问 Abril 头疼不疼。
+2. 告诉 Beto，他得睡觉。
+3. 告诉大家，得找一家药店。
+= 1. *¿Te duele la cabeza?*
+= 2. *Tienes que dormir.*
+= 3. *Hay que buscar una farmacia.*
+:::
+
+@ p 4
+Hà 坐在门口。谁路过都有一个办法。
+
+@ p 5
+一个人演三个角色，一分钟。
+
+@ p 6
+到了诊所，Beto 替 Hà 说话。
+
+@ p 7
+电话号码两个两个念：55 是“五十五”，不是“五五”。
+
+@ h3 2
+### 两个词，一个音
+
+@ role 1
+::: role
+你没有声音了
+- 只能用手，再加三张纸条：*sí*、*no*、*un momento*。
+你是热心的邻居
+- 问 *¿Te duele ...?* 出三个主意，有一个要很怪。
+:::
+
+@ exercise 5
+::: exercise Abril 的消息
+*Una llamada*：一个电话。
+1. 十二个青柠，谁最高兴？
+= 1. Reyes 女士。青柠是她卖的。
+:::
+
+@ try 1
+::: try
+1. 为什么偏偏是今天，Hà 猜出来了？
+= 1. 今天，她自己的声音也走了。
+:::
+
+@ culture 1
+::: culture 药店里的医生
+**买药，也看病。** 连锁药店 Farmacias Similares 1997 年开张，后来又添了诊室。
+
+**医生会飞。** 它的吉祥物叫 Dr. Simi。现在歌迷在演唱会上，把他的布娃娃往台上扔。
+:::
+
+@ task 1
+::: task 明天的三件事
+1. 今晚大声说出来：*Tengo que ...*
+:::

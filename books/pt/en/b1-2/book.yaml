@@ -25,3 +25,10 @@ people:
   jussara: {name: Jussara, age: 34, voice: f1, about: "She works at the airline desk in Belém. She says the truth on the one day on which nobody believes it."}
   feirante: {name: O feirante, age: 42, voice: m1, about: "He sells fish at the market Ver-o-Peso. He knows how to lose a price, and he carries a photo."}
   lucio: {name: Lúcio, age: 44, voice: m2, about: "He talks on Rádio Toró from eight to ten and often until noon. In this book he discovers the pause."}
+  vizinho: {name: Vizinho, age: 60, voice: m1, about: "He lives above Bia and wants to sleep. He complains about the queue and is the first in it."}
+  gilberto: {name: Seu Gilberto, age: 50, voice: m3, about: "He is an inspector of the city. He tastes the soup only to check it, three times."}
+  renata: {name: Renata, age: 39, voice: f1, about: "She is an engineer and the boss of Hải. She asks for the weak point first."}
+  domingas: {name: Domingas, age: 35, voice: f4, about: "She comes from Luanda and works with Renata. She reads a contract word by word."}
+  candidato: {name: O candidato, age: 27, voice: m1, about: "He wants to be the apprentice. He knows everything, and he is modest."}
+  aline: {name: Aline, age: 19, voice: f2, about: "She is the new apprentice. She asks when she does not know, and she opens the thing."}
+  funcionario: {name: O funcionário, age: 48, voice: m1, about: "He works at the office for papers and signatures. He puts a stamp on the stamp."}
