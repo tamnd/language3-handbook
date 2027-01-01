@@ -17,6 +17,10 @@ face-akari: {show: "a drawn woman of 20, Japanese, in the plain apron of a small
 face-ishii: {show: "a drawn woman of 45, Japanese, the manager of a small shop, in a shop apron, very upright and polite", search: [drawing]}
 face-nishimura: {show: "a drawn woman of 84, Japanese, small, in her best summer dress, with a cup of tea in both hands", search: [drawing]}
 face-mark: {show: "a drawn man of 28, a visitor from Canada, short beard, a small towel on his head, a friendly face", search: [drawing]}
+face-okami: {show: "a drawn woman of 58, Japanese, the host of a small inn in the country, in a plain kimono, with a lamp in her hand and a smile", search: [drawing]}
+face-junsa: {show: "a drawn man of 38, Japanese, a friendly policeman of a village, with a cap and a bicycle clip", search: [drawing]}
+face-toshi: {show: "a drawn woman of 66, Japanese, short grey hair, in a warm vest, with a cup of tea and clever eyes", search: [drawing]}
+face-makoto: {show: "a drawn man of 67, Japanese, a thin farmer with a straw hat in his hands, his head a little bowed", search: [drawing]}
 word-kasa: {show: "an icon: an umbrella", search: [icon]}
 word-kagi: {show: "an icon: a key", search: [icon]}
 word-kutsu: {show: "an icon: a shoe", search: [icon]}
