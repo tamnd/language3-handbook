@@ -1,1 +1,0 @@
-- Added: the plan of English B2, and English for Vietnamese speakers, the first B2 book, units 1 to 6: a data center on the farm, a daughter whose name nobody knows, 300 bowls, a secret on the bus, a comma, and a debate on the wrong side.
