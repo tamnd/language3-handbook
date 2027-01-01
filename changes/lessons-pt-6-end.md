@@ -1,2 +1,0 @@
-- Added: units 19 to 24 of the second Portuguese book for English speakers, its end: *alguém* and *ninguém*, *-inho* and *-mente*, *que* for who and which, the verb of *tu*, a talk of three minutes, and the last review with a test.
-- Fixed: seven names in units 1 to 12 of the same book have the article (*o caderno da Bia*).

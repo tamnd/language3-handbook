@@ -77,7 +77,7 @@
     ribbon(k)
     pad(left: RAIL + GAP, block(spacing: 0pt, width: TEXT, {
       v(2mm)
-      { set par(leading: 0.22em, spacing: 0pt); [#show heading: it => big-type(if kind == "language" { 28.5pt } else { 33pt }, fill: k.at(1), it.body)
+      { set par(leading: 0.22em, spacing: 0pt); [#show heading: it => { set par(leading: if text.lang == "vi" { 0.4em } else { 0.22em }); big-type(if kind == "language" { 28.5pt } else { 33pt }, fill: k.at(1), it.body) }
         #heading(level: 1, title) #label("page-" + id)] }
       if lead != none { v(5.6mm); set par(leading: 0.5em); text(size: 18pt, weight: 500, lead) } else { v(9mm) }
     }))
@@ -112,7 +112,7 @@
 #let halves(..xs) = context {
   let (c, shade, on) = color.get()
   block(spacing: 0pt, width: 100%, stroke: (top: 0.6pt + line-grey), inset: (top: 4.6mm), grid(columns: (1fr, 1fr), column-gutter: 9mm, ..xs.pos().map(((kind, name, title, body)) => {
-    grid(columns: (8.4mm, 1fr), column-gutter: 2.6mm, align: horizon, tile(8.4mm, c, on, rows.at(kind).at(1)), { set par(leading: 0.3em, spacing: 0pt); block(spacing: 0pt, small(name)); v(1.5mm); block(spacing: 0pt, big-type(14.5pt, fill: shade, title)) })
+    grid(columns: (8.4mm, 1fr), column-gutter: 2.6mm, align: horizon, tile(8.4mm, c, on, rows.at(kind).at(1)), { set par(leading: 0.3em, spacing: 0pt); block(spacing: 0pt, small(name)); v(if text.lang == "vi" { 2.3mm } else { 1.5mm }); block(spacing: 0pt, big-type(14.5pt, fill: shade, title)) })
     v(3.4mm)
     flowing(body)
   })))
@@ -144,31 +144,38 @@
 }
 
 
+// The strength of each syllable: O is a strong one, o a weak one.
+#let beats(points, c) = box(height: 9mm, align(horizon, stack(dir: ltr, spacing: 1mm, ..points.clusters().map(x => circle(radius: if x == "O" { 2.7mm } else { 1.1mm }, fill: c)))))
+
+// One sentence with four layers. The first row has | kind | name | note | word : its tune, or its beats like Oo ; ... |. In the second row, `coffee : 2` is a meaning for two words. The last row has two people, each with the word for this person.
 #let draw-layers(rows, lang) = context {
   let hue = (kinds.notice, kinds.remember, kinds.understand, kinds.use)
-  let column = (19.5mm, 19.5mm, 24mm, 17mm, 20mm, 24mm)
-  let word = ("Cho", "em", "một", "ly", "cà", "phê")
+  let pairs(r) = r.at(3).s.split(" ; ").map(x => x.split(" : ").map(y => y.trim()))
+  let words = pairs(rows.at(0)); let flat = words.at(0).at(1).match(regex("^[oO]+$")) != none
+  let wide(size) = words.map(x => calc.max(measure(big-type(size, x.at(0))).width, if flat { 6mm } else { 15mm }) + 4.4mm)
+  let size = (27pt, 25pt, 23pt, 21pt, 19pt, 17pt).find(x => wide(x).sum() <= TEXT + 4mm)
+  let column = wide(size)
   block(width: 100%, {
-    pad(left: RAIL + GAP, grid(columns: column, ..rows.at(0).at(3).s.split(" ; ").map(x => big-type(27pt, x.split(" : ").at(0).trim()))))
+    pad(left: RAIL + GAP, grid(columns: column, ..words.map(x => big-type(size, x.at(0)))))
     v(3mm)
     for (i, r) in rows.enumerate() {
       let k = hue.at(i)
       block(spacing: 0pt, width: 100%, stroke: (top: 0.6pt + line-grey), inset: (y: 4.4mm), grid(columns: (RAIL, TEXT), column-gutter: GAP, align: horizon,
         grid(columns: (8.4mm, 1fr), column-gutter: 2.6mm, align: horizon, tile(8.4mm, k.at(0), k.at(2), k.at(3)), big-type(12.4pt, fill: k.at(1), r.at(1).b)),
         {
-          if i == 0 { grid(columns: column, ..r.at(3).s.split(" ; ").map(x => tune(x.split(" : ").at(1), 15mm, 9mm, k.at(0)))) }
+          if i == 0 { grid(columns: column, ..words.map(x => if flat { beats(x.at(1), k.at(0)) } else { tune(x.at(1), 15mm, 9mm, k.at(0)) })) }
           if i == 1 {
-            let xs = r.at(3).s.split(" ; ")
-            grid(columns: column, ..xs.enumerate().map(((j, x)) => grid.cell(colspan: if j == 4 { 2 } else { 1 }, block(width: if j == 4 { 36mm } else { 15mm }, stroke: (top: 2pt + k.at(0)), inset: (top: 1.6mm), text(size: 11pt, weight: 600, fill: k.at(1), x)))))
+            grid(columns: column, ..pairs(r).map(x => grid.cell(colspan: int(x.at(1, default: "1")), pad(right: 4.4mm, block(width: 100%, stroke: (top: 2pt + k.at(0)), inset: (top: 1.6mm), { set par(leading: 0.4em); text(size: 11pt, weight: 600, fill: k.at(1), x.at(0)) })))))
           }
           if i == 2 {
             grid(columns: (78mm, auto), align: horizon, box(width: 74mm, fill: pale(k.at(0), 13%), inset: (x: 3mm, y: 2.2mm), text(size: 13pt, weight: 600, r.at(3).b)),
               stack(spacing: 1.4mm, ..r.slice(4).map(x => box(fill: k.at(0), inset: (x: 3mm, y: 1.6mm), text(size: 12pt, weight: 700, fill: white, x.s.trim("*"))))))
           }
           if i == 3 {
-            let who(x) = image("pictures/vi/body-" + x + ".svg", height: 32mm)
-            grid(columns: (auto, 34mm, auto), column-gutter: 1mm, align: bottom, who("anna"),
-              { set align(center); set text(size: 17pt, weight: 700, fill: k.at(1)); block(spacing: 0pt, width: 100%, grid(columns: (1fr, 1fr), align(left, "em"), align(right, "anh"))); v(2.4mm); box(width: 34mm, height: 3mm, { place(left + horizon, line(length: 32mm, stroke: 1.6pt + k.at(0))); place(right + horizon, polygon(fill: k.at(0), (0mm, 0mm), (3mm, 1.6mm), (0mm, 3.2mm))) }); v(9mm) }, who("minh"))
+            let ((a, one), (b, two)) = pairs(r)
+            let who(x) = image("pictures/" + x.replace("/", "/body-") + ".svg", height: 32mm)
+            grid(columns: (auto, 34mm, auto), column-gutter: 1mm, align: bottom, who(a),
+              { set align(center); set text(size: 17pt, weight: 700, fill: k.at(1)); block(spacing: 0pt, width: 100%, grid(columns: (1fr, 1fr), align(left, one), align(right, two))); v(2.4mm); box(width: 34mm, height: 3mm, { place(left + horizon, line(length: 32mm, stroke: 1.6pt + k.at(0))); place(right + horizon, polygon(fill: k.at(0), (0mm, 0mm), (3mm, 1.6mm), (0mm, 3.2mm))) }); v(9mm) }, who(b))
           }
           v(3.4mm)
           small(r.at(2).b)
@@ -196,7 +203,7 @@
 
 #let picture(x, size) = image("pictures/ja/" + x + ".svg", width: size)
 #let draw-cards(rows, lang) = context grid(columns: (1fr,) * 5, column-gutter: 3mm, ..rows.map(r => block(width: 100%, stroke: (top: 2pt + color.get().at(1)), inset: (top: 3mm), align(center, { picture(r.at(0).s, 19mm); v(3.4mm); big-type(18pt, foreign(lang, r.at(1).b)); v(2.6mm); small(r.at(2).b) }))))
-#let draw-recall(rows, lang) = grid(columns: (1fr,) * 5, column-gutter: 5mm, ..rows.map(r => align(center, { if r.at(0).s.starts-with("word-") { picture(r.at(0).s, 21mm) } else { box(height: 11mm, big-type(18pt, foreign(lang, r.at(0).b))) }; for i in range(if r.at(0).s.starts-with("word-") { 2 } else { 1 }) { v(13mm); line(length: 100%, stroke: 0.7pt + quiet) } })))
+#let draw-recall(rows, lang) = grid(columns: (1fr,) * 5, column-gutter: 5mm, ..rows.map(r => align(center, { if r.at(0).s.starts-with("word-") { picture(r.at(0).s, 21mm) } else { box(height: 11mm, context big-type(if text.lang == "zh" { 16pt } else { 18pt }, foreign(lang, r.at(0).b))) }; for i in range(if r.at(0).s.starts-with("word-") { 2 } else { 1 }) { v(13mm); line(length: 100%, stroke: 0.7pt + quiet) } })))
 
 #let draw-tunes(rows, lang) = context grid(columns: (1fr,) * rows.len(), column-gutter: 6mm, ..rows.map(r => { tune(r.at(2).s, 100%, 31mm, color.get().at(0)); v(4mm); big-type(27pt, fill: color.get().at(1), r.at(0).b); v(2.6mm); small(r.at(1).b) }))
 
@@ -214,8 +221,10 @@
   let c = color.get()
   let days = rows.at(0); let name = rows.at(1).at(0).b
   for xs in (days, days.rev()) {
-    grid(columns: (1fr,) * 7 + (26mm,), column-gutter: 1.6mm, align: horizon, ..xs.map(d => block(width: 100%, height: 18mm, fill: pale(c.at(0), 13%), align(center + horizon, text(weight: 700, fill: c.at(1), d.b)))),
-      grid(columns: (1fr, auto), column-gutter: 1.6mm, align: bottom, line(length: 100%, stroke: 0.7pt + quiet), small(name)))
+    let many = xs.len() > 7           // then the line for the seconds stands below the words
+    let cells = xs.map(d => block(width: 100%, height: if many { 13mm } else { 18mm }, fill: pale(c.at(0), 13%), align(center + horizon, text(size: if many { 10pt } else { 13pt }, weight: 700, fill: c.at(1), d.b))))
+    let time = grid(columns: (1fr, auto), column-gutter: 1.6mm, align: bottom, line(length: 100%, stroke: 0.7pt + quiet), small(name))
+    if many { grid(columns: (1fr,) * xs.len(), column-gutter: 1.2mm, ..cells); v(5mm); align(right, box(width: 30mm, time)) } else { grid(columns: (1fr,) * xs.len() + (26mm,), column-gutter: 1.6mm, align: horizon, ..cells, time) }
     v(4mm)
   }
 }
@@ -286,10 +295,11 @@
     grid(columns: (9mm, 1fr), column-gutter: 3mm, row-gutter: 5mm, align: horizon, ..rows.map(r => { let k = kinds.at(r.at(0).s); (tile(9mm, k.at(0), k.at(2), k.at(3)), r.at(2).b) }).flatten()))
 }
 
-// Hours of class as roads: | languages | from | to
+// Hours of class as roads: | languages | from | to | the word for hours. A number can have a point or a comma: 1.100
+#let hours(x) = float(x.s.replace(regex("[.,]"), ""))
 #let draw-scale(rows, lang) = context {
-  let (f, c, on) = color.get(); let most = calc.max(..rows.map(r => float(r.at(2).s)))
-  let long(x) = 112mm * float(x.s) / most
+  let (f, c, on) = color.get(); let most = calc.max(..rows.map(r => hours(r.at(2))))
+  let long(x) = 112mm * hours(x) / most
   for r in rows {
     grid(columns: (57mm, 1fr), align: horizon, { set par(leading: 0.42em); text(weight: 700, r.at(0).b) }, {
       grid(columns: (auto, auto), column-gutter: 0mm, align: horizon, box(width: long(r.at(2)), height: 12mm, { place(left + horizon, rect(width: long(r.at(2)), height: 5mm, fill: pale(f, 40%))); place(left + horizon, rect(width: long(r.at(1)), height: 5mm, fill: f)); place(left + horizon, dy: -6mm, box(width: 70mm, big-type(13pt, fill: c, (if r.at(1).s == r.at(2).s { r.at(1).s } else { r.at(1).s + " – " + r.at(2).s }) + " " + r.at(3).s))) }))
@@ -316,14 +326,14 @@
   grid(columns: (1fr,) * rows.at(4).len(), column-gutter: 2mm, ..rows.at(4).map(x => align(center, { text(size: 13pt, foreign("ja", x.b)); v(6mm); line(length: 90%, stroke: 0.7pt + quiet) })))
 }
 
-// Words as the waggons of a train: | word = meaning | word = meaning | ... In German the last waggon has the dark colour, because it says what the thing is. A cell with > gives the meaning of the row, and without it there is a line to write on.
+// Words as the waggons of a train: | word = meaning | word = meaning | ... In German the last waggon has the dark colour, because it says what the thing is, and in Japanese, because it is the verb. A cell with > gives the meaning of the row, and without it there is a line to write on.
 #let draw-trains(rows, lang) = context {
   let (f, c, on) = color.get()
   for whole in rows {
     let r = whole.filter(x => not x.s.starts-with("> "))
     let told = whole.filter(x => x.s.starts-with("> "))
-    grid(columns: (auto,) * r.len() + (1fr,), column-gutter: 0.8mm, align: horizon, ..r.enumerate().map(((i, x)) => { let last = i == r.len() - 1 and lang == "de"; let (a, b) = x.s.split(" = ")
-      block(fill: if last { f } else { pale(f, 24%) }, inset: (x: 3.4mm, y: 2.2mm), { text(size: 14pt, weight: 700, fill: if last { on } else { ink }, a); v(1.4mm); text(size: 9.4pt, fill: if last { on } else { quiet }, b) }) }),
+    grid(columns: (auto,) * r.len() + (1fr,), column-gutter: 0.8mm, align: horizon, ..r.enumerate().map(((i, x)) => { let last = i == r.len() - 1 and lang in ("de", "ja"); let (a, b) = x.s.split(" = ")
+      block(fill: if last { f } else { pale(f, 24%) }, inset: (x: 3.4mm, y: 2.2mm), { text(size: 14pt, weight: 700, fill: if last { on } else { ink }, foreign(lang, a)); v(1.4mm); text(size: 9.4pt, fill: if last { on } else { quiet }, b) }) }),
       if told != () { pad(left: 4mm, text(size: 11pt, told.at(0).s.slice(2))) } else { pad(left: 4mm, top: 5mm, line(length: 100%, stroke: 0.7pt + quiet)) })
     v(2.6mm)
   }
@@ -336,7 +346,7 @@
   grid(columns: (1fr, 1fr), column-gutter: 7mm, ..range(half).map(i => (cell(rows.at(i)), if i + half < rows.len() { cell(rows.at(i + half)) })).flatten())
 }
 // Lines of a plan: | day | what to do
-#let draw-days(rows, lang) = context grid(columns: (17mm, 1fr), row-gutter: 2.4mm, ..rows.map(r => (text(weight: 700, fill: color.get().at(1), r.at(0).b), r.at(1).b)).flatten())
+#let draw-days(rows, lang) = context grid(columns: (if text.lang == "vi" { 19.5mm } else if text.lang == "zh" { 21.5mm } else { 17mm }, 1fr), row-gutter: 2.4mm, ..rows.map(r => (text(weight: 700, fill: color.get().at(1), r.at(0).b), r.at(1).b)).flatten())
 
 // Big signs or words with small lines below each: | sign | line | line. A question mark in the place of a line is an empty line.
 #let draw-letters(rows, lang) = context {

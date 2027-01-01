@@ -1,0 +1,23 @@
+id: pt/word-radio
+file: word-radio.svg
+title: 'Phosphor: radio'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a radio.'
+  vi: 'Biểu tượng: một cái đài.'
+  zh: 图标：一台收音机。
+people: 'no'
+language: pt
+role: icon
+sha256: bbc4fdc54e7c852ba1ef544cf9b0692742971caa354ad2e622e88d47e8568dfb
+retrieved: '2026-12-30'

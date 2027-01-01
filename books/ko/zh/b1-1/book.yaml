@@ -1,0 +1,27 @@
+name: ko-from-zh-b1-1
+target: ko
+learner: zh
+level: B1
+own_name: 한국어
+title: 写给中文读者的韩语
+subtitle: 这话谁说的？
+state: draft
+cover: cover
+narrator: nana
+about: "从这一册起，说明用浅显的韩语写，生词旁边有中文，语法规则还是用中文讲。房子、报纸、人物和娜娜的公司都是编出来的。影岛大桥是真的。"
+people:
+  mai: {name: 마이, age: 23, voice: f1, about: "Mai 现在认字很行，能一直读到最后一页。可是听话，她只听半句就跑去告诉别人。这个冬天，她给一份只有一张纸的报纸当记者。"}
+  noah: {name: 노아, age: 26, voice: m1, about: "Noah 留下来了，照样教孩子们英语。桥上那句话，全家只有他听完了。他每次开口要讲，总有什么东西比他更响。"}
+  nana: {name: 나나, age: 25, voice: f2, about: "娜娜，你的老乡，在一家小船运公司实习。她说的话句句都对，只有说话的时机不对。"}
+  imo: {name: 이모, age: 74, voice: f3, about: "房东阿姨。这个冬天起，她还给报纸写文章，每篇都用同一句话收尾：“完。”她觉得奇怪：最近怎么人人都对她这么好？"}
+  ai: {name: 아이, age: 8, voice: f1, about: "Noah 班上十一个孩子里的一个。她读报读得很仔细，读完就扛来一根竹子。"}
+  taeo: {name: 태오, age: 29, voice: m2, about: "Taeo 还在失物招领处上班，还在发三分钟的语音。什么消息到了他耳朵里，五分钟后全市场都知道。"}
+  eunju: {name: 은주, age: 55, voice: f4, about: "Eunju，阿姨的女儿，在首尔写书。她刚在电话里问了妈妈一件大事。她只问了一遍。"}
+  seonsaeng: {name: 선생님, age: 31, voice: f2, about: "老师徐智友，管着街坊的报纸。她缺记者，工资的事却留到最后一刻才说。"}
+  munyeong: {name: 문영, age: 80, voice: m2, about: "Munyeong 爷爷，戴帽子，口袋里有糖。大家来采访他，走的时候却把自己的一辈子都讲完了。"}
+  bujang: {name: 부장님, age: 51, voice: m2, about: "娜娜公司的部长。他从来不说自己想要什么，只谈天气。"}
+  choe: {name: 최 대리, age: 34, voice: f4, about: "崔代理，坐在娜娜旁边。部长的话才说一半，她已经起身去开窗了。"}
+  park: {name: 박 실장, age: 45, voice: m1, about: "朴室长，房产中介。不让他打电话，他就亲自上门，一手名片，一手卷尺。"}
+  geumhui: {name: 금희, age: 42, voice: f4, about: "福利馆的厨师。九年前从咸兴来到釜山，粥熬得一流，话说得很短。有几个词，她说的是一个意思，釜山人听成了另一个意思。"}
+  jik1: {name: 직원 1, age: 28, voice: f2, about: "印刷公司的总机。她永远乐意替你转接，也永远转回她自己。"}
+  jik2: {name: 직원 2, age: 38, voice: m2, about: "印刷公司的送货员。谁要找印刷部门，总是先碰到他。"}

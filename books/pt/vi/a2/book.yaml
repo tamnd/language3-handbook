@@ -1,0 +1,40 @@
+name: pt-from-vi-a2
+target: pt
+learner: vi
+level: A2
+own_name: Português
+title: Tiếng Bồ Đào Nha cho người Việt
+subtitle: Con tàu đâu rồi?
+state: draft
+cover: cover
+# The voices speak the Portuguese of Brazil, as in Belém. Duarte (units 16 to 18) speaks the Portuguese of Lisbon. The notes "Ở Bồ Đào Nha" and "Trên sông" say what is different.
+narrator: nazare
+about: "Sách này dạy tiếng Bồ Đào Nha của Brazil, như người miền bắc nước này nói. Có những dòng ghi điều khác ở Bồ Đào Nha. Đây là cuốn thứ hai: chuyện bắt đầu vào tối thứ Hai, ngay hôm con tàu của cuốn A1 đến Belém. Belém, Abaetetuba và Vigia là có thật. Những con tàu, xưởng đóng tàu, cửa hàng, giờ xe và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  hai: {name: Hải, age: 28, voice: m2, about: "Anh là thợ máy tàu, quê ở Cần Thơ, giờ ở nhờ nhà chị gái tại Belém. Anh đã học được cách nhờ người khác giúp. Bây giờ cái gì anh cũng hỏi, kể cả hỏi giờ khi đang đứng dưới cái đồng hồ."}
+  bia: {name: Bia, age: 9, voice: f1, about: "Em có quyển sổ mới, Vụ án số 2, và lần này em cần bằng chứng thật. Em viết đoạn kết trước, rồi mới đi tìm sự việc."}
+  raimundo: {name: Raimundo, age: 70, voice: m1, about: "Ngày trước ông lái tàu trên sông. Ông bảo con tàu đầu tiên của ông nằm dưới đáy sông. Mỗi lần ông kể về đêm ấy, sóng lại cao thêm một mét."}
+  socorro: {name: Socorro, age: 63, voice: f3, about: "Bà nấu ăn, và bà đếm không sai bao giờ. Hai mươi năm nay bà đợi một câu hỏi. Câu nào thì bà không nói."}
+  nazare: {name: Nazaré, age: 31, voice: f2, about: "Chị là mẹ của Bia và là ca sĩ. Ai mời hát chị cũng nhận lời, kể cả lễ khai trương siêu thị."}
+  hanh: {name: Hạnh, age: 30, voice: f2, about: "Chị là chị gái của Hải. Con chị mới được một tháng, còn bếp nhà chị thì đầy những vị khách không chịu về."}
+  danilo: {name: Danilo, age: 33, voice: m2, about: "Anh là chồng của Hạnh, làm thầy giáo dạy tiếng Bồ Đào Nha. Với anh cái gì cũng bé: ly cà phê bé, một phút bé. Phút của anh chẳng bao giờ là một phút."}
+  iracema: {name: Iracema, age: 50, voice: f2, about: "Cô bán vé ở bến xe Belém. Thị trấn nào của bang Pará cô cũng biết, theo giá vé."}
+  edson: {name: Edson, age: 38, voice: m1, about: "Anh lái xe buýt đi Abaetetuba. Anh chưa mất bình tĩnh bao giờ. Anh cũng chưa bao giờ có ông Raimundo ngồi sau lưng."}
+  graca: {name: Dona Graça, age: 72, voice: f3, about: "Bà có một xưởng đóng tàu ở Abaetetuba. Bà nhớ từng con tàu, và không nhớ một người nào."}
+  nonato: {name: Seu Nonato, age: 55, voice: m1, about: "Bác bán kem ở Belém, bốn mươi vị. Có ai gọi kem là bác rung chuông, và chưa ai hỏi bác vì sao."}
+  valdir: {name: Valdir, age: 47, voice: m1, about: "Anh bán giày ở Belém. Anh không bao giờ nói đôi giày không vừa. Anh nói bàn chân này đặc biệt."}
+  benedito: {name: Seu Benedito, age: 66, voice: m1, about: "Ông đánh cá ở Vigia. Ông kể chuyện rất hay, và chuyện nào cũng ngủ gật giữa chừng."}
+  marilda: {name: Marilda, age: 50, voice: f1, about: "Cô trực điện thoại ở cảng Vigia. Tàu nào cô cũng biết, và biết cả ai ngủ trên đó."}
+  vera: {name: Vera, age: 41, voice: f1, about: "Chị chỉ huy sáu lính cứu hoả ở Belém. Nồi cháy thì chị thấy nhiều rồi, và lần nào chị cũng hỏi trong nồi có món gì."}
+  jaqueline: {name: Jaqueline, age: 24, voice: f1, about: "Cô là y tá rồi, trên một con tàu y tế. Điện thoại của cô vẫn có hai trăm bài hát buồn, và cô vừa làm vừa ngân nga."}
+  jonas: {name: Jonas, age: 36, voice: m2, about: "Anh bán tàu cũ ở cảng Belém. Chiếc nào cũng gần như mới, và chiếc nào cũng có một lỗi nhỏ. Bảo hành của anh hết hạn ở cửa ra."}
+  dalva: {name: Dalva, age: 58, voice: f1, about: "Cô đọc loa ở cảng. Chưa ai nghe được trọn một câu nào của cô."}
+  duarte: {name: Duarte, age: 45, voice: m1, about: "Anh người Lisboa, có nhà hàng trên một bãi biển ở Marajó. Nhà hàng đầu tiên của anh nằm trên một con tàu. Giờ anh chỉ cần một cái sàn không nghiêng."}
+  tadeu: {name: Tadeu, age: 29, voice: m2, about: "Anh phục vụ trong nhà hàng của Duarte. Nghe thấy gì anh bưng ra nấy, và không bao giờ hỏi như thế có lý không. Đi đâu anh cũng mang theo một cái chăn xanh."}
+  alcides: {name: Seu Alcides, age: 74, voice: m1, about: "Ông sống một mình ở đầu bên kia của Belém. Ông bán tàu đã mười năm mà không gỡ tin rao. Nhờ thế nhà có khách, và có bánh ngọt."}
+  duda: {name: Duda, age: 9, voice: f1, about: "Em bưng một con tàu gỗ nhỏ đi giữa đám đông lớn nhất bang Pará mà không làm rơi. Câu nào em cũng trả lời một lần, và không đợi hết ồn."}
+  vizinho: {name: Vizinho, age: 60, voice: m1, about: "Bác hàng xóm ở tầng trên nhà Bia. Từ ngày Bia có quyển sổ, bác chưa đêm nào ngủ ngon."}
+  celia: {name: Professora Célia, age: 49, voice: f2, about: "Cô giáo của Bia. Cô có một cái đồng hồ, và dùng đến nó. Cô chưa đi sông bao giờ."}
+  caio: {name: Caio, age: 10, voice: f1, about: "Em ngồi bàn đầu. Người khác chỉ nghĩ trong đầu, còn em thì hỏi."}
+  lia: {name: Professora Lia, age: 38, voice: f2, about: "Cô giáo ở một ngôi làng gần Breves. Học trò đến lớp bằng tàu. Trời mưa thì cô đợi."}
+  davi: {name: Davi, age: 22, voice: m2, about: "Anh lái tàu chở học sinh. Khi người ta sơn đè lên cái tên đầu tiên của nó, anh mới hai tuổi."}

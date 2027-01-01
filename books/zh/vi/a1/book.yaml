@@ -17,3 +17,9 @@ people:
   guest: {name: 客人 kèrén, voice: m2}
   seller: {name: 菜老板 cài lǎobǎn, voice: f3}
   linmei: {name: 林美 Lín Měi, voice: f2}
+  passer: {name: 路人 lùrén, voice: f3}
+  doctor: {name: 医生 yīshēng, voice: f1}
+  neighbour: {name: 邻居 línjū, voice: m1}
+  father: {name: 爸爸 bàba, voice: m2}
+  susan: {name: 苏珊 Sūshān, voice: f1}
+  you: {name: 你 nǐ, voice: m1}

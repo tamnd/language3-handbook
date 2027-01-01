@@ -1,0 +1,33 @@
+id: de/face-fahrer-happy
+file: face-fahrer-happy.svg
+title: 'Notionists: the driver of the last bus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a hot mug
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the driver of the last bus: a man of about 50 with black hair, a black moustache, a light jacket and a mug of hot coffee, who has seen this snow before. The face is happy.'
+  vi: 'Hình vẽ nét bác tài xế chuyến xe cuối: người đàn ông khoảng 50 tuổi, tóc đen, ria mép đen, mặc áo khoác sáng màu, cầm cốc cà phê nóng, tuyết thế này thì bác quen rồi. Vẻ mặt vui.'
+  zh: 末班车司机（线条画）：五十岁左右的男人，黑头发，留着黑色的小胡子，穿浅色外套，拿着一杯热咖啡，这样的雪他见多了。表情高兴。
+people: 'no'
+language: de
+role: face
+mood: happy
+options:
+  hair: '27'
+  body: '07'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '05'
+sha256: c39056f3e0f4e4c685cfa9428ff96af1105523553d186b284429e670f0fe76f3
+retrieved: '2027-01-01'

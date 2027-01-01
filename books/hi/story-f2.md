@@ -1,6 +1,6 @@
 # The second book of Hindi: line 21
 
-This is the plan of level F2: 24 units for a reader who has finished the first book. Units 1 to 6 are being written. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same for all learners. If a unit changes something, change this file too.
+This is the plan of level F2: 24 units for a reader who has finished the first book. All units are written. The people and the rules of language in [story.md](story.md) stay, with the changes below. The story and the words are the same for all learners. If a unit changes something, change this file too.
 
 ## The question of the book
 
@@ -17,6 +17,8 @@ Tara stays, for one week. The week becomes a year. Bablu tells everybody that th
 - The bill of the printer says "five words" (6). The board has four.
 - In unit 8 everybody says what he did that night. Naina is the only one who is not asked. She says it herself: *मुझसे किसी ने नहीं पूछा*, "nobody asked me".
 - Nana sees the gap in unit 10 and says *बाद में*. He knows that a painter leaves no gap.
+- In unit 15 Tara leaves out a *नहीं* when she reads a recipe, and Naina believes the reader more than herself.
+- In unit 17 the stranger steps into the cheap red of Pinku. In the morning the rain has taken the red marks, and Naina looks at the board.
 
 ## The people
 
@@ -37,9 +39,9 @@ Tara stays, for one week. The week becomes a year. Bablu tells everybody that th
 
 ## The end
 
-20 June, one year later. The man with the white shoes stands before the board with his papers. Naina says to the whole street what she ordered. Pinku finds the bill: five words. The street does not print the board again. Each shop paints one *नहीं* by hand, in red paint from Nana, and it hangs thirteen times in the street, in thirteen hands. The one of Bablu has a line too many, and it stays.
+20 June, one year later. The man with the white shoes stands before the board with his papers. In unit 23 Naina has told Nana and the street what she ordered. Now she tells the man, before them all. Tara has the bill in her hand since unit 6: five words, and Pinku was right. The street does not print the board again. Each shop paints one *नहीं* by hand, in red paint from Nana, and it hangs thirteen times in the street, in thirteen hands. The one of Bablu has a line too many, and Nana says what Tara said on the last page of the first book: *यह सही है।* It is the first anniversary of Nana and Naina. The man shakes hands and pays for his tea.
 
-Then Tara opens the order book. At line 21, below *मेरी चाय, लंदन?* and *बाद में*, she writes one word: *अभी*. The book does not say in which city.
+At night Tara opens the order book. At line 21, below *मेरी चाय, लंदन?* and *बाद में*, she writes one word: *अभी*. The book does not say in which city.
 
 ## The units
 
@@ -57,7 +59,7 @@ The units 6, 12, 18 and 24 review and have a test. A unit has 14 new words. With
 | **8. किसने लिखा?** | Bablu plays the detective. Everybody says what he did at the wedding: *मैंने मिठाई खाई*. Nobody asks Naina. | *मैंने चाय पी, मैंने समोसा खाया* | किसने, चोर, पुलिस, गवाह, झूठ, नाटक, रखना, उठाना, खोलना, बंद, गुम, पकड़ना, मेहमान, रोटी | ne, tell-past |
 | **9. तीन कॉपी में** | The office. To ask who sells the street, one must fill in a form that asks who sells the street. The man at the desk has eaten at the wedding, and he helps. | *ने* with *नहीं* and questions; numbers of a form | दफ़्तर, फ़ॉर्म, भरना, अफ़सर, लाइन, नक़ल, हस्ताक्षर, तारीख़, जन्म, पहचान, बारी, मेहरबानी, छुट्टी, कुर्सी | ne, read-notice, write-message |
 | **10. यहाँ एक पेड़ था** | Nana tells how the street was, with one sentence for each shop. He looks at the gap in the board for a long time. *बाद में.* | *जाता था, करते थे* | पेड़, छाया, ज़माना, बचपन, खेलना, रोना, तालाब, चिड़िया, धीरे, मशहूर, कहानी, दादी, क़लम, बदलना | was-doing, read-story |
-| **11. आप क्या कर रहे थे?** | The night of the wedding again, minute by minute. Everybody was dancing. The cat was sitting under the board, and it has red feet on the photo. | *नाच रहा था, हो रही थी* | पल, अचानक, शोर, भागना, गिरना, खड़ा, अँधेरा, पैर, जूता, भीगना, सूखना, तस्वीर, कैमरा, निशान | was-doing, hear-talk |
+| **11. आप क्या कर रहे थे?** | The night of the wedding again, minute by minute. Everybody was dancing. The cat was standing by the wall, and it has red feet on the second photo. | *नाच रहा था, हो रही थी* | पल, अचानक, शोर, भागना, गिरना, खड़ा, अँधेरा, पैर, जूता, भीगना, सूखना, तस्वीर, कैमरा, निशान | was-doing, hear-talk |
 | **12. कट!** (review) | A film team needs an old street. The hero cannot read a board, and Naina teaches him. Bablu has one line in the film and forgets it. | units 7 to 11 | फ़िल्म, हीरो, डायरेक्टर, दृश्य, रिहर्सल, हिम्मत, डरना, अमीर, ग़रीब, पर्दा, ताली, चेहरा, किरदार, आख़िर | read-story, write-story |
 | **13. हमसे तेज़ कौन?** | Cricket: the street against the printers. Pinku plays better than all, so the street wants him. The ball breaks the window of the jeweller. | *से ज़्यादा, से अच्छा, सबसे* | क्रिकेट, गेंद, बल्ला, टीम, जीतना, हारना, तेज़, मैदान, खिलाड़ी, दौड़ना, मज़बूत, कमज़ोर, बराबर, काँच | compare, tell-compare |
 | **14. लोग कहते हैं कि...** | Bablu says that the street is sold. By the evening he hears it from another person, and believes it. | *कि*; *मुझे लगता है* | कि, कहना, सोचना, लगना, यक़ीन, अफ़वाह, अख़बार, ख़बर, दुनिया, समझना, मानना, ख़ास, वैसे, बेवक़ूफ़ | hear-talk, talk-friend |
@@ -65,11 +67,11 @@ The units 6, 12, 18 and 24 review and have a test. A unit has 14 new words. With
 | **16. बैठना पड़ता है** | Munna breaks his leg and must sit. The whole street sells his mangoes, each person in his own way. | *जाना पड़ता है, जाना पड़ा* | टाँग, हड्डी, बुख़ार, खाँसी, पट्टी, मरीज़, नर्स, सेहत, ताज़ा, वज़न, तराज़ू, पैदल, लेटना, मजबूरी | must, talk-need |
 | **17. जो पूछता है, वह...** | A man with white shoes asks for prices. He asks everybody the same question, and gets thirteen answers. He writes nothing down. | *जो ... वह* | जो, ख़ुद, क़दम, नापना, क़ीमत, सौदा, दलाल, चमड़ा, अजनबी, चालाक, इशारा, क़रीब, पूरा, ग्राहक | jo, talk-problem |
 | **18. गाड़ी आ रही है** (review) | The mother of Tara arrives. Nana waits on platform 4, the train comes on 7, and both stay polite on the telephone. | units 13 to 17 | सूचना, यात्री, कुली, डिब्बा, भीड़, गले मिलना, आँसू, उम्मीद, चिंता, बूढ़ा, जवान, रिश्ता, बरसों, पहचानना | hear-announce, tell-past |
-| **19. अगर हम बेचें, तो...** | The man names a number at last. Each shop counts for one night what it would do with the money. In the morning all are tired, and nobody sells. | *अगर ... तो* | अगर, तो, लाख, मुफ़्त, सपना, फ़ैसला, बैंक, क़र्ज़, किराया, फ़ायदा, नुक़सान, बचाना, ख़र्च, आज़ाद | agar, talk-plan |
-| **20. किसकी मिठाई?** | A winter with many feasts. A box of sweets goes from door to door, and comes back to the first door on the last day. | *को देना, के लिए*; review of *ने* | त्योहार, दीया, चाँद, तोहफ़ा, पटाख़ा, गले लगाना, रोशनी, पड़ोस, बाँटना, सजाना, सर्दी, रज़ाई, के लिए, हर | ko, write-message |
-| **21. जाने दो** | Tara must book her flight. Everybody gives her a reason to go, very politely. Bablu says *जाने दो*, "let it go", and she hears "let her go". | *जाने देना, करने दो* | उड़ान, वीज़ा, रोकना, इजाज़त, अजीब, चुपचाप, दुखी, ख़याल, वजह, चुनना, जगह, लौटना, पैकिंग, जहाज़ | let, talk-friend |
-| **22. लाल रंग कहाँ गया?** | Tara hangs a red board into the rain and waits. The water is red, and one word is gone. She looks at the gap, and then at Naina. | *कर दूँगी*; past and future together | उड़ जाना, बूँद, पोंछना, छोड़ना, जाँच, सबूत, ख़ाली, नाली, बहना, घुलना, चुपके से, शरम, क़सूर, धब्बा | tell-past, tell-future, write-story |
-| **23. मैंने मँगवाया था** | Naina tells it, first to Nana, and then to all. Nana laughs for the first time in two books. | *किया था*: before that | मँगवाना, मान लेना, हँसी, माफ़ी, शर्मिंदा, तोड़ना, जोड़ना, दोबारा, एक साथ, हिस्सा, ज़ोर से, भरोसा, इरादा, इज़्ज़त | ne, talk-problem, hear-talk |
+| **19. अगर हम बेचें, तो...** | The man names a number at last: ten lakh for each shop, if all sell. Each shop counts for one night what it would do with the money. In the morning all are tired, and no shop opens. One tea costs the man ten lakh. | *अगर ... तो* | अगर, तो, लाख, मुफ़्त, सपना, फ़ैसला, बैंक, क़र्ज़, किराया, फ़ायदा, नुक़सान, बचाना, ख़र्च, आज़ाद | agar, talk-plan |
+| **20. किसकी मिठाई?** | A winter with many feasts. A box of sweets goes from door to door, and comes back to Munna in spring. He had two boxes at Diwali and ate the other one. In this one are his old scales. | *को देना, के लिए*; review of *ने* | त्योहार, दीया, चाँद, तोहफ़ा, पटाखा, गले लगाना, रोशनी, पड़ोस, बाँटना, सजाना, सर्दी, रज़ाई, के लिए, हर | ko, write-message |
+| **21. जाने दो** | Tara must book her flight: 21 June, at night. Everybody gives her a reason to go, very politely, and cries. Bablu says *जाने दो* and means the box, and she hears "let her go". | *जाने देना, करने दो* | उड़ान, वीज़ा, रोकना, इजाज़त, अजीब, चुपचाप, दुखी, ख़याल, वजह, चुनना, जगह, लौटना, पैकिंग, जहाज़ | let, talk-friend |
+| **22. लाल रंग कहाँ गया?** | Tara hangs the new board of Bablu into the rain: *चाय मुफ़्त नहीं है*, with a red *नहीं*. One word is gone, and everybody wants free tea. At night Naina wipes an old red mark off the wall, and Tara sees it from the roof. | *कर दूँगी*; past and future together | उड़ जाना, बूँद, पोंछना, छोड़ना, जाँच, सबूत, ख़ाली, नाली, बहना, घुलना, चुपके से, शरम, क़सूर, धब्बा | tell-past, tell-future, write-story |
+| **23. मैंने मँगवाया था** | Naina tells it, first to Nana, and then to all: a painter got a printed board. Everybody wants the fault. Nana laughs for the first time in two books. | *किया था*: before that | मँगवाना, मान लेना, हँसी, माफ़ी, शर्मिंदा, तोड़ना, जोड़ना, दोबारा, एक साथ, हिस्सा, ज़ोर से, भरोसा, इरादा, इज़्ज़त | ne, talk-problem, hear-talk |
 | **24. नहीं!** (review) | Thirteen times one word, in thirteen hands. See "The end". | the whole book | कोना, सालगिरह, हाथ मिलाना, दस्तख़त, जश्न, विदा, शुरू, ख़त्म, यादगार, इतिहास, आसमान, रौनक़, गर्व, दोस्ती | read-story, write-story, talk-plan |
 
 ## What must be in it

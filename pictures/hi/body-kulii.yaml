@@ -1,0 +1,33 @@
+id: hi/body-kulii
+file: body-kulii.svg
+title: 'Notionists: the porter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a towel; own drawing of a name tag; own drawing of a bag
+width: 1360
+height: 1465
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the porter: a man of 48 with a folded cloth on his head, a black moustache, a number plate and a bag over his shoulder, who hears every talk.'
+  vi: 'Hình vẽ nét người khuân vác: người đàn ông 48 tuổi, đội khăn gấp trên đầu, ria mép đen, đeo biển số, vai khoác túi, chuyện gì trên sân ga cũng nghe thấy.'
+  zh: 搬运工（线条画）：四十八岁的男人，头上顶着叠好的布，黑胡子，戴着号码牌，肩上背着包，站台上的话他都听得见。
+people: 'no'
+language: hi
+role: body
+mood: normal
+options:
+  hair: '52'
+  body: '05'
+  nose: '19'
+  brows: 08
+  eyes: '05'
+  lips: '25'
+  beard: '05'
+sha256: 874de2d98717ac5d1a8532c9887429ec7f6124ceab740a6247900f8cc6136604
+retrieved: '2027-01-01'

@@ -18,3 +18,12 @@ people:
   station: {name: स्टेशन, age: 40, voice: f2, about: "The voice from above the platforms. It says the important word once."}
   daakiyaa: {name: डाकिया, age: 50, voice: m2, about: "He is the postman. He has a full bag and no time."}
   pinku: {name: पिंकू, age: 30, voice: m3, about: "He prints quickly, promises quickly, and reads nothing that he prints. He is polite, and he works a lot."}
+  plumber: {name: प्लंबर, age: 58, voice: m2, about: "He is a cousin of the tailor and repairs taps. He comes tomorrow, and his tools come the day after."}
+  afsar: {name: अफ़सर, age: 57, voice: m2, about: "He sits at the desk of an office, and in two lines. He loves forms in three copies, and sweets even more."}
+  director: {name: डायरेक्टर, age: 45, voice: f2, about: "She makes films about old streets, and she says *कट!* also at lunch."}
+  hero: {name: हीरो, age: 32, voice: m3, about: "Everybody knows his face. He is afraid of only one thing, and it hangs above the street."}
+  sunaar: {name: सुनार, age: 50, voice: m3, about: "The jeweller. He has the most beautiful window of the street, and it breaks."}
+  doctor: {name: डॉक्टर, age: 45, voice: f2, about: "She is a good doctor. Nobody can read what she writes, so now the nurse writes."}
+  ajnabii: {name: अजनबी, age: 55, voice: m2, about: "The stranger with the white shoes. He asks for every price, and he never says a number himself."}
+  maa: {name: माँ, age: 50, voice: f2, about: "The mother of Tara, from Leicester. She and Nana are very polite on the telephone, and each of them waits for the other to say it straight."}
+  kulii: {name: कुली, age: 48, voice: m3, about: "He carries bags and hears every talk on the platform. He says aloud what the family does not say."}
