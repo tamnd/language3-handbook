@@ -494,6 +494,56 @@ Từ đầu tiên là lời chào mà bạn sẽ nói mỗi ngày. Nửa đầu 
 | Ngày 7 | Che mười câu ở trên lại và nói ra.
 :::
 
+=== language khmer km
+# Cách học tiếng Khmer
+
+> Tiếng Việt và tiếng Khmer có chung tổ tiên. Chỉ cần đếm là nghe ra.
+
+::: try Bốn số này, bạn biết rồi
+Đọc to cách phát âm. Mỗi từ là một số từ một đến năm, và có họ với một từ tiếng Việt. Số nào?
+
+!letters: Bốn số tiếng Khmer với cách phát âm: buŏn, muŏy, prăm, bei. Dưới mỗi số có một dòng trống.
+| បួន | buŏn | ?
+| មួយ | muŏy | ?
+| ប្រាំ | prăm | ?
+| បី | bei | ?
+= Bốn, một, năm, ba. Hai là *ពីរ* _pir_, cũng họ hàng mà nghe không ra nữa. Sáu thì ghép lại: *ប្រាំមួយ* _prămmuŏy_, “năm một”.
+:::
+
+::: easy Từ đứng yên, không có dấu
+Từ không đổi dạng, y như tiếng Việt, mà cũng chẳng có thanh điệu. *ត* là _t_, *ថ* là _th_, bạn có sẵn cả hai. Riêng _kh_ thì khác: đó là _k_ bật hơi.
+:::
+
+::: hard Một âm t, hai chữ
+*តា* _ta_ là ông, *ទា* _téa_ là vịt. Cùng âm _t_, cùng dấu nguyên âm, nhưng khác hàng chữ nên đọc khác. Học chữ nào, nhớ luôn hàng của nó.
+
+Các từ viết liền nhau, không có khoảng trống. Trong *ត្រី* _trei_, cá, chữ _r_ nằm vòng dưới chữ _t_.
+:::
+
+::: say
+!sentences
+| *ជម្រាបសួរ!* | Xin chào! | chômréabsuŏr
+| *ខ្ញុំ​ឈ្មោះ​ម៉ារី។* | Tôi tên là Mary. | khnhom chhmŏăh mari
+| *អ្នក​ឈ្មោះ​អ្វី?* | Bạn tên là gì? | nâk chhmŏăh vei
+| *នេះ​ជា​អ្វី?* | Cái này là gì? | néh chéa vei
+| *តែ​មួយ អរគុណ!* | Một trà, cảm ơn! | tê muŏy ârkŭn
+| *ឆ្ងាញ់​ណាស់!* | Ngon lắm! | chhngănh năs
+| *ចេក​ថ្លៃ​ប៉ុន្មាន?* | Chuối bao nhiêu tiền? | chék thlai pŏnméan
+| *ថ្លៃ​ណាស់!* | Đắt quá! | thlai năs
+| *ខ្ញុំ​មិន​យល់​ទេ។* | Tôi không hiểu. | khnhom mĭn yól té
+| *សូម​និយាយ​យឺតៗ!* | Xin nói chậm thôi! | som nĭyéay yœtyœt
+:::
+
+::: week Cùng sách Khmer F1
+!days
+| Lưu ý | Sách Khmer của chúng tôi hiện chỉ có bản viết bằng tiếng Anh.
+| Ngày 1, 2 | Bài 1. Sáu chữ đầu. Đọc tấm bìa trên bến: *ឡាន*, *តា*.
+| Ngày 3 | Bài 1. Chào, nói tên, rồi nói vâng: nam *បាទ*, nữ *ចាស*.
+| Ngày 4, 5 | Bài 2. Sáu chữ nữa. Đếm hoa quả ở nhà, số đứng sau: *ចេក​មួយ*.
+| Ngày 6 | Bài 3. Nói bạn không ăn gì: *មិន* trước động từ, *ទេ* ở cuối.
+| Ngày 7 | Che mười câu ở trên lại và nói ra.
+:::
+
 === language esperanto eo
 # Cách học Esperanto
 
