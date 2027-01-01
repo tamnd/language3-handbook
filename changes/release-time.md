@@ -1,0 +1,1 @@
+- Fixed: The release job has enough time for all books, and it can start again for a tag that has no release.
