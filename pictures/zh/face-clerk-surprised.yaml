@@ -1,0 +1,33 @@
+id: zh/face-clerk-surprised
+file: face-clerk-surprised.svg
+title: 'Notionists: the clerk'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a stamp and a paper; own drawing of a name tag; own drawing of a cord; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the clerk: a woman of about 45 with black hair in a high knot, glasses on a cord, a shirt with a black tie, a name tag and a stamp in front of her. The face is surprised.'
+  vi: 'Hình vẽ nét nhân viên phòng đăng ký: người phụ nữ khoảng 45 tuổi, tóc đen búi cao, đeo kính có dây, áo sơ mi thắt cà vạt đen, có bảng tên, trước mặt có con dấu. Vẻ mặt ngạc nhiên.'
+  zh: 工作人员（线条画）：四十五岁左右的女人，黑发高高盘起，戴挂绳眼镜，系黑领带，衬衫上别着名牌，面前有一枚印章。表情惊讶。
+people: 'no'
+language: zh
+role: face
+mood: surprised
+options:
+  hair: '57'
+  body: '20'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: 08
+sha256: 2bbc3ca4611dc9da55986e8da2d276f26371527d7a50a48640b93b45f3204e32
+retrieved: '2026-12-31'

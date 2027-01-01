@@ -1,0 +1,32 @@
+id: ja/body-risa
+file: body-risa.svg
+title: 'Notionists: Lisa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of headphones
+width: 1349
+height: 1424
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lisa: a woman of 24 with wavy black hair, a hooded sweater with a pattern and headphones round her neck, who hears everything.'
+  vi: 'Hình vẽ nét Lisa: cô gái 24 tuổi, tóc đen gợn sóng, mặc áo nỉ có mũ và hoa văn, đeo tai nghe ở cổ, chuyện gì cũng nghe thấy.'
+  zh: Lisa（线条画）：二十四岁的年轻女人，黑色波浪发，穿有花纹的连帽衫，脖子上挂着耳机，什么都听得见。
+people: 'no'
+language: ja
+role: body
+mood: normal
+options:
+  hair: '37'
+  body: '24'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 48127e78389ca3d42f20750b7931dbf6952efd3805a3daa7d3c898136c931bfd
+retrieved: '2027-01-01'
