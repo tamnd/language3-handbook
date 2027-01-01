@@ -1,0 +1,1 @@
+- Added: units 5 to 10 of the first Spanish book of level C1. A coffee pot falls by itself, a list forbids 412 words, a baker refuses to change the name of his roll, a study loses its doubts one by one, a town leaves its signs empty, and two friends quarrel over *extrañar* and *echar de menos*.
