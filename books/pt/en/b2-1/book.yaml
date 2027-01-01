@@ -25,4 +25,4 @@ people:
   lucio: {name: Lúcio, age: 44, voice: m2, about: "Fala na Rádio Toró. Gosta tanto de uma boa história que às vezes não pergunta se é verdade."}
   henrique: {name: Henrique Falcão, age: 47, voice: m3, about: "Veio de São Paulo com uma camisa cara e uma pasta fina. Diz infelizmente antes das frases que doem."}
   duarte: {name: Duarte, age: 46, voice: m1, about: "Tem um restaurante em Lisboa. Procura jornais velhos entre o almoço e o jantar."}
-  arlindo: {name: Arlindo, age: 27, voice: m2, about: "Estuda em Maputo. Achou um recorte e perdeu o autocarro."}
+  arlindo: {name: Arlindo, age: 27, voice: m2, about: "Estuda em Maputo. Trabalha à noite em uma hemeroteca e perdeu o último ônibus por causa de um recorte."}
