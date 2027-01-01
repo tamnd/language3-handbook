@@ -226,7 +226,7 @@ What a writer of unit 11 needs to know:
 - Anh Kiệt has wet shoes in each unit.
 - The paper of the shop is pale yellow with an ear of rice at the lower edge (5). No unit says yet that the letters have the same paper.
 - Anh Vang has a karaoke bar, turns it off at ten and can only speak into a microphone. The rooster of ông Bảy crows at nine in the evening since his apology (5, 8).
-- The bridge is open, two weeks late, and anh Kiệt has said that it was his fault. Half the ward had green hands from the paint on the rail. Bà Thơm had not (6).
+- The bridge is open, two weeks late, and anh Kiệt has said that it was his fault. Half the ward had green hands from the paint on the rail. Bà Thơm had not (6). The speech of Vĩnh says that the paint is wet, between two sentences about water, and that page flew away. So only the paper sign told it, and nobody remarks on bà Thơm.
 - Bảo writes one true notice each Monday for the board at the bridge, in four words. His pen name was *Gà Trống Bến Gió* (7).
 - The letter of unit 8: a toothache that is nearly over, Mận has "grown", and the cat Út runs away from a large fish. The wind took the paper, and bà Lựa read on. The letter of unit 9: high water, boats that wait for the tide.
 - The stamp with a stork has no postmark. Bảo said so, nobody answered, and he keeps it apart from the others. It is not the stamp with a boat of unit 15. Bà Lựa called it "rare" (8).
