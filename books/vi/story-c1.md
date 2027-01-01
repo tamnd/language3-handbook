@@ -207,9 +207,9 @@ A text is quoted only if its author died more than fifty years ago, or if it is 
 - right speech in Buddhism (10); the price of gold by the *chỉ* (31); debts before Tết, and words on red paper (31, 32)
 - the meanings of Sino-Vietnamese syllables in an open dictionary
 
-## Set in units 1 to 4
+## Set in units 1 to 10
 
-What a writer of unit 5 needs to know:
+What a writer of unit 11 needs to know:
 
 - Bà Lựa says *con* to Én, and Én says *con* or *cháu* and *bà*. Vĩnh says *cháu* to bà Lựa and *em* to Diệu. Diệu calls bà Lựa *dì*. Bảo says *em* to Vĩnh, Diệu and Én. Bà Lựa and bà Thơm say *bà* and *tui*.
 - The price list (1): đơn từ 20.000, thơ tình 50.000, a rhyme 10.000 more, lời xin lỗi tuỳ lỗi, im lặng miễn phí. To have a letter read costs 15.000, and a second sign says: who guesses a word must say that it is a guess, and who has read must forget (3).
@@ -218,6 +218,16 @@ What a writer of unit 5 needs to know:
 - The footbridge is broken in the middle (2). Vĩnh has hung a sheet there: *Cầu gãy ở giữa. Xin đừng đi.* The report still has twelve pages, and the superiors like it.
 - The letter of unit 3: a cough that is nearly over, a cat with the name Út, a kilo of plums and a stomach ache, home "after the new year". Bà Thơm said that the sun shines up there, and that she has it from the television. She "answers" each month, and bà Lựa "sends" it.
 - Anh Kiệt has wet shoes in each unit.
+- The paper of the shop is pale yellow with an ear of rice at the lower edge (5). No unit says yet that the letters have the same paper.
+- Anh Vang has a karaoke bar, turns it off at ten and can only speak into a microphone. The rooster of ông Bảy crows at nine in the evening since his apology (5, 8).
+- The bridge is open, two weeks late, and anh Kiệt has said that it was his fault. Half the ward had green hands from the paint on the rail. Bà Thơm had not (6).
+- Bảo writes one true notice each Monday for the board at the bridge, in four words. His pen name was *Gà Trống Bến Gió* (7).
+- The letter of unit 8: a toothache that is nearly over, Mận has "grown", and the cat Út runs away from a large fish. The wind took the paper, and bà Lựa read on. The letter of unit 9: high water, boats that wait for the tide.
+- The stamp with a stork has no postmark. Bảo said so, nobody answered, and he keeps it apart from the others. It is not the stamp with a boat of unit 15. Bà Lựa called it "rare" (8).
+- Cô Hạ has said sorry for her headline. Seven red circles, and the sixth is around *đúng từng chữ một*. The newspaper lies in the third drawer (9).
+- Sư cô Liễu Minh left one field of her book open: a false word with a good will, is it a loss or a gain? Nobody has filled it in (10).
+- Én has said for the first time in plain words that she is hungry, but to a dog: *Tao cũng đói*. To a person she has not said it yet (10).
+- Bà Lựa has begun to cough (10). She goes for tea when a talk comes too near (8, 10).
 
 ## Not to do
 
