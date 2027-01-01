@@ -28,3 +28,4 @@ people:
   ruben: {name: Rubén, age: 72, voice: m2, about: "Iba a heredar una farmacia. Tomó el camión de las diez."}
   nieves: {name: Nieves, age: 76, voice: f3, about: "Iba a casarse un sábado. Se comió el pastel."}
   anselmo: {name: El padre Anselmo, age: 74, voice: m3, about: "Iba a llevar las cuentas de una ferretería. Lleva las de una parroquia."}
+  goyo: {name: Goyo, age: 60, voice: m2, about: "Hermano de Inma. Es la voz de su madre en la planta baja. Da cuenta de tres platos sin darse cuenta."}
