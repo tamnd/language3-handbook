@@ -1,0 +1,23 @@
+id: vi/face-may-happy
+file: face-may-happy.svg
+title: 'Drawing: the machine that translates'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 620
+height: 620
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the machine that translates: a small machine with a friendly face on its screen, between a white and a black speech bubble. The face is happy.'
+  vi: 'Hình vẽ nét cái máy dịch: cái máy nhỏ có khuôn mặt thân thiện trên màn hình, ở giữa một bong bóng thoại trắng và một bong bóng đen. Vẻ mặt vui.'
+  zh: 翻译机（线条画）：一台小机器，屏幕上有友善的笑脸，两边各有一个白色和一个黑色的对话框。表情高兴。
+people: 'no'
+language: vi
+role: face
+mood: happy
+sha256: 65fff9f899aafd401d6565749b448e182f1502956e39dd713e0832c1c7eff9eb
+retrieved: '2027-01-01'
