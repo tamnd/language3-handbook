@@ -164,7 +164,7 @@ The mark is not in Unicode, so a normal font does not have it. The units need a 
 - **14 and 15**: the price of 12 330 € is that of the new quote for the whole roof, so the cheque is exactly the roof. Hugo's message comes on Thursday 15 October.
 - **16**: the six marks are named in a chat: irony, love, conviction, authority, acclamation, doubt. We read them at Ponctuaire and in Wikipédia, not in the book of Bazin.
 - **17**: Simone remembers the sentence, and Josette lays out the thirty-two cards. Madame Costa closes the worst place for 900 euros until spring, and the first orders for the new sign come in.
-- **18**: *Monsieur Roumestan* hears the truth one hour before the programme and not in front of others. He leaves the piece of lead in the shop, and that is how Simone has it at midnight. The flight is *ce matin, à neuf heures*, because it is already Sunday. The last line has the wide space and no mark. Its next line says that somebody rings on a Monday: nobody has decided yet who it is.
+- **18**: *Monsieur Roumestan* hears the truth one hour before the programme and not in front of others. He leaves the piece of lead in the shop, and that is how Simone has it at midnight. The flight is *ce matin, à neuf heures*, because it is already Sunday. The last line has the wide space and no mark. Its next line says that somebody rings on a Monday: it is Madame Costa, see the next plan.
 
 ## Not checked
 
@@ -179,4 +179,4 @@ The mark is not in Unicode, so a normal font does not have it. The units need a 
 
 ## What is left for the second book
 
-`b1-2` has units 19 to 36 and no plan yet. Open threads: Josette is in Montréal in the winter, and it is her first journey. She finds out what Simone's life was, and that forty-one years are not a hole in the life of the other one. Who runs the shop? Vy, with a full hand of Riri's work, a roof until spring, and the box on the form still empty. Her father has bought a ticket, one way. Everybody wants the new sign now, and the street has too much doubt: the pharmacy puts it after *OUVERT*. Hugo has found somebody to eat with. *Monsieur Roumestan* has begun to ask questions and can not stop. The song of Simone needs a last line, and this time it is a line for two.
+The plan of `b1-2`, units 19 to 36, is in [story-b1-2.md](story-b1-2.md). This was the list before that plan. Open threads: Josette is in Montréal in the winter, and it is her first journey. She finds out what Simone's life was, and that forty-one years are not a hole in the life of the other one. Who runs the shop? Vy, with a full hand of Riri's work, a roof until spring, and the box on the form still empty. Her father has bought a ticket, one way. Everybody wants the new sign now, and the street has too much doubt: the pharmacy puts it after *OUVERT*. Hugo has found somebody to eat with. *Monsieur Roumestan* has begun to ask questions and can not stop. The song of Simone needs a last line, and this time it is a line for two.

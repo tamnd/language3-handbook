@@ -1,0 +1,162 @@
+# The fourth French book: La voix passive
+
+This is the plan of `b1-2`, the second book of level B1: 18 units for a reader who has finished *Point de doute*. The files start again at 01, so unit 1 here is unit 19 of the level. The place, the kind of French and the people of [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) and [story-b1.md](story-b1.md) have fixed. If a unit changes something, change this file too.
+
+The working title was *Reviens, Josette*. The book is called *La voix passive* now, as the second one is called *Le passé composé*: the name of a form that the book teaches, and of a thing in the story. The passive says what was done and keeps quiet about who did it. A whole street does the same for five months.
+
+## The question of the book
+
+Monday 26 October, eight in the morning. The shop is closed on Mondays, Josette is in the sky, and somebody rings. It is Madame Costa with a ladder. *Votre toit a été payé.* Twelve thousand three hundred and thirty euros. She has promised not to say the name. **Paid by whom?** *Par qui ?*
+
+Riri answers on the first page: *On a payé.* Vy hears "somebody has paid", and asks who. *J'ai répondu*, says Riri. He has.
+
+The truth: *on* is not only "somebody". It is "we". On the night of 24 October, when the programme was over, Riri took his savings across the street. He sat at Madame Costa's window and saw the others come, one after the other, each with an envelope, each in the dark, and each with the same sentence: *Surtout, ne le dites à personne.* So thirty people have paid, and each of them believes that he has given a small piece and that some rich person has paid the rest. Madame Rochat and Monsieur Claes promised theirs by telephone, and Madame Costa counts a promise as money. When Vy asks *C'est toi ?*, each one turns red and says no. It is true: nobody has paid *the* roof.
+
+**The thirty-first is Vy.** In unit 1 Madame Costa says that twenty euros are missing. Vy takes them out of her pocket, so that the matter is closed, and forgets it. For five months she looks for a person, and she is one of them.
+
+In the first book people wrote and did not say it. In the second one they said how it was and not what happened. In the third one everybody was sure. In this one everybody has done a good thing, and nobody admits it. It is also the answer to the empty box of `b1-1`, unit 13, *Combien de temps souhaitez-vous rester ?* Vy does not find it by thinking about herself. She finds it when she counts who *on* is, and arrives at thirty-one.
+
+## Who tells the story
+
+Since the first book Hélène has read the stories aloud: `narrator: helene` stands in each `book.yaml`. Nobody has ever said so on a page. In unit 18 the narrator says *je* for the first time: *La sixième enveloppe, c'était la mienne. Et je n'ai rien dit. Pendant cinq mois. Moi !* And then: *Tout est exact. Enfin, presque.* Do not prepare it by a remark. It works because she is present in nearly each scene, and because she says *Rien* in this book.
+
+## The jokes that carry the book
+
+- **Hélène says nothing.** She keeps a secret for the first time in her life, and it hurts. She begins a sentence, stops, and says *Non, rien.* The street thinks that she is ill, and Monsieur Haddad gives her something for the throat.
+- **Lundi.** Josette leaves a sheet on the table: *Je reviens lundi. J.* It does not say which one. Each week she rings up and says *lundi*, and on Mondays the shop is closed. Simone did the same in July.
+- **Roumestan asks.** He has put one question in `b1-1`, and now he can not stop. He answers each question with another one, so nobody ever hears a yes or a no from him.
+- **Riri talks.** He says twenty words a day now. *Il faut bien que quelqu'un parle*, since Josette is away. The reader can still count them in each unit.
+- **The street doubts.** The mark of doubt is on each door and each price in November. It was a good idea for one week.
+
+## The people
+
+| Person | Wants | Fault | Does not say |
+| --- | --- | --- | --- |
+| **Vy**, 26. She has the key. | to thank the person who paid, and then to be quits | She looks for one person, always in the singular. | that she wrote a number into the box and does not believe it |
+| **Josette**, 63, in Montréal | to see where Simone was for forty-one years | She says *lundi*. | that the shop goes on without her, and that this frightens her |
+| **Simone**, 64, in Montréal | to show her life and not to excuse it | She shows one thing each day and waits for the question. | that the song still has no last line |
+| **Riri**, 71. Twenty words a day. | that Vy takes his stool | He says the solution once and does not say it again. | that his hand is well enough to play, and not to set |
+| **Hélène**, 38 | to tell it | She keeps quiet so loudly that everybody notices. | that she has paid, and that she is telling the book |
+| **Hugo**, 18, in Brussels | to bring somebody home at Christmas | He still says that the flatmate is calm. | that Jef speaks no French, and that he thought the same of Hugo |
+| **Madame Costa**, 45 | to finish before the gulls come | She gives numbers, and she gives no comfort. | thirty names |
+| **The father of Vy**, 61, *Thành*. He comes in unit 11. | to see how his daughter lives | He has bought a one-way ticket and lets her find it. | why. He did not know how long she would like him to stay. |
+
+Small parts. *Monsieur Roumestan*, 58, buys one sheet after the other. *Monsieur Haddad*, 45, puts the mark after *OUVERT*. *Awa*, 34, carries an envelope from Lausanne to Madame Costa and says so, one time (unit 3). *Inès Carle*, 31, makes a programme about the street that doubts, and rings up before she says something now. *Aïssatou*, *Monsieur Claes* and *Madame Rochat* come by telephone. New: **Zoé**, 19, wants to learn the trade and says five thousand words a day (from unit 8). **Jef**, 20, from Ostend, the flatmate (unit 9). **Denis**, 70, the neighbour in Montréal who waters the plants and talks to them about hockey (from unit 7). A choir of thirty people in Montréal, *Les Fausses Notes*. The cat is fed by five people and grows.
+
+**Nobody is stupid here, and nobody is a hero.** Nobody makes a speech about how good the street is. They all feel caught.
+
+## Montréal
+
+Josette finds out that forty-one years are not a hole in the life of the other one. Simone was a typesetter at a newspaper until the computers came, then she ran a small library, and for twenty years she has led a choir of people who sing out of tune. Every one of them knows Josette, from a song of Simone's in which a woman says *C'est pas grave*. They greet her with it in the street. She laughs, and the third time she does not laugh any more. In unit 17 she writes it all to Vy, in the longest letter of the book.
+
+Why does she stay so long? Because she hears each week that the shop goes well. *Tout va bien*, says Vy, and she means it kindly. It is the wrong sentence again.
+
+## The song
+
+It is the one that Simone has hummed since August. The text is ours. Line 1 comes in unit 7, line 2 in unit 10, line 3 in unit 14. The fourth line is for two voices, and for most of the book there is only the first half of it.
+
+> On a fermé la porte, on a gardé la clé,
+> On a laissé des lampes et des chaises partout.
+> On a dit « Tout va bien », on s'est trompés d'année.
+> *— On, c'est qui ? — C'est nous.*
+
+## The clues
+
+- Unit 1: *On a payé*, *J'ai répondu*, Hélène is red, and the twenty euros.
+- Unit 2: everybody feeds the cat, and each one thinks that he is the only one. Here is the whole solution, with a cat in it.
+- Unit 3: Awa says that she has an envelope for Madame Costa, from Lausanne.
+- Unit 6: a man who wants a receipt for eight euros would want one for twelve thousand.
+- Unit 10: the bill says *payé en 31 fois*. In France this is how one pays in instalments. So Vy thinks of a poor person who came back thirty-one times.
+- Unit 10 again: the cake is cut, and everybody has his *part*.
+- Unit 13: Madame Costa says that one of them wanted a receipt.
+- Unit 15: *Combien ?*
+
+Never say that something is a clue.
+
+## The false ends
+
+- **Unit 6**: it was Monsieur Roumestan. There is a cake with his name. He asks *Pourquoi est-ce que j'aurais fait ça ?*, and they find him modest.
+- **Unit 12**: it was the father of Vy. He has sold something, and he has come with a one-way ticket. Vy is afraid that it was the house. It was the boat, and the money was for the ticket.
+- **Units 13 to 14**: it was Simone, thinks Josette. It was Josette, thinks Simone. They thank each other for a whole evening, each more and more coolly.
+
+## The end
+
+Unit 15: Vy has asked everybody *C'est toi ?*, and everybody said no. Now she asks with one word: *Combien ?* *Trois cents*, says Monsieur Haddad at once, and has to sit down. It takes one evening. Thirty people, thirty numbers, and they make 12,310. *Il manque vingt euros*, says Vy. Madame Costa only looks at her. Vy does not remember.
+
+Unit 18: the night from Saturday 27 to Sunday 28 March 2027. In October Riri put the clock back and there was one hour more. Now the hour has to be returned: at two o'clock it is three. Everybody is in the shop under the new roof, and one tile is missing, because a pair of gulls sits there. Josette's plane is late, and she has said *lundi*. At half past two, which does not exist in this night, the door opens. *Je suis en retard ?* *De zéro minute*, says Riri, and turns the hand.
+
+Then Madame Costa gives Vy the bill. Line 31: *Vy, 20 €.* The narrator says *je*. Simone sings the fourth line, the first half. Nobody has written the second half. Vy sings it, out of tune, and it is the right one. Her father has not understood the words, and he asks her in Vietnamese what they mean. She has to choose: Vietnamese has one "we" that takes in the person one speaks to, and one that leaves him out. She says *chúng ta*. He stays until Monday.
+
+## The units
+
+Units 6, 12 and 18 review, and unit 18 has the test of the book and of the level. A unit has 18 new words, which is the most that the check allows. With the 874 of the three books before they make about 1,198, and the numbers and months of the first book bring the sum near the 1,250 of the level. The names in "Covers" are those of `levels/fr.yaml` without the start `b1-`.
+
+| Unit | Happens, and the last line | Pattern | Words | Covers |
+| --- | --- | --- | --- | --- |
+| **1. Payé par qui ?** | Monday 26 October, eight o'clock. The roof has been paid. Twenty euros are missing, and Vy gives them. She asks five people who it was. Hélène comes at once, and for the first time she knows nothing. On the table lies a sheet: *Je reviens lundi.* Vy thinks of the next one. | *le toit a été payé, par qui ?*; *on a payé* | une tuile, les travaux, un ouvrier, couvrir, solide, refaire, une facture, un montant, régler, une dette, généreux, économiser, la sonnette, sursauter, soupçonner, discret, rougir, mériter | passive, hear-talk, solve |
+| **2. Je m'en occupe !** | Thursday. Everybody helps. *Je m'en occupe !*, say five people, and run. In the evening there is coffee for thirty, no poster is printed, and the cat has been fed five times. Each of them thought that he was the only one. | *s'occuper de, penser à, compter sur, tenir à*; *je m'en occupe, j'y pense* | une tâche, une liste, à tour de rôle, partager, un coup de main, le ménage, s'occuper de, se charger de, compter sur, tenir à, penser à, dépendre de, la caisse, nourrir, surveiller, débordé, se débrouiller, un imprévu | verb-prep, group, discuss |
+| **3. Dès que j'arrive** | Friday 30 October. Seven messages from Josette: the seat, the window, the belt, the customs. *Combien de temps ?*, asks the officer. *Jusqu'à lundi.* *Lequel ?* She rings at four in the morning, because this week Montréal is five hours behind and not six. | *dès que, depuis que, pendant que, au moment où* | un vol, un passager, un siège, un hublot, la ceinture, atterrir, la douane, un douanier, fouiller, un bagage, la durée, déclarer, dès que, depuis que, au moment où, le décalage horaire, s'endormir, un réveil | time-links, travel, tell-story |
+| **4. Jusqu'à ce que** | Monday 9 November. The box on the form is still empty, and the time ends on Saturday. Vy asks the office in a correct email if one may write *Je ne sais pas encore*. *Votre réponse doit être un nombre.* She writes one. On Sunday her father rings: he has a ticket. *Un aller simple.* | *pour que, avant que, bien que, jusqu'à ce que* | pour que, avant que, bien que, jusqu'à ce que, obligatoire, cocher, un nombre, valider, automatique, expirer, la date limite, un titre de séjour, renouveler, s'installer, provisoire, un aller simple, préciser, veuillez | subj-links, write-mail, interview |
+| **5. Ouvert, peut-être** | November. The mark is on all doors. *Frais*, says the fish shop, with the mark. *Oui*, says a bride, with the mark. Inès writes an article, for and against, and rings up before she prints it. Monsieur Haddad takes his mark down: *Une pharmacie, ça ne doute pas.* | *ça se voit, ça s'écrit, ça ne se dit pas* | une enseigne, un commerçant, une mode, se répandre, une habitude, ridicule, un réseau social, un commentaire, une vidéo, un abonné, un lien, réagir, exagérer, une conséquence, agacer, en général, au fond, c'est-à-dire | passive, read-view, discuss, write-text |
+| **6. Merci, monsieur !** (review) | Saturday 28 November. All clues point to Monsieur Roumestan. A cake, a cloth, a ribbon, and he asks nothing but questions. At night Vy thinks of the receipt for eight euros. *Ce n'est pas lui. Il n'a pas demandé de reçu.* | units 1 to 5 | un gâteau, un buffet, une nappe, un ruban, un compliment, la reconnaissance, une enquête, un indice, un suspect, interroger, nier, innocent, un bienfaiteur, modeste, gêné, flatté, un sourire, une conclusion | hear-talk, read-story, tell-reasons |
+| **7. Ce qui s'est passé là-bas** | Sunday 6 December. First snow. Thirty strangers greet Josette with *C'est pas grave !* She does not know why, and Simone says: *Ce dont tu te souviens, moi, je l'ai chanté.* Line 1 of the new song. | *ce qui, ce que, ce dont, dont* again | la neige, glisser, geler, un gant, une écharpe, une pelle, un chœur, répéter (a song), une salle, un piano, une partition, une soirée, célèbre, une tempête, rougir again, se rendre compte, un sens, au fur et à mesure, gêner, un quartier again | relative-dont, hear-talk, travel |
+| **8. Cinq mille mots par jour** | Tuesday 15 December. Somebody must learn the trade. Four candidates answer Vy. The fifth, Zoé, asks the questions. Riri is the jury. She speaks for twenty minutes, and he says *Elle*. | *je souhaiterais, vous devriez, il faudrait* again, with *si* | un candidat, un entretien, une annonce again, l'expérience, un défaut, une qualité, motivé, embaucher, un poste, un horaire again, une responsabilité, un apprenti, bavard, patient, adroit, maladroit, un essai, convenir à, postuler, un emploi | interview, conditional, if-unreal |
+| **9. Treize desserts** | Thursday 24 December. Hugo comes with Jef, who is calm, for he speaks no French. Thirteen sweets on one table, and a present for everybody. Each parcel goes to the wrong person. | *je te l'offre, donne-les-lui* again | une noix, une datte, une orange, le miel, une bûche, déballer, échanger again, un réveillon, une coutume, sucré, une amande, un nœud, une guirlande, muet, deviner again, un geste, traduire again, goûter again, un emballage, un régal, à part, un proverbe | double-pronouns, between, discuss |
+| **10. En 31 fois** | Wednesday 6 January. The cake of the kings, and Vy sits under the table and says who gets which part. In the same hour she finds the bill: *payé en 31 fois*. So he is poor, she thinks. Line 2 of the song. | all the ways to hide who did it: *a été, on, se* | une galette, une part, une couronne, une fève, un roi, une reine, un versement, à crédit, la misère, une calculatrice, diviser, un total, un centime, une énigme again, avare, dépenser, rembourser again, une mensualité, emprunter, un tiers | passive, read-facts, tell-reasons |
+| **11. Un aller simple** | Thursday 4 February. The father of Vy lands with one bag and eleven jars. Hélène talks to him, loudly and slowly. Vy stands between them and leaves out what is not polite, in both directions. In the evening each of them knows it. | *il dit que, il demande si, il voudrait savoir ce que* again | un interprète, interpréter, la politesse, baisser les yeux, s'incliner, un bocal, un piment, la sauce, maigre, le respect, une formule, sous-entendre, vexer, au juste, hocher la tête, une bise, tutoyer, vouvoyer | between, pass-on, reported |
+| **12. La maison ou le bateau** (review) | Saturday 6 February, Tết. The café is full. The father has sold something. Vy does not ask at the table, and then she does. *Le bateau*, he says. Everybody calls him *Papa*, and Josette asks by telephone what his name is. | units 7 to 11 | un bateau, pêcher, un filet, un ancêtre, l'année lunaire, un vœu again, une enveloppe rouge, une chèvre, renoncer à, un sacrifice, méconnaître, en réalité, un soulagement, la fierté, trinquer, éplucher, un invité, une vapeur, un bouillon | between, hear-talk, tell-story |
+| **13. Le tabouret** | Friday 19 February. Riri's hand is well, and it is too slow. He stops. The street wants to give a speech, and he wants the contrary. He gives his stool to Zoé and his stick to Vy, and uses all his twenty words in one sentence. | *je suis content que, je regrette que, pour que* again | un tabouret, la rééducation, un muscle, raide, prendre sa retraite, un collègue, un successeur, la carrière, le départ again, un hommage, ému, l'émotion, la fierté again, un tablier, user, usé, se passer de, succéder à, une étape, un pot (de départ) | subj-feeling, hear-talk, tell-talk |
+| **14. Une voix, deux voix** | Sunday 28 February. The song goes from Marseille to Montréal and comes back half a second late. Three lines are good. The fourth has one half. *Qui chante la réponse ?* Nobody knows. | *en chantant, avant de, sans* again | un couplet, une rime, une mélodie, un rythme, un vers, aigu, grave, le souffle, un écho, composer, accompagner, le volume, une répétition, entraînant, mélancolique, une chorale, un solo, un duo, un titre again | write-text, hear-media, gerund |
+| **15. Combien ?** | Saturday 13 March. Vy changes the question. *Trois cents*, says Monsieur Haddad, and has to sit down. Thirty people, thirty numbers, one evening. They make 12,310. | *les enveloppes qu'ils avaient apportées* | une enveloppe again, un don, un donateur, avouer again, d'un seul coup, à son tour, se méprendre, un soulagement again, additionner, une addition again, un singulier, un pluriel, un complice, en cachette, un engagement, collectif, anonyme, éclater, la plupart, une moyenne, chacun, davantage | participle-agree, past-before, solve |
+| **16. Il manque une tuile** | Wednesday 17 March. The roof is ready but for one tile: two gulls sit in the gap. They may not be touched. In the meeting the street talks for two hours about a bird. *Avoir une tuile* means to have bad luck. Vy's card comes, and nobody asks her anything. | *il est possible que, je ne pense pas que, bien que* again | un goéland, un nid, un œuf, une espèce, protégé again, une loi, déranger, un bec, une plume, un toit again, s'envoler, un règlement again, une amende, l'environnement, un habitant, cohabiter, une bassine, un trou again, un compromis, un bilan, une aile, pondre | subj-doubt, read-facts, group |
+| **17. Tout va mal** | Sunday 21 March. The long letter of Josette: forty-one years, told with all pasts. At the end: *Tu dis que tout va bien. Alors, je ne manque pas.* Vy writes back in one line. It is not *Tout va bien*. | all the past times again | manquer à, un quotidien, une rédaction, une bibliothécaire, l'exil, une époque, une rupture, une habitude again, oser, un regret, l'absence, une cicatrice, évoquer, soutenir, au bout de, autrefois, à jamais, la nostalgie, une décennie | pasts-together, write-text, read-story, tell-reasons |
+| **18. On** (review, test) | The night of 27 March, one hour less. See "The end". | the whole book | l'heure d'été, avancer, exister, une ligne again, une voix again, un narrateur, à l'unisson, une bienvenue again, se taire again, un pronom, inclure, exclure, le printemps, un adieu, une étreinte, entier, désormais, ensemble again, la lumière, un changement, à l'avance, le petit jour, sans cesse | tell-talk, read-story, hear-media, write-text |
+
+The word "again" marks a word of an older book or unit that comes back and is not counted as new. A unit that needs one more new word finds it when it is written.
+
+## What must be in it
+
+- **Points**: `passive` (1, 5, 10), `verb-prep` (2), `time-links` (3) and `subj-links` (4) come for the first time. The other 17 come a second time, mostly as a choice between two forms.
+- **Can-do**: each of the 17 names of the level comes at least once more. `between` (9, 11, 12), `write-mail` (4) and `tell-talk` (13, 18) are main points.
+- **Topics**: money 1, 10 and 15, work and applications 2, 8 and 13, travel 3, moving to another country 4 and 11, media and technology 5, relationships 7, 12 and 17, words of different countries 7, health 13, environment 16, education 8 and 13.
+- **Texts**: story in each unit, bill 1, formal email 4, opinion article 5, report of an event 6, interview 8, rules 16, letter 17, song 14 and 18. The song is our own, so no rights are needed.
+- **Sound**: the joins one must, may and must not make come again in 1 (*a été*), 4 (*bien qu'on ait*) and 11. Voices of politeness 4 and 11, of surprise 1. Montréal in 3, 7 and 17, Brussels in 9, for the ear only. In each unit one sentence stands there with no mark at the end, as in `b1-1`.
+- **On** has two senses, and the book never says which one is meant before unit 15. The English line under *On a payé* is *It's been paid*. Do not translate it with "somebody" or "we".
+- **What comes back**: the key and the hundred doors (1), the six chairs (12), *Tu es sûre ?* (3), *C'est pas grave* (7), the thirteen plants (7), the hour (18), the third 3 (15).
+
+## Words that lie
+
+*Une facture* is a bill and not a fracture. *Un vol* is a flight and a theft. *Un siège* is a seat and a siege. *Le volume* is loud or thick. *Une part* is a piece of cake, and *à part* is "apart from". *Une tuile* is a tile and bad luck. *Grave* is serious and low in tone. *Un entretien* is an interview and the care of a house. *Assister à* is still not "to assist". Each gets one line where it comes.
+
+## Voices
+
+The voices of `b1-1` stay. Simone and Josette are in Montréal, so f3 and f4 are free in the shop. *Zoé* takes f3 and is never in one talk with Josette or Madame Rochat. *Denis* and the officer of the customs take m3 and are never in one talk with Monsieur Haddad, Monsieur Claes or Monsieur Roumestan. *Jef* speaks no French and has no voice before unit 18. The father of Vy takes m1 and is never in one talk with Riri, unless there is a fourth male voice by then. He speaks few French words, and no voice plays an accent. Monsieur Haddad and Monsieur Roumestan both have m3, so in unit 6 Monsieur Haddad is at the buffet and says nothing.
+
+## The sign on the page
+
+The mark is not in Unicode. As in `b1-1`, unit 16, a sign on a door gets the label of Paul instead: *OUVERT (p. de d.)*. Do not put a similar letter of another alphabet there.
+
+## What the units 1 to 6 fixed
+
+Nothing yet. Write it here when they are done.
+
+## Sources, and what to read before writing
+
+- ***On***: Wiktionnaire, [on](https://fr.wiktionary.org/wiki/on), gives both senses that the book needs, "one or more persons who are not named, in place of a passive" and "we, with the person who speaks". Wikipédia, [On (pronom)](https://fr.wikipedia.org/wiki/On_(pronom)), has the sentence *on sonne à la porte*.
+- **The five hours**: in France summer time ends on the last Sunday of October (Wikipédia, [Heure d'été](https://fr.wikipedia.org/wiki/Heure_d%27%C3%A9t%C3%A9)), in Québec on the first Sunday of November (Wikipédia, [Heure au Canada](https://fr.wikipedia.org/wiki/Heure_au_Canada)). In 2026 these are 25 October and 1 November. In unit 18 summer time in Québec has begun already, on the second Sunday of March.
+- **En plusieurs fois** for instalments (10), *tuile* for bad luck (1, 16), *la fin de semaine* and *bonjour* in Québec: Wiktionnaire.
+- **The roof**: a small old roof of round tiles, how long it takes, and if one works on it in winter. Ask a roofer.
+- **The papers of Vy**: the site in unit 4 is invented, as in `b1-1`, unit 13. The unit gives no advice on law.
+- **The thirteen sweets** of Christmas in Provence (9), the cake of 6 January and the youngest person under the table (10): one source each.
+- **The gull**: *goéland leucophée*, called *gabian* in Marseille. When it builds its nest, and what the law says about it. Look at the page of an association for birds before unit 16.
+- **Tết** in 2027 is on Saturday 6 February, and the year is that of the goat: look again in a calendar.
+- ***Chúng ta* and *chúng tôi***: the Vietnamese books of this handbook have them. Unit 18 explains them in one line.
+- **Names**: *Zoé, Jef, Denis, Thành* are first names only. Look for a real choir with the name *Les Fausses Notes* before unit 7, and take another name if there is one.
+
+## Not checked
+
+- Nobody who grew up with French has read this plan. The book hangs on *on*: somebody must say if *On a payé*, from Riri, can really be heard in both ways.
+- How a roofer writes a bill, and if *payé en 31 fois* can stand on it.
+- How long a visitor from France may stay in Canada. Five months is our guess, and no unit gives a rule.
+- The choir, the library and the newspaper in Montréal are invented.
+- The words of the table are a first choice. A script compared them with the lists of the three books before. A word that a unit does not need can go.
