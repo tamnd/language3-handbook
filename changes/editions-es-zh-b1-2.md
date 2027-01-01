@@ -1,0 +1,1 @@
+- Added: Spanish for Chinese speakers, level B1, book 2, units 7 to 18. The book is now complete with 18 units.

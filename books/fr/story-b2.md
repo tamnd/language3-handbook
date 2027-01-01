@@ -162,7 +162,7 @@ Units 6, 12, 18, 24, 30 and 36 review. Unit 18 has the test of the first book, a
 | 5. Veuillez agréer | Monday 26 April. A yellow sign on number 7: fourteen flats, and the wall will disappear. Vy writes to the town hall. Version one is from Josette, version two from Simone, version three arrives. The answer comes at once: *Nous en prenons note.* | *Peut-être pourriez-vous… Ainsi avons-nous…* | un permis de construire, un chantier, démolir, solliciter, suspendre, ci-joint, l'objet, agréer, la bienveillance, une tournure, soutenu, un courrier | word-order, write-letter |
 | 6. La plus grande faute de France (review) | Friday 30 April. Sixty people, four theories and one proof reader. Solange Merle finds the mistake that everybody feels: there must be one, the wall says so itself. Maître Delmas wins. Then Camille puts her ruler on the wall: *Il y a un T.* | units 1 to 5; *prendre la parole, tirer une conclusion* | une correctrice, l'orthographe, accorder, une règle, une coquille, mesurer, une lacune, rigoureux, prendre la parole, tirer une conclusion, en somme | sum-up, collocations, read-prose |
 | 7. Quatorze clés | Tuesday 4 May. Yanis comes with a model, fourteen small people and the better numbers. Everybody is against him until Awa puts down her bag. *Le numéro quatorze, c'est moi.* She says it once. | *bien que, même si, alors que, tout en, avoir beau* | un architecte, une maquette, une coopérative, un logement social, la pénurie, s'entasser, une cloison, un étage again, la priorité, un dilemme, à l'étroit, un emménagement, se résigner | concession, debate |
-| 8. Sous la lumière | Monday 10 May. It rains, so Camille works with a lamp that sees through white. She explains it to Malick with an onion. On the screen stands a long word with two P and two H. Josette sits down: it is her own trade. | *si bien que, tellement que, de sorte que, d'où* | un pigment, infrarouge, invisible, un échantillon, un laboratoire, une onde, traverser, absorber, dater, une pelure, superposer, révéler, un capteur | effect, explain |
+| 8. Sous la lumière | Monday 10 May. It rains, so Camille works with a lamp that sees through white. She explains it to Malick with an onion. On the screen stands a long word with two P and one H. Josette sits down: it is her own trade. | *si bien que, tellement que, de sorte que, d'où* | un pigment, infrarouge, invisible, un échantillon, un laboratoire, une onde, traverser, absorber, dater, une pelure, superposer, révéler, un capteur | effect, explain |
 | 9. Le masculin l'emporte | Thursday 13 May. SONT. *Elles sont parties où ?*, asks Vy, and seven people correct her. Solange explains the rule on the radio: eleven letters too many would be a crime, and one E is enough. Vy writes *ils* into her notebook, in ink. | *comme, puisque, car, à cause de, grâce à, faute de* | l'emporter sur, le masculin, le féminin, épicène, une exception, un grammairien, une norme, l'usage, l'encre again, arbitraire, évoluer, incontestable, une entorse | cause, hear-argument, read-views |
 | 10. Vu de Genève, vu de Dakar | Wednesday 19 May. Five newspapers from five countries, and a wall in each. In Brussels it is about the letter E, in Québec they ask who the typographers were, and the article is cut by Inès, because it is too long. | *elle avait expliqué que, on ignorait si* again, with all the times | un tirage, un envoyé spécial, un éditorial, une dépêche, ironiser, souligner, un néologisme, la francophonie, une rubrique, un abonnement, une manchette, déformer | reported-past, read-fast, hear-media |
 | 11. Quelqu'un qui sache | Monday 24 May. ONZE. Who still knows them? The archives have a list: L. Pastorel, M. Ferri, R. Sauvan. Monsieur Roumestan asks at last a question that helps: *Et le L., c'est Louis ?* Everybody writes *Louis*. | *quelqu'un qui sache, le seul qui soit, rien qui* | les archives, un registre, une initiale, un recensement, dépouiller, recenser, un descendant, une génération, un rayon, microfilm, introuvable, une trace, consulter | subj-relative, read-views |
@@ -172,7 +172,7 @@ Units 6, 12, 18, 24, 30 and 36 review. Unit 18 has the test of the first book, a
 | 15. Mesdemoiselles | Monday 7 June. Solange comes with a wet cloth: *C'était moi.* It was only chalk. In the same hour Zoé opens the wage book: eleven typographers, and before each name *Mlle*. All look at Vy. *Si tu avais insisté*, says Solange, *je t'aurais encore corrigée.* | *si j'avais su*; *je regrette que personne ne t'ait crue* | un livre de paie, mademoiselle, insister, aveugle, un préjugé, sauter aux yeux, s'obstiner, mal à l'aise, un aveuglement, réhabiliter, à tort, s'incliner devant, une évidence | if-past, subj-past, read-prose |
 | 16. À condition que | Wednesday 9 June. Five sides, one table and Monday at seven the machines. The staircase goes up along the wall behind glass. It costs one flat. Awa looks at the model. *D'accord*, she says, and everybody hears what the word can weigh. | *à condition que, pourvu que, sans que* | une concession, un préavis, une contrepartie, une cage d'escalier, vitré, empiéter, un terrain d'entente, à condition que, pourvu que, un avenant, léser, une impasse, parvenir à | subj-wide, negotiate |
 | 17. La doyenne | Friday 11 June. Madame Fabre rings up the oldest woman of the quarter. Both speak clearly, and each one organises another feast. In the evening Camille cleans the last line, alone. She doesn't sleep. She asks Riri one thing. | *quand le drap sera tombé, on aura…*; *elle aura mal compris* | un quiproquo, sourd, articuler, une invitation again, une doyenne again, prendre au mot, un drap, guetter, un malaise again, une appréhension, faire semblant, hausser le ton, solennel, une canne, sur son trente et un | future-perfect, bridge |
-| 18. Danser (review, test) | Saturday 12 June, eleven o'clock. See "The end of book one". | the whole book | le silence again, un fou rire, une assemblée, valser, une valse, un cavalier, une gréviste, une revendication, un patron, blanchir, soixante fois again, la rancune, à pleins poumons, un siècle again, inouï, essoufflé | read-prose, tell-talk, talk-free |
+| 18. La dernière ligne (review, test) | Saturday 12 June, eleven o'clock. See "The end of book one". | the whole book | le silence again, un fou rire, une assemblée, valser, une valse, un cavalier, une gréviste, une revendication, un patron, blanchir, soixante fois again, la rancune, à pleins poumons, un siècle again, inouï, essoufflé | read-prose, tell-talk, talk-free |
 
 ### Book two: Le futur antérieur
 
@@ -305,6 +305,61 @@ The new words of each unit, as they stand in the blocks. Use them, and do not te
 - **Unit 5**: un permis de construire, un chantier, un immeuble, démolir, suspendre, un recours, un courrier, un objet, ci-joint, solliciter, la bienveillance, prendre note, agréer, une tournure, soutenu, sec, mielleux, rédiger, or.
 - **Unit 6**: un correcteur, l'orthographe, accorder, une règle, une coquille, relire, mesurer, un écart, une lacune, rigoureux, une théorie, pencher pour, prendre la parole, tirer une conclusion, d'une part, en somme, à l'unanimité, interrompre.
 
+## What the units 7 to 12 fixed
+
+The units 7 to 12 are written. These points hold for the writers of the units 13 to 18 and of book two:
+
+- **Dates**: 4, 10, 13, 19, 24 and 28 May, as in the table. The wall gives TYPOGRAPHES (8), LES and SONT (9), ONZE (11), DE CETTE MAISON and a small *12 juin* in the corner (12).
+- **Yanis and Awa** (7): Yanis says *Votre mur est magnifique, madame. Mais personne ne dort dessus.* Awa lives with Malick in two rooms, three people when her mother comes, and has a window that does not close. Madame Costa and Monsieur Haddad repaired it in unit 9: it still does not close, but it is straight. Malick put the plastic postwoman beside the sugar on the counter and said *J'ai seulement poussé le sucre*. Hélène did not give it back.
+- **The lamp** (8): coal in the old blue absorbs the wave. The left side was wet, and water absorbs all, so nobody saw LES ONZE. Camille keeps sample number 3 at the laboratory.
+- **The seven corrections** (9): Hélène is the first with *Ils, Vy.* Then come Haddad, Solange, the baker, Simone, a delivery man and Malick. Her father says on the telephone *Elles sont où ?*, she corrects him, and he says *Ah. D'accord.* Vy writes *ils* in ink.
+- **The five newspapers** (10), all invented: La Gazette des Deux-Gares (Brussels), Le Courrier du Bout-du-Lac (Geneva), L'Horizon du Plateau (Dakar), Le Carillon (Montréal), Le Petit Quai (Marseille). Le Carillon asks who the typographers were. Inès cuts Denis at *et surtout si...*, and Hélène wraps gouda in page two. Vy keeps page one in her notebook. The commission in Geneva answers in 2029.
+- **The list** (11): the staff of the Imprimerie Carbonel, 5, rue de la Virgule, without a date, on paper of the thirties: *L. Pastorel, M. Ferri, R. Sauvan* and eight more, initials only. In the census of 1946 none of the eleven is in the street, and in 1941 there was no census. The street invents first names: Louis, Marcel, René, Georges. Awa has four Pastorel in her round, none of them Louis, and offers the first names. Hélène says *Non, merci.* Riri is asked *Tu connais un Ferri, toi ?* and says *Un Ferri ? Non.*
+- **The vote** (12): all are for the plaque but Solange. In 1993 she had read two pages of names for her newspaper, a whole night long. Awa gives the best reason for the plaque. Solange obtains one thing, no first names. The order reads *À la mémoire des onze typographes de cette maison, partis un 12 juin*, on two lines and without the comma, then eleven names with initials.
+- **Riri** says in unit 12: *Pour ma mère, 1936 a été une bonne année. Surtout pour les chaussures.* Nobody asks.
+- **D'accord**: I have heard you and say nothing more (7), I have just understood (8), that is enough (9), let's begin (10), I take it on (11), I can't prevent it (12). Unit 12 collects them.
+- **Solange corrects** *quatorzes* (7), *absorption* (8), *Menu des typographe* (9), *Acceuil* (10), *Georges* (11), the accent on *À* (12).
+- **Grammar that is done**: *bien que, alors que, avoir beau* (7), *si bien que, tellement que, de sorte que, d'où* (8), *puisque, car, grâce à, à cause de, faute de* (9), reported speech in the past (10), *quelqu'un qui sache, le seul qui soit* (11), *ayant lu, une fois la porte fermée, étant donné* (12).
+- **The size**: 1,777 to 1,845 words and 19 to 20 new words in a unit.
+
+The new words of each unit, as they stand in the blocks:
+
+- **Unit 7**: un architecte, une architecte, une maquette, une coopérative, un logement social, une cloison, un emménagement, un locataire, une locataire, la pénurie, s'entasser, à l'étroit, surpeuplé, surpeuplée, héberger, une liste d'attente, la priorité, un dilemme, défendre, faire valoir, se résigner à, avoir beau, a beau.
+- **Unit 8**: une onde, infrarouge, invisible, traverser, absorber, un capteur, un pigment, un laboratoire, un échantillon, dater, révéler, superposer, déchiffrer, une pelure, si bien que, tellement... que, de sorte que, d'où, à l'endroit.
+- **Unit 9**: le masculin, le féminin, épicène, une exception, un grammairien, une grammairienne, l'emporter sur, de trop, une norme, l'usage, arbitraire, évoluer, incontestable, une entorse, puisque, car, grâce à, à cause de, faute de, convaincant, convaincante.
+- **Unit 10**: un tirage, une manchette, une rubrique, un éditorial, un quotidien, un abonnement, un canard, un envoyé spécial, une envoyée spéciale, une dépêche, ironiser sur, souligner, déformer, déclarer, la francophonie, un néologisme, une commission, se demander, un témoin, mal élevé, mal élevée.
+- **Unit 11**: les archives, un registre, un recensement, consulter, dépouiller, un microfilm, un rayon, une initiale, un descendant, une descendante, une génération, remonter à, la vie privée, le personnel, une trace, introuvable, tomber sur, mettre en ligne, forcément, faire fuir.
+- **Unit 12**: une plaque, la mémoire, un deuil, se recueillir, rendre hommage à, un devoir, l'Occupation, une rafle, déporter, vider, un survivant, une survivante, chuchoter, baisser la voix, étant donné que, une fois, un lien, un raccourci, s'avérer, une supposition, l'inverse.
+
+## What the units 13 to 18 fixed
+
+The units 13 to 18 are written. These points hold for the writers of the units 7 to 12 and of book two:
+
+- **The title of unit 18** is *La dernière ligne* and not *Danser*, because the list of contents stands before the story.
+- **The surname of Léonie** is not known to the street before unit 18. The town hall has her as *Madame Léonie*. On the list of the archives stands *L. Pastorel*. So nobody in units 7 to 17 may say both names together.
+- **Eleven and ten.** Ten women went to the ball, and the eleventh, Léonie, stayed and painted *onze*. She had counted her own place. When she dances in unit 18, the sentence becomes true: *Maintenant, c'est exact.*
+- **The wage book** (unit 15) lay behind the cupboard. Mice have eaten the year, and it ends with the week from 8 to 12 June, 36 hours for each, and *Mlle* before each name. The pages after it are white, and the street takes this as a proof of death. In unit 18 we hear why: the columns were too narrow for the new wages.
+- **Dates and hours**: Tuesday 1, Friday 4, Monday 7, Wednesday 9, Friday 11 and Saturday 12 June. The cloth falls about a quarter past eleven.
+- **The shed.** On Friday 11 June only the roof goes. The walls and the floor stay until September, so the zinc box of book two lies safe.
+- **The staircase** is the idea of Malick. He lets the plastic postwoman climb along the wall of the model: *Elle lit en montant.* So she leaves the counter of the café in unit 16, and Awa puts her into the pocket of her son. The house has five floors, one line for each, and thirteen flats.
+- **The price of a yes.** Awa asks four short questions and says *D'accord*. In the story she says to Malick where they live: *Chez nous.* In unit 18 she still has no flat.
+- **Solange** rubbed the E out with white chalk in the night to Friday 4 June. She says it on Monday, washes the chalk off and keeps her opinion for one more hour. Then the wage book comes. She says *tu* to Vy from then on, and she writes *pardon* into Vy's notebook.
+- **Madame Fabre** says *je* by mistake in unit 13 and takes it back. She says it again in unit 18, before two hundred people, and keeps it. In unit 15 she says *madame* to Vy for the first time.
+- **Riri and his mother.** In units 15 and 18 somebody says *Pas maintenant, Riri*, and then one hears who *M. Ferri* was: Madeleine, his mother. The accordion was hers. No unit before 18 may give her first name or her surname.
+- **The comma.** The policeman in unit 14 misses it, too. On the plaque of unit 17 Solange finds one too many, and Riri asks for it.
+- **The coffee** is at 2 euros from unit 18 on.
+- **Grammar that is done**: nouns for verbs, *prière de, guère, rien que* (13), the passive, *on* and *se* (14), *si j'avais su* and the past of the subjunctive (15), *à condition que, pourvu que, sans que* (16), *quand le drap sera tombé* and *elle aura oublié* (17), the agreement after *être* (18).
+- **The size**: 1,690 to 1,850 words and 15 to 20 new words in a unit.
+
+The new words of each unit, as they stand in the blocks:
+
+- **Unit 13**: une cérémonie, le déroulement, une gerbe, une allocution, une minute de silence, un élu, une élue, le doyen, la doyenne, le protocole, un dépôt, la tenue, une dérogation, prière de, guère, rien que, une estrade, se figer, sobre, bâiller, un brouillon, recopier.
+- **Unit 14**: rectifier, effacer, un vandale, intact, intacte, irréversible, porter plainte, une victime, à mon sens, le pour et le contre, certes, en revanche, nuire à, légitime, une nuance, l'authenticité, une intention, un principe, sacré, sacrée, intervenir, intervenu, un pinceau.
+- **Unit 15**: aveugle, un préjugé, une évidence, sauter aux yeux, s'obstiner à, obstiné, à tort, l'orgueil, mademoiselle, Mlle, la paie, sous-payé, sous-payée, une tache, une marge, la poussière, un chiffon, la craie, présenter ses excuses, donner raison à, prendre au sérieux, pris au sérieux, bouleverser.
+- **Unit 16**: négocier, une concession, une contrepartie, en échange, un terrain d'entente, une impasse, parvenir à, parvenu, à condition que, pourvu que, sans que, un préavis, un avenant, léser, lésé, une cage d'escalier, un palier, vitré, vitrée, le long du, empiéter sur, empiète, visible.
+- **Unit 17**: sourd, sourde, articuler, tendre l'oreille, hausser le ton, un quiproquo, prendre au mot, pris au mot, reformuler, une canne, un drap, guetter, une appréhension, faire semblant, solennel, solennelle, sur son trente et un, en d'autres termes, mettre les choses au clair, un rite, un défunt, une défunte, une commémoration, au pied de la lettre.
+- **Unit 18**: un gréviste, une gréviste, une assemblée, une revendication, une augmentation, blanchir, blanchi, une valse, un cavalier, une cavalière, essoufflé, essoufflée, à pleins poumons, en chair et en os, un fou rire, inouï, inouïe, la rancune, une farce, bouche bée.
+
 ## Not checked
 
 - Nobody who grew up with French has read this plan. The first thing to ask: does *Les onze typographes de cette maison sont parties* sound as a mistake, and can one believe that nobody thinks of women for eight weeks?
@@ -312,3 +367,79 @@ The new words of each unit, as they stand in the blocks. Use them, and do not te
 - If letters under lime stay blue for ninety-one years, and if one can clean them in eight weeks.
 - If a cooperative can change its plan three days before the work begins. In life it takes months.
 - The units 13 to 18 of `b1-2` were read on their branch and agree with this plan: Josette is back, the father of Vy stays *jusqu'à lundi*, and the stool is with Zoé. If they change before they are merged, look here again.
+
+## What the units 1 to 6 of book two fixed
+
+The units 19 to 24 of the table are the files 01 to 06 of `b2-2`, and they are written. These points hold for the writers of the units after them:
+
+- **Dates of 2027**: Monday 6, Friday 10, Friday 17, Monday 20, Friday 24 and Thursday 30 September.
+- **The box** lay under the floor of the shed. Yanis's builders found it, and Madame Costa opened it with her crowbar. The lid was soldered and the zinc is tight, so the paper is hardly yellow. There is one single copy of four pages, and the price is three francs. Page three has the weather: *Vendredi 31 décembre : beau temps.* No article gives the whole name of a living person.
+- **Page four**: Vy read it alone in unit 1, folded the paper *un peu vite* and said: *Celle-là est déchirée. On la lira plus tard. Un article à la fois.* Hélène saw it and has not asked. So nobody else knows the headline before unit 25, and unit 25 must say why Vy kept it back.
+- **The list** hangs on the wall of the café on a large paper, with the articles on the left and the answers on the right. One: *VRAI, sauf Solange*. Two: *PAS ENCORE*. Three: *PAS ENCORE, ICI*. Four: *VRAI*, ten votes and one *PAS ENCORE*. Five: the line is empty, and it stays so.
+- **Who signed**: article one **M,** with a comma is Madeleine Ferri, the mother of Riri. Two, **L.**, is Léonie. Three, **O.**, is Odette, whose father was a fisherman who could not swim. Four, **R.**, is Rose Sauvan, who voted next to Léonie on 29 April 1945. Five, **M.** with a full stop, is **Marthe**. The book does not say her name in unit 24, and no unit explains it: Léonie hangs up, and the next time she asks what the weather is like. Whoever has read unit 18 knows it.
+- **The program** of Zoé invented **Gaston Doucet**, an old pharmacist who sings. Clients ask for him, and Monsieur Haddad says *Monsieur Doucet est en congé.* One evening somebody sings in the closed pharmacy. Nobody has asked him.
+- **Hours**: Josette works 49 a week, and five of them on Monday, when it is closed: *Je vérifie que c'est fermé.* Riri works 51 without pay. Since Tuesday 28 September he comes at ten past seven: *Je réduis.* The round of Awa is counted by a program that gives one minute for each street.
+- **The sea**: the door is about twenty metres over the port, *cent marches*. The water in the cellar of Hélène came from a pipe and cost her 310 euros. Awa has an aunt in Saint-Louis in Senegal. Her house stood ten metres from the water, and nine years ago the sea took the door. She says it once.
+- **The vote**: when Maître Delmas asks Vy for whom she votes, she says *Moi ? Pas encore.* Solange sees then that the mistake is in the title, in the word *Toutes*. Unit 28 can go on from here.
+- **New people**: Nora Belkacem, 44, climate scientist, voice f2, so never in one talk with Hélène. Her *pas encore* does not calm anybody.
+- **Hélène** borrows *Jusqu'à lundi* from Josette in unit 24, and Josette notices it.
+- **Grammar that is done**: *quand, aussitôt que* and *d'ici là* with the future perfect (1), *au point que*, *tant... que*, *d'où* for the second time (2), *quitte à, alors que*, *avoir beau* for the second time (3), *en raison de, dû à, sous l'effet de* (4), *elle avait écrit que... voteraient, le lendemain, la veille* (5), *les uns, les autres, certains, d'autres, reste que, toujours est-il que* (6).
+- **The size**: 1,750 to 1,850 words and 17 to 20 new words in a unit.
+
+The sources, opened in January 2027. Each unit that gives a rule of law or a figure says that it is simplified:
+
+- **Hours of work** (21): the law of 21 June 1936 went from 48 to 40 hours with the same pay. The legal week is 35 hours today ([Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F1911)). Keynes spoke in 1930 of fifteen hours ([text](http://www.econ.yale.edu/smith/econ116a/keynes1.pdf)).
+- **The sea** (22): 20 centimetres between 1901 and 2018, and until 2100 from 28 to 101 centimetres between the best and the worst case of the table ([IPCC](https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf)). The unit makes stairs of it: one step, then two or five more. In Marseille one has measured since 1885 ([Marégraphe](https://fr.wikipedia.org/wiki/Mar%C3%A9graphe_de_Marseille)). In the quarter Guet Ndar of Saint-Louis the water has brought houses down ([Guet Ndar](https://fr.wikipedia.org/wiki/Guet_Ndar)).
+- **The vote** (23): the words of article 17 are those of the [order of 21 April 1944](https://mjp.univ-perp.fr/france/co1944-2.htm). Three women were in the government of June 1936 and could not vote ([Blum I](https://fr.wikipedia.org/wiki/Gouvernement_Blum_I)). Who can vote today: [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F1367).
+- **Peace** (24): the pact of 1928, 63 countries and no sanction ([Briand-Kellogg](https://fr.wikipedia.org/wiki/Pacte_Briand-Kellogg)).
+
+The new words of each unit, as they stand in the blocks:
+
+- **Unit 1**: le zinc, souder, un couvercle, un pied-de-biche, un plancher, fragile, étanche, un exemplaire, dérouler, feuilleter, jaunir, un encadré, un centenaire, une prédiction, l'avenir, d'ici là, entre-temps, aussitôt que, parier, la postérité.
+- **Unit 2**: l'intelligence artificielle, un logiciel, un algorithme, une donnée, un modèle, entraîner, générer, plausible, deviner, une hallucination, fiable, se méfier de, un clavier, une consigne, une ébauche, superviser, automatiser, au point que.
+- **Unit 3**: le chiffre d'affaires, un bénéfice, une perte, rentable, le rendement, la productivité, un économiste, un salarié, une heure supplémentaire, le temps partiel, une cadence, un syndicat, s'épuiser, un loisir, flâner, un bénévole, en moyenne, réduire, quitte à.
+- **Unit 4**: le niveau de la mer, une marée, une côte, une digue, inonder, fondre, salé, un climatologue, le réchauffement, un rapport, une courbe, une tendance, un seuil, atténuer, en raison de, dû à, sous l'effet de, provoquer, à long terme, une cave.
+- **Unit 5**: un électeur, un scrutin, une urne, un bulletin, un isoloir, s'abstenir, la veille, un droit, éligible, promulguer, entrer en vigueur, priver de, l'égalité, la citoyenneté, une lutte, un militant, revendiquer, le suffrage, l'émancipation, un ministre.
+- **Unit 6**: la paix, un conflit, un traité, un armistice, un vainqueur, désarmer, un pacifiste, l'espoir, une illusion, naïf, lucide, s'entêter, baisser les bras, en vain, faire le bilan, un constat, une colonne, certains, d'autres, reste que, toujours est-il que.
+
+Not checked in these units: if a newspaper stays nearly white in a zinc box for ninety-one years, and if an eye used to the French of 1936 would find a word in the five articles that is too young.
+
+## What the units 7 to 12 of book two fixed
+
+The units 25 to 30 of the table are the files 07 to 12 of `b2-2`, and they are written. These points hold for the writers of the units after them:
+
+- **Dates of 2027**: Friday 8 October (Solange turns one page too many), Tuesday 19 (Madame Perrin), Friday 22 to Tuesday 26 (the film and the radio), Wednesday 27 (the town hall), Saturday 30 (the power cut, and the night when the clocks go back), Monday 1 and Tuesday 2 November.
+- **Page four**: Vy had read the headline on the first day and hoped that it would change. The corner was torn, and there was no initial. The piece with **LE LUNDI** was in Léonie's sewing box, and her needles were in it. It had stuck out of the zinc box in 1936, so she pulled, and Odette soldered. She never hid it: *Le coin, personne ne me l'a demandé.* Already in unit 7 she had given the right answer: *Évidemment qu'elle ferme. Il faut bien laver les draps.* The page hangs in the shop window now, stuck together.
+- **The shop** has lost a third of its clients. It is open from Tuesday to Saturday, from nine to six. On Tuesday 2 November nobody buys anything, and there are twenty croissants. Nobody has said what this means.
+- **The two secrets** are still closed. In unit 8 Josette says *Moi, je veux ce que tu veux*, and Vy says *Moi aussi*. In unit 12 Hélène asks Josette what she will do now, and Josette fills her glass. Unit 31 can begin from here.
+- **The offer of Lyon**: all or nothing, one Thursday a month, the transport paid by a patron. Madame Perrin needs an answer **before 31 December**. Nobody has said yes or no, so unit 33 must answer her. She looks for the press of her father, which was sold by weight in 1989 when she was seven.
+- **The list**: article six *VRAI, sauf le tram*, article seven *DOSSIER EN COURS*, page four *VRAI*.
+- **Who signed**: six, **P.**, is Paulette, who never saw the end of a film because of the last tram at ten past eleven. Seven, **G.**, is Giovanna, who had four papers with four first names and answered to all of them.
+- **Simone** wrote the review that she always wanted to write, and told the end of the film in it, for Paulette. The film and its makers are invented.
+- **Thành** wants to come for 31 December. The town hall has stamped the paper of the host, and it has gone to the consulate. The answer is open: units 34 to 36 may use it or not, but they must not forget it.
+- **The form with six names** lies in a drawer of Madame Fabre, with her own name on it, very small. She says *je* in that scene.
+- **Josette, Paul and Simone**: Josette and Paul were already married in 1985. Their child was born in April 1986, nine months after Simone had left and the songs in the evening had stopped. So Hugo is there thanks to her. The text does not say if the child was a girl or a boy.
+- **Eleven matches** lie on the table for what the mistake has given them. They do not lay the other row. Paul's chair stays empty, and nobody says so.
+- **New people**: Madame Perrin, 45, voice f2; Simone again, voice f4; Madame Fabre, 51, voice f2; Thành, 62, voice m1, so never in one talk with Riri; Serge, 41, a listener in Abidjan, voice m2; Monsieur Vidal, 48, at a consulate, voice m3.
+- **Grammar that is done**: *il se peut que, à ce qu'on dit, soi-disant* (7), the passive in the conditional, *se visite, on la fait tourner, faire l'objet de* (8), *au cours duquel, à la fin de laquelle, ce à quoi, ce sur quoi* (9), the past subjunctive after a feeling and after *la seule qui, bien que, jusqu'à ce que* (10), both kinds of the mixed *si*, *sans* with a noun, *tu aurais dû, on aurait pu* (11), *si elle se tait, c'est que...* (12).
+
+Changes to the plan: in unit 28 the other office is the **consulate** and not the prefecture, because the host asks for the *attestation d'accueil* at the town hall and the guest then sends it with the request for the visa. *L'accueil* gave its place to *accueillir*, and *un préfet*, *un choix* and *le hasard* are left out, for they are old or not needed.
+
+The sources, opened in January 2027. Each unit that gives a rule of law says that it is simplified:
+
+- **The museum** (26): the Musée de l'Imprimerie in Lyon exists, and it opened in 1964 ([museum](https://www.imprimerie.lyon.fr/en/edito/useful)). Madame Perrin, her offer and the free room are invented, and the unit says so. Public collections can hardly be sold ([Musée de France](https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_France)).
+- **The film** (27): several versions in several languages were made around 1930 ([Doublage](https://fr.wikipedia.org/wiki/Doublage)).
+- **The paper of the host** (28): asked for at the town hall, 30 euros ([Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F2191)).
+- **The hour** (29): the last Sunday of October in Europe, the first Sunday of November in Canada ([Heure d'été](https://fr.wikipedia.org/wiki/Heure_d%27%C3%A9t%C3%A9)).
+- **The Monday** (30): a custom of craftsmen in Europe until the 19th century ([Saint Lundi](https://fr.wikipedia.org/wiki/Saint_Lundi)).
+
+The new words of each unit, as they stand in the blocks:
+
+- **Unit 7**: il se peut que, à ce qu'on dit, soi-disant, alarmant, s'inquiéter (de), une prophétie, prémonitoire, une fermeture, la clientèle, fidèle, un bail, une faillite, un repreneur, liquider, mettre la clé sous la porte, un cercle vicieux, se réaliser, déserter, la fatalité, par prudence.
+- **Unit 8**: un conservateur, une collection, un inventaire, inaliénable, une subvention, un mécène, une visite guidée, entretenir, mettre en valeur, à l'abri (de), prendre la poussière, léguer, faire don (de), en bon état, faire l'objet (de), soulever, une objection, tenir compte (de), une pièce de musée, un gardien.
+- **Unit 9**: un réalisateur, un scénario, une intrigue, un personnage, un figurant, un décor, un dénouement, une critique, captivant, émouvant, invraisemblable, un cliché, un navet, un chef-d'œuvre, doubler, sous-titrer, un spectateur, à l'écran, une bande-annonce, un générique.
+- **Unit 10**: un consulat, un visa, un ressortissant, un motif, une attestation, les ressources, une démarche, s'expatrier, s'intégrer, une racine, un déracinement, natal, une frontière, se sentir chez soi, accueillir, rejeter, un intermédiaire, clandestin, à l'étranger, induire en erreur.
+- **Unit 11**: une coupure de courant, un interrupteur, une allumette, une lampe de poche, une lueur, à tâtons, un carrefour, un tournant, un détour, une brèche, une occasion, une vocation, sacrifier, ressasser, amer, renouer, tourner la page, à quoi bon, en fin de compte, une parenthèse.
+- **Unit 12**: coudre, une boîte à couture, un dé à coudre, un ourlet, un tissu, un lambeau, recoller, une lessive, un jour férié, chômé, faire le pont, un cimetière, un répit, l'angoisse, dissiper, une fausse joie, tenir debout, se dérober, se rendre à l'évidence, autrement dit.
+
+Not checked in these units: if a person who does not work in a consulate would fill in a visa form in this way in 2027, and not on a screen; if a town hall lets six people stand at one counter; and if a listener from Abidjan would say *maquis* for a place with a film on a wall.

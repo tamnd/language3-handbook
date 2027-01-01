@@ -1,0 +1,35 @@
+name: fr-from-en-b2-2
+target: fr
+learner: en
+level: B2
+own_name: Français
+title: French for English speakers
+subtitle: "Le futur antérieur"
+state: draft
+cover: cover
+# The voices speak the French of France. Josette has the sound of Marseille, Awa that of Dakar.
+# A core book: the text is in French only. English stands only for the meaning of a word and in a gloss.
+# Never two people with one voice in one talk. Nora Belkacem shares f2 with Hélène. Léonie shares f4 with Awa, Inès and Madame Costa. Solange shares f3 with Josette and Zoé. Maître Delmas shares m3 with Monsieur Haddad.
+narrator: helene
+about: "Ce livre enseigne le français de France, avec quelques lignes sur celui d'ailleurs. C'est le sixième livre, et presque tout est en français : l'anglais explique seulement des mots. L'histoire commence en septembre, trois mois après la fin du cinquième. Le Panier, à Marseille, existe. La rue de la Virgule, l'imprimerie, le café, les journaux et les personnes sont inventés."
+people:
+  helene: {name: Hélène, age: 39, voice: f2, about: "Son café est en face de la boutique. C'est elle qui raconte. Elle compte ses euros, et parfois les gens."}
+  vy: {name: Vy, age: 27, voice: f1, about: "Elle vient de Huế et compose des textes en plomb. Elle dirige la boutique. Elle a deux choses à dire, et elle n'en dit qu'une."}
+  riri: {name: Riri, age: 72, voice: m1, about: "Il est à la retraite depuis février. Il arrive tous les matins à sept heures. Il ne voit pas où est le problème."}
+  josette: {name: Josette, age: 64, voice: f3, about: "La boutique est encore à elle. Le lundi, c'est fermé. Elle vient vérifier."}
+  zoe: {name: Zoé, age: 20, voice: f3, about: "Elle est apprentie. Elle dit cinq mille mots par jour, et l'un d'eux est toujours le bon."}
+  haddad: {name: Monsieur Haddad, age: 46, voice: m3, about: "Il est pharmacien. Il ne chante pas. C'est lui qui le dit."}
+  costa: {name: Madame Costa, age: 46, voice: f4, about: "Elle est plombière. Elle a un outil pour tout, et un avis sur le reste."}
+  awa: {name: Awa, age: 35, voice: f4, about: "Elle distribue le courrier. Elle avait un numéro sur une liste, et elle l'a donné. Elle n'en parle pas."}
+  yanis: {name: Yanis Morel, age: 33, voice: m2, about: "Il est architecte. Il construit la maison d'à côté. Il parle vite quand il a raison, et encore plus vite quand il a peur."}
+  solange: {name: Solange Merle, age: 67, voice: f3, about: "Correctrice dans un journal pendant trente-huit ans. Il lui arrive maintenant de ranger son stylo rouge."}
+  leonie: {name: Léonie Pastorel, age: 104, voice: f4, about: "À treize ans, elle a écrit une phrase sur un mur. À cent quatre ans, elle attend qu'on ait fini de parler."}
+  delmas: {name: Maître Delmas, age: 58, voice: m3, about: "Avocat. Il peut tout prouver, et aussi le contraire. Il a déjà perdu contre une lettre."}
+  ines: {name: Inès Carle, age: 32, voice: f4, about: "Elle fait une émission de radio. Elle pose la question, puis elle regarde sa montre."}
+  nora: {name: Nora Belkacem, age: 44, voice: f2, about: "Elle est climatologue. Elle dit « pas encore », et ce n'est jamais pour rassurer."}
+  perrin: {name: Madame Perrin, age: 45, voice: f2, about: "Conservatrice au musée de l'Imprimerie, à Lyon. Elle regarde longtemps, puis elle dit ce qu'elle sait. Le reste, elle le garde."}
+  simone: {name: Simone, age: 65, voice: f4, about: "Elle habite au-dessus de la boutique. Elle a passé quarante et un ans à Montréal, et elle en a rapporté une chorale."}
+  fabre: {name: Madame Fabre, age: 51, voice: f2, about: "Elle travaille à la mairie. Elle dit « nous », mais depuis juin, il lui arrive de dire « je »."}
+  pere: {name: Thành, age: 62, voice: m1, about: "Le père de Vy, facteur à Huế. Il répond à la question qu'on lui pose. Ce n'est pas toujours celle qu'on croit."}
+  serge: {name: Serge, age: 41, voice: m2, about: "Auditeur à Abidjan. Il téléphone à la radio pour raconter ce que la salle a dit, et un peu ce que le film a dit."}
+  vidal: {name: Monsieur Vidal, age: 48, voice: m3, about: "Il travaille dans un consulat, à dix mille kilomètres. Il appelle tout par son numéro, même les gens."}

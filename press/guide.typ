@@ -1,5 +1,5 @@
 // The design of the book "How to learn a language". The same family as the course books, but a book to read: one idea on a page, a narrow rail at the left for the signs, and a text column that the eye can hold.
-#import "book.typ": W, H, ink, quiet, sun, orange, pen, soft, line-grey, icon, pale, big-type, display, hand, sans, tall, crowd, crowd-in, cover, deva, hangul, rb, blank
+#import "book.typ": W, H, ink, quiet, sun, orange, pen, soft, line-grey, icon, pale, tight-type as big-type, display, hand, sans, tall, crowd, crowd-in, cover, deva, hangul, rb, blank
 
 #let SIDE = 20mm
 #let RAIL = 34mm
@@ -339,10 +339,10 @@
   }
 }
 
-// The first ten sentences: | sentence | meaning | reading
+// The first ten sentences: | sentence | meaning | reading. Khmer signs hang far below the line, so they get more room.
 #let draw-sentences(rows, lang) = context {
   let c = color.get().at(1); let half = calc.ceil(rows.len() / 2)
-  let cell(r) = block(width: 100%, stroke: (bottom: 0.6pt + line-grey), inset: (y: 1.5mm), breakable: false, { set par(leading: 0.42em); text(size: 13.4pt, weight: 700, fill: c, foreign(lang, r.at(0).b)); v(1.7mm); if r.len() > 2 { small(emph(r.at(2).b) + h(1.6mm)) }; text(size: 9.8pt, r.at(1).b) })
+  let cell(r) = block(width: 100%, stroke: (bottom: 0.6pt + line-grey), inset: (y: 1.5mm), breakable: false, { set par(leading: 0.42em); text(size: if lang == "km" { 12.4pt } else { 13.4pt }, weight: 700, fill: c, foreign(lang, r.at(0).b)); v(if lang == "km" { 2.7mm } else { 1.7mm }); if r.len() > 2 { small(emph(r.at(2).b) + h(1.6mm)) }; text(size: 9.8pt, r.at(1).b) })
   grid(columns: (1fr, 1fr), column-gutter: 7mm, ..range(half).map(i => (cell(rows.at(i)), if i + half < rows.len() { cell(rows.at(i + half)) })).flatten())
 }
 // Lines of a plan: | day | what to do
@@ -350,8 +350,8 @@
 
 // Big signs or words with small lines below each: | sign | line | line. A question mark in the place of a line is an empty line.
 #let draw-letters(rows, lang) = context {
-  let size = if calc.max(..rows.map(r => r.at(0).s.clusters().len())) > 5 { 18pt } else { 25pt }
-  grid(columns: (1fr,) * ("6": 3, "8": 4).at(str(rows.len()), default: calc.min(5, rows.len())), column-gutter: 4mm, row-gutter: 5mm, ..rows.map(r => block(width: 100%, stroke: (top: 2pt + color.get().at(0)), inset: (top: 3mm), align(center, { text(size: size, weight: 600, foreign(lang, r.at(0).b)); for x in r.slice(1) { v(2.6mm); if x.s == "?" { v(4mm); line(length: 80%, stroke: 0.7pt + quiet) } else { small(x.b) } } }))))
+  let size = if calc.max(..rows.map(r => r.at(0).s.clusters().len())) > 5 { 18pt } else if lang == "km" { 22pt } else { 25pt }
+  grid(columns: (1fr,) * ("6": 3, "8": 4).at(str(rows.len()), default: calc.min(5, rows.len())), column-gutter: 4mm, row-gutter: 5mm, ..rows.map(r => block(width: 100%, stroke: (top: 2pt + color.get().at(0)), inset: (top: 3mm), align(center, { text(size: size, weight: 600, foreign(lang, r.at(0).b)); for (i, x) in r.slice(1).enumerate() { v(if lang == "km" and i == 0 { 3.8mm } else { 2.6mm }); if x.s == "?" { v(4mm); line(length: 80%, stroke: 0.7pt + quiet) } else { small(x.b) } } }))))
 }
 
 // Words with their ending in colour, two beside each other: | stem | ending | meaning | ?
@@ -399,7 +399,7 @@
     if i > 0 { v(4.6mm) }
     block(above: 0pt, below: 2mm, text(weight: 700, name))
     for (id, title, kind) in pages { let k = kinds.at(kind)
-      block(spacing: 0pt, below: 1.7mm, link(label("page-" + id), grid(columns: (5mm, 1fr, auto), column-gutter: 2.4mm, align: horizon, tile(4.6mm, k.at(0), k.at(2), k.at(3)), title, context text(weight: 600, str(counter(page).at(label("page-" + id)).first()))))) }
+      block(spacing: 0pt, below: 1.3mm, link(label("page-" + id), grid(columns: (5mm, 1fr, auto), column-gutter: 2.4mm, align: horizon, tile(4.6mm, k.at(0), k.at(2), k.at(3)), title, context text(weight: 600, str(counter(page).at(label("page-" + id)).first()))))) }
   }
   grid(columns: (1fr, 1fr), column-gutter: 10mm, list(parts.slice(0, 1)), list(parts.slice(1)))
 }

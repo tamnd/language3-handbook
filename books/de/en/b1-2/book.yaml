@@ -26,3 +26,4 @@ people:
   makler: {name: Der Makler, age: 46, voice: m2, about: "An estate agent. He knows a beautiful adjective for every flat."}
   beamtin: {name: Die Beamtin, age: 50, voice: f2, about: "She sits at window four of the office. She has a form for every question."}
   nguyen: {name: Frau Nguyen, age: 51, voice: f3, about: "Mai's mother, from Hải Phòng. She smiles, and she says that she has forgotten something."}
+  wendt: {name: Frau Wendt, age: 55, voice: f2, about: "She works at the chamber. She used to wait for the next question. Now she asks it herself."}

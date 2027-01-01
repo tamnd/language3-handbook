@@ -19,10 +19,8 @@ HEAD = '<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="ht
 MEDIA = {"jpg": "image/jpeg", "png": "image/png", "svg": "image/svg+xml", "m4a": "audio/mp4", "ttf": "font/ttf", "css": "text/css", "xhtml": "application/xhtml+xml"}
 HERE = pathlib.Path(__file__).parent
 # The fonts of a script that the other books do not need, and the room for its lines.
-OWN = {"hi": {"own-400.ttf": "NotoSansDevanagari-Regular.ttf", "own-700.ttf": "NotoSansDevanagari-Bold.ttf"}, "km": {"own-400.ttf": "NotoSansKhmer-Regular.ttf", "own-700.ttf": "NotoSansKhmer-Bold.ttf"}}
-OWN_CSS = """@font-face { font-family: "Own3"; src: url(fonts/own-400.ttf); font-weight: 400; }
-@font-face { font-family: "Own3"; src: url(fonts/own-700.ttf); font-weight: 700; }
-:lang(hi) { line-height: 1.6; } :lang(km) { line-height: 1.8; }
+OWN = {"hi": {"own-400.ttf": "NotoSansDevanagari-Regular.ttf", "own-700.ttf": "NotoSansDevanagari-Bold.ttf"}, "km": {"own-km-400.ttf": "NotoSansKhmer-Regular.ttf", "own-km-700.ttf": "NotoSansKhmer-Bold.ttf"}}
+OWN_CSS = """:lang(hi) { line-height: 1.6; } :lang(km) { line-height: 1.8; }
 ruby .base { display: inline-block; line-height: 1.6; } :lang(km) ruby .base { line-height: 1.7; } ruby rt { padding: 0 .3em; } .line .who:has(+ p ruby) { padding-bottom: 1em; }
 """
 ICONS = {"listen": "ear", "words": "cards-three", "build": "puzzle-piece", "speak": "chats-circle", "read": "book-open-text", "write": "pencil-line"}
@@ -32,6 +30,12 @@ e = html.escape
 CHANGE = ' class="change"'
 SKILLS = {"listen": ("#1769d2", "#1769d2", "#fff"), "words": ("#ffc21a", "#8f5b00", "#2b1d00"), "build": ("#6b3fb5", "#6b3fb5", "#fff"),
           "speak": ("#e5482d", "#ce3518", "#fff"), "read": ("#12855a", "#12855a", "#fff"), "write": ("#d22f78", "#c42169", "#fff")}      # the same colours as in book.typ
+
+
+def own_css(css, *targets):
+    """The style with the font of each of these scripts. Each script has a family of its own, because the guide shows more than one."""
+    faces = "".join(f'@font-face {{ font-family: "Own3 {t}"; src: url(fonts/{n}); font-weight: {n[-7:-4]}; }}\n' for t in targets for n in OWN[t])
+    return css.replace("Sans3, sans-serif", "Sans3, " + "".join(f'"Own3 {t}", ' for t in targets) + "sans-serif") + faces + OWN_CSS
 
 
 def skill_lines(css):
@@ -167,7 +171,7 @@ class Epub:
         return self.lab(self.labels["next"]) + self.flow(b.lines, u)
 
     def b_sources(self, b, u):
-        return self.lab(self.labels["sources"]) + f'<div class="credits">{self.flow(b.lines, u)}</div>'
+        return ""       # the small print says where they are
 
     def b_step(self, b, u):
         self.at += 1
@@ -385,15 +389,14 @@ class Epub:
         for i, c in enumerate(b.head.get("charts", []), 1):
             tables = "".join('<table class="script"><tbody>' + "".join("<tr>" + "".join("<td>" + (f"{strokes.svg_model(strokes.sign(x[0], b.target), e(x[0]))}<br/>{e(x[1])}" if x else "") + "</td>" for x in row) + "</tr>" for row in rows) + "</tbody></table>" for groups in strokes.chart(c["kind"]) for rows in groups)
             pages.append((f"chart-{i}", plain(c["title"]), f'<h1>{self.x(c["title"])}</h1><p>{self.x(c["about"])}</p>{tables}', ""))
-        credits = f'<h2>{e(l["pictures"])}</h2><div class="credits">' + "".join(f"<p>{self.raw(c)}</p>" for c in b.credits()) + "</div>" if b.used else ""
-        pages.append(("about", l["about"], f'<h1>{e(l["about"])}</h1>' + "".join(f"<p>{self.raw(x)}</p>" for x in b.about()) + credits, ""))
+        pages[1] = (*pages[1][:2], pages[1][2] + '<div class="credits">' + "".join(f"<p>{self.raw(x)}</p>" for x in b.imprint()) + "</div>", "")
 
         files = {f"{n}.xhtml": HEAD.format(b.learner, e(title), text, cls).encode() for n, title, text, cls in pages}
         nav = "".join(f'<li><a href="{n}.xhtml">{e(title)}</a></li>' for n, title, _, _ in pages[1:])
         files["nav.xhtml"] = HEAD.format(b.learner, e(l["contents"]), f'<nav epub:type="toc" id="toc"><h1>{e(l["contents"])}</h1><ol>{nav}</ol></nav>', "").encode()
         css = (HERE / "book.css").read_text(encoding="utf-8")
         if b.target in OWN:
-            css = css.replace("Sans3, sans-serif", "Sans3, Own3, sans-serif") + OWN_CSS
+            css = own_css(css, b.target)
         files["book.css"] = skill_lines(css).replace("ACCENT", b.colour).replace("TINT", mix(b.colour, .1)).encode()
         text = "".join(re.sub(r"<[^>]+>", "", p[2]) for p in pages) + "".join(p[1] for p in pages)
         files |= {f"fonts/{n}": data for n, data in fonts(text).items()} | self.files

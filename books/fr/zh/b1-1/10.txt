@@ -1,0 +1,54 @@
+Say what you feel about… => 别人做的事让你有什么感受，说出来
+say what makes you… => 说什么让你高兴、难过或害怕
+talk about studies… => 谈学习和新的住处
+ask once more when… => 有人说一切都好，你再问一次
+It's a day that you… => 那是你记得的一天。
+Tell me what you heard! => 告诉我你听见了什么！
+He left without his hat. => 他没戴帽子就走了。
+You want him to come. => 你想让他来。
+be impatient for it => 等不及了
+relieved => 松了一口气
+it's a pity => 可惜
+studies => 学业
+(KOOR) => (KUR)
+a lesson, a course => 课，课程
+a teacher => 老师
+a pupil => 学生
+to leave a person or a place => 离开（一个人或一个地方）
+a place to live => 住处
+a flatmate => 合租的室友
+foreign; as a noun,… => 外国的，陌生的；名词：外国人，外来的人
+to get used to => 习惯
+news => 消息
+worried => 担心的
+loneliness => 孤独
+to be bored => 觉得无聊
+to look forward, to… => 盼着，等不及
+to be ashamed => 觉得丢脸
+I'm => 我
+glad that => 很高兴
+are leaving => 要走
+You feel something… => 你对这件事有感受，后面就用虚拟式（*subjonctif*），哪怕事情是真的。只有一个人呢？*Je suis contente de partir.*
+a student room (Belgium) => 学生宿舍（比利时）
+A surprise jumps up.… => 惊讶时声音往上跳。说事实时声音往下落。
+One minute => 一分钟
+a taste => 味道
+dream of => 梦想
+I'm glad that you (*tu*)… => 你（*tu*）在这儿，我很高兴。
+It's a pity that he's… => 可惜他要走了。
+We're afraid that she's bored. => 我们怕她觉得无聊。
+A room in a cupboard => 柜子里的房间
+_Kot_ is Dutch. In… => _Kot_ 是荷兰语。在比利时，_un kot à balais_ 是放扫帚的柜子，_un kot_ 却是学生宿舍。室友就叫 _un cokoteur_。
+say what makes me glad => 说什么让我高兴
+say what I'm afraid of => 说我怕什么
+say that it's a pity => 说真可惜
+*Riri laisse tomber… => *Riri laisse tomber une page entière. Il dit que c'est exprès.*（exprès = 故意）
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Je suis content tu es là.
+yes: Je suis content que tu sois là.
+why: 中文说“我很高兴你在这儿”，两句直接放在一起。法语中间要有 *que*，而且 *es* 变成 *sois*。
+:::
