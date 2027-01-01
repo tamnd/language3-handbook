@@ -2,7 +2,7 @@
 
 This is the plan for level B2: 36 units in two books, for a reader who has finished *The first page*. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md), [story-b1.md](story-b1.md) and [story-b1-2.md](story-b1-2.md) have fixed. If a unit changes something, change this file too.
 
-The books are `b2-1`, *Kiu diris ĝin unue?* (Who said it first?), units 1 to 18, and `b2-2`, *Membro numero unu* (Member number one), units 19 to 36. The first book is planned here in detail, the second one as a sketch. The table of the first book shows the real words of units 1 to 6.
+The books are `b2-1`, *Kiu diris ĝin unue?* (Who said it first?), units 1 to 18, and `b2-2`, *Membro numero unu* (Member number one), units 19 to 36. The first book is planned here in detail, the second one as a sketch. The table of the first book shows the real words of units 1 to 12.
 
 ## The question of the level
 
