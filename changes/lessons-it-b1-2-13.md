@@ -1,0 +1,2 @@
+- Added: Italian for English speakers, level B1, book 2 (*Come si chiama?*), units 13 to 18. The book and the level are complete.
+- Added: the plan of Italian B2 (`books/it/story-b2.md`), two books of 18 units.

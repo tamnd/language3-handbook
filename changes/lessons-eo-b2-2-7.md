@@ -1,0 +1,2 @@
+- Added: units 7 to 12 of *Member number one*, the sixth book of Esperanto for English speakers: an envelope from their own town, a game of chess by post, a machine in the ear, a vote of 1954, eleven beds for forty guests, and a man who said good morning to his wall. All of it is in simple Esperanto.
+- Changed: six words in the lists of units 1 to 11 of that book, because the fifth book teaches the old ones now.

@@ -1,0 +1,84 @@
+Weigh a delicate question,… => 商量一个不好开口的问题，小心地说出看法
+name both sides of… => 说出一个难题的两面
+give soft advice => 委婉地提建议
+read two letters that… => 读两封意见不同的信，找出它们相同的地方
+You see marks and dates… => 你看见墙上有记号和日期。猜一猜。
+Your friend has bought… => 你的朋友买了一块难看的窗帘。
+The storm took the… => 暴风雨一来，灯就灭了。用“停”这个词说。
+Your friend is freezing.… => 你的朋友冻坏了。她忘了什么？
+Let's begin. Why are… => 开始吧。你们为什么小声说话？谁写报告？
+whisper => 小声说
+Nobody! She reads all… => 没人写！所有的报告她都看。
+So here is our dilemma.… => 所以，难题就在这里。朋友有没有权利把这样的秘密说出来？
+dilemma => 两难的问题
+reveal => 说出（秘密）
+I don't wish to get… => 我不想掺和。而且我只告诉了我奶奶。
+wish => 希望，想要
+get involved => 掺和，插手
+grandmother => 奶奶，外婆
+My mother knew it before me. => 我妈妈比我知道得还早。
+I was discreet. I only… => 我很小心。我只告诉了邻居们。
+discreet => 嘴紧的，不多说的
+I have been avoiding… => 我躲了伊迪丝三天。她以为我病了。
+avoid => 避开，躲开
+Petro heard it through… => 彼得罗隔着墙听见了。我睡觉的时候说梦话。
+So none of us can keep… => 这么说，我们谁也守不住秘密！整个市场都知道。只有她不知道。
+a conscience => 良心
+morals, a moral => 道德，做人的道理
+a dilemma => 两难的问题
+wish, desire => 希望，想要
+hesitate => 犹豫
+gossip => 闲话
+mix, get involved => 掺和，插手
+betray => 出卖，背叛
+delicate => 微妙的，不好开口的
+sensible => 谨慎的，明智的
+a compromise => 折中的办法
+You could ask him. => 你可以问问他。
+We should be silent. => 我们应该不说话。
+Nobody would have the right to speak. => 谁都没有权利说话。
+*Devas* is an order.… => *Devas* 是命令。*Devus* 只是建议。
+You are late. Where… => 你来晚了。刚才大家都在哪儿？
+At Helen's. She has… => 在海伦家。她买了新的……鞋。
+And Potsdam, on a screen?… => 那屏幕上的波茨坦呢？也是来看鞋的？
+screen => 屏幕
+The soup is getting cold. => 汤要凉了。
+get cold => 变凉
+You lie very badly,… => 你很不会说谎，凯特。这是夸你。
+lie => 说谎
+Gossip I avoid. But… => 闲话我不听。不过，你是不是知道点儿什么？
+... No. => ……不。
+You never say "no". => 你从来不说“不”。
+I'm learning. => 我在学。
+Good. So it is something… => 好。那就是好事。把盐递给我。
+*Sc*: say both letters,… => *Sc*：两个字母都要读，*s* 加上 *c*（像拼音 c）。*Sk* 像英语 *skin* 开头的音。
+Two friends quarrel.… => 两个朋友吵架。他们都要你来评理。
+A friend asks about… => 朋友问你一个秘密，可那不是你的秘密。说得委婉一点儿。
+For and against => 赞成和反对
+be urgent => 紧急
+regret => 后悔
+cowardly => 胆小的
+do harm => 有害，伤人
+in the same way => 同样地
+intention => 用意，意图
+advice => 建议
+for ever => 永远
+invite => 邀请
+*Legu la leterojn denove*,… => *Legu la leterojn denove*，一分钟。
+You should avoid the… => 你应该躲开那个角落。油漆还没干。
+If he had not hesitated,… => 他要是没犹豫，我就把球扔出去了。
+A sensible nurse does… => 谨慎的护士不会把秘密说出去。
+The more delicate the… => 问题越不好开口，问候就越长。
+Silver and gold => 银和金
+Zamenhof published… => 1910 年，柴门霍夫出版了 2630 条谚语，是根据他父亲收集的谚语写成的。其中一条是：*Parolo estas arĝento, oron similas silento.* 意思是：说话是银，沉默像金。
+stay out of it => 说自己不掺和
+name a dilemma => 说出一个难题
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Hieraŭ mi ne povus dormi.
+why: *-Us* 说想象的事，也能把话说得客气。昨天真的发生的事要用 *-is*。
+yes: Hieraŭ mi ne povis dormi.
+:::

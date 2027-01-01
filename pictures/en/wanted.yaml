@@ -7,3 +7,4 @@ face-marsh: {show: "a drawn friendly American businessman of about 45 in a polo 
 face-ames: {show: "a drawn American woman of about 55 with straight gray hair and a raincoat, serious", search: [drawing]}
 face-jonas: {show: "a drawn American film editor of about 35 with big headphones around his neck, tired", search: [drawing]}
 face-quinn: {show: "a drawn American professor of 58, a Black woman with short gray hair, big earrings and a long scarf, who listens with her head to one side", search: [drawing]}
+face-ward: {show: "a drawn American businesswoman of 45 in a good coat, with a folded newspaper under her arm and a dry, friendly smile", search: [drawing]}

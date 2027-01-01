@@ -1,0 +1,2 @@
+- Added: the plan of the Khmer levels `f1` to `f3`, and the story of the first Khmer book, "The cupboard on the boat".
+- Added: units 1 to 4 of `km-from-en-f1`, Khmer for English speakers: a boat, a duck, a bad soup and a bad telephone line.

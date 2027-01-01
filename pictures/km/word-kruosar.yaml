@@ -1,0 +1,23 @@
+id: km/word-kruosar
+file: word-kruosar.svg
+title: 'Phosphor: users-three'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: three people.'
+  vi: 'Biểu tượng: ba người.'
+  zh: 图标：三个人。
+people: 'no'
+language: km
+role: icon
+sha256: 7475feeeff4def5dd1e72672fdb6a73a33bc7fb574752a04fc09e02cc7b2c801
+retrieved: '2027-01-01'
