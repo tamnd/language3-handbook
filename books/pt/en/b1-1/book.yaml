@@ -27,3 +27,6 @@ people:
   domingas: {name: Domingas, age: 35, voice: f4, about: "She comes from Luanda and works with Renata. She says that the others have the accent."}
   vizinho: {name: Vizinho, age: 60, voice: m1, about: "He lives above Bia and wants to sleep. He cries only on the stairs."}
   lucio: {name: Lúcio, age: 44, voice: m2, about: "He speaks at Rádio Toró. He loves his guests and has never let one finish."}
+  dentista: {name: Dentista, age: 62, voice: m3, about: "He came to the kitchen because of a note. He also looks at your teeth while you speak."}
+  noivo: {name: Noivo, age: 55, voice: m2, about: "He has waited for his bride for thirty years. She said one little minute."}
+  jonas: {name: Jonas, age: 36, voice: m2, about: "He wants the bell. He swears quickly, and his shirt has no creases."}
