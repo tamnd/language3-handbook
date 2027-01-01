@@ -1,0 +1,33 @@
+id: la/body-silvanus
+file: body-silvanus.svg
+title: 'Notionists: Silvānus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age; own drawing of a long beard; own drawing of a cross
+width: 1346
+height: 1462
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Silvānus: a bishop of 70 with short white hair, a long white beard, a plain robe and a wooden cross.'
+  vi: 'Hình vẽ nét Silvānus: vị giám mục 70 tuổi, tóc bạc ngắn, râu bạc dài, áo dài giản dị, đeo thánh giá gỗ.'
+  zh: Silvānus（线条画）：七十岁的主教，白色短发，长长的白胡子，穿朴素的长袍，挂着木十字架。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '52'
+  body: tunic-clavi
+  nose: '20'
+  brows: '13'
+  eyes: '05'
+  lips: '22'
+  beard: '02'
+sha256: 3cb44bec82ccbbeb61bf6b13460587b3494f5c1bc1cd357fc3b13b790e408896
+retrieved: '2027-01-01'
