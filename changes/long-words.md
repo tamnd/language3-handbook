@@ -1,1 +1,0 @@
-- Fixed: a long word in a list, for example *Entschuldigung*, no longer touches its meaning.
