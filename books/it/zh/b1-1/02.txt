@@ -1,0 +1,61 @@
+Tell what had happened before => 讲比过去还早的事
+go back in time inside a story => 讲故事时，再往前倒一段
+say whose fault it… => 说是谁的错，或者不是谁的错
+follow people who remember slowly => 听人慢慢地回想往事
+Who is the second ticket… => 第二张票给谁？你觉得是给妻子的。
+You aren't sure. => 你没有把握。
+You cried, but you… => 你哭了，可是你不难过。
+Water drips from the tap. => 水龙头在滴水。
+*Carmela, perché non… => avevi risposto = （当时）回过信
+*Non mi ero accorta… => non mi ero accorta = 我一点也没发觉; aveva nascosto = 早就藏起来了
+the counter => 柜台
+*Aspettavo il momento giusto.* => il momento giusto = 合适的时候
+to put off => 往后拖
+(ahk-KOHR-jehr-see) => (ak-KOR-jer-si)
+to notice => 发觉，注意到
+to regret, to be sorry => 后悔
+to trust => 信任
+to give up => 放弃，认输
+surprised => 吃惊的
+the producer, who pays => 制片人，出钱的那位
+the contract => 合同
+to make, to make real => 拍成，实现
+the phone call => 一通电话
+(soo-CHEH-deh-reh) => (sut-CHE-de-re)
+to happen => 发生
+the chance => 机会
+by now, too late to… => 事到如今
+in the meantime => 在这段时间里
+my father => 我父亲
+had => （在那之前）已经
+hidden => 藏起来
+the letter => 信
+*Ho visto, avevo visto. Sono uscito, ero uscito.* => *Ho visto, avevo visto. Sono uscito, ero uscito.* 原来用 *essere* 的动词，这里还是用 *essere*。
+*Devo dire una cosa.… => me ne sono accorto = 我才发觉; stanotte = 昨天夜里
+*Nel 1988 avevo ricevuto… => una telefonata = 一通电话
+*Il mio numero era… => quasi uguale a = 跟……差不多一样; si tagliano i capelli = 理发
+In *avevano* the voice… => 中文每个字都差不多重。*Avevano* 只有 *VE* 重，后面两个音轻轻带过。
+More or less => 差不多
+*"Seicento lire", aveva… => dall'altra parte = 在另一头
+*Nico non si è arreso.… => arrendersi = 放弃
+the word before a take => 开拍前喊的那一声
+When I called, she… => 我打电话的时候，她已经走了。
+The producer hadn't… => 制片人当时没注意到那份合同。
+While I was cooking,… => 我做饭的时候，猫在睡觉。
+In the meantime they… => 在这段时间里，他们已经放弃了。
+If it rains, we'll stay. => 要是下雨，我们就留下来。
+A coin for a call => 打电话用的硬币
+For a public telephone… => 以前打公用电话要用 *gettone*，一种带凹槽的代币。1988 年它值 200 里拉，商店也拿它当钱收。
+tell what had happened before => 讲在那之前已经发生的事
+say that I hadn't noticed => 说我当时没发觉
+say that it is too late => 说已经晚了
+Wikipedia, [Gettone telefonico](https://it.wikipedia.org/wiki/Gettone_telefonico). => 意大利语维基百科：[Gettone telefonico](https://it.wikipedia.org/wiki/Gettone_telefonico).
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Quando sono arrivato, il film è già cominciato.
+yes: Quando sono arrivato, il film era già cominciato.
+why: “我到了，电影已经开始了”，两件事都用“了”。意大利语里，更早的那件要用 *era* 或 *aveva*。
+:::
