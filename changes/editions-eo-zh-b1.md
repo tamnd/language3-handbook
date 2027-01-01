@@ -1,3 +1,0 @@
-- Added: Esperanto B1, book 1, for Chinese speakers, 18 units, as an edition of the English text.
-- Added: Esperanto B1, book 2, for Chinese speakers, 18 units, as an edition of the English text.
-- Fixed: Esperanto B1, book 2, units 14 to 18: each example sentence of the grammar part has its own meaning. Before, the second sentence was set as the meaning of the first one.

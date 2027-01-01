@@ -1,1 +1,0 @@
-- Added: Chinese A2 for Vietnamese speakers, "Mẩu giấy trên cửa", units 19 to 24. The book now has all its 24 units. The new units have mistakes of Vietnamese speakers and the Hán Việt reading of each new word.

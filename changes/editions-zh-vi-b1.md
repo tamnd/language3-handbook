@@ -1,1 +1,0 @@
-- Added: Chinese B1, book 1, for Vietnamese speakers, 18 units, as an edition of the English text.

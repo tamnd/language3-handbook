@@ -1,1 +1,0 @@
-- Added: Portuguese B2, book 1, for Vietnamese and Chinese speakers, 18 units, as editions of the Portuguese text.

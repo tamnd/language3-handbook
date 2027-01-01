@@ -1,1 +1,0 @@
-- Fixed: Chinese B1 book two, units 13 to 18: 背 (to learn by heart) has its right tone, the notice for the wedding asks the guests to fetch their chairs on the next day, the last lines name the right person and the right page, and 91 words of earlier units come back.
