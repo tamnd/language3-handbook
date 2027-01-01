@@ -128,4 +128,6 @@ The names in "Covers" are those of `levels/ja.yaml` without the start `b1-`. Thi
 
 ## What is left for `b1-2`
 
+The plan of the second book is [story-b1-2.md](story-b1-2.md).
+
 *{北|きた}の{壁|かべ}*: from October to March Emma paints a wall in a village near Tōno. Nobody there knows that she said yes too often once. She is alone for the first time in this story, it snows, and nobody tells her when she is wrong. They only say that it is interesting. The question of the book: **what does one paint for people who see the real mountain each day?** The open points are *ために, ば...ほど, くせに and たとえ, もの and こと, ところ and ばかり, という, さえ and こそ*, the respectful half of `keigo`, and *として* and *に{対|たい}して*. Lisa looks for work and has real interviews. Haru writes from York, in two languages, and she answers in three.
