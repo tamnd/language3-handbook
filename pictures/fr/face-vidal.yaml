@@ -1,0 +1,33 @@
+id: fr/face-vidal
+file: face-vidal.svg
+title: 'Notionists: Monsieur Vidal'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a high pile of files
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Monsieur Vidal: a man of 48 with dark hair, a thin moustache and a telephone, beside a very high pile of files.'
+  vi: 'Hình vẽ nét Monsieur Vidal: người đàn ông 48 tuổi, tóc sẫm màu, ria mép mảnh, cầm điện thoại, bên chồng hồ sơ cao ngất.'
+  zh: Monsieur Vidal（线条画）：四十八岁的男人，深色头发，留着细细的小胡子，拿着电话，旁边堆着高高的文件。
+people: 'no'
+language: fr
+role: face
+mood: normal
+options:
+  hair: '18'
+  body: 09
+  nose: '18'
+  brows: 08
+  eyes: '05'
+  lips: '24'
+  beard: '07'
+sha256: 660dcc98f768fa4b430945863aa08565aedfc942e2391469967fad468ca0c414
+retrieved: '2027-01-01'

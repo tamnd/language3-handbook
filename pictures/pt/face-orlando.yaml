@@ -7,16 +7,16 @@ licence: CC0 1.0
 licence_url: https://creativecommons.org/publicdomain/zero/1.0/
 made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
 made_with_url: https://github.com/dicebear/dicebear
-changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a straw hat
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a straw hat; own drawing of a bowl with a spoon
 width: 990
 height: 990
 focus:
 - 0.5
 - 0.5
 alt:
-  en: 'Line drawing of Seu Orlando: a man of 87 with thin white hair and an old shirt, who holds a straw hat and doesn''t smile.'
-  vi: 'Hình vẽ nét Seu Orlando: cụ ông 87 tuổi, tóc bạc thưa, áo sơ mi cũ, cầm mũ rơm, không cười.'
-  zh: Seu Orlando（线条画）：八十七岁的老人，白发稀疏，穿旧衬衫，拿着草帽，不笑。
+  en: 'Line drawing of Seu Orlando: a man of 87 with thin white hair and an old shirt, with a bowl, a spoon and a straw hat, who doesn''t smile.'
+  vi: 'Hình vẽ nét Seu Orlando: cụ ông 87 tuổi, tóc bạc thưa, áo sơ mi cũ, có bát canh, chiếc thìa và mũ rơm, không cười.'
+  zh: Seu Orlando（线条画）：八十七岁的老人，白发稀疏，穿旧衬衫，带着一只碗、一把勺子和一顶草帽，不笑。
 people: 'no'
 language: pt
 role: face
@@ -28,5 +28,5 @@ options:
   brows: '12'
   eyes: '04'
   lips: '21'
-sha256: d11ebf58912470565ba3a3df7093ae0563767c5c24a6a2f93d4e60eac2d7dbf7
+sha256: a951e21b3dcb013cc7b81365e3d6f834762768737d9af927d74b076673244c13
 retrieved: '2027-01-01'

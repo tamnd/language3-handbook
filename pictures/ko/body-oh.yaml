@@ -1,0 +1,33 @@
+id: ko/body-oh
+file: body-oh.svg
+title: 'Notionists: the sign language interpreter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring
+width: 1744
+height: 1398
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the sign language interpreter: a woman of 45 with dark hair to her shoulders, earrings and black clothes, who speaks with both hands up.'
+  vi: 'Hình vẽ nét cô phiên dịch ngôn ngữ ký hiệu: người phụ nữ 45 tuổi, tóc đen ngang vai, đeo khuyên tai, mặc đồ đen, vừa nói vừa giơ hai tay.'
+  zh: 手语翻译（线条画）：四十五岁的女人，深色头发及肩，戴耳环，穿黑衣服，举着双手说话。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '02'
+  body: 08
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  gesture: waveLongArms
+sha256: 26a94481ffed71a5b734c7346c1edc2a63cfa4c72cabdfc660356c125cd187d7
+retrieved: '2027-01-01'

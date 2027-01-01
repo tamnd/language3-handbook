@@ -1,0 +1,32 @@
+id: ko/face-oh-happy
+file: face-oh-happy.svg
+title: 'Notionists: the sign language interpreter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an earring
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the sign language interpreter: a woman of 45 with dark hair to her shoulders, earrings and black clothes, who speaks with both hands up. The face is happy.'
+  vi: 'Hình vẽ nét cô phiên dịch ngôn ngữ ký hiệu: người phụ nữ 45 tuổi, tóc đen ngang vai, đeo khuyên tai, mặc đồ đen, vừa nói vừa giơ hai tay. Vẻ mặt vui.'
+  zh: 手语翻译（线条画）：四十五岁的女人，深色头发及肩，戴耳环，穿黑衣服，举着双手说话。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '02'
+  body: 08
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: c181d97decab6245dd2c0c29208e38fbd52475199e3fd4837e9e890240289b8b
+retrieved: '2027-01-01'
