@@ -28,5 +28,5 @@ people:
   professor: {name: 教授 jiàoshòu, voice: f2}
   machine: {name: 机器 jīqì, voice: f3}
   visitor: {name: 客人 kèrén, voice: m1}
-  manager: {name: 店长 diànzhǎng, voice: m1}
+  manager: {name: 店长 diànzhǎng, voice: f1}
   clerk: {name: 店员 diànyuán, voice: f2}
