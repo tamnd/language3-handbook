@@ -37,3 +37,5 @@ people:
   pura: {name: Pūra, age: 50, voice: f3, about: "She keeps a tavern on the Rhine. Her name means pure. Her wine is mostly rain."}
   mundus: {name: Mundus, age: 19, voice: m1, about: "A student at Durham. His name means clean. His thumb says something else."}
   lenis: {name: Lēnis, age: 60, voice: m2, about: "He guards the bishop's books. His name means gentle. He has never been gentle with a wet thumb."}
+  franciscus: {name: Franciscus, age: 41, voice: m1, about: "Petrarch, a poet. He writes letters to people who have been dead for a long time, and he waits."}
+  serus: {name: Sērus, age: 28, voice: m2, about: "He copies letters for Petrarch. His name means late. This time he is 1,200 years late."}
