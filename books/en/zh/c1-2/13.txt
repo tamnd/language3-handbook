@@ -1,0 +1,58 @@
+One page, both sides, and nothing in it to correct
+build a long argument that carries the reader from the first line to the last
+take the best point of the other side, and answer it at once
+follow somebody who reads out the truth about herself
+What happened?
+Facts only, and no adjective that judges.
+tin độc quyền => 独家新闻
+đưa tin trước đối thủ => 抢先报道
+đáng gờm => 难对付的
+tranh giành => 争夺
+không khoan nhượng, tàn nhẫn => 无情的
+cuốn hút => 引人入胜的
+/skuːp/ tin độc quyền; đưa tin trước đối thủ => /skuːp/ 独家新闻；抢先报道
+/ˈraɪvlri/ sự ganh đua => /ˈraɪvlri/ 竞争，较劲
+/ˈædvərseri/ đối thủ => /ˈædvərseri/ 对手
+/ˈvaɪ fər/ tranh giành => /ˈvaɪ fər/ 争夺
+/ˈfɔːrmɪdəbl/ đáng gờm => /ˈfɔːrmɪdəbl/ 令人生畏的，难对付的
+/ˈɡrʌdʒɪŋ/ miễn cưỡng => /ˈɡrʌdʒɪŋ/ 勉强的
+/ˈtreɪlbleɪzər/ người mở đường => /ˈtreɪlbleɪzər/ 开拓者，先驱
+/ˈwɑːtʃdɔːɡ/ người giám sát => /ˈwɑːtʃdɔːɡ/ 监督者，监督机构
+/ˌhoʊld tu əˈkaʊnt/ buộc chịu trách nhiệm => /ˌhoʊld tu əˈkaʊnt/ 追究……的责任
+/ˌdʌbl ˈstændərd/ tiêu chuẩn kép => /ˌdʌbl ˈstændərd/ 双重标准
+/hɪˈpɑːkrəsi/ thói đạo đức giả => /hɪˈpɑːkrəsi/ 虚伪
+/ˌspiːk ˈtruːθ tə ˌpaʊər/ dám nói thẳng với người có quyền => /ˌspiːk ˈtruːθ tə ˌpaʊər/ 敢对当权者说真话
+/ɪn ˌɡʊd ˈkɑːnʃəns/ mà không thẹn với lòng => /ɪn ˌɡʊd ˈkɑːnʃəns/ 凭良心，问心无愧地
+/aʊtˈspoʊkən/ thẳng thắn => /aʊtˈspoʊkən/ 直言不讳的
+/ʌnˈflɪntʃɪŋ/ không chùn bước, không né tránh => /ʌnˈflɪntʃɪŋ/ 不退缩的，直面现实的
+/ˌʌnrɪˈlentɪŋ/ không ngơi, không bớt => /ˌʌnrɪˈlentɪŋ/ 不停歇的，不减弱的
+/dɪˈfaɪənt/ thách thức, không khuất phục => /dɪˈfaɪənt/ 不服的，公然违抗的
+/ˈruːθləs/ không khoan nhượng, tàn nhẫn => /ˈruːθləs/ 无情的，毫不留情的
+/kruːˈseɪd/ cuộc vận động quyết liệt => /kruːˈseɪd/ （为理想的）运动，斗争
+/ˈsensərʃɪp/ sự kiểm duyệt => /ˈsensərʃɪp/ 审查制度
+/səˈpres/ ém nhẹm, đàn áp => /səˈpres/ 压制，封锁（消息）
+/ɪnˈtɪmɪdeɪt/ đe dọa, làm cho sợ => /ɪnˈtɪmɪdeɪt/ 恐吓
+/ˈpɜːrpətreɪt/ gây ra (tội ác) => /ˈpɜːrpətreɪt/ 犯下（罪行）
+/ˈeksaɪl/ cảnh lưu đày; người bị lưu đày => /ˈeksaɪl/ 流亡；流亡者
+/ɪnˈdʒʌstɪs/ sự bất công => /ɪnˈdʒʌstɪs/ 不公正
+người dạy dỗ => 教育者
+thiếu phương tiện => 缺少财力
+người đại diện, mật vụ => 代理人
+tìm ra sự thật => 查明真相
+đọc chăm chú, nghiền ngẫm => 仔细研读
+dòng ghi tên tác giả bài báo => 文章的作者署名
+xếp chữ, dàn trang => 排版
+ở nửa trên trang nhất => 头版上半版
+tan ra => 溶解
+song song, cùng lúc => 同步地
+hài lòng => 满足的
+nhét, gài => 塞进
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Although she meant well, but it was a lie.
+why: 虽然……但是 needs both words. In English, *although* and *but* do the same job, and one of them is enough.
+yes: Although she meant well, it was a lie.
+:::

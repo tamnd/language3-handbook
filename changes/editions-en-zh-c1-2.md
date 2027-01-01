@@ -1,0 +1,1 @@
+- Added: English C1, book 2, for Chinese speakers, 16 units, as an edition of the English text.
