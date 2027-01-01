@@ -36,3 +36,5 @@ people:
   vizinho: {name: Vizinho, age: 60, voice: m1, about: "住在 Bia 家楼上。自从 Bia 有了本子，他没睡过一个好觉。"}
   celia: {name: Professora Célia, age: 49, voice: f2, about: "Bia 的老师。她有一块手表，而且真的会看。她还没坐过一次船。"}
   caio: {name: Caio, age: 10, voice: f1, about: "坐在第一排。别人只在心里想的，他开口就问。"}
+  lia: {name: Professora Lia, age: 38, voice: f2, about: "Breves 附近一个小村子的老师。学生坐船来上课。下雨天，她就等。"}
+  davi: {name: Davi, age: 22, voice: m2, about: "开接送学生的船。船上第一个名字被漆盖掉的时候，他才两岁。"}
