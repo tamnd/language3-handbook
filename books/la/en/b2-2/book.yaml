@@ -29,3 +29,5 @@ people:
   tardus: {name: Tardus, age: 30, voice: m1, about: "A messenger. His name means slow. His horse has no name, and it is slow too."}
   dhuoda: {name: Dhuoda, age: 38, voice: f3, about: "She lives far from her husband and her two sons. She has written a book to be in two places."}
   willelmus: {name: Willelmus, age: 16, voice: m2, about: "He is at the king's court so that his father behaves. He reads only when nobody looks."}
+  credula: {name: Crēdula, age: 24, voice: f1, about: "A sister in a house of nuns. Her name means that she believes everything. She climbs trees to check."}
+  serena: {name: Serēna, age: 55, voice: f3, about: "The abbess. Her name means calm weather. She has a saint, 200 guests and one pot."}
