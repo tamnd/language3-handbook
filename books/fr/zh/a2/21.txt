@@ -75,6 +75,7 @@ Write like an office => 像机关那样写
 Ninety-one signatures => 九十一个签名
 A neighbour with four feet => 四只脚的邻居
 Here are the signatures.… => 这是签名。整条街！
+*refuse.* => *refuse.*
 Nobody refused? => 没有人拒绝？
 Nobody. A few neighbours… => 没有。有几个邻居签了两次。
 And this one? It's… => 那这个呢？这是猫的脚印！

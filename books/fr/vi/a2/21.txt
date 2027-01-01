@@ -75,6 +75,7 @@ Write like an office => Viết như cơ quan
 Ninety-one signatures => Chín mươi mốt chữ ký
 A neighbour with four feet => Người hàng xóm bốn chân
 Here are the signatures.… => Chữ ký đây ạ. Cả phố!
+*refuse.* => *refuse.*
 Nobody refused? => Không ai từ chối à?
 Nobody. A few neighbours… => Không ai. Vài người hàng xóm ký hai lần.
 And this one? It's… => Còn chữ này? Đây là chân mèo mà!
