@@ -87,3 +87,4 @@ word-tamago: {show: "an icon: an egg", search: [icon]}
 word-nabe: {show: "an icon: a hot pot", search: [icon]}
 word-happyou: {show: "an icon: a teacher in front of a board", search: [icon]}
 word-hakushu: {show: "an icon: a hand", search: [icon]}
+word-jisho: {show: "an icon: an open book", search: [icon]}

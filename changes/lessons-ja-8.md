@@ -1,0 +1,1 @@
+- Added: unit 19 of the second Japanese book for English speakers, level A2. Haru washes people, and 28 people laugh.

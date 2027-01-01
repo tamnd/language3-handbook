@@ -255,7 +255,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *{私|わたし}は、エマです, から{来|き}ました, {好|す}きです, {一|ひと}つ, {二|ふた}つ, みんな*.
 - Surprise: Emma forgets the second page. She says the end from the heart, it is one sentence, and Mrs Tsuruta, who hates silence, says nothing for a whole minute.
 
-### 19. {笑|わら}われました
+### 19. {笑|わら}われました (written)
 
 - Scene: December. Haru gives a talk at his school in York. He wanted to say that he helps in a bathhouse, and he said that he washes people. All laughed.
 - Pattern: *{笑|わら}われました, {呼|よ}ばれました, {踏|ふ}まれました.*
