@@ -181,7 +181,7 @@ class Method(unittest.TestCase):
     def test_the_line_to_get_faster_in_spanish(self):
         line = "Say the talk again, faster, without the page."
         for text, found in (("Léela otra vez en dos minutos.", True), ("Dilo diez veces, cada vez más rápido.", True), ("Lee la historia otra vez.", False), ("Di *rápido*.", False)):
-            look = method.report(self.book(unit(1).replace(line, text), target="es"))[1]
+            look = method.report(self.book(unit(1).replace(line, text), target="es", level="B2"))[1]
             self.assertEqual(found, not any("getting faster" in x for x in look), text)
 
     def test_no_photos_and_no_promises(self):
