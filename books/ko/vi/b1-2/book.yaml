@@ -20,3 +20,4 @@ people:
   yeongsuni: {name: 다른 영순 씨, voice: f4, about: "Một trong mười một người tên Yeongsun đã gọi tới. Không phải người cần tìm, và chị biết vậy."}
   park: {name: 박 실장, age: 46, voice: m1, about: "Môi giới nhà đất đã ký tên ủng hộ dì. Giờ ông hay “đi ngang qua ghé vào”, lúc nào cũng đúng giờ cơm."}
   gisa: {name: 운전기사, voice: m1, about: "Lái xe buýt Busan đi Geoje. Nhớ hết những gì hành khách ôm trên đầu gối."}
+  geumhui: {name: 금희, age: 43, voice: f4, about: "Chị từ Hamhung, nấu ăn rất thật tay và nói cũng thật. Sắp mở quán mì có bốn cái bàn và không có cảnh gì để ngắm."}
