@@ -1,25 +1,19 @@
 name: es-from-vi-a1
-target: es
 learner: vi
-level: A1
-own_name: Español
+readings: own
 title: Tiếng Tây Ban Nha cho người Việt
-subtitle: "Chiếc hộp trong tiệm sửa đồ"
-state: draft
-cover: cover
-# The voices speak the Spanish of Mexico City, also Hà. In Spain some sounds and words are different: the notes "Ở Tây Ban Nha" say which.
-narrator: ofelia
-about: "Sách này dạy tiếng Tây Ban Nha của Thành phố Mexico, vì Mexico là nước có nhiều người nói tiếng này nhất. Mỗi bài có một dòng ghi điều khác ở Tây Ban Nha. Khu Santa María la Ribera, công viên và cái chòi sắt trong đó là có thật. Phố Mango, tiệm sửa đồ, các nhân vật và chương trình phát thanh là do chúng tôi nghĩ ra."
+subtitle: Chiếc hộp trong tiệm sửa đồ
+about: Sách này dạy tiếng Tây Ban Nha của Thành phố Mexico, vì Mexico là nước có nhiều người nói tiếng này nhất. Mỗi bài có một dòng ghi điều khác ở Tây Ban Nha. Khu Santa María la Ribera, công viên và cái chòi sắt trong đó là có thật. Phố Mango, tiệm sửa đồ, các nhân vật và chương trình phát thanh là do chúng tôi nghĩ ra.
 people:
-  ha: {name: Hà, age: 27, voice: f2, about: "Chị là kỹ thuật viên âm thanh, quê ở Huế. Chị đi thu tiếng động của thành phố. Thấy cái hộp nào chị cũng phải mở. Trong các bản thu của chị, có một giọng không bao giờ xuất hiện."}
-  fermin: {name: Fermín, age: 68, voice: m1, about: "Bác là chủ tiệm sửa đồ. Bác nói chuyện với máy móc và đặt tên cho chúng. Bác không bao giờ nói \"tôi không biết\", bác nói \"casi\", gần như. Dưới quầy của bác có một cái hộp."}
-  abril: {name: Abril, age: 22, voice: f1, about: "Em đạp xe giao đồ cho tiệm. Ai nhắn gì, em cũng kể lại hay hơn một chút. Em muốn có một giọng nói mà người ta nhớ mãi. Có một kỳ thi em không kể với ai."}
-  ofelia: {name: Ofelia, age: 71, voice: f3, about: "Bà bán giấy bút ở nhà bên. Bà sửa lỗi chính tả cho cả phố bằng bút chì đỏ. Với ai bà cũng nói usted, kể cả với con mèo. Và bà chỉ nói thầm."}
-  reyes: {name: Señora Reyes, age: 44, voice: f1, about: "Cô bán trái cây ở chợ. Ai đi qua sạp của cô cũng ra về với một cái túi, kể cả người chỉ định hỏi đường."}
-  beto: {name: Beto, age: 41, voice: m2, about: "Anh có quầy taco ở góc phố. Anh hỏi mọi người cùng một câu, và chờ xem họ có hối hận không."}
-  senor: {name: Un señor, age: 50, voice: m2, about: "Một ông khách. Ông chắc chắn cái đèn đỏ là của ông."}
-  nina: {name: Luz María, age: 7, voice: f1, about: "Cô bé nói nhanh hơn chiếc xe đạp của mình."}
-  marisol: {name: Marisol, age: 45, voice: f3, about: "Mẹ của Abril. Trong bếp của cô, không ai được đói, và không ai được về sớm."}
-  memo: {name: Memo, age: 42, voice: m2, about: "Anh lái xe thu mua đồ cũ. Cái loa trên xe nói cả ngày, nên anh ít nói."}
-  grande: {name: Señor Grande, age: 55, voice: m2, about: "Ông họ Grande, nghĩa là to lớn. Ông không to. Giọng ông thì có."}
-  nacho: {name: Nacho, age: 52, voice: m1, about: "Chú biết cả khu phố bằng tai. Nghe tiếng chân, chú đoán được ai đến, và hôm nay người ấy có vui không."}
+  ha: {about: 'Chị là kỹ thuật viên âm thanh, quê ở Huế. Chị đi thu tiếng động của thành phố. Thấy cái hộp nào chị cũng phải mở. Trong các bản thu của chị, có một giọng không bao giờ xuất hiện.'}
+  fermin: {about: 'Bác là chủ tiệm sửa đồ. Bác nói chuyện với máy móc và đặt tên cho chúng. Bác không bao giờ nói "tôi không biết", bác nói "casi", gần như. Dưới quầy của bác có một cái hộp.'}
+  abril: {about: 'Em đạp xe giao đồ cho tiệm. Ai nhắn gì, em cũng kể lại hay hơn một chút. Em muốn có một giọng nói mà người ta nhớ mãi. Có một kỳ thi em không kể với ai.'}
+  ofelia: {about: 'Bà bán giấy bút ở nhà bên. Bà sửa lỗi chính tả cho cả phố bằng bút chì đỏ. Với ai bà cũng nói usted, kể cả với con mèo. Và bà chỉ nói thầm.'}
+  reyes: {about: 'Cô bán trái cây ở chợ. Ai đi qua sạp của cô cũng ra về với một cái túi, kể cả người chỉ định hỏi đường.'}
+  beto: {about: 'Anh có quầy taco ở góc phố. Anh hỏi mọi người cùng một câu, và chờ xem họ có hối hận không.'}
+  senor: {about: Một ông khách. Ông chắc chắn cái đèn đỏ là của ông.}
+  nina: {about: Cô bé nói nhanh hơn chiếc xe đạp của mình.}
+  marisol: {about: 'Mẹ của Abril. Trong bếp của cô, không ai được đói, và không ai được về sớm.'}
+  memo: {about: 'Anh lái xe thu mua đồ cũ. Cái loa trên xe nói cả ngày, nên anh ít nói.'}
+  grande: {about: 'Ông họ Grande, nghĩa là to lớn. Ông không to. Giọng ông thì có.'}
+  nacho: {about: 'Chú biết cả khu phố bằng tai. Nghe tiếng chân, chú đoán được ai đến, và hôm nay người ấy có vui không.'}
