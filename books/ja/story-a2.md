@@ -299,7 +299,7 @@ Units 6, 12, 18 and 24 review. They have no new rule. Unit 12 has a test of the 
 - Back from A1: *より, のほうが, {大|おお}きい, {長|なが}い, {重|おも}い, {男湯|おとこゆ}, {女湯|おんなゆ}, きれい*.
 - Surprise: In the sea swims a very small teapot. It has a crack. And from now on the sides change each week, so the answer to "right or left?" is never the same.
 
-### 23. {近|ちか}いし、{安|やす}いし
+### 23. {近|ちか}いし、{安|やす}いし (written)
 
 - Scene: February. A newspaper calls. The man speaks so politely that Emma does not know who does what. Then he comes and asks each guest why they come.
 - Pattern: *...し、...し.* Small: *いらっしゃいます, お{待|ま}ちください, どちら{様|さま}ですか*.
