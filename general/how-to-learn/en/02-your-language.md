@@ -236,6 +236,53 @@ The letters hang from a line, like washing. Each one has its sound, and it mostl
 | Day 7 | Cover the ten sentences, and say them.
 :::
 
+=== language khmer km
+# How to learn Khmer
+
+> Khmer has no tones, and no word ever changes its form. All the adventure is in the letters.
+
+::: try Count on one hand
+Lift a finger for each word: *មួយ* _muŏy_, *ពីរ* _pir_, *បី* _bei_, *បួន* _buŏn_, *ប្រាំ* _prăm_. Now the hand is full. Which numbers are these?
+
+!letters: Four Khmer numbers with their sound: prămbei, prămmuŏy, prămbuŏn, prămpir. Below each one there is a line for the meaning.
+| ប្រាំបី | prămbei | ?
+| ប្រាំមួយ | prămmuŏy | ?
+| ប្រាំបួន | prămbuŏn | ?
+| ប្រាំពីរ | prămpir | ?
+= Eight, six, nine, seven: five-three, five-one, five-four, five-two. Ten is a new word, *ដប់* _dáb_.
+:::
+
+::: easy Nothing to conjugate
+*ចេក​មួយ* is one banana, *ចេក​ប្រាំ* are five. The number comes last, and the banana stays as it is. There is no word for "the".
+:::
+
+::: hard In front and below
+In *ខ្មែរ* _khmêr_ the vowel stands first, and you say it third. The _m_ hangs below the _kh_. And each letter has a row: *តា* _ta_ is a grandfather, *ទា* _téa_ a duck. Same _t_, same vowel sign, other row, other sound. No space shows you where a word ends.
+:::
+
+::: say
+!sentences
+| *ជម្រាបសួរ!* | Hello! | chômréabsuŏr
+| *ខ្ញុំ​ឈ្មោះ​ម៉ារី។* | My name is Mary. | khnhom chhmŏăh mari
+| *អ្នក​ឈ្មោះ​អ្វី?* | What is your name? | nâk chhmŏăh vei
+| *នេះ​ជា​អ្វី?* | What is this? | néh chéa vei
+| *តែ​មួយ អរគុណ!* | One tea, thank you! | tê muŏy ârkŭn
+| *ឆ្ងាញ់​ណាស់!* | Very tasty! | chhngănh năs
+| *ចេក​ថ្លៃ​ប៉ុន្មាន?* | Bananas, how much? | chék thlai pŏnméan
+| *ថ្លៃ​ណាស់!* | Too expensive! | thlai năs
+| *ខ្ញុំ​មិន​យល់​ទេ។* | I don't understand. | khnhom mĭn yól té
+| *សូម​និយាយ​យឺតៗ!* | Please speak slowly! | som nĭyéay yœtyœt
+:::
+
+::: week With Khmer F1
+!days
+| Days 1, 2 | Unit 1. Six signs. Read the card on the quay: *ឡាន*, *តា*.
+| Day 3 | Unit 1. Your name, and your yes: a man's *បាទ*, a woman's *ចាស*.
+| Days 4, 5 | Unit 2. Six more signs. Count your fruit, and say the number last.
+| Day 6 | Unit 3. Say what you don't eat, with *មិន* and with *ទេ* at the end.
+| Day 7 | Cover the ten sentences, and say them.
+:::
+
 === language german de
 # How to learn German
 

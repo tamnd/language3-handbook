@@ -1,0 +1,79 @@
+Interview somebody,… => Phỏng vấn ai đó, và kể lại người ta đã nói gì
+follow a longer story… => theo một câu chuyện dài hơn trong podcast
+ask good questions… => hỏi cho hay, và nhận ra điều không được trả lời
+report words in the… => thuật lại lời nói, dùng đúng thì
+Your new flat has no… => Căn hộ mới của bạn không phải leo cầu thang.
+You live somewhere… => Từ tháng Năm bạn ở chỗ khác.
+The brown cover does… => Cái bìa nâu không làm bạn tò mò.
+He stands between the… => Ông ấy đứng giữa cầu thang và căn phòng.
+Walter, how does one… => Ông Walter, làm sao mà học một thứ tiếng qua bức tường được ạ?
+I was young, and I… => Hồi ấy tôi còn trẻ, và có một cái radio cũ. Nó mất một cái núm.
+button, knob => cái nút, cái núm
+In the evening I turned… => Buổi tối tôi xoay ăng ten về phía cửa sổ, thế là radio kêu ù ù.
+turn => xoay, quay, lật
+antenna => ăng ten
+hum => kêu ù ù, kêu ro ro
+One Thursday voices… => Một tối thứ Năm, có tiếng người, nghe rõ lắm. Tôi chẳng hiểu gì.
+audible => nghe thấy được
+I looked for the frequency.… => Tôi dò tần số. Cuối cùng tôi tắt radio. Tiếng người vẫn còn.
+frequency => tần số
+They came through the wall! => Tiếng qua tường sang!
+So I bought a textbook.… => Thế là tôi mua sách học. Ba tháng sau tôi hiểu được mấy câu đùa và cười cùng họ, lúc nào cũng hơi muộn.
+textbook => sách giáo khoa, sách học
+So you had a grammar… => Vậy là ông có sách ngữ pháp và lòng hăng hái.
+grammar => ngữ pháp, sách ngữ pháp
+enthusiasm => sự hăng hái, nhiệt tình
+And tea. I know that… => Và trà nữa. Tôi biết là người ta có thể nhớ một căn phòng mà mình chưa vào bao giờ.
+long for => nhớ, mong mỏi
+And what did you hear… => Thế cái đầu tiên ông nghe thấy là gì? Từ nào ạ?
+Not a word. A laugh. => Không phải từ nào cả. Một tiếng cười.
+a frequency => tần số
+an antenna => ăng ten
+a button, a knob => cái nút, cái núm
+a textbook => sách giáo khoa, sách học
+a grammar => ngữ pháp, sách ngữ pháp
+an accent => giọng (vùng miền, nước ngoài)
+childhood => tuổi thơ
+a collection => bộ sưu tập
+nostalgia => nỗi nhớ ngày xưa
+smile => mỉm cười
+waver, stagger => chao đảo, lưỡng lự
+believable => đáng tin
+his words => lời ông ấy
+he said => ông ấy nói
+that he heard voices => là ông ấy nghe thấy tiếng người
+Keep the time of the… => Giữ nguyên thì của câu người ta đã nói. Chỉ đổi ngôi.
+Who laughed? => Ai cười?
+I saw no face. There… => Tôi không thấy mặt. Có bức tường mà.
+Did he have an accent? => Người ấy có nói giọng lạ không?
+accent => giọng
+A laugh has no accent.… => Tiếng cười thì làm gì có giọng. Mà lúc nào cô ấy cũng cười trước tiên.
+So a woman. Perhaps… => Vậy là phụ nữ. Có khi là trên radio. Để tôi tìm trong bộ sưu tập báo cáo của tôi.
+collection => bộ sưu tập
+Does anybody ... does… => Có ai... có ai cần thìa không ạ?
+Everybody has a spoon.… => Ai cũng có thìa rồi. Sao mọi người cứ nhìn thìa thế?
+*C* is always *ts*. => *C* lúc nào cũng đọc là *ts*.
+His radio only hums. => Radio của ông ấy chỉ kêu ù ù.
+Ask which word he learned first. => Hỏi xem ông ấy học từ nào đầu tiên.
+His story sounds invented. => Chuyện ông ấy kể nghe như bịa.
+The collection => Bộ sưu tập
+quarrel => cuộc cãi vã
+*Legu la komentojn… => *Legu la komentojn denove*, trong một phút.
+He wavered between… => Ông ấy lưỡng lự giữa hai bản chào giá.
+Her collection has… => Bộ sưu tập của bà ấy không có bản gốc, cũng không có bản sao.
+She smiled and read… => Cô ấy mỉm cười và hăng hái đọc sách ngữ pháp.
+The artist crossed… => Hoạ sĩ gạch bỏ bản phác thảo của mình.
+A station with patience => Một đài phát thanh kiên nhẫn
+From December 1964… => Từ tháng 12 năm 1964, một đài phát thanh ở Bắc Kinh phát chương trình tiếng Esperanto ra khắp thế giới. Chương trình phát sóng tiếng Esperanto của đài kết thúc năm 2021.
+report a question => thuật lại một câu hỏi
+report a sentence => thuật lại một câu nói
+doubt a story => tỏ ý nghi ngờ một câu chuyện
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Li diris, li estas laca.
+why: Tiếng Việt bỏ được chữ “là”: “Anh ấy bảo anh ấy mệt”. Tiếng Esperanto không bỏ *ke*.
+yes: Li diris, ke li estas laca.
+:::

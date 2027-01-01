@@ -1,1 +1,0 @@
-- Fixed: 20 points from a second reading of units 1 to 6 of the first Spanish B2 book: four exercises with a key that did not fit, clearer rules for *a alguien* and *me pidió que viniera*, the month of the sugar, a letter that now goes by email, and hints that told the false wedding too early.
