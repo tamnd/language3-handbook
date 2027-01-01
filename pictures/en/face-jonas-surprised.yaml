@@ -1,0 +1,33 @@
+id: en/face-jonas-surprised
+file: face-jonas-surprised.svg
+title: 'Notionists: Jonas'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a reel of film; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Jonas: a man of about 30 with untidy black hair, round glasses, a hooded sweater and a reel of film, who cuts films at three in the morning. The face is surprised.'
+  vi: 'Hình vẽ nét Jonas: người đàn ông khoảng 30 tuổi, tóc đen rối, đeo kính tròn, mặc áo nỉ có mũ, cầm cuộn phim, ba giờ sáng vẫn ngồi dựng phim. Vẻ mặt ngạc nhiên.'
+  zh: Jonas（线条画）：三十岁左右的男人，黑发乱蓬蓬的，戴圆眼镜，穿连帽衫，拿着一卷胶片，凌晨三点还在剪片子。表情惊讶。
+people: 'no'
+language: en
+role: face
+mood: surprised
+options:
+  hair: '52'
+  body: '23'
+  nose: '16'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  glasses: '11'
+sha256: 2ceeca7734408c3e9ba021317a8bac35d3a65ddadd8c141d10a1b22991746df8
+retrieved: '2027-01-01'
