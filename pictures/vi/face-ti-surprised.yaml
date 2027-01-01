@@ -1,0 +1,32 @@
+id: vi/face-ti-surprised
+file: face-ti-surprised.svg
+title: 'Notionists: Tí'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Tí: a boy of 8 with short black spikes and a hooded sweater, who holds up one finger and has news to sell. The face is surprised.'
+  vi: 'Hình vẽ nét Tí: cậu bé 8 tuổi, tóc đen ngắn dựng đứng, mặc áo nỉ có mũ, giơ một ngón tay, có tin muốn bán. Vẻ mặt ngạc nhiên.'
+  zh: Tí（线条画）：八岁的男孩，黑色短发竖着，穿连帽衫，举着一根手指，有消息要卖。表情惊讶。
+people: 'no'
+language: vi
+role: face
+mood: surprised
+options:
+  hair: '12'
+  body: '23'
+  nose: '03'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 6852f9a2126871c8d0842c2e10fda2bdf884188fe7c444b9758a549cc4410845
+retrieved: '2027-01-01'

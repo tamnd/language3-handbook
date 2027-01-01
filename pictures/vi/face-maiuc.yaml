@@ -1,0 +1,32 @@
+id: vi/face-maiuc
+file: face-maiuc.svg
+title: 'Notionists: Mai'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a filled loaf
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mai: a woman of about 31 with black hair cut short in points, a suit jacket and a filled loaf in her hand, who is about to laugh.'
+  vi: 'Hình vẽ nét Mai: người phụ nữ khoảng 31 tuổi, tóc đen ngắn tỉa nhọn, mặc áo vest, cầm ổ bánh mì, sắp bật cười.'
+  zh: Mai（线条画）：三十一岁左右的女人，黑色短发，发梢尖尖的，穿西装外套，拿着一个越南面包，快要笑出来了。
+people: 'no'
+language: vi
+role: face
+mood: normal
+options:
+  hair: '58'
+  body: '16'
+  nose: '13'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 237712dcd916b0bfc10ab327e3de480392c45c8be81341413f9814747e7dbd95
+retrieved: '2026-12-31'

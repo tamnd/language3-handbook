@@ -1,0 +1,29 @@
+name: zh-from-vi-a2
+target: zh
+learner: vi
+level: A2
+own_name: 中文
+title: Tiếng Trung cho người Việt
+subtitle: "Mẩu giấy trên cửa"
+state: draft
+cover: cover
+narrator: xiaolan
+about: "Pinyin chỉ đứng trên một từ trong hai bài đầu tiên có từ ấy, tính chung cả sách 1 và sách 2. Sau đó bạn đọc thẳng chữ Hán, cả trong bài tập và phần lời giải. Biển hiệu, thực đơn, vé, tin nhắn và giấy nhắn thì không bao giờ có pinyin, vì ngoài đời cũng không có. Quên cách đọc một từ mới của sách này thì tra bảng từ ở cuối sách. Ngôi nhà, các cửa tiệm và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  xiaomei: {name: 小梅 Xiǎoméi, age: 28, voice: f2, about: "Trước đây Tiểu Mai nấu cho tiệm của chị, giờ cô có tiệm riêng ở Quảng Châu. Cô có bốn mươi cái tô, và không nhờ ai giúp."}
+  xiaolan: {name: 小兰 Xiǎolán, age: 35, voice: f1, about: "Tiểu Lan trông tiệm phở của gia đình ở Nam Ninh. Mỗi ngày chị gọi cho em gái ba lần."}
+  tom: {name: 汤姆 Tāngmǔ, age: 31, voice: m1, about: "Tom dạy tiếng Anh ở Nam Ninh. Bây giờ không hiểu thì anh hỏi. Chuyện gì anh cũng hỏi."}
+  wang: {name: 王叔叔 Wáng shūshu, age: 69, voice: m2, about: "Chú Vương và bố của hai chị em đã làm hoà. Chuyện gì chú cũng vẫn biết rõ hơn người khác."}
+  chen: {name: 陈阿姨 Chén āyí, age: 61, voice: f3, about: "Ngày nào dì Trần cũng ăn ở tiệm Nam Ninh. Muốn biết chuyện của ai thì cứ hỏi dì."}
+  aming: {name: 阿明 Āmíng, age: 29, voice: m1, about: "A Minh giao đồ ăn bằng xe đạp. Anh chạy rất nhanh, và lúc nào cũng trễ."}
+  wu: {name: 吴奶奶 Wú nǎinai, age: 81, voice: f3, about: "Bà Ngô ở tầng bốn. Bà nấu ăn trên thuyền bốn mươi năm, và mũi bà vẫn còn thính lắm."}
+  susan: {name: 苏珊 Sūshān, voice: f1, about: "Bà Susan là mẹ của Tom. Bà học tiếng Trung sau con trai, và đó là một vấn đề cho con trai."}
+  landlord: {name: 房东 fángdōng, voice: m2}
+  seller: {name: 鞋店老板 xiédiàn lǎobǎn, voice: f3}
+  rival: {name: 对面老板 duìmiàn lǎobǎn, voice: m2}
+  student: {name: 学生 xuésheng, voice: m1}
+  passer: {name: 路人 lùrén, voice: f3}
+  police: {name: 警察 jǐngchá, voice: m2}
+  window: {name: 窗口 chuāngkǒu, voice: f3}
+  father: {name: 爸爸 bàba, voice: m1}
+  guest: {name: 客人 kèrén, voice: m2}
