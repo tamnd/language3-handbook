@@ -1,0 +1,32 @@
+id: la/face-lupusfrater-happy
+file: face-lupusfrater-happy.svg
+title: 'Notionists: Lupus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; drawn in another size; own drawing of the clothes; own drawing of a filled loaf; own drawing of a cowl
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lupus: a big monk of 30 with wild fair hair, a gentle face, a dark hood and bread for the sparrows. The face is happy.'
+  vi: 'Hình vẽ nét Lupus: thầy tu to lớn 30 tuổi, tóc vàng bù xù, gương mặt hiền, áo có mũ trùm sẫm màu, cầm bánh mì cho chim sẻ. Vẻ mặt vui.'
+  zh: Lupus（线条画）：三十岁的高大修士，金发乱蓬蓬的，面容温和，披着深色兜帽，拿着喂麻雀的面包。表情高兴。
+people: 'no'
+language: la
+role: face
+mood: happy
+options:
+  hair: '42'
+  body: tunic
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 69e4cdcd7e1ca9e96592b25ef9973ed12cc573a3915fb98d7f951bfbd356c675
+retrieved: '2027-01-01'

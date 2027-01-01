@@ -1,1 +1,0 @@
-- Added: units 1 to 6 of the first Vietnamese B2 book for Chinese speakers: a salesman in a white shirt, a contract of forty pages, an investor who speaks like a child of six, a chart with a missing zero, a sentence that was left out, and a round table. The mistakes, the hints and the culture notes are new for this version.

@@ -31,7 +31,6 @@ class Writer:
     def __init__(self, book):
         self.book, self.labels = book, book.labels
         self.key = []       # (unit, title, answers)
-        self.sources = []   # (unit, lines)
 
     # Text inside a block
 
@@ -195,7 +194,7 @@ class Writer:
 
     def b_real(self, b, u):
         kind, title, rows = real_parts(b)
-        return f"#real(kind: {s(kind)}, title: {self.target(title) if title else '[]'}, rows: {self.list(f'({self.target(a)}, {self.target(c) if c else chr(91) + chr(93)})' for a, c in rows)})"
+        return f"#real(kind: {s(kind)}, title: {self.target(title) if title else '[]'}, rows: {self.list(f'({self.target(a)}, {self.target(c) if c else chr(91) + chr(93)}, {self.notes(n)})' for a, c, n in rows)})"
 
     def b_write(self, b, u):
         text, start, answer, n = write_parts(b.lines)
@@ -307,8 +306,7 @@ class Writer:
         return (f"n([#h3({self.x(b.title)})], gap: 7mm, glue: true) + " if b.title else "") + f"stroke-parts(items: {items}, words: {rows}, fonts: {fonts}).map(x => n(x.body, large: x.large, chain: \"strokes\", gap: 5.4mm)).flatten()"
 
     def b_sources(self, b, u):
-        self.sources.append((u, b.lines))       # they stand at the end of the book
-        return ""
+        return ""       # the small print says where they are
 
     def b_story(self, b, u):
         translation = b.args[0] if b.args else ""
@@ -359,7 +357,8 @@ class Writer:
         out = [self.cover()]
         units = self.list(f'(unit: {x.head["unit"]}, title: {self.target(x.head["title"])}, subtitle: {self.x(x.head["subtitle"])}, goals: {self.list(self.x(g) for g in x.head["goals"])})' for x in b.lessons)
         people = self.list(f"(name: {self.target(p['name'])}, age: {s(str(p.get('age', '')))}, about: {self.x(p['about'])}, face: {self.drawing('face-' + k)})" for k, p in b.people.items() if p.get("about"))
-        out.append(f"#front(contents: {self.x(l['contents'])}, people: {self.x(l['people'])}, units: {units}, items: {people})")
+        at = len(out)      # the front pages come last, because the small print names the drawings of all units
+        front = lambda: f"#front(contents: {self.x(l['contents'])}, people: {self.x(l['people'])}, units: {units}, items: {people}, small: {self.list('[' + self.parts(inline(x)) + ']' for x in b.imprint())})"
         out.append("#pagebreak()")
         for lesson in b.lessons:
             h = lesson.head
@@ -374,23 +373,16 @@ class Writer:
             out.append(f"#flow(unit: {s(str(u))}, own: {self.x(l['own'])}, running: {self.target(h['title'])}, {self.items([x for x in lesson.blocks if x.kind not in OPEN], u)})")
             out.append("#pagebreak(weak: true)")
         out.append(f"#paint(rgb({s(b.colour)}))\n#conf.update(c => (:))")
-        out.append("#conf.update(c => c + (running: " + self.x(l["key"]) + f"))\n#part({self.x(l['key'])})\n{self.parts(inline(l['key_about']))} {self.parts(inline(l['other']))}\n")
-        out.append("#set text(size: 8.6pt)\n#columns(3, gutter: 6mm)[")
-        last = None
-        for u, title, answers in self.key:
-            if u != last:
-                out.append(f"#h3({self.x(self.unit(u))})")
-                last = u
-            out.append(f"#answers(title: {self.x(title)}, items: {self.list(self.x(re.sub(r'^[0-9]+[.] ', '', a)) for a in answers)})")
-        out.append("]\n#pagebreak(weak: true)")
-        out.append(f"#conf.update(c => c + (running: {self.x(l['allwords'])}))\n#part({self.x(l['allwords'])})\n{self.parts(inline(l['wordlist_about']))}\n#wordlist(items: " +
-                   self.list(f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.list(f'({self.x(m)}, {s(str(u))})' for m, u in ms)})" for w, r, ms in b.wordlist()) + ")\n#pagebreak(weak: true)")
+        part = lambda name, *about: f"[#conf.update(c => c + (running: {self.x(l[name])}))\n#part({self.x(l[name])})\n{' '.join(self.parts(inline(x)) for x in about)}]"
+        answers, last = [], None
+        for u, title, xs in self.key:
+            body = f"answers(title: {self.x(title)}, items: {self.list(self.x(re.sub(r'^[0-9]+[.] ', '', a)) for a in xs)})"
+            answers.append(f"(3.6mm, {body})" if u == last else f"(6mm, [#h3({self.x(self.unit(u))})#{body}])")
+            last = u
+        words = (f"({self.target(w)}, {self.x(r) if r else '[]'}, {self.list(f'({self.x(m)}, {s(str(u))})' for m, u in ms)})" for w, r, ms in b.wordlist())
+        out.append(f"#back-pages(key: {part('key', l['key_about'], l['other'])}, answers: {self.list(answers)}, words: {part('allwords', l['wordlist_about'])}, items: {self.list(words)})" + ("\n#pagebreak(weak: true)" if b.head.get("charts") else ""))
         for c in b.head.get("charts", []):
             columns = self.list(self.list(self.list(self.list("none" if x is None else f"(data: json(bytes({s(json.dumps(strokes.sign(x[0], b.target)))})), name: {self.x(x[1])})" for x in row) for row in rows) for rows in groups) for groups in strokes.chart(c["kind"]))
             out.append(f"#conf.update(c => c + (running: {self.x(c['title'])}))\n#part({self.x(c['title'])})\n{self.parts(inline(c['about']))}\n#v(3mm)\n#script-chart(columns: {columns})\n#pagebreak(weak: true)")
-        out.append(f"#conf.update(c => c + (running: {self.x(l['about'])}))\n#part({self.x(l['about'])})\n" + "\n\n".join(self.parts(inline(x)) for x in b.about()))
-        if self.sources:
-            out.append(f"\n#h3({self.x(l['sources'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(f"*{self.unit(u)}.* " + self.flow(lines, u) for u, lines in self.sources))
-        if b.used:
-            out.append(f"\n#h3({self.x(l['pictures'])})\n#set text(size: 8pt)\n#set par(leading: 0.5em, spacing: 0.7em)\n" + "\n\n".join(self.parts(inline(x)) for x in b.credits()))
+        out.insert(at, front())
         return "\n".join(out)

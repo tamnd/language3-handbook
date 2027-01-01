@@ -1,1 +1,0 @@
-- Added: units 7 to 12 of the first Korean B2 book for English speakers: a light in a room that does not exist, words in parts, an essay, a free hour of law, a wrong suspicion, and seven conditions for a writer.

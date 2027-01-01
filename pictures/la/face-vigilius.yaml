@@ -1,0 +1,32 @@
+id: la/face-vigilius
+file: face-vigilius.svg
+title: 'Notionists: Vigilius'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of the clothes; own drawing of the eyes; own drawing of a wax tablet
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Vigilius: a boy of 10 with untidy black hair and a tunic, who sleeps in class.'
+  vi: 'Hình vẽ nét Vigilius: cậu bé 10 tuổi, tóc đen bù xù, mặc áo dài La Mã, ngủ trong lớp.'
+  zh: Vigilius（线条画）：十岁的男孩，黑头发乱蓬蓬的，穿古罗马长衣，上课时睡觉。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '17'
+  body: tunic
+  nose: '12'
+  brows: '13'
+  eyes: closed
+  lips: '22'
+sha256: 5a38cab49c16b423faa46f5e8fe7f9de391276b454e430c2db9edfb73fb01fd0
+retrieved: '2027-01-01'

@@ -1,0 +1,72 @@
+Ôn tập cả cuốn: hai… => 复习整本书。两家铺子搬家，还有一个问对了的问题
+nói hai phút trước… => 在大家面前讲两分钟，有开头，有结尾
+viết ý kiến của mình… => 写自己的看法，说出理由
+tự kiểm tra cả cuốn => 检查一下整本书学得怎么样
+Trời đang mưa khi chúng… => 我们到的时候，正下着雨。
+Tôi mò mẫm tìm cửa. => 我摸索着找门。
+Tôi không nghĩ là đắt. => 我不觉得贵。（用 *creer*）
+Tôi lỡ làm rơi cái cốc. => 我不小心把杯子掉地上了。
+Có bao nhiêu cây bút chì? => 一共几支铅笔？
+Ba trăm chín mươi chín ạ. => 三百九十九支。
+Thiếu cây đỏ. => 少了那支红的。
+Cháu giữ ạ. Cháu còn cần. => 在我这儿。我还要用。
+Cháu đặt cái quầy ở đâu ạ? => 柜台放哪儿？
+quầy => 柜台
+Tầng trệt, bên phải. => 一楼，右边。
+tầng trệt => 一楼（跟街一样高的那层）
+Bên trái. => 左边。
+Ở giữa. Chỉ có một… => 中间。只有一个柜台，那我们就是合伙人了。
+người chung vốn => 合伙人
+Từ bao giờ thế? => 从什么时候起？
+Từ hôm nay. Nếu...… => 从今天起。要是……你愿意。
+Để tôi nghĩ. Nghĩ xong… => 让我想想。想好了。左边。
+chuyển đi => 搬走，搬到
+xe đẩy => 小推车
+nhà kho => 仓库
+lễ khai trương => 开业典礼
+buổi ra mắt => 首演，首播
+buổi ra mắt => 首演
+lời nâng cốc => 祝酒，祝酒词
+lời nâng cốc => 祝酒
+nâng cốc vì => 为……干杯
+biển hiệu => 招牌
+người nghe, khán giả => 听众，观众
+hết hàng; mệt lử => 卖完了的；累坏了的
+thành tựu => 成就
+*Me traslado en enero.* => *Me traslado en enero.* / *Me mudo en enero.*
+để vừa => 放得下
+trong nhà kho => 在仓库里
+Xin chào cả nhà. Cháu… => 大家晚上好。我要讲两件事：这座房子，还有我们。
+Trước hết là ngôi nhà.… => 先讲房子。电台是五十年前在这里创办的。后来，它安静了三十年。
+Một hôm thứ Hai, bọn… => 有一个星期一，我们看见窗户里有一盏……一轮很美的月亮。
+Vâng? Cô gọi tôi à? => 嗯？叫我吗？
+mặt trăng, và là họ của ông => 月亮，也是他的姓
+Không ạ, ông Luna.… => 不是，Luna 先生。再讲我们。人人都有一个问题，可谁也没去敲门。
+Cuối cùng là một lời… => 最后，一个建议。要是你们不知道对面住着谁，就去敲敲门。我们用了五个月。
+cuối cùng => 最后
+Xin nâng cốc. => 我来祝个酒。
+Mình nâng cốc vì cái gì? => 我们为什么干杯？
+Vì tiếng ồn. => 为噪音。
+Baja la voz solo al final. => La sílaba fuerte es más larga: *primero*, *después*, *último*. En cada punto baja la voz.
+Una voz más larga.… => Una voz más larga. Escucha dos veces. (*Encima de*: 在……上面。)
+Câu hỏi => 那个问题
+những người khác => 其他人
+Chúc buổi ra mắt thành… => 希望首播顺利！（用 *ojalá*，*salir bien*）
+Người chung vốn của… => 我的合伙人说，仓库满了。
+Tốt hơn là chúng ta… => 我们最好一月搬走。（用 *es mejor que*）
+*¡Ojalá salga bien… => *¡Ojalá salga bien el estreno!* / *¡Ojalá el estreno salga bien!* (2)
+*En mi calle va a cerrar… => *En mi calle va a cerrar el mercado. Se inauguró cuando mi mamá era niña. Ahí aprendí a contar, porque la señora Zhou siempre se equivocaba, y nunca a mi favor. Dicen que es viejo y que huele a pescado. Es verdad. Además, hoy todo se compra por teléfono. Sin embargo, el teléfono no me regala cilantro. Yo lo restauraría, y pondría un letrero nuevo. Si cierra, mucha gente se va a quedar sin hablar con nadie. Es importante que lo digamos ahora.*
+**Nâng cốc, người ta… => **干杯的时候说 *¡Salud!*，有人打喷嚏，也说 *¡Salud!*。** 两次都是“健康”的意思。中国人干杯，心里想的是杯子。有人打喷嚏，中国人说：有人想你了。《诗经》里就有这个说法。
+Wiktionary, [salud](https://en.wiktionary.org/wiki/salud),… => Wiktionary，[salud](https://en.wiktionary.org/wiki/salud)，[bodega](https://en.wiktionary.org/wiki/bodega)，[almacén](https://en.wiktionary.org/wiki/almac%C3%A9n)。Wikipedia，[喷嚏](https://zh.wikipedia.org/wiki/噴嚏)。
+
+@ core p 5, mistake 1
+
+@ p 2
+不确定的事，还没发生的事，词尾要变。*Si* 后面不变，讲事实的时候也不变。
+
+@ mistake 1
+::: mistake
+no: Si llueva mañana, nos quedamos.
+why: *Si* 后面用平常的现在时。
+yes: Si llueve mañana, nos quedamos.
+:::

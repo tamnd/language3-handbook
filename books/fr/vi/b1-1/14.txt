@@ -1,0 +1,52 @@
+Say what would happen,… => Nói chuyện gì sẽ xảy ra, và cân nhắc hai mặt
+say what would happen if => nói nếu thế này thì sẽ thế nào
+give arguments for… => đưa ra lý do tán thành và phản đối
+join your sentences… => nối các câu lại khi viết ý kiến của mình
+Only one page is missing. => Chỉ thiếu một trang.
+I have no idea. => Tôi không biết gì cả. (*idée*)
+I've got neither time… => Tôi không có thời gian, cũng không có tiền.
+I don't think that… => Tôi không nghĩ đó là tiếng Hy Lạp.
+wet => ướt
+on the other hand => ngược lại thì
+and yet => vậy mà
+a meeting => cuộc họp
+an argument => lý lẽ
+an advantage => cái lợi
+a disadvantage => cái bất lợi
+to vote => bỏ phiếu
+the majority => đa số
+to decide => quyết định
+to suggest => đề nghị
+to belong to => thuộc về, là của
+what the past has left us => di sản
+besides => vả lại
+what's more => hơn nữa
+in spite of => mặc dù
+If => nếu
+we sold => chúng ta bán
+the letter => lá thư
+we'd have => thì sẽ có
+a roof => một mái nhà
+After *si*, the tense… => Sau *si* là thì dùng để tả cảnh: *on vendait*. Nửa kia dùng *-rait*.
+If it rains, we stay.… => Nếu mưa thì mình ở lại. (Có thể mưa thật.)
+If it rained, we'd… => Giá mà trời mưa thì mình ở lại. (Trời đang xanh.)
+belong to => thuộc về
+Never join after *et*.… => Sau *et* không bao giờ đọc nối. Sau *quand* thì nghe thấy âm *t*.
+A 3 that is too small => Một con số 3 nhỏ quá
+If I had a garden,… => Nếu có vườn, tôi sẽ nuôi mèo. (*avoir un chat*)
+He's working in spite… => Anh ấy vẫn làm việc mặc dù có đình công.
+This bicycle belongs to me. => Chiếc xe đạp này là của tôi. (*appartenir*)
+One weekend with open doors => Hai ngày mở cửa
+Each September, _les… => Tháng chín hằng năm, _les Journées du patrimoine_ mở những toà nhà đóng cửa quanh năm. Nước Pháp bắt đầu làm việc này năm 1984.
+say what would happen => nói chuyện gì sẽ xảy ra
+turn a sentence round => xoay câu chuyện sang hướng ngược lại
+say whose it is => nói vật đó là của ai
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Si j'ai le temps, je viendrais.
+yes: Si j'avais le temps, je viendrais.
+why: “Nếu tôi có thời gian”: chữ “có” của ta không đổi, dù chuyện có thật hay không. Chuyện không có thật thì *si* cần *j'avais*.
+:::

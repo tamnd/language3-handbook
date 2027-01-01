@@ -1,0 +1,32 @@
+name: de-from-vi-b1-1
+target: de
+learner: vi
+level: B1
+own_name: Deutsch
+title: Tiếng Đức cho người Việt
+subtitle: Gut aufgehoben
+state: draft
+cover: cover
+# The voices speak the standard German of Germany. Lotte has lived in Vienna for 35 years. A voice made for Germany does not play Vienna.
+narrator: jana
+about: "Từ cuốn này, trang sách hỏi bạn bằng tiếng Đức. Từ nào bạn chưa thể biết thì nghĩa nằm ngay bên cạnh. Lindenau, phía tây Leipzig, là có thật. Tiệm bánh, phố Mondgasse và mọi nhân vật là do chúng tôi nghĩ ra."
+people:
+  mai: {name: Mai, age: 24, voice: f1, about: "Mai quê ở Hải Phòng, làm bánh ban đêm. Bây giờ ai cũng nghĩ Mai giỏi, và Mai giỏi thật. Mai chỉ sợ chuyện ấy không kéo dài."}
+  lotte: {name: Lotte, age: 80, voice: f5, about: "Lotte Lindner từ Viên đến chơi một tối, và đến giờ vẫn còn đây. Chuyện gì bà cũng kể một nửa rồi đi dạo."}
+  schulz: {name: Helga, age: 80, voice: f4, about: "Helga Schulz làm bánh 50 năm. Bà có thể đợi rất lâu, đến khi người khác nói ra trước."}
+  jana: {name: Jana, age: 41, voice: f2, about: "Chị là chủ tiệm bánh. Chị hỏi những câu rất ngắn, và phong bì nào có ô cửa kính thì chị không bao giờ mở."}
+  kowalski: {name: Herr Kowalski, age: 64, voice: m1, about: "Bác thợ cả, người Poznań, Ba Lan. Mỗi tuần bác làm ba đêm. Hỏi gì bác trả lời đúng điều ấy. Điều bạn không hỏi, bác cũng biết."}
+  emil: {name: Emil, age: 8, voice: m3, about: "Con trai chị Jana. Cậu đếm, cậu sửa lời người khác, và khi nào biết nhiều quá thì cậu đi ngủ."}
+  berger: {name: Frau Berger, age: 77, voice: f3, about: "Bà mua bánh ở đây năm mươi năm rồi. Cái gì bà cũng thấy, và ai hỏi thì bà nói."}
+  ionut: {name: Ionuț, age: 52, voice: m2, about: "Chú thợ xây người Sibiu, Romania. Cái gì chú cũng sửa, kể cả cái không hỏng."}
+  tarek: {name: Tarek, age: 26, voice: m4, about: "Tarek Nasser, người Halle, giao hàng bằng xe đạp. Anh hay cười, và từ thứ hai thì cười ngậm miệng."}
+  hanna: {name: Hanna, age: 48, voice: f2, about: "Cái kệ trong sân là của chị. Chị đã cứu được rất nhiều chuối."}
+  hannes: {name: Hannes, age: 51, voice: m2, about: "Người mà thứ bảy nào Hanna cũng cãi nhau về chuối."}
+  schalter: {name: Der Mann am Schalter, age: 38, voice: m1, about: "Anh làm ở nhà ga. Anh chưa bao giờ gặp ngần ấy câu hỏi trong một con người."}
+  amara: {name: Amara, age: 33, voice: f3, about: "Cô y tá người Enugu, Nigeria. Chưa ai nhờ thì cô đã giúp rồi."}
+  yilmaz: {name: Doktor Yılmaz, age: 45, voice: f4, about: "Bà bác sĩ. Bà biết rất nhiều về cái lưng, và từ tháng tư bà biết thêm về câu hỏi."}
+  wendt: {name: Frau Wendt, age: 55, voice: f2, about: "Bà làm ở phòng nghề thủ công. Câu nào bà cũng trả lời trọn vẹn, rồi bà đợi câu tiếp theo."}
+  nele: {name: Nele, age: 30, voice: f3, about: "Chị làm một chương trình phát thanh cho thành phố. Từ tháng năm, người đặt câu hỏi là một cậu bé tám tuổi."}
+  brandt: {name: Herr Brandt, age: 72, voice: m2, about: "Ông là chủ căn nhà có tiệm bánh, và chủ của bốn mươi cây xương rồng. Ông viết thư dài, và ngồi cạnh cái điện thoại không bao giờ kêu."}
+  ueli: {name: Ueli, age: 70, voice: m1, about: "Ông người Zürich, ở Viên đã lâu. Ông tưới cây cho Lotte, và ông muốn biết còn phải tưới bao lâu."}
+  falk: {name: Herr Falk, age: 44, voice: m2, about: "Một ông thợ cả có một cái app. Cái app giỏi nghề hơn ông."}

@@ -1,0 +1,34 @@
+name: pt-from-en-b2-1
+target: pt
+learner: en
+level: B2
+own_name: Português
+title: Portuguese
+subtitle: "Quem souber o fim"
+state: draft
+cover: cover
+# The voices speak the Portuguese of Brazil, as in Belém, and no voice plays an accent. Duarte has the words of Lisbon, Arlindo those of Maputo and Domingas those of Luanda.
+# A core book: the text is in Portuguese only. English stands only for the meaning of a word and in a gloss.
+narrator: nazare
+about: "Este livro ensina o português do Brasil, como se fala em Belém. Cada unidade tem uma nota sobre o que muda em outro lugar: em Portugal, em Angola, em Moçambique ou no Rio. É o quinto livro, e quase tudo está em português: o inglês só explica palavras. A história começa quatro meses depois do quarto. Belém, o porto e a chuva das três existem. O jornal, o folhetim, a rádio e as pessoas são inventados."
+people:
+  socorro: {name: Socorro, age: 63, voice: f3, about: "Cozinha para a rua inteira. Quer que todos comam enquanto está quente. Atrás da porta dela há um guarda-chuva em que ninguém pode tocar."}
+  hai: {name: Hải, age: 29, voice: m2, about: "Mecânico. Veio de Cần Thơ, no Vietnã, e ficou. Os brasileiros o chamam de Raí. Sabe a diferença entre uma coisa quebrada e uma coisa fechada."}
+  bia: {name: Bia, age: 10, voice: f1, about: "Tem um caderno novo, o Caso 5. Anota todos os fins que escuta. Já são muitos."}
+  raimundo: {name: Raimundo, age: 71, voice: m1, about: "Foi piloto de barco. Em todas as histórias que ele conta, um piloto de barco salva alguém."}
+  hanh: {name: Hạnh, age: 31, voice: f2, about: "Irmã do Hải. Ouve o que as pessoas não dizem. Voltou do Vietnã no dia que estava no papel, e cada um se lembra de outro dia."}
+  danilo: {name: Danilo, age: 34, voice: m2, about: "Marido da Hạnh e professor. Explica tudo, mas agora pergunta antes se pode."}
+  domingas: {name: Domingas, age: 35, voice: f4, about: "Veio de Luanda. Lê um contrato palavra por palavra. Aos domingos, telefona para a avó."}
+  alcides: {name: Seu Alcides, age: 74, voice: m3, about: "Mora em cima da loja. Cada vizinho tem um segredo, e ele tem a chave do portão."}
+  vizinho: {name: Vizinho, age: 60, voice: m1, about: "É a favor e contra. Desceu para reclamar do barulho e ficou para o capítulo seguinte."}
+  nazare: {name: Nazaré, age: 32, voice: f2, about: "Cantora e mãe da Bia. Está fazendo uma canção que ainda não tem a última parte."}
+  lucio: {name: Lúcio, age: 44, voice: m2, about: "Fala na Rádio Toró. Gosta tanto de uma boa história que às vezes não pergunta se é verdade."}
+  henrique: {name: Henrique Falcão, age: 47, voice: m3, about: "Veio de São Paulo com uma camisa cara e uma pasta fina. Diz infelizmente antes das frases que doem."}
+  duarte: {name: Duarte, age: 46, voice: m1, about: "Tem um restaurante em Lisboa. Procura jornais velhos entre o almoço e o jantar."}
+  arlindo: {name: Arlindo, age: 27, voice: m2, about: "Estuda em Maputo. Trabalha à noite em uma hemeroteca e perdeu o último ônibus por causa de um recorte."}
+  zuleide: {name: Dona Zuleide, age: 80, voice: f3, about: "Aos dezesseis anos, lia o folhetim em voz alta na calçada. Lembra-se de tudo, e o jornaleiro ainda lhe deve dois jornais."}
+  gisele: {name: Gisele, age: 41, voice: f1, about: "Veio de Porto Alegre para salvar a parede. Conhece papel, cola e fungo. Agora conhece também a sopa."}
+  ivete: {name: Ivete, age: 52, voice: f3, about: "Bibliotecária há vinte anos. Fala baixo até na rua. Sabe onde está cada rolo de filme."}
+  orlando: {name: Seu Orlando, age: 87, voice: m3, about: "Come no canto, todos os dias. Lê a parede sem um sorriso. Ninguém sabe por quê."}
+  gilvan: {name: Gilvan, age: 50, voice: m1, about: "Correspondente de um jornal do Recife. Uma história sem foto é, para ele, meia boa notícia."}
+  taina: {name: Tainá, age: 28, voice: f2, about: "Atriz do Rio. Já fez uma árvore, uma médica e uma porta. Agora quer ser a mulher do guarda-chuva."}

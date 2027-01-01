@@ -1,0 +1,33 @@
+id: de/face-falk-surprised
+file: face-falk-surprised.svg
+title: 'Notionists: Herr Falk'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron; own drawing of a phone
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Herr Falk: a man of 44 with short black hair, a short beard, an apron and a phone, whose app bakes better than he does. The face is surprised.'
+  vi: 'Hình vẽ nét Herr Falk: người đàn ông 44 tuổi, tóc đen ngắn, râu ngắn, đeo tạp dề, cầm điện thoại, cái ứng dụng nướng bánh giỏi hơn anh. Vẻ mặt ngạc nhiên.'
+  zh: Herr Falk（线条画）：四十四岁的男人，黑色短发，短胡子，围着围裙，拿着手机，手机里的程序比他会烤面包。表情惊讶。
+people: 'no'
+language: de
+role: face
+mood: surprised
+options:
+  hair: '56'
+  body: '13'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: ffe0bc7946aeb65f47ee5e41faf3274e8714083bf2f98b577ba7985b1f6aad09
+retrieved: '2027-01-01'

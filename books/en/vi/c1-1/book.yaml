@@ -22,6 +22,8 @@ people:
   dale: {name: Dale, age: 81, voice: m2, about: "He sits in his truck and looks at his field. He says \"Do what you want,\" and he means the opposite."}
   hazel: {name: Hazel, age: 53, voice: f1, about: "She is Dale's daughter, a farmer and the mayor. She weighs everything, and now her words, too."}
   wei: {name: Wei, age: 40, voice: m2, about: "He drives the number 9 and sings when it's empty. He brings the newspaper to the whole town, and he reads it first."}
+  petrakis: {name: Gus Petrakis, age: 66, voice: m1, about: "He has a hardware store on Mill Street, and he pays for the last page of the paper. He never asks for anything. He only mentions it."}
   kofi: {name: Kofi, voice: m3}
   bell: {name: Mrs. Bell, voice: f1}
   hart: {name: Mr. Hart, voice: m2}
+  quinn: {name: Dr. Quinn, age: 58, voice: f1, about: "She teaches language at the college on the hill. She hears where people come from, and she doesn't say it. She hears who wrote a letter, too."}

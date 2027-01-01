@@ -33,3 +33,7 @@ people:
   lanh: {name: Bà Lành, age: 71, voice: f3, about: "She makes up the lines that others forget. This time she forgets something herself, or so she says."}
   thu: {name: Chị Thu, age: 45, voice: f3, about: "The mother of Tí. She sells clothes for school, and she does not complain. That is how one line of a report stays empty."}
   toan: {name: Anh Toàn, age: 40, voice: m2}
+  khoa: {name: Khoa, age: 37, voice: m2, about: "He measures bridges, and today he measures trays. He says only what is on the paper. Then he takes off his watch."}
+  ut: {name: Cô Út, age: 47, voice: f3, about: "The youngest of the four. She speaks for the side of the bride, and she says everything but what she wants."}
+  mekhoa: {name: Mẹ Khoa, age: 62, voice: f1, about: "She comes from Đà Nẵng with six red trays. She is too polite to say that six are enough."}
+  loa: {name: Loa, voice: f2}
