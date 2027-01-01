@@ -26,3 +26,7 @@ people:
   ti: {name: Tí, age: 8, voice: f1, about: "The son of chị Thu. He sells information, and he asks what the words of the big people mean."}
   may: {name: Cái máy, voice: m2}
   thao: {name: Thảo, age: 28, voice: f2, about: "The reporter from Huế. She asks who said it, and then she asks him the same."}
+  diep: {name: Cô Diệp, age: 52, voice: f3, about: "She teaches Lan to draw. She does not trust a picture in which everybody smiles."}
+  long: {name: Long, age: 18, voice: m2, about: "He sits in the last row at the school of drawing. He asks one question, and it is always the right one."}
+  leo: {name: Leo, age: 9, voice: f2, about: "The grandson of cô Tư, in Australia. He goes to a Vietnamese school on Saturdays, and he comes back with questions."}
+  ba: {name: Bác Ba, age: 58, voice: m2, about: "The second brother lives in Huế. He comes when he is hungry, and he says that it is for the family."}

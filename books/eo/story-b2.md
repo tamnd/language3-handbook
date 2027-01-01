@@ -1,0 +1,146 @@
+# The story of level B2
+
+This is the plan for level B2: 36 units in two books, for a reader who has finished *The first page*. The people and the rules of language in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md), [story-b1.md](story-b1.md) and [story-b1-2.md](story-b1-2.md) have fixed. If a unit changes something, change this file too.
+
+The books are `b2-1`, *Kiu diris ĝin unue?* (Who said it first?), units 1 to 18, and `b2-2`, *Membro numero unu* (Member number one), units 19 to 36. The first book is planned here in detail, the second one as a sketch. The table of the first book shows the real words of units 1 to 6.
+
+## The question of the level
+
+**Whose is a language?** In 1887 a young doctor gave all rights in his language away, on the first pages of its first book. So it belongs to nobody, or to everybody. That sounds fine until two people want to change it, or one wants to keep it clean. Each unit puts this question on a small thing: a spoon, a card, a letter, a vote.
+
+Nobody is a villain. Who defends the old words has good reasons, who makes new ones has good reasons, and who does not want the language at all has some too. The reader must be able to say all of it.
+
+## The first book: a word and its birthday
+
+March 2030. In the nursery behind the green door nine spoons are missing. The children took them home. "Ni ne ŝtelis," says a girl. "Ni kuleris." ***Kuleri***: to take a small thing home from a good evening, so that it does not end. Kofi puts the word into his podcast, and three weeks later people say it in Brazil.
+
+In Budapest sits **Tibor**, who keeps a dictionary on cards. He takes a word only if he has three sources from three countries, and the first card must say who said it first. Volume K closes on 26 July 2030, the birthday of the language. Then it stays closed for ten years. **Kiu diris ĝin unue?** The club goes back in time: 2030, 2029, 2028, 2027, 1987, 1979.
+
+The truth: Edith. On 15 February 1979, the morning after the best evening of the club, she wrote a report of two lines. "Ĉeestis: unu. Mankis unu kulero. Iu kuleris." If only one person was there, we know who took it. It was the last evening on which somebody applauded through the wall. She still has the spoon.
+
+So Edith, who argues better than all others that the word is wrong, made it herself. In the fifth book she is the one who knows and tells nobody.
+
+*Kuleri* is a real word with another sense: ReVo has it for "collect with a spoon", with a line by Sándor Szathmári. **Our sense is an invention.** The book says so in `about`, and unit 1 says it in a note. Two senses are also good for the story: in Potsdam the word means "eat", in Leeds "take home" (unit 10).
+
+## The two readers
+
+The quick reader knows it in unit 1. Edith hears the word through the wall and says "Tiu vorto ne ekzistas" before anybody has asked her. The slow reader finds it in unit 17 with Walter, on a sheet of two lines. As before, each unit has a small question of its own and its own end, and it can be read alone. No unit asks for the name before unit 17. The narrator never writes that Edith knows it. He writes only what she does: she puts something into her bag, she corrects a date, she counts her spoons.
+
+## The people
+
+- **Edith**, 86 in April, walks with a stick again. She lives next to the nursery. Fault: she is right, and she uses it as a wall.
+- **Walter**, 81, comes each evening at seven, for soup. He writes a short story now. Fault: he waits. He has seen since March that she has one spoon too many, and he says nothing until somebody else finds the sheet.
+- **Priya**, 40, leads the nursery. She took real lessons in the spring, and she uses each new word at once, also the wrong one. Fault: she thinks that a word that looks English is English.
+- **Kofi**, 37, has the podcast. He asks short questions. Fault: he loves a good story more than a true one.
+- **Kate**, 32, **Dev**, 36, and **Helen**, 60, as before. Dev does a scientific study of spoons. Kate has learned to say "Ne", and now she says it too often.
+- **Tibor**, 52, new, from Budapest. His dictionary lies in shoe boxes, 41,000 cards, and it is our invention. He never uses a word that is not on a card, so he calls *kuleri* "the matter". He is polite, lonely and exact. Want: one evening that he would like to take home.
+- **Mr Grant**, 41, new, the father of Oliver, 5, in the nursery. He is against the hour of Esperanto. He asks good questions, and nobody has an easy answer. His fear is small and true: at dinner his son says words that he does not understand.
+- **The man from Lyon** says that the word is his. He has a paper. He is not a bad man, he only wants to be first one time.
+- **Mei**, 29, **Ana**, 34, and **Marek**, 48, in Białystok; **Petro**, 69, **Rozo**, 75, and **Lena**, 62, in Potsdam; **Iara**, 53, in Brazil; **Ama**, 63, in Lomé. Each has one unit or two.
+- The girl of six who drew the cover of *Fine* is called **Zoe**. She said the word in the nursery. She has no recording.
+
+## The end
+
+26 July 2030, a Friday, Budapest. The box with the letter K is open until midnight. Tibor has his three sources and no first one. Edith has come with one bag. She lays a sheet on the table, two lines, and she corrects the comma in it. He reads it three times. "Ĉeestis: unu," he says. "Do la ŝtelisto ..." "Mi ne ŝtelis," says Edith.
+
+He writes the card. In the line for the name she lets him write: *nenies*, nobody's. Then the box closes. In the evening they sit under the trees, the whole club, at one long table. Edith takes a spoon out of her bag, dark with age, and lays it beside the plate of Walter. "Mankis al vi unu." "Dum kvindek unu jaroj," he says.
+
+When all have gone, Tibor counts the spoons of the restaurant. One is missing. He looks into his own pocket.
+
+## Clues for the reader
+
+"Tiu vorto ne ekzistas", too quick (1). She asks for the date on the card and not for the word (2). "Kiu ŝtelas, volas la kuleron" (3). In her kitchen Priya finds seven spoons, and six are alike (4). In the study of Dev she is the only one who can say where each spoon is (5). She knows that the man from Lyon is wrong before she has read his paper (6). She tells Tibor that *kulerita* is possible and *kulerata* too, and she has an example at once (8). She votes against the word, and the paper of her vote has a mark that somebody rubbed out (12). In the box of old reports one sheet is missing (14). Walter writes a story about a spoon, and she asks him to take it out (15).
+
+## The small question of each unit
+
+| Unit | Small question | Its own end |
+| --- | --- | --- |
+| 1 | *Kien iris la kuleroj?* | Under nine pillows. The children took them home so that the day does not end. |
+| 2 | *Kial Tibor ne diras la vorton?* | It is not in his dictionary. He writes two pages about it and never names it. |
+| 3 | *Kio estas la diferenco?* | Who steals wants the spoon. Who *kuleras* wants the evening. |
+| 4 | *Kion Priya promesis?* | She wrote *eventuale* and thought that it means "in the end". It means "perhaps". So she promised nothing. |
+| 5 | *Kie estas kulero dek sep?* | In the pocket of Dev. He drew the lines of his table with it all week. |
+| 6 | *Ĉu la viro el Liono diris ĝin unue?* | No. His paper has the date 31 June. At midnight he takes spoon seventeen home, and Edith says: "Nun li kuleris." |
+| 7 | *Kion Ana kaŝis en la menuo?* | The word, in 2027. Under the soup stands: "Bonvolu ne kuleri." She wrote it against Mei. |
+| 8 | *Kial du amikoj silentis dum kvardek jaroj?* | For one vowel, *-ata* or *-ita*. Lena finds a sentence that needs neither. |
+| 9 | *Kion volas sinjoro Grant?* | He wants to understand his son at dinner. He comes to the next hour and sits on a very small chair. |
+| 10 | *Kiom da kuleroj perdis Helen?* | None. Rozo wrote "Ni kuleris ĉe Helen", and in Potsdam that means: we ate there. |
+| 11 | *Pri kio oni parolas per proverboj?* | About the price of a goat. Ama wins with a proverb about a spoon. |
+| 12 | *Ĉu oni povas voĉdoni pri vorto?* | One can. Nine to two against it. Then Kate asks who has *kulerita* her pen. |
+| 13 | *Kiu rajtas instrui la prononcon?* | Iara gives a talk on this, and a boy from her class corrects her. She thanks him, and that is the answer. |
+| 14 | *Kio mankas en la kesto?* | The report from 15 February 1979. There is a clean place in the dust. |
+| 15 | *Kiel oni tradukas vorton, kiu ne ekzistas?* | In English Walter needs eleven words for it, and then the joke is dead. |
+| 16 | *Kial Tibor manĝas sola?* | He has invited everybody, by cards, in alphabetical order, and he is only at K. |
+| 17 | *Kiu ĉeestis?* | One. |
+| 18 | *Kiu diris ĝin unue?* | See "The end". |
+
+## The units of the first book
+
+Units 6, 12 and 18 review, and unit 18 has the test of the book. The names in "Covers" are those of `levels/eo.yaml` without the start `b2-`.
+
+| Unit | Happens, and the last line | Pattern | Words | Covers |
+| --- | --- | --- | --- | --- |
+| **1. Mankas naŭ kuleroj** | March. Kofi comes to the nursery to record a lunch, and he finds a case. | verbs out of things and times: *kuleri, bicikli, vesperas* | kuleras, ŝtelas, pruntas, nombro, loko, fakto, pensas, sentas, senco, persono, serioza, agrabla, vesperas, bluas, salas | style-parts, hear-media, tell-clear |
+| **2. La viro kun la kartoj** | A letter from Budapest, in very old and very clean Esperanto. Kate answers it, three times. | the tone of a letter: *bonvolu, mi dankus, se vi povus* | difino, fonto, volumo, sistemo, principo, konsistas, indikas, estimas, rekomendas, oficiala, tono, seka, mondo, nacio | write-letter, read-fast |
+| **3. Ŝteli** | Edith speaks for twenty minutes against the word, and she is right in all points. | *kvankam, tamen, cetere, do* | disputas, kontraŭas, konvinkas, pruvas, konkludas, rilatas, kreas, leĝo, krimo, akuzas, puno, diferenco, cetere, absurda | argument, debate, hear-argument |
+| **4. Eventuale** | The first long letter of Priya to the parents has three words that look English. | near words: *eventuala, aktuala, pretendi* | eventuala, aktuala, pretendas, simpatia, konvena, novelo, fabriko, gepatroj, embaraso, rimarkas, interpretas, protestas, koncernas, sufiĉas | near-words, explain, bridge |
+| **5. La kazo de la kuleretoj** | Dev puts twenty numbers on twenty spoons in the dental practice, as real scientists did in Melbourne. | shares and rates: *el, po, -on-, -obl-* | scienco, eksperimento, metodo, hipotezo, tabelo, rezulto, grupo, triono, kvarono, procento, po, komparas, influas, ordinara | read-fast, sum-up, tell-clear |
+| **6. La tridek unua de junio** (review) | The man from Lyon wants his name on the card, and some money. | units 1 to 5 | honoro, famo, meritas, riproĉas, cedas, humila, celas, atestas, origino, kalendaro, epoko, popolo, apartenas, utila | hear-argument, read-views, debate |
+| **7. Bonvolu ne kuleri** | April, Białystok. Mei and Ana look for a source in three years of menus. Ana has the best one and does not want to show it. | what somebody thought then: *devus esti, povis esti, verŝajne estis* | okazaĵo, kaŝita, detektivo, enigmo, trezoro, listo, kalkuli, kolero, honto, menuo | tell-clear, talk-free, read-prose |
+| **8. Unu vokalo** | Tibor asks for the right form on the card. Petro and Rozo take sides at once, through the wall. A box of letters from 1962 shows how a friendship ended. | *-ata* and *-ita*, and how to avoid both | vokalo, skismo, akra, obstina, kverelo, venki, eviti, aktivo, kolego, fidela | ata-ita, sum-up |
+| **9. Sinjoro Grant** | A meeting on very small chairs. He has three good reasons against the hour. Priya has two for it, and Dev has cake. | an offer in steps: *se vi ..., ni ...; almenaŭ, maksimume* | edukado, generacio, konkreta, intertraktas, konflikto, akordo, propono, obeas, kondiĉo | negotiate, debate, bridge |
+| **10. Ni kuleris ĉe Helen** | Rozo and Lena have visited Leeds and write a card of thanks. Helen counts her silver, and a friendship of fourteen years shakes for one evening. | ask what was meant: *Ĉu vi volis diri ...? Kion vi komprenis?* | misaŭdi, insulto, ironio, humoro, arĝentaĵo, pardonpeto, dialekto, regiono, simila | bridge, explain, write-letter |
+| **11. El malplena telero** | Ama has the second source: the market of Lomé. A customer, a goat, and eleven proverbs. | Zamenhof's proverbs, and when not to use them | proverbo, saĝo, saĝulo, mielo, vinagro, barelo, ĉerpi, alludo, malplena, riĉa | idioms, hear-argument, talk-free |
+| **12. Naŭ kontraŭ du** (review) | Spring, the club votes. Before that it reads how others voted in 1894. | units 7 to 11 | reformo, baloto, minoritato, majoritato, kunveno, balotilo, prezidi, silenta, konsento | debate, sum-up, argument |
+| **13. La prelego de Iara** | Iara speaks on the net about language and power. She leaves her plan after the first question. | the plan of a talk: *unue, aliflanke, resume* | potenco, egaleco, politiko, minoritata, denaska, privilegio, neŭtrala, influo, evoluas, resumo | hear-argument, tell-talk, read-views |
+| **14. La malplena loko** | Kate reads old letters of people who hid their grammar. The jokes stop for one unit. | time before time: *antaŭ ol, jam estis -inta* | timo, persekuti, aresti, malliberejo, kaŝi, kuraĝo, milito, memoro, polvo, silento | read-views, sum-up, read-prose |
+| **15. Dek unu vortoj** | Walter reads his story, and Mei, Lena and Kofi carry it into three languages. | free and close translation: *laŭvorte, laŭsence* | traduko, prozo, poemo, verso, figuro, fikcio, sceno, subtila, ritmo, laŭvorte | read-prose, explain, near-words |
+| **16. La ŝuskatoloj** | July, Budapest. 41,000 cards, one chair. Tibor shows them the letter K and cooks for one. | habit and wish: *kutimis, revis, se nur* | katalogo, alfabeto, soleca, gastigi, ordigi, pasio, kompleta, dudekope, skatolo, revo | negotiate, talk-free, tell-clear |
+| **17. Ĉeestis: unu** | Walter has found the sheet under the soup pot. He knows whose writing it is, and the reader reads over his shoulder. | an essay for and against, built in five steps | eseo, konkludo, pruvo, memori, honesta, eterna, serĉado, manskribo, konfeso, tuŝi | write-essay, read-prose, argument |
+| **18. Nenies** (review, test) | See "The end". | the whole book | naskiĝi, postvivi, solena, trankvila, ĉies, nenies, plado, adiaŭo | read-prose, tell-talk, style-parts |
+
+## The second book, a sketch: member number one
+
+Summer 2030 to summer 2031. Helen brings order into the list of members, and she finds that member number one has paid each January since 1952, each time from another country. Nobody has ever seen this person. Edith says: "Unu estas fidela." The club prepares a small congress in Leeds and wants to give number one a medal. **Kiu estas numero unu?**
+
+The truth: nobody, and many. The card with the number 1 went from hand to hand, among people who lived where the language was forbidden or dangerous. Who had it was a member and not alone. Who did not need it any more sent it on. So the old joke "Ĉeestis: unu" gets a second sense, and the card comes to Leeds in the hand of somebody who has just begun to learn.
+
+To be decided in the plan of that book: the persons who had the card (each one a unit of `read-prose` or `hear-media`), the congress (negotiate, tell-talk), a debate with a machine that translates (science, society), the end of the card game of Rozo and Kate, and what becomes of Kate's "Ne". It needs facts on the persecution of Esperanto speakers with sources for each country that it names.
+
+## Words
+
+- **To know.** After B1 the count of `press.levels` is 1,422 words in all (A1 to `b1-2`), and the levels together asked for 1,800. So 378 are missing: 238 of B1 itself and 140 from A1 and A2. B2 asks for 3,000. To reach it, each of the 36 units would need 44 new words. A unit has 1,100 words of text at most, so we do not promise this.
+- The aim is 32 to 36 new words in a unit: 14 to 16 in the lists and about 18 with a gloss in the talks and reading texts. That gives about 2,600 to 2,700 at the end of B2. We say the real number here after each part.
+- **The real number after units 1 to 6:** 85 words in the lists (14 in a unit) and 68 with a gloss, 153 together. So the count is 1,575 in all. That is 25 to 26 in a unit and less than the aim. If it goes on like this, B2 ends near 2,340. Units 7 to 18 need 18 glosses each to come back to the aim.
+- Words of units 1 to 6 that came back too little and must be used again in units 7 to 12: *fakto, senco, persono, salas, principo, volumo, novelo, aktuala, interpretas, grupo, influas, komparas, riproĉas, epoko, utila*.
+- **To use.** B1 has 513 of 480. The two books of B2 need about 480 more, 14 in a unit.
+- **What B1 left out.** 1,505 roots of the basic list of the Academy (*Baza Radikaro Oficiala*) had not come in any word list or gloss after B1, and many of them are everyday words: *loko, mondo, popolo, persono, pensi, senti, korpo, naturo, paco, leĝo, agrabla, serioza, utila*. Units 1 to 6 take the most common ones first. Later units go on with groups 3 to 7 of that list.
+- The talks are shorter (6 to 8 lines), the reading texts longer (150 to 200 words), because a reading text needs no translation beside it. So there is room for glosses.
+- Each word of a list is checked in ReVo before a unit teaches it. Not found there: *reformo* under its own page (look again before unit 12).
+
+## What must be in it
+
+- **Can-do**: each of the 15 names of the level comes at least twice in the 36 units. In the first book each comes at least once: `write-essay` in 17, `tell-talk` in 13 and 18, `negotiate` in 9 and 16.
+- **Points**: each of the five has one unit as its main point in the first book (1, 3, 4, 8, 11) and comes back as a choice in a review.
+- **Topics**: language politics 12 and 13, literature 15, history of the movement 2, 6, 12 and 14, science 5, society 4 and 9.
+- **Texts**: magazine 5 and 13, novel 7 and 17, debate 3 and 12, lecture 13, essay 3 and 17.
+- **What comes back**: "Mi scias, ke ..." once in each unit, ten past four, the reports of Edith, the lamp, the mattress and the pot, the cold soup, "Jes!" and now "Ne!", and the spoons, which are the book.
+- **Explanations in Esperanto.** At B2 the unit explains in Esperanto where the words allow it: a rule is one short line, and a question to a text is in Esperanto.
+
+## Voices
+
+Kate f1, Helen f2, Ana and Ama f2, Mei, Lena, Iara and Priya f3, Edith and Rozo f4, Kofi, Petro, Mr Grant and the man from Lyon m1, Marek and Tibor m2, Dev m3, Walter m4. Two people with the same voice are never in one talk, so Kofi can never interview the man from Lyon: Dev does it (6). Tibor and Marek never meet in a talk. Oliver and Zoe have no recording.
+
+## Faces
+
+*Tibor* and *Grant* have no drawing yet. They stand in `pictures/eo/wanted.yaml`.
+
+## To check before writing
+
+- 26 July 2030 is a Friday. 26 July 1887 is the day that the movement keeps as the birthday of the first book.
+- The text on the rights stands on the back of the title page: an international language, like every national one, is the property of society, and the author gives up all personal rights in it ([edition of 1889, by Gene Keyes](https://www.genekeyes.com/Dr_Esperanto.html)). The declaration of Boulogne of 9 August 1905 calls it "nenies propraĵo" ([Vikipedio](https://eo.wikipedia.org/wiki/Deklaracio_pri_Esperanto)).
+- *Kulero* stands already in the word list of the first book (same edition, *kuler'* a spoon).
+- The study of the spoons is real: M. S. C. Lim, M. E. Hellard and C. K. Aitken, "The case of the disappearing teaspoons", BMJ 2005, 331:1498. 70 spoons, five months, 56 gone (80 per cent), half-life 81 days; 42 days in rooms for all, 77 in rooms of one group ([abstract](https://europepmc.org/article/PMC/PMC1322240)).
+- Proverbs with a spoon in the *Proverbaro*, by ReVo: "Pli allogas kulero da mielo ol da vinagro barelo" and "El malplena telero vane ĉerpas kulero" ([ReVo](https://reta-vortaro.de/revo/art/kuler.html)). The *Proverbaro* is from 1910 and has 2,630 proverbs ([Vikipedio](https://eo.wikipedia.org/wiki/Proverbaro_Esperanta)).
+- Still to check: the vote of 1894 (numbers), the quarrel on *-ata* and *-ita* and the decision of the Academy, UNESCO in Montevideo 1954, each fact on persecution (Ulrich Lins, *La danĝera lingvo*). Nothing of this goes into a unit before it has a source.
+- The dictionary of Tibor, its rules and its boxes are invented. The real big one is PIV, and volume K of ours has nothing to do with it.
