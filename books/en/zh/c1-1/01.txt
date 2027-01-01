@@ -1,0 +1,46 @@
+A newspaper dies, and the wrong man gets the flowers
+give a sentence weight by turning it around
+hear when praise isn't praise
+write an obituary for a thing, with a straight face
+a word that means "not" or "almost not"
+the order of a question
+the rest
+chần => 水煮的
+cáo phó => 讣告
+món nướng cả khay => 焗烤大盘菜
+để tang, thương tiếc => 哀悼
+/oʊˈbɪtʃueri/ cáo phó, bài viết về người mới mất => /oʊˈbɪtʃueri/ 讣告
+/mɔːrn/ để tang, thương tiếc => /mɔːrn/ 哀悼，悼念
+/kənˈdoʊlənsɪz/ lời chia buồn => /kənˈdoʊlənsɪz/ 慰问，吊唁
+/bɪˈlʌvɪd/ yêu quý => /bɪˈlʌvɪd/ 深受爱戴的，心爱的
+/ˈdiːsnt/ tử tế, đàng hoàng => /ˈdiːsnt/ 正派的，体面的
+/ˈkæsəroʊl/ món nướng cả khay => /ˈkæsəroʊl/ 焗烤大盘菜
+/dɪˈmaɪz/ sự cáo chung, cái chết => /dɪˈmaɪz/ 消亡，逝世
+/ˈwiːkli/ tuần báo => /ˈwiːkli/ 周报
+/ɪn ˈprɪnt/ trên mặt báo, đã in ra => /ɪn ˈprɪnt/ 见报，印成铅字
+/ˈpredəsesər/ người tiền nhiệm => /ˈpredəsesər/ 前任
+/stɔːntʃ/ trung thành, kiên định => /stɔːntʃ/ 忠实的，坚定的
+/ˈwaɪdli/ rộng rãi => /ˈwaɪdli/ 广泛地
+/ˌaʊtˈlɪv/ sống lâu hơn => /ˌaʊtˈlɪv/ 比……活得长
+/ˌoʊvərˈduː/ quá hạn => /ˌoʊvərˈduː/ 逾期的，早就该做的
+/ˌpriːməˈtʃʊr/ quá sớm, vội vàng => /ˌpriːməˈtʃʊr/ 过早的，仓促的
+/əˈbrʌptli/ đột ngột => /əˈbrʌptli/ 突然，猛地
+/ˈskersli/ vừa mới, hầu như không => /ˈskersli/ 刚刚，几乎不
+/ˈseldəm/ hiếm khi => /ˈseldəm/ 很少，难得
+/ˈɡrʌdʒɪŋli/ một cách miễn cưỡng => /ˈɡrʌdʒɪŋli/ 勉强地，不情愿地
+/ˈmɑːdɪst/ khiêm tốn => /ˈmɑːdɪst/ 谦虚的，朴素的
+/baɪ ˌɔːl əˈkaʊnts/ ai cũng nói là => /baɪ ˌɔːl əˈkaʊnts/ 大家都说
+/tə ˌpʊt ɪt ˈmaɪldli/ nói nhẹ đi là => /tə ˌpʊt ɪt ˈmaɪldli/ 说得轻一点
+/ˌteɪk ɪt ɪn ˈstraɪd/ đón nhận bình thản => /ˌteɪk ɪt ɪn ˈstraɪd/ 从容面对，泰然处之
+/ˌrest əˈʃʊrd/ cứ yên tâm => /ˌrest əˈʃʊrd/ 请放心
+/ˈdedpæn/ mặt tỉnh bơ => /ˈdedpæn/ 一本正经（地开玩笑），面无表情
+vòng hoa => 花圈
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Not only he wrote the newspaper, he also read it.
+why: 不但 keeps the order. *Not only* in first place turns it.
+yes: Not only did he write the newspaper, he also read it.
+:::

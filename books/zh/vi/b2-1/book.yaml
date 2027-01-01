@@ -1,0 +1,23 @@
+name: zh-from-vi-b2-1
+learner: vi
+title: Tiếng Trung cho người Việt
+subtitle: "Ai nhớ sai?"
+about: "Trang sách hỏi bạn bằng tiếng Trung, và từ cuốn này còn hỏi bạn nghĩ gì. Từ nào bạn chưa thể biết thì nghĩa nằm ngay bên cạnh. Pinyin chỉ đứng trên một từ trong hai bài đầu tiên có từ ấy, tính chung tất cả các cuốn. Biển hiệu, thư, tin nhắn và lời trong bài nghe thì không có pinyin. Bảng từ ở cuối sách ghi cách đọc của mọi từ mới. Nhà xuất bản, chuỗi cửa hàng và các nhân vật là do chúng tôi nghĩ ra. Điều gì lấy từ khoa học hay luật pháp thì có ghi nguồn ngay trong bài."
+people:
+  linmei: {about: "Cô viết một cuốn sách về con thuyền, và với ai cô cũng có một câu hỏi hay. Khi người ta hỏi lại cô, cô bảo: để sau."}
+  xiaomei: {about: "Tiệm của cô đông khách. Đông đến mức có người muốn lấy mấy chữ trên tường tiệm cô. Cô tập nổi giận bằng những câu văn hay."}
+  xiaolan: {about: "Từ sau đám cưới, mỗi tuần chị nói một lần rằng có chuyện. Chị nhớ một giấc mơ, mà không biết đó là gì."}
+  tom: {about: "Bây giờ anh nằm mơ bằng tiếng Trung. Trong mơ chú Vương cũng sửa lỗi cho anh."}
+  wu: {about: "Bà nấu ăn trên thuyền bốn mươi năm. Giờ có một cái máy nói được y như bà. Cái máy lúc nào cũng thân thiện, và nhờ thế mà người ta phân biệt được."}
+  wang: {about: "Bảy mươi năm nay chú luôn đúng, và chú có ghi chép để chứng minh."}
+  aming: {about: "Anh quay phim những người kể chuyện trên thuyền. Giờ anh sống gần tiệm, và chiếc xe đạp vẫn dựng trước cửa."}
+  chen: {about: "Mẹ của A Minh. Dì nhớ hết mọi chuyện, kể cả những chuyện dì chỉ nghe kể lại."}
+  father: {about: "Bố của hai chị em. Ông đã học được cách nói ra lòng mình. Nhưng những gì ông biết thì ông chưa nói hết."}
+  dingyi: {about: "Biên tập viên. Tên anh chỉ có ba nét, và bài nào anh cũng cắt cho tới khi nó giống tên anh."}
+  landlord: {about: "Chú là chủ toà nhà và ba cái thang máy. Chú không bao giờ vứt thứ gì đi."}
+  doctor: {about: "Bà điều hành một cuộc họp trong bốn phút, và không ai hiểu bằng cách nào."}
+  lawyer: {about: "Ông hay ăn ở tiệm Tiểu Mai. Ông giải thích một văn bản trong ba câu, và không nói trước vụ kiện sẽ kết thúc ra sao."}
+  director: {about: "Ông làm phim từ chuyện có thật. Ông muốn giữ lại cảm xúc, và chỉ thay đổi sự thật thôi."}
+  oldman: {about: "Mỗi năm ông từ phương bắc xuống một lần, ba ngày tàu hoả để ăn một tô. Tai ông còn tốt hơn đầu gối."}
+  host: {about: "Cô có một cái micro nhỏ và một chương trình buổi tối về cách người ta nói năng."}
+  qian: {about: "Bà lập ra sáu mươi cửa hàng và một quy định: ai không trả tiền thì không mua được. Mẹ bà chỉ có một cửa tiệm, và không có quy định nào."}

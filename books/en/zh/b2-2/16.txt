@@ -1,0 +1,46 @@
+Nine hard drives, one night, and a file with the wrong name
+say what had been done before something else
+guess what happened from a few clues
+follow notes that somebody wrote in a hurry
+*having* + third form: this came first
+then this
+thu hẹp, chọn lọc bớt => 缩小范围
+nhạc phim => 电影配乐
+bỏ đi => 放弃
+cảnh đã quay => 素材
+/ˈfʊtɪdʒ/ cảnh đã quay => /ˈfʊtɪdʒ/ 拍好的片段，素材
+/riːl/ cuộn phim => /riːl/ 一卷胶片
+/ˈhɑːrd draɪv/ ổ cứng => /ˈhɑːrd draɪv/ 硬盘
+/ˈɔːdioʊ/ âm thanh => /ˈɔːdioʊ/ 声音，音频
+/ˈsaʊndtræk/ nhạc phim => /ˈsaʊndtræk/ 电影配乐
+/ˈblɜːri/ mờ, nhòe => /ˈblɜːri/ 模糊的
+/ˌaʊt əv ˈfoʊkəs/ lệch nét => /ˌaʊt əv ˈfoʊkəs/ 没对上焦
+/ˈedɪtɪŋ/ việc dựng phim => /ˈedɪtɪŋ/ 剪辑
+/ɪnˈsɜːrt/ chèn vào => /ɪnˈsɜːrt/ 插入
+/splaɪs/ nối hai đoạn lại => /splaɪs/ 拼接
+/skræp/ bỏ đi => /skræp/ 放弃，扔掉
+/ˌʌnˈjuːzəbl/ không dùng được => /ˌʌnˈjuːzəbl/ 用不了的
+/ˈsælvɪdʒ/ cứu vớt => /ˈsælvɪdʒ/ 抢救
+/rɪˈstɔːr/ phục hồi => /rɪˈstɔːr/ 修复
+/ˈkruːʃl/ cực kỳ quan trọng => /ˈkruːʃl/ 关键的
+/ˌlæst ˈmɪnɪt/ vào phút chót => /ˌlæst ˈmɪnɪt/ 最后一刻的
+/frəm ˈskrætʃ/ lại từ con số không => /frəm ˈskrætʃ/ 从零开始
+/ˌnæroʊ ˈdaʊn/ thu hẹp, chọn lọc bớt => /ˌnæroʊ ˈdaʊn/ 缩小范围，筛选
+/ˌteɪk æftər ˈteɪk/ quay đi quay lại => /ˌteɪk æftər ˈteɪk/ 一遍又一遍地拍
+/ˌpʊl ən ˌɔːl ˈnaɪtər/ thức trắng đêm làm việc => /ˌpʊl ən ˌɔːl ˈnaɪtər/ 熬通宵
+ổ cứng => 硬盘
+không dùng được => 用不了的
+mờ => 模糊的
+lệch nét => 没对上焦
+quay đi quay lại => 一遍又一遍地拍
+phục hồi => 修复
+*"Cà phê ngon mà con."* => Cà phê ngon mà con = 咖啡很好喝的呀，孩子（越南语）
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Having looked through eight drives, the file was found.
+why: 前后两半得是同一个主语。翻硬盘的是 Jonas，不是文件。
+yes: Having looked through eight drives, Jonas found the file.
+:::
