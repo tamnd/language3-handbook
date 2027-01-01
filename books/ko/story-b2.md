@@ -210,7 +210,7 @@ Read on 1 January 2027, unless a date stands beside it.
 - **Advice from a lawyer** (10): the court of Busan has lawyers from Monday to Friday, 13:00 to 15:00 ([court of Busan](https://busan.scourt.go.kr/busan/civil_complaint/civil_03/civil_03_01/lawadvice_01.html)). The hour in the office of our district is invented.
 - **The schoolbook of 1948** (11): *바둑이와 철수* begins "이리 와. 이리 와. 바둑아, 이리 와." ([Wikisource](https://ko.wikisource.org/wiki/페이지:바둑이와_철수(국어_1-1)(문교부,_1948).pdf/4)).
 - **갑, 을, 갑질** (12): [Korean Learners' Dictionary](https://krdict.korean.go.kr/). That the names stand in contracts is common knowledge and has no source here.
-- **Not checked yet**: numbers of people who live alone and of fathers who send money abroad (16), what a journalist may keep silent about (17), what a paper of 1983 from a letter writer looked like and what it is worth (23, 26), fees for a film in a house (22). Each unit reads its sources before it is written.
+- **Not checked yet**: numbers of people who live alone and of fathers who send money abroad (16), what a journalist may keep silent about (17), what a paper of 1983 from a letter writer looked like (23, invented after the style of contracts), what a film company pays for a house (22, so the unit names no usual fee). Each unit reads its sources before it is written.
 - **The bridge of Yeongdo** was not lifted at the end of 2026. No scene needs it.
 - The house, the paper, the novel, the publisher, the radio, the film and all people are invented.
 
@@ -251,3 +251,32 @@ Read on 1 January 2027.
 - **Sources of a journalist** (17): code of the Journalists Association of Korea, article 7 ([journalist.or.kr](https://www.journalist.or.kr/news/section4.html?p_num=4)). What the law says about it was not looked up, and the unit says only that the law is another matter.
 - **마침표** (18): the name since 1 January 2015 ([Ministry of Culture, 27 October 2014](https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=13842)).
 - That *언제 한번* is often only a greeting (18) is common knowledge and has no source here.
+
+## What units 19 to 24 fixed
+
+- Unit 19: September 2028, a first printing of 3,000. The book keeps the 83 steps. To the public the author has no name. The paper with the review, *새아침일보*, is invented.
+- Unit 20: 박 실장 rents out a cupboard as room 6, fifteen minutes for 20,000 won. His sign *환불 불가* gives the key to a line of unit 23.
+- Unit 21: October 2028, 63 people at the audition. In the novel Noah is called 조나. 올리버 gets the part, and four seconds of Noah's "어..." are in the film. The shooting is in the spring of 2029.
+- Unit 22: November 2028. The registered owner is Imo. What she says once is serious.
+- Unit 23: Imo can read only the particles and *국수* in the sheet. The man who wrote it asked "읽어 드릴까요?", and both women said no out of shame. The second sign of 영순 (永順) is the last one of 말순, so Imo knows it from her own seal. Her mother-in-law wept when she first heard the name 말순.
+- Unit 24: the text of the sheet. *4호실은 영순의 방으로 함. 임대는 할 수 있으나 제삼자와의 매매는 불가함. 임대료는 매월 국수 한 그릇으로 함. 며느리 말순은 이 약속을 이행하며 대대로 물려줌.* It says nothing about a broken promise. Imo reads the last line aloud herself. Of seven bowls one stands at the door of room 4. Nobody has told 영순, and nobody speaks of the rent of 마이 before unit 25. The film people hear only that room 4 is not to be filmed.
+
+New words of units 19 to 24:
+
+- 19: 출간해요, 초판, 표지, 편집해요, 판매량, 베스트셀러, 사인회, 서평, 평론가, 평가해요, 호평, 혹평, 논란, 공감해요, 상징, 국민, 시대, 유명세, 쑥스러워요, 과분해요.
+- 20: 관광객, 명소, 번호표, 대기해요, 입장료, 새치기, 질서, 대여해요, 꾸며요, 체험해요, 실물, 비좁아요, 후기, 신기해요, 거주민, 일상, 통행, 항의해요, 철거해요, 공존해요.
+- 21: 감독, 제작사, 촬영해요, 배우, 배역, 오디션, 지원자, 대본, 연기해요, 흉내, 유창해요, 즉흥적, 완벽해요, 소질, 합격해요, 탈락해요, 관객, 고정관념, 의외, 아쉬워요.
+- 22: 계약서, 소유자, 등기, 허가, 세부, 생략해요, 해지해요, 지급해요, 부담해요, 손해, 위약금, 별도, 전액, 초과해요, 장비, 소품, 일정, 제공해요, 복구해요, 반드시.
+- 23: 문서, 획, 세로, 모서리, 얼룩, 먹물, 희미해요, 한자어, 옥편, 뜻풀이, 암호, 해독해요, 추정해요, 호실, 인감, 인주, 뚜껑, 작성해요, 심부름, 까닭.
+- 24: 매매, 불가, 임대, 임대료, 제삼자, 명시해요, 이행해요, 풀어 써요, 간추려요, 번역해요, 의도, 한마디로, 헛갈려요, 본래, 며느리, 어겨요, 물려줘요, 대대로, 정성, 울컥해요.
+
+## Sources of units 19 to 24
+
+Read on 1 January 2027.
+
+- **A copy of each book for the National Library** (19): 도서관법, article 21 ([law.go.kr](https://www.law.go.kr/법령/도서관법)).
+- **Visitors in Bukchon** (20), **films in Busan** (21): the links stand in the units.
+- **Who may see the register of a house** (22): 부동산등기법, article 19 ([law.go.kr](https://www.law.go.kr/법령/부동산등기법)).
+- **The script of official documents** (23): 국어기본법, article 14 ([law.go.kr](https://www.law.go.kr/법령/국어기본법)).
+- **Men who wrote for others** were still at work in the 1980s ([Hankook Ilbo, 20 September 2010](https://www.hankookilbo.com/news/article/201009200644708989)).
+- **One character, two meanings** (24): 소심하다, 기차 and 박사 in the learners' dictionary of the [National Institute of Korean Language](https://krdict.korean.go.kr/kor/mainAction), 小心 and 汽車 in [moedict](https://www.moedict.tw/), *bác sĩ* in the [dictionary of Thivien](https://hvdic.thivien.net/hv/bác%20sĩ).
