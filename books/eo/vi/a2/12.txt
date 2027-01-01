@@ -112,6 +112,6 @@ Rozo was there, and… => Rozo đã ở đó, Jack cũng ở đó. Giờ ai cũn
 @ mistake 1
 ::: mistake
 no: Mi serĉis vi.
-why: Ta nói “tôi tìm anh” là đủ. Ở đây, người được tìm phải mang *-n*.
+why: Ta nói “tôi tìm anh” là đủ. Ở đây thì *vi* phải thành *vin*.
 yes: Mi serĉis vin.
 :::
