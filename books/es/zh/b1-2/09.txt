@@ -1,0 +1,70 @@
+Ai cắt khéo đến thế? => 谁剪得这么整齐？
+phân biệt *se rompió*… => 分清 *se rompió* 和 *lo cortaron*
+kể điều đã xảy ra trước:… => 说更早发生的事：*había cortado*
+suy ra từ dấu vết,… => 看痕迹，推出结论，再说明为什么
+Nếu trời mưa, mình… => 要是下雨，我们就不去。
+Mình đi chệch tuyến… => 我们走岔了路。
+Nhịp tim tôi 120. => 我的脉搏是 120。
+Cô ấy giữ những lá thư cũ. => 她留着那些旧信。
+Đây. Người ta cắt ở đây. => 这儿。有人在这儿剪了一刀。
+Thẳng quá. Gần như… => 真直。差不多看不出来。
+thẳng => 直的
+Rồi dán lại bằng băng… => 又用胶带粘上了。是个有耐心的人。
+dán => 粘
+băng dính => 胶带
+Ở đoạn trắng có chữ… => 空白的那一段上写着字。“八秒。”
+Thế nó dài bao nhiêu? => 那它有多长？
+Bốn. Thiếu một đoạn!… => 四秒。少了一段！会不会给抹掉了？
+đoạn, mảnh => 一段，碎片
+xóa => 抹掉，删掉
+Muốn xóa thì cần gì kéo. => 要抹掉，用不着剪刀。
+Vậy là người đó cắt… => 那他是剪下来，带走了。
+Xem kỹ chỗ keo đi,… => 仔细看看那胶水，技术员。
+xem xét kỹ => 仔细检查
+keo => 胶水
+Có dấu tay! => 有个指纹！
+dấu tay, dấu vết => 指纹，痕迹
+keo dán => 胶水
+kính lúp => 放大镜
+còn nguyên => 完好的
+ăn trộm => 偷
+suy ra => 推断
+khớp => 对得上，合得拢
+thủ phạm => 干坏事的人，罪魁
+ai đó => 有人
+đã cắt nó => 把它剪断了
+từ trước => 早就
+*Se rompió*: tự nó.… => *Se rompió*：自己坏的。*Lo cortaron*：是人干的，没说是谁。
+Bác Fermín, bác cho… => Fermín 先生，您的放大镜借我用用，好吗？
+Được chứ. Cái gì vỡ thế? => 好啊。什么坏了？
+Không vỡ ạ. Có người cắt. => 不是坏了。是有人剪的。
+Thế đã biết thủ phạm… => 知道是谁干的了吗？
+Người đó cắt thẳng,… => 他剪得直，粘得好，什么都没掉在地上。
+Vậy không phải ông… => 那就不是你了，Fermín。
+Tôi sửa cái gì tự hỏng.… => 自己坏的，我修。人剪的，我可不知道。
+Nhỡ tìm được đoạn kia… => 要是那一段找到了呢？
+Cái đó mai tính. => 这个明天再说。
+Bốn giờ mười. => 四点十分。
+Bà có việc vội ạ? => 您赶时间吗？
+Bà thì không, cháu ạ. => 我不赶，孩子。
+"Người ta lấy trộm… => “我的自行车被偷了。”
+"Lúc tôi về đến nhà,… => “我到的时候，他们已经走了。”
+"Họ để lại một dấu… => “他们在窗户上留下了一个指纹。”
+Người không vứt thứ gì => 什么都不扔的人
+ông chủ => 老板
+đo => 量
+con ốc => 螺丝
+tính tiền => 收钱
+Nếu chị ấy xóa nó,… => 她要是把它删了，我就再写一遍。
+Dù hộp còn nguyên,… => 虽然盒子完好，还是少了一块。
+Người ta đã dán nó… => 他们是故意把它粘上的。
+**Cắt bỏ vài phần mười… => **把一声钟响开头的零点几秒剪掉，耳朵就听不出那是钟了。** *música concreta*（具体音乐）的作曲家就是这样剪磁带、粘磁带，做出没人听过的声音。
+
+@ core can 1, culture 1, exercise 7, mistake 1, next 1, note 1, p 4, pattern 1, real 1, recall 1, role 1, say 1, sources 1, step 6, story 1, talk 2, task 1, try 1, words 3, write 1
+
+@ mistake 1
+::: mistake
+no: La bici fue robada por alguien.
+why: “被偷了”，不说是谁：动词用复数，不加 *ellos*。
+yes: Me robaron la bici.
+:::
