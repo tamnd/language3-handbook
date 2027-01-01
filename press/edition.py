@@ -3,6 +3,7 @@
 usage: python3 -m press.edition BOOKFOLDER [--out DIR]       write the units of a book as complete Markdown files
        python3 -m press.edition --all --out DIR              the same for all books
        python3 -m press.edition BOOKFOLDER --missing [NN ...]   the strings that an edition still needs, ready to fill in
+       python3 -m press.edition [BOOKFOLDER ...] --changed COMMIT ...   the strings with a short key whose text in the core is not the same as in COMMIT
 """
 
 import argparse
@@ -12,6 +13,7 @@ import functools
 import pathlib
 import re
 import shutil
+import subprocess
 import sys
 
 from . import lesson
@@ -134,7 +136,7 @@ def unit(text, path=""):
     m = re.match(r"---\n(.*?)\n---\n", text, re.DOTALL)
     if not m:
         raise LessonError(f"{path}: the head between two lines --- is missing")
-    return parse(m[1]), chunks(text[m.end():].split("\n"), text[:m.end()].count("\n"), path)
+    return lesson.head(m[1], path), chunks(text[m.end():].split("\n"), text[:m.end()].count("\n"), path)
 
 
 def parts(line):
@@ -303,7 +305,7 @@ class Entry:
     key: str
     value: str | None       # None: the text stays as it is in the core
     line: int
-    used: bool = False
+    texts: set = dataclasses.field(default_factory=set)      # the complete texts of the core that it replaces
 
     @property
     def glosses(self):
@@ -337,12 +339,12 @@ class Strings:
             if fit:
                 found = fit[min(self.seen[name, voice], len(fit) - 1)]
                 self.seen[name, voice] += 1
-                found.used = True
+                found.texts.add(key)
                 return found
         return None
 
     def stale(self):
-        return [x for xs in self.entries.values() for x in xs if not x.used]
+        return [x for xs in self.entries.values() for x in xs if not x.texts]
 
 
 @functools.cache
@@ -396,6 +398,7 @@ class Merged:
     places: list        # for each line of the text, the file and the line that it comes from
     missing: list       # (place, key)
     stale: list         # (line, text)
+    entries: list
 
 
 @functools.cache
@@ -478,7 +481,7 @@ def merge(core, text, head, target, words=None, path="", core_path="", speech=fr
     at, stale = {}, []
     for order, kind, n, lines, line in own:
         if kind == "head" and order == "instead":
-            top |= parse("\n".join(lines)) or {}
+            top |= lesson.head("\n".join(lines), path)
             continue
         if (order, kind, n) in at:
             raise LessonError(f"{path}:{line}: this section is there two times")
@@ -521,7 +524,7 @@ def merge(core, text, head, target, words=None, path="", core_path="", speech=fr
             stale.append((line, f"a file with sections has a line `@ core`, and it says: {kind} {count.get(kind, 0)}"))
         elif size[kind] != count.get(kind, 0):
             stale.append((line, f"the core now has {count.get(kind, 0)} blocks {kind}, and it had {size[kind]} before; look at the numbers of the sections for {kind}, and then correct the line `@ core`"))
-    return Merged("\n".join(out) + "\n", places, missing, sorted(stale))
+    return Merged("\n".join(out) + "\n", places, missing, sorted(stale), entries)
 
 
 def files(folder):
@@ -594,13 +597,55 @@ def needed(folder, numbers=()):
             yield own, lines + [core_line(core_unit(source)[1])] * bool(not size and (lines or own_sections))
 
 
+def git(*args):
+    done = subprocess.run(["git", *args], capture_output=True, text=True, encoding="utf-8")
+    return done.stdout if done.returncode == 0 else None
+
+
+def changed(commit, folders=()):
+    """The strings that can be old, as lines of text. A key with `…` has only the start of a text of the core. When the text behind it is not the same as in the commit, and the line of the edition is, somebody must read the two again."""
+    names = git("diff", "--name-only", "--no-renames", "--relative", commit, "--", "books")
+    if names is None:
+        raise LessonError(f"git cannot compare with {commit}")
+    for source in map(pathlib.Path, names.split()):
+        if not re.fullmatch(r"\d\d\.md", source.name) or not source.exists():
+            continue
+        for folder in sorted(source.parent.parent.parent.glob(f"*/{source.parts[-2]}")):
+            path = folder / f"{source.stem}.txt"
+            if folders and folder not in folders or not path.exists() or core_of(folder) != source.parent:
+                continue
+            core, text = (git("show", f"{commit}:./{x}") for x in (source, path))
+            if core is None or text is None:
+                continue
+            head = head_of(folder)
+
+            def texts(core, text):
+                out = {}
+                for x in merge(core, text, head, head["target"], path=path, core_path=source).entries:
+                    if x.key.endswith(MORE):
+                        out.setdefault((x.key, x.value), (x.line, set()))[1].update(x.texts)
+                return out
+            before = texts(unit(core, source), text)
+            for key, (line, now) in texts(core_unit(source), path.read_text(encoding="utf-8")).items():
+                if key in before and now - before[key][1]:
+                    yield f"{path}:{line}: the core has another text behind {key[0]} now. Correct the string, or write more words in the key if the string is still right" + "".join(f"\n    {name}: {x}" for name, xs in (("before", before[key][1] - now), ("now", now - before[key][1])) for x in sorted(xs))
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("folder", nargs="*", type=pathlib.Path, help="the folder of a book")
     p.add_argument("--all", action="store_true")
     p.add_argument("--missing", nargs="*", metavar="NN", help="the numbers of units; without a number, all units that have a file")
+    p.add_argument("--changed", nargs="+", metavar="COMMIT", help="without a folder, all books")
     p.add_argument("--out", type=pathlib.Path)
     a = p.parse_args()
+    if a.changed:
+        try:
+            found = list(dict.fromkeys(x for commit in a.changed for x in changed(commit, a.folder)))
+        except LessonError as e:
+            found = [str(e)]
+        print(*found, f"strings to read again: {len(found)}", sep="\n")
+        return bool(found)
     folders = a.folder
     if a.all:
         folders = sorted(x.parent for x in pathlib.Path("books").glob("*/*/*/book.yaml"))

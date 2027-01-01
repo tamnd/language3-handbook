@@ -36,3 +36,10 @@ face-pasajero: {show: "a drawn man of 55, Mexican, round face, pale, loose tie, 
 face-agente: {show: "a drawn man of 36, Mexican, shiny combed hair, tight blue jacket, a folder under his arm, a very wide smile", search: [drawing]}
 face-duena: {show: "a drawn woman of 48, Mexican, short brown hair, reading glasses on a chain, a bunch of keys in her hand, she looks puzzled", search: [drawing]}
 face-abuela: {show: "a drawn woman of 81, Vietnamese, white hair in a low knot, a dark velvet blouse, many fine wrinkles, amused narrow eyes", search: [drawing]}
+face-renata: {show: "a drawn woman of 35, Mexican, short straight hair with a pen in it, round glasses, a laptop under her arm, a curious smile", search: [drawing]}
+face-ochoa: {show: "a drawn man of 50, Mexican, perfect parting, dark suit, a small bar of soap as a gift in his hand, a very polite smile", search: [drawing]}
+face-jabon: {show: "a drawn bar of soap with a small radio grille as a mouth, two bubbles above it, no eyes", search: [drawing]}
+face-nadia: {show: "a drawn computer screen with a sound wave instead of a face, a small red light", search: [drawing]}
+face-hilario: {show: "a drawn man of 58 from the Andes of Peru, knitted waistcoat, chalk in his hand, an old telephone at his ear", search: [drawing]}
+face-gonzalo: {show: "a drawn man of 78 from Santiago de Chile, white moustache, scarf, a closed old letter in his hand", search: [drawing]}
+face-celso: {show: "a drawn man of 94 from a village in the centre of Spain, beret, stick, a small bell behind him", search: [drawing]}
