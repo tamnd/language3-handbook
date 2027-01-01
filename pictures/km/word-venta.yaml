@@ -1,0 +1,23 @@
+id: km/word-venta
+file: word-venta.svg
+title: 'Phosphor: eyeglasses'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: glasses.'
+  vi: 'Biểu tượng: một cặp kính.'
+  zh: 图标：一副眼镜。
+people: 'no'
+language: km
+role: icon
+sha256: 31718efa6ec08f08d084d29f8a5a3ff7c0126ab6856048e84ee0c8693bc559c8
+retrieved: '2026-12-30'

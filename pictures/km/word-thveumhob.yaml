@@ -1,0 +1,23 @@
+id: km/word-thveumhob
+file: word-thveumhob.svg
+title: 'Phosphor: cooking-pot'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a cooking pot.'
+  vi: 'Biểu tượng: một chiếc nồi.'
+  zh: 图标：一口锅。
+people: 'no'
+language: km
+role: icon
+sha256: 82224ca729d5778385314a88b97b9f6d606cf82456537683834a9257a180eb7a
+retrieved: '2027-01-01'

@@ -1,2 +1,0 @@
-- Added: Italian for English speakers, level B1, book 2 (*Come si chiama?*), units 7 to 12.
-- Changed: units 2, 5 and 6 of that book name a second source or a better one for three notes.
