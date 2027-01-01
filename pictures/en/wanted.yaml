@@ -1,3 +1,9 @@
 # The pictures that the lessons of this language ask for. `show` says what one sees. The place is a small town in Ohio, in the United States.
 face-petrakis: {show: "a drawn Greek American shopkeeper of 66 with a gray mustache, a work apron and a pencil behind his ear", search: [drawing]}
 # Five more people of the same book. Each has one talk, in units 25, 27, 28, 30 and 34, so a face is enough.
+face-tess: {show: "a drawn American set designer of about 40 with paint on her shirt and a brush behind her ear", search: [drawing]}
+face-gus: {show: "a drawn American dog trainer of about 50 with a cap and a whistle", search: [drawing]}
+face-marsh: {show: "a drawn friendly American businessman of about 45 in a polo shirt", search: [drawing]}
+face-ames: {show: "a drawn American woman of about 55 with straight gray hair and a raincoat, serious", search: [drawing]}
+face-jonas: {show: "a drawn American film editor of about 35 with big headphones around his neck, tired", search: [drawing]}
+face-quinn: {show: "a drawn American professor of 58, a Black woman with short gray hair, big earrings and a long scarf, who listens with her head to one side", search: [drawing]}
