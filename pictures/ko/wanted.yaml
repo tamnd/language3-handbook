@@ -120,5 +120,5 @@ face-son: {show: "a drawn woman of 41, Korean, shoulder length hair, round glass
 face-radio: {show: "a drawn small old radio with a round dial and a handle, seen from the front", search: [drawing]}
 face-captain: {show: "a drawn man of 70, Korean, short white beard, a dark blue cap, a paint brush in his hand, a calm look into the distance", search: [drawing]}
 face-pupil: {show: "a drawn girl of 14, Korean, short hair with a fringe, a school uniform, a pencil behind her ear, a serious look", search: [drawing]}
-face-gamdok: {show: "a drawn woman of 47, Korean, short straight hair, a black cap, a thick script under her arm, headphones around her neck, a tired friendly look", search: [drawing]}
+face-gamdok: {show: "a drawn woman of 45, Korean, short straight hair, a black cap, a thick script under her arm, headphones around her neck, a tired friendly look", search: [drawing]}
 face-tourist: {show: "a drawn woman of 24, Korean, a yellow rain jacket, a small backpack, a book in one hand and a phone in the other, a delighted look", search: [drawing]}
