@@ -1,0 +1,23 @@
+id: km/word-tuurosap
+file: word-tuurosap.svg
+title: 'Phosphor: phone'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a telephone.'
+  vi: 'Biểu tượng: ống nghe điện thoại.'
+  zh: 图标：电话。
+people: 'no'
+language: km
+role: icon
+sha256: 69f6d00b6264fda4d7ee3489dffb14a7ecdc673cb7e19d1efb4f79c0d8d8fafa
+retrieved: '2026-12-30'

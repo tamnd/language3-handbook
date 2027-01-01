@@ -5,3 +5,5 @@ face-dara: {show: "a drawn man of 19, Khmer, short messy black hair, a T-shirt, 
 face-neary: {show: "a drawn woman of 24, Khmer, long black hair tied back, a sports shirt, a telephone at her ear, her mouth open because she speaks fast", search: [drawing]}
 face-seller: {show: "a drawn woman of 50, Khmer, a wide straw hat, a checked scarf, an egg in one hand, one eyebrow up", search: [drawing]}
 word-chek: {show: "an icon: a banana", search: [icon]}
+word-tuu: {show: "an icon: a tall cupboard with two doors", search: [icon]}
+word-moan: {show: "an icon: a hen", search: [icon]}
