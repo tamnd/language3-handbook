@@ -1,0 +1,32 @@
+id: ko/face-gamdok
+file: face-gamdok.svg
+title: 'Notionists: the film director'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of sunglasses on the hair; own drawing of a clapperboard
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the film director: a woman of 45 with black hair to her shoulders, sunglasses on her head, a dark jacket and a clapperboard.'
+  vi: 'Hình vẽ nét đạo diễn: người phụ nữ 45 tuổi, tóc đen ngang vai, kính râm gài trên đầu, áo khoác sẫm màu, cầm bảng đập phim.'
+  zh: 电影导演（线条画）：四十五岁的女人，黑发及肩，墨镜推在头上，穿深色外套，拿着场记板。
+people: 'no'
+language: ko
+role: face
+mood: normal
+options:
+  hair: '10'
+  body: '10'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '21'
+sha256: c2153fb735b981edd30ef1e7374a47b1cd92ce7b0546f40801a9e3c7ab2872a9
+retrieved: '2027-01-01'

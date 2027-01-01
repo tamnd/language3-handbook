@@ -233,7 +233,7 @@ def song_parts(lines):
     return [v for v in verses if v], by
 
 
-INLINE = re.compile(r"\*\*(?P<strong>.+?)\*\*|\*(?P<target>.+?)\*|`(?P<key>.+?)`|\[(?P<text>[^\]]+)\]\((?P<url>(?:[^()]|\([^()]*\))+)\)|\{(?P<base>[^|{}]+)\|(?P<ruby>[^{}]+)\}|(?P<blank>_{3,})|_(?P<em>[^_]+)_")
+INLINE = re.compile(r"\*\*(?P<strong>(?:\*[^*]+\*|[^*])+?)\*\*|\*(?P<target>.+?)\*|`(?P<key>.+?)`|\[(?P<text>[^\]]+)\]\((?P<url>(?:[^()]|\([^()]*\))+)\)|\{(?P<base>[^|{}]+)\|(?P<ruby>[^{}]+)\}|(?P<blank>_{3,})|_(?P<em>[^_]+)_")
 
 
 # The English words that start with an apostrophe: the ends in "I'm" and "we'll" alone, the short words, and "the '90s". With a mark on both sides it is a quote: 'cause'.

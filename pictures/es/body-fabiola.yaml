@@ -1,0 +1,32 @@
+id: es/body-fabiola
+file: body-fabiola.svg
+title: 'Notionists: Fabiola'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a sheet of paper; own drawing of a rose behind the ear
+width: 1352
+height: 1541
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Fabiola: a woman of 36 with black hair in a high knot, a rose behind her ear, a patterned blouse and a small list.'
+  vi: 'Hình vẽ nét Fabiola: người phụ nữ 36 tuổi, tóc đen búi cao, cài hoa hồng bên tai, áo có hoa văn, cầm một danh sách nho nhỏ.'
+  zh: Fabiola（线条画）：三十六岁的女人，黑发高高盘起，耳边别着一朵玫瑰，穿有花纹的衬衫，拿着一张小小的清单。
+people: 'no'
+language: es
+role: body
+mood: normal
+options:
+  hair: '48'
+  body: '15'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 641d3b38b1c71e9abcdc5fa6ee38076d5cc4ebc99b319de75df698605939d3d2
+retrieved: '2027-01-01'

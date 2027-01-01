@@ -1,0 +1,2 @@
+- Added: units 13 to 24 of the second Hindi book for Vietnamese speakers (F2). The book is complete. Ten cues in units 1 to 12 now ask for exactly one answer.
+- Added: the second Hindi book for Chinese speakers (F2), units 1 to 24. The book is complete.
