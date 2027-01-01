@@ -172,7 +172,7 @@ New faces: Tarek, Hanna, Hannes, Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
 - Lotte wears Helga's dressing gown, with forty yellow ducks. Somebody offers coffee each time a question comes too near: Lotte in unit 2, Mai three times in unit 4. Emil has written it down: *Drei Kaffee. Warum?*
 - Frau Berger saw the whole sale and began to say so in unit 3. Mai gave her cake. Nobody has asked her again.
 - The shop door now opens to the outside, and one must pull. Ionuț did it: *Die Ladentür wurde repariert.*
-- Tarek works out his last days until Thursday 2 April and looks for something better. The notebook of Mai has the word *aufheben*, without a meaning beside it.
+- The contract of Tarek ended on Tuesday 31 March. He came on Thursday for his tools, and he looks for something better. The notebook of Mai has the word *aufheben*, without a meaning beside it.
 - The shelf in the yard is Hanna Kern's. Hannes Krüger quarrels with her about bananas. In their street are eleven names with H, and Herr Brandt does not live there. Hannes spoke of *ein Herr, dem immer alles zu weich ist*, and nobody asked for his name. Mai was already at Heike's door.
 - The letter of Herr Brandt stands whole in unit 6. He signs *Ihr Brandt*, without a first name. The loaf stands between cactus 20 and 21, and number 17 has grown. He asks for an answer. Jana has crossed out his Friday loaf, and she never saw the letter itself, only the envelope.
 - Jana must not say *wurde* without *von* about the theft, because she did not do it. She says *jemand*.
