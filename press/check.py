@@ -12,7 +12,7 @@ import sys
 
 from . import strokes
 from .book import Book
-from .lesson import FIRST_LEVELS, OPEN, SKILLS, LessonError, fields, inline, plain, song_parts, task_parts, write_parts
+from .lesson import BLOCKS, FIRST_LEVELS, OPEN, SKILLS, LessonError, fields, inline, plain, song_parts, task_parts, write_parts
 from .puzzle import square
 from .script import TALL, faults as typing
 from .tracks import lines_of, spoken
@@ -30,6 +30,28 @@ def loose_star(text):
             elif kind in ("strong", "target", "em"):
                 yield from texts(v)
     return any("*" in x for x in texts(inline(re.sub(r"(?<![^ (])\* ", "", text))))
+
+
+# The blocks that set a gloss. In each other block `| word = gloss` is text, and the page prints it with its bar, or a part after the last one goes away.
+GLOSSED = ("talk", "story", "real", "words", "signs", "strokes")
+PLAIN = ("p", "ul", "ol", "table")      # a text outside of the blocks; its first line has no title above it
+PARTS = {"examples": 2, "can": 2, "tones": 4, "pitch": 4}      # the parts of a line in the blocks that have parts
+CELLS = (*GLOSSED, *PARTS, "recall", "pattern", "ladder", "say", "puzzle", "song", "table")      # a bar in these blocks is not text
+STARS = re.compile(r"\*\*.+?\*\*|\*.+?\*|`.+?`")      # the feet of a verse, `*Noc-te di- | ēqu' e-go*`, have bars too
+
+
+def raw_gloss(kind, text):
+    """What is wrong with the bars in a line of a block that does not set them, or an empty text."""
+    more = [] if text.startswith("|") else fields(text, 1)[1:]      # a line that starts with a bar is a row of a table
+    gloss = any(re.search(r"\S = \S", x) for x in more)
+    place = f"a block {kind}" if kind in BLOCKS else "the text of a unit"
+    if len(more) >= PARTS.get(kind, 99):
+        return f"a line of {place} has at most {PARTS[kind]} parts, and the book does not print `{more[-1]}`" + ("; a gloss stands only in a talk, a story or a block real" if gloss else "")
+    if kind in CELLS or not more:
+        return ""
+    if gloss:
+        return f"{place} sets no gloss, so the page prints `| {more[-1]}`; say it in the sentence, or put the word into a talk, a story or a block words"
+    return f"{place} has no parts, so the page prints the bar" if len(fields(STARS.sub("*", text), 1)) > 1 else ""
 
 
 def faults(book, lesson):
@@ -63,10 +85,17 @@ def faults(book, lesson):
     if not 4 <= kinds["exercise"] <= 8:
         yield 1, f"{kinds['exercise']} exercises; a unit has five to seven"
     notes = {id(b) for b in lesson.blocks if b.kind == "real" and any(x.startswith("(* ") for x in b.lines)}      # a real text with a footnote of its own
-    lines = [(b.line + i, y, b) for b in lesson.blocks for i, x in enumerate([" ".join([b.title, *b.args]), *b.lines]) for y in (x if isinstance(x, list) else [x])]
+    lines = [(b.line + i - (b.kind in PLAIN), y, b) for b in lesson.blocks for i, x in enumerate([" ".join([b.title, *b.args]), *b.lines]) for y in (x if isinstance(x, list) else [x])]
     for n, x in [(1, str(x)) for x in (lesson.head.get("title", ""), lesson.head.get("subtitle", ""), *(lesson.head.get("goals") or []))] + [(n, x) for n, x, b in lines if id(b) not in notes]:
         if loose_star(x):
             yield n, "a * has no partner, and the page prints it"
+    for n, x, b in lines:
+        if message := raw_gloss(b.kind, x):
+            yield n, message
+    for b in lesson.blocks:
+        for x in b.args:
+            if b.kind in BLOCKS and re.search(r"\S = \S", x):
+                yield b.line, f"the title of a block sets no gloss, and the book does not print `{x}`; put it after a line of the block, as `line | word = gloss`" if b.kind in ("real", "story") else f"the title of a block sets no gloss, and the book does not print `{x}`"
     if book.target in TALL:
         lines = [(1, str(lesson.head.get("title", "")))] + [(n, x) for n, x, _ in lines]
         yield from ((n, message) for n, x in lines for message in typing(x, book.target))
@@ -93,13 +122,13 @@ def faults(book, lesson):
                     yield n, f"{who} is not in the people of book.yaml"
                 if book.translated and not parts[1]:
                     yield n, "this line has no meaning"
-                if not book.translated and re.search(r"\S = \S", parts[1]):
-                    yield n, "a gloss is the third part: `person: line | | word = gloss`"
+                if re.search(r"\S = \S", parts[1]):
+                    yield n, "a gloss is the third part: `person: line | " + ("meaning " if book.translated else "") + "| word = gloss`"
                 if len(parts) > 3:
                     yield n, "this line has more than three parts"
         elif b.kind == "story":
             for n, x in rows:
-                if not book.translated and len(fields(x, 1)) > 2:
+                if len(fields(x, 1)) > 2:
                     yield n, "a line of a story has only its glosses after it: `line | word = gloss`"
         elif b.kind == "recall":
             if len(rows) != 4 or any(len(x.split(" | ")) != 2 for _, x in rows):

@@ -52,6 +52,8 @@ Lists start with `- ` or `1. `. A table is a normal Markdown table.
 
 A block starts with `::: name title` and ends with `:::`. The parts of a line stand between ` | `. An empty part at the end can go away.
 
+A gloss, `| word = gloss`, stands only in a `talk`, a `story` and a `real`. Each other text, for example in a `culture`, an item or a model answer, has no parts: the page would print the bar. There the sentence itself says what the word means, or the word goes into a block `words`. The check reports such a line.
+
 | Block | One line in it | Use |
 | --- | --- | --- |
 | `first` | normal text | one guess before unit 1 starts |

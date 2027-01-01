@@ -1,0 +1,3 @@
+- Added: The check reports a gloss `| word = gloss` in a block that sets none, such as `culture`, `note`, an item or a model answer, where the page prints it as it stands. It also reports a part of a line that the book leaves out, such as a third part in `examples`.
+- Fixed: The check names the right line for a text outside of the blocks. Before, it named the line after it.
+- Fixed: Eleven lines of books for English, French and Spanish had a gloss that no page showed.
