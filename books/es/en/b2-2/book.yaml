@@ -32,3 +32,5 @@ people:
   ha: {name: Hà, age: 29, voice: f2, about: "Técnica de sonido en Huế. Lee listas de pasajeros hasta que amanece. Para ella, hoy ya fue ayer."}
   lautaro: {name: Lautaro, age: 41, voice: m2, about: "Panadero de Buenos Aires. Su horno tiene más de ochenta años y mejor memoria que él."}
   gonzalo: {name: Gonzalo Robles, age: 78, voice: m1, about: "Vive en Santiago de Chile. Guarda las cartas de su padre, también las que volvieron. Sobre todo esas."}
+  rocio: {name: Rocío, age: 42, voice: f1, about: "Actriz de Madrid. Hace dos veces la misma pregunta, una en cada acera, y en medio camina mucho."}
+  celso: {name: Celso, age: 94, voice: m1, about: "Vive en un campanario torcido del centro de España. Desde ahí oye a todo el mundo y no le da la razón a nadie."}
