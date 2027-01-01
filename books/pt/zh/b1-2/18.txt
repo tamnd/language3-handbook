@@ -1,0 +1,68 @@
+Um envelope, seis palavras…
+despedir-se de alguém…
+entender avisos e discursos…
+testar o livro inteiro
+The story made the… => 那个故事让全场都哭了。
+Everybody chips in. => 大家一起凑钱。
+He's the youngest of five. => 他在五个孩子里最小。
+They gave my money back. => 他们把钱退给我了。
+Number forty-two! => 四十二号！
+I'm travelling today… => 我今天跟妈妈和女儿一起走。
+THUY is right. Who's HAI? => THUY 没错。HAI 是谁？
+I am. "Hai" is only… => 是我。“Hai”只有我妈妈叫。护照上是 Hạnh。
+April fool! => 愚人节！
+It's true, uncle. I'm going. => 是真的，Raimundo。我要走了。
+Shall I correct it now? => 我现在改吗？
+Please do. => 改吧。
+Done. The system waited… => 好了。系统等了三个月。
+And my pass? => 那我的登机牌呢？
+boarding pass => 登机牌
+gate => 登机口
+pushchair; trolley => 婴儿车；手推车
+baby's bottle => 奶瓶
+nappy => 尿布
+to fall asleep => 睡着，入睡
+to wave => 挥手
+kiss => 吻
+meeting again => 重逢
+bond; bow => 纽带；蝴蝶结
+to break, to snap => 断开
+goodbye for long => 永别，长久的告别
+*um adeus sem lágrimas*… => *um adeus sem lágrimas* (a lágrima = 眼泪)
+for the time being => 暂时，目前
+in, from now => （从现在起）……以后
+aloud => 大声地，出声地
+unbelievable => 难以置信的
+translation => 翻译，译文
+horizon => 地平线
+If it isn't his, then… => 要不是他的，那就只可能是她的。
+When I get there, I'll… => 等我到了那儿，就发一张照片。
+I don't think it's… => 我不觉得这是永别。
+When the plane left,… => 飞机起飞的时候，宝宝已经睡着了。
+I want you to come… => 我希望你们一个月以后回来。
+I'm here. More? April.… => 我到了。还要？四月。我留下？贵！可不是嘛。
+What a speech! Nothing's… => 多好的演讲！什么都不缺。
+Hạnh, and when are… => Hạnh，那你什么时候回来？
+It's on the ticket. => 机票上写着呢。
+The sixth of May? => 五月六号？
+Or the fifth of June. => 也可能是六月五号。
+Aren't you going to… => 你不解释吗？
+No. I'm going to wait. => 不。我等着。
+Either will do! => 哪天都行！
+I'm here! => 我到了！
+The fish is gone. You're… => 鱼不见了。你敢肯定：是那只猫！
+Night after night,… => 你一夜又一夜地梦见家。用 *tenho* 开头。
+Serious? You don't… => 严重吗？你不觉得。
+Your street is far… => 你住的那条街很远，你想念它。
+Your speech begins.… => 你的演讲开始了。先说谢谢。
+They're leaving. You… => 他们要走了。你希望他们回来！
+Wikipedia, [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)… => Wikipedia, [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)、[巴西的日期和时间写法](https://en.wikipedia.org/wiki/Date_and_time_notation_in_Brazil)。
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: O bebê entrou no sono.
+yes: O bebê adormeceu.
+why: 中文“入睡”的“入”是“进入”。葡语只用一个词：*adormecer*。
+:::

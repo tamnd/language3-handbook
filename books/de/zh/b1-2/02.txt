@@ -1,0 +1,74 @@
+Give advice, and say… => 给人出主意，说说你试过什么
+say what you try, forget… => 说你试着做什么、忘了什么、觉得什么重要
+give advice, and explain… => 出主意，并说明为什么没有用
+find good advice in… => 在一段短文里找到好建议
+Perhaps she's at home. => 她也许在家。
+It was a mistake. One noun! => 那是个误会。用一个名词！
+You fall asleep while… => 你看着看着书就睡着了。
+You've got used to it. => 你已经习惯了。
+Sorry for yawning.… => 对不起，我老打哈欠。我试着睡觉，可是白费劲。
+to yawn => 打哈欠
+in vain => 白费地，徒劳地
+Drink warm milk! => 喝点热牛奶！
+Anything but milk! => 千万别喝牛奶！
+Try counting sheep!… => 你试着数羊！我数到了 900。
+the sheep => 羊
+And then? => 然后呢？
+Then it was time for school. => 然后就该上学了。
+Just think of nothing. => 你就想着“什么都没有”。
+I tried that yesterday.… => 昨天试过了。这个“什么都没有”，我想了一整夜。
+Then you need a new pillow. => 那你需要一个新枕头。
+the pillow => 枕头
+I've got five already. => 我已经有五个了。
+the sleep => 睡眠
+the pillow, the cushion => 枕头，靠垫
+to lie down => 躺下
+to sleep in => 睡个够
+the noise => 噪音
+tiring, hard work => 累人的，费力的
+to concentrate => 集中注意力
+the habit => 习惯（名词）
+the rhythm => 节奏，规律
+to relax => 放松
+to say *du* to => 用 *du* 称呼
+I => 我
+try => 试着
+to sleep => 睡觉
+*Zu* stands right before… => *Zu* 紧挨在最后一个动词前面，有时还钻到动词里面：*hin-zu-legen*。
+no *zu* => 不用 *zu*
+with *zu* => 用 *zu*
+I sleep very well.… => 我睡得很好。晚上我跟我的仙人掌说话。
+And the cactuses? => 那仙人掌呢？
+They're always the… => 总是它们先睡着。
+That's presumably the rhythm! => 大概是节奏的作用！
+Thank you, Hubert!… => 谢谢你，Hubert！我们来试试！
+Emil! We don't say… => Emil！对 Brandt 先生不能说“du”！
+to say du to => 用“du”称呼
+Hubert... It's late.… => Hubert……不早了。我现在试着回家。
+He's forgotten his hat! => 他把帽子忘了！
+Is he angry now? => 他生气了吗？
+Somebody ought to ask him. => 真该有人去问问他。
+One small *l*, and… => 多一个小小的 *l*，羊就睡着了。
+Something to do => 有点事做
+the baking tray => 烤盘
+I tried in vain to… => 我试着放松，可是白费劲。（*sich entspannen*）
+Stop stacking the empty… => 别再摞那些空箱子了！（对朋友说）
+Because of the noise,… => 因为噪音，谁也没能睡够。
+He's probably lying… => 他大概正要躺下。（*dürfte*，*sich hinlegen*）
+Hubert, but *Sie* => 叫 Hubert，但还是用 *Sie*
+There is a way between… => *du* 和 *Sie* 之间还有一条路：叫名字，但是用 *Sie*。这叫 *Hamburger Sie*。*Hubert, haben Sie Ihren Hut?*
+Wikipedia, [Pronominale… => Wikipedia, [Pronominale Anrede](https://de.wikipedia.org/wiki/Pronominale_Anrede)。告示牌依据 gesundheitsinformation.de, [Schlafprobleme und Schlafstörungen](https://www.gesundheitsinformation.de/schlafprobleme-und-schlafstoerungen-insomnie.html)。
+say what I've tried => 说我试过什么
+say what matters => 说什么很重要
+give advice => 给人出主意
+(kon-tsen-TREE-ren) => (kɔntsɛnˈtʁiːʁən)
+(● RÜT-mus) => (● ˈʁʏtmʊs)
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Ich versuche schlafen.
+yes: Ich versuche zu schlafen.
+why: “我试着睡觉”，两个动词挨着就行。*Versuchen* 后面的动词要加 *zu*。
+:::
