@@ -1,2 +1,0 @@
-- Added: Units 7 to 12 of the second Spanish book of level B1 for Vietnamese speakers.
-- Changed: Three keys of the first Spanish book of B1 for Vietnamese speakers give a second right answer.

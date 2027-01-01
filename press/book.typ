@@ -266,8 +266,18 @@
     let write = signs.filter(k => atoms.at(k).chain == "strokes")
     if write.len() > 0 { signs = write }
     let growth-of(a, b) = signs.filter(k => a <= k and k < b).map(k => atoms.at(k).large.h - atoms.at(k).h).sum(default: 0)
-    let growth = runs.map(g => calc.max(growth-of(g.a, g.k), growth-of(g.k, g.b))).sum(default: 0)
+    let long(a, b) = range(a, b).map(k => atoms.at(k).h + if k > a { atoms.at(k).gap * s } else { 0 }).sum(default: 0)
+    // A sign grows and a word does not, so the second column of a run with large signs can start at another place. `was` is the height of the run before.
+    let after(g, k) = calc.max(long(g.a, k) + growth-of(g.a, k), long(k, g.b) + growth-of(k, g.b))
+    let grow(g) = {
+      if g.kind != "run" or growth-of(g.a, g.b) == 0 { return g }
+      let score(k) = after(g, k) + if k < g.b { column-cut.at(k) } else { 0 }
+      (..g, was: calc.max(long(g.a, g.k), long(g.k, g.b)), k: range(g.a + 1, g.b + 1).fold(g.k, (best, k) => if score(k) < score(best) { k } else { best }))
+    }
+    let larger = segs.map(grow)
+    let growth = larger.filter(g => "was" in g).map(g => after(g, g.k) - g.was).sum(default: 0)
     let large = signs.len() > 0 and signs.len() == atoms.at(signs.first()).of and y + growth < area - 10
+    if large { segs = larger }
     if large { y += growth }
     let gaps(a, b) = range(a + 1, b).filter(k => atoms.at(k).gap > 0).len()
     let units = segs.map(g => if g.kind == "run" { calc.max(gaps(g.a, g.k), gaps(g.k, g.b)) } else { 0 }).sum(default: 0) + 2.5 * (segs.len() - 1)
@@ -288,7 +298,7 @@
             out.push((x: x, y: at * 1mm, w: if g.b == g.a + 1 and one.alone { FULL } else { COL }, body: one.body))
             at += one.h
           }
-          grown = calc.max(grown, gaps(a, b) * more + if large { growth-of(a, b) } else { 0 })
+          grown = calc.max(grown, gaps(a, b) * more + if "was" in g { long(a, b) + growth-of(a, b) - g.was } else { 0 })
         }
         down += grown
       }

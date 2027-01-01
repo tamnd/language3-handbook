@@ -1,0 +1,63 @@
+The first night, and… => Đêm chiếu đầu tiên, và bài kiểm tra cả quyển
+speak for one minute… => nói một phút trước khán phòng đông kín
+invite a stranger in… => mời một người lạ bằng email trang trọng
+test yourself on units 1 to 17 => tự kiểm tra bài 1 đến bài 17
+No rain, no film. Say… => Có mưa mới quay. Nói bằng *se*.
+It thunders. Nobody… => Có sấm. Không ai dám thở.
+Who ate the cake? The cat. => Ai ăn cái bánh? Con mèo.
+It's too much. You… => Quá sức rồi. Bạn chịu hết nổi.
+*Signora Teresa, Lei non… => invitare = mời
+*Due? Chi L'accompagna?* => accompagnare = đi cùng
+*Signorina, oggi compio… => compiere = tròn (tuổi)
+*Malissimo. Alla fine del… => malissimo = tệ lắm; vivo = còn sống
+to invite => mời
+to go with => đi cùng, đưa đi
+the debut => lần ra mắt đầu tiên
+(plah-TEH-ah) => (pla-TE-a)
+the stalls, the audience => hàng ghế dưới; khán giả
+(DEH-dee-kah) => (ĐE-đi-ka)
+the dedication => lời đề tặng
+the closing credits => phần chữ chạy cuối phim
+the success => thành công
+(VWOH-toh) => (VUO-tô)
+empty => trống
+the birthday => sinh nhật
+(KOHM-pyeh-reh) => (KÔM-piê-rê)
+to turn (an age) => tròn (bao nhiêu tuổi)
+the surprise => điều bất ngờ
+to accept => nhận lời
+the thanks => lời cảm ơn
+I want you to come. => Tôi muốn bạn đến.
+I've already told him. => Tôi nói với anh ấy rồi.
+If he doesn't come,… => Nếu anh ấy không đến thì để tôi lo.
+*Prima che* looks at… => *Prima che* nhìn tới điều chưa có.
+*Buonasera! Dirò tre cose.… => dirò = tôi sẽ nói; il ringraziamento = lời cảm ơn
+*Secondo: questo è il mio… => il debutto = lần ra mắt đầu tiên
+*Terzo, oggi ho una conclusione.… => fra trentadue minuti = ba mươi hai phút nữa
+*Su dieci?* => su dieci = trên mười
+A long sentence has… => Câu dài cần hơn một hơi thở. Lấy hơi ở đúng chỗ, đừng ngắt giữa cụm từ.
+Excuse me, is eight free? => Xin lỗi, số tám còn trống không?
+*Il film è durato trentadue… => durare = kéo dài; l'applauso = tràng vỗ tay
+*Alle undici Wen vendeva… => vendeva già = đã bán rồi
+I invite you to my… => Tôi mời bạn dự sinh nhật tôi. (*tu*)
+I think it's a success. => Tôi nghĩ đó là một thành công.
+I accept, even though… => Tôi nhận lời, dù tôi nhút nhát.
+Head and tail => Đầu và đuôi
+An Italian film has… => Phim Ý có *titoli di testa*, những cái tên ở đầu phim, và *titoli di coda*, những cái tên ở đuôi phim. Ở Acquasecca không ai đứng dậy trước cái tên cuối cùng. Tên cuối cùng là con mèo.
+say what I think and… => nói điều tôi nghĩ và muốn (1, 3)
+pass on news (5, 10) => báo lại một tin (5, 10)
+guess (7) => đoán (7)
+plan with a group (8, 9) => bàn việc với cả nhóm (8, 9)
+say what was done (16) => nói việc gì đã bị làm (16)
+tell a story with its… => kể chuyện bằng các thì quá khứ (2, 17)
+speak for a minute (18) => nói trong một phút (18)
+Italian Wikipedia, [Titoli di coda](https://it.wikipedia.org/wiki/Titoli_di_coda). => Wikipedia tiếng Ý, [Titoli di coda](https://it.wikipedia.org/wiki/Titoli_di_coda).
+
+@ core mistake 1
+
+@ after mistake 1
+::: mistake
+no: Ti invito venire a cena.
+yes: Ti invito a venire a cena.
+why: “Mời bạn đến”: hai động từ đứng liền nhau. Sau *invitare* phải có *a*.
+:::

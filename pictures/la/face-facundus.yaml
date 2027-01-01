@@ -1,0 +1,32 @@
+id: la/face-facundus
+file: face-facundus.svg
+title: 'Notionists: Facundus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Facundus: a broad man of 55 with short grey hair, full cheeks and a toga, who holds up a finger and says nothing.'
+  vi: 'Hình vẽ nét Facundus: người đàn ông to ngang 55 tuổi, tóc hoa râm ngắn, má đầy, mặc áo choàng La Mã, giơ một ngón tay mà không nói gì.'
+  zh: Facundus（线条画）：五十五岁的壮实男人，灰白短发，脸颊饱满，穿托加长袍，举着一根手指，什么也不说。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '35'
+  body: tunic-mantle
+  nose: '20'
+  brows: '07'
+  eyes: '05'
+  lips: '24'
+sha256: 4ff25903264bdd8d452df80bafd285ae7af5ccf1542623ccb82a8bd5a762b010
+retrieved: '2027-01-01'

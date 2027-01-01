@@ -1,11 +1,1 @@
 # The pictures that the lessons of this language ask for. `show` says what one sees, and `search` has words to search with.
-chili: {show: fresh red chili, search: [red chili peppers, 辣椒]}
-water: {show: one glass of water on a table, search: [glass of water]}
-tea: {show: one glass or cup of hot Chinese tea, search: [Chinese tea cup, 茶]}
-soy-milk: {show: one glass of white soy milk, search: [soy milk glass, 豆浆]}
-bowl: {show: one empty Chinese bowl, search: [Chinese porcelain bowl, empty rice bowl, 碗]}
-face-xiaolan: {show: a drawn woman of 34 with tied black hair and a calm smile, search: [drawing]}
-face-xiaomei: {show: a drawn woman of 27 with short black hair and a red apron, search: [drawing]}
-face-tom: {show: a drawn man of 30 from England with light brown hair and a shirt, search: [drawing]}
-face-wang: {show: a drawn man of 68 with grey hair and glasses, search: [drawing]}
-face-guest: {show: a drawn man of 50 with a cap and a friendly face, search: [drawing]}
