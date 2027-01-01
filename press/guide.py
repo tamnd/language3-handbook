@@ -249,7 +249,7 @@ class Typ:
     def cover(self):
         g = self.g
         people = "(" + "".join(s(self.picture(k)) + ", " for k in g.head["cover"]) + ")"
-        return f"#cover(people: {people}, name: {s(g.title)}, title: {s(g.head['subtitle'])}, subtitle: {s(g.head['about'])}, author: {s(AUTHOR)}, color: rgb(\"#0F7C78\"))"
+        return f"#cover(people: {people}, name: {s(g.title)}, title: {s(g.head['subtitle'])}, subtitle: {s(g.head['about'])}, author: {s(AUTHOR)}, color: rgb(\"#0F7C78\"), gap: 0.02)"
 
     def write(self):
         g = self.g
