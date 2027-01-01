@@ -1,0 +1,34 @@
+id: es/face-eusebio-happy
+file: face-eusebio-happy.svg
+title: 'Notionists: Don Eusebio'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own lines of age; own drawing of an open book; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Don Eusebio: a man of 85 with short white hair, glasses, a white moustache, a waistcoat and a notebook with the date of everything. The face is happy.'
+  vi: 'Hình vẽ nét Don Eusebio: cụ ông 85 tuổi, tóc bạc ngắn, đeo kính, ria mép bạc, mặc áo gi lê, cầm cuốn sổ ghi ngày của mọi chuyện. Vẻ mặt vui.'
+  zh: Don Eusebio（线条画）：八十五岁的老人，白色短发，戴眼镜，白胡子，穿马甲，拿着一本什么日期都记的本子。表情高兴。
+people: 'no'
+language: es
+role: face
+mood: happy
+options:
+  hair: '55'
+  body: '17'
+  nose: '20'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  glasses: '03'
+  beard: '07'
+sha256: 033b6ba740cb9a80b747e41b8399220eb74ef5f5935f9395ec41658d0d04e447
+retrieved: '2027-01-01'

@@ -1,0 +1,33 @@
+id: de/face-wendt
+file: face-wendt.svg
+title: 'Notionists: Frau Wendt'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a folder; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Frau Wendt: a woman of 55 with a long grey bob, glasses, a jacket and a folder, who answers only what you ask.'
+  vi: 'Hình vẽ nét Frau Wendt: người phụ nữ 55 tuổi, tóc bạc dài ngang vai, đeo kính, mặc áo vest, ôm cặp hồ sơ, hỏi gì đáp nấy.'
+  zh: Frau Wendt（线条画）：五十五岁的女人，灰白色长波波头，戴眼镜，穿西装外套，拿着文件夹，问什么才答什么。
+people: 'no'
+language: de
+role: face
+mood: normal
+options:
+  hair: '02'
+  body: '16'
+  nose: '06'
+  brows: 08
+  eyes: '05'
+  lips: '22'
+  glasses: 08
+sha256: 1e6c16f7a9add8729bf4b98bc476fafd78e2c457ae73dcc3ad53eeed94bf8273
+retrieved: '2027-01-01'

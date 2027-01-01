@@ -18,11 +18,14 @@ people:
   wang: {name: 王叔叔 Wáng shūshu, age: 70, voice: m2, about: "He has been right for seventy years, and he has notes to prove it."}
   aming: {name: 阿明 Āmíng, age: 30, voice: m1, about: "He films the people who tell a story on the boat. He lives near the shop now, and the bicycle still stands before it."}
   chen: {name: 陈阿姨 Chén āyí, age: 62, voice: f3, about: "The mother of 阿明. She remembers everything, also the things that she has only heard."}
-  father: {name: 爸爸 bàba, age: 70, voice: m1, about: "The father of the two sisters. He has learned to say what he feels. He has not yet said all that he knows."}
+  father: {name: 爸爸 bàba, age: 71, voice: m1, about: "The father of the two sisters. He has learned to say what he feels. He has not yet said all that he knows."}
   dingyi: {name: 丁一 Dīng Yī, age: 34, voice: m1, about: "The editor. His name has three strokes, and he cuts each text until it looks like his name."}
   landlord: {name: 方东 Fāng Dōng, age: 48, voice: m2, about: "He owns the house and three lifts. He never throws a thing away."}
   doctor: {name: 陈医生 Chén yīshēng, voice: f1, about: "She leads a meeting in four minutes, and nobody knows how."}
   lawyer: {name: 罗律师 Luó lǜshī, age: 50, voice: m2, about: "He eats at 小梅's. He explains a paper in three sentences, and he does not say how a case will end."}
+  director: {name: 导演 dǎoyǎn, voice: m2, about: "He makes films from true stories. He wants to keep the feeling, and he changes only the facts."}
+  oldman: {name: 关爷爷 Guān yéye, age: 81, voice: m2, about: "He comes from the north once a year, for three days on the train and one bowl. His ear is better than his knees."}
+  host: {name: 主持人 zhǔchírén, voice: f2, about: "She has a small microphone and an evening programme about how people speak."}
   rival: {name: 对面老板 duìmiàn lǎobǎn, voice: m2}
   seller: {name: 鞋店老板 xiédiàn lǎobǎn, voice: f3}
   professor: {name: 教授 jiàoshòu, voice: f2}

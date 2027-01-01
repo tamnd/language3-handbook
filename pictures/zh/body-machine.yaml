@@ -1,0 +1,23 @@
+id: zh/body-machine
+file: body-machine.svg
+title: 'Drawing: the machine'
+author: the makers of Language 3.0
+source: drawn for Language 3.0
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+changes: None, a new drawing
+width: 656
+height: 806
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the machine: a soup machine with a face on its screen, a loudspeaker and a hot bowl.'
+  vi: 'Hình vẽ nét cái máy: máy bán mì có khuôn mặt trên màn hình, có loa và một bát mì nóng.'
+  zh: 机器（线条画）：一台卖面的机器，屏幕上有一张脸，有喇叭，还有一碗热面。
+people: 'no'
+language: zh
+role: body
+mood: normal
+sha256: 9a92ab956781e96f17c83aa1e48db9a3812409d2abfc84af2feb704faf042c63
+retrieved: '2027-01-01'

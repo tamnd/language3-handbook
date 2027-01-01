@@ -178,6 +178,12 @@ class Method(unittest.TestCase):
         self.has(faults, "1 items and 2 answers")
         self.has(look, "getting faster")
 
+    def test_the_line_to_get_faster_in_spanish(self):
+        line = "Say the talk again, faster, without the page."
+        for text, found in (("Léela otra vez en dos minutos.", True), ("Dilo diez veces, cada vez más rápido.", True), ("Lee la historia otra vez.", False), ("Di *rápido*.", False)):
+            look = method.report(self.book(unit(1).replace(line, text), target="es", level="B2"))[1]
+            self.assertEqual(found, not any("getting faster" in x for x in look), text)
+
     def test_the_line_to_get_faster_is_in_the_language_of_the_book(self):
         line = "Say the talk again, faster, without the page."
         for text, found in (("이야기를 2분 안에 다시 읽으세요.", True), ("이야기를 빨리 읽으세요.", True), ("이야기를 다시 읽으세요.", False), ("*빨리* 읽으세요.", False)):
@@ -196,6 +202,10 @@ class Method(unittest.TestCase):
                                    ("लड़का", "hi", "दो लड़के हैं।"), ("लड़की", "hi", "तीन लड़कियाँ"), ("अच्छा", "hi", "अच्छी चाय"), ("किताब", "hi", "मेरी किताबें"), ("पढ़ना", "hi", "मैं पढ़ता हूँ।"), ("पढ़ना", "hi", "वह पढ़ेगी"), ("करना", "hi", "क्या किया?"),
                                    ("जाना", "hi", "वह गई।"), ("काम करना", "hi", "मैं काम करूँगा"), ("होना", "hi", "वे हैं"), ("तुम", "hi", "तुम!"), ("ចង់\u200bបាន", "km", "ខ្ញុំ\u200bចង់បាន\u200bតែ។"), ("ផ្ទះបាយ", "km", "នៅ\u200bផ្ទះ\u200bបាយ"), ("ធំ", "km", "ធំៗ")):
             self.assertTrue(method.finder(word, target).search(text), word)
+        for word, text in (("devil's advocate", "I play devil's advocate."), ("in layman's terms", "Say it in layman's terms!"), ("ladies' night", "It is ladies' night."), ("boss's office", "the boss's office"), ("let's go", "Now let's go!"), ("don't", "I don't."), ("the devil", "The devil's here.")):
+            for a, b in ((word, text), (word.replace("'", "’"), text), (word, text.replace("'", "’")), (word.replace("'", "’"), text.replace("'", "’"))):
+                self.assertTrue(method.finder(a, "en").search(b), (a, b))
+        self.assertFalse(method.finder("devil's advocate", "en").search("The devil is an advocate."))
         self.assertFalse(method.finder("an", "vi").search("Anh ăn bánh."))
         self.assertFalse(method.finder("이", "ko").search("아이"))
         for word, target, text in (("काला", "hi", "यह काल है"), ("है", "hi", "हैरान"), ("कल", "hi", "कला"), ("क्या", "hi", "क्यों"), ("जाना", "hi", "वह जानता है"), ("ក", "km", "កា"), ("បាន", "km", "ចង់បាន")):

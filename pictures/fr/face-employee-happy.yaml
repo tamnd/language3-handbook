@@ -1,0 +1,33 @@
+id: fr/face-employee-happy
+file: face-employee-happy.svg
+title: 'Notionists: the woman at the counter'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of a stamp and a paper; own drawing of a cord; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the woman at the counter: a woman of 50 with a big grey bob, glasses on a cord, a patterned blouse and a stamp. The face is happy.'
+  vi: 'Hình vẽ nét chị nhân viên ở quầy: người phụ nữ 50 tuổi, tóc hoa râm phồng, đeo kính có dây, áo có hoa văn, cầm con dấu. Vẻ mặt vui.'
+  zh: 窗口的女职员（线条画）：五十岁的女人，灰白色蓬松短发，戴着有挂绳的眼镜，穿有花纹的衬衫，拿着印章。表情高兴。
+people: 'no'
+language: fr
+role: face
+mood: happy
+options:
+  hair: '20'
+  body: '15'
+  nose: '06'
+  brows: '12'
+  eyes: '04'
+  lips: '25'
+  glasses: '03'
+sha256: 861a4a41aeb5dfb7b193d2ea7386e494032d6b0fa4f4d6e3605cac9fb0a2faca
+retrieved: '2027-01-01'

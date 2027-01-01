@@ -29,7 +29,7 @@ covers: [a1-greet, a1-name]
 
 `covers` names what the unit teaches, with the short names from [levels/](../levels/README.md). `python -m press.levels` looks at it.
 
-`title` is in the target language. `subtitle` and `goals` are in the language of the learner. A goal is a thing that the learner can do.
+`title` is in the target language. `subtitle` and `goals` are in the language of the learner. A goal is a thing that the learner can do. Put a title or a goal with a colon between two `"`, or it is not text in YAML.
 
 From B2 a book can have one text for all learners. Then the subtitle, the goals, the instructions, the items, the notes and the culture are in simple sentences of the target language, and a talk and the title of a story have no translation. Only the meanings of words, the glosses, the block `mistake` and at most one line for a hard rule are in the language of the learner.
 
@@ -44,7 +44,7 @@ One paragraph is one line. `## skill: Title` starts a step of the unit, for exam
 | `_word_` | italic text |
 | `{日本\|にほん}` | the reading above the signs |
 | `___` | a gap to fill |
-| `[text](https://...)` | a link |
+| `[text](https://...)` | a link; its address can have a pair of brackets |
 
 Lists start with `- ` or `1. `. A table is a normal Markdown table.
 
@@ -61,7 +61,7 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `big` | normal text | one idea in very large letters. The last line is small |
 | `note Title` | normal text | a warning or a piece of advice |
 | `pattern` | `part \| part \| part`, then the meanings of the parts, then lines `+ part \| part \| part` | the plan of a sentence with parts that you can change. A part can be empty, for example `+ \| part \| part` or `+ part \| \| part` |
-| `ladder` | `word \| meaning \| note` | words in an order, for example from polite to close |
+| `ladder` | `word \| meaning \| note` | words in an order, for example from polite to close. A line has at most three parts |
 | `examples` | `sentence \| meaning` | sentences for a rule |
 | `mistake` | `no: ...`, `yes: ...`, `why: ...` | a mistake that this learner makes |
 | `tones` | `word \| meaning \| name \| heights` | tones. The heights are 1 to 5 in time, such as `3 1 4` |
@@ -75,14 +75,14 @@ A block starts with `::: name title` and ends with `:::`. The parts of a line st
 | `song Title \| meaning of the title` | `line \| translation`, with an empty line between two verses, then `by: maker, licence` | a short song or poem that is free, with 2 to 16 lines. The translation stands beside each line, and the sound has a pause for breath after each line |
 | `culture Title` | normal text | the page about life |
 | `role` | the name of a card, then lines `- ` | two cards for two people who play the scene |
-| `real kind \| title` | `text \| second part` | a thing from life. The kind is `sign`, `menu`, `chat`, `ticket` or `note`. In a menu the second part is the price. In a chat a line with ` \| me` is from the reader. A sign is one panel: the title stands small above the lines, and it goes away if the first line says the same |
+| `real kind \| title` | `text \| second part` | a thing from life. The kind is `sign`, `menu`, `chat`, `ticket` or `note`. In a menu the second part is the price. In a chat a line with ` \| me` is from the reader. A sign is one panel: the title stands small above the lines, and it goes away if the first line says the same. The meanings of words stand after the text or after the second part, for example `text \| word = meaning`, and the press puts them in small letters below the text |
 | `write Title` | normal text, `start: ...`, `lines: 4`, `= an example` | a text to write by hand. The example goes into the key |
 | `puzzle Title` | `word \| meaning` | a square of letters with 5 to 8 hidden words. The program makes the square. For Chinese and Japanese the words have two or more signs, or use kana. In Hindi and Khmer a square has one whole written sign |
 | `smile Title` | normal text | one funny true thing. At most one in a unit |
 | `task Title` | normal text | a thing to do with real people |
 | `can` | `I can ... \| example` | the check at the end. The learner tries each line today, in 2 days and in 4 weeks. The examples go into the key |
 | `next` | normal text | one or two sentences about the next unit |
-| `sources` | normal text | the sources of facts and forms |
+| `sources` | normal text | the sources of facts and forms. The PDF and the EPUB do not print them: the small print below the contents names the folder of the book, where the reader finds them |
 
 An exercise has an instruction, items `1. ...`, and answers `= 1. ...`. The program puts the answers in the key at the end of the book. `bank: a / b / c` gives words to choose from. `listen: a / b / c` gives the text that the voice says, one for each item. If the learner answers aloud, or draws or does something, leave the items out: then the page has no lines to write on, and the key has one answer for each text. If all answers are short, the lines are short too. Each item has one answer that is right, or the key says that others are right too. Say why, if the reason is not clear.
 

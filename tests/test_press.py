@@ -8,15 +8,16 @@ import tempfile
 import unicodedata
 import unittest
 import zipfile
+from unittest import mock
 
 import typst
 import yaml
 
 from press import check, lesson, order, puzzle, script, strokes, tracks
-from press.__main__ import cause_first
+from press.__main__ import FACES, cause_first, small_fonts, some
 from press.book import AUTHOR, Book, translated
 from press.epub import OWN, Epub
-from press.typ import Writer
+from press.typ import Writer, german
 
 ROOT = pathlib.Path(__file__).parent.parent
 
@@ -37,10 +38,33 @@ class Lesson(unittest.TestCase):
 
     def test_inline(self):
         self.assertEqual(lesson.plain("Say *{日本|にほん}* **now**, ___!"), "Say 日本 now,  !")
+        self.assertEqual(lesson.inline("***Mày***: you"), [("strong", [("target", [("text", "Mày")])]), ("text", ": you")])
+        self.assertEqual(lesson.inline("***Mày* is you.**"), [("strong", [("target", [("text", "Mày")]), ("text", " is you.")])])
+
+    def test_a_star_with_no_partner(self):
+        for text, loose in (("*a* and **b *c***", False), ("***a***", False), ("**a***b* c", False), ("**a *b***", False), ("* word | *Le suilon.*", False), ("[a](https://x.org/10*.html)", False), ("*a* and *b", True), ("**a* b", True), ("= 1. a*", True)):
+            self.assertEqual(check.loose_star(text), loose, text)
+
+    def test_a_link_with_brackets_in_its_address(self):
+        url = "https://it.wikipedia.org/wiki/Ben-Hur_(film_1959)"
+        self.assertEqual(lesson.inline(f"See [Ben-Hur]({url}) (1959)."), [("text", "See "), ("link", ("Ben-Hur", url)), ("text", " (1959).")])
 
     def test_exercise(self):
         intro, items, answers, bank, heard = lesson.task_parts(["Choose.", "bank: a / b", "1. ___ x", "2. y", "= 1. a", "= 2. b"])
         self.assertEqual((intro, items, answers, bank, heard), (["Choose."], ["___ x", "y"], ["1. a", "2. b"], ["a", "b"], []))
+
+    def test_a_colon_in_the_head(self):
+        """A goal with a colon is text. YAML alone reads a dictionary or stops."""
+        head = lesson.head('unit: 1\ntitle: Rain: a day\ngoals:\n  - say one thing: *I am here*\n  - "ask: why"\n  - wait')
+        self.assertEqual((head["title"], head["goals"]), ("Rain: a day", ["say one thing: *I am here*", "ask: why", "wait"]))
+        for text, line in (("unit: 1\ngoals:\n  - {a: b}", 4), ("unit: 1\ntitle: [a", 3)):
+            with self.assertRaisesRegex(lesson.LessonError, f"^x.md:{line}: "):
+                lesson.head(text, "x.md")
+
+    def test_a_thing_from_life(self):
+        """The meaning of a word is not the second part of the line."""
+        b = lesson.blocks(["::: real note", "text | word = meaning", "price | 20", "hello | me | a = b | c = d", ":::"])[0]
+        self.assertEqual(lesson.real_parts(b)[2], [("text", "", "word = meaning"), ("price", "20", ""), ("hello", "me", "a = b; c = d")])
 
     def test_parts_of_a_pattern_that_change(self):
         rows = [["Anh", "tên", "gì"], ["you", "name", "what"], ["Em", "tên", "gì?"]]
@@ -105,6 +129,9 @@ class Talk(unittest.TestCase):
 
     def faults(self, rows, *level, **head):
         return [text for _, text in check.faults(self.book(*level, **head), lesson.Lesson(pathlib.Path("01.md"), {"unit": 1}, lesson.blocks(rows))) if "gloss" in text or "meaning" in text]
+
+    def test_a_part_of_a_book(self):
+        self.assertEqual((some("7-12"), some("7")), ((7, 12), (7, 7)))
 
     def test_the_first_levels_need_a_translation(self):
         self.assertEqual(self.faults(self.LINES), ["this line has no meaning"] * 2)
@@ -195,6 +222,40 @@ class LinePicture(unittest.TestCase):
         self.assertEqual((text.count('long: "Entschuldigung"'), 'long: ""' in text), (1, True))
 
 
+class Check(unittest.TestCase):
+    def found(self, folder, *change):
+        """The faults of the first unit of a book after each change, `(old, new)`."""
+        with tempfile.TemporaryDirectory() as t:
+            copy = pathlib.Path(t) / folder
+            shutil.copytree(ROOT / "books" / folder, copy)
+            path = copy / "01.md"
+            text = path.read_text(encoding="utf-8")
+            for old, new in change:
+                self.assertIn(old, text)
+                text = text.replace(old, new, 1)
+            path.write_text(text, encoding="utf-8")
+            book = Book(copy, ROOT / "pictures")
+            lines = text.split("\n")
+            return [(lines[n - 1], message) for n, message in check.faults(book, book.lessons[0])]
+
+    def test_the_line_of_each_fault(self):
+        self.assertEqual(self.found("vi/en/a1"), [])
+        end = "\n::: can"
+        for line, block in (("a | b | c | d", "::: ladder\n%s\n:::\n"), ("a | b | c", "::: real note\n%s\n:::\n"), ("a | you", "::: real chat\n%s\n:::\n"),
+                            ("1. 1. ___ a", "::: try\n%s\n:::\n"), ("2. 2. b", "1. a\n%s\n")):
+            self.assertEqual([x for x, _ in self.found("vi/en/a1", (end, "\n" + block % line + end))], [line])
+        for block in ("::: ladder\na | b | c\n:::\n", "::: real chat\na | me\nb | c = d\n:::\n", "::: try\n1. 2. b\n:::\n"):
+            self.assertEqual(self.found("vi/en/a1", (end, "\n" + block + end)), [])
+
+    def test_a_colon_in_a_goal_needs_quotes(self):
+        self.assertEqual([x for x, _ in self.found("vi/en/a1", ("goals:\n", "goals:\n  - say: hello\n"))], ["  - say: hello"])
+        self.assertEqual(self.found("vi/en/a1", ("goals:\n", 'goals:\n  - "say: hello"\n')), [])
+
+    def test_a_voice_line_in_korean_has_no_latin_letters(self):
+        block = "\n::: examples\nUSB{가|ga} | a stick\n{가|ga} | go, *OK*\n:::\n"
+        self.assertEqual([x for x, _ in self.found("ko/en/a1", ("\n::: can", block + "\n::: can"))], ["USB{가|ga} | a stick"])
+
+
 class Order(unittest.TestCase):
     """The list of all words has the order of a dictionary of its language."""
 
@@ -265,6 +326,7 @@ class Script(unittest.TestCase):
             with tempfile.TemporaryDirectory() as t:
                 root = pathlib.Path(t)
                 shutil.copytree(ROOT / "press/icons", root / "icons")
+                shutil.copytree(ROOT / "pictures" / target, root / "pictures" / target)
                 shutil.copy(ROOT / "press/book.typ", root)
                 shutil.copy(ROOT / "press/strokes.typ", root)
                 (root / "main.typ").write_text(Writer(book).write(), encoding="utf-8")
@@ -274,6 +336,12 @@ class Script(unittest.TestCase):
                     self.assertIn("Own3", z.read("book/book.css").decode())
                     self.assertIn('<ruby><span class="base">', z.read("book/unit-01.xhtml").decode())
             self.assertIn(font, OWN[target].values())
+
+    def test_the_small_font_of_hindi_has_the_circle_for_a_sign_that_stands_alone(self):
+        fake = mock.MagicMock()
+        with mock.patch.dict("sys.modules", {"fontTools": fake}):
+            self.assertEqual(set(small_fonts(ROOT, "hi")("ि")), {*FACES, *OWN["hi"]})
+        self.assertEqual([x.kwargs["text"] for x in fake.subset.Subsetter.return_value.populate.call_args_list], ["ि"] * len(FACES) + ["ि\u25cc"] * 2)
 
     def test_a_mark_stays_at_its_word_and_not_at_the_end_of_a_wide_reading(self):
         parts = [("ruby", ("है", "hai")), ("text", "। "), ("ruby", ("ये", "ye")), ("text", " वह")]
@@ -312,6 +380,63 @@ class Pages(unittest.TestCase):
             shutil.copy(ROOT / "press/book.typ", root)
             (root / "main.typ").write_text('#import "book.typ": *\n#set page(paper: "a4", margin: (left: L, right: R, top: TOP, bottom: BOT))\n' + code, encoding="utf-8")
             return [x["value"] for x in json.loads(typst.query(root / "main.typ", name, ignore_system_fonts=True))]
+
+    def test_the_word_list_goes_on_in_each_column(self):
+        """Each page of the list is full before the next one starts, and its words go down the first column and then down the next."""
+        items = "".join(f'([#context [#metadata((here().page(), here().position().x.pt(), here().position().y.pt())) <x>]w{i}], [], (([{"a long meaning " * (i % 7)}m], "1"),)),' for i in range(300))
+        answers = '(3mm, [#part[Key] #v(20mm)]),' * 2
+        end = '#context [#metadata(here().page()) <end>] #context [#metadata(counter(page).final().first()) <end>]'
+        code = f"#back-pages(key: [#part[Key]], answers: ({answers}), words: [#part[Words]], items: ({items}))\n{end}"
+        places = self.typst(code)
+        self.assertEqual(len(places), 300)
+        self.assertEqual(places, sorted(places))
+        self.assertEqual(places[0][0], 1)      # the page of a short key has room for the first words
+        for page in range(2, places[-1][0]):
+            self.assertEqual(len({x for p, x, _ in places if p == page}), 4)
+        self.assertEqual(len({y for p, _, y in places if p == places[-1][0] and y == min(z for q, _, z in places if q == p)}), 1)
+        self.assertEqual(self.typst(code, "<end>"), [places[-1][0]] * 2)
+
+    def test_a_heading_keeps_its_weight_for_words_with_stars(self):
+        self.assertEqual(self.typst('#let w = context [#metadata(text.weight) <x>]\n#h3[A #t[#w]]\nText #t[#w]'), ["extrabold", "semibold"])
+
+    def test_a_long_second_part_goes_below_or_gets_a_column(self):
+        """Nothing in a thing from life stands over another text, and the meaning of a word does not take the room of the text."""
+        at = '#context [#metadata((here().position().x.pt(), here().position().y.pt())) <x>]'
+        long = "a long text that needs more than one line on the page of a book " * 3
+        (x1, y1), (x2, y2), (x3, y3), (x4, y4) = self.typst(f'#real(kind: "note", title: [Note], rows: (([{at}Day], [{at}{long}], ()), ([{at}Word], [], (([{at}word], [{long}]),))))')
+        self.assertGreater(x2, x1 + 20)
+        self.assertLess(abs(x3 - x1), 3)
+        self.assertGreater(y4, y3 + 5)
+
+    def test_a_latin_font_has_no_khmer_or_hindi_sign(self):
+        """A Latin font with an empty circle would print only the circle for a vowel sign that stands alone. Baloo 2 draws the Hindi titles."""
+        code = r'#for x in (sans, display, hand) [#metadata(("\u{17c1}", "\u{1780}", "\u{93f}", "a").map(y => y.contains(x.at(0).covers))) <x>]'
+        self.assertEqual(self.typst(code), [[False, False, False, True], [False, False, True, True], [False, False, False, True]])
+
+    def test_a_mark_before_a_bracket_keeps_its_room(self):
+        """Klee One has ！ in the middle of its room, so the bracket stood on the mark."""
+        code = '#for x in (("Klee One", "LXGW WenKai GB"), ("LXGW WenKai GB", "Klee One")) { set text(font: x, lang: "en"); before-bracket(context [#metadata((text.lang, text.tracking.em)) <x>]) }'
+        self.assertEqual(self.typst(code), [["ja", 0], ["en", 0.12]])
+
+    def test_each_line_of_book_yaml_has_a_reader(self):
+        """An old or misspelled line does nothing, and nobody sees it."""
+        for folder in [*(ROOT / "books").glob("*/*/*"), *(ROOT / "tests/books").glob("*/*/*")]:
+            self.assertEqual(set(yaml.safe_load((folder / "book.yaml").read_text(encoding="utf-8"))) - check.LINES, set(), folder)
+
+    def test_a_mark_of_a_title_has_its_own_room(self):
+        """A mark above or below a letter touches neither the label above the title nor the next line of it. A title without such marks stays as it was."""
+        code = '#set par(leading: 0.3em)\n#context for x in ([O], [gà], [Ổ], [Ý], [ọ], [O\\ O], [Ọ\\ Ổ]) [#metadata(measure(big-type(20pt, x)).height.pt()) <x>]'
+        plain, same, *marks, two, far = self.typst(code)
+        self.assertAlmostEqual(same, plain)
+        self.assertGreater(min(marks), plain + 3)
+        self.assertGreater(far, two + 8)
+
+    def test_the_epub_names_the_language_of_an_instruction(self):
+        """From level B1 an instruction can be in the language that the book teaches, with no stars around it."""
+        epub = Epub(Book(ROOT / "books/en/vi/b2-1", ROOT / "pictures"))
+        self.assertIn('lang="en"', epub.x("Speak in groups. Take a short breath at each line."))
+        for text in ("Che cột bên phải rồi đọc lại.", "Sau *even though* là một câu đủ.", "Dana"):
+            self.assertEqual(epub.x(text).count("<span"), text.count("*") // 2, text)
 
     def test_contents_and_people_have_two_pages_at_most(self):
         """The people of a book stand together. In release 0.1.7 the last people of a list stood alone on a page."""
@@ -497,6 +622,11 @@ class Quotes(unittest.TestCase):
                            ("'Where's the bus?'", "‘Where’s the bus?’"), ("*'Some tea?'*", "‘Some tea?’"), ("The word 'cause' and the letter 's'.", "The word ‘cause’ and the letter ‘s’."), ("\"'Hola', he says.\"", "“‘Hola’, he says.”")):
             self.assertEqual(lesson.plain(text), good)
 
+    def test_a_quote_after_the_spanish_marks(self):
+        """A Spanish question or shout can start with a quote. The quote opens there too."""
+        for text, good in (('¿"Nos"?', "¿“Nos”?"), ('¡"Ñiiic"! ¡Oigo la puerta!', "¡“Ñiiic”! ¡Oigo la puerta!"), ("¿'Nos'?", "¿‘Nos’?"), ('*¿"Mañana"?*', "¿“Mañana”?"), ('Dijo: "¿Qué?"', "Dijo: “¿Qué?”")):
+            self.assertEqual(lesson.plain(text), good)
+
     def test_the_pdf_and_the_epub(self):
         book = Book(ROOT / "books/en/vi/a2")
         block = lesson.blocks(["::: pattern", "I | 'm going to | paint", "a | b | c", ":::"])[0]
@@ -504,6 +634,17 @@ class Quotes(unittest.TestCase):
             text = str(writer.b_pattern(block, 9))
             self.assertIn("’m going to", text)
             self.assertNotIn("‘", text)
+
+    def test_a_german_quote_in_a_chinese_book(self):
+        """The typesetter takes “ as the start of a Chinese quote, and a line began with the mark that closes a German one."""
+        joined, end = "\u2060“", "\u200b"
+        for text, good in (("*„Gut“* 是“好”。", f"*„Gut{joined}{end}* 是“好”。"), ("*„Ja“*，他说“对”。", f"*„Ja{joined}*，他说“对”。"), ("„Ja“, sagt sie.", f"„Ja{joined}, sagt sie."),
+                           ("说„Nein“然后", f"说„Nein{joined}{end}然后"), ("„Er sagt ‚gut‘ dazu.“", f"„Er sagt ‚gut\u2060‘{end} dazu.{joined}"), ("“好”和‘对’，*«Sí»*，*“Oui”*", "“好”和‘对’，*«Sí»*，*“Oui”*")):
+            self.assertEqual(german(text), good)
+        chinese, english = (Writer(Book(ROOT / f"books/de/{x}/a1")) for x in ("zh", "en"))
+        self.assertIn(joined, chinese.x("*„Gut“*") + chinese.b_p(lesson.blocks(["„Gut“"])[0], 1))
+        self.assertNotIn(joined, english.x("*„Gut“*"))
+        self.assertNotIn("\u2060", chinese.x("这是“好”。"))
 
 
 class Say(unittest.TestCase):

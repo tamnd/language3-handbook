@@ -1,0 +1,32 @@
+id: ja/face-makoto-surprised
+file: face-makoto-surprised.svg
+title: 'Notionists: Kikuchi Makoto'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a hat
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Kikuchi Makoto: a thin farmer of 67 with a straw hat, very short grey hair and a work shirt, who is very polite. The face is surprised.'
+  vi: 'Hình vẽ nét Kikuchi Makoto: bác nông dân gầy 67 tuổi, đội nón rơm, tóc bạc rất ngắn, mặc áo lao động, rất lễ phép. Vẻ mặt ngạc nhiên.'
+  zh: Kikuchi Makoto（线条画）：六十七岁的瘦农民，戴草帽，灰白头发很短，穿工作衬衫，非常客气。表情惊讶。
+people: 'no'
+language: ja
+role: face
+mood: surprised
+options:
+  hair: '60'
+  body: '25'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: e44adbdc93119318350ea1da75ab3077f1632e510370cef25e11a12c6c5bc17b
+retrieved: '2027-01-01'
