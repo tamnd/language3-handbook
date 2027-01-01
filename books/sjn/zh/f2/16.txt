@@ -130,6 +130,7 @@ Open a word on Eldamo.… => 在Eldamo上打开一个词。说说它出现在哪
 *and, ann*
 say that I was wrong => 说自己错了
 Twelve cups are dirty.… => 十二个杯子脏了。Nora洗，Carys擦，两个人各缺一个词。
+*Ety: 1930s* => Ety：1930年代
 *ANN, "long"* => ANN，“长”
 *1930s, his list: ann* => 1930年代，他的词表：ann
 *1959, Parma 17, page 40: ann, and* => 1959年，Parma 17，第40页：ann, and

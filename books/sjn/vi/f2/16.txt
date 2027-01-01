@@ -130,6 +130,7 @@ Open a word on Eldamo.… => Mở một từ trên Eldamo. Nói xem nó ở ch�
 *and, ann*
 say that I was wrong => nói rằng mình đã sai
 Twelve cups are dirty.… => Mười hai cái tách bẩn. Nora rửa, Carys lau, và người nào cũng thiếu một từ.
+*Ety: 1930s* => Ety: những năm 1930
 *ANN, "long"* => ANN, “dài”
 *1930s, his list: ann* => Những năm 1930, danh sách của ông: ann
 *1959, Parma 17, page 40: ann, and* => 1959, Parma 17, trang 40: ann, and
