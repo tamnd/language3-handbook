@@ -1,0 +1,29 @@
+name: hi-from-vi-f2
+target: hi
+learner: vi
+level: F2
+own_name: हिंदी
+title: Tiếng Hindi cho người Việt
+subtitle: Ai bán con phố?
+state: draft
+cover: cover
+narrator: naina
+people:
+  tara: {name: तारा, age: 22, voice: f1, about: "Cô từ Leicester sang hai mươi ngày và vẽ hai mươi tấm biển. Giờ cô đọc giỏi, mà lại đọc nhanh quá: cô đọc ra cái mình đang chờ. Cô xin ở lại thêm một tuần."}
+  nana: {name: नाना, age: 73, voice: m2, about: "Ông ngoại của Tara, thợ vẽ biển của cả phố. Hôm qua ông cưới vợ. Với ai ông cũng nói *बाद में*, “để sau”, trừ bà Naina."}
+  naina: {name: नैना, age: 66, voice: f3, about: "Tháng này bà học đọc tiếng Hindi, từng chữ cái một. Khi bà nói *ठीक है*, “được rồi”, là bà biết chuyện gì đấy."}
+  bablu: {name: बबलू, age: 24, voice: m1, about: "Anh pha trà, và anh pha cả tin tức. Có khi tin của anh thành thật, vì anh kể hay quá."}
+  munna: {name: मुन्ना, age: 45, voice: m3, about: "Chú bán xoài. Ai hỏi gì, chú cũng tưởng người ta hỏi về xoài."}
+  darzii: {name: दर्ज़ी, age: 60, voice: m3, about: "Ông thợ may. Cái gì mai cũng xong."}
+  station: {name: स्टेशन, age: 40, voice: f2, about: "Giọng nói trên cao ở sân ga. Từ quan trọng thì nó chỉ nói một lần."}
+  daakiyaa: {name: डाकिया, age: 50, voice: m2, about: "Bác đưa thư. Túi bác thì đầy, giờ thì không có."}
+  pinku: {name: पिंकू, age: 30, voice: m3, about: "Anh in nhanh, hứa nhanh, và không đọc những gì mình in. Anh lễ phép, và làm việc rất nhiều."}
+  plumber: {name: प्लंबर, age: 58, voice: m2, about: "Em họ của ông thợ may, chuyên sửa vòi nước. Mai bác đến, còn đồ nghề của bác thì ngày kia."}
+  afsar: {name: अफ़सर, age: 57, voice: m2, about: "Ông ngồi bàn giấy trong một văn phòng, và ngồi trong hai hàng chữ. Ông mê đơn từ ba bản, và mê đồ ngọt hơn nữa."}
+  director: {name: डायरेक्टर, age: 45, voice: f2, about: "Chị làm phim về những con phố cũ, và chị hô *कट!* cả trong bữa trưa."}
+  hero: {name: हीरो, age: 32, voice: m3, about: "Ai cũng biết mặt anh. Anh chỉ sợ đúng một thứ, và nó treo ngay trên đầu phố."}
+  sunaar: {name: सुनार, age: 50, voice: m3, about: "Ông thợ kim hoàn. Tủ kính của ông đẹp nhất phố, và nó sẽ vỡ."}
+  doctor: {name: डॉक्टर, age: 45, voice: f2, about: "Bác sĩ giỏi. Chữ bác sĩ thì không ai đọc nổi, nên giờ cô y tá viết thay."}
+  ajnabii: {name: अजनबी, age: 55, voice: m2, about: "Người lạ đi giày trắng. Cái gì ông cũng hỏi giá, mà chẳng bao giờ tự nói ra một con số."}
+  maa: {name: माँ, age: 50, voice: f2, about: "Mẹ của Tara, ở Leicester. Bà và ông ngoại nói chuyện điện thoại rất lịch sự, và người nọ chờ người kia nói thẳng."}
+  kulii: {name: कुली, age: 48, voice: m3, about: "Bác khuân vác. Bác xách hành lý, và nghe hết chuyện trên sân ga. Điều cả nhà không nói, bác nói to lên."}
