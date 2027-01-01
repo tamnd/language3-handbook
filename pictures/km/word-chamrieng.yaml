@@ -1,0 +1,23 @@
+id: km/word-chamrieng
+file: word-chamrieng.svg
+title: 'Phosphor: music-notes'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: music notes.'
+  vi: 'Biểu tượng: nốt nhạc.'
+  zh: 图标：音符。
+people: 'no'
+language: km
+role: icon
+sha256: 71de1f1f40c33c85e2df977231b9d2f4ab39345ba2f218d4a9c63bf85f9f77f7
+retrieved: '2027-01-01'

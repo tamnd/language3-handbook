@@ -1,0 +1,23 @@
+id: km/word-chrieng
+file: word-chrieng.svg
+title: 'Phosphor: microphone-stage'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a microphone.'
+  vi: 'Biểu tượng: một chiếc micrô.'
+  zh: 图标：麦克风。
+people: 'no'
+language: km
+role: icon
+sha256: 31ecc6604795884baf72d7691165a685b53b85b089e9d68475516a8872e94aa5
+retrieved: '2027-01-01'
