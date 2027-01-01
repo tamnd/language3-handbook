@@ -1,0 +1,26 @@
+name: it-from-zh-a2
+target: it
+learner: zh
+level: A2
+own_name: Italiano
+title: 写给中文读者的意大利语
+subtitle: 谁见过她？
+state: draft
+cover: cover
+# The voices speak clear standard Italian. Nobody speaks dialect. The count speaks as one learns it on the stage.
+narrator: carmela
+about: "本书教今天全意大利通用的意大利语。只属于南方的说法，书里会注明。莱切、巴里、普拉托和“Futuro 今晚放映”里的电影都是真的。小镇 Acquasecca、镇上的电影院、1987 年的那部侦探片和所有人物都是虚构的。"
+people:
+  wen: {name: Wen, age: 26, voice: f2, about: "名字写作“文”，温州人。从新年起，她真的当上了 Futuro 电影院的经理。她见什么都要数，数完记进本子。别人的事，她决定得很快。"}
+  carmela: {name: Carmela, age: 58, voice: f3, about: "电影院是她的，咖啡吧也是她的。什么电影她都看哭，还说那是过敏。她说“马上”的时候，请看一眼钟。"}
+  vito: {name: Vito, age: 68, voice: m1, about: "理发师。问他今天的事，他讲昨天的故事。他那把好剪刀，从 1987 年找到现在。"}
+  rocco: {name: Rocco, age: 69, voice: m2, about: "放映员。过了三十九年，他从放映室里下来了。他先认定谁是坏人，再去找证据。"}
+  nico: {name: Nico, age: 11, voice: f1, about: "Carmela 的侄子，管爆米花，见什么都用手机拍。他现在会保守秘密了，保守得很大声。"}
+  signora: {name: La signora, age: 63, voice: f3, about: "Futuro 的老观众，打一把红伞，那把伞原先不是她的。她不知道的事，也会讲给你听。"}
+  farmacista: {name: La farmacista, age: 41, voice: f4, about: "在广场边的药店工作。她妹妹不是 Rosa。这句话，她现在天天都得说。"}
+  commessa: {name: La commessa, age: 30, voice: f4, about: "在莱切卖大衣。谁是经理，她一眼就看得出来，不过有人问她才说。"}
+  conte: {name: Il conte, age: 84, voice: m3, about: "演员 Aldo Neri。他在三十二部电影里死过，每一次都记得。名字，他一个也不记得。"}
+  portiere: {name: Il portiere, age: 52, voice: m1, about: "在巴里一家小旅馆管钥匙。他见谁都要看证件，钥匙从来没丢过一把。"}
+  controllore: {name: Il controllore, age: 45, voice: m2, about: "在开往莱切的火车上查票。不管晚点多久，他都说十分钟。"}
+  sconti: {name: Sconti, age: 45, voice: m2, about: "带卷尺的工程师。他什么都要拿来比一比，再在旁边写上价钱。"}
+  madre: {name: Lin Mei, age: 52, voice: f3, about: "Wen 的妈妈，住在普拉托，也爱数数。她骄傲过一位并不存在的女经理，现在骄傲的是一位真的。"}

@@ -38,3 +38,5 @@ people:
   reporter: {name: 记者 jìzhě, voice: f2}
   official: {name: 办公室的人 bàngōngshì de rén, voice: m1}
   oldman: {name: 关爷爷 Guān yéye, voice: m2}
+  conductor: {name: 列车员 lièchēyuán, voice: f1}
+  girl: {name: 女孩 nǚhái, voice: f2}
