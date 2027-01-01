@@ -1,0 +1,33 @@
+id: en/body-diane
+file: body-diane.svg
+title: 'Notionists: Diane'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a photo; brows moved up
+width: 1328
+height: 1430
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Diane: a woman of 71 with wavy white hair, round glasses, an open cardigan and an old photo that she does not let go of.'
+  vi: 'Hình vẽ nét Diane: người phụ nữ 71 tuổi, tóc bạc gợn sóng, đeo kính tròn, áo len mở cúc, cầm tấm ảnh cũ không chịu buông.'
+  zh: Diane（线条画）：七十一岁的女人，白色波浪发，戴圆眼镜，穿开襟毛衣，紧紧拿着一张老照片。
+people: 'no'
+language: en
+role: body
+mood: normal
+options:
+  hair: '37'
+  body: '06'
+  nose: '05'
+  brows: '13'
+  eyes: '05'
+  lips: '22'
+  glasses: '11'
+sha256: fc9e1b2c5cc02c59539e3497487e0ebaa56059531c49f1260cf14e3fc715395d
+retrieved: '2027-01-01'
