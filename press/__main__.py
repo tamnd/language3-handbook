@@ -19,12 +19,12 @@ HERE = pathlib.Path(__file__).parent
 FACES = {"sans-400.ttf": "SourceSans3-Regular.ttf", "sans-700.ttf": "SourceSans3-Bold.ttf", "title.ttf": "Baloo2-ExtraBold.ttf"}
 
 
-def small_fonts(folder, target):
+def small_fonts(folder, *targets):
     """A function that gives the fonts with only the signs of a text. Hindi and Khmer have fonts of their own, because many readers draw these signs badly or not at all."""
     def make(text):
         from fontTools import subset
         out = {}
-        for name, source in (FACES | OWN.get(target, {})).items():
+        for name, source in (FACES | {n: x for t in targets for n, x in OWN.get(t, {}).items()}).items():
             options = subset.Options(layout_features=["*"], notdef_outline=True, recalc_timestamp=False)
             font = subset.load_font(folder / source, options)
             s = subset.Subsetter(options)

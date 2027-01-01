@@ -1,0 +1,17 @@
+name: zh-from-vi-b1-1
+learner: vi
+title: Tiếng Trung cho người Việt
+subtitle: "Trả lại"
+about: "Từ cuốn này, trang sách hỏi bạn bằng tiếng Trung. Từ nào bạn chưa thể biết thì nghĩa nằm ngay bên cạnh. Pinyin chỉ đứng trên một từ trong hai bài đầu tiên có từ ấy, tính chung tất cả các cuốn. Biển hiệu, tin nhắn, giấy nhắn và lời trong bài nghe thì không có pinyin. Bảng từ ở cuối sách ghi cách đọc của mọi từ mới. Con thuyền, những tờ giấy và các nhân vật là do chúng tôi nghĩ ra."
+people:
+  xiaomei: {about: "Cô có một tiệm phở ở Quảng Châu. Cô đã học được cách nhờ người khác giúp, và giờ cô muốn giúp tất cả mọi người, kể cả người chẳng nhờ."}
+  xiaolan: {about: "Chị trông tiệm của gia đình ở Nam Ninh. Chị đã ngỏ lời cưới Tom. Chị nghĩ bạn bè với nhau thì không tính toán."}
+  tom: {about: "Anh dạy tiếng Anh ở Nam Ninh. Anh trả lời đồng ý bằng tiếng Trung, và anh hiểu rõ câu hỏi."}
+  wu: {about: "Bà nấu ăn trên thuyền bốn mươi năm. Chuyện gì không muốn kể thì bà bảo là quên rồi."}
+  wang: {about: "Ai nói gì chú cũng sửa. Nợ là nợ, chú bảo thế, và chú đưa ngay con số cho bạn xem."}
+  aming: {about: "Anh giao đồ ăn và quay video. Lúc nào anh cũng trễ, nhưng năm nay có người ở xa đã nhận ra anh giỏi đến đâu."}
+  chen: {about: "Mẹ của A Minh. Chuyện gì sắp xảy ra ở Nam Ninh, dì biết trước khi nó xảy ra."}
+  landlord: {about: "Ông là chủ toà nhà ở phố 老船街. Ông mua linh kiện thang máy ba lần, và cả ba lần đều mua nhầm."}
+  linmei: {about: "Cô sinh viên người Mỹ. Cô viết về những người sống trên sông. Cô hỏi rất nhiều, và cô phải học lúc nào nên thôi."}
+  father: {about: "Bố của hai chị em. Ông ít nói, và điều ông không nói ra mới là phần quan trọng nhất."}
+  peter: {about: "Em trai của bà Susan. Ông không biết tiếng Trung, và không biết rằng cái bát không cũng là một câu hỏi."}
