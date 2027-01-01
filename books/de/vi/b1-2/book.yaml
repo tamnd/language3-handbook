@@ -1,0 +1,28 @@
+name: de-from-vi-b1-2
+target: de
+learner: vi
+level: B1
+own_name: Deutsch
+title: Tiếng Đức cho người Việt
+subtitle: Bis Mai
+state: draft
+cover: cover
+# The voices speak the standard German of Germany. Lotte has lived in Vienna for 36 years, and Ueli comes from Zurich. A voice made for Germany does not play them.
+narrator: jana
+about: "Câu chuyện tiếp tục, hai tháng sau cuốn trước. Lindenau, phía tây Leipzig, là có thật. Tiệm bánh, phố Mondgasse và mọi nhân vật là do chúng tôi nghĩ ra."
+people:
+  mai: {name: Mai, age: 24, voice: f1, about: "Mai quê ở Hải Phòng, đang học nghề làm bánh. Bây giờ Mai chuyển lời không sót một chữ. Chỉ thiếu một câu hỏi, và Mai biết điều đó."}
+  schulz: {name: Helga, age: 80, voice: f4, about: "Helga Schulz đứng đầu xưởng bánh, trong một năm. Bà thích nói nửa câu rồi ngắm mặt mọi người."}
+  lotte: {name: Lotte, age: 80, voice: f5, about: "Lotte Lindner từ Viên ở lại thêm ít lâu. Bà nói thế từ tháng tư."}
+  jana: {name: Jana, age: 41, voice: f2, about: "Chị là chủ tiệm bánh. Chị lên kế hoạch rất giỏi, kể cả cho những việc chẳng ai nói với chị."}
+  emil: {name: Emil, age: 9, voice: m3, about: "Con trai chị Jana. Cậu hỏi."}
+  kowalski: {name: Herr Kowalski, age: 65, voice: m1, about: "Bác từng là thợ cả ở đây, người Poznań, Ba Lan. Bây giờ bác là khách quen và có thời gian. Bạn hỏi gì, bác trả lời đúng điều ấy."}
+  amara: {name: Amara, age: 33, voice: f3, about: "Cô y tá người Enugu, Nigeria. Bây giờ cô làm ban ngày, và ban đêm cô muốn được ngủ."}
+  ionut: {name: Ionuț, age: 52, voice: m2, about: "Chú thợ xây người Sibiu, Romania. Chú tưởng điều gì chú biết thì ai cũng biết."}
+  tarek: {name: Tarek, age: 26, voice: m4, about: "Tarek Nasser, người Halle. Anh lái xe cho tiệm bánh, và thỉnh thoảng đùa quá một câu."}
+  brandt: {name: Herr Brandt, age: 72, voice: m2, about: "Ông là chủ nhà, và chủ của bốn mươi cây xương rồng. Ông viết thư dài, và bây giờ đã có người đọc."}
+  ueli: {name: Ueli, age: 70, voice: m1, about: "Ông người Zürich, ở Viên đã lâu. Ông tưới cây cho Lotte, và không ai trong cuốn sách này lịch sự bằng ông."}
+  nguyen: {name: Frau Nguyen, age: 51, voice: f3, about: "Mẹ của Mai, ở Hải Phòng. Bà cười, và bà bảo bà quên mất một chuyện."}
+  berger: {name: Frau Berger, age: 77, voice: f3, about: "Từ cửa sổ nhà mình, cái gì bà cũng thấy. Bà vừa bắt đầu kể thì có người mời bà ăn bánh ngọt."}
+  makler: {name: Der Makler, age: 46, voice: m2, about: "Anh làm môi giới nhà đất. Căn hộ nào anh cũng có sẵn một tính từ thật đẹp."}
+  beamtin: {name: Die Beamtin, age: 50, voice: f2, about: "Bà ngồi ở quầy số bốn của cơ quan. Câu hỏi nào bà cũng có một tờ đơn."}
