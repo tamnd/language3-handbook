@@ -1,1 +1,0 @@
-- Fixed: the check of the editions finds all cells that stay in the base language. Before, it did not see the second part of a line in `say`, the meaning in an example of a sign, a meaning in brackets in a text that the book teaches, short captions and titles, and words with an apostrophe, as *let's*.
