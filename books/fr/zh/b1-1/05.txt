@@ -1,0 +1,60 @@
+Doubt, and give a good… => 表示怀疑，给两边都找出好理由
+say how sure you are => 说自己有多大把握
+discuss an offer => 商量别人出的价钱
+give good reasons for… => 给两边都说出好理由
+You (*tu*) must wait here! => 你（*tu*）得在这儿等！
+Ask Hugo politely to… => 客气地请 Hugo 把这个翻译一下。
+You want a proof. => 你要证据。问问朋友有没有。
+What does this sign… => 这个符号像什么？像一个数字。
+a doubt => 疑问
+hold => 拿
+glasses => 眼镜
+be worth => 值（多少钱）
+put a value on => 估价
+an offer => 出的价，报价
+the value => 价值
+to put a value on;… => 估价；认为
+a sum of money => 一笔钱
+a fortune => 一大笔钱，巨款
+a cheque => 支票
+(duh-VEE) => (de-VI)
+a price before the work => 动工前的报价单
+an expert => 专家
+a collector => 收藏家
+careful => 谨慎，小心
+to hesitate => 犹豫
+to convince => 说服
+certain => 肯定的，有把握的
+possible => 可能的
+impossible => 不可能的
+a drop => 一滴
+I don't think that => 我不觉得
+it => 这
+is => 是
+Greek => 希腊文
+Sure: *Je pense que… => 有把握：*Je pense que c'est bon.* 没把握：*Je ne pense pas que ce soit bon.*
+Start with *Je ne pense… => 用 *Je ne pense pas que* 开头。
+a quote => 报价单
+the winter => 冬天
+Doubt is slow and goes up. => 怀疑的时候说得慢，声音往上走。
+smile => 微笑
+because of => 因为
+lift => 抬起
+an umbrella => 雨伞
+I don't think that the… => 我不觉得这个数目对。（*juste*）
+It's possible that… => 他可能会给我们出个价。
+He said that he was… => 他说他有把握。
+Not a step, not a drop => 一步也不走，一滴也没有
+_Pas_ was once a real… => _Pas_ 从前真的是一步：“我一步也不走”。也有人说 _goutte_，一滴，或者 _point_，一点。_Point de doute_ 听起来又老派又神气。
+say that I doubt it => 说我怀疑
+say that it may be so => 说有这个可能
+give a reason for each side => 给每一边找一个理由
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Il est possible venir demain.
+yes: Il est possible qu'il vienne demain.
+why: 中文说“他可能来”。这里第一个 *il* 不是“他”，谁也不是。“他”在 *que* 后面才出现。
+:::
