@@ -61,3 +61,5 @@ face-attenta: {show: "a drawn woman of 28 in the dress of Rome in 1493, her fing
 face-promptus: {show: "a drawn young map maker of 25 with ink on his cheek and a pen behind his ear", search: [drawing]}
 face-cautus: {show: "a drawn printer of 52 in an apron of 1524, a metal letter held close to his eye, a worried look", search: [drawing]}
 face-prisca: {show: "a drawn woman of 47 with a linen cap of 1524, a pile of paper on her arm and a very small smile", search: [drawing]}
+face-lucida: {show: "a drawn girl of 16 in the dress of Padua in 1610, a round lens in front of one eye, which looks very large", search: [drawing]}
+face-obscurus: {show: "a drawn lens maker of 58 with a short grey beard and a cap, an olive between two fingers", search: [drawing]}

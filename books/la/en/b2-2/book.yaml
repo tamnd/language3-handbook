@@ -31,3 +31,5 @@ people:
   promptus: {name: Prōmptus, age: 25, voice: m1, about: "He draws maps. His name means ready, and his pen always is. Then somebody asks him a question."}
   cautus: {name: Cautus, age: 52, voice: m2, about: "He prints books in Basel. His name means careful. He corrects everything, and some of it was wrong."}
   prisca: {name: Prisca, age: 47, voice: f3, about: "She is married to a printer. Her name means old-fashioned. She has carried paper for twenty years and read all of it."}
+  lucida: {name: Lūcida, age: 16, voice: f1, about: "Her name means clear. Her sentences are not, but her eyes are good and she has time."}
+  obscurus: {name: Obscūrus, age: 58, voice: m2, about: "He grinds glass in Padua. His name means dark and unclear. He can explain anything with olives."}
