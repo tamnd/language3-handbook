@@ -1,3 +1,4 @@
 - Added: Unit 1 of the second Vietnamese B2 book for English speakers: a novel without a cover, *biết là ... mà vẫn*, a letter that asks for something hard, and a promise that lasts until noon.
 - Added: Unit 2 of the second Vietnamese B2 book for English speakers: *phải chi ... thì đã*, a page of the novel with notes in pencil, and a shoelace on a sandal.
 - Added: Unit 3 of the second Vietnamese B2 book for English speakers: *tới nay vẫn chưa rõ*, a broadcast about two bundles of paper that went through a war, and a caller who never calls.
+- Added: Unit 4 of the second Vietnamese B2 book for English speakers: *không hẳn là ... mà gần với*, seven drafts for the word *nhà*, two different *bản*, and a building that has a fever.
