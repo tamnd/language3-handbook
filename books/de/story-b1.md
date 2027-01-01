@@ -1,6 +1,6 @@
 # The third German book: Gut aufgehoben
 
-This is the plan of the first book of level B1: 18 units for a reader who has finished *Zu wenig Salz*. Units 1 to 12 are written. The place, the kind of German, the three signs and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
+This is the plan of the first book of level B1: 18 units for a reader who has finished *Zu wenig Salz*. All 18 units are written. The place, the kind of German, the three signs and the people in [story.md](story.md) stay, and so does all that [story-a2.md](story-a2.md) has fixed. If a unit changes something, change this file too.
 
 Level B1 has 36 units in two books, `b1-1`, *Gut aufgehoben*, and `b1-2`, which has no title yet. This file plans only `b1-1`. The last section says what is left for `b1-2`.
 
@@ -36,6 +36,7 @@ In the first book people did not ask. In the second one they were sure. In this 
 | 11 | Lotte | *Darin wurde etwas versteckt.* | She hid it. |
 | 12 | Frau Wendt | *Die alten Akten wurden alle aufgehoben.* | She has kept them herself, box after box, when others wanted to throw them out. |
 | 13 | Emil | *Im Radio wurde ein Preis versprochen.* | He promised it. |
+| 14 | Mai | *Das wurde nicht erwähnt.* | She knew it and did not say it. |
 
 **Herr Kowalski never lies**, and this is his way to show it: he always says the *von*. *Die Brötchen wurden verbrannt. Von mir.* In unit 2 he stands at the oven and says *Das haben Sie nicht gefragt*, and nobody asks him.
 
@@ -166,7 +167,7 @@ The story runs from Monday 30 March to Monday 22 June. Units 6, 12 and 18 review
 
 The cast keeps its voices: Mai f1, Jana f2, Amara f3, Helga f4, Lotte f5, Herr Kowalski m1, Ionuț and Herr Brandt m2, Emil m3. Helga and Lotte speak with each other in many units, so these two must be easy to tell apart. Tarek needs a fourth male voice. If there is none, he takes m2 and is never in one talk with Ionuț or Herr Brandt. Frau Wendt takes f2 and speaks only with Mai. Doktor Yılmaz takes f4, and Nele f3. The audio tool has no German voices yet. A voice made for the German of Germany must not play Vienna or Zurich.
 
-New faces: Tarek, Hanna, Hannes, the man at the ticket desk (m1, only in unit 7), Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele.
+New faces: Tarek, Hanna, Hannes, the man at the ticket desk (m1, only in unit 7), Herr Brandt, Frau Wendt, Doktor Yılmaz, Nele, Herr Falk (m2, only in unit 15). Ueli has m1.
 
 ## What units 1 to 6 fixed for the later units
 
@@ -192,6 +193,15 @@ New faces: Tarek, Hanna, Hannes, the man at the ticket desk (m1, only in unit 7)
 - So Mai knows of the loaf, the examination and the call. Helga does not know that the loaf holds anything. Lotte does not know that Mai sold it. Jana does not yet know that Helga is no master, and she must hear it in unit 14 at the latest.
 - The words that lie: *umfahren* has both lives in the story of unit 7. *Durchfallen* has only "to fail" in unit 10, and its other life is free for a joke.
 
+## What units 13 to 18 fixed for the second book
+
+- **Unit 13, Saturday 30 May.** Emil promised *einen Preis* on the radio of Nele, and nobody knew of it. Thirty-one people stood at the door at eleven, in the rain. A brick won, and Ionuț defended it. The prize is rolls for one year, from Jana. Herr Brandt heard the item in the evening and began a letter.
+- **Unit 14, Monday 1 June.** All voted: three for advertising, three for complaining, and Herr Kowalski for butter. Mai knew the disadvantage and did not say it. Ueli asked what Helga wants. Jana knows since this day that Helga is no master. Without a master there is no loan.
+- **Unit 15, Friday 5 June.** Three applied: Herr Falk with his app, a man who wants to sleep at night, and Frau Ritter, who was good and wanted to work without Mai. Jana wrote no. The H is for Hubert.
+- **Unit 16, Wednesday 10 June.** The loaf stood under glass between cactus 20 and 21. Jana wrote *Für immer* under the contract for the Friday loaf. Frau Wendt keeps the files behind her own chair. The copy goes only to the person herself, with a proof of who she is. Mai carried the loaf home, and something like paper moved in it.
+- **Unit 17, night of Friday 19 June.** Each one said it with *ich*. Lotte opened the letter and hid it, *damit du mitkommst*. She has not said what is in it. Helga saw the loaf on the first evening and waited. She has carried the application for the copy in her pocket for nine days. *Kannst du mir verzeihen?* *Frag mich, wenn das Brot fertig ist.*
+- **Unit 18, Sunday 21 and Monday 22 June.** Helga let the loaf fall. The letter has the date 11 May 1990 and the number 42, and it says *bestanden*. Lotte asked again in the evening, and the answer was *Bleib doch.* Herr Kowalski is a regular now and has given the scraper back to Mai. Helga leads the bakehouse for one year, as he did 34 years ago. Number 43 is a new loaf of salt dough by Helga and Lotte. The last line of the book asks: *Helga hat für ein Jahr unterschrieben. Und dann?*
+
 ## Sources, opened in December 2026 and January 2027
 
 - ***Aufheben***: DWDS, [aufheben](https://www.dwds.de/wb/aufheben?o=aufheben), gives to lift or pick up, to abolish or declare void, and to keep. *Gut aufgehoben*, safe and in good hands, is colloquial: [aufgehoben](https://www.dwds.de/wb/aufgehoben). *Kein großes Aufheben*: [Aufheben](https://www.dwds.de/wb/Aufheben). The proverb: [aufgeschoben ist nicht aufgehoben](https://www.dwds.de/wb/aufgeschoben%20ist%20nicht%20aufgehoben). *Umfahren*: [umfahren](https://www.dwds.de/wb/umfahren).
@@ -204,6 +214,7 @@ New faces: Tarek, Hanna, Hannes, the man at the ticket desk (m1, only in unit 7)
 - **Found things**: Wikipedia, [Fundbüro](https://de.wikipedia.org/wiki/Fundbüro), if unit 2 or 5 needs an office for them.
 - **Units 1 to 6**: Wikipedia, [Präteritum](https://de.wikipedia.org/wiki/Präteritum), [Fahrradhelm](https://de.wikipedia.org/wiki/Fahrradhelm), [Foodsharing.de](https://de.wikipedia.org/wiki/Foodsharing.de) and [Grußformel](https://de.wikipedia.org/wiki/Grußformel_%28Korrespondenz%29).
 - **Units 7 to 12**: Wikipedia, [Heimweh](https://de.wikipedia.org/wiki/Heimweh), [Wilhelm Conrad Röntgen](https://de.wikipedia.org/wiki/Wilhelm_Conrad_Röntgen), [Handwerksmeister](https://de.wikipedia.org/wiki/Handwerksmeister), [Dreikönigskuchen](https://de.wikipedia.org/wiki/Dreikönigskuchen) and [Deutsche Buchstabiertafel](https://de.wikipedia.org/wiki/Deutsche_Buchstabiertafel). DWDS, [durchfallen](https://www.dwds.de/wb/durchfallen). For *unverzüglich*: Bürgerliches Gesetzbuch, [§ 121](https://www.gesetze-im-internet.de/bgb/__121.html). For the back: gesundheitsinformation.de, [Bandscheiben-Operationen](https://www.gesundheitsinformation.de/bandscheiben-operationen.html) and its pages on a slipped disc and on treatment without an operation.
+- **Units 13 to 18**: Wikipedia, [Rundfunkbeitrag](https://de.wikipedia.org/wiki/Rundfunkbeitrag), [Arbeitszeugnis](https://de.wikipedia.org/wiki/Arbeitszeugnis), [Carl Spitzweg](https://de.wikipedia.org/wiki/Carl_Spitzweg) and [Brot und Salz](https://de.wikipedia.org/wiki/Brot_und_Salz). DWDS, [Schuld](https://www.dwds.de/wb/Schuld), [Aufheben](https://www.dwds.de/wb/Aufheben) and [entschuldigen](https://www.dwds.de/wb/etymwb/entschuldigen).
 
 ## To check before writing
 
