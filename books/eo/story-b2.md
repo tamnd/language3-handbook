@@ -115,7 +115,7 @@ The way of the card: 1952 Leeds, 1953 Prague, 1955 Leipzig, 1958 to 1961 Budapes
 
 - **Hana**, 85, Brno. She worked on the railway. She says little, and each sentence is finished.
 - **Duarte**, 83, Lisbon. He was a radio man at the harbour. He talks long and laughs at his own stories.
-- **Signe**, 66, was alone for five winters in a weather station on a Norwegian island. "Neniu malpermesis ĝin. Estis nur neniu alia."
+- **Signe**, 66, was alone for six winters in a weather station on a Norwegian island. "Neniu malpermesis ĝin. Estis nur neniu alia."
 - **The engraver** in Leeds, who needs one letter before Friday, and **Noa**, 22, a guest in Potsdam who uses *ri*. They speak only in the reading texts.
 - **The night nurse** comes to Edith each Monday and learns. Until the end he is one person among others. The narrator never points at him.
 
@@ -140,6 +140,10 @@ The way of the card: 1952 Leeds, 1953 Prague, 1955 Leipzig, 1958 to 1961 Budapes
 | **4. Ĉu oni rajtas serĉi?** | November. A machine that finds everybody. Edith is against it, Walter is for it: nobody looked for him for fifty years, and that was not good either. | *serĉata* and *trovita*: *ŝi volas esti trovita, sed ne serĉata* | ata-ita, debate, hear-argument |
 | **5. La linioj de januaro** | End of November. Walter reads 79 lines aloud, like a novel. | sayings of the body: *teni la langon en la buŝo* | read-prose, idioms, explain |
 | **6. Tri fojojn unu** (review, test) | Sunday 15 December. The open call on the radio of Kofi. | units 1 to 5 | hear-media, bridge, sum-up |
+
+What the units 5 and 6 added for the next writer: Hana had the card from Ilona and put it into a book on mushrooms (tea stain on page 50). Duarte found the book on a table at the harbour in January 1969 and gave the card on in 1973 to somebody with a large suitcase. Signe had it from a fisherman and gave it to the captain in 1999, after she had married the cook. Edith knew the line of 1980 ("Ĉu iu legas tion? Ne respondu.") for fifty years and now wrote *Jes* below it. In 1984 somebody had a daughter. Her name is open.
+
+**The real number after units 1 to 6:** 20 words in the lists of each unit, and with the glosses about 23 new ones in a unit.
 
 ### Units 7 to 18, a sketch
 
@@ -179,7 +183,7 @@ Kate f1, Helen f2, Ana and Ama f2, Mei, Lena, Iara and Priya f3, Edith and Rozo 
 
 ## Faces
 
-*Tibor* and *Grant* have no drawing yet. They stand in `pictures/eo/wanted.yaml`.
+*Tibor* and *Grant* have no drawing yet. They stand in `pictures/eo/wanted.yaml`, with *Hana*, *Duarte* and *Signe*.
 
 ## To check before writing
 

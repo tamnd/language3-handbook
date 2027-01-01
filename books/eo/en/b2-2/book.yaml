@@ -24,4 +24,4 @@ people:
   tibor: {name: Tibor, age: 52, voice: m2, about: "He lives in Budapest with 41,000 cards in shoe boxes, and they are a dictionary. His aunt taught him the language when he was nine."}
   hana: {name: Hana, age: 85, voice: f4, about: "She lives in Brno and worked on the railway. She says little, and each sentence is finished."}
   duarte: {name: Duarte, age: 83, voice: m4, about: "He was a radio man at the harbour of Lisbon. He talks long, and he laughs at his own stories."}
-  signe: {name: Signe, age: 66, voice: f3, about: "She was alone for five winters in a weather station on a Norwegian island."}
+  signe: {name: Signe, age: 66, voice: f3, about: "She was alone for six winters in a weather station on a Norwegian island."}
