@@ -320,15 +320,15 @@
   let stands = people != ()
   place(top + left, rect(width: W, height: H, fill: color))
   place(bottom + center, dy: 40mm, circle(radius: 96mm, fill: pale(color, 78%)))
-  if stands { place(bottom + center, context { let wide = measure(close-crowd(people, 152mm, gap: gap)).width; close-crowd(people, 152mm * calc.min(1, (W - 8mm) / wide), gap: gap) }) }
+  if stands { place(bottom + center, context { let wide = measure(close-crowd(people, 142mm, gap: gap)).width; close-crowd(people, 142mm * calc.min(1, (W - 8mm) / wide), gap: gap) }) }
   else if level != "" { place(bottom + center, dy: -34mm, text(font: display, size: 230pt, weight: 800, fill: white, level)) }
   place(top + left, dx: L, dy: 16mm, block(width: FULL, {
     set par(leading: 0.24em, spacing: 0pt); set text(fill: white)
-    block(width: 100%, height: 19mm, {
-      place(top + left, { text(size: 16pt, weight: 700, author); v(2.8mm); text(size: 12pt)[Language 3.0] })
-      place(top + right, align(right, { if stands { text(font: display, size: 72pt, weight: 800, fill: sun, top-edge: "cap-height", level) }; if volume != "" { v(3.4mm); text(size: 14pt, weight: 700, volume) } }))
+    block(width: 100%, height: if stands { 50mm } else { 19mm }, {
+      place(top + left, { text(size: 16pt, weight: 700, author); v(2.8mm); text(size: 12pt)[Language 3.0]; if volume != "" { v(5mm); text(size: 20pt, weight: 700, fill: if stands { sun } else { white }, volume) } })
+      if stands { place(top + right, dx: 2mm, text(font: display, size: 200pt, weight: 800, fill: sun, top-edge: "cap-height", bottom-edge: "baseline", level)) }
     })
-    v(if volume != "" { 15mm } else { 11mm })
+    v(if stands { 9mm } else if volume != "" { 15mm } else { 11mm })
     fit(136pt, FULL, 80mm, x => big-type(x, fill: white, text(top-edge: "bounds", bottom-edge: "bounds", name)))
     v(9mm)
     text(size: 23pt, weight: 700, title)
