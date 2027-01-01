@@ -377,3 +377,43 @@ The new words of each unit, as they stand in the blocks:
 - **Unit 6**: la paix, un conflit, un traité, un armistice, un vainqueur, désarmer, un pacifiste, l'espoir, une illusion, naïf, lucide, s'entêter, baisser les bras, en vain, faire le bilan, un constat, une colonne, certains, d'autres, reste que, toujours est-il que.
 
 Not checked in these units: if a newspaper stays nearly white in a zinc box for ninety-one years, and if an eye used to the French of 1936 would find a word in the five articles that is too young.
+
+## What the units 7 to 12 of book two fixed
+
+The units 25 to 30 of the table are the files 07 to 12 of `b2-2`, and they are written. These points hold for the writers of the units after them:
+
+- **Dates of 2027**: Friday 8 October (Solange turns one page too many), Tuesday 19 (Madame Perrin), Friday 22 to Tuesday 26 (the film and the radio), Wednesday 27 (the town hall), Saturday 30 (the power cut, and the night when the clocks go back), Monday 1 and Tuesday 2 November.
+- **Page four**: Vy had read the headline on the first day and hoped that it would change. The corner was torn, and there was no initial. The piece with **LE LUNDI** was in Léonie's sewing box, and her needles were in it. It had stuck out of the zinc box in 1936, so she pulled, and Odette soldered. She never hid it: *Le coin, personne ne me l'a demandé.* Already in unit 7 she had given the right answer: *Évidemment qu'elle ferme. Il faut bien laver les draps.* The page hangs in the shop window now, stuck together.
+- **The shop** has lost a third of its clients. It is open from Tuesday to Saturday, from nine to six. On Tuesday 2 November nobody buys anything, and there are twenty croissants. Nobody has said what this means.
+- **The two secrets** are still closed. In unit 8 Josette says *Moi, je veux ce que tu veux*, and Vy says *Moi aussi*. In unit 12 Hélène asks Josette what she will do now, and Josette fills her glass. Unit 31 can begin from here.
+- **The offer of Lyon**: all or nothing, one Thursday a month, the transport paid by a patron. Madame Perrin needs an answer **before 31 December**. Nobody has said yes or no, so unit 33 must answer her. She looks for the press of her father, which was sold by weight in 1989 when she was seven.
+- **The list**: article six *VRAI, sauf le tram*, article seven *DOSSIER EN COURS*, page four *VRAI*.
+- **Who signed**: six, **P.**, is Paulette, who never saw the end of a film because of the last tram at ten past eleven. Seven, **G.**, is Giovanna, who had four papers with four first names and answered to all of them.
+- **Simone** wrote the review that she always wanted to write, and told the end of the film in it, for Paulette. The film and its makers are invented.
+- **Thành** wants to come for 31 December. The town hall has stamped the paper of the host, and it has gone to the consulate. The answer is open: units 34 to 36 may use it or not, but they must not forget it.
+- **The form with six names** lies in a drawer of Madame Fabre, with her own name on it, very small. She says *je* in that scene.
+- **Josette, Paul and Simone**: Josette and Paul were already married in 1985. Their child was born in April 1986, nine months after Simone had left and the songs in the evening had stopped. So Hugo is there thanks to her. The text does not say if the child was a girl or a boy.
+- **Eleven matches** lie on the table for what the mistake has given them. They do not lay the other row. Paul's chair stays empty, and nobody says so.
+- **New people**: Madame Perrin, 45, voice f2; Simone again, voice f4; Madame Fabre, 51, voice f2; Thành, 62, voice m1, so never in one talk with Riri; Serge, 41, a listener in Abidjan, voice m2; Monsieur Vidal, 48, at a consulate, voice m3.
+- **Grammar that is done**: *il se peut que, à ce qu'on dit, soi-disant* (7), the passive in the conditional, *se visite, on la fait tourner, faire l'objet de* (8), *au cours duquel, à la fin de laquelle, ce à quoi, ce sur quoi* (9), the past subjunctive after a feeling and after *la seule qui, bien que, jusqu'à ce que* (10), both kinds of the mixed *si*, *sans* with a noun, *tu aurais dû, on aurait pu* (11), *si elle se tait, c'est que...* (12).
+
+Changes to the plan: in unit 28 the other office is the **consulate** and not the prefecture, because the host asks for the *attestation d'accueil* at the town hall and the guest then sends it with the request for the visa. *L'accueil* gave its place to *accueillir*, and *un préfet*, *un choix* and *le hasard* are left out, for they are old or not needed.
+
+The sources, opened in January 2027. Each unit that gives a rule of law says that it is simplified:
+
+- **The museum** (26): the Musée de l'Imprimerie in Lyon exists, and it opened in 1964 ([museum](https://www.imprimerie.lyon.fr/en/edito/useful)). Madame Perrin, her offer and the free room are invented, and the unit says so. Public collections can hardly be sold ([Musée de France](https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_France)).
+- **The film** (27): several versions in several languages were made around 1930 ([Doublage](https://fr.wikipedia.org/wiki/Doublage)).
+- **The paper of the host** (28): asked for at the town hall, 30 euros ([Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F2191)).
+- **The hour** (29): the last Sunday of October in Europe, the first Sunday of November in Canada ([Heure d'été](https://fr.wikipedia.org/wiki/Heure_d%27%C3%A9t%C3%A9)).
+- **The Monday** (30): a custom of craftsmen in Europe until the 19th century ([Saint Lundi](https://fr.wikipedia.org/wiki/Saint_Lundi)).
+
+The new words of each unit, as they stand in the blocks:
+
+- **Unit 7**: il se peut que, à ce qu'on dit, soi-disant, alarmant, s'inquiéter (de), une prophétie, prémonitoire, une fermeture, la clientèle, fidèle, un bail, une faillite, un repreneur, liquider, mettre la clé sous la porte, un cercle vicieux, se réaliser, déserter, la fatalité, par prudence.
+- **Unit 8**: un conservateur, une collection, un inventaire, inaliénable, une subvention, un mécène, une visite guidée, entretenir, mettre en valeur, à l'abri (de), prendre la poussière, léguer, faire don (de), en bon état, faire l'objet (de), soulever, une objection, tenir compte (de), une pièce de musée, un gardien.
+- **Unit 9**: un réalisateur, un scénario, une intrigue, un personnage, un figurant, un décor, un dénouement, une critique, captivant, émouvant, invraisemblable, un cliché, un navet, un chef-d'œuvre, doubler, sous-titrer, un spectateur, à l'écran, une bande-annonce, un générique.
+- **Unit 10**: un consulat, un visa, un ressortissant, un motif, une attestation, les ressources, une démarche, s'expatrier, s'intégrer, une racine, un déracinement, natal, une frontière, se sentir chez soi, accueillir, rejeter, un intermédiaire, clandestin, à l'étranger, induire en erreur.
+- **Unit 11**: une coupure de courant, un interrupteur, une allumette, une lampe de poche, une lueur, à tâtons, un carrefour, un tournant, un détour, une brèche, une occasion, une vocation, sacrifier, ressasser, amer, renouer, tourner la page, à quoi bon, en fin de compte, une parenthèse.
+- **Unit 12**: coudre, une boîte à couture, un dé à coudre, un ourlet, un tissu, un lambeau, recoller, une lessive, un jour férié, chômé, faire le pont, un cimetière, un répit, l'angoisse, dissiper, une fausse joie, tenir debout, se dérober, se rendre à l'évidence, autrement dit.
+
+Not checked in these units: if a person who does not work in a consulate would fill in a visa form in this way in 2027, and not on a screen; if a town hall lets six people stand at one counter; and if a listener from Abidjan would say *maquis* for a place with a film on a wall.

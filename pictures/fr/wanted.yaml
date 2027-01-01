@@ -35,3 +35,5 @@ face-delmas: {show: "a drawn man of 58, French, silver hair combed back, black r
 face-yanis: {show: "a drawn man of 33, French, dark curly hair, short beard, rolled up sleeves, a pencil behind the ear, a tiny plastic person between two fingers", search: [drawing]}
 face-leonie: {show: "a drawn woman of 104, French, thin white hair, very many wrinkles, bright eyes, a blue dress, both hands on a walking stick, she looks straight at us and waits until we have finished", search: [drawing]}
 face-nora: {show: "a drawn woman of 44, French, black curly hair with one grey lock, dark blue raincoat, a rolled paper with a rising line on it, calm face, one finger up as if to say not yet", search: [drawing]}
+face-serge: {show: "a drawn man of 41, from Abidjan, short hair, orange shirt without text, a telephone at his ear, he laughs and holds up one hand as if he were telling the end of a film", search: [drawing]}
+face-vidal: {show: "a drawn man of 48, behind a desk with very high piles of files, thin moustache, grey jacket, a telephone at his ear, looks for a page that is not there", search: [drawing]}
