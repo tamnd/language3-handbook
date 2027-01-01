@@ -9,7 +9,7 @@ state: draft
 cover: cover
 # A core book: the text is in Italian only. English stands only for the meaning of a word, in a gloss and in the block mistake.
 # The voices speak clear standard Italian. Nobody speaks dialect. Never two people with one voice in one talk.
-# f1 Nico, the mayor and the geologist; f2 Wen and Ada; f3 Rosa and Carmela; f4 Teresa, Pina, the chemist and the tourist; m1 Vito; m2 Rocco, Sconti and the vigile; m3 the count.
+# f1 Nico, the mayor and the geologist; f2 Wen and Ada; f3 Rosa and Carmela; f4 Teresa, Pina, the chemist, the tourist and the researcher; m1 Vito; m2 Rocco, Sconti and the vigile; m3 the count.
 narrator: carmela
 about: "Questo è il quinto libro, e quasi tutto è in italiano: l'inglese spiega solo qualche parola. La storia comincia un mese dopo la fine di *Come si chiama?*. I luoghi, i film e le regole nelle note sono veri. Acquasecca, la sua fontana, il bando e le persone sono inventati, e il libro non dà consigli di legge."
 people:
@@ -29,3 +29,4 @@ people:
   ada: {name: Ada Colacicco, age: 70, voice: f2, about: "È in pensione. Cammina piano, ascolta molto e ha sempre le mani in tasca."}
   teresa: {name: Teresa, age: 55, voice: f4, about: "La figlia dello scrittore Giulio Vela. Legge tutto due volte, anche le carte di suo padre."}
   geologa: {name: La geologa, age: 33, voice: f1, about: "Viene da Sassari. La sua parola preferita è *circa*, e nessuno la sente mai."}
+  ricercatrice: {name: La ricercatrice, age: 46, voice: f4, about: "Una voce alla radio, da Perugia. Studia il silenzio, e ne parla per mezz'ora."}
