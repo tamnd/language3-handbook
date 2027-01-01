@@ -99,6 +99,18 @@ The word "again" marks a word of an older book that comes back and is not counte
 - **In Spain**: one line in each unit. First ideas: *el interruptor* for *el apagador* (1), *el roscón* for *la rosca* (2), *la asignatura* for *la materia* (3), *la fregona* for *el trapeador* (16).
 - **What comes back**: the lamp, the coconut, the coffee with sugar, the red pencil of Luz María, *por si acaso*, the clock at eight, the letters that nobody answers in time.
 
+## Words of book 1 to bring back
+
+These new words of `b1-1` stand in few places and do not come back before its end. A unit of `b1-2` that has room uses some of them again, in this order:
+
+- **First**: *la soledad* (16), *el letrero* and *el logro* (18). They stand only in the word list and the puzzle.
+- **7 to 9**: *aconsejar, cobarde, el riesgo, alejarse*; *enchufar, el reglamento, obedecer, el silbido*; *la inversión, ocultar, el compromiso, la conciencia, la lealtad, renunciar*.
+- **10 to 12**: *votar, la mayoría, el argumento, convencer, negociar*; *derramar, el ronquido, crujir, insoportable, rebobinar*; *el doblaje, el informe, el resumen, la hipótesis, evidente*.
+- **13 to 15**: *el relámpago, inundarse, el impermeable, el generador, desperdiciar, la escasez, el medio ambiente, renovable*; *el olfato, el tacto, distinguir, orientarse, el recorrido, la confianza, prudente*; *la antena, restaurar, la hemeroteca, el archivo*.
+- **16 to 18**: *sonrojarse, consolar, el matrimonio, la confesión, ofrecer*; *la estantería, la etiqueta, el polvo, el taller, acariciar, desenredar, asombrado*; *el carrito, la inauguración, brindar por, la audiencia*.
+
+The rule of unit 17 names three past times: *llovía, llegamos, se habían ido*. A unit of `b1-2` can show all four together, with *he ordenado*.
+
 ## Voices
 
 The voices of `b1-1` stay. *Don Eusebio* has m2, so he is never in one talk with Beto or Memo. Nora has f3, so she is never in one talk with Ofelia, Tere or Chayo. The boys and girls of her class have m2 and f1. *Señor Luna* and Fermín both have m1 and never talk in one scene.
