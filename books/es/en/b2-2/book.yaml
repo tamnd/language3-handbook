@@ -35,3 +35,9 @@ people:
   rocio: {name: Rocío, age: 42, voice: f1, about: "Actriz de Madrid. Hace dos veces la misma pregunta, una en cada acera, y en medio camina mucho."}
   celso: {name: Celso, age: 94, voice: m1, about: "Vive en un campanario torcido del centro de España. Desde ahí oye a todo el mundo y no le da la razón a nadie."}
   abuela: {name: La abuela, age: 83, voice: f3, about: "La abuela de Hà, en Huế. Habla vietnamita, y Hà lo cuenta en español. Contesta a todo lo que le preguntan, y a nada más."}
+  iker: {name: Iker, age: 22, voice: m2, about: "Estudia doblaje. Pregunta siempre lo que no se debe, y casi siempre tiene un motivo."}
+  ximena: {name: Ximena, age: 21, voice: f1, about: "Estudia doblaje y se sienta al lado de Iker. Pide perdón por él unas seis veces al día."}
+  amparo: {name: Amparo, age: 26, voice: f2, about: "Maestra. Habla en un disco de 1941, tan deprisa que todavía nadie la alcanza."}
+  jefe: {name: Señor Luna, age: 59, voice: m1, about: "Marido de Tere. Colecciona silencios. Dice dos palabras, y suelen ser las que faltaban."}
+  doctora: {name: La doctora, age: 38, voice: f1, about: "Conoce la garganta de media calle. Esta vez receta lo más difícil: silencio."}
+  memo: {name: Memo, age: 43, voice: m2, about: "Técnico en Estudio Luna. Come dos tacos cada lunes. Contesta todo lo que le preguntan, y nadie pregunta."}
