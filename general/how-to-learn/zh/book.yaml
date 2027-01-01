@@ -1,7 +1,25 @@
 name: how-to-learn-zh
 title: 怎样学习一门语言
+subtitle: 一个晚上读完，动手试五件事
 language: zh
-scripts: {zh: Hans}
 state: draft
-about: "一本写给语言学习者的小书，自学或者跟老师学都可以用。每个说法都有来源，或者写明是我们自己的看法。"
-licence: "文字采用 CC BY-NC-SA 4.0 许可。源文件在 github.com/tamnd/language3-handbook。"
+about: "几个小实验，每个实验背后的道理，还有头三十天的安排。"
+licence: "文字采用 CC BY-NC-SA 4.0 许可。源文件在 [github.com/tamnd/language3-handbook](https://github.com/tamnd/language3-handbook)。人物来自 Zoish 的 Notionists，CC0 1.0。图标是 Phosphor Icons，MIT。"
+cover: [wen, mei, wei]
+people: {tom: zh/tom, wen: it/wen, mei: eo/mei, wei: en/wei, emma: ja/emma, haru: ja/haru}
+parts: {01-your-head: 你的脑子, 02-your-language: 你的语言, 03-your-month: 你的一个月, 04-the-ground: 依据}
+labels:
+  try: 试一试
+  why: 为什么
+  tonight: 今晚
+  easy: 见面礼
+  hard: 难关
+  say: 马上能说
+  week: 第一周
+  key: 答案
+  answer: "答案在第 {n} 页。"
+  page: "第 {n} 页"
+  page_title: "“{title}”那一页"
+  ours: 我们自己的看法
+  contents: 目录
+  edition: 版本
