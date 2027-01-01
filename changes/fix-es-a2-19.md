@@ -1,1 +1,0 @@
-- Fixed: Units 19 to 24 of the second Spanish book (A2) for Vietnamese and for Chinese speakers after a second reading. The marks of *radio*, *alguien*, *agua*, *guitarra* and *igual* now stand on the strong syllable, the story of unit 22 ends with a correct sentence, and three keys show a second right answer.
