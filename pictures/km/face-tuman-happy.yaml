@@ -1,0 +1,32 @@
+id: km/face-tuman-happy
+file: face-tuman-happy.svg
+title: 'Notionists: the cupboard man'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a pencil; own drawing of a cupboard
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the cupboard man: a man of 45 with short black hair, full cheeks, a pencil behind his ear and a very large cupboard. The face is happy.'
+  vi: 'Hình vẽ nét anh bán tủ: người đàn ông 45 tuổi, tóc đen ngắn, má đầy, cài bút chì bên tai, đứng cạnh cái tủ rất to. Vẻ mặt vui.'
+  zh: 卖柜子的人（线条画）：四十五岁的男人，黑色短发，脸圆圆的，耳边别着铅笔，身边有一个很大的柜子。表情高兴。
+people: 'no'
+language: km
+role: face
+mood: happy
+options:
+  hair: '27'
+  body: '25'
+  nose: '19'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 782bd176a34c9a96cf0a66d1bcd37ee9cf79b769de5b98dea002852eed24809d
+retrieved: '2027-01-01'

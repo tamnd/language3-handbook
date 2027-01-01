@@ -1,0 +1,33 @@
+id: ja/face-mark-surprised
+file: face-mark-surprised.svg
+title: 'Notionists: Mark'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of a towel
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mark: a man of 28 with untidy fair hair, a short fair beard, a hooded sweater and a small towel on his head. The face is surprised.'
+  vi: 'Hình vẽ nét Mark: chàng trai 28 tuổi, tóc vàng bù xù, râu vàng ngắn, mặc áo nỉ có mũ, đội chiếc khăn nhỏ trên đầu. Vẻ mặt ngạc nhiên.'
+  zh: Mark（线条画）：二十八岁的男人，金发乱蓬蓬的，金色短胡子，穿连帽衫，头上顶着一条小毛巾。表情惊讶。
+people: 'no'
+language: ja
+role: face
+mood: surprised
+options:
+  hair: '52'
+  body: '23'
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: 6b859aeef8a3a7e5644f29b546207b6e367c8f6c1d860afe50815f2f1355e6f2
+retrieved: '2027-01-01'

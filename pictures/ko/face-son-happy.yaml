@@ -1,0 +1,33 @@
+id: ko/face-son-happy
+file: face-son-happy.svg
+title: 'Notionists: Editor Son'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a pile of notebooks; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Editor Son: a woman of 41 with a long black bob, round glasses, a light jacket and a pile of paper, very polite. The face is happy.'
+  vi: 'Hình vẽ nét Editor Son: người phụ nữ 41 tuổi, tóc đen ngang vai, đeo kính tròn, áo khoác sáng màu, ôm chồng bản thảo, rất lịch sự. Vẻ mặt vui.'
+  zh: Editor Son（线条画）：四十一岁的女人，黑发及肩，戴圆眼镜，穿浅色外套，抱着一摞稿子，非常客气。表情高兴。
+people: 'no'
+language: ko
+role: face
+mood: happy
+options:
+  hair: '02'
+  body: '07'
+  nose: '16'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  glasses: '11'
+sha256: 1b53e27525f12981b0b5dc9a0bb66064854d6ea3696b61f52961cf4ea5f9c62e
+retrieved: '2027-01-01'

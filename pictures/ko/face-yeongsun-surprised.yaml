@@ -1,0 +1,32 @@
+id: ko/face-yeongsun-surprised
+file: face-yeongsun-surprised.svg
+title: 'Notionists: Yeongsun'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an apron; own drawing of a cooking pot
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Yeongsun: a woman of 86 with white hair in a high knot, an apron and a large pot. The face is surprised.'
+  vi: 'Hình vẽ nét Yeongsun: cụ bà 86 tuổi, tóc bạc búi cao, đeo tạp dề, ôm cái nồi lớn. Vẻ mặt ngạc nhiên.'
+  zh: Yeongsun（线条画）：八十六岁的老太太，白发高高盘起，围着围裙，抱着一口大锅。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+options:
+  hair: '48'
+  body: '21'
+  nose: '05'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: f3f8ef5b2cbe252694fe6a5a7b430d200ef570a75994c67380df26dadcaca3fc
+retrieved: '2027-01-01'

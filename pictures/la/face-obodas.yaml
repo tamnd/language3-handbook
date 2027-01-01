@@ -1,0 +1,33 @@
+id: la/face-obodas
+file: face-obodas.svg
+title: 'Notionists: Obodās'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a head cloth; own drawing of a camel
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Obodās: a man of 40 with a head cloth against the sun, a short beard and his camel.'
+  vi: 'Hình vẽ nét Obodās: người đàn ông 40 tuổi, quấn khăn che nắng trên đầu, râu ngắn, bên cạnh là con lạc đà.'
+  zh: Obodās（线条画）：四十岁的男人，包着防晒的头巾，短胡子，身边是他的骆驼。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '56'
+  body: tunic-mantle
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+  beard: '02'
+sha256: 47a9ecef30446fd6c7c7e811bbe83747b6ca2be3c849320987bfe33444c0beb8
+retrieved: '2027-01-01'

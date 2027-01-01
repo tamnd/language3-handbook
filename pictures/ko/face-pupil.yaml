@@ -1,0 +1,32 @@
+id: ko/face-pupil
+file: face-pupil.svg
+title: 'Notionists: the pupil'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; smaller body and a lower face for a child; drawn in another size; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the pupil: a girl of 14 with a black bob, a school uniform with a dark tie and a pencil behind her ear.'
+  vi: 'Hình vẽ nét em học sinh: cô bé 14 tuổi, tóc đen ngang vai, mặc đồng phục thắt cà vạt sẫm màu, cài bút chì bên tai.'
+  zh: 中学生（线条画）：十四岁的女孩，黑色短发，穿校服，系深色领带，耳边别着铅笔。
+people: 'no'
+language: ko
+role: face
+mood: normal
+options:
+  hair: '11'
+  body: '20'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '23'
+sha256: 7ba2321513ff9310b73c3acda27eee1acaffbef18043628db98b977cd817fd2a
+retrieved: '2027-01-01'

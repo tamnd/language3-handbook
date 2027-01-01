@@ -1,0 +1,32 @@
+id: la/face-pius-surprised
+file: face-pius-surprised.svg
+title: 'Notionists: Pius'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age; own drawing of book rolls
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Pius: a man of 45 with smooth grey hair, a toga and book rolls, who is polite even when he is hurt. The face is surprised.'
+  vi: 'Hình vẽ nét Pius: người đàn ông 45 tuổi, tóc hoa râm chải mượt, mặc áo choàng La Mã, ôm cuộn sách, buồn mà vẫn lịch sự. Vẻ mặt ngạc nhiên.'
+  zh: Pius（线条画）：四十五岁的男人，灰白头发梳得光滑，穿托加长袍，抱着书卷，受了委屈也很有礼貌。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '27'
+  body: tunic-mantle
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: c8e4fc9fe8fa7be0bc6131d13217033cef42857e1ae40357841f52ed97d4de2d
+retrieved: '2027-01-01'

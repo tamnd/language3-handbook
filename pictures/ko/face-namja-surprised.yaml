@@ -1,0 +1,32 @@
+id: ko/face-namja-surprised
+file: face-namja-surprised.svg
+title: 'Notionists: the man on the telephone'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the man on the telephone: a man of about 45 with black hair combed to the side and a dark waistcoat, who says on the telephone that he is from the police. The face is surprised.'
+  vi: 'Hình vẽ nét người đàn ông gọi điện: người đàn ông khoảng 45 tuổi, tóc đen chải lệch, áo gi lê sẫm màu, gọi điện tự xưng là cảnh sát. Vẻ mặt ngạc nhiên.'
+  zh: 打电话的男人（线条画）：四十五岁左右的男人，黑发梳向一边，穿深色马甲，在电话里说自己是警察。表情惊讶。
+people: 'no'
+language: ko
+role: face
+mood: surprised
+options:
+  hair: '35'
+  body: '17'
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: eb167eb3379c268162e8940000b920dc1589a3df77fa15e03bd323df00efffb0
+retrieved: '2027-01-01'

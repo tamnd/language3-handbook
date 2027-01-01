@@ -1,0 +1,32 @@
+id: km/face-ta
+file: face-ta.svg
+title: 'Notionists: Ta'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of a checked scarf
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ta: a man of 67 with very short grey hair, a shirt with short sleeves and a checked scarf, who does not hear well and smiles.'
+  vi: 'Hình vẽ nét Ta: ông cụ 67 tuổi, tóc bạc rất ngắn, áo ngắn tay, quàng khăn rằn, tai không rõ nhưng vẫn cười.'
+  zh: Ta（线条画）：六十七岁的老人，灰白头发很短，穿短袖衬衫，围着格子围巾，听不太清楚，可是笑着。
+people: 'no'
+language: km
+role: face
+mood: normal
+options:
+  hair: '60'
+  body: '13'
+  nose: '20'
+  brows: '13'
+  eyes: '05'
+  lips: '22'
+sha256: 868315f7d6d92deca14c71923b4a16883d96c64a9caf4538981545e02fd70499
+retrieved: '2027-01-01'

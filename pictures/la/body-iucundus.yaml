@@ -1,0 +1,32 @@
+id: la/body-iucundus
+file: body-iucundus.svg
+title: 'Notionists: Iūcundus'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of the clothes; own lines of age; own drawing of dust; own drawing of a big key
+width: 1346
+height: 1520
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Iūcundus: a man of 52 with thin grey hair, a sour mouth, dust on his shoulders and a large key.'
+  vi: 'Hình vẽ nét Iūcundus: người đàn ông 52 tuổi, tóc hoa râm thưa, miệng nhăn nhó, vai bám bụi, cầm chiếc chìa khóa to.'
+  zh: Iūcundus（线条画）：五十二岁的男人，稀疏的灰白头发，撇着嘴，肩上有灰，拿着一把大钥匙。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '53'
+  body: tunic-clavi
+  nose: '19'
+  brows: '07'
+  eyes: '04'
+  lips: '24'
+sha256: e093d0fb671a922357b461b232a429dcf27885f5a81991578b2cd9c7a852e5a2
+retrieved: '2027-01-01'

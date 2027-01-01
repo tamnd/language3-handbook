@@ -1,0 +1,32 @@
+id: la/face-celerfrater
+file: face-celerfrater.svg
+title: 'Notionists: Celer'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a stylus; own drawing of a cowl
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Celer: a monk of 25 with short black hair, a dark cowl and a pen, who copies seven words a day.'
+  vi: 'Hình vẽ nét Celer: thầy tu 25 tuổi, tóc đen ngắn, áo choàng tu sĩ sẫm màu, cầm bút, mỗi ngày chép bảy chữ.'
+  zh: Celer（线条画）：二十五岁的修士，黑色短发，穿深色兜帽衣，拿着笔，一天抄七个词。
+people: 'no'
+language: la
+role: face
+mood: normal
+options:
+  hair: '32'
+  body: tunic
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: df1a1a053975cb6de0a898231506b25e3031f14c5d6cb31074a5124485cb1c1a
+retrieved: '2027-01-01'

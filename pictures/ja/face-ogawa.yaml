@@ -1,0 +1,33 @@
+id: ja/face-ogawa
+file: face-ogawa.svg
+title: 'Notionists: Ogawa'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; brows moved up
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ogawa: a man of 35 with black hair combed to the side, glasses and a tie, who is very polite on the telephone.'
+  vi: 'Hình vẽ nét Ogawa: người đàn ông 35 tuổi, tóc đen chải lệch, đeo kính, thắt cà vạt, nói chuyện điện thoại rất lịch sự.'
+  zh: Ogawa（线条画）：三十五岁的男人，黑发梳向一边，戴眼镜，系领带，打电话时非常客气。
+people: 'no'
+language: ja
+role: face
+mood: normal
+options:
+  hair: '35'
+  body: '19'
+  nose: '02'
+  brows: 08
+  eyes: '05'
+  lips: '22'
+  glasses: 08
+sha256: a63cc10116c86b0e8c2648e3165a63b88339218b0b98c89caf23e16a4a7a1693
+retrieved: '2027-01-01'

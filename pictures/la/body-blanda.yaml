@@ -1,0 +1,32 @@
+id: la/body-blanda
+file: body-blanda.svg
+title: 'Notionists: Blanda'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of an oil lamp; own drawing of an apron
+width: 1346
+height: 1352
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Blanda: a woman of 22 with black curls, a dusty apron over her tunic and a small oil lamp.'
+  vi: 'Hình vẽ nét Blanda: cô gái 22 tuổi, tóc đen xoăn, tạp dề bám bụi ngoài áo dài La Mã, cầm ngọn đèn dầu nhỏ.'
+  zh: Blanda（线条画）：二十二岁的年轻女人，黑色卷发，古罗马长衣外面围着沾灰的围裙，拿着一盏小油灯。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '36'
+  body: tunic
+  nose: '16'
+  brows: 08
+  eyes: '05'
+  lips: '23'
+sha256: 97142111261b7889e368f42848b41b58fcc42446ba2660531989dcb3931ebe01
+retrieved: '2027-01-01'

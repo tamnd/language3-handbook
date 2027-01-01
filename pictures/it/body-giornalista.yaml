@@ -1,0 +1,33 @@
+id: it/body-giornalista
+file: body-giornalista.svg
+title: 'Notionists: the journalist'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own drawing of a sheet of paper; own drawing of a pencil; brows moved up
+width: 1340
+height: 1488
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the journalist: a man of 34 with short fair hair, round glasses, a light coat, a pencil behind his ear and a sheet of questions.'
+  vi: 'Hình vẽ nét nhà báo: người đàn ông 34 tuổi, tóc vàng ngắn, đeo kính tròn, áo khoác sáng màu, cài bút chì bên tai, cầm tờ câu hỏi.'
+  zh: 记者（线条画）：三十四岁的男人，金色短发，戴圆眼镜，穿浅色风衣，耳边别着铅笔，拿着写满问题的纸。
+people: 'no'
+language: it
+role: body
+mood: normal
+options:
+  hair: '27'
+  body: '07'
+  nose: '18'
+  brows: 08
+  eyes: '05'
+  lips: '21'
+  glasses: '11'
+sha256: 1dd22e41df853f962226585701854a99050792565fc2fd75d5865110dd021631
+retrieved: '2027-01-01'

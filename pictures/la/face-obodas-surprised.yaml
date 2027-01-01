@@ -1,0 +1,33 @@
+id: la/face-obodas-surprised
+file: face-obodas-surprised.svg
+title: 'Notionists: Obodās'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of a head cloth; own drawing of a camel
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Obodās: a man of 40 with a head cloth against the sun, a short beard and his camel. The face is surprised.'
+  vi: 'Hình vẽ nét Obodās: người đàn ông 40 tuổi, quấn khăn che nắng trên đầu, râu ngắn, bên cạnh là con lạc đà. Vẻ mặt ngạc nhiên.'
+  zh: Obodās（线条画）：四十岁的男人，包着防晒的头巾，短胡子，身边是他的骆驼。表情惊讶。
+people: 'no'
+language: la
+role: face
+mood: surprised
+options:
+  hair: '56'
+  body: tunic-mantle
+  nose: '18'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+  beard: '02'
+sha256: f50d38e59d0571fd261b535338ee33f1af5d696f2f0ef87d779a2c1ff04a9be3
+retrieved: '2027-01-01'

@@ -1,0 +1,32 @@
+id: ko/body-lawyer
+file: body-lawyer.svg
+title: 'Notionists: the lawyer'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a necklace; own drawing of a folder
+width: 1413
+height: 1424
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the lawyer: a woman of 38 with wavy black hair, a jacket, a necklace and a folder, who often says usually.'
+  vi: 'Hình vẽ nét cô luật sư: người phụ nữ 38 tuổi, tóc đen gợn sóng, mặc áo vest, đeo dây chuyền, ôm cặp hồ sơ, hay nói thông thường thì.'
+  zh: 女律师（线条画）：三十八岁的女人，黑色波浪发，穿西装外套，戴项链，拿着文件夹，总爱说“一般来说”。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '37'
+  body: '16'
+  nose: '16'
+  brows: 08
+  eyes: '05'
+  lips: '22'
+sha256: 4d9ae83a908ae59e3ad2cf72380a18c9dd2af4cb97b3b56049ab4ecfc31e37e0
+retrieved: '2027-01-01'

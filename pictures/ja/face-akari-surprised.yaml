@@ -1,0 +1,32 @@
+id: ja/face-akari-surprised
+file: face-akari-surprised.svg
+title: 'Notionists: Kikuchi'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron; own drawing of a rice ball
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Kikuchi: a woman of 20 with a black high tail, the apron of a small shop and a rice ball. The face is surprised.'
+  vi: 'Hình vẽ nét Kikuchi: cô gái 20 tuổi, tóc đen buộc cao, đeo tạp dề của cửa hàng tiện lợi, cầm một nắm cơm. Vẻ mặt ngạc nhiên.'
+  zh: Kikuchi（线条画）：二十岁的年轻女人，黑发高高扎起，围着便利店的围裙，拿着一个饭团。表情惊讶。
+people: 'no'
+language: ja
+role: face
+mood: surprised
+options:
+  hair: '45'
+  body: '13'
+  nose: '03'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 448fa8e644282645674b793ae7928cf37ff17e34c2c49f8a2a9c8d4e73bbc225
+retrieved: '2027-01-01'

@@ -1,0 +1,33 @@
+id: la/body-abbaspatiens
+file: body-abbaspatiens.svg
+title: 'Notionists: Patiēns'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of the clothes; own lines of age; own drawing of a cross; own drawing of a cowl
+width: 1346
+height: 1433
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Patiēns: the abbot, a man of 55 with short grey hair, a grey beard, a dark cowl and a wooden cross.'
+  vi: 'Hình vẽ nét Patiēns: cha viện phụ 55 tuổi, tóc hoa râm ngắn, râu hoa râm, áo choàng tu sĩ sẫm màu, đeo thánh giá gỗ.'
+  zh: Patiēns（线条画）：五十五岁的修道院院长，灰白短发，灰白胡子，穿深色修士兜帽衣，挂着木十字架。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '55'
+  body: tunic
+  nose: '17'
+  brows: '13'
+  eyes: '04'
+  lips: '22'
+  beard: '02'
+sha256: 4bb457287587d56d64c95cff08d949236faee159e5db160ba5c564db6994401d
+retrieved: '2027-01-01'

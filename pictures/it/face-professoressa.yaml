@@ -1,0 +1,32 @@
+id: it/face-professoressa
+file: face-professoressa.svg
+title: 'Notionists: the teacher'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a pile of notebooks; own drawing of a pencil
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the teacher: a woman of 47 with long black hair, a pencil in it, a jacket and a pile of notebooks, strict with a small smile.'
+  vi: 'Hình vẽ nét cô giáo: người phụ nữ 47 tuổi, tóc đen dài cài bút chì, mặc áo vest, ôm chồng vở, nghiêm mà vẫn hơi cười.'
+  zh: 女老师（线条画）：四十七岁的女人，黑色长发里插着铅笔，穿西装外套，抱着一摞本子，严厉中带一点微笑。
+people: 'no'
+language: it
+role: face
+mood: normal
+options:
+  hair: '23'
+  body: '16'
+  nose: '17'
+  brows: '07'
+  eyes: '05'
+  lips: '21'
+sha256: 98babbc008b729360664a7950eea724ef9dda9e066e82f8914c7a8acb714f4d9
+retrieved: '2027-01-01'

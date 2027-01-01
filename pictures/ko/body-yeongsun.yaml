@@ -1,0 +1,32 @@
+id: ko/body-yeongsun
+file: body-yeongsun.svg
+title: 'Notionists: Yeongsun'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; own lines of age; own drawing of an apron; own drawing of a cooking pot
+width: 1334
+height: 1549
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Yeongsun: a woman of 86 with white hair in a high knot, an apron and a large pot.'
+  vi: 'Hình vẽ nét Yeongsun: cụ bà 86 tuổi, tóc bạc búi cao, đeo tạp dề, ôm cái nồi lớn.'
+  zh: Yeongsun（线条画）：八十六岁的老太太，白发高高盘起，围着围裙，抱着一口大锅。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '48'
+  body: '21'
+  nose: '05'
+  brows: '13'
+  eyes: '05'
+  lips: '14'
+sha256: 9d843964f57008ecf1f170ed049d005fd2e69d30d533ed0fa71dec929f6b4201
+retrieved: '2027-01-01'

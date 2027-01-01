@@ -1,0 +1,32 @@
+id: la/body-quieta
+file: body-quieta.svg
+title: 'Notionists: Quiēta'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of the clothes; own drawing of freckles; own drawing of a strap
+width: 1346
+height: 1413
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Quiēta: a woman of 45 with a black bob, freckles from the sun, a travel cloak and a bag on a strap.'
+  vi: 'Hình vẽ nét Quiēta: người phụ nữ 45 tuổi, tóc đen ngang cằm, mặt có tàn nhang vì nắng, khoác áo choàng đi đường, đeo túi chéo.'
+  zh: Quiēta（线条画）：四十五岁的女人，黑色短发齐下巴，脸上有晒出来的雀斑，披着旅行斗篷，斜背着包。
+people: 'no'
+language: la
+role: body
+mood: normal
+options:
+  hair: '43'
+  body: cloak
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '22'
+sha256: 8a7eb6af593f8f0422aaf0c4ec4f40605a2f29fe7f3a3757014739153a18e126
+retrieved: '2027-01-01'

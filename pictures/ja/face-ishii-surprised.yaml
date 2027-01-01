@@ -1,0 +1,32 @@
+id: ja/face-ishii-surprised
+file: face-ishii-surprised.svg
+title: 'Notionists: Ishii'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of an apron; own drawing of a name tag
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Ishii: a woman of 45 with a short black bob, a blouse, a shop apron and a name tag, polite to everybody. The face is surprised.'
+  vi: 'Hình vẽ nét Ishii: người phụ nữ 45 tuổi, tóc đen ngắn ngang cằm, đeo tạp dề cửa hàng và bảng tên, lịch sự với tất cả mọi người. Vẻ mặt ngạc nhiên.'
+  zh: Ishii（线条画）：四十五岁的女人，黑色短发齐下巴，围着店里的围裙，别着名牌，对谁都很客气。表情惊讶。
+people: 'no'
+language: ja
+role: face
+mood: surprised
+options:
+  hair: '43'
+  body: '21'
+  nose: '17'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 1fe4e91d66698c9cf8447a303e9760a7996b0aa28f7c333fe4b9937d8512cefd
+retrieved: '2027-01-01'

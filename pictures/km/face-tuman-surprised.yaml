@@ -1,0 +1,32 @@
+id: km/face-tuman-surprised
+file: face-tuman-surprised.svg
+title: 'Notionists: the cupboard man'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of a pencil; own drawing of a cupboard
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the cupboard man: a man of 45 with short black hair, full cheeks, a pencil behind his ear and a very large cupboard. The face is surprised.'
+  vi: 'Hình vẽ nét anh bán tủ: người đàn ông 45 tuổi, tóc đen ngắn, má đầy, cài bút chì bên tai, đứng cạnh cái tủ rất to. Vẻ mặt ngạc nhiên.'
+  zh: 卖柜子的人（线条画）：四十五岁的男人，黑色短发，脸圆圆的，耳边别着铅笔，身边有一个很大的柜子。表情惊讶。
+people: 'no'
+language: km
+role: face
+mood: surprised
+options:
+  hair: '27'
+  body: '25'
+  nose: '19'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 86fe23281bd8a79ddf251a6be98e2f0b1ed52dca9315dd09c545c5abe73f0a63
+retrieved: '2027-01-01'

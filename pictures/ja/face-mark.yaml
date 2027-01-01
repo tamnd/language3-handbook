@@ -1,0 +1,33 @@
+id: ja/face-mark
+file: face-mark.svg
+title: 'Notionists: Mark'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; hair white with a black line; beard white with a black line; own drawing of a towel
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Mark: a man of 28 with untidy fair hair, a short fair beard, a hooded sweater and a small towel on his head.'
+  vi: 'Hình vẽ nét Mark: chàng trai 28 tuổi, tóc vàng bù xù, râu vàng ngắn, mặc áo nỉ có mũ, đội chiếc khăn nhỏ trên đầu.'
+  zh: Mark（线条画）：二十八岁的男人，金发乱蓬蓬的，金色短胡子，穿连帽衫，头上顶着一条小毛巾。
+people: 'no'
+language: ja
+role: face
+mood: normal
+options:
+  hair: '52'
+  body: '23'
+  nose: '18'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '02'
+sha256: 2a65e685f7d60381f648467559b01f0ac007800d55f2bdb0af3f389af08e2773
+retrieved: '2027-01-01'

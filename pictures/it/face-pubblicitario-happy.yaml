@@ -1,0 +1,33 @@
+id: it/face-pubblicitario-happy
+file: face-pubblicitario-happy.svg
+title: 'Notionists: the advertising man'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of sunglasses on the hair; own drawing of a hot mug
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the advertising man: a man of 36 with thick black hair combed up, sunglasses on his head, a dark jacket and a coffee to sell. The face is happy.'
+  vi: 'Hình vẽ nét anh làm quảng cáo: người đàn ông 36 tuổi, tóc đen dày chải ngược, kính râm gài trên đầu, áo khoác sẫm màu, cầm tách cà phê cần bán. Vẻ mặt vui.'
+  zh: 广告人（线条画）：三十六岁的男人，浓密的黑发向上梳，墨镜推在头上，穿深色外套，端着要推销的咖啡。表情高兴。
+people: 'no'
+language: it
+role: face
+mood: happy
+options:
+  hair: '03'
+  body: '10'
+  nose: '12'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+  beard: '02'
+sha256: 2e44266f63b2e54c5c68dfe047be9eced8be7d3867689f41b53c75e3313161ae
+retrieved: '2027-01-01'

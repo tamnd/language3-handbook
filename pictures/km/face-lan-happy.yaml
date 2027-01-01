@@ -1,0 +1,32 @@
+id: km/face-lan-happy
+file: face-lan-happy.svg
+title: 'Notionists: Lan'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own drawing of a strap
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of Lan: a woman of 27 with a black ponytail, a blouse and a bag on a strap, who is very serious. The face is happy.'
+  vi: 'Hình vẽ nét Lan: cô gái 27 tuổi, tóc đen buộc đuôi ngựa, mặc áo cánh, đeo túi chéo, rất nghiêm túc. Vẻ mặt vui.'
+  zh: Lan（线条画）：二十七岁的年轻女人，黑色马尾，穿衬衫，斜背着包，非常认真。表情高兴。
+people: 'no'
+language: km
+role: face
+mood: happy
+options:
+  hair: '39'
+  body: '14'
+  nose: '03'
+  brows: '12'
+  eyes: '05'
+  lips: '25'
+sha256: 51ecf046aeae42a86a14ddd1cb21fa9caa1a92bbe68de074be650071bda6d5bd
+retrieved: '2027-01-01'

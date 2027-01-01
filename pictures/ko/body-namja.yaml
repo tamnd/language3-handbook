@@ -1,0 +1,33 @@
+id: ko/body-namja
+file: body-namja.svg
+title: 'Notionists: the man on the telephone'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size
+width: 1418
+height: 1482
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the man on the telephone: a man of about 45 with black hair combed to the side and a dark waistcoat, who says on the telephone that he is from the police.'
+  vi: 'Hình vẽ nét người đàn ông gọi điện: người đàn ông khoảng 45 tuổi, tóc đen chải lệch, áo gi lê sẫm màu, gọi điện tự xưng là cảnh sát.'
+  zh: 打电话的男人（线条画）：四十五岁左右的男人，黑发梳向一边，穿深色马甲，在电话里说自己是警察。
+people: 'no'
+language: ko
+role: body
+mood: normal
+options:
+  hair: '35'
+  body: '17'
+  nose: '18'
+  brows: '07'
+  eyes: '04'
+  lips: '24'
+  gesture: handPhone
+sha256: aa7d78d526ad9fc2f32a6f0d8236a205e38c1120e4e912e69b55c21fec7bd012
+retrieved: '2027-01-01'

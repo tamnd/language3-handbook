@@ -1,0 +1,32 @@
+id: km/face-seller-surprised
+file: face-seller-surprised.svg
+title: 'Notionists: the woman at the market'
+author: Zoish
+source: https://heyzoish.gumroad.com/l/notionists
+licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+made_with: DiceBear 9.4.3 (@dicebear/core and @dicebear/notionists), MIT
+made_with_url: https://github.com/dicebear/dicebear
+changes: Parts put together, cut to size; own lines of age; own drawing of an earring; own drawing of a hat; own drawing of a checked scarf; own drawing of a basket of eggs
+width: 990
+height: 990
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Line drawing of the woman at the market: a woman of 50 with a wide straw hat, earrings, a checked scarf and a basket of eggs. The face is surprised.'
+  vi: 'Hình vẽ nét cô bán hàng: người phụ nữ 50 tuổi, đội nón rơm rộng vành, đeo khuyên tai, quàng khăn rằn, bưng giỏ trứng. Vẻ mặt ngạc nhiên.'
+  zh: 卖东西的女人（线条画）：五十岁的女人，戴宽边草帽，戴着耳环，围着格子围巾，提着一篮鸡蛋。表情惊讶。
+people: 'no'
+language: km
+role: face
+mood: surprised
+options:
+  hair: '30'
+  body: '15'
+  nose: '06'
+  brows: '01'
+  eyes: '05'
+  lips: '29'
+sha256: 3a74ca0b3b39f390673d39500ee5f3300d112219c534d39cbaf0b0ad9212cee8
+retrieved: '2027-01-01'
