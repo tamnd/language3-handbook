@@ -33,3 +33,4 @@ people:
   frank: {name: Frank, voice: m3}
   tess: {name: Tess, voice: f3}
   gus: {name: Gus, voice: m2}
+  cole: {name: Mr. Cole, voice: m1}
