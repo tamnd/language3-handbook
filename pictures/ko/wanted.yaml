@@ -122,3 +122,7 @@ face-captain: {show: "a drawn man of 70, Korean, short white beard, a dark blue 
 face-pupil: {show: "a drawn girl of 14, Korean, short hair with a fringe, a school uniform, a pencil behind her ear, a serious look", search: [drawing]}
 face-gamdok: {show: "a drawn woman of 45, Korean, short straight hair, a black cap, a thick script under her arm, headphones around her neck, a tired friendly look", search: [drawing]}
 face-tourist: {show: "a drawn woman of 24, Korean, a yellow rain jacket, a small backpack, a book in one hand and a phone in the other, a delighted look", search: [drawing]}
+face-lawyer: {show: "a drawn woman of 38, Korean, hair tied back, a grey suit with running shoes, a thin stack of files under her arm, a careful smile", search: [drawing]}
+face-mun: {show: "a drawn man of 63, Korean, thin grey hair, a brown cardigan, an old fountain pen in the breast pocket, a kind tired look", search: [drawing]}
+face-mikyung: {show: "a drawn woman of 60, Korean, short curly hair, a light blue work apron, a folded old letter in her hand, a closed look", search: [drawing]}
+face-gongmu: {show: "a drawn woman of 35, Korean, straight hair to the chin, a dark blue office jacket, a microphone in one hand and a small bell in the other, a patient look", search: [drawing]}
