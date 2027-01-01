@@ -291,3 +291,10 @@ Nobody who grew up with Khmer has read this plan or a unit. The project looks fo
 - **The pairs that Lan mixes up.** Would a foreign speaker mix them up, and would a Khmer speaker understand it: *ចាស, ចាស់*; *ស្អែក, ក្អែក*; *ចង់, ចង*; *ឆ្ងាយ, ឆ្ងាញ់*; *ស្លាប, ស្លាប់*?
 - **Neary on the phone.** Does a fast speaker of Phnom Penh lose the last *ក* of *ទូក*, so that an old man hears *ទូ*?
 - **The grades of the school plan** of Vietnam (Circular 34/2020) are not compared with the units.
+- **Units 5 to 10, one way to write or say it out of two.**
+  - *ម្ដងទៀត* and *ស្ដាប់* stand with a small *ដ*, as in this plan and in Kheng.info. Omniglot writes them with a small *ត*. The two look the same in print.
+  - *ដុល្លារ* has the reading of the table, _dŏlléar_. People say it like "dollar", and unit 5 says so.
+  - *ថ្លៃ* is _thlai_ by the table. Omniglot writes "thley".
+  - Five in the afternoon is *ល្ងាច* in Kheng.info and *រសៀល* in Basic Khmer. Unit 9 takes six, where both say *ល្ងាច*.
+- **Units 5 to 10, is it natural?** *ទូ​ថ្លៃ​ប៉ុន្មាន?* without a word for "sell". *អាវ​មាន​ផ្កា* for a shirt with flowers. *មើល​ទូ* for "look after the cupboard". *កុំ​ឲ្យ​តា ... ម្ហូប* with a hole in the middle. *ឃ្លាន* and *គេង* for a duck.
+- **The prices** in units 5 and 7 are invented. Is twenty dollars for an old cupboard, and five thousand for a small boat, possible?
