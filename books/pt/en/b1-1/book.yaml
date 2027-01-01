@@ -31,3 +31,4 @@ people:
   noivo: {name: Noivo, age: 55, voice: m2, about: "He has waited for his bride for thirty years. She said one little minute."}
   jonas: {name: Jonas, age: 36, voice: m2, about: "He wants the bell. He swears quickly, and his shirt has no creases."}
   ivo: {name: Doutor Ivo, age: 50, voice: m2, about: "He tests eyes. He speaks slowly, and he leaves a pause where other people would laugh."}
+  iracema: {name: Iracema, age: 50, voice: f2, about: "She sells the tickets at the bus station. She knows all that happened there, and she waits for the question."}
