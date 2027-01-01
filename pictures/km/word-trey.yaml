@@ -1,0 +1,23 @@
+id: km/word-trey
+file: word-trey.svg
+title: 'Phosphor: fish-simple'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a fish.'
+  vi: 'Biểu tượng: một con cá.'
+  zh: 图标：一条鱼。
+people: 'no'
+language: km
+role: icon
+sha256: bb2e2b46c45526530c4ed33321d0519e8524d2d4674c56a5e5b28dd0f457f0ce
+retrieved: '2026-12-30'

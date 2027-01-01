@@ -13,7 +13,7 @@ Each course has one book for each level. This folder says what a level must hold
 
 A book is in `books/<target>/<learner>/<level>/`, and its name is `<target>-from-<learner>-<level>`: the book in `books/zh/vi/a1/` is `zh-from-vi-a1`. The levels are `a1`, `a2`, `b1`, `b2`, `c1` and `c2`. A level with two books has two parts: `b1-1` and `b1-2`. The two parts together must hold the level.
 
-A language without a standard or an official examination has our own levels, `f1` to `f4`. Sindarin has `f1` and `f2`. Hindi has all four. They lie near A1, A2, B1 and B2, but we do not call them so. A level with two books has the parts `f3-1` and `f3-2`.
+A language without a standard or an official examination has our own levels, `f1` to `f4`. Sindarin has `f1` and `f2`. Hindi has all four, and Khmer has `f1` to `f3`. They lie near A1, A2, B1 and B2, but we do not call them so. A level with two books has the parts `f3-1` and `f3-2`.
 
 ## The standard for each language
 
@@ -32,6 +32,7 @@ The base for all is the [CEFR](https://www.coe.int/en/web/common-european-framew
 | Japanese | JLPT, and the JF Standard | report of results with CEFR levels, from December 2025 | The JLPT tests no speaking and no writing. The CEFR level in its report is for listening and reading |
 | Korean | TOPIK, levels 1 to 6, and the standard curriculum for Korean (국제 통용 한국어 표준 교육과정) | table of TOPIK and CEFR, 28 December 2023; article on the curriculum, 2018 | The [table of NIIED](https://www.topik.com.tw/upload/newsDoc/202401081118175oVO.pdf), the institute behind TOPIK, links them one to one: TOPIK 1 is A1, 2 is A2, 3 is B1, 4 is B2, 5 is C1 and 6 is C2. TOPIK I tests no writing, and speaking is a separate examination |
 | Hindi | the interview of ACTFL tests speaking in Hindi, on the scale of ACTFL and not of the CEFR | list of languages of the interview, December 2026 | We found no official examination with CEFR levels, so we use `f1` to `f4`. The estimate: `f1` is near A1, `f2` near A2, `f3` near B1 and `f4` near B2 |
+| Khmer | the plan of Vietnam for the school subject Khmer, grades 1 to 12 (Thông tư 34/2020/TT-BGDĐT), for children who already speak Khmer | not compared yet | We found no official examination with CEFR levels, so we use `f1` to `f3`. The estimate: `f1` is near A1, `f2` near A2 and `f3` near B1 |
 | Esperanto | examinations of UEA with the CEFR (KER in Esperanto) | page of 2025 with B1, B2, C1 and C2 | No examination for A1 and A2 |
 | Latin | ALIRA with the scale of ACTFL, and the certificates of Euroclassica (*Vestibulum* and *Ianua*) | pages read in December 2026 | They test reading. Euroclassica gives no CEFR level. We found no examination for speaking |
 | Sindarin | none | none | No standard, no examination, and nobody who grew up with it |
@@ -65,6 +66,7 @@ This table helps to find a level. It does not say that a person who has read our
 | Korean | C1 for now | TOPIK 6 goes with C2, but a C2 workshop needs people who write in Korean as editors, and we have none |
 | Latin | C1, and reading comes first | There is enough to read for a whole life. But nobody speaks it from birth, and we found no examination that tests speaking. "C2 in Latin" would be a claim that nobody can check |
 | Hindi | `f4`, near B2 | From `f3` only people write the books, and we have no editors in India yet |
+| Khmer | `f3`, near B1 | From `f3` only people write the books, and we have no readers of Khmer yet |
 | Sindarin | the second level | Tolkien left about 1,400 words, and many words of daily life are not among them. More levels would teach words that we or other fans made |
 
 ## The size of a level
@@ -80,7 +82,7 @@ All numbers count from zero, so A2 includes A1. "Use" means words from the word 
 | C1 | 2 | 32 | 25 |
 | C2 | 1 | 12 longer workshops with real texts | no number |
 
-Vietnamese, English, Spanish, French, German, Chinese, Japanese and Esperanto have this shape. Portuguese, Italian, Korean and Latin have it up to C1. Sindarin has two books with 20 units. Hindi has the shape of A1 to B2 for `f1` to `f4`, with fewer new words in the first two books, because each unit brings letters too.
+Vietnamese, English, Spanish, French, German, Chinese, Japanese and Esperanto have this shape. Portuguese, Italian, Korean and Latin have it up to C1. Sindarin has two books with 20 units. Hindi has the shape of A1 to B2 for `f1` to `f4`, with fewer new words in the first two books, because each unit brings letters too. Khmer has the same shape from `f1` to `f3`.
 
 | Language | Words to use, A1 / A2 / B1 / B2 / C1 | Words to know, A1 / A2 / B1 / B2 / C1 / C2 | Signs |
 | --- | --- | --- | --- |
@@ -95,6 +97,7 @@ Vietnamese, English, Spanish, French, German, Chinese, Japanese and Esperanto ha
 | Japanese | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,200 / 2,800 / 5,500 / 9,000 / open | all kana in A1; kanji to read 100 / 300 / 650 / 1,100 / 2,136 |
 | Korean | 280 / 620 / 1,250 / 2,000 / 2,800 | 600 / 1,300 / 2,800 / 5,000 / 8,000 | all letters of Hangul by unit 5 of A1 |
 | Hindi | 235 / 560 / 1,200 / 1,900 in its four levels | 500 / 1,100 / 2,500 / 4,000 | all letters of Devanagari by unit 10 of the first book |
+| Khmer | 240 / 560 / 1,200 in its three levels | 500 / 1,100 / 2,500 | the consonants and vowel signs of daily words by unit 11 of the first book |
 | Esperanto | 280 / 620 / 1,100 / 1,600 / 2,200 | 500 / 900 / 1,800 / 3,000 / 4,500 / open | the 28 letters, in A1 |
 | Latin | 280 / 620 / 1,000 / 1,500 / 2,000 | 450 / 900 / 1,500 / 2,800 / 4,500 | the letters and the long marks, in A1 |
 | Sindarin | 270 / 510 in its two levels | 330 / 650 | the Latin letters, and 30 to 40 signs of the tengwar |
@@ -133,7 +136,7 @@ levels:
 
 `can` has the skills of the CEFR: `listen`, `read`, `talk` (with a person), `tell` (alone), `write` and, from B1, `mediate` (help other people to understand a text or each other). The CEFR has lines for mediation at A1 and A2 too. We begin at B1, because before it a beginner has enough to do. `points` are the grammar points in the order of teaching. A later unit can use a point again, but no unit should use a point long before its place. B1 to C2 also have `texts`: the kinds of text that the learner reads and writes.
 
-A1 and A2 are complete, and so are `f1` and `f2`. B1 to C2, and `f3` and `f4` of Hindi, are a plan: the writer of such a book adds points before the first unit.
+A1 and A2 are complete, and so are `f1` and `f2`. B1 to C2, `f3` and `f4` of Hindi, and `f2` and `f3` of Khmer, are a plan: the writer of such a book adds points before the first unit.
 
 The can-do lines are ours. We wrote them after we had read the CEFR, and we did not copy its lines. The CEFR and its Companion Volume, the HSK syllabus and the Cambridge lists have owners. Read them, name them, compare with them, but do not copy their lines or lists into this repository.
 

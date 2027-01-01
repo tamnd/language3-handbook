@@ -1,0 +1,23 @@
+id: km/word-mhob
+file: word-mhob.svg
+title: 'Phosphor: bowl-food'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a bowl of food.'
+  vi: 'Biểu tượng: một bát thức ăn.'
+  zh: 图标：一碗食物。
+people: 'no'
+language: km
+role: icon
+sha256: 0b9c13889a3e57a061f8869beea9576192c452ac9eaada2eb1ac4596705a398b
+retrieved: '2027-01-01'
