@@ -1,0 +1,40 @@
+# books/fr/zh/b2-1/06.txt
+Révision : soixante…
+résumer une discussion…
+choisir le bon verbe,…
+lire une histoire et…
+proofreader => 校对员
+spelling => 拼写
+to grant; to make (words) agree => 给予；使词形配合
+rule; ruler => 规则；尺子
+shell; misprint => 贝壳，蛋壳；排印错误
+to read again, to check => 重读，校阅
+to measure => 测量
+gap, difference => 间距，差距
+gap, missing part => 空缺，漏洞
+rigorous, strict => 严谨的
+theory => 理论
+to lean towards, to favour => 倾向于
+to speak, to take the floor => 发言
+to draw a conclusion => 得出结论
+on the one hand, on… => 一方面，另一方面
+in short, all in all => 总之
+unanimously => 全体一致地
+to interrupt => 打断
+qui
+le verbe de ce mot
+le mot
+mettre en relief (1)
+
+*Et moi, je l'ai entendu… => contenir = 含有; il suffit de = 只要
+*Les gens sont partis… => innocent = 无罪的; reprendre = 取回; le vestiaire = 衣帽间
+*Je sais poser des questions… => essuyer = 擦干
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: On a fait une décision.
+why: En chinois, on dit 做决定. En français, une décision, on la *prend*.
+yes: On a pris une décision.
+:::

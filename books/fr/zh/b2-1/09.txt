@@ -1,0 +1,44 @@
+# books/fr/zh/b2-1/09.txt
+Une lettre de trop,…
+choisir le bon mot…
+suivre un débat et…
+lire deux avis opposés…
+masculine => 阳性
+feminine => 阴性
+the same for a man… => 男女同形的
+exception => 例外
+grammarian => 语法学家
+to win over, to prevail over => 胜过，压倒
+too many, in excess => 多余的
+norm, standard => 规范，标准
+usage, custom => 用法，习惯
+arbitrary => 任意的
+to evolve, to change => 演变
+beyond dispute => 无可争辩的
+sprain; breach of a rule => 扭伤；破例
+since, as you know => 既然
+for, because => 因为
+thanks to => 多亏
+because of => 因为，都怪
+for lack of => 由于缺少
+convincing => 有说服力的
+le mot de la cause
+la cause
+le résultat
+faith => 信念
+a slate, a board for… => 写菜单的小黑板
+
+*Il est de trop. D'où… => la joie = 喜悦
+*On roule à droite, Maître… => rouler = 行车; conseiller = 劝告
+*Ensuite, il y a eu Monsieur… => un livreur = 送货员
+Le soir, j'ai débarrassé… => débarrasser = 收拾桌子; un crayon = 铅笔; barrer = 划掉
+*Je l'ai félicitée, et… => féliciter = 祝贺
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Puisque tu insistes, donc j'accepte.
+why: En chinois, 因为 va avec 所以, et 既然 avec 就. En français, un seul mot suffit.
+yes: Puisque tu insistes, j'accepte.
+:::
