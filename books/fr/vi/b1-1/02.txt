@@ -1,0 +1,59 @@
+Pass on what somebody said => Thuật lại lời người khác
+pass on what somebody… => thuật lại người ta nói gì, hỏi gì
+follow a rumour back… => lần theo một tin đồn về tận chỗ bắt đầu
+say who is right and… => nói ai đúng, ai sai
+You came too late.… => Bạn đến muộn quá. Còn tàu thì sao?
+Such a sign! It's new to you. => Dấu gì lạ thế! Trước nay bạn chưa thấy.
+You are nearly sure,… => Bạn nói ý mình, nhưng biết đâu bạn nhầm.
+Ask how it works. => Hỏi cái máy này dùng thế nào.
+touch => sờ
+a notch => vết khía
+a box, a square => cái ô
+a label => cái nhãn
+a century => thế kỷ
+to found => lập ra, dựng nên
+Greek => thuộc Hy Lạp
+a sailor => người đi biển, thuỷ thủ
+logical => hợp lý
+to touch => sờ, chạm vào
+(ã-TIE) => (aⁿ-TAI)
+a notch, a cut => vết khía, vết cắt
+a box on a form, or… => ô trên tờ khai, hay ô đựng chữ in
+a detail => chi tiết
+to say firmly => nói chắc, khẳng định
+to pass on => truyền lại, chuyển lại
+to mix up => lẫn cái này với cái kia
+to be right => nói đúng, có lý
+to be wrong => sai, không đúng
+obvious => rõ ràng, hiển nhiên
+a proof, a reason to… => bằng chứng
+he said => anh ấy nói
+that => rằng
+it => nó
+was => là
+from here => của ở đây
+After *il a dit*, *est*… => Tiếng Việt thuật lại thì để nguyên câu. Ở đây, sau *il a dit*, *est* thành *était*, *a* thành *avait*.
+say firmly => khẳng định
+Glue *est* to a vowel.… => *Est* thì đọc liền với nguyên âm theo sau. *Et* thì không bao giờ.
+Almost => Gần như thế
+a hat => cái mũ
+proud => tự hào
+she doesn't look it => trông không già đến thế
+She said that she had… => Cô ấy nói là cô ấy trả tiền rồi.
+He asked if we had… => Anh ấy hỏi chúng tôi đã thấy cái nhãn chưa.
+I want to know what… => Tôi muốn biết anh ấy đã nói gì với bạn.
+The sailor and the… => Người đi biển và nàng công chúa
+An old story: Protis,… => Chuyện xưa kể rằng Protis, một người đi biển Hy Lạp, đến đúng ngày cưới của một nàng công chúa. Nàng được tự chọn chồng, và nàng trao cái cốc cho ông. Vua cha cho ông đất để dựng thành phố.
+Wikipédia, [Marseille](https://fr.wikipedia.org/wiki/Marseille)… => Wikipédia, [Marseille](https://fr.wikipedia.org/wiki/Marseille) và [Mythe fondateur de Marseille](https://fr.wikipedia.org/wiki/Mythe_fondateur_de_Marseille).
+pass on a sentence => thuật lại một câu
+pass on a question => thuật lại một câu hỏi
+say who is right => nói ai đúng
+
+@ core mistake 1
+
+@ mistake 1
+::: mistake
+no: Il a demandé que j'avais faim.
+yes: Il a demandé si j'avais faim.
+why: Tiếng Việt nói “anh ấy hỏi là tôi có đói không”. Chữ “là” ấy không phải *que*. Hỏi có hay không thì dùng *si*.
+:::
