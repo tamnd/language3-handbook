@@ -320,10 +320,11 @@ class Epub:
         target, sjn = self.book.target, self.book.target == "sjn"
         signs, words = strokes.block(b.lines, target)
         out = [self.lab(b.title) if b.title else ""]
-        for name, sound, meaning, about in signs:
+        for name, sound, meaning, about, more in signs:
             d = strokes.sign(name, target)
             steps = "".join(strokes.svg_step(d, n, self.book.colour, f"{e(name)} {n}") for n in range(1, len(d["strokes"]) + 1))
-            out.append(f'<div class="line strokes">{strokes.svg_model(d, e(name))}<p>' + (f"<strong>{self.t(name)}</strong> " if sjn else "") + f'<strong>{self.raw(sound)}</strong> {self.raw(meaning)}</p>' + (f'<p class="m">{self.raw(about)}</p>' if about else "") + f'<p class="steps">{steps}</p></div>')
+            word, _, means = more.partition(" = ")
+            out.append(f'<div class="line strokes">{strokes.svg_model(d, e(name))}<p>' + (f"<strong>{self.t(name)}</strong> " if sjn else "") + f'<strong>{self.raw(sound)}</strong> {self.raw(meaning)}</p>' + (f'<p class="m">{self.raw(about)}</p>' if about else "") + (f"<p>{self.t(word)}{' = ' + self.raw(means) if means else ''}</p>" if word else "") + f'<p class="steps">{steps}</p></div>')
         for _, text, reading, meaning, letters in words:
             shown = strokes.svg_word(strokes.word(text, letters, target), e(plain(text))) + f"<p><strong>{self.t(text)}</strong> " if sjn else f'<p class="hand" {self.lang}>{self.raw(text)}</p><p>'
             out.append(f'<div class="line strokes">{shown}' + (f"<strong>{self.raw(reading)}</strong> " if reading else "") + f"{self.raw(meaning)}</p></div>")
@@ -381,6 +382,9 @@ class Epub:
         pages.append(("key", l["key"], "".join(key), ""))
         words = "".join(f"<dt>{self.t(w)}" + (f' <span class="r">{self.raw(r)}</span>' if r else "") + "</dt><dd>" + "; ".join(f'{self.raw(m)} <a href="unit-{u:02}.xhtml">{u}</a>' for m, u in ms) + "</dd>" for w, r, ms in b.wordlist())
         pages.append(("words", l["allwords"], f'<h1>{e(l["allwords"])}</h1><p>{self.x(l["wordlist_about"])}</p><dl>{words}</dl>', ""))
+        for i, c in enumerate(b.head.get("charts", []), 1):
+            tables = "".join('<table class="script"><tbody>' + "".join("<tr>" + "".join("<td>" + (f"{strokes.svg_model(strokes.sign(x[0], b.target), e(x[0]))}<br/>{e(x[1])}" if x else "") + "</td>" for x in row) + "</tr>" for row in rows) + "</tbody></table>" for groups in strokes.chart(c["kind"]) for rows in groups)
+            pages.append((f"chart-{i}", plain(c["title"]), f'<h1>{self.x(c["title"])}</h1><p>{self.x(c["about"])}</p>{tables}', ""))
         credits = f'<h2>{e(l["pictures"])}</h2><div class="credits">' + "".join(f"<p>{self.raw(c)}</p>" for c in b.credits()) + "</div>" if b.used else ""
         pages.append(("about", l["about"], f'<h1>{e(l["about"])}</h1>' + "".join(f"<p>{self.raw(x)}</p>" for x in b.about()) + credits, ""))
 

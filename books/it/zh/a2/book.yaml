@@ -24,3 +24,11 @@ people:
   controllore: {name: Il controllore, age: 45, voice: m2, about: "在开往莱切的火车上查票。不管晚点多久，他都说十分钟。"}
   sconti: {name: Sconti, age: 45, voice: m2, about: "带卷尺的工程师。他什么都要拿来比一比，再在旁边写上价钱。"}
   madre: {name: Lin Mei, age: 52, voice: f3, about: "Wen 的妈妈，住在普拉托，也爱数数。她骄傲过一位并不存在的女经理，现在骄傲的是一位真的。"}
+  dottore: {name: Il dottore, age: 60, voice: m1, about: "Lojacono 医生说话全是命令，写的字谁也看不懂。全镇都听他的，只有伯爵不听。"}
+  archivista: {name: L'archivista, age: 49, voice: f4, about: "她在罗马保管老电影。想看片子要有许可，想要许可就得找她。"}
+  rosa1: {name: Rosa uno, age: 36, voice: f4, about: "她说自己是 Rosa。电影拍完三年，她才出生。"}
+  rosa2: {name: Rosa due, age: 55, voice: f1, about: "她说自己是 Rosa。只要有角色，她演谁都行。"}
+  pina: {name: Pina, age: 39, voice: f4, about: "水管工。隔着墙她也听得见水滴，大多数水滴她都叫得出名字。"}
+  porta: {name: La porta, age: 12, voice: f3, about: "银行的玻璃门。它对谁都说话，谁的话也不听。"}
+  impiegata: {name: L'impiegata, age: 50, voice: f4, about: "上午在银行上班，然后去邮局上班。Acquasecca 很小，你明天去哪儿，她都知道。"}
+  zia: {name: La zia, age: 60, voice: f1, about: "Wen 在普拉托的姨妈。她见谁都要问一个问题，年年都是同一个。"}

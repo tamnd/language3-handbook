@@ -148,7 +148,7 @@
 }
 
 // What it costs to cut a block: between the two columns of a page, between two pages, and more if fewer than two items stand alone.
-#let cuts = (talk: (3, 30, 12), words: (6, 160, 12), story: (1, 12, 6), signs: (1, 4, 14), parts: (0, 16, 0))
+#let cuts = (talk: (3, 30, 12), words: (6, 160, 12), story: (1, 12, 6), signs: (1, 4, 14), strokes: (1, 8, 20), parts: (0, 16, 0))
 
 // Sets the parts of a unit on pages. It tries all good places for the end of a page and takes the way with few pages, equal pages, and few cuts in a block. The numbers in it are in mm.
 #let flow(unit: "", running: [], own: none, items) = context {
@@ -260,9 +260,11 @@
   // 3. Put the parts on each page. A page with free space gets larger gaps, up to a limit.
   let last = path.len() - 1
   for (i, (y, segs)) in path.enumerate() {
-    // Signs are larger if all signs of the list are on this page and the page has room for them.
+    // Signs are larger if all signs of the list are on this page and the page has room for them. The signs to write come before the signs to read.
     let runs = segs.filter(g => g.kind == "run")
     let signs = runs.map(g => range(g.a, g.b)).flatten().filter(k => "large" in atoms.at(k))
+    let write = signs.filter(k => atoms.at(k).chain == "strokes")
+    if write.len() > 0 { signs = write }
     let growth-of(a, b) = signs.filter(k => a <= k and k < b).map(k => atoms.at(k).large.h - atoms.at(k).h).sum(default: 0)
     let growth = runs.map(g => calc.max(growth-of(g.a, g.k), growth-of(g.k, g.b))).sum(default: 0)
     let large = signs.len() > 0 and signs.len() == atoms.at(signs.first()).of and y + growth < area - 10
@@ -716,8 +718,8 @@
   (pages.join(pagebreak()), used)
 }
 
-// The end of the book: the key in three columns, the list of all words in four, and a last part. A part starts on the page of the part before it if that page is nearly empty, or if the whole part has room there. It measures all parts, and does not ask for a place, because the numbers of the pages need the rounds of Typst.
-#let back-pages(key: [], answers: (), words: [], items: (), last) = context {
+// The end of the book: the key in three columns, the list of all words in four, the pages of charts, and a last part. A part starts on the page of the part before it if that page is nearly empty, or if the whole part has room there. It measures all parts, and does not ask for a place, because the numbers of the pages need the rounds of Typst.
+#let back-pages(key: [], answers: (), words: [], items: (), charts: (), last) = context {
   let low(body) = block(width: FULL, spacing: 0mm, { body; v(6mm) })
   let high(body) = measure(block(width: FULL, body)).height
   let small(body) = { set text(size: 8.6pt); body }
@@ -728,6 +730,7 @@
     let (pages, used) = in-columns(k, gutter, y + high(low(head)), xs.map(x => (x.at(0), small(x.at(1)))))
     low(head); pages; y = used
   }
-  if y + 12mm + high(last) < AREA { v(12mm) } else { pagebreak() }
+  for x in charts { pagebreak(); x }
+  if charts == () and y + 12mm + high(last) < AREA { v(12mm) } else { pagebreak() }
   last
 }
