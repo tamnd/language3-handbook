@@ -1,0 +1,23 @@
+id: ja/word-kane
+file: word-kane.svg
+title: 'Phosphor: bell'
+author: Phosphor Icons
+source: https://github.com/phosphor-icons/core
+licence: MIT
+licence_url: https://github.com/phosphor-icons/core/blob/main/LICENSE
+made_with: '@phosphor-icons/core 2.1.1, regular'
+changes: None
+width: 256
+height: 256
+focus:
+- 0.5
+- 0.5
+alt:
+  en: 'Icon: a bell.'
+  vi: 'Biểu tượng: một cái chuông.'
+  zh: 图标：一个铃铛。
+people: 'no'
+language: ja
+role: icon
+sha256: f7b8132775c569963dd053c3d794a2e558dc851faa564185ddc8a25cfe25d8ec
+retrieved: '2026-12-30'
