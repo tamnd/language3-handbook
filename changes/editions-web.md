@@ -1,0 +1,1 @@
+- Added: `press.web` writes the files for the online lessons from an edition too, and it stops when a string is missing.

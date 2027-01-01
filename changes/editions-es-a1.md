@@ -1,0 +1,1 @@
+- Changed: Spanish A1 for Vietnamese and for Chinese speakers is now an edition of Spanish A1 for English speakers, with only its own strings. The books are the same as before.
