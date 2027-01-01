@@ -13,7 +13,7 @@ import typst
 import yaml
 
 from press import check, lesson, order, puzzle, script, strokes, tracks
-from press.__main__ import cause_first
+from press.__main__ import cause_first, some
 from press.book import AUTHOR, Book, translated
 from press.epub import OWN, Epub
 from press.typ import Writer
@@ -105,6 +105,9 @@ class Talk(unittest.TestCase):
 
     def faults(self, rows, *level, **head):
         return [text for _, text in check.faults(self.book(*level, **head), lesson.Lesson(pathlib.Path("01.md"), {"unit": 1}, lesson.blocks(rows))) if "gloss" in text or "meaning" in text]
+
+    def test_a_part_of_a_book(self):
+        self.assertEqual((some("7-12"), some("7")), ((7, 12), (7, 7)))
 
     def test_the_first_levels_need_a_translation(self):
         self.assertEqual(self.faults(self.LINES), ["this line has no meaning"] * 2)

@@ -1,0 +1,2 @@
+- Changed: Spanish B1 for Chinese speakers, books 1 and 2, is now an edition of Spanish B1 for Vietnamese speakers, with only its own strings. The text of the books is the same as before.
+- Added: `python -m press BOOK --units 7-12 --no-epub` makes the PDF of only these units.

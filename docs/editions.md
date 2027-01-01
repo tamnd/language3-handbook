@@ -114,5 +114,6 @@ From B1 and F3, a text of the core in the target language needs no string. When 
 - `python -m press.edition BOOK --out DIR` writes the complete units as `NN.md`, and a complete `book.yaml`. With `--all` it does this for all books. Programs outside this repository can read these files as before.
 - `python -m press.edition BOOK --missing [NN ...]` prints the strings that are not there.
 - `python -m press.split BOOK` changes a complete version into an edition. It compares the merged text with the old text, and it changes a unit only when they are the same. A unit with more than half of its text in sections stays as it is. `--dry` only shows the numbers, and `--base vi` gives the language of the core.
+- `python -m press BOOK --units 7-12 --no-epub` makes a PDF of only these units, so you can look at their pages sooner.
 
 In the code, `press.edition.units` is the only function that reads the units of a book.
