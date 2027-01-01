@@ -1,0 +1,81 @@
+Một trang sự thật,… => 一页事实，四页鬼，一支红铅笔
+viết báo cáo ngắn,… => 写一份短报告，把事实和猜测分开
+hiểu một chương trình… => 听懂一个爱夸张的电台节目
+ôn lại bài 7 đến 11 => 复习第 7 到 11 课
+Tôi quên mất chìa khóa. => 我忘了钥匙。
+*Se me olvidaron las… => *Se me olvidaron las llaves.* / *Olvidé las llaves.*
+Xin lỗi, tôi không cố ý. => 对不起，不是故意的。
+Tôi có một lời phàn nàn. => 我有一条投诉。
+Khi nào bạn biết tin? => 你是什么时候听说的？
+Lần ba mươi tám. Đang thu! => 第三十八条。开始录！
+lần thu, lần quay => （录音、拍摄的）一条
+Không. => 不。
+Lần nữa. Buồn hơn. => 再来。再悲伤一点。
+Không... => 不……
+Giờ nghe như em không… => 现在听着像你不想喝汤。
+Sao con ma lại nói… => 这个鬼为什么说不？
+Rõ quá mà. Có người… => 很明显。有人敲了它的门。
+rõ ràng => 明显的
+Hay nó không phải ma?… => 要是它不是鬼呢？也许它在工作，不想让人打断。
+Phim bộ kinh dị mà… => 这是恐怖剧，Abril。鬼不工作。
+phim bộ => 电视剧
+Em xin lỗi. => 对不起。
+Mình thu lần nữa nhé? => 我们再来一条？
+Không! => 不！
+Đấy! Hoàn hảo! => 就是这条！完美！
+sự lồng tiếng => 配音
+báo cáo => 报告
+sự thật, sự việc => 事实
+bản tóm tắt => 摘要
+tóm tắt => 概括
+kết luận => 结论
+giả thuyết => 假设
+trùng, khớp => 一致，对得上
+loại bỏ => 排除
+sự thật => 事实
+lần thu => （录音、拍摄的）一条
+đừng => 别把它
+mở => 打开
+vội => （现在）
+*Memo vio un brazo. Abril,… => *Memo vio un brazo. Abril, en cambio, vio un palo.* / *En cambio, Abril vio un palo.*
+Báo cáo có năm trang. => 报告有五页。
+Mấy trang là chuyện ma ạ? => 几页是写鬼的？
+Bốn. => 四页。
+Em bỏ hết. => 我都排除。
+Khoan! Anh Memo thấy… => 等等！Memo 看见了一条白胳膊。
+Anh ấy bảo là thấy.… => 他说他看见了。那不是事实。
+Chào hai chị em. Viết gì thế? => 晚上好。你们在写什么？
+Báo cáo về cái đèn… => 一份报告，写那盏灯。您怎么看？
+Đèn đóm thì chú không… => 灯的事，我什么都不知道。
+Ai cũng biết chút gì… => 人人都知道一点儿。您跟谁都对不上。
+Hiếm khi khớp lắm.… => 很少对得上。好了，到点了。
+Mấy giờ rồi ạ? => 几点了？
+Bảy giờ năm mươi lăm. => 七点五十五。
+Cái này mới là sự thật. => 这才是事实。
+La fuerza cae en *sí*… => Une las palabras: *es un hecho* suena *e-su-ne-cho*.
+"Đó không phải bằng chứng." => “那不是证据。”
+"Các lời kể không khớp nhau." => “几个说法对不上。”
+"Ông nên tóm tắt sự… => “您最好概括一下事实。”
+Bút chì đỏ => 红铅笔
+gạch bỏ => 划掉
+nỗi buồn => 悲伤
+Nếu không có bằng chứng… => 没有证据，你就别写。
+Tôi quên mất kết luận. => 我把结论忘了。
+Đừng loại bỏ gì cả.… => 什么都别排除。（对 *usted* 说）
+*Se me olvidó la conclusión.* => *Se me olvidó la conclusión.* / *Olvidé la conclusión.*
+El caso del pollo => El caso de los doce jiaozi
+*El lunes desapareció… => *El lunes desapareció mi comida. Los hechos: eran doce jiaozi, y quedó uno. La hipótesis de mis compañeros es un fantasma. Sin embargo, los fantasmas no usan salsa. Además, mi jefe dijo ese día que no tenía hambre. No tengo más pruebas. Conclusión: es mejor que mañana traiga veinticuatro.*
+**Một bản lồng tiếng… => **一次配音，常常给整个说西班牙语的美洲用。** 很多是在墨西哥录的，演员要找各国都懂的说法。Abril 的 *No*，哪国都懂。中国人也有忘不了的配音：1978 年上海译制的《佐罗》，至少有七千万人看过。
+Wikipedia, [Doblaje](https://es.wikipedia.org/wiki/Doblaje).… => Wikipedia，[Doblaje](https://es.wikipedia.org/wiki/Doblaje)，[上海电影译制厂](https://zh.wikipedia.org/wiki/上海电影译制厂)。*Pluma, bolígrafo*：Wiktionary，[pluma](https://en.wiktionary.org/wiki/pluma)。
+
+@ core p 4, mistake 1
+
+@ p 2
+叫人别做的 *no* 后面，*es mejor que* 后面，词尾都要变。*Si* 后面用平常的现在时。
+
+@ mistake 1
+::: mistake
+no: En la oficina no tiene pruebas.
+why: 某个地方“没有”，是 *no hay*。
+yes: En la oficina no hay pruebas.
+:::
